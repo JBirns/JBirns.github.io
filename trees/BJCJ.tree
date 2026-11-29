@@ -3,7 +3,20 @@
 \author{JB00}
 \import{macros}
 \import{names}
-\put\transclude/expanded{false}
 
-\transclude{LA00}
-\transclude{CA00}
+
+\subtree{\title{Michaelmas Term}
+\scope{\put\transclude/expanded{false}
+    \transclude{LA00}
+    }
+
+}\subtree{\title{Lent Term}
+\scope{\put\transclude/expanded{false}
+    \transclude{CA00}
+    }
+}
+
+%%%%%%\subtree{\title{Easter Term}
+%%%\scope{\put\transclude/expanded{false}
+%%%    }
+%%%}
