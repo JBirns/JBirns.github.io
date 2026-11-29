@@ -1,0 +1,7 @@
+\title{Invariant vectors}
+\taxon{Example}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{(V, \rho)} is a rep, you can define a subrep by #{V^G = \lbrace v \in V : \rho(g)v = v \; \forall g \in G\rbrace }: the subspace of \em{invariant vectors}.}

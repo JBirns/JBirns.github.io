@@ -1,0 +1,7 @@
+\title{Spectrum}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We write #{\operatorname{Spec}(n)} for the set of #{\alpha(T)}, where #{T} ranges over paths in the decomposition graph.}

@@ -1,0 +1,19 @@
+\title{Representation from a #{G}-set}
+\taxon{Example}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{X} is a #{G}-set (a set with a #{G}-action). Let #{V = L(X)} be the vector space of maps #{f \colon X \to \mathbb{C}}, with #{(f + g)(x) = f(x) + g(x)}. #{\rho(g)f} should be a map #{X \to \mathbb{C}}. The natural guess}
+
+##{(\rho(g)f)(x) = f(g \cdot x)}
+
+\p{is nonsense: #{(\rho(g_1g_2)f)(x) = f(g_1g_2 \cdot x)}, whereas, writing #{h = \rho(g_2)f},}
+
+##{\rho(g_1)(\rho(g_2)f)(x) = (\rho(g_1)h)(x) = h(g_1 \cdot x) = (\rho(g_2)f)(g_1 \cdot x) = f(g_2g_1 \cdot x),}
+
+\p{but #{G} is not necessarily abelian! So the definition that works is actually}
+
+##{(\rho(g)f)(x) = f(g^{-1} \cdot x).}
+
+\p{This is the canonical way to lift a #{G}-set to a vector space (as a #{G}-rep).}

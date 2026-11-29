@@ -1,0 +1,17 @@
+\title{Multiplicities in permutation representations}
+\taxon{Corollary}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{G \curvearrowright X} transitively and #{V_\rho} is an irrep of #{G}, then the multiplicity of #{V_\rho} in #{L(X)} is #{\dim V_\rho^K}, where #{X \cong G/K}.}
+
+\proof{
+##{\begin{aligned}
+\text{multiplicity of } V_\rho &= \dim(\operatorname{Hom}_G(V_\rho, L(X))) = \dim(\operatorname{Hom}_G(L(X), V_\rho)) \\
+&= \dim(\operatorname{Hom}_G(\operatorname{Ind}^G_K(\mathrm{triv}), V_\rho)) = \dim(\operatorname{Hom}_K(\mathrm{triv}, \operatorname{Res}^G_K(V_\rho))) \\
+&= \dim(V_\rho^K),
+\end{aligned}}
+
+\p{since any #{\phi \in \operatorname{Hom}_K(\mathrm{triv}, Y)} is a choice of a vector in #{Y} which is unaffected by the #{K}-action.}
+}

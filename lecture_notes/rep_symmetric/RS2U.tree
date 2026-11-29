@@ -1,0 +1,11 @@
+\title{Connecting standard skew tableaux}
+\taxon{Theorem}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{T, S \in \mathrm{SST}(\lambda /\mu)} with #{S = \pi \cdot T}, then #{\pi} can be written as a product of #{\ell(\pi)} many admissible transpositions.}
+
+\proof{
+\p{Identical to SYTs.}
+}

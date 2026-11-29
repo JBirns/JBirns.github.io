@@ -1,0 +1,19 @@
+\title{Structure of the endomorphism algebra}
+\taxon{Theorem}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\operatorname{Hom}_G(V, V)} is spanned by the #{(T_{i,j,\rho})}. Moreover, the map #{\operatorname{Hom}_G(V, V) \to \bigoplus_\rho \operatorname{Mat}_{m_\rho, m_\rho}(\mathbb{C})} induced by this basis is an algebra isomorphism.}
+
+\proof{
+\p{Let #{T \colon V \to V} be a map of reps. Then}
+
+##{T = \mathrm{id} \circ T \circ \mathrm{id} = \Big( \sum_{i,\rho} E_{i,\rho} \Big) \circ T \circ \Big( \sum_{j,\theta} E_{j,\theta} \Big) = \sum_{\rho,\theta}\sum_i\sum_j E_{i,\rho} \circ T \circ E_{j,\theta}.}
+
+\p{\em{Claim:}}
+
+##{E_{i,\rho} \circ T \circ E_{j,\theta} = \begin{cases} 0, & \rho \neq \theta, \\ \text{a scalar multiple of } T_{j,i,\rho}, & \rho = \theta. \end{cases}}
+
+\p{This follows from Schur’s Lemma applied to the composite #{V_\theta \to V \to V \to V_\rho}.}
+}

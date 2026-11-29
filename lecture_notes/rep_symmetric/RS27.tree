@@ -1,0 +1,85 @@
+\title{Contents and Spectra}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Recall #{S_1 \leq \cdots \leq S_n} is multiplicity-free, so for all irreps #{V_\rho} of #{S_n}, #{V_\rho} has a basis in bijection with paths in the decomposition graph originating from #{\rho}. On the other hand, we defined the Young graph, whose vertices are partitions and whose edges indicate that #{\lambda} is obtained from #{\mu} by adding a single box.}
+
+\transclude{RS28}
+
+\p{Given an SYT with frame #{\lambda}, #{T \mapsto (a_1, \ldots, a_n)} where #{a_p = \text{row of } p - \text{column of } p}. So #{a_1 = 0}, #{a_2 = \pm 1}, …. This map is a bijection between SYTs on frames #{\lambda \vdash n} and contents (proof in the book).}
+
+\p{Moreover, this bijection is such that if #{T} is an SYT and #{\sigma} is a permutation that is admissible for #{T}, then applying #{\sigma} to the content of #{T} gives the content of #{\sigma \circ T}.}
+
+\transclude{RS29}
+
+\transclude{RS2A}
+
+\p{\strong{Note.} #{|\operatorname{Cont}(n)| = \#\text{SYTs of partitions of } n} and #{|\operatorname{Cont}(n)/{\approx}| = \#\text{partitions of } n}.}
+
+\p{We can use the natural bijection from partitions to #{\operatorname{Cont}(n)/{\approx}} to define a poset on #{\operatorname{Cont}(n)/{\approx}}, e.g.:}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1, >=stealth]
+\draw (-0.320,2.720) rectangle (0.000,2.400);
+\draw (0.000,2.720) rectangle (0.320,2.400);
+\draw (-0.320,2.400) rectangle (0.000,2.080);
+\draw (-1.460,1.520) rectangle (-1.140,1.200);
+\draw (-1.460,1.200) rectangle (-1.140,0.880);
+\draw (0.980,1.360) rectangle (1.300,1.040);
+\draw (1.300,1.360) rectangle (1.620,1.040);
+\draw (-0.160,0.160) rectangle (0.160,-0.160);
+\draw[->] (0.000,2.000) -- (-1.300,1.600);
+\draw[->] (0.000,2.000) -- (1.300,1.440);
+\draw[->] (-1.300,0.800) -- (0.000,0.240);
+\draw[->] (1.300,0.960) -- (0.000,0.240);
+\node[right] at (0.5,2.4) {$[(0,1,-1)]$};
+\node[left] at (-1.6,1.2) {$[(0,1)]$};
+\node[right] at (1.7,1.2) {$[(0,-1)]$};
+\node[below] at (0,-0.25) {$[(0)]$};
+\end{tikzpicture}}
+
+\p{By the theorem, the #{X_i = (1\,i) + (2\,i) + \cdots + (i{-}1\,i) \in L(S_n)} are a generating set for the GT-algebra of #{S_n}. In particular, as transformations on any irrep #{V_\rho}, the #{X_i} are diagonalised by the GT-basis #{\lbrace v_T\rbrace }. In particular, for any path #{T = (\rho \to \rho_{n-1} \to \cdots \to \rho_1)} in the decomposition graph of #{S_n}, one obtains a vector}
+
+##{\alpha(T) = (\alpha_1, \alpha_2, \ldots, \alpha_n), \quad \text{where } \alpha_i = \text{eigenvalue of } X_i \text{ on } v_T.}
+
+\transclude{RS2B}
+
+\p{We prove this with a lot of lemmas.}
+
+\transclude{RS2C}
+
+\transclude{RS2D}
+
+\transclude{RS2E}
+
+\transclude{RS2F}
+
+\p{The notation #{v_\alpha} could be ambiguous if #{T \mapsto \alpha(T)} is not injective.}
+
+\p{\strong{Sidebar.} \em{Claim:} if #{G_1 \leq \cdots \leq G_n} is multiplicity-free with GT-basis #{\lbrace v_T\rbrace } and GT-algebra #{\mathcal{A}}, then the vector #{v_T} can be uniquely recovered provided you give me the eigenvalue of #{f * v_T} for all #{f \in \mathcal{A}}. \em{Proof of claim:} recall there exists #{F_T \in \mathcal{A}} given by #{F_T * v_{T'} = v_T} if #{T = T'}, #{0} if #{T \neq T'}. So if you know the eigenvalues, you have #{F_T} as a linear combination, and so you recover #{v_T}.}
+
+\p{In the case of (iii), in the basis #{\lbrace v_\alpha, v_{s_i\alpha}\rbrace },}
+
+##{X_i = \begin{pmatrix} a_i & 0 \\ 0 & a_{i+1} \end{pmatrix}, \qquad X_{i+1} = \begin{pmatrix} a_{i+1} & 0 \\ 0 & a_i \end{pmatrix}.}
+
+\transclude{RS2G}
+
+\transclude{RS2H}
+
+\transclude{RS2I}
+
+\transclude{RS2J}
+
+\transclude{RS2K}
+
+\transclude{RS2L}
+
+\p{You can use this theorem to build irreps inductively, but this is boring. E.g.}
+
+##{\begin{aligned}
+\operatorname{Ind}^{S_2}_{S_1}\langle v_1 \rangle &= \langle v_1 \rangle \otimes_{S_1} S_2 = \langle v_1 \otimes e, v_1 \otimes (12) \rangle \\
+&= \langle v_1 \otimes e + v_1 \otimes (12) \rangle \oplus \langle v_1 \otimes e - v_1 \otimes (12) \rangle \\
+&= \mathrm{Triv} \oplus \mathrm{Sign} = V_{(2)} \oplus V_{(1,1)};
+\end{aligned}}
+
+\p{continue, etc.}

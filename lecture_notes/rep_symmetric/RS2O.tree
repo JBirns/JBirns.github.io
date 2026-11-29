@@ -1,0 +1,7 @@
+\title{Row and column equivalence}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Fix a partition #{\lambda}, and let #{YT} denote the set of Young tableaux of #{\lambda} (no restriction on increasing rows and columns, i.e. #{|YT| = n!}). There are two natural equivalence relations: #{T \sim_{\mathrm{row}} T'} if #{T'} is obtained from #{T} by permuting within rows; #{T \sim_{\mathrm{col}} T'} if #{T'} is obtained from #{T} by permuting within columns.}

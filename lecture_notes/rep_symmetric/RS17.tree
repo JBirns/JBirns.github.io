@@ -1,0 +1,7 @@
+\title{Restriction}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{G} be a group, #{K \leq G}. Then any rep of #{G} can be thought of as a rep of #{K}. We call this the \em{restriction}, #{\operatorname{Res}^G_K(V)}.}

@@ -1,0 +1,98 @@
+\title{An Interlude on Young Diagrams}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{S_n} = permutations on #{n} letters.}
+
+\p{\strong{Fact.} The conjugacy classes of #{S_n} are in bijection with cycle types/cycle structures.}
+
+\transclude{RS1I}
+
+\transclude{RS1J}
+
+\transclude{RS1K}
+
+\transclude{RS1L}
+
+\transclude{RS1M}
+
+\transclude{RS1N}
+
+\p{One might expect #{\#\text{standard tableaux} \ll \#\text{tableaux}}, but it is not as #{\ll} as you might expect. If we take a sufficiently large #{\lambda} (many rows and columns) of sufficiently large #{n}, then #{\#\text{standard tableaux} \approx \sqrt{n!}}.}
+
+\p{\strong{Fact.} #{S_n} is generated as a group by transpositions of the form #{(i\; i{+}1)}. We call these the \em{Coxeter generators}. The \em{Coxeter length} #{\ell(\sigma)} of a permutation is the shortest length of a word in the Coxeter generators that represents the permutation.}
+
+\transclude{RS1O}
+
+\transclude{RS1P}
+
+\transclude{RS1Q}
+
+\p{\strong{Notation.} For a partition #{\lambda}, write #{T^\lambda} for the “standard” standard Young tableau, filled in order along the rows:}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.45]
+\draw (0,0) rectangle (1,-1);
+\node at (0.5,-0.5) {\small $1$};
+\draw (1,0) rectangle (2,-1);
+\node at (1.5,-0.5) {\small $2$};
+\draw (2,0) rectangle (3,-1);
+\node at (2.5,-0.5) {\small $3$};
+\draw (3,0) rectangle (4,-1);
+\node at (3.5,-0.5) {\small $4$};
+\draw (0,-1) rectangle (1,-2);
+\node at (0.5,-1.5) {\small $5$};
+\draw (1,-1) rectangle (2,-2);
+\node at (1.5,-1.5) {\small $6$};
+\draw (2,-1) rectangle (3,-2);
+\node at (2.5,-1.5) {\small $7$};
+\draw (3,-1) rectangle (4,-2);
+\node at (3.5,-1.5) {\small $8$};
+\node at (0.5,-2.6) {$\vdots$};
+\end{tikzpicture}}
+
+\p{We say a Coxeter generator #{s_i} is \em{admissible} for an SYT #{T} if #{s_i \circ T} is also an SYT. Moreover, for any SYT #{T}, we write #{\sigma_T} for the unique permutation such that #{\sigma_T \circ T = T^\lambda}.}
+
+\transclude{RS1R}
+
+\p{\strong{Notation.} #{\lambda \vdash n} means #{\lambda} is a partition of #{n}.}
+
+\transclude{RS1S}
+
+\transclude{RS1T}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1, >=stealth]
+\draw (-2.020,3.140) rectangle (-1.740,2.860);
+\draw (-1.740,3.140) rectangle (-1.460,2.860);
+\draw (-1.460,3.140) rectangle (-1.180,2.860);
+\draw (-0.280,3.280) rectangle (0.000,3.000);
+\draw (0.000,3.280) rectangle (0.280,3.000);
+\draw (-0.280,3.000) rectangle (0.000,2.720);
+\draw (1.460,3.420) rectangle (1.740,3.140);
+\draw (1.460,3.140) rectangle (1.740,2.860);
+\draw (1.460,2.860) rectangle (1.740,2.580);
+\draw (-1.080,1.740) rectangle (-0.800,1.460);
+\draw (-0.800,1.740) rectangle (-0.520,1.460);
+\draw (0.660,1.880) rectangle (0.940,1.600);
+\draw (0.660,1.600) rectangle (0.940,1.320);
+\draw (-0.140,0.540) rectangle (0.140,0.260);
+\node at (0,-0.6) {$\varnothing$};
+\draw[->] (-1.600,2.780) -- (-0.800,1.820);
+\draw[->] (0.000,2.640) -- (-0.800,1.820);
+\draw[->] (0.000,2.640) -- (0.800,1.960);
+\draw[->] (1.600,2.500) -- (0.800,1.960);
+\draw[->] (-0.800,1.380) -- (0.000,0.620);
+\draw[->] (0.800,1.240) -- (0.000,0.620);
+\draw[->] (0.000,0.180) -- (0.000,-0.320);
+\draw[dotted] (-1.850,3.590) -- (-1.650,3.240);
+\draw[dotted] (-1.600,3.640) -- (-1.600,3.240);
+\draw[dotted] (-1.350,3.590) -- (-1.550,3.240);
+\draw[dotted] (-0.250,3.730) -- (-0.050,3.380);
+\draw[dotted] (0.000,3.780) -- (0.000,3.380);
+\draw[dotted] (0.250,3.730) -- (0.050,3.380);
+\draw[dotted] (1.350,3.870) -- (1.550,3.520);
+\draw[dotted] (1.600,3.920) -- (1.600,3.520);
+\draw[dotted] (1.850,3.870) -- (1.650,3.520);
+\end{tikzpicture}}
+
+\p{A \em{path} in the branching graph is a sequence of partitions #{\lambda^{(n)}, \lambda^{(n-1)}, \ldots, \lambda^{(1)}} such that #{\lambda^{(i)} \prec \lambda^{(i+1)}} for all #{i} (each covering the next).}

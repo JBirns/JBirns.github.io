@@ -1,0 +1,7 @@
+\title{Inversion}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An \em{inversion} of a permutation #{\sigma} is a pair #{(i, j)} such that #{i < j} while #{\sigma(i) > \sigma(j)}. Write #{\mathcal{I}(\sigma)} for the set of inversions of #{\sigma}.}

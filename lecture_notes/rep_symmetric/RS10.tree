@@ -1,0 +1,7 @@
+\title{Irreps of #{C_2}}
+\taxon{Example}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{G = C_2}. We classify its irreps. By the corollary, the only way to express #{|G| = 2} as a sum of squares is #{1 + 1}, so we have #{2} irreps of degree #{1}. The trivial rep is one. The other is the sign representation #{\varepsilon \colon v \mapsto -v}.}

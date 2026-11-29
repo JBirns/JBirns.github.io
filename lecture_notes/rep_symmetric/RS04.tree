@@ -1,0 +1,7 @@
+\title{Subrepresentation, irreducible}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Given a representation #{(V, \rho)}, a \em{subrepresentation} is a pair #{(W, \rho)} where #{W} is a subspace of #{V} and #{\rho(g)(W) = W} for all #{g \in G}. (By #{(W, \rho)} we mean #{\rho} is the restriction of #{\rho} to #{W}.) We say a representation is \em{irreducible} if it has no non-zero proper subrepresentations.}

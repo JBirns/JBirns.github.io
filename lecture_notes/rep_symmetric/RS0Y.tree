@@ -1,0 +1,13 @@
+\title{Regular representation}
+\taxon{Corollary}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{L(G) = \bigoplus_{W \text{ irrep}} d_WW} where #{d_W = \dim(W)}. So every single irrep of #{G} is a subrep of #{L(G)}.}
+
+\proof{
+\p{#{\chi_{L(G)}(g) = \#\text{elements of } G \text{ fixed by } g = |G|} if #{g = e}, and #{0} otherwise. So}
+
+##{d_W = \langle \chi_W, \chi_{L(G)} \rangle = \frac{1}{|G|}\sum_g \chi_W(g)\overline{\chi_{L(G)}(g)} = \frac{1}{|G|}\chi_W(e)|G| = \chi_W(e) = \dim(W).}
+}

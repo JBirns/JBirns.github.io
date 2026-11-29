@@ -1,0 +1,17 @@
+\title{Restricting skew representations}
+\taxon{Proposition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+##{\operatorname{Res}^{S_k}_{S_b}S^{\lambda /\mu} = \bigoplus\big( S^{\lambda^{(1)}/\mu} \otimes S^{\lambda^{(2)}/\lambda^{(1)}} \otimes \cdots \otimes S^{\lambda /\lambda^{(r-1)}} \big),}
+
+\p{where the sum is indexed over chains of partitions #{\mu \preceq \lambda^{(1)} \preceq \cdots \preceq \lambda^{(r-1)} \preceq \lambda} such that #{|\lambda^{(i)}/\lambda^{(i-1)}| = b_i}.}
+
+\proof{
+\p{Firstly note}
+
+##{\operatorname{Res}^{S_n}_{S_{n-k} \times S_k}S^\lambda \cong \bigoplus_{\substack{\mu \preceq \lambda \\ |\mu| = n - k}}(S^\mu \otimes S^{\lambda /\mu})}
+
+\p{by #{w_S \otimes \Phi_R \mapsto \Phi_R(w_S) = w_{S \sqcup R}}. This is a bijection of bases by the combinatorics of SYTs and SSTs. Also it respects the group operation. The statement then follows as an obvious generalisation, inducting on chain length.}
+}

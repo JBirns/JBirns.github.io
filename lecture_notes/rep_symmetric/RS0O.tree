@@ -1,0 +1,7 @@
+\title{Multiplicity-free representations}
+\taxon{Corollary}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{m_\rho \in \lbrace 0, 1\rbrace } for all irreps #{\rho} #{\iff} #{\operatorname{Hom}_G(V, V)} is commutative as a ring.}

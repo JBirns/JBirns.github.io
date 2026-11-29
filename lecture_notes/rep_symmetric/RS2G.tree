@@ -1,0 +1,15 @@
+\title{A forbidden pattern}
+\taxon{Lemma}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(a_1, \ldots, a_n) \in \mathbb{C}^n}. If #{a_i = a_{i+2} = a_{i+1} - 1} for some #{i}, then #{(a_1, \ldots, a_n) \notin \operatorname{Spec}(n)}.}
+
+\proof{
+\p{Assume for contradiction #{(a_1, \ldots, a_n) = \alpha(T) = \alpha}. Then by (ii) of the lemma on spectra, #{s_iv_\alpha = +v_\alpha} and #{s_{i+1}v_\alpha = -v_\alpha}. So}
+
+##{v_\alpha = s_{i+1}s_is_{i+1}v_\alpha \; (\text{because } s_iv_\alpha = v_\alpha) = s_is_{i+1}s_iv_\alpha \; (\text{by the Coxeter rule}) = -v_\alpha,}
+
+\p{a contradiction.}
+}

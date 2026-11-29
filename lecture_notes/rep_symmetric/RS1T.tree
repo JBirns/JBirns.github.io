@@ -1,0 +1,9 @@
+\title{Skew frame, covering, Young branching graph}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{\lambda \preceq \mu} we write #{\mu /\lambda} to denote the shape obtained by removing the boxes of #{\lambda} from #{\mu}. We call #{\mu /\lambda} a \em{skew frame}. If #{\mu /\lambda} is a single box, we say #{\mu} \em{covers} #{\lambda}.}
+
+\p{The \em{Young branching graph} is the infinite digraph with vertices the partitions and edges #{E = \lbrace (\mu, \lambda) : \mu \text{ covers } \lambda\rbrace }, i.e. the downwards pointing Hasse diagram of #{\mathbb{Y}}.}

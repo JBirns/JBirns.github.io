@@ -1,0 +1,16 @@
+\title{Dimension of skew representations}
+\taxon{Proposition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\dim S^{\lambda /\mu}} is the number of paths in the Young graph from #{\lambda} to #{\mu}.}
+
+\proof{
+##{\begin{aligned}
+\dim S^{\lambda /\mu} &= \dim\operatorname{Hom}_{S_{n-k}}(S^\mu, S^\lambda) = \dim\operatorname{Hom}_{S_{n-k}}(S^\mu, \operatorname{Res}^{S_n}_{S_{n-k}}S^\lambda) \\
+&= \#\text{copies of } S^\mu \text{ in } S^\lambda \text{ by Schur} = \#\text{paths } \lambda \to \mu \text{ by the branching rule},
+\end{aligned}}
+
+\p{(as we were abusing notation above).}
+}

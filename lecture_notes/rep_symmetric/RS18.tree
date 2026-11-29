@@ -1,0 +1,13 @@
+\title{Restricting #{\mathbb{C}^3} from #{S_3} to #{S_2}}
+\taxon{Example}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{V = \mathbb{C}^3}, #{G = S_3}, #{K = \lbrace e, (12)\rbrace  = S_2 \leq S_3}.}
+
+##{\mathbb{C}^3 = \mathrm{triv} \oplus \langle e_i - e_j \rangle \text{ as seen before} = \langle e_1 + e_2 + e_3 \rangle \oplus \langle e_i - e_j \rangle,}
+
+##{\operatorname{Res}^G_K(\mathbb{C}^3) = 2\,\mathrm{triv} \oplus \mathrm{sign} = \langle e_1 + e_2 \rangle \oplus \langle e_3 \rangle \oplus \langle e_1 - e_2 \rangle;}
+
+\p{the last summand is canonical since there is only #{1} copy of sign, so its isotypic component is canonical.}

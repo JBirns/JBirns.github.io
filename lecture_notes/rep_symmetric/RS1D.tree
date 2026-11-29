@@ -1,0 +1,7 @@
+\title{Symmetric action}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{G \curvearrowright X} (not necessarily transitively). We say the action is \em{symmetric} if all orbits of #{X \times X} are symmetric (i.e. #{(x, y)} and #{(y, x)} always lie in the same orbit).}

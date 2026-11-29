@@ -1,0 +1,11 @@
+\title{Gelfand’s Lemma}
+\taxon{Theorem}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If an action #{G \curvearrowright X} is symmetric then #{L(X)} is multiplicity free (#{\iff} #{\operatorname{Hom}_G(L(X), L(X))} is commutative, as we saw).}
+
+\proof{
+\p{In the book, 1.4.8.}
+}

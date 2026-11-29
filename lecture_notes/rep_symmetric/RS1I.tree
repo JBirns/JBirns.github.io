@@ -1,0 +1,13 @@
+\title{Partition}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{n \in \mathbb{N}}. Then a \em{partition} of #{n} is a tuple #{\lambda = (\lambda_1, \ldots, \lambda_k)} of integers such that}
+
+\ul{
+\li{\strong{(i)} #{0 < \lambda_i};}
+\li{\strong{(ii)} #{\lambda_1 \geq \lambda_2 \geq \cdots \geq \lambda_k};}
+\li{\strong{(iii)} #{\sum\lambda_i = n}.}
+}

@@ -1,0 +1,15 @@
+\title{Coxeter generators move paths locally}
+\taxon{Lemma}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\rho} be an irrep of #{S_n}, let #{s_k = (k\; k{+}1)}, and let #{T = (\rho \to \rho_{n-1} \to \cdots \to \rho_1)}. Then the vector #{s_k \cdot v_T} is a linear combination of #{v_{T'}} where #{T'} is a path that only disagrees with #{T} in index #{k} (at most).}
+
+\proof{
+\p{Let #{T' = (\sigma_n \to \sigma_{n-1} \to \cdots \to \sigma_1)} be a path such that #{s_kv_T} has #{v_{T'}} as a summand (since the #{\lbrace v_T\rbrace } form a basis of #{V}). Write #{V_j = V_{\rho_j}}. We must prove #{\rho_j = \sigma_j} for #{j \neq k}.}
+
+\p{\em{Case #{j > k}:} in this case, #{s_k \in S_j}, but this implies #{s_kV_j = V_j}, so #{\sigma_j = \rho_j}.}
+
+\p{\em{Case #{j < k}:} key point: since #{j < k}, the element #{s_k} commutes with #{S_j \leq S_n}. This tells us that #{s_k} must permute copies of #{V_j} living inside #{V_\rho} (essentially by Schur’s lemma, as this must be a bijection from the #{V_j}-isotypic component to itself).}
+}

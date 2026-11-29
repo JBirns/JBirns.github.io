@@ -1,0 +1,7 @@
+\title{Composition}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A \em{composition} of #{k \in \mathbb{N}_{\geq 0}} is an integer tuple #{b = (b_1, \ldots, b_r)} such that #{\sum b_i = k}.}

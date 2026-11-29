@@ -1,0 +1,9 @@
+\title{Young–Jucys–Murphy elements}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For #{1 \leq k \leq n}, the \em{YJM element} of #{L(S_n)} is given by}
+
+##{X_k = \begin{cases} \delta_{(1\,k)} + \delta_{(2\,k)} + \cdots + \delta_{(k-1\,k)}, & k > 1, \\ 0, & k = 1. \end{cases}}

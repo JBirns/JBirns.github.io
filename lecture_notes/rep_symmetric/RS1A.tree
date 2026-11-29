@@ -1,0 +1,11 @@
+\title{Inducing the trivial representation}
+\taxon{Example}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{\em{Exercise.} #{K \leq G}. #{\operatorname{Ind}^G_K(\mathrm{triv}) = \mathrm{triv} \otimes L(G)} is spanned by #{\lbrace 1 \otimes \delta_g\rbrace }. If #{g = kg'} for #{k \in K}, then}
+
+##{1 \otimes \delta_g = 1 \otimes \delta_{kg'} = (k \cdot 1) \otimes \delta_{g'} = 1 \otimes \delta_{g'},}
+
+\p{so #{\operatorname{Ind} = L(G/K)}.}

@@ -1,0 +1,14 @@
+\title{Specht Modules are Irreducible}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Recall for a partition #{\lambda}, a \em{tabloid} is a bijective assignment of #{[n]} to the boxes of #{\lambda} up to permutation of rows. #{M^\lambda} is the vector space spanned by tabloids on #{\lambda}, and}
+
+##{S^\lambda := \langle e_T \rangle_T, \quad \text{where } e_T = \sum_{\sigma \in \operatorname{Col}(T)}\operatorname{sgn}(\sigma) \cdot \lbrace \sigma T\rbrace}
+
+\p{(#{T} a Young tableau; #{\operatorname{Col}(T)} are the permutations that only permute within columns of #{T}).}
+
+\transclude{RS37}
+
+\transclude{RS38}

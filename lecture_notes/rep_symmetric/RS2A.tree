@@ -1,0 +1,7 @@
+\title{Content equivalence}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We write #{\operatorname{Cont}(n) = \lbrace \text{contents of length } n\rbrace }, and for #{\alpha, \beta \in \operatorname{Cont}(n)}, we define #{\alpha \approx \beta} if #{\alpha, \beta} are permutations of each other.}

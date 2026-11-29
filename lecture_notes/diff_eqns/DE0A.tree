@@ -9,5 +9,5 @@
 ##{\frac{df}{dx} = F'(g(x))\frac{dg}{dx} = \frac{dF}{dg}\frac{dg}{dx}.}
 
 \proof{
-\p{See printed lecture notes.}
+\p{See printed notes.}
 }

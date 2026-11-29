@@ -1,0 +1,7 @@
+\title{GT-algebra is diagonalised by GT-bases}
+\taxon{Theorem}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{G_1 \leq \cdots \leq G_n} is multiplicity-free, then the elements #{f \in GT} are precisely the elements of #{L(G_n)} for which, for every irrep #{(\rho, V)}, #{f} (thought of as an endomorphism of #{V}) is diagonalised by the GT-basis for #{V}.}

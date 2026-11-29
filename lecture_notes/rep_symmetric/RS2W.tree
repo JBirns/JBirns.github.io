@@ -1,0 +1,7 @@
+\title{Gluing tableaux}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{R \in \mathrm{SST}(\lambda /\mu)} and #{T \in \mathrm{SYT}(\mu)}, then #{R \sqcup T} is the SYT of #{\lambda} obtained by gluing #{T} into the gaps of #{R}.}

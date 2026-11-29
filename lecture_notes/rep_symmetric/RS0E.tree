@@ -1,0 +1,20 @@
+\title{Non-canonical decomposition}
+\taxon{Remark}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We call this the \em{semisimplicity} of rep theory over #{\mathbb{C}}. This decomposition is \em{not canonical}, in the sense that the #{V_i} can be changed within #{V} while staying isomorphic to the original #{V_i}. E.g. for #{V = \mathbb{C}^2} with trivial action, #{V \cong \langle v_1 \rangle \oplus \langle v_i \rangle} for any #{v_i} not parallel to #{v_1}:}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8, >=stealth]
+\draw[gray, <->] (-2,0) -- (2.4,0);
+\draw[gray, <->] (0,-1.4) -- (0,1.6);
+\draw[red, thick, ->] (0,0) -- (1.5,0) node[below right] {$v_1$};
+\draw[blue, thick, ->] (0,0) -- (1.1,0.9) node[above right] {$v_2$};
+\draw[blue, thick, ->] (0,0) -- (-0.8,1.0) node[above left] {$v_3$};
+\draw[blue, thick, ->] (0,0) -- (0.7,-0.9) node[below right] {$v_4$};
+\draw[blue, thick, ->] (0,0) -- (-0.6,-0.8) node[below left] {$v_5$};
+\node[right] at (3,0.6) {$V \cong \langle v_1 \rangle \oplus \langle v_i \rangle$, $i \in [2, 5]$};
+\end{tikzpicture}}
+
+\p{Non-canonicalness creeps in from the fact that the initial inner product was “random”.}

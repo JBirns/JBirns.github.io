@@ -1,0 +1,7 @@
+\title{Morphism of representations}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{(V, \rho)}, #{(W, \lambda)} are reps of #{G}, then a \em{morphism} between them is a linear map #{T \colon V \to W} which respects the respective group actions in the sense #{T(\rho(g)v) = \lambda(g)T(v)}. Also known as \em{intertwining maps}. We say #{(V, \rho)} is \em{isomorphic} to #{(W, \lambda)} if there is a bijective morphism between them.}

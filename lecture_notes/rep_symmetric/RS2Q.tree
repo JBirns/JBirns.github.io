@@ -1,0 +1,60 @@
+\title{Skew Representations}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\transclude{RS2R}
+
+\transclude{RS2S}
+
+\p{\strong{Note.} #{\lambda /\mu} is totally disconnected iff #{\lambda} is obtained from #{\mu} by adding boxes in such a way that there is at most #{1} new box in any given column.}
+
+\transclude{RS2T}
+
+\transclude{RS2U}
+
+\p{Fix #{\lambda \vdash n}, #{\mu \vdash n - k}, #{\mu \preceq \lambda}. Consider #{\operatorname{Hom}_{S_{n-k}}(S^\mu, S^\lambda) =: S^{\lambda /\mu}}, where #{S_{n-k} \subset S_n} as the permutations that fix #{[n - k + 1, n]}.}
+
+\p{\em{Claim:} #{S^{\lambda /\mu}} is an #{S_k}-representation, defined by: for #{\Phi \in S^{\lambda /\mu}} and #{\pi \in S_k} permuting #{[n - k + 1, n]}, #{(\pi \cdot \Phi)(v) = \pi \cdot \underbrace{\Phi(v)}_{\in S^\lambda}}. We must show #{\pi \cdot \Phi \in S^{\lambda /\mu}}; in other words we need to show it is still #{S_{n-k}}-equivariant. If #{\tau \in S_{n-k}}, then}
+
+##{\begin{aligned}
+(\pi \cdot \Phi)(\tau v) &= \pi \cdot (\Phi(\tau v)) = \pi \cdot (\tau\Phi(v)) \\ &= \tau\pi \cdot \Phi(v) \; (\text{since } \tau, \pi \text{ are disjoint and so commute}) = \tau((\pi \cdot \Phi)(v)).
+\end{aligned}}
+
+\p{\strong{Warning.} The skew rep is usually \em{not} irreducible.}
+
+\transclude{RS2V}
+
+\transclude{RS2W}
+
+\p{Thus for any #{R \in \mathrm{SST}(\lambda /\mu)}, there is a map}
+
+##{\Phi_R \colon S^\mu \to S^\lambda, \quad w_T \mapsto w_{R \sqcup T}, \quad \text{where } w_T = \frac{v_T}{\Vert v_T\Vert },}
+
+\p{i.e. we map an orthonormal basis rather than an orthogonal basis (for technical linear algebra reasons).}
+
+\transclude{RS2X}
+
+\transclude{RS2Y}
+
+\p{For any fixed integer #{t}, let #{S_k} be the permutation group on #{[t + 1, t + k]}. Then we define #{S_b = S_{b_1} \times \cdots \times S_{b_r} \leq S_k}.}
+
+\transclude{RS2Z}
+
+\p{\strong{Recap}}
+
+\p{#{\lambda \vdash n}, #{\mu \vdash m}, #{\mu \preceq \lambda}; say #{|\lambda /\mu| = n - m}. Think of #{S_{n-m} \leq S_n} by permuting the last #{n - m} elements, and #{S_m \leq S_n} by permuting the first #{m}. We defined #{S^{\lambda /\mu} := \operatorname{Hom}_{S_m}(S^\mu, S^\lambda)}, and #{S^{\lambda /\mu}} is an #{S_{n-m}}-rep. It has a basis #{\Phi_R} where #{R} is an SST on #{\lambda /\mu}, defined by #{\Phi_R(w_T) = w_{T \sqcup R}} (because vectors in #{S^{\lambda /\mu}} are homomorphisms).}
+
+\transclude{RS30}
+
+\p{Note cyclic is slightly weaker than irreducible, as it turns out irreducible #{\iff} all vectors generate the irrep, whereas here we only have some vectors.}
+
+\transclude{RS31}
+
+\transclude{RS32}
+
+\transclude{RS33}
+
+\transclude{RS34}
+
+\transclude{RS35}

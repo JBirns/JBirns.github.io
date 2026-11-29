@@ -1,0 +1,7 @@
+\title{Standard skew tableau}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A \em{standard skew tableau} is a choice of bijection from the boxes of #{\lambda /\mu} to the set #{[n - k + 1, n]}, where #{|\lambda| = n}, #{|\mu| = n - k}, such that it is increasing down rows and columns. #{\mathrm{SST}(\lambda /\mu)} is the set of SSTs on #{\lambda /\mu}.}

@@ -1,0 +1,23 @@
+\title{Coxeter length counts inversions}
+\taxon{Theorem}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\ell(\sigma) = |\mathcal{I}(\sigma)|}.}
+
+\proof{
+\p{(See the book for detail.)}
+
+\p{(1) #{|\mathcal{I}(\sigma)| \leq \ell(\sigma)}. \em{Claim:} for every permutation #{\sigma} and #{s_i = (i\; i{+}1)},}
+
+##{|\mathcal{I}(\sigma s_i)| = \begin{cases} |\mathcal{I}(\sigma)| + 1, & \text{if } (i, i+1) \notin \mathcal{I}(\sigma), \\ |\mathcal{I}(\sigma)| - 1, & \text{if } (i, i+1) \in \mathcal{I}(\sigma). \end{cases}}
+
+\p{If #{\sigma = s_{i_1}\cdots s_{i_k}} is a minimal word, then}
+
+##{\begin{aligned}
+\#\text{inversions of } \sigma &= \#\text{inv.\; of } (s_{i_1}\cdots s_{i_{k-1}})s_{i_k} \\ &= \#\text{inv.\; of } (s_{i_1}\cdots s_{i_{k-1}}) \pm 1 \\ &= \underbrace{\pm 1 \pm 1 \cdots \pm 1}_{k \text{ times}} \leq k = \ell(\sigma).
+\end{aligned}}
+
+\p{(2) #{\ell(\sigma) \leq |\mathcal{I}(\sigma)|}, i.e. given #{\sigma} we must write #{\sigma} as a product of exactly #{|\mathcal{I}(\sigma)|} Coxeter generators. If #{\sigma = s_{i_1}\cdots s_{i_k}} where #{k > \ell(\sigma)}, there is an algorithmic way to cut out the redundant generators.}
+}

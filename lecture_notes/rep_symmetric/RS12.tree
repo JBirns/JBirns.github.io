@@ -1,0 +1,11 @@
+\title{Fourier transform}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{f} is a class function and #{(V, \rho)} a rep, we define}
+
+##{\rho(f) := \sum_{g \in G}f(g) \cdot \rho(g);}
+
+\p{this is sometimes called the \em{Fourier transform}. It is the essence of the proof above.}

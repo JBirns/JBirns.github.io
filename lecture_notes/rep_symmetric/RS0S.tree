@@ -1,0 +1,25 @@
+\title{Averaging over a subgroup}
+\taxon{Corollary}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(V, \rho)} be a rep of #{G} and #{K \leq G}. Then the map}
+
+##{E = \frac{1}{|K|}\sum_{k \in K}\rho(k)}
+
+\p{is a projection of #{V} onto #{V^K = \lbrace v : kv = v \; \forall k \in K\rbrace }.}
+
+\proof{
+\p{\em{Claim 1:} #{E(V) \subseteq V^K}. Indeed,}
+
+##{\rho(k) \circ E(v) = \rho(k) \cdot \frac{1}{|K|}\sum_{k'}\rho(k')(v) = \frac{1}{|K|}\sum_{k'}\rho(kk')(v) = \frac{1}{|K|}\sum_{t}\rho(t)(v) = E(v).}
+
+\p{\em{Claim 2:} #{E^2 = E}. Indeed,}
+
+##{\begin{aligned}
+E^2(v) &= E\Big( \frac{1}{|K|}\sum_k kv \Big) = \frac{1}{|K|^2}\sum_{k'}k'\sum_k kv \\ &= \frac{1}{|K|^2}\sum_{k'}\sum_k kv = \frac{1}{|K|}\sum_k kv = E(v),
+\end{aligned}}
+
+\p{using Claim 1. Finally #{E} is the identity on #{V^K}, so its image is exactly #{V^K}.}
+}

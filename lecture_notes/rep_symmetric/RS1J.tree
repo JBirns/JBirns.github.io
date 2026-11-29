@@ -1,0 +1,7 @@
+\title{Irreps of #{S_n} and partitions}
+\taxon{Theorem}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The conjugacy classes of #{S_n}, and therefore the irreps of #{S_n}, are in bijection with partitions of #{n}.}

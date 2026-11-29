@@ -1,0 +1,7 @@
+\title{Spectra are contents}
+\taxon{Theorem}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The map #{T \mapsto \alpha(T)} defines a bijection from paths to #{\operatorname{Cont}(n)}. Moreover, if we define #{\alpha(T) \sim \alpha(T')} whenever #{T, T'} start at the same irrep, then this bijection sends #{\sim} to #{\approx}.}

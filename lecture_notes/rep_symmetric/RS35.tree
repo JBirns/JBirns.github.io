@@ -1,0 +1,13 @@
+\title{Pieri rule}
+\taxon{Corollary}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The multiplicity of #{S^\mu \otimes S^{(n-m)}} in #{\operatorname{Res}^{S_n}_{S_m \times S_{n-m}}S^\lambda} is #{1} if #{\lambda /\mu} is totally disconnected, and #{0} otherwise. (#{S^{(n-m)}} is trivial on #{n - m} letters.) Equivalently,}
+
+##{\operatorname{Ind}^{S_n}_{S_m \times S_{n-m}}S^\mu \otimes S^{(n-m)} = \bigoplus_{\lambda /\mu \text{ totally disconnected}} S^\lambda.}
+
+\proof{
+\p{#{\operatorname{Res}^{S_n}_{S_m \times S_{n-m}}S^\lambda = \bigoplus_{\mu \vdash m,\; \mu \preceq \lambda}(S^\mu \otimes S^{\lambda /\mu})}. Done by the previous corollary.}
+}

@@ -1,0 +1,11 @@
+\title{Hom representation}
+\taxon{Example}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(V, \rho)}, #{(W, \lambda)} be reps of #{G}. Consider the vector space #{\operatorname{Hom}(V, W)} of linear maps from #{V} to #{W}. We want to define a rep structure on #{\operatorname{Hom}(V, W)}, say #{\nabla}. For #{T \in \operatorname{Hom}(V, W)},}
+
+##{(\nabla(g)T)(v) = \lambda(g)\,T(\rho(g^{-1})v);}
+
+\p{this does work as a homomorphism and thus gives a rep on #{\operatorname{Hom}(V, W)}.}

@@ -1,0 +1,17 @@
+\title{Connecting standard tableaux}
+\taxon{Theorem}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{T} be an SYT. Then there exists a sequence of #{\ell(\sigma_T)} admissible Coxeter generators that transforms #{T} into #{T^\lambda}.}
+
+\proof{
+\p{Let #{j} be the number in the bottom rightmost box.}
+
+\p{\em{Case #{j = n}:} note #{T} minus the box containing #{n} is both a legal frame and, if we keep the labels, an SYT. Then apply induction.}
+
+\p{\em{Case #{j \neq n}:} in this case, note #{s_j = (j\; j{+}1)} is admissible for #{T}. But then #{s_{j+1}} is admissible for #{s_j \circ T}; continuing we get that #{s_{n-1}\cdots s_j \circ T} has an #{n} in the bottom right.}
+
+\p{So what we have done is: step 1, perform #{n - j} transpositions to get an #{n} in the bottom right; call this tableau #{T'}. Step 2, by induction find #{\ell(\sigma_{T'})} transpositions to transform #{T'} into #{T^\lambda}. So we need to show #{\ell(\sigma_{T'}) + (n - j) = \ell(\sigma_T)}. Observe #{T'} has exactly #{n - j} more inversions than #{T}, and conclude by the previous theorem.}
+}

@@ -1,0 +1,7 @@
+\title{Young diagram}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For a partition #{\lambda}, we define its \em{Young diagram} (its \em{frame}) to be a picture of rows of boxes, one on top of the other, so that the #{i}th row has #{\lambda_i} boxes.}

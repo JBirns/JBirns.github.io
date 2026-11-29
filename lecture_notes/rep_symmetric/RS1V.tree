@@ -1,0 +1,7 @@
+\title{Multiplicity-free chain}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A sequence of nested groups #{1 \leq G_1 \leq \cdots \leq G_n} is \em{multiplicity-free} if each pair #{(G_{i-1}, G_i)} is multiplicity-free; which is to say, for any irrep #{V} of #{G_i}, #{\operatorname{Res}^{G_i}_{G_{i-1}}V} decomposes into a sum of irreps, each appearing at most once.}

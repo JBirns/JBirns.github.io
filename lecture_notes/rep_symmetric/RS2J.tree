@@ -1,0 +1,22 @@
+\title{Consequences for #{S_n}}
+\taxon{Corollary}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\strong{(i)} The irreps of #{S_n} #{\longleftrightarrow} partitions. Write #{S^\lambda} for the irrep corresponding to #{\lambda}.}
+\li{\strong{(ii)} For any #{\lambda \vdash n}, #{\mu \vdash m} with #{m \leq n}, #{S^\mu} appears in #{\operatorname{Res}^{S_n}_{S_m}S^\lambda} iff #{\mu} can be obtained from #{\lambda} by removing #{n - m} boxes (legally). Moreover, the number of such copies is precisely the number of (legal) ways to remove these boxes.}
+\li{\strong{(iii)} #{\dim S^\lambda = \#\text{SYT on } \lambda}.}
+\li{\strong{(iv)} For any #{\lambda, \mu} as before, #{S^\lambda} appears in the induction #{\operatorname{Ind}^{S_n}_{S_m}S^\mu} #{\iff} #{\lambda} is obtained from #{\mu} by adding #{n - m} boxes (legally).}
+}
+
+\proof{
+\p{(1), (2) obvious from above. (3) #{\#}SYT counts #{\#}paths #{S^\lambda \to \mathrm{triv}}. (4) By Frobenius reciprocity, #{\operatorname{Hom}(V, \operatorname{Ind}W) = \operatorname{Hom}(\operatorname{Res}V, W)}, so}
+
+##{\begin{aligned}
+&\#\text{copies of } S^\lambda \text{ in } \operatorname{Ind}S^\mu = \dim\operatorname{Hom}(S^\lambda, \operatorname{Ind}S^\mu) \\ &= \dim\operatorname{Hom}(\operatorname{Res}S^\lambda, S^\mu) = \#\text{paths in the Young graph } \lambda \to \mu
+\end{aligned}}
+
+\p{by (2).}
+}

@@ -1,0 +1,15 @@
+\title{Small spectra}
+\taxon{Lemma}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\strong{(i)} For every #{(a_1, \ldots, a_n) \in \operatorname{Spec}(n)}, #{a_1 = 0}.}
+\li{\strong{(ii)} If #{\alpha = (a_1, \ldots, a_n) \in \operatorname{Spec}(n)}, then #{\alpha' = (a_1, \ldots, a_{n-1}) \in \operatorname{Spec}(n - 1)}.}
+\li{\strong{(iii)} #{\operatorname{Spec}(2) = \lbrace (0, 1), (0, -1)\rbrace }.}
+}
+
+\proof{
+\p{(i) Easy since #{X_1} is the zero matrix. (ii) Follows from the fact that the #{X_j}, #{j \leq n - 1}, generate the GT-algebra for #{S_{n-1}}. (iii) Compute #{X_2}’s eigenvalues for the two irreps of #{S_2}.}
+}

@@ -1,0 +1,7 @@
+\title{Trivial representation}
+\taxon{Example}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{V = \langle 1 \rangle} and #{G} is any group. #{\rho \colon G \to \mathrm{GL}(V)}, #{g \mapsto \mathrm{id}_V} is the \em{trivial rep}. It is irreducible automatically since #{\dim V = 1}.}

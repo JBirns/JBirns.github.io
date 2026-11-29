@@ -1,0 +1,7 @@
+\title{Gelfand pair}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We say #{(G, K)}, where #{G \geq K}, is a \em{Gelfand pair} if #{L(G/K)} is multiplicity free.}

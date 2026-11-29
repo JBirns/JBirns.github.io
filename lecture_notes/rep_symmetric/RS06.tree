@@ -1,0 +1,7 @@
+\title{Permutation representation of #{S_3}}
+\taxon{Example}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{V = \mathbb{C}^3 = \langle e_1, e_2, e_3 \rangle}, #{G = S_3}, #{\rho(g)(e_i) = e_{g(i)}}. #{\langle e_1 + e_2 + e_3 \rangle} is the trivial subrep. Let #{W = \langle e_1 - e_2, e_1 - e_3 \rangle}. Then #{\rho(g)(e_1 - e_2) = e_{g(1)} - e_{g(2)}}. To show #{W} is a subrep we must argue that #{W} contains all vectors of the form #{e_i - e_j} where #{i \neq j}: indeed #{e_i - e_j = (e_1 - e_j) - (e_1 - e_i)}.}

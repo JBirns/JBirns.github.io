@@ -1,0 +1,21 @@
+\title{Frobenius Reciprocity}
+\taxon{Theorem}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+##{\operatorname{Hom}_G(\operatorname{Ind}^G_K(V), W) = \operatorname{Hom}_K(V, \operatorname{Res}^G_K(W))}
+
+\p{for any #{K}-rep #{V} and #{G}-rep #{W}, i.e. Ind is left adjoint to Res. (Can think of this as a special case of tensor–hom adjunction.)}
+
+\proof{
+\p{We define #{T \colon \operatorname{Hom}_G \to \operatorname{Hom}_K}. Given #{\phi \colon \operatorname{Ind}^G_K(V) \to W}, we want to define #{T(\phi) \colon V \to \operatorname{Res}^G_K(W)}. Let #{T(\phi)(v) = \phi(v \otimes \delta_e)}. We need to show this is a map of #{K}-reps:}
+
+##{T(\phi)(kv) = \phi(kv \otimes \delta_e) = k\,\phi(v \otimes \delta_e) = k\,T(\phi)(v).}
+
+\p{Now we must find #{S \colon \operatorname{Hom}_K \to \operatorname{Hom}_G} with #{ST = TS = \mathrm{id}}. Given #{\psi \colon V \to \operatorname{Res}^G_K(W)}, let #{S(\psi) \colon \operatorname{Ind}^G_K(V) \to W} be given by}
+
+##{S(\psi)(v \otimes \delta_g) = g \cdot \psi(v);}
+
+\p{the #{G}-action exists since #{\operatorname{Res}(W)} is also #{W} and #{\psi(v) \in W} (the fact that #{\psi \colon V \to \operatorname{Res}^G_K(W)} just means #{\psi} respects #{K}). Check bilinearity works (it does since we map a tensor to a product, and multiplication is bilinear). Check #{S(\psi)(v \otimes \delta_{kg'}) = S(\psi)(kv \otimes \delta_{g'})}, which is also fine since #{\psi} respects #{K}. Check #{ST = \mathrm{id}} and #{TS = \mathrm{id}}.}
+}

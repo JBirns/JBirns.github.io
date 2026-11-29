@@ -1,0 +1,7 @@
+\title{Decomposition graph}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{1 \leq G_1 \leq \cdots \leq G_n} is multiplicity-free, we can define the \em{decomposition graph} as the digraph with vertices #{\lbrace \text{irreps of all } G_i\text{'s}\rbrace } and edges the pairs #{(V, W)} where #{V} is an irrep of #{G_i}, #{W} is an irrep of #{G_{i-1}}, and #{W} appears in #{\operatorname{Res}^{G_i}_{G_{i-1}}V}.}

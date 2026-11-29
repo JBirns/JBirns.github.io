@@ -1,0 +1,25 @@
+\title{Orthonormality of irreducible characters}
+\taxon{Theorem}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{V, W} be irreps. Then}
+
+##{\langle \chi_V, \chi_W \rangle = \begin{cases} 1, & W \cong V \text{ (as reps)}, \\ 0, & \text{otherwise}, \end{cases}}
+
+\p{i.e. the irreducible characters are orthonormal.}
+
+\proof{
+##{\langle \chi_V, \chi_W \rangle = \frac{1}{|G|}\sum_g \chi_V(g)\overline{\chi_W(g)} \cdot 1 = \langle \chi_V \cdot \overline{\chi_W}, 1 \rangle = \langle \chi_{V \otimes W^\vee}, 1 \rangle = \langle \chi_{\operatorname{Hom}(W, V)}, 1 \rangle,}
+
+\p{since #{V \otimes W^\vee = \lbrace \sum \alpha_i(v_i \otimes f_i) : f_i \colon W \to \mathbb{C},\; v_i \in V\rbrace } maps to #{\operatorname{Hom}(W, V)} via}
+
+##{\textstyle\sum \alpha_i(v_i \otimes f_i) \mapsto \big( w \mapsto \sum(\alpha_i f_i(w))v_i \big),}
+
+\p{and this map is in fact an isomorphism (the “tensor–hom adjunction”). Schur gave us}
+
+##{\operatorname{Hom}_G(W, V) = \operatorname{Hom}(W, V)^G = \begin{cases} 0, & V \not\cong W, \\ \mathbb{C}, & V \cong W, \end{cases}}
+
+\p{so by the proposition #{\langle \chi_{\operatorname{Hom}(W, V)}, 1 \rangle = 0} if #{V \not\cong W} and #{1} if #{V \cong W}.}
+}

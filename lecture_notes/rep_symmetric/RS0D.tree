@@ -1,0 +1,17 @@
+\title{Maschke: complete reducibility}
+\taxon{Corollary}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{V} is a rep of a finite group #{G}, then #{V = \bigoplus_{i=1}^n V_i} where each #{V_i} is irreducible. Moreover the #{V_i} can be chosen to be orthogonal to each other.}
+
+\proof{
+\p{Assume #{V} is reducible. By definition there exists #{W \leq V} a subrep. By the proposition we can find a “nice” (invariant) inner product on #{V}. Let #{W^\perp} be the complement of #{W} with respect to this inner product, so #{V = W \oplus W^\perp} as vector spaces.}
+
+\p{\em{Claim:} #{W^\perp} is a subrep. Indeed, #{\langle w, v \rangle = 0} for all #{w \in W}, #{v \in W^\perp}, and}
+
+##{\langle gv, w \rangle = \langle gv, gg^{-1}w \rangle = \langle v, g^{-1}w \rangle = 0 \quad \text{since } g^{-1}w \in W.}
+
+\p{Proceed by induction on dimension.}
+}

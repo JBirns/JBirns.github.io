@@ -1,0 +1,18 @@
+\title{Schur’s Lemma}
+\taxon{Theorem}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{G} be a finite group, #{(V, \rho)} and #{(W, \theta)} be irreps. Then}
+
+\ul{
+\li{\strong{(i)} if #{T \colon V \to W} is a map of reps, then #{T = 0} or #{T} is an isomorphism;}
+\li{\strong{(ii)} #{\operatorname{Hom}_G(V, V)} is #{1}-dimensional.}
+}
+
+\proof{
+\p{(i) If #{T \colon V \to W} is a map of reps, then #{\ker T \leq V} is a subrep of #{V}, so #{\ker T = 0} or #{V}. If #{V}, then #{T \equiv 0}. Else #{T} is injective, and #{\operatorname{Im}T \leq W} is a non-zero subrep, so #{\operatorname{Im}T = W} by irreducibility.}
+
+\p{(ii) Let #{T \colon V \to V}. Because #{T} is a linear map over #{\mathbb{C}}, it has an eigenvalue #{\lambda}, so #{T - \lambda I} has non-trivial kernel. But #{T - \lambda I \in \operatorname{Hom}_G(V, V)}, so #{T - \lambda I \equiv 0} by (i), i.e. #{T = \lambda I}. (Note this implies #{T} has a unique eigenvalue.)}
+}

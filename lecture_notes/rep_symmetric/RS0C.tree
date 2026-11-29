@@ -1,0 +1,21 @@
+\title{Invariant inner products}
+\taxon{Proposition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Given any rep of a finite group, you can define an inner product such that all #{\rho(g)} become unitary.}
+
+\proof{
+\p{Let #{(V, \rho)} be a rep of #{G} and let #{\langle -, - \rangle} be any inner product on #{V}. Define #{\langle -, - \rangle_G} by}
+
+##{\langle v, w \rangle_G = \frac{1}{|G|}\sum_{g \in G}\langle \rho(g)v, \rho(g)w \rangle.}
+
+\p{Then}
+
+##{\begin{aligned}
+\langle \rho(g)v, \rho(g)w \rangle_G &= \frac{1}{|G|}\sum_{h \in G}\langle \rho(h)\rho(g)v, \rho(h)\rho(g)w \rangle = \frac{1}{|G|}\sum_{h \in G}\langle \rho(hg)v, \rho(hg)w \rangle \\
+&= \frac{1}{|G|}\sum_{s \in G}\langle \rho(s)v, \rho(s)w \rangle \quad (s = hg) \\
+&= \langle v, w \rangle_G.
+\end{aligned}}
+}

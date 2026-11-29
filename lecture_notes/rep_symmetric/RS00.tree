@@ -1,0 +1,17 @@
+\title{Complex Representation Theory of the Symmetric Groups | [[EGR0]]}
+\taxon{Lecture notes}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{These notes are based on lectures given by Dr [[EGR0]] and are not endorsed by him. The main text associated with this course is "[Representation Theory of the Symmetric Groups](https://www.cambridge.org/core/books/representation-theory-of-the-symmetric-groups/5210396B7CF3C4C958DEE321EB659215)".}
+
+\p{For the entire course, #{G} is a finite group and all vector spaces are over #{\mathbb{C}} (all results will be true for algebraically closed characteristic #{0} fields).}
+
+\ol{
+    \li{[[RS01]]}
+    \li{[[RS14]]}
+    \li{[[RS1G]]}
+    \li{[[RS26]]}
+    \li{[[RS2M]]}
+}

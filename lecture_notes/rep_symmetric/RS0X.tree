@@ -1,0 +1,7 @@
+\title{Norm of a character}
+\taxon{Corollary}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{V} is a rep, #{V = \bigoplus_{W \text{ irrep}} m_WW}, then #{\langle \chi_V, \chi_V \rangle = \sum_W m_W^2}.}

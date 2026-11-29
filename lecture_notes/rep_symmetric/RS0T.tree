@@ -1,0 +1,9 @@
+\title{Inner product of functions}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{f, h \in L(G)},}
+
+##{\langle f, h \rangle_G = \frac{1}{|G|}\sum_g f(g)\overline{h(g)}.}

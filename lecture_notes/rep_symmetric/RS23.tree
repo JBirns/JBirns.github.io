@@ -1,0 +1,39 @@
+\title{GT is a maximal abelian subalgebra}
+\taxon{Theorem}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{G_1 \leq \cdots \leq G_n} be multiplicity-free. Then #{GT} is a maximal abelian subalgebra, and moreover is equal to #{\lbrace f \in L(G_n) : f \text{ is diagonalised by the GT-basis of any irrep of } G_n\rbrace }.}
+
+\proof{
+\p{Let #{\rho} be an irrep of #{G_n}, #{f_j \in Z(j)} for some #{j}. We show that #{f_j(v_T) = \lambda v_T} for every path #{T} from #{\rho} to trivial in the decomposition graph. Write}
+
+##{f_j = \sum_{g \in G_n}\alpha_g\delta_g = \sum_{g \in G_j}\alpha_g\delta_g \quad \text{since } \alpha_g = 0 \; \forall g \notin G_j.}
+
+\p{So}
+
+##{f_j(v_T) = \sum_{g \in G_j}\alpha_g\rho(g)(v_T) = \sum_{g \in G_j}\alpha_g\operatorname{res}^{G_n}_{G_j}\rho(g)(v_T).}
+
+\p{Write #{T = \rho \to \cdots \to \sigma \to \cdots \to \mathrm{triv}} with #{\sigma} at the #{j}th level. Then #{v_T} is a basis vector for some copy of #{V_\sigma} living inside #{V_\rho}.}
+
+\p{So}
+
+##{\sum_{g \in G_j}\alpha_g\operatorname{res}^{G_n}_{G_j}\rho(g)(v_T) = f_j(v_T),}
+
+\p{with #{f_j} now viewed in #{L(G_j)} and #{v_T} as a basis element for an irrep of #{G_j}, and this equals #{\lambda v_T} by the corollary on central elements.}
+
+\p{We showed the GT-algebra is diagonalised by the GT-basis of all irreps. Now we need to show all functionals diagonalised by the GT-basis must be in the GT-algebra.}
+
+\p{For any irrep #{\sigma} of #{G_j}, we can find some #{f_j \in L(G_j)} such that the induced map of #{f_j} on any irrep of #{G_j} is #{0} if that irrep #{\neq \sigma} and #{\mathrm{id}} if it is #{\sigma}, by choosing #{f_j} as the projection onto the #{\sigma}-isotypic component of #{L(G_j)} (and doing some normalisation).}
+
+\p{Let #{T = \rho \to \rho_{n-1} \to \cdots \to \rho_1 = 1} be a path in the decomposition graph and define #{f_j \in Z(j)} by #{f_j = 0} on irreps #{\neq \rho_j}, #{f_j = \mathrm{id}} on the irrep #{\rho_j}, for each #{j}. Define #{F_T \in GT} by}
+
+##{F_T = f_1 * f_2 * \cdots * f_n.}
+
+\p{If #{S} is some path in the decomposition graph starting from some irrep of #{G_n} and ending at triv,}
+
+##{F_T(v_S) = \begin{cases} 0, & S \neq T, \\ v_T, & S = T. \end{cases}}
+
+\p{So #{\lbrace F_T\rbrace } is a basis for things diagonalised by the GT-basis and lives inside the GT-algebra.}
+}

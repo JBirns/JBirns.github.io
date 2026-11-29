@@ -76,7 +76,7 @@
 
 \transclude{DE0C}
 
-\p{The quotient rule is the special case #{v \to \frac{1}{v}}:}
+\p{The quotient rule is the special case #{v \mapsto \frac{1}{v}}:}
 
 ##{\frac{d}{dx}\Big( \frac{u}{v} \Big) = \frac{1}{v}u' + u\frac{d}{dx}\Big( \frac{1}{v} \Big) = \frac{u'}{v} - \frac{v'u}{v^2}.}
 

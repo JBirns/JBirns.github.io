@@ -1,0 +1,15 @@
+\title{Characterisation by branching}
+\taxon{Theorem}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(V_\lambda)_\lambda} be a set of reps indexed by partitions such that}
+
+\ul{
+\li{\strong{(i)} #{V_\varnothing = \mathrm{triv}};}
+\li{\strong{(ii)} #{V_{(1)} = \mathrm{triv}}, #{V_{(2)} = \mathrm{triv}}, #{V_{(1,1)} = } sign rep;}
+\li{\strong{(iii)} #{(V_\lambda)} satisfies the branching rule.}
+}
+
+\p{Then #{V_\lambda \cong S^\lambda}.}

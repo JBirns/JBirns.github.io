@@ -1,0 +1,11 @@
+\title{Concrete versus abstract copies}
+\taxon{Example}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{G} acts on #{V = \langle x, y \rangle} trivially. Then #{V = \mathrm{triv} \oplus \mathrm{triv}} (concrete on the left, abstract on the right), and concretely}
+
+##{V = \langle x \rangle \oplus \langle y \rangle = \langle x + y \rangle \oplus \langle y \rangle = \operatorname{Im}\mathcal{E}_{1,\mathrm{triv}} \oplus \operatorname{Im}\mathcal{E}_{2,\mathrm{triv}},}
+
+\p{where #{\mathcal{E}_{1,\mathrm{triv}} \colon \mathrm{Triv} \to V}, #{1 \mapsto x}, and #{\mathcal{E}_{2,\mathrm{triv}} \colon \mathrm{Triv} \to V}, #{1 \mapsto y}.}

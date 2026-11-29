@@ -1,0 +1,7 @@
+\title{Young’s lattice}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\lambda \vdash n}, #{\mu \vdash m}. We say #{\lambda \preceq \mu} if the frame of #{\lambda} fits inside the frame of #{\mu} when the top left box is aligned. We use #{\mathbb{Y}} to denote the set of all partitions of all integers as a poset with this ordering.}

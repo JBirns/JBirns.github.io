@@ -1,0 +1,33 @@
+\title{Characters form a basis of class functions}
+\taxon{Corollary}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Characters of irreps form an orthonormal basis for the vector space of class functions. In particular, the number of conjugacy classes of #{G} equals the number of irreps of #{G}.}
+
+\proof{
+\p{Orthonormality, given by the theorem, implies linear independence. So we just need to show spanning. Because the #{\chi_W} are orthonormal, it suffices to prove that if #{\langle f, \chi_W \rangle = 0} for all #{W}, then #{f = 0}; i.e. if #{I = \langle \chi_1, \ldots, \chi_r \rangle} is the span of the irreducible characters, then #{I^\perp = 0}.}
+
+\p{Let #{f} be a class function. For each rep #{(\rho, V)} of #{G} we may define a linear map #{\phi = \phi_{f,V} \in \operatorname{Hom}(V, V)} by}
+
+##{\phi = \frac{1}{|G|}\sum_{g \in G}\overline{f(g)}\rho(g).}
+
+\p{Now}
+
+##{\rho(h)^{-1}\phi\rho(h) = \frac{1}{|G|}\sum_g \overline{f(g)}\rho(h^{-1}gh) = \frac{1}{|G|}\sum_{g' \in G}\overline{f(g')}\rho(g') = \phi,}
+
+\p{since #{f} is a class function and #{g \mapsto h^{-1}gh} is a bijection of #{G}. So #{\phi_{f,V} \in \operatorname{Hom}_G(V, V)}.}
+
+\p{If #{V} is irreducible then #{\phi_{f,V} = \lambda\,\mathrm{id}_V} for some #{\lambda \in \mathbb{C}} by Schur’s lemma. If additionally #{f \in I^\perp}, then}
+
+##{\lambda\dim V = \operatorname{Tr}\phi_{f,V} = \overline{\langle f, \chi_{V^\vee} \rangle} = 0 \implies \phi_{f,V} = 0.}
+
+\p{But every rep is a direct sum of irreps, so for any rep #{V}, #{\phi_{f,V} = 0}. Now let #{V} be the regular rep #{L(G)}:}
+
+##{0 = \phi_{f,L(G)}(\delta_e) = \frac{1}{|G|}\sum_{g \in G}\overline{f(g)}\delta_g = \frac{1}{|G|}\bar{f} \implies f = 0.}
+
+\p{Furthermore, for each conjugacy class #{c} of #{G}, let #{\delta_c \in L(G)} be such that #{\delta_c(x) = 1} if #{x \in c}, #{0} otherwise, and note #{\lbrace \delta_c\rbrace } forms a basis for class functions. So}
+
+##{\#\text{conjugacy classes} = \#\text{irreducible characters} = \#\text{irreps of } G.}
+}

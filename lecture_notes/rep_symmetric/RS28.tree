@@ -1,0 +1,13 @@
+\title{Content vector}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A vector #{(a_1, \ldots, a_n) \in \mathbb{Z}^n} is said to be a \em{content} if}
+
+\ul{
+\li{\strong{(i)} #{a_1 = 0};}
+\li{\strong{(ii)} for all #{i > 1}, #{\lbrace a_i - 1, a_i + 1\rbrace  \cap \lbrace a_1, \ldots, a_{i-1}\rbrace  \neq \emptyset};}
+\li{\strong{(iii)} #{a_i = a_j} for #{i < j} #{\Rightarrow} #{\lbrace a_j - 1, a_j + 1\rbrace  \subseteq \lbrace a_{i+1}, \ldots, a_{j-1}\rbrace }.}
+}

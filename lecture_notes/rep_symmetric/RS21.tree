@@ -1,0 +1,17 @@
+\title{The symmetric group chain is multiplicity-free}
+\taxon{Theorem}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The chain #{S_1 \leq \cdots \leq S_n} is multiplicity-free.}
+
+\proof{
+\p{We show the stronger statement that #{(S_i \times S_{i-1}, \Delta_{S_{i-1}})} is a symmetric Gelfand pair, and the result follows from the criteria above. So we show that for all #{i} and all #{\pi \in S_i}, #{\pi} is #{S_{i-1}}-conjugate to its inverse.}
+
+\p{Let #{\pi \in S_i}, #{\pi = (i\; \cdots)(-)(-)\cdots(-)} in disjoint cycle notation. Then}
+
+##{\pi^{-1} = (i\; \cdots)(-)^{-1}(-)^{-1}\cdots(-)^{-1},}
+
+\p{where the first cycle is read backwards from before. This can be achieved by relabelling (i.e. conjugating) by only non-#{i} elements, i.e. elements in #{S_{i-1}}. So #{\pi, \pi^{-1}} are #{S_{i-1}}-conjugate.}
+}

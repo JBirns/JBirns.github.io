@@ -1,0 +1,11 @@
+\title{Central elements act by scalars}
+\taxon{Corollary}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{V_\rho} is an irrep and #{f} is central in #{L(G)}, then the induced map of #{f} on #{V} is scalar multiplication.}
+
+\proof{
+\p{Schur.}
+}

@@ -1,0 +1,7 @@
+\title{Representation}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{G} is a group, then a \em{representation} of #{G} is a pair #{(V, \rho)} of a vector space #{V} and a group homomorphism #{\rho \colon G \to \mathrm{GL}(V)}. Sometimes #{\rho} is implicit and we just write #{V}.}

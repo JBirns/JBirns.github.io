@@ -1,0 +1,9 @@
+\title{Induced representation}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{K \leq G}, #{V} a #{K}-rep. Then we define the \em{induced representation}}
+
+##{\operatorname{Ind}^G_K(V) = V \otimes_{\mathbb{C}[K]} L(G).}

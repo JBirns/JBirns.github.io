@@ -1,0 +1,7 @@
+\title{Young tableau}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A \em{Young tableau} of shape #{\lambda} is a bijection from the boxes in the Young diagram of #{\lambda} to #{[n]}. We say a Young tableau is \em{standard} if the numbers are increasing along rows and columns.}

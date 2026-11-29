@@ -1,0 +1,35 @@
+\title{Specht modules are irreducible}
+\taxon{Theorem}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{S^\lambda} is irreducible.}
+
+\proof{
+\p{Fix a tableau #{T}, and consider the group ring element}
+
+##{K_T := \sum_{\sigma \in \operatorname{Col}(T)}\operatorname{sgn}(\sigma) \cdot \sigma.}
+
+\p{\em{Claim:} if #{x \in M^\lambda} then #{K_T \cdot x = ce_T} for some constant #{c}. It suffices to prove this for #{x = \lbrace T'\rbrace }.}
+
+\p{\em{Case 1:} there are 2 things in the same row of #{T'} that were in the same column of #{T}. Say #{i, j} are in the same column of #{T} and the same row of #{T'}. Then}
+
+##{K_T\lbrace T'\rbrace  = \sum_{\sigma \in \operatorname{Col}(T)}\operatorname{sgn}(\sigma)\lbrace \sigma T'\rbrace  = 0,}
+
+\p{since #{(i\,j) \in \operatorname{Col}(T)} and #{\lbrace (i\,j)T'\rbrace  = \lbrace T'\rbrace }, so the terms cancel in pairs.}
+
+\p{\em{Case 2:} all pairs that are in a common column of #{T} are in distinct rows of #{T'}. In this case we can choose a representative of #{\lbrace T'\rbrace } such that every element is in the correct column as in #{T} (but not necessarily the correct row), so #{T' = \pi T} where #{\pi \in \operatorname{Col}(T)}. Then}
+
+##{\begin{aligned}
+K_T\lbrace T'\rbrace  &= \sum_{\sigma \in \operatorname{Col}(T)}\operatorname{sgn}(\sigma)\lbrace \sigma T'\rbrace  = \sum_{\sigma \in \operatorname{Col}(T)}\operatorname{sgn}(\sigma)\lbrace \sigma\pi T\rbrace  \\ &= \sum_{\varrho \in \operatorname{Col}(T)}\operatorname{sgn}(\varrho\pi^{-1})\lbrace \varrho T\rbrace  = \pm e_T.
+\end{aligned}}
+
+\p{Now let #{U \leq S^\lambda} be a subrep. Then #{K_T \cdot x \in U} for all #{x \in U}. If #{K_Tx \neq 0} for some #{x} and some #{T}, then #{e_T \in U}. But by acting by permutations #{e_T \leadsto e_{T'}} for all #{T'}, so #{U = S^\lambda}.}
+
+\p{If #{K_Tx = 0} for all #{x \in U} and all #{T}, then we claim #{x \in (S^\lambda)^\perp \subseteq M^\lambda}. Indeed #{K_T \cdot \lbrace T'\rbrace } is #{0} or #{\pm e_T}, i.e. #{K_T\lbrace T'\rbrace  = \langle e_T, \lbrace T'\rbrace  \rangle e_T}. So}
+
+##{K_T \cdot x = \langle e_T, x \rangle e_T = 0 \implies \langle e_T, x \rangle = 0}
+
+\p{for all #{T}, so #{x \in (S^\lambda)^\perp \cap S^\lambda = 0}, i.e. #{U = 0}.}
+}

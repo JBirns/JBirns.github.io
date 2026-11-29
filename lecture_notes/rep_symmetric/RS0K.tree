@@ -1,0 +1,11 @@
+\title{Homomorphisms from an irrep}
+\taxon{Lemma}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\operatorname{Hom}_G(V_\rho, V)} (with #{V_\rho} abstract) is spanned as a vector space by #{(\mathcal{E}_{i,\rho})_{i=1}^{m_\rho}}. In particular, #{\dim\operatorname{Hom}_G(V_\rho, V) = m_\rho}.}
+
+\proof{
+\p{Exercise.}
+}

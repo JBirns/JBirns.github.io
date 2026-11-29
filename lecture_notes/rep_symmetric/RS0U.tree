@@ -1,0 +1,13 @@
+\title{Dimension of invariants}
+\taxon{Proposition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{G} is a group and #{(V, \rho)} a rep, then #{\dim(V^G) = \langle \chi_\rho, 1 \rangle_G}.}
+
+\proof{
+\p{Let #{E \colon V \to V}, #{E(v) = \frac{1}{|G|}\sum\rho(g)(v)}. So}
+
+##{\dim(V^G) = \operatorname{Tr}(E) = \frac{1}{|G|}\sum_g \operatorname{Tr}(\rho(g)) = \langle \chi_\rho, 1 \rangle_G.}
+}

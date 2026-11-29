@@ -1,0 +1,7 @@
+\title{Multiplicities from characters}
+\taxon{Corollary}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{V} be an irrep and #{W} a rep. Then #{\langle \chi_V, \chi_W \rangle} is the multiplicity #{m_V} of #{V} in #{W}.}

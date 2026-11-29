@@ -1,0 +1,52 @@
+\title{Characters}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Recall #{L(G) = \lbrace f \colon G \to \mathbb{C}\rbrace }, maps of sets.}
+
+\transclude{RS0Q}
+
+\transclude{RS0R}
+
+\p{\strong{Fact} (linear algebra). If #{E \colon V \to V} is a projection (#{E^2 = E}), then #{\dim(\operatorname{Im}E) = \operatorname{Tr}(E)}.}
+
+\transclude{RS0S}
+
+\transclude{RS0T}
+
+\transclude{RS0U}
+
+\p{#{V^G} is the projection of #{V} onto its trivial isotypic component. We will do this for any isotypic component. Note #{1} is the character of the trivial rep.}
+
+\p{Also note that #{L(G)} is a rep of #{G} with #{(g \cdot f)(x) = f(g^{-1}x)}, since #{G} is a #{G}-set. (#{\ast})}
+
+\p{\strong{Facts.} #{\chi_{\rho \oplus \theta} = \chi_\rho + \chi_\theta} and #{\chi_{\rho \otimes \theta} = \chi_\rho \cdot \chi_\theta}. If #{V^\vee} is the dual of #{V} and #{V} is a rep, then #{V^\vee} is also a rep, like in (#{\ast}), say #{\rho'}. Then #{\chi_{\rho'} = \overline{\chi_\rho}}.}
+
+\p{Now, #{(\cdot)^\vee} is a contravariant functor: for #{T \colon V \to W}, #{T^\vee \colon W^\vee \to V^\vee}, #{f \mapsto f \circ T} is the natural way to take the dual. If we choose a basis for #{V}, then we can view #{T} as a matrix. There is then a basis for #{V^\vee} induced by the above, and in it, the map #{T^\vee} is the transpose of #{T}. So duals are the abstraction of transposes.}
+
+\p{Note from the proof of the proposition, #{1} is the character of the trivial representation.}
+
+\transclude{RS0V}
+
+\transclude{RS0W}
+
+\transclude{RS0X}
+
+\p{\strong{Aside.} If #{X} is a #{G}-set then #{L(X) = \lbrace f \colon X \to \mathbb{C}\rbrace } is the \em{permutation representation}. The functions #{\delta_x \colon y \mapsto 1} if #{y = x}, #{0} if #{y \neq x}, form a basis for #{L(X)}. Now #{g \cdot \delta_x = \delta_{gx}}, so #{g} permutes the #{\delta_x}’s; as a matrix #{g} is a permutation matrix, and}
+
+##{\chi_{L(X)}(g) = \operatorname{Tr}(g) = \#\text{elements of } X \text{ fixed by } g.}
+
+\transclude{RS0Y}
+
+\transclude{RS0Z}
+
+\transclude{RS10}
+
+\transclude{RS11}
+
+\transclude{RS12}
+
+\transclude{RS13}
+
+\p{This means any class function #{f} for which #{\langle f, \chi_V \rangle = 0} for all irreps #{V} cannot be projected in #{L(G)} to any irrep.}

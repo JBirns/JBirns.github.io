@@ -1,0 +1,7 @@
+\title{Non-canonical splitting}
+\taxon{Example}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{G} a group, #{V = \langle x, y \rangle = \mathrm{Triv} \oplus \mathrm{Triv}} with #{gx = x}, #{gy = y}, splitting as #{\langle x \rangle \oplus \langle y \rangle}; this choice is non-canonical: we could have had #{\langle x + y \rangle}.}

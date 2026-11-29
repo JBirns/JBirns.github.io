@@ -1,0 +1,11 @@
+\title{Projection onto isotypic components}
+\taxon{Theorem}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{(V, \rho)} is an irrep and #{(W, \theta)} a rep, then the map}
+
+##{\frac{\dim(V)}{|G|}\theta(\overline{\chi_\rho})}
+
+\p{is the orthogonal projection of #{W} onto its #{\rho}-isotypic component.}

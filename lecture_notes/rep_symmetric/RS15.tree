@@ -1,0 +1,44 @@
+\title{Permutation Representations and Induction}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{G} be a group, #{X} a finite #{G}-set, with #{G} acting transitively. #{L(X) = \lbrace }vector space of functions #{f \colon X \to \mathbb{C}\rbrace } is a \em{permutation representation}.}
+
+\p{Notice for all #{x \in X}, #{\delta_x} (with #{\delta_x(y) = 0} if #{y \neq x}, #{1} if #{y = x}) lies in #{L(X)}, and the #{\delta_x} form a basis of #{L(X)}. The basis #{\lbrace \delta_x\rbrace } is permuted by the action of #{G}: #{g \cdot \delta_x = \delta_{gx}}.}
+
+\transclude{RS16}
+
+\p{\strong{Fact.} The number of copies of the trivial rep appearing in #{L(X)} is precisely the number of orbits of the action #{G \curvearrowright X}. In fact, more generally, the number of copies of the irrep #{(V, \rho)} is equal to the dimension of #{V^K = \lbrace v : kv = v \text{ for all } k \in K\rbrace }, where #{X = G/K}. We prove this as today’s goal (a corollary of Frobenius reciprocity).}
+
+\p{#{G \curvearrowright X}: this action has stabilisers #{K = \lbrace k \in G : kx = x\rbrace } for some #{x} (for a transitive action, stabilisers are all conjugate). Recall the orbit–stabiliser theorem: #{[G : K] = |X|} since the action is transitive. What’s really going on is that, as a #{G}-set, #{X \cong G/K}. In the case of a non-transitive action, #{X \cong \coprod_{i \text{ in orbits}} G/K_i}.}
+
+\transclude{RS17}
+
+\transclude{RS18}
+
+\p{\strong{Q.} Can we canonically lift a rep of #{K} to a rep of #{G}? \strong{A.} Yes, we will, but first…}
+
+\p{\em{Motivation for the method.} Let #{V} be a #{\mathbb{Q}}-vector space. We want to make #{V} a real vector space. #{\mathbb{R}} is an (infinite-dimensional) #{\mathbb{Q}}-vector space too, so we form #{V \otimes_\mathbb{Q} \mathbb{R}}, a #{\mathbb{Q}}-vector space. We know how to add vectors, and define multiplication by scalars as #{r'(v \otimes r) = v \otimes r'r}. This is known as \em{extension of scalars}. Note #{\lbrace q(v \otimes 1) : q \in \mathbb{Q}, v \in V\rbrace  \cong V}, but #{\lbrace q(v \otimes q') : q, q' \in \mathbb{Q}, v \in V\rbrace } is so many copies of #{\mathbb{Q}}; in fact it is #{[\mathbb{R} : \mathbb{Q}]} many.}
+
+\transclude{RS19}
+
+\transclude{RS1A}
+
+\p{If #{X} is a transitive #{G}-set with stabiliser #{K}, #{L(X) \cong \operatorname{Ind}^G_K(\mathrm{triv})}. If #{X} is not transitive,}
+
+##{L(X) \cong \operatorname{Ind}^G_{K_1}(\mathrm{triv}) \oplus \cdots \oplus \operatorname{Ind}^G_{K_t}(\mathrm{triv}),}
+
+\p{where the #{K_i} are the stabilisers, one for each orbit.}
+
+\transclude{RS1B}
+
+\transclude{RS1C}
+
+\transclude{RS1D}
+
+\transclude{RS1E}
+
+\transclude{RS1F}
+
+\p{(We will eventually show #{(S_n, S_{n-1})} is a Gelfand pair.) Also read 1.4, 1.6 for another perspective and equivalent definitions.}

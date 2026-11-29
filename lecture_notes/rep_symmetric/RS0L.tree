@@ -1,0 +1,7 @@
+\title{Uniqueness of the decomposition}
+\taxon{Corollary}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{V = \bigoplus m_\rho V_\rho = \bigoplus m'_{\rho'}V_{\rho'}}, then the #{(\rho')} can be aligned with the #{(\rho)} such that #{m_\rho = m'_{\rho'}} and #{\rho' = \rho}.}

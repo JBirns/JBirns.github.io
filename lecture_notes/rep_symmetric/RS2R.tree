@@ -1,0 +1,7 @@
+\title{Skew tableaux, connectedness}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\mu, \lambda} be partitions. If #{\mu \preceq \lambda}, we define the \em{skew tableau} to be the shape obtained by removing the upper left #{\mu} of #{\lambda}, denoted #{\lambda /\mu}. If #{\mu_i < \lambda_{i+1}} we say that #{\lambda /\mu} is \em{connected at the #{i}th row}. If true for all #{i}, we say #{\lambda /\mu} is \em{connected}. If #{\lambda /\mu} is never connected, we say it is \em{totally disconnected}.}

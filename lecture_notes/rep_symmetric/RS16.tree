@@ -1,0 +1,12 @@
+\title{The regular representation}
+\taxon{Example}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{L(G)}, the regular representation:}
+
+\ul{
+\li{\strong{(i)} every irrep of #{G} appears as a summand, #{\dim(V)} many times;}
+\li{\strong{(ii)} #{\sum d_\rho^2 = |G|}, #{d_\rho = \dim((V, \rho))}. In the case #{G = S_n} this actually becomes the RSK correspondence.}
+}

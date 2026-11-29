@@ -1,0 +1,34 @@
+\title{Isotypic Decomposition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We saw before that #{V = \bigoplus_\rho m_\rho V_\rho} where #{\rho} is an irrep. Note any vector in #{V} can therefore be written uniquely as}
+
+##{v = \sum_\rho\sum_{i=1}^{m_\rho} v_{i,\rho}, \quad \text{where } v_{i,\rho} \in V_\rho \text{ (the $i$th copy)}.}
+
+\p{So we can define a projection #{E_{i,\rho} \colon V \to V}, #{v \mapsto v_{i,\rho}}. #{E_{i,\rho} \in \operatorname{Hom}_G(V, V)} since #{\sigma(g)v = \sum_\rho\sum_i \rho(g)v_{i,\rho}}, and so #{E_{i,\rho}(\sigma(g)v) = \rho(g)v_{i,\rho}}. Thus}
+
+##{\mathrm{Id}_V = \sum_\rho\sum_{i=1}^{m_\rho} E_{i,\rho}.}
+
+\p{In the other direction, the representation #{V_\rho} exists in the abstract, independently of #{V}. In particular, secretly for each #{V_\rho} in the decomposition #{V = \bigoplus m_\rho V_\rho} there is an injection #{\mathcal{E}_{i,\rho} \colon V_\rho \hookrightarrow V} such that the #{i}th copy of #{V_\rho} in the decomposition is the image of #{\mathcal{E}_{i,\rho}}.}
+
+\transclude{RS0J}
+
+\transclude{RS0K}
+
+\p{Consequently, the isotypic components of #{V} are canonical.}
+
+\transclude{RS0L}
+
+\p{We have #{V = \bigoplus \mathcal{E}_{i,\rho}(V_\rho)}, with #{V_\rho} abstract and #{\mathcal{E}_{i,\rho}} the choice of manifestation. If you take any #{a_{i,\rho} \in \mathcal{E}_{i,\rho}(V_\rho)}, then #{\mathcal{E}_{i,\rho}^{-1}(a_{i,\rho}) \in V_\rho} (note #{\mathcal{E}} is an injection by irreducibility of #{V_\rho}). So #{\mathcal{E}_{j,\rho}(\mathcal{E}_{i,\rho}^{-1}(a_{i,\rho})) \in V}. Define}
+
+##{T_{i,j,\rho}(v) = \begin{cases} 0, & v \notin \mathcal{E}_{i,\rho}(V_\rho), \\ \mathcal{E}_{j,\rho}(\mathcal{E}_{i,\rho}^{-1}(v)), & \text{otherwise}, \end{cases}}
+
+\p{extended linearly (i.e. precomposed with the projection #{E_{i,\rho}}).}
+
+\transclude{RS0M}
+
+\transclude{RS0N}
+
+\transclude{RS0O}

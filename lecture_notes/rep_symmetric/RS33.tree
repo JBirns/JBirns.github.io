@@ -1,0 +1,11 @@
+\title{Totally disconnected skew shapes}
+\taxon{Corollary}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{\lambda /\mu} is totally disconnected and the rows have lengths #{b_1, \ldots, b_r}, then}
+
+##{S^{\lambda /\mu} = \operatorname{Ind}^{S_{n-m}}_{S_b}(S^{(b_1)} \otimes \cdots \otimes S^{(b_r)}),}
+
+\p{where the factors are trivial. This is the permutation representation of the #{S_{n-m}}-set #{S_{n-m}/S_b}.}

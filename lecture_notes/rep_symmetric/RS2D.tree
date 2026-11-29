@@ -1,0 +1,16 @@
+\title{Commutation relations}
+\taxon{Lemma}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{In #{L(S_n)}:}
+
+\ul{
+\li{\strong{(i)} #{s_iX_j = X_j \cdot s_i} for #{j \neq i, i+1};}
+\li{\strong{(ii)} #{s_iX_{i+1} - 1 = X_i \cdot s_i}.}
+}
+
+\proof{
+\p{Crunch algebra.}
+}

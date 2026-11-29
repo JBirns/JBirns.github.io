@@ -1,0 +1,52 @@
+\title{Representations}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\transclude{RS03}
+
+\p{Because #{\rho} is a homomorphism we have #{\rho(g_1g_2) = \rho(g_1)\rho(g_2)}, #{\rho(e) = \mathrm{id}_V} and #{\rho(g^{-1}) = \rho(g)^{-1}}.}
+
+\transclude{RS04}
+
+\transclude{RS05}
+
+\transclude{RS06}
+
+\transclude{RS07}
+
+\transclude{RS08}
+
+\transclude{RS09}
+
+\p{\strong{Q.} What is #{\operatorname{Hom}(V, W)^G}? We need #{\nabla(g)T = T}, i.e. #{\nabla(g)T(v) = T(v)} for all #{v \in V}:}
+
+##{\begin{aligned}
+\lambda(g)\,T(\rho(g)^{-1}v) &= T(v) \\
+T(\rho(g)^{-1}v) &= \lambda(g)^{-1}T(v) = \lambda(g^{-1})T(v), \\
+\text{i.e.}\quad T(\rho(h)v) &= \lambda(h)T(v) \quad \forall h \in G,\; \forall v \in V.
+\end{aligned}}
+
+\p{Invariant vectors in #{\operatorname{Hom}(V, W)} are precisely those linear maps between #{V} and #{W} which respect the group action.}
+
+\transclude{RS0A}
+
+\p{\strong{Linear algebra aside}}
+
+\transclude{RS0B}
+
+\transclude{RS0C}
+
+\transclude{RS0D}
+
+\transclude{RS0E}
+
+\transclude{RS0F}
+
+\p{The irreps themselves are non-canonical. However, if you gather all copies of a given irrep and take the subspace spanned by them, then the result \em{is} canonical.}
+
+\transclude{RS0G}
+
+\transclude{RS0H}
+
+\p{Note (i) #{\not\Rightarrow} (ii). At best (i) #{\Rightarrow} every endomorphism is an isomorphism or trivial.}

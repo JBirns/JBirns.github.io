@@ -1,0 +1,13 @@
+\title{Skew representations are cyclic}
+\taxon{Lemma}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{S^{\lambda /\mu}} is always cyclic; in particular, for all #{\Phi_R}, #{S^{\lambda /\mu} = \langle \Phi_R \rangle_{S_{n-m}}} (as a module over the group ring).}
+
+\proof{
+\p{Fix #{R} an SST, let #{R'} be any other SST and let #{\pi_{R'}} be the permutation that sends #{R \to R'}. \em{Claim:} #{\Phi_{R'} \in \langle \Phi_R \rangle}. Indeed #{\pi_{R'} = s_{i_1}s_{i_2}\cdots s_{i_\ell}}, a product of admissible transpositions. By induction it suffices to assume #{\pi_{R'} = s_i}. But the previous theorem gives}
+
+##{s_i\Phi_R = \frac{1}{r}\Phi_R + \sqrt{1 - \frac{1}{r^2}}\,\Phi_{s_i \cdot R}.}
+}

@@ -1,0 +1,15 @@
+\title{Basis of the skew representation}
+\taxon{Theorem}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The #{\Phi_R} form a basis for #{S^{\lambda /\mu}}, and moreover}
+
+##{s_j \cdot \Phi_R = \frac{1}{r}\Phi_R + \sqrt{1 - \frac{1}{r^2}}\,\Phi_{s_j \cdot R},}
+
+\p{where #{r = a_{j+1} - a_j} and #{(a_{n-k+1}, \ldots, a_n)} is the content of #{R}.}
+
+\proof{
+\p{Because #{s_j(R \sqcup T) = (s_jR) \sqcup T}, together with what #{s_j \cdot w_T} looks like (which is seen during the book’s construction of the irreps).}
+}

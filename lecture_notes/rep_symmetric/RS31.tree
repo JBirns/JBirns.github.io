@@ -1,0 +1,9 @@
+\title{Disconnected skew shapes induce}
+\taxon{Proposition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{\lambda /\mu} is disconnected between rows #{h} and #{h + 1}, and let #{\theta /\nu} be the skew shape of the first #{h} rows and #{\eta /\tau} the skew shape of rows #{h + 1} to the end. Then}
+
+##{S^{\lambda /\mu} = \operatorname{Ind}^{S_{n-m}}_{S_a \times S_{n-m-a}}(S^{\theta /\nu} \otimes S^{\eta /\tau}).}

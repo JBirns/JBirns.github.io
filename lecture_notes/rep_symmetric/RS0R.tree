@@ -1,0 +1,9 @@
+\title{Character}
+\taxon{Definition}
+\date{2026-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{G} be a finite group and #{(V, \rho)} a rep. Then the \em{character} of #{(V, \rho)} is the class function}
+
+##{\chi_\rho \colon G \to \mathbb{C}, \quad g \mapsto \operatorname{Tr}(\rho(g)).}
