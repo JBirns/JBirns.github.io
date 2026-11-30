@@ -1,10 +1,28 @@
 \title{Question 2}
 \date{2026-11-29}
-\author{Winston Lee, Joshua Birns, Charles Beall}
+\author/literal{Winston Lee, Joshua Birns, Charles Beall}
 \import{macros}
 \import{names}
-\taxon{Question}
 
 \p{
-  Write here. Inline maths: #{x^2}, display maths: ##{\int_0^1 x\,dx = \frac{1}{2}}
+  Suppose that the temperature distribution #{u(x,t)} of a thin rod satisfies the following initial-value boundary problem (where ##{k} is a fixed constant):
+  ##{\begin{align*}
+    ku_{xx}(x,t)&=u_t, 0<x<2, t>0\\
+    u_x(0,t)&=u_x(2,t)=0, t>0\\
+    u(x,0)&=f(x), 0<x<2
+  \end{align*}}
+}
+\ol{
+  \li{[5] Use the method of separation of variables 
+  ##{u(x,t)=X(x)T(t)}
+  to reduce the given PDE to two ODEs and obtain an eigenvalue problem. Then solve the eigenvalue problem.}
+  \li{[5] For each eigenvalue, solve the other ODE for #{T(t)}. Then set up a series solution with undetermined coefficients.}
+  \li{[7] Solve for #{u(x,t)} if #{f(x)=5\cos (\frac \pi 2 x) + 2\cos (\pi x)}.}
+  \li{[8] Solve for #{u(x,t)} if #{f(x)=x-x\cdot \mathcal U(x-1)}}
+}
+
+\answer{
+  \p{
+
+  }
 }

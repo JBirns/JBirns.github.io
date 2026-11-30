@@ -1,10 +1,16 @@
 \title{Question 3}
 \date{2026-11-29}
-\author{Winston Lee, Joshua Birns, Charles Beall}
+\author/literal{Winston Lee, Joshua Birns, Charles Beall}
 \import{macros}
 \import{names}
-\taxon{Question}
 
 \p{
-  Write here. Inline maths: #{x^2}, display maths: ##{\int_0^1 x\,dx = \frac{1}{2}}
+  [25] Use the Laplace Transform to solve the following initial-value problem
+##{y'-y=1+te^t,\, y(0)=0}
+}
+
+\answer{
+  \p{
+
+  }
 }
