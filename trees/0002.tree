@@ -25,7 +25,7 @@
 
 \subtree{\title{Practical Guide to Use}
 
-\p{You can navigate around this site through its hyperlinks (similar to a wiki), or by searching with \code{Ctrl + K}.}
+\p{You can navigate around this site through its hyperlinks (similar to a wiki), or by searching with \code{ctrl + k}.}
 
 \p{By the section headers, you may see a code like “[AB12]”. Clicking that link will take you to that tree/section as its own tree/page without the surrounding content, i.e. that will become your new "level" in the relative hierarchy.
 }

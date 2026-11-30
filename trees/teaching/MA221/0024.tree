@@ -2,7 +2,7 @@
 \date{2026-11-29}
 \author/literal{Winston Lee, Joshua Birns, Charles Beall}
 \import{macros}
-\import{names}
+\import{names} 
 
 \transclude{0025}
 \transclude{0026}

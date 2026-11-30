@@ -1,0 +1,10 @@
+\title{Modelling with Linear Equations}
+\date{2026-11-29}
+\author{JB00}
+\import{macros}
+
+\p{\em{Syllabus:} L16.}
+
+\transclude{DE2O}
+
+\p{\em{Further detail:} [Radioactive decay](DE1E); [Forced oscillating systems](DE2N); [Resonant forcing](DE2L).}

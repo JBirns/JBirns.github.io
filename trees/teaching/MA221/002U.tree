@@ -1,0 +1,19 @@
+\title{Orthogonal Functions and Fourier Series}
+\date{2026-11-29}
+\author{JB00}
+\import{macros}
+
+\p{\em{Syllabus:} L22.}
+
+\transclude{ME03}
+\transclude{ME05}
+\transclude{ME06}
+\transclude{ME07}
+\transclude{ME08}
+\transclude{ME0A}
+\transclude{ME0B}
+\transclude{ME0E}
+\transclude{ME0O}
+\transclude{ME0P}
+
+\p{\em{Further detail:} [Fourier series](ME02); [Inner products of functions](ME0V); [Sturm–Liouville theory](ME0U).}

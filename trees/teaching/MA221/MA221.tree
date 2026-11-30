@@ -4,4 +4,39 @@
 
 \p{This course moves beyond first courses in calculus to teach elementary methods for solving differential equations, transitioning to standard methods for PDEs of significance.}
 
-\p{[[0024]]}
+\subtree{\title{How to Navigate These Notes}
+
+\p{These notes and examples/solutions are densely hyperlinked in the style of a wiki, to facilitate your exploration of the topic. Here are a few tips for navigating them:}
+
+\ol{
+    \li{To jump to a page by title, press \code{ctrl + k} on your keyboard to bring up a search palette.}
+    \li{To the right of many section headers, you may see a bracketed link like “[XY09]”. Clicking that link will allow you to view the section as a dedicated page without the surrounding content.}
+    \li{
+   
+   \p{At the bottom of a page, you may see any of the following headings containing links to other pages:}
+
+\ul{
+    \li{“\strong{Context}" links up to any page in which the current page is embedded. For example, the context link of a given section will bring up to the lecture it is contained in.}
+    \li{“\strong{Related}” contains links to pages referred to in the current page.}
+    \li{“\strong{Backlinks}” contains links to pages that refer to the current page.}
+}}}
+\p{Note that some of these backlinks/context links may take you to course notes for other courses that exist on my site, as some material is shared between them (much of the material of the notes below draws from various courses I took myself as an undergrad).}
+
+\p{If you are interested in this kind of information presentation or just want to know a bit more (or find it strange), I briefly explain the idea [here](0002). Alternatively, you can try out [Forester](https://www.forester-notes.org/index/) yourself.}
+}
+
+
+\subtree{\title{Course Notes -- \em{in progress}}
+\ol{
+    \li{[[0029]]}
+    \li{[[002I]]}
+    \li{[[002R]]}
+    \li{[[0033]]}
+    \li{[[0036]]}
+}
+}
+
+\subtree{\title{Other Materials}
+\ul{
+    \li{[Mock exam 3](0024), with answers (to be posted by 4pm on Tuesday 1#{\phantom{}^\text{st}} December).}
+}}

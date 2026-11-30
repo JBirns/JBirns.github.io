@@ -1,0 +1,10 @@
+\title{Separable Equations}
+\date{2026-11-29}
+\author{JB00}
+\import{macros}
+
+\p{\em{Syllabus:} L2.}
+
+\transclude{DE1I}
+
+\p{\em{Further detail:} [Nonlinear first-order ODEs](DE1H).}

@@ -1,0 +1,14 @@
+\title{Green’s Functions for Boundary Value Problems}
+\date{2026-11-29}
+\author{JB00}
+\import{macros}
+
+\p{\em{Syllabus:} L20.}
+
+\transclude{ME3E}
+\transclude{ME3G}
+\transclude{ME3H}
+\transclude{ME3L}
+\transclude{ME3M}
+
+\p{\em{Further detail:} [Green’s functions](ME3D); [Green’s function from a Fourier series](ME0T).}

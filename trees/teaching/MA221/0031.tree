@@ -1,0 +1,13 @@
+\title{Translation Theorems, Step and Delta Functions}
+\date{2026-11-29}
+\author{JB00}
+\import{macros}
+
+\p{\em{Syllabus:} L32.}
+
+\transclude{0030}
+\transclude{DE2T}
+\transclude{DE2Q}
+\transclude{DE2R}
+
+\p{\em{Further detail:} [The Dirac delta function](ME2X); [Impulses and point forces](DE2P).}

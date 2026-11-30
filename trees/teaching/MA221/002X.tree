@@ -1,0 +1,12 @@
+\title{Separation of Variables and the Heat Equation}
+\date{2026-11-29}
+\author{JB00}
+\import{macros}
+
+\p{\em{Syllabus:} L24–L26.}
+
+\transclude{ME1X}
+\transclude{ME2G}
+\transclude{ME2I}
+
+\p{\em{Further detail:} [The diffusion equation](ME2F); [Error function](ME2H).}

@@ -1,0 +1,16 @@
+\title{The Wave Equation}
+\date{2026-11-29}
+\author{JB00}
+\import{macros}
+
+\p{\em{Syllabus:} L27–L29.}
+
+\transclude{ME1S}
+\transclude{ME1T}
+\transclude{ME1V}
+\transclude{ME1W}
+\transclude{ME1Y}
+\transclude{ME4X}
+\transclude{DE3O}
+
+\p{\em{Further detail:} [The wave equation](ME1R); [Characteristics](ME4J).}

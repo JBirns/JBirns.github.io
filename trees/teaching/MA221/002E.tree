@@ -1,0 +1,15 @@
+\title{First-Order Linear Equations}
+\date{2026-11-29}
+\author{JB00}
+\import{macros}
+
+\p{\em{Syllabus:} L3–L4.}
+
+\transclude{DE1B}
+\transclude{DE1D}
+\transclude{002D}
+\transclude{DE1F}
+\transclude{DE1E}
+\transclude{DE1G}
+
+\p{\em{Further detail:} [First-order linear ODEs](DE1A); [The exponential function](DE16).}

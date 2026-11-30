@@ -1,0 +1,11 @@
+\title{Modelling: the Logistic Equation}
+\date{2026-11-29}
+\author{JB00}
+\import{macros}
+
+\p{\em{Syllabus:} L7.}
+
+\transclude{DE1Z}
+\transclude{DE1Y}
+
+\p{\em{Further detail:} [Fixed points and stability](DE1U).}

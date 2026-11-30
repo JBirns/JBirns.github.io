@@ -1,0 +1,16 @@
+\title{The Fourier Transform}
+\date{2026-11-29}
+\author{JB00}
+\import{macros}
+
+\p{\em{Syllabus:} L36.}
+
+\transclude{ME3R}
+\transclude{ME3S}
+\transclude{ME3T}
+\transclude{ME3V}
+\transclude{ME3X}
+\transclude{ME40}
+\transclude{ME41}
+
+\p{\em{Further detail:} [Fourier transforms](ME3Q).}

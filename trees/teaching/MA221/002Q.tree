@@ -1,0 +1,16 @@
+\title{Singular Points and Bessel’s Equation}
+\date{2026-11-29}
+\author{JB00}
+\import{macros}
+
+\p{\em{Syllabus:} L18.}
+
+\transclude{DE2Y}
+\transclude{DE2Z}
+\transclude{DE32}
+\transclude{DE33}
+\transclude{DE2F}
+\transclude{ME22}
+\transclude{ME23}
+
+\p{\em{Further detail:} [Fuchs’ theorem](DE30); [Series solutions](DE2W); [Asymptotics of Bessel functions](ME27).}

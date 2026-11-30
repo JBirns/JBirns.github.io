@@ -1,0 +1,15 @@
+\title{First-Order PDEs and the Method of Characteristics}
+\date{2026-11-29}
+\author{JB00}
+\import{macros}
+
+\p{\em{Syllabus:} L35.}
+
+\transclude{DE3M}
+\transclude{ME4L}
+\transclude{ME4M}
+\transclude{ME4N}
+\transclude{ME4O}
+\transclude{ME4Q}
+
+\p{\em{Further detail:} [Characteristics](ME4J); [Partial differential equations](DE3L).}

@@ -1,0 +1,11 @@
+\title{Undetermined Coefficients}
+\date{2026-11-29}
+\author{JB00}
+\import{macros}
+
+\p{\em{Syllabus:} L11–L12.}
+
+\transclude{DE2K}
+\transclude{DE2L}
+
+\p{\em{Further detail:} [Inhomogeneous second-order ODEs](DE2J).}

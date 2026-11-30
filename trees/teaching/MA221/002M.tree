@@ -1,0 +1,10 @@
+\title{Variation of Parameters}
+\date{2026-11-29}
+\author{JB00}
+\import{macros}
+
+\p{\em{Syllabus:} L13–L15.}
+
+\transclude{DE2M}
+
+\p{\em{Further detail:} [Inhomogeneous second-order ODEs](DE2J).}

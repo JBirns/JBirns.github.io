@@ -1,0 +1,14 @@
+\title{Homogeneous Linear Equations and Reduction of Order}
+\date{2026-11-29}
+\author{JB00}
+\import{macros}
+
+\p{\em{Syllabus:} L9.}
+
+\transclude{DE24}
+\transclude{DE25}
+\transclude{DE2C}
+\transclude{DE2D}
+\transclude{DE2A}
+
+\p{\em{Further detail:} [Second-order ODEs with non-constant coefficients](DE29); [Abel’s theorem](DE2E).}

@@ -1,0 +1,10 @@
+\title{Constant-Coefficient Homogeneous Equations}
+\date{2026-11-29}
+\author{JB00}
+\import{macros}
+
+\p{\em{Syllabus:} L10.}
+
+\transclude{DE23}
+
+\p{\em{Further detail:} [Higher-order linear ODEs](DE22).}

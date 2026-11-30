@@ -1,0 +1,14 @@
+\title{Introduction to Differential Equations}
+\date{2026-11-29}
+\author{JB00}
+\import{macros}
+
+\p{\em{Syllabus:} L1.}
+
+\transclude{002A}
+\transclude{DE1R}
+\transclude{DE1V}
+\transclude{DE1W}
+\transclude{DE1X}
+
+\p{\em{Further detail:} [Fixed points and stability](DE1U).}
