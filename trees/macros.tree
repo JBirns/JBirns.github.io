@@ -36,3 +36,15 @@ can use them, inside or outside of math.
     }
   }
 }
+
+% A answer, shown as a foldable block labelled "answer"  \answer{ \p{...} }
+\def\answer[body]{
+  \scope{
+    \put\transclude/toc{false}
+    \put\transclude/expanded{false}
+    \subtree{
+      \taxon{Answer}
+      \body
+    }
+  }
+}
