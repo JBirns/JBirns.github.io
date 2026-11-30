@@ -1,6 +1,41 @@
-\title{Variation of Parameter for First-Order Equations}
+\title{The Integrating Factor Method}
 \date{2026-11-29}
 \author{JB00}
 \import{macros}
 
-\p{\em{In progress...}}
+\p{For a first order linear equation, if it is homogeneous, it looks like 
+    ##{y'+p(x)y=0}
+    and so is separable by rearranging and integrating. But if it is non-homogeneous/forced, then we cannot do this as there is no way to isolate #{x,y} in
+    ##{y'+p(x)y=q(x)}
+    However, we can in fact solve this by using a certain trick. The LHS looks kind of like the product rule: it has a #{y} term and a #{y'} term, so why don't we try and manipulate it into the product rule form? Let's multiply through by some unknown function #{\mu}.
+    ##{\mu y'+\mu p y =\mu q}
+    If we restrict to looking at the LHS hand side we have #{\mu y'+\mu p y}. Now, if #{\mu p = \mu'} then we have 
+    ##{(\mu y)'=\mu y' + \mu' y=\mu y'+\mu p y}
+    So if we can find this function #{\mu} then we will be able to "reverse product rule" the LHS which will allow us to eventually solve this directly! 
+}
+
+\p{
+    But #{\mu p = \mu'} is a separable equation! Indeed,
+    ##{
+        \begin{gathered}
+        \frac{\mu'}{\mu}=p\\
+        \implies \int\frac{\mu'}{\mu}\,dx=\int p\, dx\\
+        \int\frac{1}{\mu}\,d\mu=\int p\, dx\\
+        \log(\mu)=\int p\, dx\\
+        \mu=\exp\bigg(\int p\, dx\bigg)
+        \end{gathered}
+    }
+We call #{\mu} the \em{integrating factor}. So now let's multiply through by this function #{\mu} and then solve the whole problem:
+}
+
+\p{##{
+    \begin{gathered}
+    \mu y'+\mu p y =\mu q\\
+    (\mu y)'=\mu q\\
+    \mu y = \int \mu q \, dx\\
+    y=\frac 1 \mu \int \mu q \, dx
+    \end{gathered}
+    }
+}
+
+\p{Remembering this formula by rote is both unnecssary and, pedagogically speaking, unhelpful. Remembering the above \m how we got here \m is much more useful as you will be able to recover the result every time (although it could be helpful to memorise the formula of the integrating factor to save a bit of time).}

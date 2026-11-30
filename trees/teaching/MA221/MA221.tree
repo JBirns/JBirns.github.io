@@ -27,6 +27,7 @@
 
 
 \subtree{\title{Course Notes -- \em{in progress}}
+\p{These notes are based on lectures I have given or have attended when I was a student, and are not endorsed by the lecturers. Any errors are almost surely mine. Generative AI was \em{not} used to write any of the content, but was used to translate pieces of #{\TeX} which my naïve conversion script could not handle into Forester markup.}
 \ol{
     \li{[[0029]]}
     \li{[[002I]]}

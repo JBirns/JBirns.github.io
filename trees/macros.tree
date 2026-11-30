@@ -6,6 +6,9 @@ Shared LaTeX-style macros. Any tree that contains the line \code{\startverb\impo
 can use them, inside or outside of math.
 }
 
+% --- em dash
+\def\m{—}
+
 % --- Use inside math, e.g. #{\R^n} or #{f \colon \C \to \C} ---
 \def\N{\mathbb{N}}
 \def\Z{\mathbb{Z}}

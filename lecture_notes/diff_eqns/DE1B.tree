@@ -4,7 +4,9 @@
 \author{JB00}
 \import{macros}
 
-\p{#{5\frac{dy}{dx} - 3y = 0}. Try #{y = Ae^{\lambda x}}, #{\frac{dy}{dx} = \lambda Ae^{\lambda x}}. The ODE #{\implies} #{(5\lambda - 3) = 0} (“characteristic equation”), so #{\lambda = \frac{3}{5}}. So #{y = Ae^{3x/5}} holds for all #{A} since this is a linear, homogeneous equation.}
+\p{#{5\frac{dy}{dx} - 3y = 0}. Try #{y = Ae^{\lambda x}}, #{\frac{dy}{dx} = \lambda Ae^{\lambda x}}.}
+
+\p{If we plug this into the ODE and simplify, we obtain #{(5\lambda - 3) = 0} (the “\em{characteristic equation}” or the "\em{auxiliary equation}"), so #{\lambda = \frac{3}{5}}. So #{y = Ae^{3x/5}} holds for all #{A} since this is a linear, homogeneous equation.}
 
 \ul{
 \li{Generally, for any linear homogeneous ODE (not necessarily first order), any constant multiple of a solution is a solution.}

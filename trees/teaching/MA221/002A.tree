@@ -3,4 +3,20 @@
 \author{JB00}
 \import{macros}
 
-\p{\em{In progress...}}
+\p{
+    In previous courses you have solved algebraic equations, e.g.
+    ##{y=x^2+4x+2}
+    and "simple" calculus problems like finding the integral of #{\cos(2x)e^{4x}}.
+}
+
+\p{
+    Problems of the latter form could be rephrased as "Solve the equation #{\frac{dy}{dx}=\cos(2x)e^{4x}}". We might call such an equation a \em{differential equation} as it involves finding a solution involving derivatives, i.e. "differential terms". Now this problem has a solution with a "constant of integration" (a.k.a. a "#{+c}") and so by choosing any particular value for #{c} we get a different solution. That is, the differential equation has an infinite family of solutions, parameterised by the constant term #{c}. If we specify a certain value this equation must meet, e.g. #{y(0)=0}, then this fixes #{c} when we have solved the equation and gives us a unique solution. A problem where some initial values are provided in addition to the equation is called an \em{initial value problem} or \em{IVP}.
+}
+
+\p{
+    In this course we will solve problems of this form, with increasing levels of complexity, such as including higher derivatives, terms with dependency, and working with partial derivatives.
+}
+
+\p{\strong{Notation.} There are numerous ways to write derivatives, and we will use all of them at some point. They are:}
+
+##{\underbrace{\frac{df}{dx}}_{\text{Leibniz}} = \underbrace{f'(x)}_{\text{Lagrange}} = \underbrace{\dot{f}(x)}_{\text{Newton}}; \qquad n^{\text{th}} \text{ derivative: } f^{(n)}(x).}
