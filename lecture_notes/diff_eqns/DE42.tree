@@ -1,0 +1,6 @@
+\title{Fixed points in discrete equations}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider a first-order discrete equation (which links #{x_{n+1}} and #{x_n}): #{x_{n+1} = f(x_n)}.}

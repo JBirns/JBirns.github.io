@@ -1,0 +1,6 @@
+\title{Convergence of Fourier series}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The rate of convergence depends on the “smoothness” of the function:}

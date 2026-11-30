@@ -1,0 +1,18 @@
+\title{Forcing with #{H(x)}}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider #{y'' + p(x)y' + q(x)y = H(x)}, with #{p, q} continuous at #{x = 0}. We have}
+
+##{y'' + p(x)y' + q(x)y = \begin{cases} 0 & \text{for } x < 0, \\ 1 & \text{for } x > 0. \end{cases}}
+
+\p{It follows that}
+
+##{\lim_{\varepsilon \to 0}[y'']_{-\varepsilon}^\varepsilon + p(0)\lim_{\varepsilon \to 0}[y']_{-\varepsilon}^\varepsilon + q(0)\lim_{\varepsilon \to 0}[y]_{-\varepsilon}^\varepsilon = 1. \qquad (\ast)}
+
+\p{If #{y''(x) \sim H(x)} around #{x = 0}, #{y'} and #{y} are continuous (by integrating) and (#{\ast}) is satisfied:}
+
+##{\lim_{\varepsilon \to 0}[y']_{-\varepsilon}^\varepsilon = 0 \quad \text{and} \quad \lim_{\varepsilon \to 0}[y]_{-\varepsilon}^\varepsilon = 0:}
+
+\p{the “jump” conditions for Heaviside forcing.}

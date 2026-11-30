@@ -1,0 +1,14 @@
+\title{Approximating the Fourier transform from samples}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Suppose we have a finite number #{N} of samples}
+
+##{h_m = h(t_m), \qquad t_m = m\Delta, \qquad m = 0, 1, \ldots, N-1. \qquad (8.45)}
+
+\p{We want to approximate the FT for #{N} frequencies within Nyquist (#{f_c = \frac1{2\Delta}}), i.e. using equally spaced frequencies #{\Delta_f = \frac1{N\Delta}} in the range #{-f_c \le f \le f_c}. We could take #{f_n = n\Delta_f = \frac{n}{N\Delta}} with #{n = -\frac N2, -\frac N2 + 1, \ldots, -1, 0, 1, \ldots, \frac N2}. But this has #{N + 1} frequencies, with #{f_c} and #{-f_c} aliased (8.39). Instead note that #{\left(\frac N2 + m\right)\Delta_f = f_c + \delta f} is aliased back to #{\left(\frac N2 - m\right)\Delta_f = -(f_c - \delta f)} from (8.40), so we choose}
+
+##{f = \frac{n}{N\Delta}, \qquad n = 0, 1, 2, \ldots, \frac N2 - 1, \frac N2, \frac N2 + 1, \ldots, N - 1, \qquad (8.46)}
+
+\p{where #{n = 0} is #{f = 0}, #{n = 1} is #{\Delta_f}, #{n = \frac N2} is #{f_c}, #{n = \frac N2 + 1} is #{f_c + \Delta_f}, aliased to #{-(f_c - \Delta_f)}, and #{n = N - 1} is #{-\Delta_f}.}

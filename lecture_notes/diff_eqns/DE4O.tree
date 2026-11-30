@@ -1,0 +1,14 @@
+\title{Delta-function forcing}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider #{y'' + p(x)y' + q(x)y = \delta(x)}, with #{p, q} continuous at #{x = 0}. For #{x > 0} or #{x < 0}, we have #{y'' + p(x)y' + q(x)y = 0}. However, there is a discontinuity in #{y'} at #{x = 0}: integrate the ODE from #{-\varepsilon} to #{+\varepsilon}:}
+
+##{\lim_{\varepsilon \to 0}\Big( [y']_{-\varepsilon}^\varepsilon + \underbrace{p(0)[y]_{-\varepsilon}^\varepsilon}_{0 \text{ if } y \text{ continuous}} + \underbrace{\int_{-\varepsilon}^\varepsilon q(x)y\,dx}_{0 \text{ if } y \text{ is finite}} \Big) = 1 \implies \lim_{\varepsilon \to 0}[y']_{-\varepsilon}^\varepsilon = 1:}
+
+\p{the “jump condition”.}
+
+\p{Note: continuity of #{y} at #{x = 0} is required, to avoid #{y' \sim \delta(x)} around #{x = 0} and #{y''} being even worse behaved.}
+
+\p{\strong{General rule:} the highest order derivative term in the ODE addresses the delta-function forcing.}

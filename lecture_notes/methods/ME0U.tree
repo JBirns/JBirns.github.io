@@ -3,39 +3,9 @@
 \author{JB00}
 \import{macros}
 
-\p{\strong{2.1 Review of second order linear ODEs}}
+\transclude{ME5R}
 
-\p{We wish to solve the general inhomogeneous ODE}
-
-##{\mathcal{L}y = \alpha(x)y'' + \beta(x)y' + \gamma(x)y = f(x). \qquad (2.1)}
-
-\ul{
-\li{\p{The \em{homogeneous equation}}
-##{\mathcal{L}y = 0 \qquad (2.2)}
-\p{has two independent solutions #{y_1(x)}, #{y_2(x)} (besides the trivial #{y \equiv 0}), with the \em{complementary function} #{y_c(x)} the general solution of (2.2):}
-##{y_c(x) = Ay_1(x) + By_2(x), \qquad (2.3)}
-\p{where #{A}, #{B} are arbitrary constants.}}
-\li{\p{The \em{inhomogeneous equation}}
-##{\mathcal{L}y = f(x) \qquad (2.4)}
-\p{(i.e. the driving force or source term #{f(x)}) has a special solution called the \em{particular integral}, #{y_p}. The general solution of (2.4) is then}
-##{y(x) = y_p(x) + Ay_1(x) + By_2(x). \qquad (2.5)}}
-}
-
-\p{Two boundary or initial data are required to determine #{A}, #{B}.}
-
-\ul{
-\li{\p{\strong{(i)} [(a)] \em{Boundary conditions} (b.c.s): solve (2.4) on #{a < x < b} given #{y} at #{x = a, b} (\em{Dirichlet}), or specify #{y'} at #{x = a, b} (\em{Neumann}), or mixed #{y + ky'} etc. Homogeneous b.c.s are often assumed, #{y(a) = y(b) = 0}, which admit the trivial solution #{y \equiv 0}. This can be achieved by adding the complementary function (2.3):}
-##{\tilde y = y + Ay_1 + By_2 \quad\text{s.t.}\quad \tilde y(a) = \tilde y(b) = 0.}}
-\li{\strong{(ii)} [(b)] \em{Initial conditions}: solve (2.4) for #{x \ge a} given #{y}, #{y'} at #{x = a}.}
-}
-
-\p{\strong{General eigenvalue problem}}
-
-\p{To solve (2.1) employing eigenfunction expansions (like the Fourier series in (1.22)) we must solve the \em{related} eigenvalue problem}
-
-##{\alpha(x)y'' + \beta(x)y' + \gamma(x)y = -\lambda\rho(x)y \qquad (2.6)}
-
-\p{with specified b.c.s. This form often occurs in higher dimensions after separation of variables.}
+\transclude{ME5S}
 
 \p{\strong{2.2 Self-adjoint operators}}
 
@@ -67,19 +37,7 @@
 
 \transclude{ME16}
 
-\p{\strong{Eigenfunction expansions}}
-
-\p{Completeness (not proven here) implies we can approximate any “well-behaved” function #{f(x)} on #{a \le x \le b} by the series}
-
-##{f(x) = \sum_{n=1}^\infty a_ny_n(x) \qquad (2.16)}
-
-\p{(compare with the Fourier series (1.4)).}
-
-\p{To find the expansion coefficients consider}
-
-##{\int_a^b dx\,w(x)y_m(x)f(x) = \sum_{n=1}^\infty a_n\int_a^b wy_ny_m\,dx = a_m\int_a^b wy_m^2\,dx}
-
-\p{by orthogonality (2.13).}
+\transclude{ME5T}
 
 \transclude{ME17}
 
@@ -87,17 +45,7 @@
 
 \transclude{ME19}
 
-\p{\strong{2.4 Completeness and Parseval’s identity}}
-
-\p{(Compare with the Fourier series version (1.10).) Consider}
-
-##{\begin{aligned}
-\int_a^b\left[f(x) - \sum_{n=1}^\infty a_ny_n\right]^2w\,dx
-&= \int_a^b\left[f^2 - 2f\sum_n a_ny_n + \sum_n a_n^2y_n^2\right]w\,dx \\
-&= \int_a^b wf^2\,dx - \sum_{n=1}^\infty a_n^2\int_a^b wy_n^2\,dx,
-\end{aligned}}
-
-\p{by orthogonality (2.13), since the middle integral looks like (2.17).}
+\transclude{ME5U}
 
 \transclude{ME1A}
 
@@ -111,34 +59,7 @@
 
 \transclude{ME1E}
 
-\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
-\draw[->] (0,0) -- (0,1.8) node[above] {$z$};
-\draw[->] (0,0) -- (2,0) node[right] {$y$};
-\draw[->] (0,0) -- (-1.2,-0.8) node[below left] {$x$};
-\draw (0,0) -- (0.9,1.4);
-\fill (0.9,1.4) circle (0.04);
-\draw (0,0.7) arc[start angle=90, end angle=57.3, radius=0.7];
-\node at (0.22,0.95) {$\theta$};
-\end{tikzpicture}}
-
-\p{How to solve? Seek a power series about #{x = 0}, #{y = \sum_{n=0}^\infty c_nx^n}. Substitute:}
-
-##{(1-x^2)\sum_n n(n-1)c_nx^{n-2} - 2x\sum_n nc_nx^{n-1} + \lambda\sum_n c_nx^n = 0.}
-
-\p{Equate powers of #{x^n}:}
-
-##{(n+2)(n+1)c_{n+2} - n(n-1)c_n - 2nc_n + \lambda c_n = 0 \implies c_{n+2} = \frac{n(n+1) - \lambda}{(n+1)(n+2)}c_n. \qquad (2.22)}
-
-\p{Specifying #{c_0}, #{c_1} gives 2 independent solutions (near #{x = 0}):}
-
-##{\begin{aligned}
-y_{\text{even}} &= c_0\left[1 + \frac{(-\lambda)}{2!}x^2 + \frac{(6-\lambda)(-\lambda)}{4!}x^4 + \cdots\right], \\
-y_{\text{odd}} &= c_1\left[x + \frac{2-\lambda}{3!}x^3 + \cdots\right].
-\end{aligned}}
-
-\p{As #{n \to \infty}, #{\frac{c_{n+2}}{c_n} \to 1}, so these are geometric series with radius of convergence #{|x| < 1}, i.e. they diverge at #{x = \pm1}.}
-
-\p{What can be done? Finiteness: take #{\lambda = \ell(\ell+1)}, #{\ell \in \mathbb{Z}}. Then one or other series \em{terminates}, i.e. #{c_n = 0} #{\forall n \ge \ell + 2}.}
+\transclude{ME5V}
 
 \transclude{ME1F}
 
@@ -176,26 +97,7 @@ y_{\text{odd}} &= c_1\left[x + \frac{2-\lambda}{3!}x^3 + \cdots\right].
 
 \transclude{ME1M}
 
-\p{\strong{2.6 Sturm–Liouville theory and inhomogeneous ODEs}}
-
-\p{Consider the inhomogeneous equation (with homogeneous b.c.s) on #{a \le x \le b},}
-
-##{\mathcal{L}y = f(x) \equiv w(x)F(x). \qquad (2.27)}
-
-\p{Given eigenfunctions #{y_n(x)} satisfying #{\mathcal{L}y_n = \lambda_nwy_n}, expand as (recall §1.6)}
-
-##{y(x) = \sum_n c_ny_n(x) \quad\text{(unknown)}, \qquad F(x) = \sum_n a_ny_n(x) \quad\text{(known)},}
-
-\p{where we can calculate the #{a_n} with (2.17), #{a_n = \frac{\int_a^b wFy_n\,dx}{\int_a^b wy_n^2\,dx}}.
-Substituting into (2.27),}
-
-##{\mathcal{L}y = \mathcal{L}\sum_n c_ny_n = \sum_n c_n\lambda_nwy_n = w\sum_n a_ny_n.}
-
-\p{So by orthogonality (2.13) we have #{c_n\lambda_n = a_n}, and the solution is}
-
-##{y(x) = \sum_{n=1}^\infty \frac{a_n}{\lambda_n}y_n(x) \qquad (2.28)}
-
-\p{(assuming #{\lambda_n \ne 0} #{\forall n}). Recall the Fourier series version (1.22).}
+\transclude{ME5W}
 
 \transclude{ME1N}
 

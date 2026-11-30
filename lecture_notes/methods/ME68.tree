@@ -1,0 +1,25 @@
+\title{2D wave equation (continued): vibrating drum}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{From §3.8, the radial solutions to (3.26) become}
+
+##{R_m(r) = R_m(\sqrt\lambda\,r) = AJ_m(\sqrt\lambda\,r) + BY_m(\sqrt\lambda\,r).}
+
+\p{Impose b.c.s:}
+
+\ul{
+\li{regularity at #{r = 0 \implies B = 0} by (3.31);}
+\li{unit disc #{r = 1}, with #{R = 0}, implies #{J_m(\sqrt\lambda) = 0}.}
+}
+
+\p{But these zeros occur at #{j_{mn}} (#{\approx \tilde j_{mn} = n\pi + \frac{m\pi}{2} - \frac\pi4}). So our eigenvalues must be}
+
+##{\lambda_{mn} = j_{mn}^2. \qquad (3.34)}
+
+\p{With the polar mode (3.25) the spatial solution is}
+
+##{Y_{mn}(r,\theta) = \Theta_m(\theta)R_{mn}(\sqrt{\lambda_{mn}}\,r) = (A_{mn}\cos m\theta + B_{mn}\sin m\theta)J_m(j_{mn}r). \qquad (3.35)}
+
+\p{The temporal solutions to (3.21), #{\ddot T = -\lambda c^2T}, are #{T_{mn}(t) = \cos(j_{mn}ct)} and #{\sin(j_{mn}ct)}, with coefficients #{A, B} and #{C, D} respectively.}

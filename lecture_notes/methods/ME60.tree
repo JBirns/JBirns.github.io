@@ -1,0 +1,18 @@
+\title{Initial conditions and temporal solution}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Substitute the eigenvalues #{\lambda_n = \left(\frac{n\pi}{L}\right)^2} into the time ODE (3.7):}
+
+##{\ddot T + \frac{n^2\pi^2c^2}{L^2}T = 0,}
+
+\p{which has solutions}
+
+##{T_n(t) = C_n\cos\frac{n\pi ct}{L} + D_n\sin\frac{n\pi ct}{L}. \qquad (3.9)}
+
+\p{Thus a specific solution to (3.4), satisfying (3.1), is}
+
+##{y_n(x,t) = T_n(t)X_n(x) = \left(C_n\cos\frac{n\pi ct}{L} + D_n\sin\frac{n\pi ct}{L}\right)\sin\frac{n\pi x}{L}}
+
+\p{(we can absorb #{B_n} into #{C_n} and #{D_n}).}

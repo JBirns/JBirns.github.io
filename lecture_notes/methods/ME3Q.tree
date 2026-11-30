@@ -15,25 +15,7 @@
 
 \transclude{ME3V}
 
-\p{\strong{8.2 Fourier transform relation to Fourier series}}
-
-\p{We can write the Fourier series (1.13) as}
-
-##{f(x) = \sum_{n=-\infty}^\infty c_ne^{ik_nx}, \qquad (*)}
-
-\p{where #{k_n = \frac{n\pi}{L}}, so write #{k_n = n\,\Delta k} with #{\Delta k = \frac\pi L}. Then}
-
-##{c_n = \frac1{2L}\int_{-L}^L f(x)e^{-ik_nx}\,dx = \frac{\Delta k}{2\pi}\int_{-L}^L f(x)e^{-ik_nx}\,dx.}
-
-\p{So the Fourier series (#{*}) becomes}
-
-##{f(x) = \sum_{n=-\infty}^\infty\frac{\Delta k}{2\pi}e^{ik_nx}\int_{-L}^L f(x')e^{-ik_nx'}\,dx'.}
-
-\p{But #{\sum_{n=-\infty}^\infty\Delta k\,g(k_n) \to \int_{-\infty}^\infty g(k)\,dk}, with #{g(k_n) = \frac{e^{ik_nx}}{2\pi}\int_{-L}^L f(x')e^{-ik_nx'}\,dx'}. So take the limit as #{L \to \infty} and we have}
-
-##{f(x) = \frac1{2\pi}\int_{-\infty}^\infty dk\,e^{ikx}\left[\int_{-\infty}^\infty f(x')e^{-ikx'}\,dx'\right] = \mathcal{F}^{-1}\big(\mathcal{F}(f)\big)(x),}
-
-\p{i.e. equation (8.3): resolution (decomposition) #{\mathcal{F}}, then synthesis (recomposition) #{\mathcal{F}^{-1}}.}
+\transclude{ME6U}
 
 \transclude{ME3W}
 
@@ -57,18 +39,7 @@
 
 \p{(See the discussion in §8.3 of R. Jozsa’s notes.)}
 
-\p{\strong{Dirac delta function}}
-
-\p{Consider the inversion theorem (8.3):}
-
-##{\begin{aligned}
-f(x) = \mathcal{F}^{-1}\big(\mathcal{F}(f)\big)(x) &= \frac1{2\pi}\int_{-\infty}^\infty\left[\int_{-\infty}^\infty f(u)e^{-iku}\,du\right]e^{ikx}\,dk \\
-&= \int_{-\infty}^\infty f(u)\underbrace{\left[\frac1{2\pi}\int_{-\infty}^\infty e^{ik(x-u)}\,dk\right]}_{\text{samples like } \delta(x-u)}du.
-\end{aligned}}
-
-\p{So identify}
-
-##{\delta(x - u) = \frac1{2\pi}\int_{-\infty}^\infty e^{ik(x-u)}\,dk = \frac1{2\pi}\int_{-\infty}^\infty e^{-iku}e^{ikx}\,dk.}
+\transclude{ME6V}
 
 \transclude{ME43}
 
@@ -76,98 +47,17 @@ f(x) = \mathcal{F}^{-1}\big(\mathcal{F}(f)\big)(x) &= \frac1{2\pi}\int_{-\infty}
 
 \transclude{ME45}
 
-\p{\strong{Dirichlet discontinuous formula (8.16)}}
-
-\p{Rewrite (8.16) as #{\frac12\operatorname{sgn}(x) = \frac1{2\pi}\int_{-\infty}^\infty\frac{e^{ikx}}{ik}\,dk}. So}
-
-##{f(x) = \tfrac12\operatorname{sgn}(x) \iff \tilde f(k) = \frac1{ik}. \qquad (8.26)}
+\transclude{ME6W}
 
 \p{\strong{8.5 Applications of Fourier transforms}}
 
-\p{\strong{Motivation I: ODE for a BVP}}
-
-\p{Consider #{y'' - y = f(x)} with homogeneous b.c.s #{y \to 0} as #{x \to \pm\infty}. Take the FT:}
-
-##{(ik)^2\tilde y - \tilde y = (-k^2 - 1)\tilde y = \tilde f}
-
-\p{by (8.13), so the solution is}
-
-##{\tilde y(k) = \frac{-\tilde f(k)}{1 + k^2} \equiv \tilde f(k)\tilde g(k), \qquad\text{where } \tilde g(k) = \frac{-1}{1 + k^2}.}
-
-\p{But this is the FT of #{g(x) = -\frac12e^{-|x|}} (see (8.6)). Thus the convolution theorem (8.17) implies}
-
-##{\begin{aligned}
-y(x) &= \int_{-\infty}^\infty f(u)g(x - u)\,du = -\frac12\int_{-\infty}^\infty f(u)e^{-|x-u|}\,du \\
-&= -\frac12\int_{-\infty}^x f(u)e^{u-x}\,du - \frac12\int_x^\infty f(u)e^{x-u}\,du,
-\end{aligned}}
-
-\p{which is in the form of a BVP Green’s function.}
+\transclude{ME6X}
 
 \transclude{ME46}
 
-\p{\strong{Motivation II: signal processing (IVP)}}
+\transclude{ME6Y}
 
-\p{Suppose a (given) input #{I(t)} is acted on by a linear operator #{\mathcal{L}_{\text{in}}} to yield an output #{O(t)}:}
-
-##{O(t) = \mathcal{L}_{\text{in}}I.}
-
-\p{The FT #{\tilde I(\omega)} is denoted the \em{resolution}:}
-
-##{\tilde I(\omega) = \int_{-\infty}^\infty I(t)e^{-i\omega t}\,dt. \qquad (8.27)}
-
-\p{In the frequency domain, #{\mathcal{L}_{\text{in}}I(t)} means #{\tilde I(\omega)} is multiplied by a \em{transfer function} #{\tilde R(\omega)} to yield the output}
-
-##{O(t) = \frac1{2\pi}\int_{-\infty}^\infty\tilde R(\omega)\tilde I(\omega)e^{i\omega t}\,d\omega, \qquad (8.28)}
-
-\p{with \em{response function} given by}
-
-##{R(t) = \frac1{2\pi}\int_{-\infty}^\infty\tilde R(\omega)e^{i\omega t}\,d\omega. \qquad (8.29)}
-
-\p{By the convolution theorem (8.17), the output is}
-
-##{O(t) = \int_{-\infty}^\infty I(u)R(t - u)\,du.}
-
-\p{We assume no input, #{I(t) = 0}, for #{t < 0}, and by \em{causality}, zero output for #{R(t) = 0} for #{t < 0} (i.e. #{R(t - u)} has source #{\delta(t - u)}), so we require #{0 < u < t}:}
-
-##{\therefore\quad O(t) = \int_0^t I(u)R(t - u)\,du, \qquad (8.30)}
-
-\p{i.e. the same form as the IVP Green’s function.}
-
-\p{\strong{General transfer functions for ODEs}}
-
-\p{Suppose the input/output relation is given by a linear ODE (#{n}th order)}
-
-##{\mathcal{L}_{\text{in}}O(t) \equiv \left(\sum_{i=0}^n a_i\frac{d^i}{dt^i}\right)O(t) = I(t), \qquad (8.31)}
-
-\p{with constants #{a_i} (here set #{\mathcal{L}_{\text{in}} = 1} on the input side). Take the FT:}
-
-##{\left(a_0 + a_1(i\omega) + \cdots + a_n(i\omega)^n\right)\tilde O(\omega) = \tilde I(\omega).}
-
-\p{So the transfer function (8.28) is}
-
-##{\tilde R(\omega) = \frac{1}{a_0 + a_1(i\omega) + \cdots + a_n(i\omega)^n}. \qquad (8.32)}
-
-\p{Factorise the #{n}th degree polynomial into a product of roots #{(i\omega - c_j)^{k_j}} with #{j = 1, 2, \ldots, J} (with repeated roots #{k_j > 1}), i.e. #{\sum_{j=1}^Jk_j = n}. Then}
-
-##{\tilde R(\omega) = \frac{1}{(i\omega - c_1)^{k_1}\cdots(i\omega - c_J)^{k_J}} = \sum_{j=1}^J\sum_{m=1}^{k_j}\frac{\Gamma_{jm}}{(i\omega - c_j)^m}, \qquad (8.33)}
-
-\p{since it can be expanded in partial fractions (constants #{\Gamma_{jm}}). For repeated roots (#{1 \le m \le k_j}):}
-
-##{\frac{1}{(i\omega - c_j)^{k_j}} \to \frac{\Gamma_{j1}}{i\omega - c_j} + \frac{\Gamma_{j2}}{(i\omega - c_j)^2} + \cdots + \frac{\Gamma_{jk_j}}{(i\omega - c_j)^{k_j}}.}
-
-\p{To find the response function #{R(t)} we must invert #{\frac{1}{(i\omega - a)^m}}, #{m \ge 1}.}
-
-\ul{
-\li{\p{#{m = 1}: we know (8.6a),}
-##{\mathcal{F}^{-1}\left(\frac1{i\omega - a}\right) = \begin{cases} e^{at}, & t > 0,\\ 0, & t < 0,\end{cases}}
-\p{for #{\operatorname{Re}(a) < 0}, so we assume #{\operatorname{Re}(c_j) < 0} #{\forall j} (eliminating exponentially growing modes).}}
-\li{\p{#{m = 2}: note #{i\frac{d}{d\omega}\left(\frac1{i\omega - a}\right) = \frac1{(i\omega - a)^2}}, with #{\mathcal{F}^{-1}\big(i\tilde f'(\omega)\big) = tf(t)} (8.12). So}
-##{\mathcal{F}^{-1}\left(\frac1{(i\omega - a)^2}\right) = \begin{cases} te^{at}, & t > 0,\\ 0, & t < 0.\end{cases}}}
-}
-
-\p{By induction}
-
-##{\mathcal{F}^{-1}\left(\frac1{(i\omega - a)^m}\right) = \begin{cases}\dfrac{t^{m-1}}{(m-1)!}e^{at}, & t > 0,\\ 0, & t < 0.\end{cases} \qquad (8.34)}
+\transclude{ME6Z}
 
 \transclude{ME47}
 
@@ -177,28 +67,11 @@ y(x) &= \int_{-\infty}^\infty f(u)g(x - u)\,du = -\frac12\int_{-\infty}^\infty f
 
 \p{\strong{8.6 Discrete Fourier transforms}}
 
-\p{\strong{Discrete sampling and Nyquist frequency}}
-
-\p{Sample a signal #{h(t)} at equal times #{t = n\Delta} with time sampling #{\Delta}, with values}
-
-##{h_n = h(n\Delta), \qquad n = \ldots, -2, -1, 0, 1, 2, \ldots, \qquad (8.36)}
-
-\p{i.e. with sampling frequency #{f_s = \frac1\Delta} (angular frequency #{\omega_s = 2\pi f_s = 2\pi /\Delta}).}
+\transclude{ME70}
 
 \transclude{ME4A}
 
-\p{Suppose we have a signal with a given frequency #{f}:}
-
-##{g_f(t) = A\cos(2\pi ft + \phi) = \operatorname{Re}\left(Ae^{2\pi ift + i\phi}\right) = \frac12\left(Ae^{i\phi}e^{2\pi ift} + Ae^{-i\phi}e^{-2\pi ift}\right) \qquad (8.38)}
-
-\p{with #{A} real (i.e. complex Fourier series, a sum of #{+}ve and #{-}ve frequency modes). What happens when we sample at the Nyquist frequency #{f = f_c}?}
-
-##{\begin{aligned}
-g_{f_c}(t_n) &= A\cos\left(2\pi\left(\frac1{2\Delta}\right)n\Delta + \phi\right) = A\cos\pi n\cos\phi - A\underbrace{\sin\pi n}_{=0}\sin\phi \\
-&= A'\cos(2\pi f_ct_n), \qquad\text{with } A' = A\cos\phi. \qquad (8.39)
-\end{aligned}}
-
-\p{So phase/amplitude information is lost (no distinction) and we can identify #{f_c \leftrightarrow -f_c}; i.e. in (8.38) they are \em{aliased} together in (8.39). What happens if we sample above the Nyquist frequency, #{f > f_c}?}
+\transclude{ME71}
 
 \transclude{ME4B}
 
@@ -206,54 +79,15 @@ g_{f_c}(t_n) &= A\cos\left(2\pi\left(\frac1{2\Delta}\right)n\Delta + \phi\right)
 
 \transclude{ME4C}
 
-\p{Set the sampling to satisfy the Nyquist condition #{\Delta = \frac1{2f_{\max}}}. Then}
-
-##{g_n = g(t_n) = \frac1{2\pi}\int_{-\omega_{\max}}^{\omega_{\max}}\tilde g(\omega)e^{i\pi n\omega /\omega_{\max}}\,d\omega,}
-
-\p{which is a complex Fourier series coefficient (1.14), #{c_{-n}\times\frac{\omega_{\max}}{\pi}}. The Fourier series represents a periodic function (period #{2\omega_{\max}}):}
-
-##{\tilde g_{\text{per}}(\omega) = \frac{\pi}{\omega_{\max}}\sum_{n=-\infty}^\infty g_ne^{-i\pi n\omega /\omega_{\max}}. \qquad (8.42)}
-
-\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[xscale=0.9,yscale=1]
-\draw[->] (-6.2,0) -- (6.4,0) node[right] {$\omega$};
-\draw[->] (0,-0.2) -- (0,1.5);
-\draw[thick] plot[smooth,domain=-6:6,samples=200] (\x,{0.55*(1-cos(180*\x))+0.25*(1-cos(180*\x))*sin(180*\x)});
-\draw[red,thick] (-6.2,0.03) -- (-2,0.03) -- (-2,1.2) -- (2,1.2) -- (2,0.03) -- (6.2,0.03);
-\node[below] at (-2,0) {$-\omega_{\max}$};
-\node[below] at (2,0) {$\omega_{\max}$};
-\end{tikzpicture}}
-
-\p{The actual FT #{\tilde g(\omega)} is found by multiplying by the “top hat”}
-
-##{\tilde h(\omega) = \begin{cases} 1, & |\omega| < \omega_{\max},\\ 0, & \text{otherwise},\end{cases}}
-
-\p{i.e.}
-
-##{\tilde g(\omega) = \tilde g_{\text{per}}(\omega)\tilde h(\omega), \qquad (8.43)}
-
-\p{which is an exact relation.}
+\transclude{ME72}
 
 \transclude{ME4D}
 
-\p{\strong{Discrete Fourier transform}}
-
-\p{Suppose we have a finite number #{N} of samples}
-
-##{h_m = h(t_m), \qquad t_m = m\Delta, \qquad m = 0, 1, \ldots, N-1. \qquad (8.45)}
-
-\p{We want to approximate the FT for #{N} frequencies within Nyquist (#{f_c = \frac1{2\Delta}}), i.e. using equally spaced frequencies #{\Delta_f = \frac1{N\Delta}} in the range #{-f_c \le f \le f_c}. We could take #{f_n = n\Delta_f = \frac{n}{N\Delta}} with #{n = -\frac N2, -\frac N2 + 1, \ldots, -1, 0, 1, \ldots, \frac N2}. But this has #{N + 1} frequencies, with #{f_c} and #{-f_c} aliased (8.39). Instead note that #{\left(\frac N2 + m\right)\Delta_f = f_c + \delta f} is aliased back to #{\left(\frac N2 - m\right)\Delta_f = -(f_c - \delta f)} from (8.40), so we choose}
-
-##{f = \frac{n}{N\Delta}, \qquad n = 0, 1, 2, \ldots, \frac N2 - 1, \frac N2, \frac N2 + 1, \ldots, N - 1, \qquad (8.46)}
-
-\p{where #{n = 0} is #{f = 0}, #{n = 1} is #{\Delta_f}, #{n = \frac N2} is #{f_c}, #{n = \frac N2 + 1} is #{f_c + \Delta_f}, aliased to #{-(f_c - \Delta_f)}, and #{n = N - 1} is #{-\Delta_f}.}
+\transclude{ME73}
 
 \transclude{ME4E}
 
-\p{So the matrix #{[\mathrm{DFT}]_{mn} = e^{-2\pi imn/N}} defines the DFT for #{\mathbf{h} = \lbrace h_m\rbrace } (the data vector) as #{\tilde{\mathbf{h}}_d = [\mathrm{DFT}]\mathbf{h}}. Its \em{inverse} is its adjoint, #{[\mathrm{DFT}]^{-1} = \frac1N[\mathrm{DFT}]^\dagger}, and it is built from roots of unity #{w = e^{-2\pi i/N}}. E.g. #{N = 4}, #{w = -i}:}
-
-##{\mathrm{DFT} = \begin{pmatrix} 1 & 1 & 1 & 1\\ 1 & -i & -1 & i\\ 1 & -1 & 1 & -1\\ 1 & i & -1 & -i\end{pmatrix}.}
-
-\p{So we have #{\mathbf{h} = \frac1N[\mathrm{DFT}]^\dagger\tilde{\mathbf{h}}}.}
+\transclude{ME74}
 
 \transclude{ME4F}
 

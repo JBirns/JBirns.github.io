@@ -1,0 +1,35 @@
+\title{Complex representation of Fourier series}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Recall}
+
+##{\cos\left(\frac{n\pi x}{L}\right) = \frac12\left(e^{in\pi x/L} + e^{-in\pi x/L}\right), \qquad \sin\left(\frac{n\pi x}{L}\right) = \frac1{2i}\left(e^{in\pi x/L} - e^{-in\pi x/L}\right).}
+
+\p{So the Fourier series (1.4) becomes}
+
+##{\begin{aligned}
+f(x) &= \frac12 a_0 + \sum_{n=1}^\infty a_n\cos\frac{n\pi x}{L} + \sum_{n=1}^\infty b_n\sin\frac{n\pi x}{L} \\
+&= \frac12 a_0 + \frac12\sum_{n=1}^\infty (a_n - ib_n)e^{in\pi x/L} + \frac12\sum_{n=1}^\infty(a_n + ib_n)e^{-in\pi x/L} \\
+&\equiv \sum_{m=-\infty}^\infty c_m e^{im\pi x/L}, \qquad (1.13)
+\end{aligned}}
+
+\p{where}
+
+##{\begin{cases} m > 0,\; m = n, & c_m = \frac12(a_n - ib_n),\\ m = 0, & c_0 = \frac12 a_0,\\ m < 0,\; m = -n, & c_m = \frac12(a_{-m} + ib_{-m}).\end{cases}}
+
+\p{Equivalently,}
+
+##{c_m = \frac1{2L}\int_{-L}^{L} f(x)e^{-im\pi x/L}\,dx. \qquad (1.14)}
+
+\p{Our inner product is upgraded to}
+
+##{\langle f, g\rangle = \int f^*g,}
+
+\p{using the complex conjugate #{f^*}.}
+
+\ul{
+\li{Orthogonality: #{\displaystyle\int_{-L}^{L} e^{-im\pi x/L}e^{in\pi x/L}\,dx = 2L\delta_{mn}}. (1.15)}
+\li{Parseval: #{\displaystyle\int_{-L}^{L}|f(x)|^2\,dx = 2L\sum_{m=-\infty}^\infty |c_m|^2}.}
+}

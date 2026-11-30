@@ -7,8 +7,11 @@
 
 \transclude{DE24}
 \transclude{DE25}
+\transclude{DE46}
 \transclude{DE2C}
+\transclude{DE47}
 \transclude{DE2D}
+\transclude{DE44}
 \transclude{DE2A}
 
 \p{\em{Further detail:} [Second-order ODEs with non-constant coefficients](DE29); [Abel’s theorem](DE2E).}

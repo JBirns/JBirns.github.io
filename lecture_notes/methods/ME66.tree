@@ -1,0 +1,8 @@
+\title{Polar solution for the drum}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The configuration implies periodic b.c.s #{\Theta(0) = \Theta(2\pi)}, with #{\mu > 0}, so the eigenvalues are #{\mu = m^2}, #{m \in \mathbb{Z}}, with solution}
+
+##{\Theta_m(\theta) = A_m\cos m\theta + B_m\sin m\theta, \quad m \ge 0. \qquad (3.25)}

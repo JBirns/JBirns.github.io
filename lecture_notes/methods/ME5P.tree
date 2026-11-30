@@ -1,0 +1,20 @@
+\title{Solving linear systems with eigenvectors}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Given #{\mathbf{b}}, we can solve for #{\mathbf{x}} in}
+
+##{A\mathbf{x} = \mathbf{b}. \qquad (1.18)}
+
+\p{Express #{\mathbf{b} = \sum_{n=1}^N b_n\mathbf{v}_n}, where the #{b_n} are known. Seek a solution}
+
+##{\mathbf{x} = \sum_{n=1}^N c_n\mathbf{v}_n, \qquad c_n \text{ unknown}.}
+
+\p{Substitute into (1.18):}
+
+##{\text{LHS: } A\mathbf{x} = \sum_{n=1}^N Ac_n\mathbf{v}_n = \sum_{n=1}^N c_n\lambda_n\mathbf{v}_n, \qquad \text{RHS: } \mathbf{b} = \sum_{n=1}^N b_n\mathbf{v}_n.}
+
+\p{Equate and use orthogonality: #{c_n\lambda_n = b_n \implies c_n = b_n/\lambda_n}. Solution:}
+
+##{\mathbf{x} = \sum_{n=1}^N \frac{b_n}{\lambda_n}\mathbf{v}_n. \qquad (1.19)}

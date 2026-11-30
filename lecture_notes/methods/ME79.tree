@@ -1,0 +1,14 @@
+\title{Inhomogeneous first order PDE}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Solve}
+
+##{\alpha(x,y)\phi_x + \beta(x,y)\phi_y = \gamma(x,y) \qquad (9.9)}
+
+\p{with Cauchy data #{\phi(x(t), y(t)) = f(t)} on the curve #{B}. The characteristic curves #{C} are identical to the homogeneous case (9.4), but now (9.6) implies}
+
+##{\left.\frac{d\phi}{ds}\right|_C = \mathbf{u}\cdot\nabla\phi = \gamma(x,y), \qquad (9.10)}
+
+\p{with #{\phi = f(t)} at #{s = 0} on #{B}, i.e. #{f(t)} is no longer propagated constantly and so we must solve the ODE (9.10). So upgrade step (4) in the prescription to integrate along #{C}, before reverting to #{\phi(x,y)}.}

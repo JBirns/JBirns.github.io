@@ -1,0 +1,12 @@
+\title{Application of Abel’s theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{y_1y_2' - y_2y_1' = W(x_0)\exp\big( -\int_{x_0}^x p(u)\,du \big)}. If #{y_1} is known, we can solve this ODE to find #{y_2}:}
+
+##{\begin{gathered}
+\frac{y_2'}{y_1} - \frac{y_2y_1'}{y_1^2} = \frac{W(x_0)}{y_1^2}\exp\Big( -\int_{x_0}^x p(u)\,du \Big) , \quad \text{i.e.} \\ \frac{d}{dx}\Big( \frac{y_2}{y_1} \Big) = \frac{W(x_0)}{y_1^2}\exp\Big( -\int_{x_0}^x p(u)\,du \Big):
+\end{gathered}}
+
+\p{exactly as for “reduction of order”.}

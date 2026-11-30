@@ -1,0 +1,14 @@
+\title{Completeness and Parseval’s identity}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{(Compare with the Fourier series version (1.10).) Consider}
+
+##{\begin{aligned}
+\int_a^b\left[f(x) - \sum_{n=1}^\infty a_ny_n\right]^2w\,dx
+&= \int_a^b\left[f^2 - 2f\sum_n a_ny_n + \sum_n a_n^2y_n^2\right]w\,dx \\
+&= \int_a^b wf^2\,dx - \sum_{n=1}^\infty a_n^2\int_a^b wy_n^2\,dx,
+\end{aligned}}
+
+\p{by orthogonality (2.13), since the middle integral looks like (2.17).}

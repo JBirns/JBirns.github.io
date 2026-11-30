@@ -1,0 +1,23 @@
+\title{Sturm–Liouville theory and inhomogeneous ODEs}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider the inhomogeneous equation (with homogeneous b.c.s) on #{a \le x \le b},}
+
+##{\mathcal{L}y = f(x) \equiv w(x)F(x). \qquad (2.27)}
+
+\p{Given eigenfunctions #{y_n(x)} satisfying #{\mathcal{L}y_n = \lambda_nwy_n}, expand as (recall §1.6)}
+
+##{y(x) = \sum_n c_ny_n(x) \quad\text{(unknown)}, \qquad F(x) = \sum_n a_ny_n(x) \quad\text{(known)},}
+
+\p{where we can calculate the #{a_n} with (2.17), #{a_n = \frac{\int_a^b wFy_n\,dx}{\int_a^b wy_n^2\,dx}}.
+Substituting into (2.27),}
+
+##{\mathcal{L}y = \mathcal{L}\sum_n c_ny_n = \sum_n c_n\lambda_nwy_n = w\sum_n a_ny_n.}
+
+\p{So by orthogonality (2.13) we have #{c_n\lambda_n = a_n}, and the solution is}
+
+##{y(x) = \sum_{n=1}^\infty \frac{a_n}{\lambda_n}y_n(x) \qquad (2.28)}
+
+\p{(assuming #{\lambda_n \ne 0} #{\forall n}). Recall the Fourier series version (1.22).}

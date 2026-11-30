@@ -1,0 +1,12 @@
+\title{Oscillation energy}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A vibrating string has kinetic energy due to its motion (e.g. for a particle #{\frac12mv^2}),}
+
+##{\mathrm{KE} = \frac12\mu\int_0^L\left(\frac{\partial y}{\partial t}\right)^2dx,}
+
+\p{and potential energy due to stretching #{\Delta x} (arc length #{s}, #{ds^2 = dx^2 + dy^2}):}
+
+##{\mathrm{PE} = T\Delta x = T\int_0^L\left(\sqrt{1 + \left(\frac{\partial y}{\partial x}\right)^2} - 1\right)dx \approx \frac12T\int_0^L\left(\frac{\partial y}{\partial x}\right)^2dx \quad\text{for } \left|\frac{dy}{dx}\right| \ll 1.}

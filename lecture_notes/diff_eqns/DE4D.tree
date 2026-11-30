@@ -1,0 +1,6 @@
+\title{Resonance: the general rule}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\strong{General rule:} if the forcing is a linear combination of CFs, the PI is #{y_p(t) = t \times (\text{non-resonant P.I.})} (#{\cos\omega_0t} as above).}

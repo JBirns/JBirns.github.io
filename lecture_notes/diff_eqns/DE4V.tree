@@ -1,0 +1,12 @@
+\title{Matrix methods}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{To solve #{\dot{\mathbf{Y}} = \mathsf{M}\mathbf{Y} + \mathbf{F}(t)}:}
+
+\ul{
+\li{\strong{(i)} Write #{\mathbf{Y} = \mathbf{Y}_c + \mathbf{Y}_p}, with #{\dot{\mathbf{Y}}_c = \mathsf{M}\mathbf{Y}_c}.}
+\li{\strong{(ii)} Look for #{\mathbf{Y}_c} in the form #{\mathbf{Y}_c = \mathbf{v}e^{\lambda t}}, #{\mathbf{v}} const. We have #{\dot{\mathbf{Y}}_c = \lambda\mathbf{Y}_c = \mathsf{M}\mathbf{Y}_c \implies \mathsf{M}\mathbf{v} = \lambda\mathbf{v}}: #{\mathbf{v}} must be an eigenvector of #{\mathsf{M}} and #{\lambda} the eigenvalue. For systems of #{n} equations with #{n} distinct eigenvalues #{\lambda}, there are #{n} such complementary solutions, which we can add to get the general #{\mathbf{Y}_c}.}
+\li{\strong{(iii)} Find a #{\mathbf{Y}_p} that satisfies the full system of ODEs.}
+}

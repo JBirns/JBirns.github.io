@@ -1,0 +1,10 @@
+\title{Abel’s theorem for systems}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{It can be shown [Q7, Sheet 3] that #{W' + \operatorname{Tr}(\mathsf{A})W = 0} (#{\operatorname{Tr}(\mathsf{A}) = p(x)} in this case)}
+
+##{\implies W(x) = W(x_0)\underbrace{\exp\Big( -\int_{x_0}^x \operatorname{Tr}[\mathsf{A}(u)]\,du \Big)}_{\text{never } 0}}
+
+\p{#{\to} Abel’s theorem holds.}

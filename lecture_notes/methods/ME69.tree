@@ -1,0 +1,11 @@
+\title{Imposing the initial conditions on the drum}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Now impose the initial conditions (3.19) at #{t = 0}:}
+
+##{\begin{aligned}
+u(r,\theta,0) = \phi(r,\theta) &= \sum_{m=0}^\infty\sum_{n=1}^\infty J_m(j_{mn}r)(A_{mn}\cos m\theta + B_{mn}\sin m\theta), \qquad (3.37)\\
+\frac{\partial u}{\partial t}(r,\theta,0) = \psi(r,\theta) &= \sum_{m=0}^\infty\sum_{n=1}^\infty j_{mn}c\,J_m(j_{mn}r)(C_{mn}\cos m\theta + D_{mn}\sin m\theta).
+\end{aligned}}

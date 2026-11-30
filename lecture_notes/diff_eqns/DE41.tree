@@ -1,0 +1,6 @@
+\title{A remark on autonomous equations}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Note for autonomous systems #{\frac{dy}{dt} = f(y)}: #{\int \frac{dy}{f(y)} = t + t_0}, but the above methods can be used when integration is not possible. If #{y(t)} is a solution, so is #{y(t - t_0)} for all #{t_0}.}

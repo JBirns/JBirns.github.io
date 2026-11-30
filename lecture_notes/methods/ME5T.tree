@@ -1,0 +1,16 @@
+\title{Eigenfunction expansions}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Completeness (not proven here) implies we can approximate any “well-behaved” function #{f(x)} on #{a \le x \le b} by the series}
+
+##{f(x) = \sum_{n=1}^\infty a_ny_n(x) \qquad (2.16)}
+
+\p{(compare with the Fourier series (1.4)).}
+
+\p{To find the expansion coefficients consider}
+
+##{\int_a^b dx\,w(x)y_m(x)f(x) = \sum_{n=1}^\infty a_n\int_a^b wy_ny_m\,dx = a_m\int_a^b wy_m^2\,dx}
+
+\p{by orthogonality (2.13).}

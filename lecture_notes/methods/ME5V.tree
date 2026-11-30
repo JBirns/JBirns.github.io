@@ -1,0 +1,33 @@
+\title{Series solution of Legendre’s equation}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
+\draw[->] (0,0) -- (0,1.8) node[above] {$z$};
+\draw[->] (0,0) -- (2,0) node[right] {$y$};
+\draw[->] (0,0) -- (-1.2,-0.8) node[below left] {$x$};
+\draw (0,0) -- (0.9,1.4);
+\fill (0.9,1.4) circle (0.04);
+\draw (0,0.7) arc[start angle=90, end angle=57.3, radius=0.7];
+\node at (0.22,0.95) {$\theta$};
+\end{tikzpicture}}
+
+\p{How to solve? Seek a power series about #{x = 0}, #{y = \sum_{n=0}^\infty c_nx^n}. Substitute:}
+
+##{(1-x^2)\sum_n n(n-1)c_nx^{n-2} - 2x\sum_n nc_nx^{n-1} + \lambda\sum_n c_nx^n = 0.}
+
+\p{Equate powers of #{x^n}:}
+
+##{(n+2)(n+1)c_{n+2} - n(n-1)c_n - 2nc_n + \lambda c_n = 0 \implies c_{n+2} = \frac{n(n+1) - \lambda}{(n+1)(n+2)}c_n. \qquad (2.22)}
+
+\p{Specifying #{c_0}, #{c_1} gives 2 independent solutions (near #{x = 0}):}
+
+##{\begin{aligned}
+y_{\text{even}} &= c_0\left[1 + \frac{(-\lambda)}{2!}x^2 + \frac{(6-\lambda)(-\lambda)}{4!}x^4 + \cdots\right], \\
+y_{\text{odd}} &= c_1\left[x + \frac{2-\lambda}{3!}x^3 + \cdots\right].
+\end{aligned}}
+
+\p{As #{n \to \infty}, #{\frac{c_{n+2}}{c_n} \to 1}, so these are geometric series with radius of convergence #{|x| < 1}, i.e. they diverge at #{x = \pm1}.}
+
+\p{What can be done? Finiteness: take #{\lambda = \ell(\ell+1)}, #{\ell \in \mathbb{Z}}. Then one or other series \em{terminates}, i.e. #{c_n = 0} #{\forall n \ge \ell + 2}.}

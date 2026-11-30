@@ -5,12 +5,18 @@
 
 \p{\em{Syllabus:} L27–L29.}
 
+\transclude{ME5X}
 \transclude{ME1S}
+\transclude{ME5Y}
+\transclude{ME5Z}
 \transclude{ME1T}
+\transclude{ME60}
 \transclude{ME1V}
 \transclude{ME1W}
 \transclude{ME1Y}
 \transclude{ME4X}
+\transclude{ME7C}
+\transclude{DE4Y}
 \transclude{DE3O}
 
 \p{\em{Further detail:} [The wave equation](ME1R); [Characteristics](ME4J).}

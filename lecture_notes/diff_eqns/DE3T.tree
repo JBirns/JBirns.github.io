@@ -1,0 +1,6 @@
+\title{Forced (inhomogeneous) first-order ODEs}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{These include terms involving only the independent variable, so #{y = 0} is no longer a (trivial) solution.}

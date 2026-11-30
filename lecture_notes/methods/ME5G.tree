@@ -1,0 +1,18 @@
+\title{Properties of sine and cosine functions}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider the set of functions}
+
+##{g_n(x) = \cos\left(\frac{n\pi x}{L}\right), \qquad h_n(x) = \sin\left(\frac{n\pi x}{L}\right), \qquad 0 \le n < \infty,}
+
+\p{which are periodic on the interval #{0 \le x < 2L} (N.B. period #{T = 2L}).}
+
+\p{Recall the identities:}
+
+\ul{
+\li{#{\cos A\cos B = \tfrac12\big(\cos(A-B) + \cos(A+B)\big)},}
+\li{#{\sin A\sin B = \tfrac12\big(\cos(A-B) - \cos(A+B)\big)},}
+\li{#{\sin A\cos B = \tfrac12\big(\sin(A-B) + \sin(A+B)\big)}.}
+}

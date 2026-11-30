@@ -1,0 +1,16 @@
+\title{Complex Fourier series of the delta function}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For #{-L \le x \le L} represent #{\delta(x) = \sum_{n=-\infty}^\infty c_ne^{in\pi x/L}}. The Fourier series coefficients (1.14) are}
+
+##{c_n = \frac1{2L}\int_{-L}^L\delta(x)e^{-in\pi x/L}\,dx = \frac1{2L}.}
+
+\p{So}
+
+##{\delta(x) = \frac1{2L}\sum_{n=-\infty}^\infty e^{in\pi x/L}. \qquad (6.14)}
+
+\p{Take #{f(x) = \sum_{n=-\infty}^\infty d_ne^{in\pi x/L}}; then (using orthogonality (1.15))}
+
+##{\int_{-L}^L f^*(x)\delta(x)\,dx = \frac1{2L}\sum_n\sum_m d_m^*\int_{-L}^L e^{-im\pi x/L}e^{in\pi x/L}\,dx = \sum_n d_n^* = f^*(0).}

@@ -1,0 +1,30 @@
+\title{Motivation II: signal processing (IVP)}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Suppose a (given) input #{I(t)} is acted on by a linear operator #{\mathcal{L}_{\text{in}}} to yield an output #{O(t)}:}
+
+##{O(t) = \mathcal{L}_{\text{in}}I.}
+
+\p{The FT #{\tilde I(\omega)} is denoted the \em{resolution}:}
+
+##{\tilde I(\omega) = \int_{-\infty}^\infty I(t)e^{-i\omega t}\,dt. \qquad (8.27)}
+
+\p{In the frequency domain, #{\mathcal{L}_{\text{in}}I(t)} means #{\tilde I(\omega)} is multiplied by a \em{transfer function} #{\tilde R(\omega)} to yield the output}
+
+##{O(t) = \frac1{2\pi}\int_{-\infty}^\infty\tilde R(\omega)\tilde I(\omega)e^{i\omega t}\,d\omega, \qquad (8.28)}
+
+\p{with \em{response function} given by}
+
+##{R(t) = \frac1{2\pi}\int_{-\infty}^\infty\tilde R(\omega)e^{i\omega t}\,d\omega. \qquad (8.29)}
+
+\p{By the convolution theorem (8.17), the output is}
+
+##{O(t) = \int_{-\infty}^\infty I(u)R(t - u)\,du.}
+
+\p{We assume no input, #{I(t) = 0}, for #{t < 0}, and by \em{causality}, zero output for #{R(t) = 0} for #{t < 0} (i.e. #{R(t - u)} has source #{\delta(t - u)}), so we require #{0 < u < t}:}
+
+##{\therefore\quad O(t) = \int_0^t I(u)R(t - u)\,du, \qquad (8.30)}
+
+\p{i.e. the same form as the IVP Green’s function.}

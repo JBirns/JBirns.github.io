@@ -1,0 +1,8 @@
+\title{Homogeneous first-order linear ODEs}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\em{Homogeneous}: an ODE in which all terms involve the dependent variable or its derivatives #{\implies} #{y = 0} is a solution.}
+
+\p{First specialise to the case of \em{constant coefficients}: the independent variable (#{x}) doesn’t appear explicitly.}

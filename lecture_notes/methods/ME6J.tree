@@ -1,0 +1,26 @@
+\title{Physical motivation: static forces on a string}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider a massive static string (tension #{T}, density #{\mu}) with fixed ends:}
+
+##{y(0) = y(1) = 0. \qquad (7.1)}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1.2]
+\draw[->] (-0.4,0) -- (4.6,0) node[right] {$x$};
+\draw[->] (0,-1.1) -- (0,0.8) node[above] {$y$};
+\draw[thick] plot[domain=0:4,samples=40] (\x,{-0.2*(\x)*(4-\x)});
+\fill (1.6,-0.768) circle (0.04);
+\draw[->] (1.6,-0.768) -- (1.6,-1.4) node[below] {$-\mu\,\delta x\,g$};
+\node[above] at (1.6,-0.72) {$\delta x$};
+\node[above] at (4,0) {$L = 1$};
+\end{tikzpicture}}
+
+\p{By resolving forces, we have (3.3)}
+
+##{T\frac{\partial^2y}{\partial x^2} - \mu g = 0 \qquad (t\text{ independent}).}
+
+\p{So solve the inhomogeneous ODE subject to (7.1) with #{f(x) = -\frac{\mu g}{T}}:}
+
+##{-\frac{d^2y}{dx^2} = f(x). \qquad (7.2)}

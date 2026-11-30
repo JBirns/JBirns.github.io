@@ -1,0 +1,10 @@
+\title{The DFT as a matrix}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{So the matrix #{[\mathrm{DFT}]_{mn} = e^{-2\pi imn/N}} defines the DFT for #{\mathbf{h} = \lbrace h_m\rbrace } (the data vector) as #{\tilde{\mathbf{h}}_d = [\mathrm{DFT}]\mathbf{h}}. Its \em{inverse} is its adjoint, #{[\mathrm{DFT}]^{-1} = \frac1N[\mathrm{DFT}]^\dagger}, and it is built from roots of unity #{w = e^{-2\pi i/N}}. E.g. #{N = 4}, #{w = -i}:}
+
+##{\mathrm{DFT} = \begin{pmatrix} 1 & 1 & 1 & 1\\ 1 & -i & -1 & i\\ 1 & -1 & 1 & -1\\ 1 & i & -1 & -i\end{pmatrix}.}
+
+\p{So we have #{\mathbf{h} = \frac1N[\mathrm{DFT}]^\dagger\tilde{\mathbf{h}}}.}

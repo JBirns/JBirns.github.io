@@ -1,0 +1,6 @@
+\title{Series solutions of first-order ODEs}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Try #{y(x) = \sum_{n=0}^\infty a_nx^n}, with the #{a_n} determined by substituting into the ODE.}

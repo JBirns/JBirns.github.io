@@ -1,0 +1,14 @@
+\title{PIs of equations with constant coefficients}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+##{a\frac{d^2y}{dx^2} + b\frac{dy}{dx} + cy = f(x) \quad \text{(forcing function)}.}
+
+\p{Trial particular integrals #{y_p(x)} for forcing #{f(x)}:}
+
+\ul{
+\li{#{f(x) = e^{mx}}: try #{y_p = Ae^{mx}};}
+\li{#{f(x) = \sin kx} or #{\cos kx}: try #{y_p = A\sin kx + B\cos kx};}
+\li{#{f(x)} a polynomial #{p_n(x)} of order #{n}: try a polynomial #{q_n(x) = a_nx^n + \cdots + a_1x + a_0} of order #{n}.}
+}

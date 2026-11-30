@@ -1,0 +1,17 @@
+\title{Aliasing at the Nyquist frequency}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Suppose we have a signal with a given frequency #{f}:}
+
+##{g_f(t) = A\cos(2\pi ft + \phi) = \operatorname{Re}\left(Ae^{2\pi ift + i\phi}\right) = \frac12\left(Ae^{i\phi}e^{2\pi ift} + Ae^{-i\phi}e^{-2\pi ift}\right) \qquad (8.38)}
+
+\p{with #{A} real (i.e. complex Fourier series, a sum of #{+}ve and #{-}ve frequency modes). What happens when we sample at the Nyquist frequency #{f = f_c}?}
+
+##{\begin{aligned}
+g_{f_c}(t_n) &= A\cos\left(2\pi\left(\frac1{2\Delta}\right)n\Delta + \phi\right) = A\cos\pi n\cos\phi - A\underbrace{\sin\pi n}_{=0}\sin\phi \\
+&= A'\cos(2\pi f_ct_n), \qquad\text{with } A' = A\cos\phi. \qquad (8.39)
+\end{aligned}}
+
+\p{So phase/amplitude information is lost (no distinction) and we can identify #{f_c \leftrightarrow -f_c}; i.e. in (8.38) they are \em{aliased} together in (8.39). What happens if we sample above the Nyquist frequency, #{f > f_c}?}

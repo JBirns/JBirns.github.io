@@ -33,21 +33,7 @@
 \draw (0,-0.8) -- (0,-1);
 \end{tikzpicture}}
 
-\p{\strong{Properties of sine and cosine functions}}
-
-\p{Consider the set of functions}
-
-##{g_n(x) = \cos\left(\frac{n\pi x}{L}\right), \qquad h_n(x) = \sin\left(\frac{n\pi x}{L}\right), \qquad 0 \le n < \infty,}
-
-\p{which are periodic on the interval #{0 \le x < 2L} (N.B. period #{T = 2L}).}
-
-\p{Recall the identities:}
-
-\ul{
-\li{#{\cos A\cos B = \tfrac12\big(\cos(A-B) + \cos(A+B)\big)},}
-\li{#{\sin A\sin B = \tfrac12\big(\cos(A-B) - \cos(A+B)\big)},}
-\li{#{\sin A\cos B = \tfrac12\big(\sin(A-B) + \sin(A+B)\big)}.}
-}
+\transclude{ME5G}
 
 \transclude{ME05}
 
@@ -63,17 +49,13 @@
 
 \transclude{ME0A}
 
-\p{\strong{Dirichlet conditions}}
-
-\p{The Dirichlet conditions are sufficient conditions for a “well-behaved” function, that will imply the existence of a unique Fourier series.}
+\transclude{ME5H}
 
 \transclude{ME0B}
 
 \transclude{ME0C}
 
-\p{\strong{Convergence of Fourier series}}
-
-\p{The rate of convergence depends on the “smoothness” of the function:}
+\transclude{ME5I}
 
 \transclude{ME0D}
 
@@ -85,17 +67,9 @@
 
 \transclude{ME0H}
 
-\p{\strong{Integration of Fourier series}}
+\transclude{ME5J}
 
-\p{It is always valid to integrate the Fourier series (1.4) of #{f(x)} term-by-term to obtain}
-
-##{F(x) = \int_{-L}^{x} f(x)\,dx,}
-
-\p{because #{F(x)} satisfies the Dirichlet conditions if #{f(x)} does (e.g. jump discontinuities in #{f(x)} become continuous in #{F(x)}).}
-
-\p{\strong{Differentiation of Fourier series}}
-
-\p{Take care with term-by-term differentiation.}
+\transclude{ME5K}
 
 \transclude{ME0I}
 
@@ -103,9 +77,7 @@
 
 \transclude{ME0K}
 
-\p{\strong{1.4 Parseval’s theorem}}
-
-\p{Parseval’s theorem relates the integral of the square of a function with the squares of the function’s Fourier series coefficients.}
+\transclude{ME5L}
 
 \transclude{ME0L}
 
@@ -115,54 +87,17 @@
 
 \p{\strong{1.5 Alternative Fourier series}}
 
-\p{\strong{Half-range series}}
-
-\p{Consider #{f(x)} defined only on #{0 \le x < L}. Then we can extend its range over #{-L \le x < L} in two simple ways.}
+\transclude{ME5M}
 
 \transclude{ME0O}
 
 \transclude{ME0P}
 
-\p{\strong{Complex representation}}
-
-\p{Recall}
-
-##{\cos\left(\frac{n\pi x}{L}\right) = \frac12\left(e^{in\pi x/L} + e^{-in\pi x/L}\right), \qquad \sin\left(\frac{n\pi x}{L}\right) = \frac1{2i}\left(e^{in\pi x/L} - e^{-in\pi x/L}\right).}
-
-\p{So the Fourier series (1.4) becomes}
-
-##{\begin{aligned}
-f(x) &= \frac12 a_0 + \sum_{n=1}^\infty a_n\cos\frac{n\pi x}{L} + \sum_{n=1}^\infty b_n\sin\frac{n\pi x}{L} \\
-&= \frac12 a_0 + \frac12\sum_{n=1}^\infty (a_n - ib_n)e^{in\pi x/L} + \frac12\sum_{n=1}^\infty(a_n + ib_n)e^{-in\pi x/L} \\
-&\equiv \sum_{m=-\infty}^\infty c_m e^{im\pi x/L}, \qquad (1.13)
-\end{aligned}}
-
-\p{where}
-
-##{\begin{cases} m > 0,\; m = n, & c_m = \frac12(a_n - ib_n),\\ m = 0, & c_0 = \frac12 a_0,\\ m < 0,\; m = -n, & c_m = \frac12(a_{-m} + ib_{-m}).\end{cases}}
-
-\p{Equivalently,}
-
-##{c_m = \frac1{2L}\int_{-L}^{L} f(x)e^{-im\pi x/L}\,dx. \qquad (1.14)}
-
-\p{Our inner product is upgraded to}
-
-##{\langle f, g\rangle = \int f^*g,}
-
-\p{using the complex conjugate #{f^*}.}
-
-\ul{
-\li{Orthogonality: #{\displaystyle\int_{-L}^{L} e^{-im\pi x/L}e^{in\pi x/L}\,dx = 2L\delta_{mn}}. (1.15)}
-\li{Parseval: #{\displaystyle\int_{-L}^{L}|f(x)|^2\,dx = 2L\sum_{m=-\infty}^\infty |c_m|^2}.}
-}
+\transclude{ME5N}
 
 \p{\strong{1.6 Some Fourier series motivations}}
 
-\p{\strong{Self-adjoint matrices}}
-
-\p{Suppose #{\mathbf{u}}, #{\mathbf{v}} are complex #{N}-vectors with inner product}
-
-##{\langle \mathbf{u}, \mathbf{v}\rangle = \mathbf{u}^\dagger\mathbf{v}, \qquad \text{where } \mathbf{u}^\dagger = (\mathbf{u}^*)^T.}
+\transclude{ME5O}
 
 \transclude{ME0Q}
 
@@ -174,62 +109,9 @@ f(x) &= \frac12 a_0 + \sum_{n=1}^\infty a_n\cos\frac{n\pi x}{L} + \sum_{n=1}^\in
 
 \transclude{ME0R}
 
-\p{Given #{\mathbf{b}}, we can solve for #{\mathbf{x}} in}
+\transclude{ME5P}
 
-##{A\mathbf{x} = \mathbf{b}. \qquad (1.18)}
-
-\p{Express #{\mathbf{b} = \sum_{n=1}^N b_n\mathbf{v}_n}, where the #{b_n} are known. Seek a solution}
-
-##{\mathbf{x} = \sum_{n=1}^N c_n\mathbf{v}_n, \qquad c_n \text{ unknown}.}
-
-\p{Substitute into (1.18):}
-
-##{\text{LHS: } A\mathbf{x} = \sum_{n=1}^N Ac_n\mathbf{v}_n = \sum_{n=1}^N c_n\lambda_n\mathbf{v}_n, \qquad \text{RHS: } \mathbf{b} = \sum_{n=1}^N b_n\mathbf{v}_n.}
-
-\p{Equate and use orthogonality: #{c_n\lambda_n = b_n \implies c_n = b_n/\lambda_n}. Solution:}
-
-##{\mathbf{x} = \sum_{n=1}^N \frac{b_n}{\lambda_n}\mathbf{v}_n. \qquad (1.19)}
-
-\p{\strong{Solving inhomogeneous ODEs with Fourier series}}
-
-\p{We wish to find #{y(x)} given #{f(x)} for}
-
-##{\mathcal{L}y \equiv -\frac{d^2y}{dx^2} = f(x), \qquad (1.20)}
-
-\p{where #{\mathcal{L}} is the operator, the sign is by convention, and #{f(x)} is the driving force or source, with boundary conditions #{y(0) = y(L) = 0}.}
-
-\p{The related eigenvalue problem}
-
-##{\mathcal{L}y_n = \lambda_n y_n,}
-
-\p{with the above boundary conditions, has eigenfunctions and eigenvalues}
-
-##{y_n(x) = \sin\left(\frac{n\pi x}{L}\right), \qquad \lambda_n = \left(\frac{n\pi}{L}\right)^2. \qquad (1.21)}
-
-\p{(Verify this; this is also a self-adjoint ODE with orthogonal eigenvalues.)}
-
-\p{Seek a solution as the half-range sine series. Try}
-
-##{y(x) = \sum_{n=1}^\infty c_n\sin\left(\frac{n\pi x}{L}\right), \quad c_n \text{ unknown}.}
-
-\p{Expand}
-
-##{f(x) = \sum_{n=1}^\infty b_n\sin\left(\frac{n\pi x}{L}\right), \quad b_n \text{ known},}
-
-\p{with (1.11): #{b_n = \frac2L\int_0^L f(x)\sin\left(\frac{n\pi x}{L}\right)dx}. Substitute into (1.20):}
-
-##{\begin{aligned}
-\text{LHS: } \mathcal{L}y &= -\frac{d^2}{dx^2}\left(\sum_n c_n\sin\left(\frac{n\pi x}{L}\right)\right) = \sum_n c_n\left(\frac{n\pi}{L}\right)^2\sin\left(\frac{n\pi x}{L}\right), \\
-\text{RHS: } f(x) &= \sum_n b_n\sin\left(\frac{n\pi x}{L}\right).
-\end{aligned}}
-
-\p{By orthogonality (1.1) we have}
-
-##{c_n\left(\frac{n\pi}{L}\right)^2 = b_n, \quad\text{i.e.}\quad c_n = b_n\left(\frac{L}{n\pi}\right)^2,}
-
-\p{and the solution is}
-
-##{y(x) = \sum_n \frac{b_n}{(n\pi /L)^2}\sin\left(\frac{n\pi x}{L}\right) = \sum_n \frac{b_n}{\lambda_n}y_n. \qquad (1.22)}
+\transclude{ME5Q}
 
 \transclude{ME0S}
 

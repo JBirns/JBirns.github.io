@@ -1,0 +1,10 @@
+\title{General eigenvalue problem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{To solve (2.1) employing eigenfunction expansions (like the Fourier series in (1.22)) we must solve the \em{related} eigenvalue problem}
+
+##{\alpha(x)y'' + \beta(x)y' + \gamma(x)y = -\lambda\rho(x)y \qquad (2.6)}
+
+\p{with specified b.c.s. This form often occurs in higher dimensions after separation of variables.}

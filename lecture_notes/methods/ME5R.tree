@@ -1,0 +1,28 @@
+\title{Review of second order linear ODEs}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We wish to solve the general inhomogeneous ODE}
+
+##{\mathcal{L}y = \alpha(x)y'' + \beta(x)y' + \gamma(x)y = f(x). \qquad (2.1)}
+
+\ul{
+\li{\p{The \em{homogeneous equation}}
+##{\mathcal{L}y = 0 \qquad (2.2)}
+\p{has two independent solutions #{y_1(x)}, #{y_2(x)} (besides the trivial #{y \equiv 0}), with the \em{complementary function} #{y_c(x)} the general solution of (2.2):}
+##{y_c(x) = Ay_1(x) + By_2(x), \qquad (2.3)}
+\p{where #{A}, #{B} are arbitrary constants.}}
+\li{\p{The \em{inhomogeneous equation}}
+##{\mathcal{L}y = f(x) \qquad (2.4)}
+\p{(i.e. the driving force or source term #{f(x)}) has a special solution called the \em{particular integral}, #{y_p}. The general solution of (2.4) is then}
+##{y(x) = y_p(x) + Ay_1(x) + By_2(x). \qquad (2.5)}}
+}
+
+\p{Two boundary or initial data are required to determine #{A}, #{B}.}
+
+\ul{
+\li{\p{\strong{(i)} [(a)] \em{Boundary conditions} (b.c.s): solve (2.4) on #{a < x < b} given #{y} at #{x = a, b} (\em{Dirichlet}), or specify #{y'} at #{x = a, b} (\em{Neumann}), or mixed #{y + ky'} etc. Homogeneous b.c.s are often assumed, #{y(a) = y(b) = 0}, which admit the trivial solution #{y \equiv 0}. This can be achieved by adding the complementary function (2.3):}
+##{\tilde y = y + Ay_1 + By_2 \quad\text{s.t.}\quad \tilde y(a) = \tilde y(b) = 0.}}
+\li{\strong{(ii)} [(b)] \em{Initial conditions}: solve (2.4) for #{x \ge a} given #{y}, #{y'} at #{x = a}.}
+}

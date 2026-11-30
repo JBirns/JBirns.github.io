@@ -1,0 +1,26 @@
+\title{The mass–spring–damper system}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9, >=stealth]
+\draw[thick] (-1.5,0) -- (4.5,0);
+\draw (0,0) rectangle (2,0.8);
+\node at (1,0.4) {mass $m$};
+\draw[->] (1.6,0.8) -- (1.6,1.6) node[right] {$F(t)$, driving force};
+\draw[->] (0.4,0.0) -- (0.4,-0.8) node[below, align=center] {\small $-ky$\\ \small restoring force};
+\draw[->] (1.6,0.0) -- (1.6,-0.8);
+\node[below, align=center] at (2.9,-0.8) {\small $-b\dot{y}$\\ \small damping force};
+\draw[<->] (-1,0) -- (-1,0.8);
+\node[left, align=right] at (-1.1,0.4) {\small $y(t)$, displacement\\ \small from eq.\ position};
+\end{tikzpicture}}
+
+\p{Newton II:}
+
+##{m\ddot{y} = \sum \text{forces} = -ky - b\dot{y} + F(t), \quad \text{i.e.} \quad m\ddot{y} + b\dot{y} + ky = F(t), \quad b, k \text{ +ve constants}.}
+
+\p{For #{b = 0}, #{F(t) = 0} #{\to} we have SHM at #{\omega_0 = \sqrt{k/m}}. Dimensionless #{t} coordinate: #{\tau \equiv \omega_0t} (#{\frac{d}{d\tau} = {}'}). Divide the ODE by #{k}:}
+
+##{y'' + \underbrace{2K}_{b/m\omega_0}y' + y = \underbrace{f(\tau)}_{F(t)/k}.}
+
+\p{The unforced system is described by 1 dimensionless parameter #{K}.}

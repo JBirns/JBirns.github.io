@@ -1,0 +1,8 @@
+\title{Self-adjoint matrices}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{\mathbf{u}}, #{\mathbf{v}} are complex #{N}-vectors with inner product}
+
+##{\langle \mathbf{u}, \mathbf{v}\rangle = \mathbf{u}^\dagger\mathbf{v}, \qquad \text{where } \mathbf{u}^\dagger = (\mathbf{u}^*)^T.}

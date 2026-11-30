@@ -1,0 +1,6 @@
+\title{Eigenfunction forcing}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The forcing term is an eigenfunction of the differential operator on the LHS.}

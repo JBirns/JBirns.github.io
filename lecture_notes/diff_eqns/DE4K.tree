@@ -1,0 +1,22 @@
+\title{Heavy damping (overdamping): #{K > 1}}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\lambda_1} and #{\lambda_2} are real; WLOG take #{|\lambda_2| > |\lambda_1|}:}
+
+##{\lambda_1 = \underbrace{-K + \sqrt{K^2 - 1}}_{-\text{ve}}, \qquad \lambda_2 = \underbrace{-K - \sqrt{K^2 - 1}}_{-\text{ve}}.}
+
+\p{General solution: #{y(\tau) = Ae^{-|\lambda_1|\tau} + Be^{-|\lambda_2|\tau}}, where the first term dominates long-term motion if present.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]
+\draw[->] (0,0) -- (6.5,0) node[right] {$\tau$};
+\draw[->] (0,-1.2) -- (0,2) node[above] {$y(\tau)$};
+\draw[thick, domain=0:6, samples=60] plot (\x , {1.5*exp(-0.35*\x) - 1.0*exp(-3*\x)});
+\draw[dotted, thick, domain=0:6, samples=60] plot (\x , {1.5*exp(-0.35*\x)});
+\draw[dashed, domain=0:6, samples=60] plot (\x , {-1.0*exp(-3*\x)});
+\node[right] at (0.6,1.65) {$Ae^{-|\lambda_1|\tau}$};
+\node[right] at (0.4,-0.9) {$Be^{-|\lambda_2|\tau}$};
+\end{tikzpicture}}
+
+\p{Note: the unforced response decays eventually in all cases.}

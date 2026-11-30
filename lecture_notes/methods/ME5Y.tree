@@ -1,0 +1,19 @@
+\title{Separation of variables for the string}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We wish to solve the wave equation (3.4) subject to b.c.s (3.1) and i.c.s (3.2). Consider possible solutions of \em{separable form} (ansatz)}
+
+##{y(x,t) = X(x)T(t). \qquad (3.5)}
+
+\p{Substitute in (3.4), #{\frac{1}{c^2}\ddot y = y''}:}
+
+##{\frac{1}{c^2}X\ddot T = X''T \implies \frac{1}{c^2}\frac{\ddot T}{T} = \frac{X''}{X}.}
+
+\p{But #{\ddot T/T} depends only on #{t} and #{X''/X} only on #{x}! #{\implies} both sides are constant #{= -\lambda}:}
+
+##{\begin{aligned}
+X'' + \lambda X &= 0, \qquad (3.6)\\
+\ddot T + \lambda c^2T &= 0. \qquad (3.7)
+\end{aligned}}

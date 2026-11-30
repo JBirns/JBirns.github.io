@@ -1,0 +1,12 @@
+\title{Stability of fixed points of discrete equations}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Stability is via a perturbation analysis. Let #{x_f} be a fixed point and write #{x_n = x_f + \varepsilon_n}, where #{\varepsilon_n} is a small perturbation to #{x_n}. Then}
+
+##{x_f + \varepsilon_{n+1} = f(x_f + \varepsilon_n) = \underbrace{f(x_f)}_{x_f} + \varepsilon_n\frac{df}{dx}(x_f) + O(\varepsilon_n^2) \implies \varepsilon_{n+1} \simeq \varepsilon_n\frac{df}{dx}(x_f).}
+
+\p{It follows that}
+
+##{|f'(x_f)| < 1 \implies \text{stable F.P.}, \qquad |f'(x_f)| > 1 \implies \text{unstable F.P.}}

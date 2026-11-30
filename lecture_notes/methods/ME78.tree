@@ -1,0 +1,24 @@
+\title{Characteristics of a first order PDE}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider the first order linear PDE}
+
+##{\alpha(x,y)\frac{\partial\phi}{\partial x} + \beta(x,y)\frac{\partial\phi}{\partial y} = 0, \qquad (9.4)}
+
+\p{with specified Cauchy data on an initial curve #{B}, #{(x(t), y(t))}:}
+
+##{\phi(x(t), y(t)) = f(t). \qquad (9.5)}
+
+\p{Note from (9.1) and (9.2) that}
+
+##{\alpha\phi_x + \beta\phi_y = \mathbf{u}\cdot\nabla\phi = \left.\frac{d\phi}{ds}\right|_C}
+
+\p{is the directional derivative along the integral curve #{C} of #{\mathbf{u} = (\alpha, \beta)}, called the \em{characteristic curves} of the PDE. Now since #{\frac{d\phi}{ds} = \alpha\phi_x + \beta\phi_y = 0} from (9.4), the function #{\phi(x,y)} will be constant along the curves #{C}, i.e. the Cauchy data #{f(t)} defined on #{B} at #{s = 0} will be propagated along the curves #{C} to give the solution}
+
+##{\phi(s,t) = \phi\big(x(s,t), y(s,t)\big) = f(t). \qquad (9.6)}
+
+\p{To obtain #{\phi(x,y)}, transform coordinates from #{\phi(s,t)} using #{s = s(x,y)}, #{t = t(x,y)} (provided #{J = x_sy_t - x_ty_s \ne 0}) to finally obtain}
+
+##{\phi(x,y) = f\big(t(x,y)\big). \qquad (9.7)}

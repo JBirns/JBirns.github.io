@@ -9,8 +9,10 @@
 \transclude{ME3S}
 \transclude{ME3T}
 \transclude{ME3V}
+\transclude{ME6U}
 \transclude{ME3X}
 \transclude{ME40}
 \transclude{ME41}
+\transclude{ME6X}
 
 \p{\em{Further detail:} [Fourier transforms](ME3Q).}

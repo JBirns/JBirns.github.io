@@ -1,0 +1,31 @@
+\title{Reconstructing a bandwidth-limited signal}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Set the sampling to satisfy the Nyquist condition #{\Delta = \frac1{2f_{\max}}}. Then}
+
+##{g_n = g(t_n) = \frac1{2\pi}\int_{-\omega_{\max}}^{\omega_{\max}}\tilde g(\omega)e^{i\pi n\omega /\omega_{\max}}\,d\omega,}
+
+\p{which is a complex Fourier series coefficient (1.14), #{c_{-n}\times\frac{\omega_{\max}}{\pi}}. The Fourier series represents a periodic function (period #{2\omega_{\max}}):}
+
+##{\tilde g_{\text{per}}(\omega) = \frac{\pi}{\omega_{\max}}\sum_{n=-\infty}^\infty g_ne^{-i\pi n\omega /\omega_{\max}}. \qquad (8.42)}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[xscale=0.9,yscale=1]
+\draw[->] (-6.2,0) -- (6.4,0) node[right] {$\omega$};
+\draw[->] (0,-0.2) -- (0,1.5);
+\draw[thick] plot[smooth,domain=-6:6,samples=200] (\x,{0.55*(1-cos(180*\x))+0.25*(1-cos(180*\x))*sin(180*\x)});
+\draw[red,thick] (-6.2,0.03) -- (-2,0.03) -- (-2,1.2) -- (2,1.2) -- (2,0.03) -- (6.2,0.03);
+\node[below] at (-2,0) {$-\omega_{\max}$};
+\node[below] at (2,0) {$\omega_{\max}$};
+\end{tikzpicture}}
+
+\p{The actual FT #{\tilde g(\omega)} is found by multiplying by the “top hat”}
+
+##{\tilde h(\omega) = \begin{cases} 1, & |\omega| < \omega_{\max},\\ 0, & \text{otherwise},\end{cases}}
+
+\p{i.e.}
+
+##{\tilde g(\omega) = \tilde g_{\text{per}}(\omega)\tilde h(\omega), \qquad (8.43)}
+
+\p{which is an exact relation.}

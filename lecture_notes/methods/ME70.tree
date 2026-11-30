@@ -1,0 +1,10 @@
+\title{Discrete sampling and Nyquist frequency}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Sample a signal #{h(t)} at equal times #{t = n\Delta} with time sampling #{\Delta}, with values}
+
+##{h_n = h(n\Delta), \qquad n = \ldots, -2, -1, 0, 1, 2, \ldots, \qquad (8.36)}
+
+\p{i.e. with sampling frequency #{f_s = \frac1\Delta} (angular frequency #{\omega_s = 2\pi f_s = 2\pi /\Delta}).}

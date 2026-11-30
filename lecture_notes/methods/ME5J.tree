@@ -1,0 +1,10 @@
+\title{Integration of Fourier series}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{It is always valid to integrate the Fourier series (1.4) of #{f(x)} term-by-term to obtain}
+
+##{F(x) = \int_{-L}^{x} f(x)\,dx,}
+
+\p{because #{F(x)} satisfies the Dirichlet conditions if #{f(x)} does (e.g. jump discontinuities in #{f(x)} become continuous in #{F(x)}).}

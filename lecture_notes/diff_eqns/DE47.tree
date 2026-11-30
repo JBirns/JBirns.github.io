@@ -1,0 +1,8 @@
+\title{The Wronskian test for linear independence}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\lbrace y_i(x)\rbrace } linearly dependent #{\implies} #{W(x) = 0} for all #{x}. It follows that #{W(x) \neq 0} for some #{x} #{\implies} #{\lbrace y_i(x)\rbrace } linearly independent [a test for linear independence of #{n} functions].}
+
+\p{\strong{Caution:} #{W(x) = 0} does not necessarily imply linear dependence of the #{\lbrace y_i(x)\rbrace }.}

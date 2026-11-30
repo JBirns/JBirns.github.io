@@ -1,0 +1,8 @@
+\title{Dirichlet discontinuous formula (8.16)}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Rewrite (8.16) as #{\frac12\operatorname{sgn}(x) = \frac1{2\pi}\int_{-\infty}^\infty\frac{e^{ikx}}{ik}\,dk}. So}
+
+##{f(x) = \tfrac12\operatorname{sgn}(x) \iff \tilde f(k) = \frac1{ik}. \qquad (8.26)}

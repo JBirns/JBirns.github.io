@@ -5,11 +5,16 @@
 
 \p{\em{Syllabus:} L35.}
 
+\transclude{DE4X}
 \transclude{DE3M}
+\transclude{ME76}
 \transclude{ME4L}
+\transclude{ME77}
+\transclude{ME78}
 \transclude{ME4M}
 \transclude{ME4N}
 \transclude{ME4O}
+\transclude{ME79}
 \transclude{ME4Q}
 
 \p{\em{Further detail:} [Characteristics](ME4J); [Partial differential equations](DE3L).}

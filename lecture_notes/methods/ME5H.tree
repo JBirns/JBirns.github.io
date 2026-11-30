@@ -1,0 +1,6 @@
+\title{Dirichlet conditions}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The Dirichlet conditions are sufficient conditions for a “well-behaved” function, that will imply the existence of a unique Fourier series.}

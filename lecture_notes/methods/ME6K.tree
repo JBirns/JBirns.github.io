@@ -1,0 +1,10 @@
+\title{Solution 1: direct integration for uniform mass density}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+##{(7.2) \implies -y = -\frac{\mu g}{2T}x^2 + k_1x + k_2,}
+
+\p{and the b.c.s give}
+
+##{y(x) = \left(-\frac{\mu g}{T}\right)\frac12x(1-x). \qquad (7.3)}

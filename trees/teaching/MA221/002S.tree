@@ -5,11 +5,20 @@
 
 \p{\em{Syllabus:} L20.}
 
+\transclude{ME6J}
+\transclude{ME6K}
+\transclude{ME6L}
+\transclude{ME6M}
 \transclude{ME3E}
 \transclude{ME3F}
+\transclude{ME6N}
 \transclude{ME3G}
+\transclude{ME6O}
+\transclude{ME6P}
+\transclude{ME6Q}
 \transclude{ME3H}
 \transclude{ME3L}
+\transclude{ME6R}
 \transclude{ME3M}
 
 \p{\em{Further detail:} [Green’s functions](ME3D); [Green’s function from a Fourier series](ME0T).}

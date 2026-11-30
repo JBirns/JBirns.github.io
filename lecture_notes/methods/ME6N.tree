@@ -1,0 +1,6 @@
+\title{Constructing #{G(x,\xi)}: boundary value problems}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Solve #{\mathcal{L}G(x,\xi) = \delta(x - \xi)} on #{a \le x \le b} with #{G(a,\xi) = G(b,\xi) = 0}.}

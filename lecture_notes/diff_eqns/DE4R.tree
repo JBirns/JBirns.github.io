@@ -1,0 +1,10 @@
+\title{Setting up series solutions}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Series solutions for linear, homogeneous, second-order ODEs:}
+
+##{p(x)y'' + q(x)y' + r(x)y = 0. \qquad (\ast)}
+
+\p{Seek a series solution around #{x_0}. Feasibility depends on the nature of #{p(x)}, #{q(x)} and #{r(x)} around #{x_0}.}

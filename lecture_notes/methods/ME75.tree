@@ -1,0 +1,6 @@
+\title{Well-posed Cauchy problems}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Solving PDEs depends on the nature of the equations in combination with the boundary and/or initial data.}

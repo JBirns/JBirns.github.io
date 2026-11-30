@@ -1,0 +1,6 @@
+\title{Forced response}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Initial “transient” response from PI + CF, but the CF decays, leaving the “steady-state” response (PI).}

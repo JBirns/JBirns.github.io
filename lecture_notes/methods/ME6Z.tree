@@ -1,0 +1,38 @@
+\title{General transfer functions for ODEs}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Suppose the input/output relation is given by a linear ODE (#{n}th order)}
+
+##{\mathcal{L}_{\text{in}}O(t) \equiv \left(\sum_{i=0}^n a_i\frac{d^i}{dt^i}\right)O(t) = I(t), \qquad (8.31)}
+
+\p{with constants #{a_i} (here set #{\mathcal{L}_{\text{in}} = 1} on the input side). Take the FT:}
+
+##{\left(a_0 + a_1(i\omega) + \cdots + a_n(i\omega)^n\right)\tilde O(\omega) = \tilde I(\omega).}
+
+\p{So the transfer function (8.28) is}
+
+##{\tilde R(\omega) = \frac{1}{a_0 + a_1(i\omega) + \cdots + a_n(i\omega)^n}. \qquad (8.32)}
+
+\p{Factorise the #{n}th degree polynomial into a product of roots #{(i\omega - c_j)^{k_j}} with #{j = 1, 2, \ldots, J} (with repeated roots #{k_j > 1}), i.e. #{\sum_{j=1}^Jk_j = n}. Then}
+
+##{\tilde R(\omega) = \frac{1}{(i\omega - c_1)^{k_1}\cdots(i\omega - c_J)^{k_J}} = \sum_{j=1}^J\sum_{m=1}^{k_j}\frac{\Gamma_{jm}}{(i\omega - c_j)^m}, \qquad (8.33)}
+
+\p{since it can be expanded in partial fractions (constants #{\Gamma_{jm}}). For repeated roots (#{1 \le m \le k_j}):}
+
+##{\frac{1}{(i\omega - c_j)^{k_j}} \to \frac{\Gamma_{j1}}{i\omega - c_j} + \frac{\Gamma_{j2}}{(i\omega - c_j)^2} + \cdots + \frac{\Gamma_{jk_j}}{(i\omega - c_j)^{k_j}}.}
+
+\p{To find the response function #{R(t)} we must invert #{\frac{1}{(i\omega - a)^m}}, #{m \ge 1}.}
+
+\ul{
+\li{\p{#{m = 1}: we know (8.6a),}
+##{\mathcal{F}^{-1}\left(\frac1{i\omega - a}\right) = \begin{cases} e^{at}, & t > 0,\\ 0, & t < 0,\end{cases}}
+\p{for #{\operatorname{Re}(a) < 0}, so we assume #{\operatorname{Re}(c_j) < 0} #{\forall j} (eliminating exponentially growing modes).}}
+\li{\p{#{m = 2}: note #{i\frac{d}{d\omega}\left(\frac1{i\omega - a}\right) = \frac1{(i\omega - a)^2}}, with #{\mathcal{F}^{-1}\big(i\tilde f'(\omega)\big) = tf(t)} (8.12). So}
+##{\mathcal{F}^{-1}\left(\frac1{(i\omega - a)^2}\right) = \begin{cases} te^{at}, & t > 0,\\ 0, & t < 0.\end{cases}}}
+}
+
+\p{By induction}
+
+##{\mathcal{F}^{-1}\left(\frac1{(i\omega - a)^m}\right) = \begin{cases}\dfrac{t^{m-1}}{(m-1)!}e^{at}, & t > 0,\\ 0, & t < 0.\end{cases} \qquad (8.34)}

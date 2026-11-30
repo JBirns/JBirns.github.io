@@ -5,8 +5,12 @@
 
 \p{\em{Syllabus:} L24–L26.}
 
-\transclude{ME1X}
+\transclude{ME6A}
 \transclude{ME2G}
+\transclude{ME1X}
+\transclude{ME6E}
+\transclude{ME6F}
 \transclude{ME2I}
+\transclude{ME6G}
 
-\p{\em{Further detail:} [The diffusion equation](ME2F); [Error function](ME2H).}
+\p{\em{Further detail:} [The diffusion equation](ME2F); [Error function](ME2H); [Similarity solution of the heat equation](ME6C).}

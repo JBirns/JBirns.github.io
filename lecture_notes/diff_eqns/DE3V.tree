@@ -1,0 +1,22 @@
+\title{First-order linear ODEs with non-constant coefficients}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The general linear first-order ODE is}
+
+##{a(x)\frac{dy}{dx} + b(x)y = c(x).}
+
+\p{Standard form: #{\frac{dy}{dx} + p(x)y = f(x)}, with #{p(x) = \frac{b(x)}{a(x)}}, #{f(x) = \frac{c(x)}{a(x)}}.}
+
+\p{Solve using an \em{integrating factor} #{\mu(x)}: multiply the ODE by #{\mu(x)}:}
+
+##{\underbrace{\mu y' + (\mu p)y}_{\frac{d}{dx}(\mu y) \text{ if } \mu' = \mu p \text{ (product rule)}} = \mu f(x). \qquad (\ast)}
+
+\p{This requires #{\int \frac{1}{\mu}\frac{d\mu}{dx}\,dx = \int p\,dx}, i.e. #{\ln\mu = \int p\,dx}, so}
+
+##{\mu = \exp\int^x p(u)\,du;}
+
+\p{#{\mu} is unique up to an irrelevant (constant) constant factor. Then (#{\ast}) #{\implies} #{\frac{d}{dx}(\mu y) = \mu f(x)}, so}
+
+##{\mu y = \int^x \mu f\,du.}

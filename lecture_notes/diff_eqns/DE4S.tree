@@ -1,0 +1,6 @@
+\title{Method of Frobenius}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+##{p(x)y'' + q(x)y' + r(x)y = 0. \qquad (\ast)}

@@ -1,0 +1,21 @@
+\title{Motivation I: ODE for a BVP}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider #{y'' - y = f(x)} with homogeneous b.c.s #{y \to 0} as #{x \to \pm\infty}. Take the FT:}
+
+##{(ik)^2\tilde y - \tilde y = (-k^2 - 1)\tilde y = \tilde f}
+
+\p{by (8.13), so the solution is}
+
+##{\tilde y(k) = \frac{-\tilde f(k)}{1 + k^2} \equiv \tilde f(k)\tilde g(k), \qquad\text{where } \tilde g(k) = \frac{-1}{1 + k^2}.}
+
+\p{But this is the FT of #{g(x) = -\frac12e^{-|x|}} (see (8.6)). Thus the convolution theorem (8.17) implies}
+
+##{\begin{aligned}
+y(x) &= \int_{-\infty}^\infty f(u)g(x - u)\,du = -\frac12\int_{-\infty}^\infty f(u)e^{-|x-u|}\,du \\
+&= -\frac12\int_{-\infty}^x f(u)e^{u-x}\,du - \frac12\int_x^\infty f(u)e^{x-u}\,du,
+\end{aligned}}
+
+\p{which is in the form of a BVP Green’s function.}

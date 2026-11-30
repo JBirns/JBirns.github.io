@@ -1,0 +1,10 @@
+\title{Wronskian and linear dependence}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Recall #{y_i(x)} (#{i = 1, \ldots, n}) are linearly dependent if #{\sum_{i=1}^n c_iy_i(x) = 0} for all #{x}, where the #{c_i} are not all #{0}. This must hold for all #{x} #{\to} differentiate #{(n - 1)} times:}
+
+##{\sum_{i=1}^n c_i\mathbf{Y}_i(x) = \mathbf{0}.}
+
+\p{We see that #{\lbrace y_i(x)\rbrace } linearly dependent #{\implies} #{\lbrace \mathbf{Y}_i\rbrace } linearly dependent for all #{x}. The \em{fundamental matrix} #{(\mathbf{Y}_1\; \mathbf{Y}_2\; \cdots\; \mathbf{Y}_n)} has #{\det = 0} if the #{\lbrace \mathbf{Y}_i\rbrace } are linearly dependent.}

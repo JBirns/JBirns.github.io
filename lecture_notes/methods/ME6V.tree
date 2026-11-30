@@ -1,0 +1,15 @@
+\title{Fourier transform of the delta function}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider the inversion theorem (8.3):}
+
+##{\begin{aligned}
+f(x) = \mathcal{F}^{-1}\big(\mathcal{F}(f)\big)(x) &= \frac1{2\pi}\int_{-\infty}^\infty\left[\int_{-\infty}^\infty f(u)e^{-iku}\,du\right]e^{ikx}\,dk \\
+&= \int_{-\infty}^\infty f(u)\underbrace{\left[\frac1{2\pi}\int_{-\infty}^\infty e^{ik(x-u)}\,dk\right]}_{\text{samples like } \delta(x-u)}du.
+\end{aligned}}
+
+\p{So identify}
+
+##{\delta(x - u) = \frac1{2\pi}\int_{-\infty}^\infty e^{ik(x-u)}\,dk = \frac1{2\pi}\int_{-\infty}^\infty e^{-iku}e^{ikx}\,dk.}

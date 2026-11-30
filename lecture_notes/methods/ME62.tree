@@ -1,0 +1,32 @@
+\title{Wave reflection and transmission}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Recall the travelling wave solution (3.12). A simple \em{harmonic} travelling wave is}
+
+##{y = \operatorname{Re}\left[Ae^{i\omega(t - x/c)}\right] = |A|\cos\left(\omega\left(t - \frac xc\right) + \phi\right)}
+
+\p{(assume the real part), where the \em{phase} is #{\phi = \arg A} and the wavelength is #{2\pi c/\omega}.}
+
+\p{Consider a density discontinuity on the string at #{x = 0}, with}
+
+##{\mu = \begin{cases}\mu_- & \text{for } x < 0 \implies c_- = \sqrt{T/\mu_-},\\ \mu_+ & \text{for } x > 0 \implies c_+ = \sqrt{T/\mu_+},\end{cases}}
+
+\p{assuming constant tension. Consider an incident wave #{Ae^{i\omega(t - x/c_-)}} on the junction.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
+\draw (-4.5,0) -- (4.5,0);
+\draw (0,-0.25) -- (0,0.25);
+\node[below] at (0,-0.25) {$0$};
+\node[above] at (-1,0.1) {$\mu_-, c_-$};
+\node[above] at (1,0.1) {$\mu_+, c_+$};
+\draw[->,thick] plot[domain=-4.3:-2.2,samples=60] (\x,{1.2+0.12*sin(720*\x)}) -- (-2,1.2);
+\node[above] at (-3.2,1.4) {$Ae^{i\omega(t - x/c_-)}$};
+\draw[<-,thick] (-4.5,-1.2) -- plot[domain=-4.3:-2.2,samples=60] (\x,{-1.2+0.12*sin(720*\x)});
+\node[below] at (-3.3,-1.45) {$Be^{i\omega(t + x/c_-)}$};
+\node[below] at (-3.3,-2.05) {reflected wave};
+\draw[->,thick] plot[domain=2.2:3.8,samples=50] (\x,{-1.2+0.12*sin(720*\x)}) -- (4,-1.2);
+\node[below] at (3.1,-1.45) {$De^{i\omega(t - x/c_+)}$};
+\node[below] at (3.1,-2.05) {transmitted wave};
+\end{tikzpicture}}

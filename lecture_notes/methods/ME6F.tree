@@ -1,0 +1,25 @@
+\title{Separation of variables for the finite bar}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Try #{\hat\Theta(x,t) = X(x)T(t)}:}
+
+##{\implies X'' = -\lambda X, \qquad \dot T = -D\lambda T. \qquad (4.12)}
+
+\p{The b.c.s imply #{\lambda > 0}, with #{X(x) = A\cos\sqrt\lambda x + B\sin\sqrt\lambda x}. For #{\cos\sqrt\lambda L = 0 \implies \sqrt{\lambda_m} = \frac{m\pi}{2L}}, #{m = 1, 3, 5, \ldots}; for #{\sin\sqrt\lambda L = 0 \implies \sqrt{\lambda_n} = \frac{n\pi}{L}}, #{n = 1, 2, 3, \ldots}. But the i.c.s are odd #{\implies A_m = 0}, so take}
+
+##{X_n = B_n\sin\frac{n\pi x}{L}, \qquad \lambda_n = \frac{n^2\pi^2}{L^2}.}
+
+\p{Put #{\lambda_n} into (4.12), #{\dot T = -D\lambda T}: #{T_n(t) = C_n\exp\left(-\frac{Dn^2\pi^2}{L^2}t\right)}.}
+
+\ul{
+\li{\p{General solution:}
+##{\hat\Theta(x,t) = \sum_{n=1}^\infty b_n\sin\frac{n\pi x}{L}e^{-\frac{Dn^2\pi^2}{L^2}t}. \qquad (4.13)}}
+\li{\p{Now impose the i.c.s (4.11) at #{t = 0}:}
+##{\begin{aligned}
+b_n &= \frac1L\int_{-L}^{L}\underbrace{\hat\Theta(x,0)}_{= H(x) - (x+L)/2L}\sin\frac{n\pi x}{L}\,dx \qquad\text{(odd)} \\
+&= \underbrace{\frac2L\int_0^L\underbrace{\left(H(x) - \tfrac12\right)}_{\frac12}\sin\frac{n\pi x}{L}\,dx}_{\text{square wave FS (1.7)}/2} - \underbrace{\frac2L\int_0^L\frac{x}{2L}\sin\frac{n\pi x}{L}\,dx}_{\text{sawtooth FS (1.6)}/2L} \\
+&= \frac{2}{n\pi}(n \text{ odd}) - \frac{(-1)^{n+1}}{n\pi} = \frac{1}{n\pi}.
+\end{aligned}}}
+}

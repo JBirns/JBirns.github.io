@@ -1,0 +1,43 @@
+\title{Solving inhomogeneous ODEs with Fourier series}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We wish to find #{y(x)} given #{f(x)} for}
+
+##{\mathcal{L}y \equiv -\frac{d^2y}{dx^2} = f(x), \qquad (1.20)}
+
+\p{where #{\mathcal{L}} is the operator, the sign is by convention, and #{f(x)} is the driving force or source, with boundary conditions #{y(0) = y(L) = 0}.}
+
+\p{The related eigenvalue problem}
+
+##{\mathcal{L}y_n = \lambda_n y_n,}
+
+\p{with the above boundary conditions, has eigenfunctions and eigenvalues}
+
+##{y_n(x) = \sin\left(\frac{n\pi x}{L}\right), \qquad \lambda_n = \left(\frac{n\pi}{L}\right)^2. \qquad (1.21)}
+
+\p{(Verify this; this is also a self-adjoint ODE with orthogonal eigenvalues.)}
+
+\p{Seek a solution as the half-range sine series. Try}
+
+##{y(x) = \sum_{n=1}^\infty c_n\sin\left(\frac{n\pi x}{L}\right), \quad c_n \text{ unknown}.}
+
+\p{Expand}
+
+##{f(x) = \sum_{n=1}^\infty b_n\sin\left(\frac{n\pi x}{L}\right), \quad b_n \text{ known},}
+
+\p{with (1.11): #{b_n = \frac2L\int_0^L f(x)\sin\left(\frac{n\pi x}{L}\right)dx}. Substitute into (1.20):}
+
+##{\begin{aligned}
+\text{LHS: } \mathcal{L}y &= -\frac{d^2}{dx^2}\left(\sum_n c_n\sin\left(\frac{n\pi x}{L}\right)\right) = \sum_n c_n\left(\frac{n\pi}{L}\right)^2\sin\left(\frac{n\pi x}{L}\right), \\
+\text{RHS: } f(x) &= \sum_n b_n\sin\left(\frac{n\pi x}{L}\right).
+\end{aligned}}
+
+\p{By orthogonality (1.1) we have}
+
+##{c_n\left(\frac{n\pi}{L}\right)^2 = b_n, \quad\text{i.e.}\quad c_n = b_n\left(\frac{L}{n\pi}\right)^2,}
+
+\p{and the solution is}
+
+##{y(x) = \sum_n \frac{b_n}{(n\pi /L)^2}\sin\left(\frac{n\pi x}{L}\right) = \sum_n \frac{b_n}{\lambda_n}y_n. \qquad (1.22)}

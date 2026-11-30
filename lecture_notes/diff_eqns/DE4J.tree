@@ -1,0 +1,12 @@
+\title{Critical damping: #{K = 1}}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Degenerate case: #{\lambda_1 = \lambda_2 = -K}. General solution: #{y(\tau) = (A + B\tau)e^{-K\tau}}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]
+\draw[->] (0,0) -- (6,0) node[right] {$\tau$};
+\draw[->] (0,0) -- (0,2) node[above] {$y(\tau)$};
+\draw[thick, domain=0:5.6, samples=60] plot (\x , {(0.8 + 1.6*\x)*exp(-1.1*\x)});
+\end{tikzpicture}}

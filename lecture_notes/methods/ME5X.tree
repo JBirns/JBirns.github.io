@@ -1,0 +1,12 @@
+\title{Waves on an elastic string}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider small displacements on a stretched string with fixed ends at #{x = 0} and #{x = L}, with boundary conditions}
+
+##{\text{B.C.s:}\quad y(0,t) = y(L,t) = 0 \qquad (3.1)}
+
+\p{and initial conditions (I.C.s)}
+
+##{\text{I.C.s:}\quad y(x,0) = p(x) \quad\text{and}\quad \frac{\partial y}{\partial t}(x,0) = q(x). \qquad (3.2)}

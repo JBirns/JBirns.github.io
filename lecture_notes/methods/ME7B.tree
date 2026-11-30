@@ -1,0 +1,22 @@
+\title{Finding characteristic curves}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The curve can be written as #{y = y(x)}; by the chain rule}
+
+##{\frac{\partial f}{\partial x} + \frac{\partial f}{\partial y}\frac{dy}{dx} = 0 \implies \frac{f_x}{f_y} = -\frac{dy}{dx}. \qquad (9.13)}
+
+\p{Substituting into (9.12) we obtain}
+
+##{a\left(\frac{dy}{dx}\right)^2 - 2b\frac{dy}{dx} + c = 0,}
+
+\p{for which we have a quadratic solution}
+
+##{\frac{dy}{dx} = \frac{b \pm \sqrt{b^2 - ac}}{a}. \qquad (9.14)}
+
+\ul{
+\li{Hyperbolic, #{b^2 - ac > 0}: then 2 solutions.}
+\li{Parabolic, #{b^2 - ac = 0}: one solution.}
+\li{Elliptic, #{b^2 - ac < 0}: no real solutions.}
+}

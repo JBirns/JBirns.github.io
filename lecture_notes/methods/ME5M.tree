@@ -1,0 +1,6 @@
+\title{Half-range series}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider #{f(x)} defined only on #{0 \le x < L}. Then we can extend its range over #{-L \le x < L} in two simple ways.}

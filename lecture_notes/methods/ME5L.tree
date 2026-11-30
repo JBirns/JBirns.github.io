@@ -1,0 +1,6 @@
+\title{Parseval’s theorem: overview}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Parseval’s theorem relates the integral of the square of a function with the squares of the function’s Fourier series coefficients.}

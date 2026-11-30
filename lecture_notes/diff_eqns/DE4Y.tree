@@ -1,0 +1,24 @@
+\title{The second-order wave equation: two travelling waves}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{This allows propagation in both directions:}
+
+##{\frac{\partial^2\psi}{\partial t^2} - c^2\frac{\partial^2\psi}{\partial x^2} = 0.}
+
+\p{It can be factored as}
+
+##{\Big( \frac{\partial}{\partial t} - c\frac{\partial}{\partial x} \Big)\Big( \frac{\partial}{\partial t} + c\frac{\partial}{\partial x} \Big)\psi = 0 \qquad (\dagger)}
+
+\p{(partial derivatives commute). The two first-order operators commute, so both #{f(x + ct)} (nulled by #{\frac{\partial}{\partial t} - c\frac{\partial}{\partial x}}) and #{g(x - ct)} (nulled by #{\frac{\partial}{\partial t} + c\frac{\partial}{\partial x}}) are solutions. General solution:}
+
+##{\psi = f(x + ct) + g(x - ct), \quad f, g \text{ arbitrary functions}.}
+
+\p{Is this the most general solution? Yes! Let #{\xi = x + ct}, #{\eta = x - ct}:}
+
+##{\frac{\partial}{\partial x} = \underbrace{\frac{\partial\xi}{\partial x}\Big|_t}_{1}\frac{\partial}{\partial\xi} + \frac{\partial}{\partial\eta}, \qquad \frac{\partial}{\partial t} = c\frac{\partial}{\partial\xi} - c\frac{\partial}{\partial\eta},}
+
+##{\implies \frac{\partial}{\partial t} - c\frac{\partial}{\partial x} = -2c\frac{\partial}{\partial\eta}, \qquad \frac{\partial}{\partial t} + c\frac{\partial}{\partial x} = 2c\frac{\partial}{\partial\xi}.}
+
+\p{The wave equation (#{\dagger}) becomes #{-4c^2\frac{\partial^2\psi}{\partial\eta\partial\xi} = 0 \implies \psi = f(\xi) + g(\eta)} [integrate twice].}

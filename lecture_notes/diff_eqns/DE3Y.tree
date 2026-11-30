@@ -1,0 +1,6 @@
+\title{Fixed points of different character}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{E.g. #{\frac{dy}{dt} = t(1 - y^2)} has fixed points at #{y = \pm 1}, but they have different character. Solution curves approach #{y = 1} as #{t \to \infty} (stable fixed point), whereas they diverge from #{y = -1} (unstable fixed point).}

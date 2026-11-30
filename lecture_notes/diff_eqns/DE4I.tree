@@ -1,0 +1,20 @@
+\title{Light/under-damping: #{K < 1}}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\lambda_1, \lambda_2} complex: #{\lambda_1, \lambda_2 = -K \pm i\sqrt{1 - K^2}}. General solution:}
+
+##{y(\tau) = e^{-K\tau}\big[ A\sin\sqrt{1 - K^2}\,\tau + B\cos\sqrt{1 - K^2}\,\tau \big].}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]
+\draw[->] (0,0) -- (7,0) node[right] {$\tau$};
+\draw[->] (0,-1.6) -- (0,2) node[above] {$y(\tau)$};
+\draw[thick, domain=0:6.6, samples=200] plot (\x , {1.6*exp(-0.4*\x)*cos(deg(2.6*\x))});
+\draw[dashed, domain=0:6.6] plot (\x , {1.6*exp(-0.4*\x)});
+\draw[dashed, domain=0:6.6] plot (\x , {-1.6*exp(-0.4*\x)});
+\node[right] at (3,1.0) {$\propto e^{-K\tau}$};
+\node[right] at (4.6,-1.1) {damped oscillator};
+\end{tikzpicture}}
+
+\p{Oscillation frequency #{\omega_{\text{free}} = \omega_0\sqrt{1 - K^2} \to \omega_0} as #{K \to 0}.}

@@ -1,0 +1,20 @@
+\title{Reduction of order: finding a second solution}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Aim: given one solution of (#{\ast}), #{y_1(x)}, find another, #{y_2(x)}. Look for solutions #{y_2 = v(x)y_1(x)}, with #{v} a function to be determined. We have}
+
+##{y_2' = v'y_1 + vy_1', \qquad y_2'' = v''y_1 + 2v'y_1' + vy_1''.}
+
+\p{If #{y_2} satisfies (#{\ast}):}
+
+##{v''y_1 + v'(2y_1' + py_1) + v\underbrace{(y_1'' + py_1' + qy_1)}_{0 \text{ since } y_1 \text{ satisfies } (\ast)} = 0.}
+
+\p{It follows that #{v''y_1 + v'(2y_1' + py_1) = 0}, i.e. #{u'y_1 + u(2y_1' + py_1) = 0} for #{u = v'}: a first-order ODE for #{u} (#{= v'}). Separable:}
+
+##{\begin{gathered}
+\frac{u'}{u} = -2\frac{y_1'}{y_1} + p(x) \\ \implies \ln u = -2\ln y_1 - \int_0^x p(w)\,dw + \ln A \\ \implies u(x) = \frac{A}{(y_1(x))^2}\exp\Big( -\int_0^x p(w)\,dw \Big),
+\end{gathered}}
+
+\p{with #{A} constant. Integrate again to find #{v(x)}.}

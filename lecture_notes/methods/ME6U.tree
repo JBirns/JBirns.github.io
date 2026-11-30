@@ -1,0 +1,22 @@
+\title{Fourier transform relation to Fourier series}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We can write the Fourier series (1.13) as}
+
+##{f(x) = \sum_{n=-\infty}^\infty c_ne^{ik_nx}, \qquad (*)}
+
+\p{where #{k_n = \frac{n\pi}{L}}, so write #{k_n = n\,\Delta k} with #{\Delta k = \frac\pi L}. Then}
+
+##{c_n = \frac1{2L}\int_{-L}^L f(x)e^{-ik_nx}\,dx = \frac{\Delta k}{2\pi}\int_{-L}^L f(x)e^{-ik_nx}\,dx.}
+
+\p{So the Fourier series (#{*}) becomes}
+
+##{f(x) = \sum_{n=-\infty}^\infty\frac{\Delta k}{2\pi}e^{ik_nx}\int_{-L}^L f(x')e^{-ik_nx'}\,dx'.}
+
+\p{But #{\sum_{n=-\infty}^\infty\Delta k\,g(k_n) \to \int_{-\infty}^\infty g(k)\,dk}, with #{g(k_n) = \frac{e^{ik_nx}}{2\pi}\int_{-L}^L f(x')e^{-ik_nx'}\,dx'}. So take the limit as #{L \to \infty} and we have}
+
+##{f(x) = \frac1{2\pi}\int_{-\infty}^\infty dk\,e^{ikx}\left[\int_{-\infty}^\infty f(x')e^{-ikx'}\,dx'\right] = \mathcal{F}^{-1}\big(\mathcal{F}(f)\big)(x),}
+
+\p{i.e. equation (8.3): resolution (decomposition) #{\mathcal{F}}, then synthesis (recomposition) #{\mathcal{F}^{-1}}.}

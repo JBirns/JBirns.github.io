@@ -1,0 +1,6 @@
+\title{Green’s functions with inhomogeneous b.c.s}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Find #{y_p}, a solution to #{\mathcal{L}y = 0} satisfying the b.c.s (#{y(a) \ne 0}, #{y(b) \ne 0}). Find the Green’s function for #{\mathcal{L}y_g = f} with #{y_g(a) = y_g(b) = 0}, where #{y_g = y - y_p}.}

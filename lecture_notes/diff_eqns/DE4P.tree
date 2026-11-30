@@ -1,0 +1,22 @@
+\title{The Heaviside step function and the delta function}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{It follows that}
+
+##{H(x) = \begin{cases} 0 & \text{for } x < 0, \\ 1 & \text{for } x > 0, \\ \text{undefined} & \text{for } x = 0. \end{cases}}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
+\draw[->] (-2.5,0) -- (2.5,0) node[right] {$x$};
+\draw[->] (0,-0.3) -- (0,1.5) node[above] {$H(x)$};
+\draw[very thick] (-2.4,0) -- (0,0);
+\draw[very thick] (0,1) -- (2.3,1);
+\draw (0,1) circle (2pt);
+\draw (0,0) circle (2pt);
+\node[left] at (0,1) {$1$};
+\end{tikzpicture}}
+
+\p{The FTC gives #{\frac{dH}{dx} = \delta(x)}, although formally #{H'(x)} does not exist since #{H} is discontinuous: it makes sense inside integrals, not outside.}
+
+\p{Note: the “smoothing” effect of integration and the “sharpening” effect of differentiation.}

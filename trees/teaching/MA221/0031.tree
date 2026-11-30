@@ -6,8 +6,11 @@
 \p{\em{Syllabus:} L32.}
 
 \transclude{0030}
-\transclude{DE2T}
+\transclude{DE4M}
+\transclude{DE4N}
 \transclude{DE2Q}
 \transclude{DE2R}
+\transclude{DE2T}
+\transclude{DE4P}
 
-\p{\em{Further detail:} [The Dirac delta function](ME2X); [Impulses and point forces](DE2P).}
+\p{\em{Further detail:} [The Dirac delta function](ME2X); [Impulses and point forces](DE2P); [Delta-function forcing](DE4O); [Forcing with the step function](DE4Q).}

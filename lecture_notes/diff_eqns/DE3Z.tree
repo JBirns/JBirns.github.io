@@ -1,0 +1,14 @@
+\title{Perturbation analysis & stability}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{y = c} is a fixed point of #{\frac{dy}{dt} = f(t, y)} [so #{f(t, c) = 0} for all #{t}]. Consider some small perturbation from #{y = c}: #{y(t) = c + \varepsilon(t)}. So}
+
+##{\text{ODE} \implies \frac{d\varepsilon}{dt} = f(t, c + \varepsilon) = \underbrace{f(t, c)}_{0} + \varepsilon\frac{\partial f}{\partial y}\Big|_t(t, c) + O(\varepsilon^2).}
+
+\p{Linearise for small #{\varepsilon}:}
+
+##{\frac{d\varepsilon}{dt} \simeq \varepsilon\frac{\partial f}{\partial y}(t, c):}
+
+\p{a linear ODE, simpler to solve! [If #{\frac{\partial f}{\partial y} = 0} at the fixed point, you need higher order terms in the Taylor expansion to determine stability.]}

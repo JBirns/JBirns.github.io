@@ -1,0 +1,6 @@
+\title{Free (unforced, or natural) response}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{f = 0}: #{y'' + 2Ky' + y = 0}. Look for solutions #{y \propto e^{\lambda\tau}}: #{\lambda^2 + 2K\lambda + 1 = 0} (characteristic equation), #{\lambda_1, \lambda_2 = -K \pm \sqrt{K^2 - 1}}.}

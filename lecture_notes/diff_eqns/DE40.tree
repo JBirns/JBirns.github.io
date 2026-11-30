@@ -1,0 +1,12 @@
+\title{Autonomous systems and phase portraits}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider the special case: #{\frac{dy}{dt} = f(y)}. This is special because there is no explicit #{t} dependence. We call such an equation an \em{autonomous equation}.}
+
+\p{Near a fixed point #{y = c} (#{f(c) = 0}) we have}
+
+##{\frac{d\varepsilon}{dt} = \varepsilon\underbrace{\frac{df}{dy}(c)}_{\text{constant } k} = k\varepsilon \implies \varepsilon(t) = \varepsilon_0e^{kt}.}
+
+\p{For an autonomous ODE: #{f'(c) < 0 \implies} stable fixed point; #{f'(c) > 0 \implies} unstable fixed point.}

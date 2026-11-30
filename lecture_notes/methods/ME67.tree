@@ -1,0 +1,10 @@
+\title{Radial equation for the drum}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Divide (3.24) by #{r} to bring it to SL form (2.7) with #{\mu = m^2}:}
+
+##{\frac{d}{dr}(rR') - \frac{m^2}{r}R = -\lambda rR \qquad (0 \le r \le 1), \qquad (3.26)}
+
+\p{where #{p(r) = r}, #{q(r) = \frac{m^2}{r}}, and weight #{w(r) = r}, with self-adjoint b.c.s #{R(1) = 0} and bounded at #{R(0)}, since #{p(0) = 0} is a regular singular point.}

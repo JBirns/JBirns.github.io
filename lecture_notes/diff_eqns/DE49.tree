@@ -1,0 +1,8 @@
+\title{Generalisation of Abel’s theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Abel’s theorem still holds for solutions of #{n^{\text{th}}} order linear homogeneous ODEs. Such an equation can always be written as a system of first order equations:}
+
+##{\underbrace{\begin{pmatrix} y \\ y' \\ \vdots \\ y^{(n-1)} \end{pmatrix}'}_{\mathbf{Y}'} + \mathsf{A}\mathbf{Y} = \mathbf{0} \quad \text{(see Topic 5)}.}

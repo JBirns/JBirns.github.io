@@ -1,0 +1,13 @@
+\title{Spatial separation for the drum}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Now try #{V(r,\theta) = R(r)\Theta(\theta)} in (3.22):}
+
+##{\begin{gathered}
+\Theta'' + \mu\Theta = 0, \qquad (3.23)\\
+r^2R'' + rR' + (\lambda r^2 - \mu)R = 0, \qquad (3.24)
+\end{gathered}}
+
+\p{where #{\lambda}, #{\mu} are separation constants.}

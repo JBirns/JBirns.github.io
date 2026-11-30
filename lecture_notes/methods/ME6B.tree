@@ -1,0 +1,24 @@
+\title{Brownian motion (random walk)}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{(Einstein’s derivation.) Gas particles are diffusing by scattering every #{\Delta t}, with probability density function #{p(\xi)} of moving distance #{\xi}, with}
+
+##{\langle\xi\rangle = \int p(\xi)\,\xi\,d\xi = 0.}
+
+\p{Suppose the PDF after #{N\Delta t} steps is #{P_{N\Delta t}(x)}; then for the #{(N+1)\Delta t} step,}
+
+##{\begin{aligned}
+P_{(N+1)\Delta t}(x) &= \int_{-\infty}^\infty p(\xi)P_{N\Delta t}(x - \xi)\,d\xi \\
+&\approx \int_{-\infty}^\infty p(\xi)\left[P_{N\Delta t}(x) + P'_{N\Delta t}(x)(-\xi) + P''_{N\Delta t}(x)\frac{\xi^2}{2} + \cdots\right]d\xi \\
+&= P_{N\Delta t}(x) - P'_{N\Delta t}(x)\underbrace{\langle\xi\rangle}_{\text{mean} = 0} + P''_{N\Delta t}(x)\underbrace{\frac{\langle\xi^2\rangle}{2}}_{\text{variance}} + \cdots,
+\end{aligned}}
+
+\p{by Taylor expanding and using #{\int p(\xi)\,d\xi = 1}. Identifying #{P_{N\Delta t}(x) = P(x, N\Delta t)}, we have}
+
+##{P(x, (N+1)\Delta t) - P(x, N\Delta t) = \frac{\partial^2}{\partial x^2}P(x, N\Delta t)\frac{\langle\xi^2\rangle}{2}.}
+
+\p{Assuming #{\frac{\langle\xi^2\rangle}{2} = D\Delta t}, then as #{\Delta t \to 0} we find}
+
+##{\frac{\partial P}{\partial t} = D\frac{\partial^2P}{\partial x^2}. \qquad (4.4)}

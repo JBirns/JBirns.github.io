@@ -1,0 +1,36 @@
+\title{Discrete equations}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider #{5\frac{dy}{dx} - 3y = 0} with #{y(0) = y_0} (#{\implies y(x) = y_0e^{3x/5}}). Now approximate the equation by a discrete form at #{\lbrace x_n\rbrace } where #{x_n = nh}:}
+
+##{\frac{dy}{dx}\Big|_{x_n} \approx \frac{y_{n+1} - y_n}{h} \quad \text{``Forward Euler scheme''}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
+\draw[->] (0,0) -- (5,0) node[right] {$x$};
+\draw[->] (0,0) -- (0,2.4) node[above] {$y$};
+\draw[thick] (0,0.7) -- (0.8,0.8) -- (1.6,1.0) -- (2.4,1.4);
+\fill (0,0.7) circle (1.3pt) node[left] {$y_0$};
+\fill (0.8,0.8) circle (1.3pt) node[below right] {$y_1$};
+\fill (1.6,1.0) circle (1.3pt) node[below right] {$y_2$};
+\fill (2.4,1.4) circle (1.3pt);
+\draw (0.8,0.07) -- (0.8,-0.07) node[below] {$x_1$};
+\draw (1.6,0.07) -- (1.6,-0.07) node[below] {$x_2$};
+\draw (2.4,0.07) -- (2.4,-0.07) node[below] {$x_3$};
+\draw (3.2,0.07) -- (3.2,-0.07) node[below] {$x_4$};
+\node[below left] at (0,0) {$x_0$};
+\draw[|-|] (0,-0.75) -- (0.8,-0.75) node[midway, below] {\small $h$};
+\end{tikzpicture}}
+
+##{\frac{5(y_{n+1} - y_n)}{h} - 3y_n = 0 \implies y_{n+1} = \Big( 1 + \frac{3h}{5} \Big)y_n}
+
+\p{(an example of a \em{recurrence relation}). So}
+
+##{y_n = \Big( 1 + \frac{3h}{5} \Big)y_{n-1} = \Big( 1 + \frac{3h}{5} \Big)^2y_{n-2} = \cdots = \Big( 1 + \frac{3h}{5} \Big)^ny_0.}
+
+\p{It follows that #{y_n = y_0\big( 1 + \frac{3x_n}{5n} \big)^n}. If we take #{x_n \to x}, i.e. take #{n} steps from #{x = 0} to #{x}, as #{n \to \infty},}
+
+##{\lim_{n \to \infty} y_n = \lim_{n \to \infty} y_0\Big( 1 + \frac{3x}{5n} \Big)^n = y_0\exp\Big( \frac{3x}{5} \Big)}
+
+\p{(agrees with the continuous solution).}

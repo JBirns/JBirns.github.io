@@ -3,66 +3,17 @@
 \author{JB00}
 \import{macros}
 
-\p{\strong{3.1 Waves on an elastic string}}
-
-\p{Consider small displacements on a stretched string with fixed ends at #{x = 0} and #{x = L}, with boundary conditions}
-
-##{\text{B.C.s:}\quad y(0,t) = y(L,t) = 0 \qquad (3.1)}
-
-\p{and initial conditions (I.C.s)}
-
-##{\text{I.C.s:}\quad y(x,0) = p(x) \quad\text{and}\quad \frac{\partial y}{\partial t}(x,0) = q(x). \qquad (3.2)}
+\transclude{ME5X}
 
 \transclude{ME1S}
 
-\p{\strong{3.2 Separation of variables}}
+\transclude{ME5Y}
 
-\p{We wish to solve the wave equation (3.4) subject to b.c.s (3.1) and i.c.s (3.2). Consider possible solutions of \em{separable form} (ansatz)}
-
-##{y(x,t) = X(x)T(t). \qquad (3.5)}
-
-\p{Substitute in (3.4), #{\frac{1}{c^2}\ddot y = y''}:}
-
-##{\frac{1}{c^2}X\ddot T = X''T \implies \frac{1}{c^2}\frac{\ddot T}{T} = \frac{X''}{X}.}
-
-\p{But #{\ddot T/T} depends only on #{t} and #{X''/X} only on #{x}! #{\implies} both sides are constant #{= -\lambda}:}
-
-##{\begin{aligned}
-X'' + \lambda X &= 0, \qquad (3.6)\\
-\ddot T + \lambda c^2T &= 0. \qquad (3.7)
-\end{aligned}}
-
-\p{\strong{3.3 Boundary conditions and normal modes}}
-
-\p{There are three possibilities for #{\lambda} (#{-}ve, #{0}, #{+}ve) in the spatial ODE (3.6), but restricted by (3.1).}
-
-\ul{
-\li{\p{\strong{(i)} #{\lambda < 0}: take #{\chi^2 = -\lambda}; then}
-##{X(x) = Ae^{\chi x} + Be^{-\chi x} = \tilde A\cosh(\chi x) + \tilde B\sinh(\chi x),}
-\p{but #{X(0) = X(L) = 0 \implies \tilde A = \tilde B = 0} (only the trivial solution).}}
-\li{\strong{(ii)} #{\lambda = 0}: then #{X(x) = Ax + B \implies A = B = 0} by (3.1).}
-\li{\p{\strong{(iii)} #{\lambda > 0}: then #{X(x) = A\cos\sqrt\lambda\,x + B\sin\sqrt\lambda\,x}. Hence the b.c.s (3.1) imply #{A = 0}, #{B\sin\sqrt\lambda L = 0}, with #{\sqrt\lambda L = n\pi}, so}
-##{X_n(x) = B_n\sin\frac{n\pi x}{L}, \qquad \lambda_n = \left(\frac{n\pi}{L}\right)^2, \quad n > 0, \qquad (3.8)}
-\p{i.e. the eigenfunctions and eigenvalues of the system.}}
-}
+\transclude{ME5Z}
 
 \transclude{ME1T}
 
-\p{\strong{3.4 Initial conditions and temporal solution}}
-
-\p{Substitute the eigenvalues #{\lambda_n = \left(\frac{n\pi}{L}\right)^2} into the time ODE (3.7):}
-
-##{\ddot T + \frac{n^2\pi^2c^2}{L^2}T = 0,}
-
-\p{which has solutions}
-
-##{T_n(t) = C_n\cos\frac{n\pi ct}{L} + D_n\sin\frac{n\pi ct}{L}. \qquad (3.9)}
-
-\p{Thus a specific solution to (3.4), satisfying (3.1), is}
-
-##{y_n(x,t) = T_n(t)X_n(x) = \left(C_n\cos\frac{n\pi ct}{L} + D_n\sin\frac{n\pi ct}{L}\right)\sin\frac{n\pi x}{L}}
-
-\p{(we can absorb #{B_n} into #{C_n} and #{D_n}).}
+\transclude{ME60}
 
 \transclude{ME1U}
 
@@ -74,112 +25,25 @@ X'' + \lambda X &= 0, \qquad (3.6)\\
 
 \transclude{ME1Y}
 
-\p{\strong{3.5 Oscillation energy}}
-
-\p{A vibrating string has kinetic energy due to its motion (e.g. for a particle #{\frac12mv^2}),}
-
-##{\mathrm{KE} = \frac12\mu\int_0^L\left(\frac{\partial y}{\partial t}\right)^2dx,}
-
-\p{and potential energy due to stretching #{\Delta x} (arc length #{s}, #{ds^2 = dx^2 + dy^2}):}
-
-##{\mathrm{PE} = T\Delta x = T\int_0^L\left(\sqrt{1 + \left(\frac{\partial y}{\partial x}\right)^2} - 1\right)dx \approx \frac12T\int_0^L\left(\frac{\partial y}{\partial x}\right)^2dx \quad\text{for } \left|\frac{dy}{dx}\right| \ll 1.}
+\transclude{ME61}
 
 \transclude{ME1Z}
 
-\p{\strong{3.6 Wave reflection and transmission}}
-
-\p{Recall the travelling wave solution (3.12). A simple \em{harmonic} travelling wave is}
-
-##{y = \operatorname{Re}\left[Ae^{i\omega(t - x/c)}\right] = |A|\cos\left(\omega\left(t - \frac xc\right) + \phi\right)}
-
-\p{(assume the real part), where the \em{phase} is #{\phi = \arg A} and the wavelength is #{2\pi c/\omega}.}
-
-\p{Consider a density discontinuity on the string at #{x = 0}, with}
-
-##{\mu = \begin{cases}\mu_- & \text{for } x < 0 \implies c_- = \sqrt{T/\mu_-},\\ \mu_+ & \text{for } x > 0 \implies c_+ = \sqrt{T/\mu_+},\end{cases}}
-
-\p{assuming constant tension. Consider an incident wave #{Ae^{i\omega(t - x/c_-)}} on the junction.}
-
-\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
-\draw (-4.5,0) -- (4.5,0);
-\draw (0,-0.25) -- (0,0.25);
-\node[below] at (0,-0.25) {$0$};
-\node[above] at (-1,0.1) {$\mu_-, c_-$};
-\node[above] at (1,0.1) {$\mu_+, c_+$};
-\draw[->,thick] plot[domain=-4.3:-2.2,samples=60] (\x,{1.2+0.12*sin(720*\x)}) -- (-2,1.2);
-\node[above] at (-3.2,1.4) {$Ae^{i\omega(t - x/c_-)}$};
-\draw[<-,thick] (-4.5,-1.2) -- plot[domain=-4.3:-2.2,samples=60] (\x,{-1.2+0.12*sin(720*\x)});
-\node[below] at (-3.3,-1.45) {$Be^{i\omega(t + x/c_-)}$};
-\node[below] at (-3.3,-2.05) {reflected wave};
-\draw[->,thick] plot[domain=2.2:3.8,samples=50] (\x,{-1.2+0.12*sin(720*\x)}) -- (4,-1.2);
-\node[below] at (3.1,-1.45) {$De^{i\omega(t - x/c_+)}$};
-\node[below] at (3.1,-2.05) {transmitted wave};
-\end{tikzpicture}}
+\transclude{ME62}
 
 \transclude{ME20}
 
 \transclude{ME21}
 
-\p{\strong{3.7 Wave equation in 2D plane polars}}
+\transclude{ME63}
 
-\p{The 2D wave equation for #{u(r,\theta,t)} becomes}
+\transclude{ME64}
 
-##{\frac{1}{c^2}\frac{\partial^2u}{\partial t^2} = \nabla^2u, \qquad (3.17)}
+\transclude{ME65}
 
-\p{with b.c.s at #{r = 1} on the unit disc (drum),}
+\transclude{ME66}
 
-##{u(1,\theta,t) = 0 \quad \forall t \quad\text{(fixed rim)}, \qquad (3.18)}
-
-\p{and i.c.s for #{t = 0},}
-
-##{u(r,\theta,0) = \phi(r,\theta), \qquad \frac{\partial u}{\partial t}(r,\theta,0) = \psi(r,\theta). \qquad (3.19)}
-
-\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1.1]
-\draw (0,0) circle (1);
-\draw[->] (-1.4,0) -- (1.5,0);
-\draw[->] (0,-1.3) -- (0,1.4);
-\draw (0,0) -- (40:1);
-\draw (0.3,0) arc[start angle=0, end angle=40, radius=0.3];
-\node at (20:0.48) {\small$\theta$};
-\node[above left] at (40:0.6) {$r$};
-\end{tikzpicture}}
-
-\p{\strong{Temporal separation}}
-
-\p{Substitute #{u(r,\theta,t) = T(t)V(r,\theta)} (3.20) into (3.17):}
-
-##{\ddot T + \lambda c^2T = 0, \qquad (3.21)}
-
-##{\nabla^2V + \lambda V = 0, \qquad (3.22)}
-
-\p{which in polars is}
-
-##{\frac{\partial^2V}{\partial r^2} + \frac1r\frac{\partial V}{\partial r} + \frac{1}{r^2}\frac{\partial^2V}{\partial\theta^2} + \lambda V = 0.}
-
-\p{\strong{Spatial separation}}
-
-\p{Now try #{V(r,\theta) = R(r)\Theta(\theta)} in (3.22):}
-
-##{\begin{gathered}
-\Theta'' + \mu\Theta = 0, \qquad (3.23)\\
-r^2R'' + rR' + (\lambda r^2 - \mu)R = 0, \qquad (3.24)
-\end{gathered}}
-
-\p{where #{\lambda}, #{\mu} are separation constants.}
-
-\p{\strong{Polar solution}}
-
-\p{The configuration implies periodic b.c.s #{\Theta(0) = \Theta(2\pi)}, with #{\mu > 0}, so the eigenvalues are #{\mu = m^2}, #{m \in \mathbb{Z}}, with solution}
-
-##{\Theta_m(\theta) = A_m\cos m\theta + B_m\sin m\theta, \quad m \ge 0. \qquad (3.25)}
-
-\p{\strong{Radial equation}}
-
-\p{Divide (3.24) by #{r} to bring it to SL form (2.7) with #{\mu = m^2}:}
-
-##{\frac{d}{dr}(rR') - \frac{m^2}{r}R = -\lambda rR \qquad (0 \le r \le 1), \qquad (3.26)}
-
-\p{where #{p(r) = r}, #{q(r) = \frac{m^2}{r}}, and weight #{w(r) = r}, with self-adjoint b.c.s #{R(1) = 0} and bounded at #{R(0)}, since #{p(0) = 0} is a regular singular point.}
+\transclude{ME67}
 
 \p{\strong{3.8 Bessel’s equation}}
 
@@ -216,37 +80,11 @@ r^2R'' + rR' + (\lambda r^2 - \mu)R = 0, \qquad (3.24)
 
 \transclude{ME29}
 
-\p{\strong{3.9 2D wave equation (continued): vibrating drum}}
-
-\p{From §3.8, the radial solutions to (3.26) become}
-
-##{R_m(r) = R_m(\sqrt\lambda\,r) = AJ_m(\sqrt\lambda\,r) + BY_m(\sqrt\lambda\,r).}
-
-\p{Impose b.c.s:}
-
-\ul{
-\li{regularity at #{r = 0 \implies B = 0} by (3.31);}
-\li{unit disc #{r = 1}, with #{R = 0}, implies #{J_m(\sqrt\lambda) = 0}.}
-}
-
-\p{But these zeros occur at #{j_{mn}} (#{\approx \tilde j_{mn} = n\pi + \frac{m\pi}{2} - \frac\pi4}). So our eigenvalues must be}
-
-##{\lambda_{mn} = j_{mn}^2. \qquad (3.34)}
-
-\p{With the polar mode (3.25) the spatial solution is}
-
-##{Y_{mn}(r,\theta) = \Theta_m(\theta)R_{mn}(\sqrt{\lambda_{mn}}\,r) = (A_{mn}\cos m\theta + B_{mn}\sin m\theta)J_m(j_{mn}r). \qquad (3.35)}
-
-\p{The temporal solutions to (3.21), #{\ddot T = -\lambda c^2T}, are #{T_{mn}(t) = \cos(j_{mn}ct)} and #{\sin(j_{mn}ct)}, with coefficients #{A, B} and #{C, D} respectively.}
+\transclude{ME68}
 
 \transclude{ME2A}
 
-\p{Now impose the initial conditions (3.19) at #{t = 0}:}
-
-##{\begin{aligned}
-u(r,\theta,0) = \phi(r,\theta) &= \sum_{m=0}^\infty\sum_{n=1}^\infty J_m(j_{mn}r)(A_{mn}\cos m\theta + B_{mn}\sin m\theta), \qquad (3.37)\\
-\frac{\partial u}{\partial t}(r,\theta,0) = \psi(r,\theta) &= \sum_{m=0}^\infty\sum_{n=1}^\infty j_{mn}c\,J_m(j_{mn}r)(C_{mn}\cos m\theta + D_{mn}\sin m\theta).
-\end{aligned}}
+\transclude{ME69}
 
 \transclude{ME2B}
 

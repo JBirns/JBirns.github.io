@@ -1,0 +1,10 @@
+\title{Setting up Green’s functions}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We wish to solve the inhomogeneous ODE (§2.1) on #{a \le x \le b},}
+
+##{\mathcal{L}y \equiv \alpha(x)y'' + \beta(x)y' + \gamma(x)y = f(x), \qquad (7.6)}
+
+\p{where #{f} is the source, with #{\alpha \ne 0}, #{\beta}, #{\gamma} continuous and bounded, and homogeneous b.c.s #{y(a) = y(b) = 0}.}

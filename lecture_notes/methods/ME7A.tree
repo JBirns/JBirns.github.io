@@ -1,0 +1,12 @@
+\title{Second order linear PDE classification}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In 2D, the general second order linear PDE is}
+
+##{\mathcal{L}\phi \equiv a(x,y)\phi_{xx} + 2b(x,y)\phi_{xy} + c(x,y)\phi_{yy} + d(x,y)\phi_x + e(x,y)\phi_y + f(x,y)\phi = 0.}
+
+\p{The \em{principal part} is given by}
+
+##{\sigma_p(x,y,k_x,k_y) \equiv \mathbf{k}^TA\mathbf{k} = \begin{pmatrix}k_x & k_y\end{pmatrix}\begin{pmatrix}a(x,y) & b(x,y)\\ b(x,y) & c(x,y)\end{pmatrix}\begin{pmatrix}k_x\\ k_y\end{pmatrix}. \qquad (9.11)}

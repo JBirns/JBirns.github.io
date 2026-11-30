@@ -1,0 +1,14 @@
+\title{Temporal separation for the drum}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Substitute #{u(r,\theta,t) = T(t)V(r,\theta)} (3.20) into (3.17):}
+
+##{\ddot T + \lambda c^2T = 0, \qquad (3.21)}
+
+##{\nabla^2V + \lambda V = 0, \qquad (3.22)}
+
+\p{which in polars is}
+
+##{\frac{\partial^2V}{\partial r^2} + \frac1r\frac{\partial V}{\partial r} + \frac{1}{r^2}\frac{\partial^2V}{\partial\theta^2} + \lambda V = 0.}

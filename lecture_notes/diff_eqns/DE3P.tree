@@ -1,0 +1,9 @@
+\title{Linear first-order ODEs: terminology}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\em{Linear}: the dependent variable (e.g. #{y}) and its derivatives only appear linearly.}
+\li{\em{First-order}: the highest derivative of #{y} that appears is #{\frac{dy}{dx}}.}
+}

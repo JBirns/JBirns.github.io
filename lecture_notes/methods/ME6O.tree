@@ -1,0 +1,14 @@
+\title{Constructing #{G}: homogeneous solutions and boundary conditions}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Assume two independent homogeneous solutions #{y_1(x)}, #{y_2(x)} are known. For #{a \le x < \xi}, #{G_1(x,\xi) = Ay_1(x) + By_2(x)} s.t. #{Ay_1(a) + By_2(a) = 0} (i.e. choose suitable #{A}, #{B}). This defines a complementary function (2.3) #{y_-(x)} s.t. #{y_-(a) = 0}:}
+
+##{G_1 = Cy_-(x) \quad\text{with } y_-(a) = 0. \qquad (7.14)}
+
+\p{For #{\xi < x \le b}, similarly find}
+
+##{G_2 = Dy_+(x) \quad\text{with } y_+(b) = 0, \qquad (7.15)}
+
+\p{where #{y_+(x)} is a complementary function (2.3).}

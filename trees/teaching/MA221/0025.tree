@@ -10,8 +10,26 @@
   for #{\lambda\geq 0}, provided that we know, in the case #{\lambda<0} there is no eigenvalue. 
 }
 
-\answer{
-  \p{
-
-  }
-}
+%\answer{
+%  \p{
+%    If #{\lambda=0} then #{y''=0} and solving simply gives #{y=A+Bx,y'=B} and so by the boundary conditions, #{y'(0)=B=0}. #{y(x)=A} always works as a solution so this is always an eigenfunction. The eigenvalue will be 0 since #{\frac{d^2}{dx^2}(A)=0}. 
+%  }
+%
+%  \p{
+%    If #{\lambda >0} then 
+%    ##{y(x)=A\cos(\sqrt \lambda x) +B\sin (\sqrt \lambda x)}
+%    For convenience now write #{k=\sqrt \lambda}. Then we also have
+%    ##{y'=-Ak\sin(kx) +Bk\cos (kx)}
+%    Using the boundary condition #{y'(0)=0}, we get #{Bk=0} and so 
+%    ##{y=A\cos(kx),\qquad y'=-Ak\sin(kx)}
+%  }
+%
+%  \p{
+%    Our second boundary condition is #{y'(2)=0}, and so we have 
+%    ##{-Ak\sin(2k)=0}
+%    Any non-zero solution requires #{A\neq 0} and so we need #{\sin(2k)=0}. Therefore #{k=\frac{n\pi}{2}} where #{n} is an integer and given we need #{k>0} we also have #{n>0}. Thus our eigenvalues are 
+%    ##{\lambda_n=\frac{n^2\pi^2}{4}, \, n=0,1,2,\dots}
+%    and the associated eigenfunctions are
+%    ##{y_n=A\cos(\frac{n\pi x}{2}), \, A\neq 0, n=0,1,2,\dots}
+%  }
+%}

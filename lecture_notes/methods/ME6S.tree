@@ -1,0 +1,15 @@
+\title{Green’s functions for higher-order ODEs}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{\mathcal{L}y = f(x)} is #{n}th order (e.g. #{\alpha(x)\frac{d^ny}{dx^n}}) with homogeneous b.c.s, then we can generalise the Green’s function #{\mathcal{L}G(x,\xi) = \delta(x - \xi)} with properties:}
+
+\ul{
+\li{\strong{(i)} [1 & 2.] #{G_1}, #{G_2} homogeneous solutions satisfying the homogeneous b.c.s;}
+\li{\strong{(ii)} [3.] continuity: #{G_1 = G_2}, #{G_1' = G_2'}, …, #{G_1^{(n-2)} = G_2^{(n-2)}} at #{x = \xi};}
+\li{\p{\strong{(iii)} [4.] jump in the #{(n-1)}th derivative:}
+##{\big[G^{(n-1)}\big]_{\xi_-}^{\xi_+} = G_2^{(n-1)}\big|_{\xi_+} - G_1^{(n-1)}\big|_{\xi_-} = \frac{1}{\alpha(\xi)}.}}
+}
+
+\p{(Example sheet 3, questions 3, 4.)}

@@ -1,0 +1,20 @@
+\title{Constructing #{G(t,\tau)}: initial value problems}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Solve #{\mathcal{L}y = f(t)} for #{t \ge a} with}
+
+##{y(a) = y'(a) = 0, \qquad (7.24)}
+
+\p{using #{G(t,\tau)} satisfying #{\mathcal{L}G = \delta(t - \tau)} with the same i.c.s.}
+
+\ul{
+\li{\p{For #{t < \tau}, #{G_1 = Ay_1(t) + By_2(t)} with}
+##{Ay_1(a) + By_2(a) = 0, \qquad Ay_1'(a) + By_2'(a) = 0,}
+\p{which forces #{y_1y_2' - y_2y_1' = 0} at #{a} unless #{A = B = 0}.
+So #{G_1(t,\tau) = 0}, #{a \le t < \tau}, i.e. no change until the impulse at #{t = \tau}.}}
+\li{\p{For #{t > \tau}: by #{G} continuous (7.12), #{G(\tau,\tau) = 0}, so choose #{G_2 = Dy_+(t)}, #{y_+(t) = Ay_1(t) + By_2(t)} s.t. #{y_+(\tau) = 0}. But by the discontinuity in #{G'} (7.13):}
+##{\big[G'\big]_{\tau_-}^{\tau_+} = G_2'(\tau,\tau) - G_1'(\tau,\tau) = G_2'(\tau,\tau) = Dy_+'(\tau) = \frac1{\alpha(\tau)},}
+\p{i.e. #{Ay_1'(\tau) + By_2'(\tau) = \frac1{\alpha(\tau)} \implies D(\tau) = \frac{1}{\alpha(\tau)y_+'(\tau)}} (or solve for #{A}, #{B}).}}
+}

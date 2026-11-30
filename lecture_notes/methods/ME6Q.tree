@@ -1,0 +1,19 @@
+\title{Why the jump condition for #{G'} at #{x = \xi}?}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Integrate #{\mathcal{L}G = \delta(x - \xi)} across #{x = \xi}:}
+
+##{\begin{aligned}
+\text{LHS} &= \int_{\xi_-}^{\xi_+}\mathcal{L}G\,dx = \int_{\xi_-}^{\xi_+}\Big(\underbrace{\alpha G'' + \beta G'}_{\text{IBP}} + \gamma G\Big)\,dx \\
+&= \alpha(\xi)\big[G'\big]_{\xi_-}^{\xi_+} + \underbrace{(\beta - \alpha')\big[G\big]_{\xi_-}^{\xi_+}}_{0 \text{ by cty (7.16)}} + \underbrace{\int_{\xi_-}^{\xi_+}(\gamma - \beta' + \alpha'')G\,dx}_{= 0 \text{ by cty as } \xi_+ \to \xi_-},
+\end{aligned}}
+
+\p{where #{\alpha} moves out of the bracket by continuity, and}
+
+##{\text{RHS} = \int_{\xi_-}^{\xi_+}\delta(x - \xi)\,dx = 1.}
+
+\p{Thus #{[G']_{\xi_-}^{\xi_+} = \frac1{\alpha(\xi)}}, so}
+
+##{Dy_+'(\xi) - Cy_-'(\xi) = \frac{1}{\alpha(\xi)}. \qquad (7.17)}

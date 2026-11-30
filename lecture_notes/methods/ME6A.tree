@@ -1,0 +1,14 @@
+\title{Physical origin of the heat equation}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The diffusion equation applies to processes that “diffuse” due to spatial gradients. An early example was \em{Fick’s law}, with flux #{\mathbf{J} = -D\nabla c} with concentration #{c} and diffusion coefficient #{D}. For heat flow we have \em{Fourier’s law}:}
+
+##{\mathbf{q} = -k\nabla\theta, \qquad (4.1)}
+
+\p{where #{\mathbf{q}} is the heat flux, #{k} the thermal conductivity and #{\theta = T} the temperature. In a volume #{V}, the overall heat energy #{Q} is}
+
+##{Q = \int c_V\rho\,\theta\,dV, \qquad (4.2)}
+
+\p{where #{c_V} is the specific heat and #{\rho} the mass density.}
