@@ -1,0 +1,11 @@
+\title{Sturm–Liouville form}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The eigenvalue problem (2.6) greatly simplifies if #{\mathcal{L}} is \em{self-adjoint}, i.e. it can be expressed in \em{Sturm–Liouville form} (SL form):}
+
+##{\mathcal{L}y \equiv -(py')' + qy = \lambda wy, \qquad (2.7)}
+
+\p{where the \em{weight function} #{w(x)} is non-negative, #{w(x) \ge 0} #{\forall x}.}

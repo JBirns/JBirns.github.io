@@ -24,6 +24,6 @@
 ##{\frac{g(z)}{h(z)} = \frac{g(a)}{h'(a)(z - a)\tilde{h}(z)} + \underbrace{\frac{\tilde{g}(z)}{h'(a)\tilde{h}(z)}}_{\text{holomorphic at } a}.}
 \p{Applying (i) to #{\frac{g(a)}{h'(a)(z - a)\tilde{h}(z)}}, we see that}
 ##{\operatorname{Res}_{z=a} f(z) = \frac{g(a)}{h'(a)}.}
-\p{\em{Example:} #{f(z) = \frac{e^z}{z^2 + 1}} at #{z = i}: (ii) #{\Rightarrow} #{\operatorname{Res}_{z=i} f(z) = \frac{e^i}{2i}}.}}
+\p{\em{Example:} #{f(z) = \frac{e^z}{z^2 + 1}} at #{z = i}: (ii) #{\implies} #{\operatorname{Res}_{z=i} f(z) = \frac{e^i}{2i}}.}}
 \li{\strong{(iii)} If #{f(z) = \frac{g(z)}{(z - a)^k}}, #{g} holomorphic at #{a}. Then #{\operatorname{Res}_{z=a} f(z) = } coefficient of #{(z - a)^{k-1}} in the expansion of #{g}, i.e. #{\frac{g^{(k-1)}(a)}{(k - 1)!}}.}
 }

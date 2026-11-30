@@ -29,7 +29,7 @@
 
 ##{\frac{d\varepsilon}{dt} = \varepsilon\underbrace{\frac{df}{dy}(c)}_{\text{constant } k} = k\varepsilon \implies \varepsilon(t) = \varepsilon_0e^{kt}.}
 
-\p{For an autonomous ODE: #{f'(c) < 0 \Rightarrow} stable fixed point; #{f'(c) > 0 \Rightarrow} unstable fixed point.}
+\p{For an autonomous ODE: #{f'(c) < 0 \implies} stable fixed point; #{f'(c) > 0 \implies} unstable fixed point.}
 
 \transclude{DE1Y}
 

@@ -1,0 +1,7 @@
+\title{A sech approximation}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Verify (6.5), i.e. that #{\delta(x) = \lim_{n\to\infty}\frac n2\operatorname{sech}^2 nx}.}

@@ -1,0 +1,19 @@
+\title{Fourier transform of the Heaviside function}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+##{\tilde H(k) = \pi\delta(k) + \frac1{ik}. \qquad (8.25)}
+
+\proof{
+\p{A subtle derivation requiring the central value #{H(0) = \frac12}; then #{H(x) + H(-x) = 1} #{\forall x}, and #{H} is continuous at #{x = 0}. By (8.8) and (8.23),}
+
+##{\tilde H(k) + \tilde H(-k) = 2\pi\delta(k). \qquad (*)}
+
+\p{Recall (6.7): #{H'(x) = \delta(x)}, which implies}
+
+##{ik\tilde H(k) = 1 \qquad (\dagger)}
+
+\p{by (8.13) and (8.22). But #{k\delta(k) = 0}, so (#{*}) and (#{\dagger}) are only consistent if #{\tilde H(k) = \pi\delta(k) + \frac1{ik}}.}
+}

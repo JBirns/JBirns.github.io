@@ -1,0 +1,7 @@
+\title{A Legendre expansion}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Verify #{f(x) = \frac{15}{2}x^2 - \frac52 = P_0(x) + 5P_2(x)} using (2.26).}

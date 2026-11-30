@@ -12,7 +12,7 @@
 
 ##{\ddot{y} + \omega_0^2y = \sin\omega t \quad (\omega \neq \omega_0). \qquad (\dagger)}
 
-\p{Try the P.I. #{y_p(t) = C\sin\omega t} [no #{\cos\omega t} by inspection]. Substituting in (#{\dagger}): #{C(\omega_0^2 - \omega^2) = 1 \Rightarrow C = \frac{1}{\omega_0^2 - \omega^2}}.}
+\p{Try the P.I. #{y_p(t) = C\sin\omega t} [no #{\cos\omega t} by inspection]. Substituting in (#{\dagger}): #{C(\omega_0^2 - \omega^2) = 1 \implies C = \frac{1}{\omega_0^2 - \omega^2}}.}
 
 \p{Note: the limit as #{\omega \to \omega_0} does not exist. Add in a CF to regularise the limit #{\omega \to \omega_0}:}
 

@@ -13,7 +13,7 @@
 
 \p{Notice that if #{\gamma \subseteq \mathbb{C} \setminus \mathbb{R}_{\leq 0}}, then #{t \mapsto \operatorname{Arg}(\gamma(t))} gives a continuous choice of #{\theta}. More generally, if #{\gamma} lies in any slit plane #{\mathbb{C} \setminus \lbrace z : z/e^{i\alpha} \in \mathbb{R}_{\leq 0}\rbrace }, then #{\theta(t) := \alpha + \operatorname{Arg}\big( \frac{\gamma(t)}{e^{i\alpha}} \big)} will do.}
 
-\p{Our strategy is to subdivide #{\gamma} so that its pieces lie in slit planes, and so #{\theta} may be continuously defined on the pieces. #{\gamma} is continuous on #{[a, b]}, so uniformly continuous, and there exists #{\varepsilon > 0} such that #{|s - t| < \varepsilon \Rightarrow |\gamma(s) - \gamma(t)| < 2}. Subdividing #{a = a_0 < a_1 < \cdots < a_{n-1} < a_n = b} with #{a_{j+1} - a_j < 2\varepsilon}, then}
+\p{Our strategy is to subdivide #{\gamma} so that its pieces lie in slit planes, and so #{\theta} may be continuously defined on the pieces. #{\gamma} is continuous on #{[a, b]}, so uniformly continuous, and there exists #{\varepsilon > 0} such that #{|s - t| < \varepsilon \implies |\gamma(s) - \gamma(t)| < 2}. Subdividing #{a = a_0 < a_1 < \cdots < a_{n-1} < a_n = b} with #{a_{j+1} - a_j < 2\varepsilon}, then}
 
 ##{\Big| \gamma(t) - \gamma\Big( \frac{a_{j+1} + a_j}{2} \Big) \Big| < 2 \quad \forall t \in [a_j, a_{j+1}].}
 

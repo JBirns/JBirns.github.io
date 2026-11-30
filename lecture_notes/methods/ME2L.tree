@@ -1,0 +1,74 @@
+\title{Steady heat conduction}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{(I.e. (4.3) with #{\frac{\partial\phi}{\partial t} = 0 \implies} (5.1).) Consider a semi-infinite rectangular bar}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1]
+\draw[->] (0,0) -- (4.6,0) node[right] {$x$};
+\draw[->] (0,0) -- (0,2.4) node[above] {$y$};
+\fill[pattern=north east lines] (0,0) rectangle (3,1.5);
+\draw (0,0) rectangle (3,1.5);
+\draw (0,1.5) -- (2.2,3.0);
+\draw (3,1.5) -- (5.2,3.0);
+\draw (3,0) -- (5.2,1.5);
+\draw[->] (1.6,1.9) -- (3.2,3.0) node[above right] {$z$};
+\node[left] at (0,1.5) {$b$};
+\node[below] at (3,0) {$a$};
+\node[below left] at (0,0) {$0$};
+\node[right] at (5.4,2.3) {$\phi = 0$ (internal)};
+\node[right] at (5.4,1.6) {$\phi \to 0$ as $z \to \infty$ (cool)};
+\node[below] at (1.5,-0.4) {$\phi = 1$ at $z = 0$ (hot)};
+\end{tikzpicture}}
+
+\p{with b.c.s}
+
+##{\phi = 0 \text{ at } x = 0, a \text{ and } y = 0, b; \qquad \phi = 1 \text{ at } z = 0; \qquad \phi \to 0 \text{ as } z \to \infty.}
+
+\p{Solve for the eigenmodes successively:}
+
+\ul{
+\li{#{X'' = -\lambda_\ell X} with #{X(0) = X(a) = 0}: #{\lambda_\ell = \frac{\ell^2\pi^2}{a^2}}, #{X_\ell = \sin\frac{\ell\pi x}{a}}, #{\ell = 1, 2, \ldots};}
+\li{#{Y'' = -\lambda_mY}: #{\lambda_m = \frac{m^2\pi^2}{b^2}}, #{Y_m = \sin\frac{m\pi y}{b}}, #{m > 0};}
+\li{#{Z'' = \lambda_nZ = (\lambda_\ell + \lambda_m)Z = \pi^2\left(\frac{\ell^2}{a^2} + \frac{m^2}{b^2}\right)Z}, with b.c.s #{Z \to 0} as #{z \to \infty}.}
+}
+
+\p{So}
+
+##{Z_{\ell m} = \exp\left[-\left(\frac{\ell^2}{a^2} + \frac{m^2}{b^2}\right)^{1/2}\pi z\right],}
+
+\p{and our general solution (5.4) becomes}
+
+##{\phi(x,y,z) = \sum_{\ell,m}a_{\ell m}\sin\frac{\ell\pi x}{a}\sin\frac{m\pi y}{b}\exp\left[-\left(\frac{\ell^2}{a^2} + \frac{m^2}{b^2}\right)^{1/2}\pi z\right].}
+
+\p{Now fix #{a_{\ell m}} using #{\phi(x,y,0) = 1}, using the Fourier sine series coefficients (1.11):}
+
+##{\begin{aligned}
+a_{\ell m} &= \frac2b\int_0^b dy\,\frac2a\int_0^a dx\,1\cdot\sin\frac{\ell\pi x}{a}\sin\frac{m\pi y}{b} \\
+&= \frac{4}{\ell\pi}\cdot\frac{4}{m\pi} = \frac{16}{\pi^2\ell m} \qquad (\ell, m \text{ odd}),
+\end{aligned}}
+
+\p{using the square wave Fourier series (1.7) in each variable.
+So the heat flow solution is}
+
+##{\phi(x,y,z) = \sum_{\ell,m\text{ odd}}\frac{16}{\pi^2\ell m}\sin\frac{\ell\pi x}{a}\sin\frac{m\pi y}{b}\exp\left[-\left(\frac{\ell^2}{a^2} + \frac{m^2}{b^2}\right)^{1/2}\pi z\right].}
+
+\p{Cross section:}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
+\draw[->] (-0.3,0) -- (3.6,0);
+\draw[->] (0,-0.2) -- (0,2);
+\draw[thick] (0,1.4) -- (3,1.4) -- (3,0);
+\node[left] at (0,1.4) {$\phi$};
+\node[below] at (3,0) {$a$};
+\node[align=center,font=\small] at (2.4,1.85) {$z = 0$: all modes};
+\begin{scope}[xshift=4.6cm]
+\draw[->] (-0.3,0) -- (3.6,0);
+\draw[->] (0,-0.2) -- (0,2);
+\draw[thick] plot[domain=0:3,samples=40] (\x,{0.7*sin(60*\x)});
+\node[below] at (3,0) {$a$};
+\node[align=center,font=\small] at (2.2,1.55) {$z$ large: low $\ell, m$ dominate};
+\end{scope}
+\end{tikzpicture}}

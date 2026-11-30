@@ -1,0 +1,19 @@
+\title{#{\phi_x + 2\phi_y = ye^x}}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Solve #{\phi_x + 2\phi_y = ye^x} with #{\phi = \sin x} on #{y = x}.}
+
+\ul{
+\li{\strong{(i)} Characteristic equations: #{\frac{dx}{ds} = \alpha = 1}, #{\frac{dy}{ds} = \beta = 2}.  (#{*})}
+\li{\strong{(ii)} I.c.s on #{y = x}: take #{(x(t), y(t)) = (t, t)}.  (#{\dagger})}
+\li{\strong{(iii)} From (#{*}), #{x = s + c}, #{y = 2s + d}. So (#{\dagger}) #{s = 0}: #{x = t = c}, #{y = t = d}, so #{x = s + t}, #{y = 2s + t}.}
+\li{\p{\strong{(iv)} #{\frac{d\phi}{ds} = \gamma = ye^x = (2s + t)e^{s+t}}, with #{\phi = \sin t} at #{s = 0}. Note #{\frac{d}{ds}(2se^s) = 2e^s + 2se^s}. So}
+##{\phi(s,t) = (2s - 2 + t)e^{s+t} + \text{const}.}
+\p{But #{\phi(0,t) = \sin t = (t-2)e^t + \text{const}}, so}
+##{\phi(s,t) = (2s - 2 + t)e^{s+t} + \sin t + (2 - t)e^t.}}
+\li{\strong{(v)} Invert: #{s = y - x}, #{t = 2x - y}.}
+\li{\strong{(vi)} #{\phi(x,y) = (y - 2)e^x + (y - 2x + 2)e^{2x-y} + \sin(2x - y)}.}
+}

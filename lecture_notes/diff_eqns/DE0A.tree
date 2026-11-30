@@ -9,5 +9,31 @@
 ##{\frac{df}{dx} = F'(g(x))\frac{dg}{dx} = \frac{dF}{dg}\frac{dg}{dx}.}
 
 \proof{
-\p{See printed notes.}
+    \p{We have
+    ##{\begin{align*}
+        \frac{df}{dx}&=\lim_{h\to 0}\frac{F(g(x+h))-F(g(x))}{h}\\
+        &=\lim{h\to 0}\frac{F(g(x)+hg'(x)+o(h))-F(g(x))}{h}
+    \end{align*}}
+    where we assume that #{g} is differentiable. Now, if we write
+    ##{X=g(x)\qquad\text{and}\qquad H=hg'(x)+o(g)}
+    then
+    ##{\begin{align*}
+        F(g(x)+hg'(x)+o(h))&=F(X+H)\\
+        &=F(X)+HF'(x)+o(H)
+    \end{align*}}
+    so that 
+    ##{\begin{align*}
+        \frac{df}{dx}&=\lim_{h\to 0}\frac{[hg'(x)+o(h)]F'(X)+o(H)}{h}\\
+        &=g'(x)F'(X)+\lim{h\to 0}\frac{o(H)}{h}
+    \end{align*}
+    }
+    The final term on the RHS is zero. To see this consider the following two cases.
+    }
+
+    \p{\strong{Case 1: #{g'(x)\neq 0}.} In this case #{H=O(h)} but is certainly not #{o(h)} as #{h\to 0}. This means that for small enough #{h}, #{H} is proportional to #{h} and so a term of #{o(H)} goes to #{0} faster than than linearly in #{h} and so is #{o(h)} as #{h\to 0}.}
+
+    \p{\strong{Case 2: #{g'(x)=0}.} In this case #{H=o(h)} as #{h\to 0} and so goes to #{0} "faster" than #{h}. It follows that a term of #{o(H)} as #{H\to 0}
+    goes to zero "faster still" as #{h\to 0} and so is certainly #{o(h)}.}
+
+    \p{Thus we recover the chain rule.}
 }

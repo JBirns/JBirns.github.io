@@ -1,0 +1,11 @@
+\title{Canonical form}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Transforming to characteristic coordinates #{(u,v)} will set #{a = c = 0} in (9.11), so the PDE will take \em{canonical form}}
+
+##{\frac{\partial^2\phi}{\partial u\,\partial v} + \cdots = 0, \qquad (9.15)}
+
+\p{where #{\cdots} are lower order terms #{\phi_u}, #{\phi_v}, #{\phi} (explicit derivation in §9.4 of the Jozsa notes).}

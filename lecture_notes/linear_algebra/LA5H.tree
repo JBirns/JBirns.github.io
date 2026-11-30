@@ -9,13 +9,13 @@
 \p{Equivalently: #{\alpha} is diagonalisable #{\iff} there exist distinct #{\lambda_1, \ldots, \lambda_k \in F} s.t., with #{p(t) = \prod_{i=1}^k (t - \lambda_i)}, we have #{p(\alpha) = 0}.}
 
 \proof{
-\p{(#{\Rightarrow}) Suppose #{\alpha} is diagonalisable, with #{\lambda_1, \ldots, \lambda_k} the distinct evals. Let #{p(t) = \prod_{i=1}^k (t - \lambda_i)}. Let #{\mathcal{B}} be a basis of #{V} made of evecs of #{\alpha} (it is precisely the basis in which #{[\alpha]_{\mathcal{B}}} is diagonal). Then for #{v \in \mathcal{B}}, #{\alpha(v) = \lambda_iv} for some #{i \in \lbrace 1, \ldots, k\rbrace }, so #{(\alpha - \lambda_i\mathrm{Id})(v) = 0}, so}
+\p{(#{\implies}) Suppose #{\alpha} is diagonalisable, with #{\lambda_1, \ldots, \lambda_k} the distinct evals. Let #{p(t) = \prod_{i=1}^k (t - \lambda_i)}. Let #{\mathcal{B}} be a basis of #{V} made of evecs of #{\alpha} (it is precisely the basis in which #{[\alpha]_{\mathcal{B}}} is diagonal). Then for #{v \in \mathcal{B}}, #{\alpha(v) = \lambda_iv} for some #{i \in \lbrace 1, \ldots, k\rbrace }, so #{(\alpha - \lambda_i\mathrm{Id})(v) = 0}, so}
 
 ##{p(\alpha)(v) = \Big[ \prod_{j=1}^k (\alpha - \lambda_j\mathrm{Id}) \Big] (v) = 0,}
 
 \p{since the factors commute and one of the #{j}’s is #{i}. This means #{p(\alpha)(v) = 0} for all #{v \in \mathcal{B}}, so #{p(\alpha)(v) = 0} for all #{v \in V} since #{\mathcal{B}} is a basis; hence #{p(\alpha) = 0}.}
 
-\p{(#{\Leftarrow}) (Kernel lemma; Bézout’s theorem for prime polynomials.) Suppose that #{p(\alpha) = 0} for #{p(t) = \prod_{i=1}^k (t - \lambda_i)}, #{\lambda_i \neq \lambda_j} for #{i \neq j}. Let #{V_{\lambda_i} = \operatorname{Ker}(\alpha - \lambda_i\mathrm{Id})}. We claim}
+\p{(#{\impliedby}) (Kernel lemma; Bézout’s theorem for prime polynomials.) Suppose that #{p(\alpha) = 0} for #{p(t) = \prod_{i=1}^k (t - \lambda_i)}, #{\lambda_i \neq \lambda_j} for #{i \neq j}. Let #{V_{\lambda_i} = \operatorname{Ker}(\alpha - \lambda_i\mathrm{Id})}. We claim}
 
 ##{V = \bigoplus_{i=1}^k V_{\lambda_i}.}
 

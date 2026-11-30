@@ -1,0 +1,9 @@
+\title{Discontinuities}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{When #{f(x)} is discontinuous at #{x} (like Fourier series) the FT gives}
+
+##{\mathcal{F}^{-1}\big(\mathcal{F}(f)\big)(x) = \tfrac12\big(f(x_-) + f(x_+)\big). \qquad (8.7)}

@@ -1,0 +1,20 @@
+\title{Exponentials}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Show that #{f(x) = e^{-a|x|}}, #{a > 0}, has FT}
+
+##{\tilde f(k) = \frac{2a}{a^2 + k^2} \qquad (8.6)}
+
+\p{in 2 ways:}
+
+\ul{
+\li{\strong{(i)} integrate #{2\int_0^\infty e^{-ax}\cos kx\,dx} by parts twice;}
+\li{\strong{(ii)} integrate #{\int_0^\infty e^{-(a+ik)x}\,dx + \int_{-\infty}^0 e^{(a-ik)x}\,dx} directly.}
+}
+
+\p{Note if #{f(x) = \begin{cases} e^{-ax}, & x > 0,\\ 0, & x \le 0,\end{cases}} (#{a > 0}), then}
+
+##{\tilde f(k) = \frac1{ik + a}. \qquad (8.6a)}

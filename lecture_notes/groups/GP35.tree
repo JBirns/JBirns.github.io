@@ -41,7 +41,7 @@
 
 \ul{
 \li{\strong{(i)} #{(AB)^T = B^TA^T}: #{[(AB)^T]_{ij} = (AB)_{ji} = A_{jk}B_{ki}} and #{[B^TA^T]_{ij} = B^T_{ik}A^T_{kj} = B_{ki}A_{jk}}.}
-\li{\strong{(ii)} #{AA^T = I \iff A^TA = I}: (#{\Rightarrow}) #{A^TA = A^{-1}(AA^T)A = A^{-1}A = I}.}
+\li{\strong{(ii)} #{AA^T = I \iff A^TA = I}: (#{\implies}) #{A^TA = A^{-1}(AA^T)A = A^{-1}A = I}.}
 \li{\strong{(iii)} #{(A^T)^{-1} = (A^{-1})^T}, since #{I_n = (AA^{-1})^T = (A^{-1})^TA^T}.}
 \li{\strong{(iv)} #{\det(A^T) = \det A}.}
 }
@@ -50,7 +50,7 @@
 
 \transclude{GP3D}
 
-\p{Note #{1 = (\det A)^2 \Rightarrow \det A = \pm 1} if #{A \in O_n(\mathbb{R})}. So}
+\p{Note #{1 = (\det A)^2 \implies \det A = \pm 1} if #{A \in O_n(\mathbb{R})}. So}
 
 ##{\mathrm{Det} \colon O_n(\mathbb{R}) \to (\lbrace \pm 1\rbrace , \times), \quad A \mapsto \det A}
 

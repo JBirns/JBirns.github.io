@@ -1,0 +1,9 @@
+\title{Fourier sine series}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider the Fourier series with #{y(0) = y(1) = 0}, with #{y_n(x) = \sin n\pi x}. Here, from (1.11), we have}
+
+##{\delta(x - \xi) = 2\sum_{n=1}^\infty\sin n\pi\xi\,\sin n\pi x. \qquad (*)}

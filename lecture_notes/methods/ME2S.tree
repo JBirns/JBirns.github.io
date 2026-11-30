@@ -1,0 +1,7 @@
+\title{A unit sphere solution}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Show that #{f(\theta) = \sin^2\theta} yields the solution #{\Phi(r,\theta) = \frac23\left(1 - P_2(\cos\theta)r^2\right)}.}

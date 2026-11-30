@@ -1,0 +1,11 @@
+\title{Point initial condition}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{With i.c.s #{\theta(x,0) = \theta_0\delta(x)},}
+
+##{\theta(x,t) = \theta_0S_d(x,t) = \frac{\theta_0}{\sqrt{4\pi Dt}}e^{-\eta^2}, \qquad (10.4)}
+
+\p{where #{\eta = \frac{x}{2\sqrt{Dt}}} is the similarity parameter (4.5); i.e. for #{t \ge 0} it spreads smoothly as a Gaussian.}

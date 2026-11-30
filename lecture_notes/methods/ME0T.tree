@@ -1,0 +1,17 @@
+\title{Green’s function}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{From (1.22) with #{L = 1},}
+
+##{y(x) = \sum_{n=1}^\infty \frac{b_n}{\lambda_n}y_n(x) = \int_0^1 2\sum_{n=1}^\infty \frac{\sin n\pi x\,\sin n\pi\xi}{(n\pi)^2}f(\xi)\,d\xi,}
+
+\p{because #{b_n = 2\int_0^1 f(\xi)\sin n\pi\xi\,d\xi}. So}
+
+##{y(x) = \int_0^1 G(x,\xi)f(\xi)\,d\xi,}
+
+\p{where the \em{Green’s function} is}
+
+##{G(x,\xi) = 2\sum_{n=1}^\infty\frac{\sin n\pi x\,\sin n\pi\xi}{(n\pi)^2} = \begin{cases} x(1-\xi), & 0 \le x < \xi,\\ \xi(1-x), & \xi \le x < 1.\end{cases}}

@@ -1,0 +1,48 @@
+\title{Equation of motion of a string}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Assume #{\left|\frac{\partial y}{\partial x}\right| \ll 1} #{\forall x}. Then the tension #{T} is constant, and with #{\mu} the mass per unit length (linear mass density) and wave speed #{c = \sqrt{T/\mu}} (constant),}
+
+##{\frac{\partial^2y}{\partial t^2} = \frac{T}{\mu}\frac{\partial^2y}{\partial x^2} - g = c^2\frac{\partial^2y}{\partial x^2} - g. \qquad (3.3)}
+
+\p{Assuming gravity is negligible we have the one-dimensional \em{wave equation} (#{\ddot y = c^2y''}):}
+
+##{\frac{1}{c^2}\frac{\partial^2y}{\partial t^2} = \frac{\partial^2y}{\partial x^2}. \qquad (3.4)}
+
+\proof{
+\p{Balance forces on the segment #{(x, x+\delta x)} and take #{\delta x \to 0}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1.1]
+\draw[->] (-0.2,0) -- (6,0);
+\draw[->] (0,-0.2) -- (0,2.2);
+\draw[thick] plot[domain=0:5,samples=60] (\x,{1.6*sin(36*\x)});
+\fill (1.5,{1.6*sin(54)}) circle (0.08);
+\fill (2.4,{1.6*sin(86.4)}) circle (0.08);
+\draw[dashed] (1.5,0) -- (1.5,{1.6*sin(54)});
+\draw[dashed] (2.4,0) -- (2.4,{1.6*sin(86.4)});
+\draw[->,thick] (1.5,{1.6*sin(54)}) -- ++(-0.8,-0.62) node[left] {$T_1$};
+\draw[->,thick] (2.4,{1.6*sin(86.4)}) -- ++(0.9,0.12) node[right] {$T_2$};
+\draw[dotted] (1.5,{1.6*sin(54)}) -- ++(-0.9,0);
+\node at (0.95,1.13) {\small$\theta_1$};
+\draw[->] (1.95,1.45) -- (1.95,0.95) node[below] {$F_g$};
+\node[below] at (1.5,0) {$x$};
+\node[below] at (2.4,0) {$x+\delta x$};
+\node[below] at (0,0) {$0$};
+\node[below] at (5,0) {$L$};
+\end{tikzpicture}}
+
+\p{Since #{\left|\frac{\partial y}{\partial x}\right| \ll 1}, #{\theta_1}, #{\theta_2} are small.}
+
+\p{(#{\rightarrow}) #{T_1\cos\theta_1 = T_2\cos\theta_2}, but #{\cos\theta \approx 1 - \frac12\theta^2 + \cdots} for small #{\theta}, so #{T_1 \approx T_2 = T}. Hence the tension #{T} is constant, independent of #{x}, up to #{O\left(\left|\frac{\partial y}{\partial x}\right|^2\right)}.}
+
+\p{(#{\uparrow}) First find #{F_T}, then resolve:}
+
+##{F_T = T_2\sin\theta_2 - T_1\sin\theta_1 \approx T\left(\left.\frac{\partial y}{\partial x}\right|_{x+\delta x} - \left.\frac{\partial y}{\partial x}\right|_x\right) = T\frac{\partial^2y}{\partial x^2}\delta x}
+
+\p{for small angles. Thus}
+
+##{F = ma = \mu\,\delta x\frac{\partial^2y}{\partial t^2} = F_T + F_g = T\frac{\partial^2y}{\partial x^2}\delta x - g\mu\,\delta x.}
+}

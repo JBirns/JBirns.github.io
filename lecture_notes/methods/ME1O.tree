@@ -1,0 +1,26 @@
+\title{Eigenfunction expansion of Green’s function}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The solution (2.28) can be written}
+
+##{y(x) = \int_a^b G(x,\xi)f(\xi)\,d\xi, \qquad (2.31)}
+
+\p{where}
+
+##{G(x,\xi) = \sum_{n=1}^\infty\frac{y_n(x)y_n(\xi)}{\lambda_n\mathcal{N}_n}, \qquad \mathcal{N}_n = \int_a^b wy_n^2\,dx,}
+
+\p{is an eigenfunction expansion of Green’s function.}
+
+\proof{
+\p{Recall (2.28):}
+
+##{\begin{aligned}
+y(x) = \sum_{n=1}^\infty\frac{a_n}{\lambda_n}y_n(x) &= \sum_n\frac{y_n(x)}{\lambda_n\mathcal{N}_n}\int_a^b w(\xi)F(\xi)y_n(\xi)\,d\xi \qquad\text{by (2.17)} \\
+&= \int_a^b\left(\sum_{n=1}^\infty\frac{y_n(x)y_n(\xi)}{\lambda_n\mathcal{N}_n}\right)w(\xi)F(\xi)\,d\xi,
+\end{aligned}}
+
+\p{where the bracket is #{G(x,\xi)} and #{w(\xi)F(\xi) = f(\xi)}.}
+}

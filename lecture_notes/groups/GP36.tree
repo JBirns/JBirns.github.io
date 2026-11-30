@@ -15,7 +15,7 @@
 
 \p{\em{Identity:} #{I_n = \begin{pmatrix} 1 & & 0 \\ & \ddots & \\ 0 & & 1 \end{pmatrix} \in GL_n(\mathbb{R})}.}
 
-\p{\em{Inverse:} #{\det A \neq 0 \Rightarrow A^{-1}} exists, and #{\det(A^{-1}) = \frac{1}{\det A} \neq 0}.}
+\p{\em{Inverse:} #{\det A \neq 0 \implies A^{-1}} exists, and #{\det(A^{-1}) = \frac{1}{\det A} \neq 0}.}
 
 \p{\em{Associativity:} matrix multiplication is associative (summation convention):}
 

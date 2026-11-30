@@ -1,0 +1,25 @@
+\title{Gaussian}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Find the FT of}
+
+##{f(x) = \frac{1}{\sigma\sqrt\pi}e^{-x^2/\sigma^2}. \qquad (8.4)}
+
+\p{We have}
+
+##{\tilde f(k) = \frac{1}{\sigma\sqrt\pi}\int_{-\infty}^\infty e^{-x^2/\sigma^2}e^{-ikx}\,dx = \frac{1}{\sigma\sqrt\pi}\int_{-\infty}^\infty e^{-x^2/\sigma^2}\cos kx\,dx}
+
+\p{(the odd part disappears). Consider #{\frac{d\tilde f}{dk}}:}
+
+##{\begin{aligned}
+\tilde f'(k) &= -\frac{1}{\sigma\sqrt\pi}\int_{-\infty}^\infty\underbrace{xe^{-x^2/\sigma^2}}_{du}\underbrace{\sin kx}_{v}\,dx \\
+&= \frac1{\sigma\sqrt\pi}\left[\frac{\sigma^2}{2}e^{-x^2/\sigma^2}\sin kx\right]_{-\infty}^\infty - \frac1{\sigma\sqrt\pi}\int_{-\infty}^\infty\frac{k\sigma^2}{2}e^{-x^2/\sigma^2}\cos kx\,dx \\
+&= 0 - \frac{k\sigma^2}{2}\tilde f(k).
+\end{aligned}}
+
+\p{Integrate: #{\frac{\tilde f'}{\tilde f} = -\frac{k\sigma^2}{2} \implies \tilde f(k) = Ce^{-k^2\sigma^2/4}}. But #{k = 0} into (8.4) gives #{\tilde f(0) = 1 \implies C = 1}:}
+
+##{\tilde f(k) = e^{-k^2\sigma^2/4}. \qquad (8.5)}

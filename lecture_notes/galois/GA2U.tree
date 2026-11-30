@@ -29,7 +29,7 @@
 
 \p{It is injective since if #{\sigma|_{L_1} = \mathrm{id}} then #{\sigma} acts trivially on both #{L_1} and #{L_2}, and hence on #{L_1 L_2}.}
 
-\p{(#{\Leftarrow}) Now suppose #{L_1 \cap L_2 = K}. #{L_1/K} is finite and separable #{\implies} by the Theorem of the Primitive Element, #{L_1 = K(\alpha)} for some #{\alpha \in L_1}.}
+\p{(#{\impliedby}) Now suppose #{L_1 \cap L_2 = K}. #{L_1/K} is finite and separable #{\implies} by the Theorem of the Primitive Element, #{L_1 = K(\alpha)} for some #{\alpha \in L_1}.}
 
 \p{Let #{f \in K[X]} be the minimal polynomial of #{\alpha} over #{K}. Suppose #{f = gh} for some #{g, h \in L_2[X]}, #{\deg g, \deg h > 0}. #{f} splits into linear factors over #{L_1}, so #{g, h} have coefficients in #{L_1 \cap L_2 = K}. This is a contradiction since #{f} is irreducible over #{K}. Therefore #{f} is irreducible as a polynomial in #{L_2[X]}. Therefore}
 
@@ -37,7 +37,7 @@
 
 \p{The map #{\mathrm{res}} is therefore an isomorphism.}
 
-\p{(#{\Rightarrow}) Conversely,}
+\p{(#{\implies}) Conversely,}
 
 ##{\operatorname{Im}(\mathrm{res}) \subset \operatorname{Gal}(L_1/L_1 \cap L_2) \subset \operatorname{Gal}(L_1/K).}
 

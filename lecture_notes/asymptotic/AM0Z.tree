@@ -36,7 +36,7 @@
 
 ##{vu'' + (2v' + pv)u' + (v'' + pv' + qv)u = 0.}
 
-\p{Choose #{v} such that #{2v' + pv = 0 \Rightarrow v = e^{-\frac{1}{2}\int p\,dx}}. Then}
+\p{Choose #{v} such that #{2v' + pv = 0 \implies v = e^{-\frac{1}{2}\int p\,dx}}. Then}
 
 ##{u'' = \underbrace{\Big( -\frac{v'' + pv' + qv}{v} \Big)}_{Q(x)}u.}
 
@@ -136,7 +136,7 @@
 \p{with each bracket #{= 0}.}
 \ul{
 \li{At order #{\varepsilon^0}: #{(S_0')^2 = q}, so #{S_0 = \pm\int \sqrt{q}\,dx}.}
-\li{At order #{\varepsilon^1}: #{S_0'' + 2S_0'S_1' = 0 \Rightarrow S_1' = -\frac{1}{2}(\log S_0')' \Rightarrow S_1 = -\frac{1}{4}\log q}.}
+\li{At order #{\varepsilon^1}: #{S_0'' + 2S_0'S_1' = 0 \implies S_1' = -\frac{1}{2}(\log S_0')' \implies S_1 = -\frac{1}{4}\log q}.}
 }
 \p{Therefore}
 ##{y = Aq^{-1/4}e^{\frac{1}{\varepsilon}\int \sqrt{q}\,dx} + Bq^{-1/4}e^{-\frac{1}{\varepsilon}\int \sqrt{q}\,dx}.}
@@ -176,7 +176,7 @@ y_1 &= A|q|^{-1/4}e^{\frac{i}{\varepsilon}\int \sqrt{|q|}\,dx} + B|q|^{-1/4}e^{-
 ##{y_1 \approx C[\mu(a - x)]^{-1/4}\cos\Big[ \frac{\sqrt{\mu}}{\varepsilon}\frac{2}{3}(a - x)^{3/2} - \gamma \Big].}
 \p{For large negative #{z} (true when #{|z| \gg 1}), #{y_3 \sim E\frac{1}{\sqrt{\pi}}(-z)^{-1/4}\cos\big( \frac{2}{3}(-z)^{3/2} - \frac{1}{4}\pi \big)}, so}
 ##{y_3 \sim \frac{E}{\sqrt{\pi}[(\mu /\varepsilon^2)^{1/3}(a - x)]^{1/4}}\cos\Big( \frac{2}{3}\frac{\sqrt{\mu}}{\varepsilon}(a - x)^{3/2} - \frac{\pi}{4} \Big).}
-\p{#{-z \gg 1 \Rightarrow a - x \gg \varepsilon^{2/3} \gg \varepsilon}. This approximation lies in the overlap region because #{\varepsilon^{2/3} \ll 1} as #{\varepsilon \to 0}. So matching requires #{\gamma = \frac{\pi}{4}}, #{E = \sqrt{\pi}(\mu\varepsilon)^{-1/6}C}.}}
+\p{#{-z \gg 1 \implies a - x \gg \varepsilon^{2/3} \gg \varepsilon}. This approximation lies in the overlap region because #{\varepsilon^{2/3} \ll 1} as #{\varepsilon \to 0}. So matching requires #{\gamma = \frac{\pi}{4}}, #{E = \sqrt{\pi}(\mu\varepsilon)^{-1/6}C}.}}
 \li{\p{Overlap of zones 2 & 3: #{\varepsilon \ll x - a \ll 1}:}
 ##{y_2 \approx D[\mu(x - a)]^{-1/4}\exp\Big[ -\frac{\sqrt{\mu}}{\varepsilon}\frac{2}{3}(x - a)^{3/2} \Big],}
 ##{y_3 \sim \frac{E}{2\sqrt{\pi}z^{1/4}}e^{-\frac{2}{3}z^{3/2}} \sim \frac{E}{2\sqrt{\pi}[(\mu /\varepsilon^2)^{1/3}(x - a)]^{1/4}}\exp\Big[ -\frac{2}{3}\frac{\sqrt{\mu}}{\varepsilon}(x - a)^{3/2} \Big]}
@@ -229,7 +229,7 @@ y_1 &= A|q|^{-1/4}e^{\frac{i}{\varepsilon}\int \sqrt{|q|}\,dx} + B|q|^{-1/4}e^{-
 \p{integrating over 1 period of oscillation.}}
 \li{Local wavenumber #{k = \sqrt{|q|}/\varepsilon = \sqrt{2m(E - V)}/\hbar = p/\hbar}; wavelength #{= \frac{2\pi}{k} = \frac{2\pi\hbar}{p}} = de Broglie wavelength.}
 }}
-\li{\p{\strong{(e)} \em{The QM harmonic oscillator.} #{V = \frac{m\omega^2}{2}x^2}, #{\omega} constant (Newton II #{\Rightarrow} #{\ddot{x} + \omega^2x = 0}). #{E = p^2/2m + V = p^2/2m + m\omega^2x^2/2}: for fixed energy, a particle follows an elliptical orbit in phase space #{(x, p)}.}
+\li{\p{\strong{(e)} \em{The QM harmonic oscillator.} #{V = \frac{m\omega^2}{2}x^2}, #{\omega} constant (Newton II #{\implies} #{\ddot{x} + \omega^2x = 0}). #{E = p^2/2m + V = p^2/2m + m\omega^2x^2/2}: for fixed energy, a particle follows an elliptical orbit in phase space #{(x, p)}.}
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.7]
 \draw[->] (-3,0) -- (3,0) node[right] {$x$};
 \draw[->] (0,-1.8) -- (0,2) node[above] {$p$};

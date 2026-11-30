@@ -1,0 +1,11 @@
+\title{Approximate zeros}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{From (3.32) this occurs (approximately) when #{\cos\left(z - \frac{m\pi}{2} - \frac\pi4\right) = 0}, i.e. #{z - \frac{m\pi}{2} - \frac\pi4 = n\pi - \frac\pi2} (nodal point). So there is a zero at}
+
+##{z \approx n\pi + \frac{m\pi}{2} - \frac\pi4 \equiv \tilde j_{mn}. \qquad (3.33)}
+
+\p{Accuracy: #{\left|\frac{j_{mn} - \tilde j_{mn}}{j_{mn}}\right| < \frac{0.1}{n}} for #{n \ge \frac{m^2}{2}}. For actual values: #{j_{01} = 2.405}, #{j_{02} = 5.520}, #{j_{03} = 8.654}, and #{j_{0n} \approx n\pi - \frac\pi4} (precision #{\sim 1\%/n}).}

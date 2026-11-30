@@ -1,0 +1,24 @@
+\title{Green’s function for an initial value problem}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+##{G(t,\tau) = \begin{cases} 0, & t < \tau,\\ \dfrac{y_+(t)}{\alpha(\tau)y_+'(\tau)}, & t > \tau.\end{cases} \qquad (7.25)}
+
+\p{The solution of the IVP is}
+
+##{y(t) = \int_a^\infty G(t,\tau)f(\tau)\,d\tau = \int_a^t\frac{y_+(t)f(\tau)}{\alpha(\tau)y_+'(\tau)}\,d\tau.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1]
+\draw[->] (-0.2,0) -- (4.5,0) node[right] {$t$};
+\draw[->] (0,-0.2) -- (0,1.6) node[above] {$G$};
+\draw[very thick] (0,0) -- (2,0);
+\draw[thick] plot[smooth,domain=2:4,samples=40] (\x,{0.35*((\x)-2)+0.15*sin(400*((\x)-2))});
+\node[below] at (0,0) {$a$};
+\node[below] at (2,0) {$t = \tau$};
+\node[above] at (1,0) {$G_1$};
+\node[above] at (3.7,0.9) {$G_2$};
+\end{tikzpicture}}
+
+\p{Causality is “built-in”, as only forces acting prior to #{t} affect the solution at #{t}.}

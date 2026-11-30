@@ -1,0 +1,11 @@
+\title{Orthogonality of Legendre polynomials}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+##{\int_{-1}^1 P_nP_m\,dx = 0 \quad \forall m \ne n, \qquad \int_{-1}^1 P_n^2\,dx = \frac{2}{2n+1}. \qquad (2.24)}
+
+\p{Prove with \em{Rodrigues’ formula} (example sheet 2, question 5):}
+
+##{P_n(x) = \frac{1}{2^nn!}\left(\frac{d}{dx}\right)^n(x^2-1)^n.}

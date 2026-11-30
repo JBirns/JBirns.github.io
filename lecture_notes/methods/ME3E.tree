@@ -1,0 +1,11 @@
+\title{Green’s function}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The \em{Green’s function} for the operator #{\mathcal{L}} is the solution for a unit point source (or impulse),}
+
+##{\mathcal{L}\big(G(x,\xi)\big) = \delta(x - \xi), \qquad (7.7)}
+
+\p{which satisfies #{G(a,\xi) = G(b,\xi) = 0} (or similar).}

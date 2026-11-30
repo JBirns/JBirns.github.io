@@ -1,0 +1,15 @@
+\title{Solution via Green’s function}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{By linearity, we construct solutions by integrating over the source #{f(x)} with #{G}:}
+
+##{y(x) = \int_a^b G(x,\xi)f(\xi)\,d\xi. \qquad (7.8)}
+
+\proof{
+\p{Formally,}
+
+##{\mathcal{L}y = \int\mathcal{L}_{(x)}G(x,\xi)f(\xi)\,d\xi = \int\delta(x - \xi)f(\xi)\,d\xi = f(x).}
+}

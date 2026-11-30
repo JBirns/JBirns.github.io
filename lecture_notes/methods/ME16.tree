@@ -1,0 +1,9 @@
+\title{Hermite without weight}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For the Hermite equation (2.9), eliminate #{w} with #{\tilde y = e^{-x^2/2}y} to find}
+
+##{\mathcal{L}\tilde y \equiv -\tilde y'' + (x^2 - 1)\tilde y = 2n\tilde y.}

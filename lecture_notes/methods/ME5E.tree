@@ -1,0 +1,31 @@
+\title{Laplace’s equation on a half-space}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Solve #{\nabla^2\phi = 0} on #{D = \lbrace (x,y,z) : z > 0\rbrace } with #{\phi(x,y,0) = h(x,y)}, #{\phi \to 0} as #{|\mathbf{r}| \to \infty}. Now #{G_{FS}(\mathbf{r};\mathbf{r}') \to 0} as #{|\mathbf{r}| \to \infty}, but #{G_{FS} \ne 0} at #{z = 0}. So for #{G_{FS}} at #{\mathbf{r}' = (x',y',z')}, subtract the image #{G_{FS}} at #{\mathbf{r}'' = (x',y',-z')}:}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]
+\draw (-2,0) -- (2,0) node[right] {$z = 0$};
+\draw (0,0.9) ellipse (0.6 and 0.4); \node at (0,0.9) {$+$};
+\draw (0,-0.9) ellipse (0.6 and 0.4); \node at (0,-0.9) {$-$};
+\end{tikzpicture}}
+
+##{\begin{aligned}
+G(\mathbf{r},\mathbf{r}') &= \frac{-1}{4\pi|\mathbf{r} - \mathbf{r}'|} - \frac{-1}{4\pi|\mathbf{r} - \mathbf{r}''|} \\
+&= \frac{-1}{4\pi\sqrt{(x-x')^2 + (y-y')^2 + (z-z')^2}} \\
+&\qquad + \frac{1}{4\pi\sqrt{(x-x')^2 + (y-y')^2 + (z+z')^2}} \\
+&= 0 \quad\text{when } z = 0,
+\end{aligned}}
+
+\p{i.e. it satisfies the Dirichlet b.c.s on all of #{\partial D}. The outward normal on #{z = 0} is #{-\hat{\mathbf{z}}}, so we have}
+
+##{\begin{aligned}
+\left.\frac{\partial G}{\partial n}\right|_{z=0} = -\left.\frac{\partial G}{\partial z}\right|_{z=0} &= -\frac1{4\pi}\left(\frac{z - z'}{|\mathbf{r} - \mathbf{r}'|^3} - \frac{z + z'}{|\mathbf{r} - \mathbf{r}''|^3}\right) \qquad (10.22)\\
+&= \frac{z'}{2\pi}\left[(x - x')^2 + (y - y')^2 + z'^2\right]^{-3/2} \quad\text{at } z = 0.
+\end{aligned}}
+
+\p{The solution is then, from (10.20) (no sources),}
+
+##{\Phi(x',y',z') = \frac{z'}{2\pi}\int_{-\infty}^\infty\int_{-\infty}^\infty\left[(x - x')^2 + (y - y')^2 + z'^2\right]^{-3/2}h(x,y)\,dx\,dy. \qquad (10.23)}

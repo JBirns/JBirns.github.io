@@ -1,0 +1,13 @@
+\title{Notes on the Fourier coefficients}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\p{\strong{(i)} #{a_n} includes #{n = 0} since #{\tfrac12 a_0} is the \em{average}:}
+##{\langle f(x)\rangle = \frac{1}{2L}\int_0^{2L} f(x)\,dx}
+\p{(expectation, as in statistics).}}
+\li{\strong{(ii)} The range of integration is just one period, so #{\int_0^{2L}dx\ldots = \int_{-L}^{L}dx\ldots}.}
+\li{\strong{(iii)} Think of the Fourier series (1.4) as a decomposition into \em{harmonics}. The simplest Fourier series are sine and cosine functions, e.g. the pure mode #{\sin\frac{3\pi x}{L}} has #{b_3 = 1}, #{b_n = 0} #{\forall n \ne 3}.}
+}

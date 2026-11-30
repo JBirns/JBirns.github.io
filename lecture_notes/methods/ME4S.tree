@@ -1,0 +1,7 @@
+\title{Eigenvalues of #{A}}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Show this from #{\det(A - \lambda I) = 0}, i.e. #{\lambda_\pm = \frac12\left(\operatorname{tr}A \pm \sqrt{(\operatorname{tr}A)^2 - 4\det A}\right)}.}

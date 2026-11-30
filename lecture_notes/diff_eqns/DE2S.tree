@@ -13,8 +13,8 @@
 \p{Join up at #{x = \frac{\pi}{2}} with}
 
 \ul{
-\li{\strong{(i)} #{y} continuous #{\Rightarrow} #{A = C};}
-\li{\p{\strong{(ii)} #{\lim_{\varepsilon \to 0}[y']_{\pi /2-\varepsilon}^{\pi /2+\varepsilon} = 3} #{\Rightarrow} #{-C\cosh(\frac{\pi}{2}) - A\cosh(\frac{\pi}{2}) = 3}, so}
+\li{\strong{(i)} #{y} continuous #{\implies} #{A = C};}
+\li{\p{\strong{(ii)} #{\lim_{\varepsilon \to 0}[y']_{\pi /2-\varepsilon}^{\pi /2+\varepsilon} = 3} #{\implies} #{-C\cosh(\frac{\pi}{2}) - A\cosh(\frac{\pi}{2}) = 3}, so}
 ##{A = C = -\frac{3}{2\cosh(\frac{\pi}{2})}.}}
 }
 

@@ -1,0 +1,19 @@
+\title{Eigenfunction expansion of #{\delta}}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+##{\delta(x - \xi) = w(x)\sum_{n=1}^\infty\frac{y_n(\xi)y_n(x)}{\mathcal{N}_n}, \qquad \text{where } \mathcal{N}_n = \int_a^b wy_n^2\,dx. \qquad (6.15)}
+
+\proof{
+\p{Suppose #{\delta(x - \xi) = \sum_{n=1}^\infty a_ny_n(x)}, #{a \le x \le b}, with coefficients (2.17):}
+
+##{a_n = \frac{\int_a^b w(x)y_n(x)\delta(x - \xi)\,dx}{\int_a^b wy_n^2\,dx} = \frac{w(\xi)y_n(\xi)}{\int_a^b wy_n^2\,dx} = w(\xi)Y_n(\xi)}
+
+\p{for unit norm (2.18). Then}
+
+##{\delta(x - \xi) = w(\xi)\sum_{n=1}^\infty Y_n(\xi)Y_n(x) = w(x)\sum_{n=1}^\infty Y_n(\xi)Y_n(x),}
+
+\p{since #{\frac{w(x)}{w(\xi)}\delta(x - \xi) = \delta(x - \xi)} by (6.13).}
+}

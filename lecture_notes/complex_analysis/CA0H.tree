@@ -8,7 +8,7 @@
 \ul{
 \li{\strong{(i)} A sequence #{(f_n)_{n \in \mathbb{N}}} of functions \em{converges uniformly} to a limiting function #{f} on some set #{S} if for all #{\varepsilon > 0} there exists #{N \in \mathbb{N}} such that for all #{n \geq N} and all #{x \in S}, #{|f_n(x) - f(x)| < \varepsilon}.}
 \li{\strong{(ii)} The uniform limit of continuous functions is continuous.}
-\li{\strong{(iii)} \em{Weierstrass M-test:} if #{(M_n)_{n \in \mathbb{N}} \subseteq \mathbb{R}_{\geq 0}} and #{0 \leq |f_n(x)| \leq M_n} for all #{x \in S} and all #{n \in \mathbb{N}}, then #{\sum_{n=1}^\infty M_n < \infty \Rightarrow \sum_{n=1}^N f_n(x)} converges uniformly on #{S} as #{N \to \infty}.}
+\li{\strong{(iii)} \em{Weierstrass M-test:} if #{(M_n)_{n \in \mathbb{N}} \subseteq \mathbb{R}_{\geq 0}} and #{0 \leq |f_n(x)| \leq M_n} for all #{x \in S} and all #{n \in \mathbb{N}}, then #{\sum_{n=1}^\infty M_n < \infty \implies \sum_{n=1}^N f_n(x)} converges uniformly on #{S} as #{N \to \infty}.}
 \li{\p{\strong{(iv)} Let #{(c_n)_{n \in \mathbb{N}} \subseteq \mathbb{C}} and fix #{a \in \mathbb{C}}. Then there exists a unique #{R \in [0, \infty]} such that the series #{z \mapsto \sum_{n=0}^\infty c_n(z - a)^n} converges absolutely if #{|z - a| < R} and diverges if #{|z - a| > R}. If #{0 < r < R}, then the series converges uniformly on #{\mathbb{D}(a, r)}. #{R} is the \em{radius of convergence} of the series. We can compute}
 ##{R = \sup\lbrace r \geq 0 : |c_n|r^n \to 0 \text{ as } n \to \infty\rbrace}
 \p{or #{R = \frac{1}{\lambda}}, #{\lambda = \limsup_{n \to \infty} |c_n|^{1/n}}.}}

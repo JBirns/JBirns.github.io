@@ -11,5 +11,5 @@
 
 ##{\frac{f'(z)}{f(z)} = \frac{k}{z - a} + \frac{g'(z)}{g(z)};}
 
-\p{#{g(a) \neq 0 \Rightarrow \frac{g'}{g}} is holomorphic at #{a}. So #{\operatorname{Res}_{z=a} \frac{f'}{f} = k} (resp. replace #{k} with #{-k}).}
+\p{#{g(a) \neq 0 \implies \frac{g'}{g}} is holomorphic at #{a}. So #{\operatorname{Res}_{z=a} \frac{f'}{f} = k} (resp. replace #{k} with #{-k}).}
 }

@@ -14,9 +14,9 @@
 }
 
 \proof{
-\p{(i) #{\Rightarrow} (ii): The minimal polynomial of #{\alpha} over #{K} is irreducible, hence linear by (i). Therefore #{\alpha \in K}.}
+\p{(i) #{\implies} (ii): The minimal polynomial of #{\alpha} over #{K} is irreducible, hence linear by (i). Therefore #{\alpha \in K}.}
 
-\p{(ii) #{\Rightarrow} (iii) #{\Rightarrow} (iv): Clear.}
+\p{(ii) #{\implies} (iii) #{\implies} (iv): Clear.}
 
-\p{(iv) #{\Rightarrow} (i): Let #{f \in K[X]} be an irreducible polynomial. Then #{L = K[X]/(f)} is a finite extension of #{K} with #{[L:K] = \deg f}. By (iv), #{L = K}, so #{\deg f = 1}. Therefore #{f} is linear.}
+\p{(iv) #{\implies} (i): Let #{f \in K[X]} be an irreducible polynomial. Then #{L = K[X]/(f)} is a finite extension of #{K} with #{[L:K] = \deg f}. By (iv), #{L = K}, so #{\deg f = 1}. Therefore #{f} is linear.}
 }

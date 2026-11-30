@@ -1,0 +1,23 @@
+\title{Reflection and transmission}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The transmitted and reflected amplitudes are}
+
+##{D = \frac{2c_+}{c_- + c_+}A, \qquad B = \frac{c_+ - c_-}{c_+ + c_-}A. \qquad (3.16)}
+
+\p{In general a different phase shift #{\phi} is feasible.}
+
+\proof{
+\p{Boundary (junction) conditions at #{x = 0}:}
+
+\ul{
+\li{the string doesn’t break, i.e. #{y} is continuous #{\forall t} #{\implies A + B = D} (#{*})}
+\li{\p{forces balance: #{T\left.\frac{\partial y}{\partial x}\right|_{x=0_-} = T\left.\frac{\partial y}{\partial x}\right|_{x=0_+}}, i.e. #{\frac{\partial y}{\partial x}} is continuous #{\forall t}}
+##{\implies -\frac{i\omega A}{c_-} + \frac{i\omega B}{c_-} = -\frac{i\omega D}{c_+}. \qquad (\dagger)}}
+}
+
+\p{Then #{(*) - \frac{c_-}{i\omega}(\dagger) \implies 2A = D + D\frac{c_-}{c_+} = \frac{D}{c_+}(c_+ + c_-)}. So given #{A} we have the solution (3.16).}
+}

@@ -7,9 +7,9 @@
 \p{An isolated singularity at #{z = a} for #{f} is removable #{\iff} #{\lim_{z \to a}(z - a)f(z) = 0}.}
 
 \proof{
-\p{(#{\Rightarrow}) Clear.}
+\p{(#{\implies}) Clear.}
 
-\p{(#{\Leftarrow}) Consider}
+\p{(#{\impliedby}) Consider}
 
 ##{g(z) = \begin{cases} (z - a)^2f(z) & z \neq a, \\ 0 & z = a. \end{cases}}
 

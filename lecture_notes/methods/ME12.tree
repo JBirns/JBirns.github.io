@@ -1,0 +1,13 @@
+\title{Properties of self-adjoint operators}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For a self-adjoint operator #{\mathcal{L}}:}
+
+\ul{
+\li{\strong{(i)} the eigenvalues #{\lambda_n} are \em{real};}
+\li{\strong{(ii)} the eigenfunctions #{y_n} are \em{orthogonal};}
+\li{\strong{(iii)} the eigenfunctions #{y_n} form a \em{complete set}.}
+}

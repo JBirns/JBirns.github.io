@@ -14,7 +14,7 @@
 }
 
 \proof{
-\p{(i) #{\Rightarrow} (ii): Let #{\alpha \in L} and #{\lbrace \sigma(\alpha) : \sigma \in G\rbrace  = \lbrace \alpha_1, \ldots, \alpha_m\rbrace } with #{\alpha_1, \ldots, \alpha_m} distinct. Let}
+\p{(i) #{\implies} (ii): Let #{\alpha \in L} and #{\lbrace \sigma(\alpha) : \sigma \in G\rbrace  = \lbrace \alpha_1, \ldots, \alpha_m\rbrace } with #{\alpha_1, \ldots, \alpha_m} distinct. Let}
 
 ##{f(X) = \prod_{i=1}^m (X - \alpha_i).}
 
@@ -26,15 +26,15 @@
 
 \p{(since all coefficients of #{g} are in #{K}), every root of #{f} is a root of #{g}. By construction #{f} is separable and monic. Therefore #{f = g}. So the minimal polynomial of #{\alpha} over #{K} splits into distinct linear factors over #{L}. Since #{\alpha \in L} was arbitrary, this shows that #{L/K} is normal and separable.}
 
-\p{(ii) #{\Rightarrow} (iii): By \ref{GA1Y}, #{L} is the splitting field of some #{f \in K[X]}. Write #{f = \prod_{i=1}^m f_i^{e_i}} where the #{f_i} are distinct irreducibles in #{K[X]} and #{e_i \geq 1}. #{L/K} separable #{\implies f_i} is separable for all #{i}. Moreover}
+\p{(ii) #{\implies} (iii): By \ref{GA1Y}, #{L} is the splitting field of some #{f \in K[X]}. Write #{f = \prod_{i=1}^m f_i^{e_i}} where the #{f_i} are distinct irreducibles in #{K[X]} and #{e_i \geq 1}. #{L/K} separable #{\implies f_i} is separable for all #{i}. Moreover}
 
 ##{\gcd(f_i, f_j) = 1 \text{ in } K[X] \implies \gcd(f_i, f_j) = 1 \text{ in } L[X]}
 
 \p{by \ref{GA21}. Therefore #{g = \prod_{i=1}^m f_i} is separable, and #{L} is a splitting field for #{g} over #{K}.}
 
-\p{(iii) #{\Rightarrow} (iv): Let #{L} be the splitting field of a separable polynomial #{f \in K[X]}. Then #{L = K(\alpha_1, \ldots, \alpha_n)} where #{\alpha_1, \ldots, \alpha_n} are the roots of #{f}. The minimal polynomial #{f_i} of each #{\alpha_i} divides #{f}, and so #{f} splits into distinct linear factors over #{L}. Taking #{M = L} in \ref{GA2B} gives #{\#\operatorname{Aut}(L/K) = [L:K]}.}
+\p{(iii) #{\implies} (iv): Let #{L} be the splitting field of a separable polynomial #{f \in K[X]}. Then #{L = K(\alpha_1, \ldots, \alpha_n)} where #{\alpha_1, \ldots, \alpha_n} are the roots of #{f}. The minimal polynomial #{f_i} of each #{\alpha_i} divides #{f}, and so #{f} splits into distinct linear factors over #{L}. Taking #{M = L} in \ref{GA2B} gives #{\#\operatorname{Aut}(L/K) = [L:K]}.}
 
-\p{(iv) #{\Rightarrow} (i):}
+\p{(iv) #{\implies} (i):}
 
 ##{\begin{array}{c} L \\ \big| \\ L^G \\ \big| \\ K \end{array}}
 

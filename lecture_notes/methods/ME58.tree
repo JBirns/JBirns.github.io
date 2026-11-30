@@ -1,0 +1,15 @@
+\title{Green’s first and second identities}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For two scalar functions #{\phi}, #{\psi} twice differentiable on #{D},}
+
+##{\int_D\nabla\cdot(\phi\nabla\psi)\,d^3\mathbf{r} = \int_D(\phi\nabla^2\psi + \nabla\phi\cdot\nabla\psi)\,d^3\mathbf{r} = \int_{\partial D}\phi\nabla\psi\cdot\hat{\mathbf{n}}\,dS \qquad (10.17)}
+
+\p{by the divergence theorem; this is \em{Green’s first identity}. Now switch #{\psi} and #{\phi} and subtract from (10.17) to get \em{Green’s second identity}:}
+
+##{\int_{\partial D}\left(\phi\frac{\partial\psi}{\partial n} - \psi\frac{\partial\phi}{\partial n}\right)dS = \int_D(\phi\nabla^2\psi - \psi\nabla^2\phi)\,d^3\mathbf{r}, \qquad (10.18)}
+
+\p{where #{\frac{\partial\psi}{\partial n} = \hat{\mathbf{n}}\cdot\nabla\psi} is the directional derivative.}

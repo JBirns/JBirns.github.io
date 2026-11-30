@@ -1,0 +1,11 @@
+\title{Legendre’s equation}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider \em{Legendre’s equation} (arising from spherical polars, #{x = \cos\theta}),}
+
+##{(1-x^2)y'' - 2xy' + \lambda y = 0 \qquad (2.21)}
+
+\p{on the interval #{-1 \le x \le 1}, with #{y} finite at #{x = \pm1} (regular singular points of the ODE). Equation (2.21) is in SL form (2.7) with #{p = 1 - x^2}, #{q = 0}, #{w = 1}.}

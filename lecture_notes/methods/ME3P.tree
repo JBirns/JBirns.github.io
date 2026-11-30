@@ -1,0 +1,17 @@
+\title{#{y” - y = f}, initial value problem}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Solve #{y'' - y = f(t)} with #{y(0) = y'(0) = 0}.}
+
+\ul{
+\li{\strong{(i)} [1 & 2.] Homogeneous solutions and i.c.s: for #{t < \tau}, #{G_1 = 0}; for #{t > \tau}, #{G_2 = Ae^t + Be^{-t}}.}
+\li{\strong{(ii)} [3.] Continuity #{\implies G_2(\tau,\tau) = 0 \implies G_2 = D\sinh(t - \tau)}.}
+\li{\strong{(iii)} [4.] #{[G'] = \frac1\alpha = 1 \implies G_2'(\tau,\tau) = D\cosh(0) = D = 1}.}
+}
+
+\p{Hence the solution is}
+
+##{y(t) = \int_0^t f(\tau)\sinh(t - \tau)\,d\tau. \qquad (7.26)}

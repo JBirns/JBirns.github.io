@@ -1,0 +1,13 @@
+\title{Self-adjoint operator}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\mathcal{L}} is \em{self-adjoint} on #{a \le x \le b} for all pairs of functions #{y_1}, #{y_2} satisfying appropriate b.c.s if}
+
+##{\langle y_1, \mathcal{L}y_2\rangle = \langle \mathcal{L}y_1, y_2\rangle,}
+
+\p{or}
+
+##{\int_a^b y_1^*(x)\,\mathcal{L}y_2(x)\,dx = \int_a^b \big(\mathcal{L}y_1(x)\big)^*y_2(x)\,dx. \qquad (2.10)}

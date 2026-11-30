@@ -1,0 +1,13 @@
+\title{General drum solution}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For our linear homogeneous PDE (3.17) we can sum together as before to obtain the general solution (noting the special case for #{m = 0}):}
+
+##{\begin{aligned}
+u(r,\theta,t) &= \sum_{n=1}^\infty J_0(j_{0n}r)\big(A_{0n}\cos(j_{0n}ct) + C_{0n}\sin(j_{0n}ct)\big) \\
+&\quad + \sum_{m=1}^\infty\sum_{n=1}^\infty J_m(j_{mn}r)(A_{mn}\cos m\theta + B_{mn}\sin m\theta)\cos(j_{mn}ct) \\
+&\quad + \sum_{m=1}^\infty\sum_{n=1}^\infty J_m(j_{mn}r)(C_{mn}\cos m\theta + D_{mn}\sin m\theta)\sin(j_{mn}ct). \qquad (3.36)
+\end{aligned}}

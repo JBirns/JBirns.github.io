@@ -7,7 +7,7 @@
 \p{Let #{n \geq 3}. A regular #{n}-gon is constructible by ruler and compass #{\iff \phi(n)} is a power of #{2}.}
 
 \proof{
-\p{(#{\Rightarrow}) Let #{\zeta_n = e^{2\pi i/n}}, #{\alpha = \zeta_n + \zeta_n^{-1} = 2\cos\big(\frac{2\pi}{n}\big)}. Since #{\alpha \in \mathbb{R}}, #{\zeta_n \notin \mathbb{R}}, and #{\zeta_n} is a root of #{X^2 - \alpha X + 1 \in \mathbb{Q}(\alpha)[X]}, we have #{[\mathbb{Q}(\zeta_n):\mathbb{Q}(\alpha)] = 2}.}
+\p{(#{\implies}) Let #{\zeta_n = e^{2\pi i/n}}, #{\alpha = \zeta_n + \zeta_n^{-1} = 2\cos\big(\frac{2\pi}{n}\big)}. Since #{\alpha \in \mathbb{R}}, #{\zeta_n \notin \mathbb{R}}, and #{\zeta_n} is a root of #{X^2 - \alpha X + 1 \in \mathbb{Q}(\alpha)[X]}, we have #{[\mathbb{Q}(\zeta_n):\mathbb{Q}(\alpha)] = 2}.}
 
 \p{If a regular #{n}-gon can be constructed by ruler and compass then #{\alpha} is constructible #{\implies [\mathbb{Q}(\alpha):\mathbb{Q}]} is a power of #{2} by \ref{GA13}. By \ref{GA43},}
 
@@ -15,7 +15,7 @@
 
 \p{is a power of #{2}.}
 
-\p{(#{\Leftarrow}) For the converse we use the converse of \ref{GA11} (proof omitted). It remains to show that if #{\phi(n)} is a power of #{2} then there exist fields}
+\p{(#{\impliedby}) For the converse we use the converse of \ref{GA11} (proof omitted). It remains to show that if #{\phi(n)} is a power of #{2} then there exist fields}
 
 ##{\mathbb{Q} = K_m \subset K_{m-1} \subset \cdots \subset K_1 \subset K_0 = \mathbb{Q}(\zeta_n)}
 

@@ -1,0 +1,11 @@
+\title{Inhomogeneous b.c.s}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{y'' - y = f(x)}, #{y(0) = 0}, #{y(1) = 1}. Take #{y_p = A\sinh x + B\cosh x}: #{y_p(0) = 0 \implies B = 0}, #{y_p(1) = 1 \implies A = \frac{1}{\sinh 1}}. Solve for #{y_g = y - y_p} with homogeneous b.c.s. The solution is}
+
+##{y(x) = \frac{\sinh x}{\sinh 1} + y_g(x),}
+
+\p{with #{y_g} given by (7.22) (boundary value problem).}

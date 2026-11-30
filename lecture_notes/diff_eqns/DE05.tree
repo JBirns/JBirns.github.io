@@ -35,7 +35,7 @@
 
 \transclude{DE08}
 
-\p{\strong{Note:} #{f(x) = o(g(x)) \Rightarrow f(x) = O(g(x))}, but not the other way around.}
+\p{\strong{Note:} #{f(x) = o(g(x)) \implies f(x) = O(g(x))}, but not the other way around.}
 
 \transclude{DE09}
 

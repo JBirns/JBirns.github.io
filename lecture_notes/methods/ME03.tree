@@ -1,0 +1,11 @@
+\title{Periodic function}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A function #{f(x)} is \em{periodic} if}
+
+##{f(x+T) = f(x) \quad \forall x,}
+
+\p{where #{T} is the \em{period}.}

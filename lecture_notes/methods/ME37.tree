@@ -1,0 +1,9 @@
+\title{#{\delta(x^2 - 1)}}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{I = \int_{-\infty}^\infty f(x)\delta(x^2 - 1)\,dx}, where #{x^2 - 1} has two roots at #{x = \pm1} and #{g'(x) = 2x}:}
+
+##{I = \int_{1-\varepsilon}^{1+\varepsilon}f(x)\frac{\delta(x-1)}{|2x|}\,dx + \int_{-1-\varepsilon}^{-1+\varepsilon}f(x)\frac{\delta(x+1)}{|2x|}\,dx = \frac12\big(f(1) + f(-1)\big).}

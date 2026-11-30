@@ -14,10 +14,10 @@
 
 \p{We need to show (i), (ii), (iii) #{\iff} (i)#{'}, (ii)#{'}, (iii)#{'}.}
 
-\p{(#{\Rightarrow}) We show #{K \trianglelefteq G}. Let #{k \in K}, #{g = h_1k_1 \in G} by (i). Then}
+\p{(#{\implies}) We show #{K \trianglelefteq G}. Let #{k \in K}, #{g = h_1k_1 \in G} by (i). Then}
 
 ##{gkg^{-1} = h_1\underbrace{k_1kk_1^{-1}}_{\bar{k} \in K}h_1^{-1} = \bar{k}h_1h_1^{-1} = \bar{k} \in K}
 
-\p{by (iii). Similarly #{H \trianglelefteq G}. And (i) #{\Rightarrow} (iii)#{'}.}
+\p{by (iii). Similarly #{H \trianglelefteq G}. And (i) #{\implies} (iii)#{'}.}
 
-\p{(#{\Leftarrow}) Need to show (iii). For #{h \in H}, #{k \in K} consider #{h^{-1}k^{-1}hk}. Then #{h^{-1}(k^{-1}hk) \in H} since #{H \trianglelefteq G}, and #{(h^{-1}k^{-1}h)k \in K} since #{K \trianglelefteq G}. So #{h^{-1}k^{-1}hk \in H \cap K = \lbrace e\rbrace }, so #{hk = kh}.}
+\p{(#{\impliedby}) Need to show (iii). For #{h \in H}, #{k \in K} consider #{h^{-1}k^{-1}hk}. Then #{h^{-1}(k^{-1}hk) \in H} since #{H \trianglelefteq G}, and #{(h^{-1}k^{-1}h)k \in K} since #{K \trianglelefteq G}. So #{h^{-1}k^{-1}hk \in H \cap K = \lbrace e\rbrace }, so #{hk = kh}.}

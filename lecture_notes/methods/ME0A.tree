@@ -1,0 +1,61 @@
+\title{Sawtooth wave}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider #{f(x) = x} for #{-L \le x < L}, and periodic elsewhere.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
+\draw[->] (-2.6,0) -- (6.4,0) node[right] {$x$};
+\draw[->] (0,-1.6) -- (0,1.8) node[above] {$f(x)$};
+\draw[thick] (-2,-1.2) -- (2,1.2);
+\draw[thick] (2,-1.2) -- (6,1.2);
+\draw[dashed] (-2,-1.6) -- (-2,1.6);
+\draw[dashed] (2,-1.6) -- (2,1.6);
+\draw[dashed] (6,-1.6) -- (6,1.6);
+\node[below left] at (-2,0) {$-L$};
+\node[below right] at (2,0) {$L$};
+\node[below right] at (6,0) {$3L$};
+\end{tikzpicture}}
+
+\p{Here we have}
+
+##{a_n = \frac1L\int_{-L}^{L} \underbrace{x}_{\text{odd}}\,\underbrace{\cos\frac{n\pi x}{L}}_{\text{even}}\,dx = 0 \quad \forall n,}
+
+\p{and}
+
+##{\begin{aligned}
+b_n &= \frac1L\int_{-L}^{L} x\sin\frac{n\pi x}{L}\,dx = \frac2L\int_0^L x\sin\frac{n\pi x}{L}\,dx \qquad \text{since the integrand is even} \\
+&= -\frac{2}{n\pi}\left[x\cos\frac{n\pi x}{L}\right]_0^L + \frac{2}{n\pi}\int_0^L\cos\frac{n\pi x}{L}\,dx
+= -\frac{2L}{n\pi}\cos n\pi + \frac{2L}{(n\pi)^2}\sin n\pi \\
+&= \frac{2L}{n\pi}(-1)^{n+1}.
+\end{aligned}}
+
+\p{So the sawtooth Fourier series is}
+
+##{f(x) = \frac{2L}{\pi}\sum_{n=1}^\infty \frac{(-1)^{n+1}}{n}\sin\left(\frac{n\pi x}{L}\right) = \frac{2L}{\pi}\left(\sin\frac{\pi x}{L} - \frac12\sin\frac{2\pi x}{L} + \frac13\sin\frac{3\pi x}{L} - \cdots\right), \qquad (1.6)}
+
+\p{which is slowly convergent.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[xscale=1.6,yscale=0.9]
+\draw[->] (-0.1,0) -- (3.6,0) node[right] {$x$};
+\draw[->] (0,-0.2) -- (0,3.6) node[above] {$f(x)$};
+\draw (0,0) -- (3.4,3.4);
+\draw[thick] plot[domain=0:3.1416,samples=60] (\x,{2*sin(\x r)});
+\draw[thick] plot[domain=0:3.1416,samples=80] (\x,{2*(sin(\x r)-sin(2*\x r)/2)});
+\draw[thick] plot[domain=0:3.1416,samples=100] (\x,{2*(sin(\x r)-sin(2*\x r)/2+sin(3*\x r)/3)});
+\node[below] at (0,0) {$0$};
+\node[below] at (3.1416,0) {$L$};
+\node[above left] at (0.75,1.4) {$n=1$};
+\node[below right] at (1.1,1.0) {$n=2$};
+\node[above] at (2.2,3.3) {$n=3$};
+\end{tikzpicture}}
+
+\p{Comments, as #{n} increases (#{n \to \infty}):}
+
+\ul{
+\li{\strong{(i)} the Fourier series approximation improves (convergent where #{f} is continuous);}
+\li{\strong{(ii)} the Fourier series #{\to 0} at #{x = L}, i.e. the midpoint of the discontinuity;}
+\li{\strong{(iii)} the Fourier series has a persistent overshoot at #{x = L} (approximately #{9\%}, known as the \em{Gibbs phenomenon}; see example sheet 1, question 5).}
+}

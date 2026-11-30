@@ -1,0 +1,40 @@
+\title{D’Alembert’s solution}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The solution of (3.4),}
+
+##{\frac1{c^2}\frac{\partial^2\phi}{\partial t^2} - \frac{\partial^2\phi}{\partial x^2} = 0, \qquad\text{with i.c.s}\quad \phi(x,0) = f(x),\; \phi_t(x,0) = g(x), \qquad (9.16)}
+
+\p{is}
+
+##{\phi(x,t) = G(x - ct) + H(x + ct) = \frac12\big(f(x - ct) + f(x + ct)\big) + \frac1{2c}\int_{x-ct}^{x+ct}g(y)\,dy. \qquad (9.18)}
+
+\proof{
+\p{With #{a = \frac1{c^2}}, #{b = 0}, #{c = -1}, the characteristic equation is}
+
+##{\frac{dx}{dt} = \frac{0 \pm \sqrt{0 + 1/c^2}}{1/c^2} = \pm c,}
+
+\p{so choose #{u = x - ct} and #{v = x + ct}, which yields the simple canonical form}
+
+##{\frac{\partial^2\phi}{\partial u\,\partial v} = 0. \qquad (9.17)}
+
+\p{Integrate with respect to #{u}, #{\frac{\partial\phi}{\partial v} = F(v)}, and with respect to #{v},}
+
+##{\phi = \int^vF(y)\,dy + G(u) \equiv G(u) + H(v).}
+
+\p{Impose the i.c.s at #{t = 0}, when #{u = v = x}:}
+
+##{\begin{aligned}
+\phi(x,0) &= G(x) + H(x) = f(x), \qquad (*)\\
+\phi_t(x,0) &= -cG'(x) + cH'(x) = g(x). \qquad (\dagger)
+\end{aligned}}
+
+\p{Differentiate (#{*}): #{G'(x) + H'(x) = f'(x)} (#{\ddagger}). So #{\frac1c(\dagger) + (\ddagger) \implies H'(x) = \frac12\left(f'(x) + \frac1cg(x)\right)}. Integrate:}
+
+##{H(x) = \frac12\big(f(x) - f(0)\big) + \frac1{2c}\int_0^xg(y)\,dy.}
+
+\p{Then by (#{*}), #{G(x) = \frac12\big(f(x) + f(0)\big) - \frac1{2c}\int_0^xg(y)\,dy}. Putting these together gives (9.18).}
+}

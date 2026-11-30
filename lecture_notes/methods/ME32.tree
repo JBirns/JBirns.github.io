@@ -1,0 +1,11 @@
+\title{Derivative of #{\delta(x)}}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Define the derivative using integration by parts:}
+
+##{\int_{-\infty}^\infty\delta'(x - \xi)f(x)\,dx = \Big[\delta(x - \xi)f(x)\Big]_{-\infty}^\infty - \int_{-\infty}^\infty\delta(x - \xi)f'(x)\,dx = -f'(\xi) \qquad (6.8)}
+
+\p{for all #{f(x)} smooth at #{x = \xi}.}

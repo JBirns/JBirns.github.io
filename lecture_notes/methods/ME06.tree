@@ -1,0 +1,32 @@
+\title{Orthogonality of sines and cosines}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The functions #{g_n} and #{h_n} are mutually orthogonal:}
+
+##{\begin{aligned}
+\langle h_n, h_m\rangle &= \begin{cases} L\delta_{nm}, & n, m \ne 0,\\ 0, & n = 0 \text{ or } m = 0,\end{cases} \qquad (1.1)\\
+\langle g_n, g_m\rangle &= \begin{cases} L\delta_{nm}, & n, m \ne 0,\\ 2L\delta_{0n}, & m = 0,\end{cases} \qquad (1.2)\\
+\langle h_n, g_m\rangle &= 0 \quad \forall n, m. \qquad (1.3)
+\end{aligned}}
+
+\proof{
+\p{For (1.1):}
+
+##{\begin{aligned}
+\langle h_n, h_m\rangle &= \int_0^{2L} \sin\frac{n\pi x}{L}\sin\frac{m\pi x}{L}\,dx
+= \frac12\int_0^{2L} \cos\frac{(n-m)\pi x}{L} - \cos\frac{(n+m)\pi x}{L}\,dx \\
+&= \frac12\,\frac{L}{\pi}\left[\frac{\sin((n-m)\pi x/L)}{n-m} - \frac{\sin((n+m)\pi x/L)}{n+m}\right]_0^{2L}
+= 0 \quad \forall n \ne m.
+\end{aligned}}
+
+\p{For #{n = m},}
+
+##{\langle h_n, h_n\rangle = \int_0^{2L}\sin^2\frac{n\pi x}{L}\,dx = \frac12\int_0^{2L}\left(1 - \cos\frac{2\pi n x}{L}\right)dx = L \quad (n \ne 0).}
+
+\p{(1.2) and (1.3) are similar (exercise):}
+
+##{\langle g_n, g_m\rangle = \int_0^{2L}\cos\frac{n\pi x}{L}\cos\frac{m\pi x}{L}\,dx, \qquad \langle h_n, g_m\rangle = \int_0^{2L}\sin\left(\frac{n\pi x}{L}\right)\cos\left(\frac{m\pi x}{L}\right)dx.}
+}

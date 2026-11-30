@@ -1,0 +1,11 @@
+\title{Orthogonality of Bessel functions}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Find coefficients by multiplying, using (1.1)–(1.3) and example sheet 1, question 8:}
+
+##{\int_0^1 J_m(j_{mn}r)J_m(j_{mk}r)\,r\,dr = \frac12\left[J_m'(j_{mn})\right]^2\delta_{nk} = \frac12\left[J_{m+1}(j_{mn})\right]^2\delta_{nk} \qquad (3.38)}
+
+\p{by the recursion (3.29).}

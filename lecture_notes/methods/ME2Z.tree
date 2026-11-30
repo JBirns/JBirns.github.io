@@ -1,0 +1,11 @@
+\title{Nature of the delta function}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{The delta function #{\delta(x)} is classified as a distribution (not really a function). See the Jozsa/Skinner notes §6.1.}
+\li{#{\delta(x)} always appears in an integrand as a linear operator, where it is well-defined.}
+\li{It represents a unit point source (e.g. mass or charge).}
+}

@@ -48,9 +48,9 @@ G &\to \operatorname{Gal}(F/K) \\
 
 \p{(c) We first show #{F/K} Galois #{\iff \sigma F = F} for all #{\sigma \in G}.}
 
-\p{(#{\Rightarrow}) Let #{\alpha \in F} have minimal polynomial #{f} over #{K}. For any #{\sigma \in G}, #{\sigma(\alpha)} is a root of #{f}. Since #{F/K} is normal we have #{\sigma(\alpha) \in F}. Therefore #{\sigma F \subset F}. As #{[\sigma F:K] = [F:K]} it follows that #{\sigma F = F}.}
+\p{(#{\implies}) Let #{\alpha \in F} have minimal polynomial #{f} over #{K}. For any #{\sigma \in G}, #{\sigma(\alpha)} is a root of #{f}. Since #{F/K} is normal we have #{\sigma(\alpha) \in F}. Therefore #{\sigma F \subset F}. As #{[\sigma F:K] = [F:K]} it follows that #{\sigma F = F}.}
 
-\p{(#{\Leftarrow}) Let #{\alpha \in F}. By \ref{GA2P} its minimal polynomial over #{K} is #{f(X) = \prod_{i=1}^m (X - \alpha_i)} where #{\alpha_1, \ldots, \alpha_m} are the distinct elements of #{\lbrace \sigma(\alpha) : \sigma \in G\rbrace }. The assumption that #{\sigma(F) = F} for all #{\sigma \in G} tells us that #{\alpha_1, \ldots, \alpha_m \in F}. This shows #{F/K} is normal. But also #{L/K} Galois #{\implies L/K} separable #{\implies F/K} separable. Now #{F/K} normal and separable #{\iff F/K} Galois by \ref{GA2N}.}
+\p{(#{\impliedby}) Let #{\alpha \in F}. By \ref{GA2P} its minimal polynomial over #{K} is #{f(X) = \prod_{i=1}^m (X - \alpha_i)} where #{\alpha_1, \ldots, \alpha_m} are the distinct elements of #{\lbrace \sigma(\alpha) : \sigma \in G\rbrace }. The assumption that #{\sigma(F) = F} for all #{\sigma \in G} tells us that #{\alpha_1, \ldots, \alpha_m \in F}. This shows #{F/K} is normal. But also #{L/K} Galois #{\implies L/K} separable #{\implies F/K} separable. Now #{F/K} normal and separable #{\iff F/K} Galois by \ref{GA2N}.}
 
 \p{Suppose #{H \leq G} corresponds to #{F = L^H}. For #{\sigma \in G},}
 

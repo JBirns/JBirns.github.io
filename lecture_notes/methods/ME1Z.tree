@@ -1,0 +1,26 @@
+\title{Energy of a vibrating string}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The total energy is}
+
+##{E = \frac12\mu\int_0^L\left[\left(\frac{\partial y}{\partial t}\right)^2 + c^2\left(\frac{\partial y}{\partial x}\right)^2\right]dx, \qquad (3.13)}
+
+\p{where #{c^2 = T/\mu}, and for the solution (3.10),}
+
+##{E = \frac14\mu\sum_{n=1}^\infty\frac{n^2\pi^2c^2}{L}(C_n^2 + D_n^2) = \sum_{\text{normal modes}}[\text{energy in } n\text{th mode}]. \qquad (3.14)}
+
+\p{This is constant, so conserved in time (no dissipation).}
+
+\proof{
+\p{Substitute (3.10) and use orthogonality (1.1):}
+
+##{\begin{aligned}
+E &= \frac12\mu\sum_{n=1}^\infty\int_0^L\left[\left(-\frac{n\pi c}{L}C_n\sin\frac{n\pi ct}{L} + \frac{n\pi c}{L}D_n\cos\frac{n\pi ct}{L}\right)^2\sin^2\frac{n\pi x}{L}\right. \\
+&\qquad\qquad\left. + c^2\left(C_n\cos\frac{n\pi ct}{L} + D_n\sin\frac{n\pi ct}{L}\right)^2\frac{n^2\pi^2}{L^2}\cos^2\frac{n\pi x}{L}\right]dx,
+\end{aligned}}
+
+\p{since only the diagonal terms of #{\sum_m\sum_n} survive. This gives (3.14) using #{\cos^2 + \sin^2 = 1} and #{\int_0^L\cos^2\frac{n\pi x}{L}\,dx = \frac L2}.}
+}

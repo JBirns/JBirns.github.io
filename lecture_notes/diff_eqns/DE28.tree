@@ -4,13 +4,13 @@
 \author{JB00}
 \import{macros}
 
-\p{#{\frac{d^2y}{dx^2} - 4\frac{dy}{dx} + 4y = 0}. Characteristic equation: #{\lambda^2 - 4\lambda + 4 = 0 \Rightarrow (\lambda - 2)^2 = 0}. Degenerate: #{\lambda = 2, 2} #{\to} only 1 linearly independent solution of the form #{e^{\lambda x}}.}
+\p{#{\frac{d^2y}{dx^2} - 4\frac{dy}{dx} + 4y = 0}. Characteristic equation: #{\lambda^2 - 4\lambda + 4 = 0 \implies (\lambda - 2)^2 = 0}. Degenerate: #{\lambda = 2, 2} #{\to} only 1 linearly independent solution of the form #{e^{\lambda x}}.}
 
 \p{\em{Detuning:} remove the degeneracy by considering the “detuned” (modified) equation}
 
 ##{\frac{d^2y}{dx^2} - 4\frac{dy}{dx} + (4 - \varepsilon^2)y = 0 \quad (\varepsilon \ll 1).}
 
-\p{In the limit #{\varepsilon \to 0}, the detuned equation #{\to} the one we wish to solve. Try #{y = e^{\lambda x}}: #{\lambda^2 - 4\lambda + 4 - \varepsilon^2 = 0 \Rightarrow \lambda = 2 \pm \varepsilon}. The general solution of the detuned equation is}
+\p{In the limit #{\varepsilon \to 0}, the detuned equation #{\to} the one we wish to solve. Try #{y = e^{\lambda x}}: #{\lambda^2 - 4\lambda + 4 - \varepsilon^2 = 0 \implies \lambda = 2 \pm \varepsilon}. The general solution of the detuned equation is}
 
 ##{\begin{aligned}
 y &= Ae^{(2+\varepsilon)x} + Be^{(2-\varepsilon)x} = e^{2x}[Ae^{\varepsilon x} + Be^{-\varepsilon x}] \\

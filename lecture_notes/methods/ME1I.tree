@@ -1,0 +1,11 @@
+\title{Generating function}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{(See later.)}
+
+##{\sum_{n=0}^\infty P_n(x)t^n = \frac{1}{\sqrt{1 - 2xt + t^2}} \qquad (2.23a)}
+
+##{= 1 + \frac12(2xt - t^2) + \frac38(2xt - t^2)^2 + \cdots = \underbrace{1}_{P_0} + \underbrace{x}_{P_1}t + \underbrace{\tfrac12(3x^2-1)}_{P_2}t^2 + \cdots.}

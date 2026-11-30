@@ -183,7 +183,7 @@
 
 \ul{
 \li{If #{C_{A_n}(x) = C_{S_n}(x)} then #{|\operatorname{ccl}_{A_n}(x)| = \frac{1}{2}|\operatorname{ccl}_{S_n}(x)|}.}
-\li{If #{C_{A_n}(x) \lneq C_{S_n}(x)}, then #{C_{S_n}(x)} contains an odd permutation and #{|C_{A_n}(x)| = |C_{S_n}(x) \cap A_n| = \frac{|C_{S_n}(x)|}{2}} (since #{1} odd element #{\Rightarrow \frac{1}{2}} odd, Sheet 2, Q4), so #{|\operatorname{ccl}_{A_n}(x)| = |\operatorname{ccl}_{S_n}(x)|}.}
+\li{If #{C_{A_n}(x) \lneq C_{S_n}(x)}, then #{C_{S_n}(x)} contains an odd permutation and #{|C_{A_n}(x)| = |C_{S_n}(x) \cap A_n| = \frac{|C_{S_n}(x)|}{2}} (since #{1} odd element #{\implies \frac{1}{2}} odd, Sheet 2, Q4), so #{|\operatorname{ccl}_{A_n}(x)| = |\operatorname{ccl}_{S_n}(x)|}.}
 }
 
 \transclude{GP30}

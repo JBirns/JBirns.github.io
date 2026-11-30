@@ -1,0 +1,15 @@
+\title{Partial sum, mean-squared error}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Define the \em{partial sum}}
+
+##{S_N(x) = \sum_{n=1}^N a_ny_n, \quad\text{with}\quad f(x) = \lim_{N\to\infty}S_N(x). \qquad (2.20)}
+
+\p{\em{Convergence} is defined in terms of the \em{mean-squared error}:}
+
+##{\varepsilon_N = \int_a^b[f(x) - S_N(x)]^2w\,dx \to 0 \quad\text{as } N \to \infty.}
+
+\p{This global definition of convergence is \em{convergence in the mean} and not pointwise convergence (as for Fourier series).}

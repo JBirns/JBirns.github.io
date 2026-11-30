@@ -1,0 +1,11 @@
+\title{Duhamel’s principle}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{This is an example of \em{Duhamel’s principle}, relating (i) solutions of the forced PDE with homogeneous b.c.s (10.6) to (ii) solutions of the homogeneous PDE with inhomogeneous b.c.s (10.1). Recall the solution of (10.1) with i.c.s at #{t = \tau}:}
+
+##{\theta(x,t) = \int_{-\infty}^\infty f(u)S_d(x - u, t - \tau)\,du \qquad (t > \tau).}
+
+\p{So the forcing term #{f(x,t)} at #{t = \tau} acts as an initial condition for subsequent evolution. The integral (10.9) is a superposition of all these i.c. effects for #{0 < \tau < t}.}

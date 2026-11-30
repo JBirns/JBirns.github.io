@@ -1,0 +1,7 @@
+\title{Term-by-term differentiation}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{f(x)} is continuous and satisfies the Dirichlet conditions, and #{f'(x)} satisfies the Dirichlet conditions, then #{f'(x)} can be found by term-by-term differentiation of the Fourier series of #{f(x)}.}

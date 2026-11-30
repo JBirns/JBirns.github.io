@@ -1,0 +1,9 @@
+\title{Self-adjoint matrix}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{An #{N\times N} matrix #{A} is \em{self-adjoint} (a.k.a. \em{Hermitian}) if}
+
+##{\langle A\mathbf{u}, \mathbf{v}\rangle = \langle \mathbf{u}, A\mathbf{v}\rangle \quad \forall \mathbf{u}, \mathbf{v} \implies A^\dagger = A.}

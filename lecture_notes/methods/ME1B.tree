@@ -1,0 +1,9 @@
+\title{Bessel’s inequality}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If some eigenfunctions are missing,}
+
+##{\int_a^b wf^2\,dx \ge \sum_{n=1}^\infty A_n^2.}

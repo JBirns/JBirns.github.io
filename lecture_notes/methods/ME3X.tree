@@ -1,0 +1,31 @@
+\title{Properties of the Fourier transform}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{With #{\tilde f(k) = \int_{-\infty}^\infty f(x)e^{-ikx}\,dx}:}
+
+\ul{
+\li{\strong{(i)} Linearity: #{h(x) = \lambda f(x) + \mu g(x) \iff \tilde h(k) = \lambda\tilde f(k) + \mu\tilde g(k)}. (8.8)}
+\li{\strong{(ii)} Translation: #{h(x) = f(x - \lambda) \iff \tilde h(k) = e^{-i\lambda k}\tilde f(k)}. (8.9)}
+\li{\strong{(iii)} Frequency shift: #{h(x) = e^{i\lambda x}f(x) \iff \tilde h(k) = \tilde f(k - \lambda)}. (8.10)}
+\li{\strong{(iv)} Scaling: #{h(x) = f(\lambda x) \iff \tilde h(k) = \frac{1}{|\lambda|}\tilde f\left(\frac k\lambda\right)} (the modulus because #{x \mapsto -x} reverses the limits). (8.11)}
+\li{\strong{(v)} Multiplication by #{x}: #{h(x) = xf(x) \iff \tilde h(k) = i\tilde f'(k)}. (8.12)}
+\li{\strong{(vi)} Derivative: #{h(x) = f'(x) \iff \tilde h(k) = ik\tilde f(k)}. (8.13)}
+\li{\strong{(vii)} General duality: #{g(x) = \tilde f(x) \iff \tilde g(k) = 2\pi f(-k)}. (8.14)}
+}
+
+\proof{
+\p{(2): #{\tilde h(k) = \int f(x - \lambda)e^{-ikx}\,dx = \int f(y)e^{-ik(y+\lambda)}\,dy = e^{-i\lambda k}\tilde f(k)}.}
+
+\p{(5): because #{\int_{-\infty}^\infty xf(x)e^{-ikx}\,dx = -\frac1i\frac{d}{dk}\int_{-\infty}^\infty f(x)e^{-ikx}\,dx}.}
+
+\p{(6): because #{\tilde h(k) = \int_{-\infty}^\infty f'(x)e^{-ikx}\,dx = \Big[f(x)e^{-ikx}\Big]_{-\infty}^\infty + ik\int_{-\infty}^\infty f(x)e^{-ikx}\,dx = 0 + ik\tilde f(k)}.}
+
+\p{(7): consider (8.2) with #{x \mapsto -x}:}
+
+##{f(-x) = \frac1{2\pi}\int_{-\infty}^\infty\tilde f(k)e^{-ikx}\,dk.}
+
+\p{So #{k \leftrightarrow x \implies f(-k) = \frac1{2\pi}\int_{-\infty}^\infty\tilde f(x)e^{-ikx}\,dx}.}
+}

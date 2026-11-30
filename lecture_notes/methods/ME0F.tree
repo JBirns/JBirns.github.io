@@ -1,0 +1,27 @@
+\title{General “see-saw” wave, #{p = 1}}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If}
+
+##{f(x) = \begin{cases} x(1-\xi), & 0 \le x < \xi,\\ \xi(1-x), & \xi \le x < 1,\end{cases}}
+
+\p{and odd for #{-1 \le x < 0}, show the Fourier series is}
+
+##{f(x) = 2\sum_{m=1}^\infty \frac{\sin(m\pi\xi)\sin(m\pi x)}{(m\pi)^2}. \qquad (1.8)}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1.4]
+\draw[->] (-1.4,0) -- (1.6,0) node[right] {$x$};
+\draw[->] (0,-0.9) -- (0,0.9) node[above] {$f(x)$};
+\draw[thick] (-1.15,0.15) -- (-1,0) -- (-0.6,-0.6) -- (0.6,0.6) -- (1,0) -- (1.15,-0.15);
+\draw (-1,0.05) -- (-1,-0.05); \node[below left] at (-1,0) {$-1$};
+\draw[dashed] (-0.6,0) -- (-0.6,-0.6); \node[above] at (-0.6,0) {$-\xi$};
+\draw[dashed] (0.6,0) -- (0.6,0.6); \node[below] at (0.6,0) {$\xi$};
+\node[above right] at (1,0) {$1$};
+\end{tikzpicture}}
+
+\p{For #{\xi = \frac12} show}
+
+##{f(x) = 2\sum_{m=1}^\infty (-1)^{m+1}\frac{\sin(2m-1)\pi x}{((2m-1)\pi)^2}.}

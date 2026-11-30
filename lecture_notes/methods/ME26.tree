@@ -1,0 +1,20 @@
+\title{Bessel recursion relations}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Use (3.28) to show that}
+
+##{\frac{d}{dz}\big(z^mJ_m(z)\big) = z^mJ_{m-1}(z),}
+
+\p{and hence}
+
+##{J_m'(z) + \frac mzJ_m(z) = J_{m-1}(z). \qquad (3.29)}
+
+\p{Repeat with #{z^{-m}} to find the recursion relations}
+
+##{\begin{gathered}
+J_{m-1}(z) + J_{m+1}(z) = \frac{2m}{z}J_m(z), \qquad (3.30)\\
+J_{m-1}(z) - J_{m+1}(z) = 2J_m'(z).
+\end{gathered}}

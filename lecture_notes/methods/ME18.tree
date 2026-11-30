@@ -1,0 +1,15 @@
+\title{Normalised eigenfunctions}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Eigenfunctions normalised for unit norm are}
+
+##{Y_n(x) = \frac{y_n(x)}{\left(\int_a^b wy_n^2\,dx\right)^{1/2}},}
+
+\p{so #{\langle Y_n, Y_m\rangle_w = \delta_{nm}} (2.18) are orthonormal, with}
+
+##{f(x) = \sum_{n=1}^\infty A_nY_n(x) \quad\text{and}\quad A_n = \int_a^b w(x)Y_n(x)f(x)\,dx.}
+
+\p{This is theoretically a nicer way to write it but in practice doesn’t really work out.}

@@ -11,9 +11,9 @@
 
 ##{\theta \colon \operatorname{Orb}_G(x) \to (G : \operatorname{Stab}_G(x)), \quad g(x) \mapsto g\operatorname{Stab}_G(x).}
 
-\p{\em{#{\theta} well-defined:} #{g(x) = h(x) \Rightarrow h^{-1}g(x) = x \Rightarrow h^{-1}g \in \operatorname{Stab}_G(x) \Rightarrow g\operatorname{Stab}_G(x) = h\operatorname{Stab}_G(x)} (\ref{GP19}) #{\Rightarrow \theta(g(x)) = \theta(h(x))}.}
+\p{\em{#{\theta} well-defined:} #{g(x) = h(x) \implies h^{-1}g(x) = x \implies h^{-1}g \in \operatorname{Stab}_G(x) \implies g\operatorname{Stab}_G(x) = h\operatorname{Stab}_G(x)} (\ref{GP19}) #{\implies \theta(g(x)) = \theta(h(x))}.}
 
-\p{\em{#{\theta} injective:} #{\theta(g(x)) = \theta(h(x)) \Rightarrow g\operatorname{Stab}_G(x) = h\operatorname{Stab}_G(x) \Rightarrow h^{-1}g\operatorname{Stab}_G(x) = \operatorname{Stab}_G(x) \Rightarrow h^{-1}g(x) = x \Rightarrow g(x) = h(x)}.}
+\p{\em{#{\theta} injective:} #{\theta(g(x)) = \theta(h(x)) \implies g\operatorname{Stab}_G(x) = h\operatorname{Stab}_G(x) \implies h^{-1}g\operatorname{Stab}_G(x) = \operatorname{Stab}_G(x) \implies h^{-1}g(x) = x \implies g(x) = h(x)}.}
 
 \p{\em{#{\theta} surjective:} given #{g\operatorname{Stab}_G(x) \in (G : \operatorname{Stab}_G(x))}, then #{g(x) \in \operatorname{Orb}_G(x)} and #{\theta(g(x)) = g\operatorname{Stab}_G(x)}.}
 

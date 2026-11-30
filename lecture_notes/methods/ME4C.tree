@@ -1,0 +1,9 @@
+\title{Bandwidth limited}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A signal #{g(t)} is \em{bandwidth limited} if it contains no frequencies above #{\omega_{\max} = 2\pi f_{\max}}, i.e. #{\tilde g(\omega) = 0} for #{|\omega| > \omega_{\max}}. So}
+
+##{g(t) = \frac1{2\pi}\int_{-\infty}^\infty\tilde g(\omega)e^{i\omega t}\,d\omega = \frac1{2\pi}\int_{-\omega_{\max}}^{\omega_{\max}}\tilde g(\omega)e^{i\omega t}\,d\omega. \qquad (8.41)}

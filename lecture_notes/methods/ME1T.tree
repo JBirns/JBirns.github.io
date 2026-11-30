@@ -1,0 +1,33 @@
+\title{Normal modes}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{These are \em{normal modes}, because the spatial shape in #{x} does not change in time (the amplitude may vary).}
+
+\ul{
+\li{\p{Fundamental mode (#{n = 1}): #{\lambda_1 = \pi^2/L^2}, the lowest frequency vibration or first harmonic.}
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[xscale=1.2,yscale=0.5]
+\draw (0,0) -- (4,0);
+\draw (0,-0.25) -- (0,0.25); \draw (4,-0.25) -- (4,0.25);
+\draw[thick] plot[domain=0:4,samples=40] (\x,{0.6*sin(45*\x)});
+\draw[thick] plot[domain=0:4,samples=40] (\x,{-0.6*sin(45*\x)});
+\node[below] at (0,-0.25) {$0$}; \node[below] at (4,-0.25) {$L$};
+\end{tikzpicture}}}
+\li{\p{Second mode (#{n = 2}): #{\lambda_2 = 4\pi^2/L^2}, the second harmonic or overtone.}
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[xscale=1.2,yscale=0.5]
+\draw (0,0) -- (4,0);
+\draw (0,-0.25) -- (0,0.25); \draw (4,-0.25) -- (4,0.25);
+\draw[thick] plot[domain=0:4,samples=60] (\x,{0.8*sin(90*\x)});
+\draw[thick] plot[domain=0:4,samples=60] (\x,{-0.8*sin(90*\x)});
+\node[below] at (0,-0.25) {$0$}; \node[below] at (4,-0.25) {$L$};
+\end{tikzpicture}}}
+\li{\p{Third mode, etc.}
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[xscale=1.2,yscale=0.5]
+\draw (0,0) -- (4,0);
+\draw (0,-0.25) -- (0,0.25); \draw (4,-0.25) -- (4,0.25);
+\draw[thick] plot[domain=0:4,samples=80] (\x,{0.8*sin(135*\x)});
+\draw[thick] plot[domain=0:4,samples=80] (\x,{-0.8*sin(135*\x)});
+\end{tikzpicture}}}
+}

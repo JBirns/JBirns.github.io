@@ -23,9 +23,9 @@
 
 ##{(s_iX_is_i + s_i)v_\alpha = X_{i+1}v_\alpha = a_{i+1}v_\alpha, \quad \text{and} \quad (s_iX_is_i + s_i)v_\alpha = s_iX_is_iv_\alpha + s_iv_\alpha.}
 
-\p{(#{\Leftarrow}) Assume #{s_iv_\alpha = \pm v_\alpha}; then #{a_{i+1}v_\alpha = s_iX_i(\pm v_\alpha) + (\pm v_\alpha) = a_iv_\alpha \pm v_\alpha}, so #{a_{i+1} = a_i \pm 1}.}
+\p{(#{\impliedby}) Assume #{s_iv_\alpha = \pm v_\alpha}; then #{a_{i+1}v_\alpha = s_iX_i(\pm v_\alpha) + (\pm v_\alpha) = a_iv_\alpha \pm v_\alpha}, so #{a_{i+1} = a_i \pm 1}.}
 
-\p{(#{\Rightarrow}) Conversely, if #{a_{i+1} = a_i \pm 1}:}
+\p{(#{\implies}) Conversely, if #{a_{i+1} = a_i \pm 1}:}
 
 ##{\begin{aligned}
 (s_iX_i + 1)v_\alpha &= X_{i+1}s_iv_\alpha, \\

@@ -7,9 +7,9 @@
 \p{Assume #{\dim_F V < +\infty} and #{\alpha, \beta \in \mathcal{L}(V)} are diagonalisable. Then #{\alpha, \beta} are simultaneously diagonalisable (there exists a basis #{\mathcal{B}} of #{V} in which both #{[\alpha]_{\mathcal{B}}}, #{[\beta]_{\mathcal{B}}} are diagonal) #{\iff} #{\alpha} and #{\beta} commute.}
 
 \proof{
-\p{(#{\Rightarrow}) There is a basis #{\mathcal{B}} of #{V} in which #{[\alpha]_{\mathcal{B}} = D_1}, #{[\beta]_{\mathcal{B}} = D_2} with #{D_1, D_2} diagonal. Then #{D_1D_2 = D_2D_1}, so #{\alpha\beta = \beta\alpha}.}
+\p{(#{\implies}) There is a basis #{\mathcal{B}} of #{V} in which #{[\alpha]_{\mathcal{B}} = D_1}, #{[\beta]_{\mathcal{B}} = D_2} with #{D_1, D_2} diagonal. Then #{D_1D_2 = D_2D_1}, so #{\alpha\beta = \beta\alpha}.}
 
-\p{(#{\Leftarrow}) Suppose #{\alpha, \beta} are both diagonalisable and #{\alpha\beta = \beta\alpha}. Let #{\lambda_1, \ldots, \lambda_k} be the distinct evals of #{\alpha}. We have shown #{\alpha} diagonalisable #{\iff V = \bigoplus_{i=1}^k V_{\lambda_i}}, where #{V_{\lambda_i}} is the espace associated to #{\lambda_i}.}
+\p{(#{\impliedby}) Suppose #{\alpha, \beta} are both diagonalisable and #{\alpha\beta = \beta\alpha}. Let #{\lambda_1, \ldots, \lambda_k} be the distinct evals of #{\alpha}. We have shown #{\alpha} diagonalisable #{\iff V = \bigoplus_{i=1}^k V_{\lambda_i}}, where #{V_{\lambda_i}} is the espace associated to #{\lambda_i}.}
 
 \p{\strong{Claim:} #{V_{\lambda_i}} is stable by #{\beta}: #{\beta(V_{\lambda_i}) \leq V_{\lambda_i}}. Indeed, let #{v \in V_{\lambda_i}}; then}
 

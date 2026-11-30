@@ -1,0 +1,9 @@
+\title{General axisymmetric solution}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+##{\Phi(r,\theta) = \sum_{\ell=0}^\infty\left(a_\ell r^\ell + b_\ell r^{-\ell -1}\right)P_\ell(\cos\theta), \qquad (5.15)}
+
+\p{where #{a_\ell}, #{b_\ell} are determined by the b.c.s, usually at fixed #{r = r_0}. Use the orthogonality conditions for the #{P_\ell}s (see (2.24)).}

@@ -1,0 +1,11 @@
+\title{Inner product and norm}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For two (complex-valued) functions #{f}, #{g} on #{a \le x < b} define}
+
+##{\langle f, g\rangle = \int_a^b f^*(x)g(x)\,dx.}
+
+\p{(Later #{f}, #{g} are assumed real and we drop the #{(\cdot)^*}.) The \em{norm} is #{\Vert f\Vert  = \langle f, f\rangle^{1/2}}.}

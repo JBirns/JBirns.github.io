@@ -1,0 +1,41 @@
+\title{Green’s function for a boundary value problem}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Solving (7.16) and (7.17) we find}
+
+##{C(\xi) = \frac{y_+(\xi)}{\alpha(\xi)W(\xi)}, \qquad D(\xi) = \frac{y_-(\xi)}{\alpha(\xi)W(\xi)},}
+
+\p{where the \em{Wronskian}}
+
+##{W(\xi) = y_-(\xi)y_+'(\xi) - y_+(\xi)y_-'(\xi) \ne 0}
+
+\p{if #{y_+}, #{y_-} are linearly independent. Hence}
+
+##{G(x,\xi) = \begin{cases}\dfrac{y_-(x)y_+(\xi)}{\alpha(\xi)W(\xi)}, & a \le x < \xi,\\[2ex] \dfrac{y_+(x)y_-(\xi)}{\alpha(\xi)W(\xi)}, & \xi < x \le b.\end{cases} \qquad (7.20)}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1]
+\draw[->] (-0.3,0) -- (5,0) node[right] {$x$};
+\draw (0,-1.4) -- (0,0.6) node[above] {$G$};
+\draw (4.4,-1.4) -- (4.4,0.6);
+\node[above left] at (0,0) {$a$};
+\node[above right] at (4.4,0) {$b$};
+\draw[thick] (0,0) -- (1.4,-0.9) -- (4.4,0);
+\draw[thick] (0,0) -- (3.2,-1.1) -- (4.4,0);
+\fill (1.4,-0.9) circle (0.06); \fill (3.2,-1.1) circle (0.06);
+\node[below] at (1.4,-0.95) {$\xi < x$};
+\node[below] at (3.2,-1.15) {$\xi > x$};
+\draw[dashed] (2.2,0.3) -- (2.2,-1.3);
+\node[above] at (2.2,0.3) {$x$};
+\node at (0.95,-0.25) {$G_1$};
+\node at (3.6,-0.25) {$G_2$};
+\end{tikzpicture}}
+
+\p{So the solution to (7.6) with #{y(a) = y(b) = 0} is}
+
+##{\begin{aligned}
+y(x) &= \int_a^b G(x,\xi)f(\xi)\,d\xi = \int_a^x G_2(x,\xi)f(\xi)\,d\xi + \int_x^b G_1(x,\xi)f(\xi)\,d\xi \\
+&= y_+(x)\int_a^x\frac{y_-(\xi)f(\xi)}{\alpha(\xi)W(\xi)}\,d\xi + y_-(x)\int_x^b\frac{y_+(\xi)f(\xi)}{\alpha(\xi)W(\xi)}\,d\xi. \qquad (7.21)
+\end{aligned}}

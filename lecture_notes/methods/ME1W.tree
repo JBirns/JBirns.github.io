@@ -1,0 +1,15 @@
+\title{Plucked string}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Pluck a string (#{L = 1}) at #{x = \xi}, drawing it back as}
+
+##{y(x,0) = p(x) = \begin{cases} x(1-\xi), & 0 \le x \le \xi,\\ \xi(1-x), & \xi < x \le 1,\end{cases} \qquad \frac{\partial y}{\partial t}(x,0) = q(x) = 0.}
+
+\p{Then with the Fourier series (1.8), #{C_n = \frac{2\sin n\pi\xi}{(n\pi)^2}}, #{D_n = 0}, so we have the solution}
+
+##{y(x,t) = \sum_{n=1}^\infty\frac{2}{(n\pi)^2}\sin n\pi\xi\,\sin n\pi x\,\cos n\pi ct.}
+
+\p{Take #{\xi = \frac12}: #{C_{2m} = 0}, #{C_{2m-1} = \frac{2(-1)^{m+1}}{((2m-1)\pi)^2}} (odd only). E.g. for a guitar #{\frac14 \le \xi \le \frac13}; for a violin #{\xi \approx \frac17}.}

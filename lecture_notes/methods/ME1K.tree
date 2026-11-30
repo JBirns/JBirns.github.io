@@ -1,0 +1,10 @@
+\title{Recurrence relations}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+##{\begin{gathered}
+(\ell+1)P_{\ell+1}(x) = (2\ell+1)xP_\ell(x) - \ell P_{\ell -1}(x), \\
+(2\ell+1)P_\ell(x) = \frac{d}{dx}\big(P_{\ell+1}(x) - P_{\ell -1}(x)\big).
+\end{gathered}}

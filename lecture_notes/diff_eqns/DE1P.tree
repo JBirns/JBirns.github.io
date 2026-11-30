@@ -17,8 +17,24 @@
 \fill[white] (0.95,0.95) circle (0.25);
 \draw (0.95,0.95) circle (0.25);
 \node at (0.55,0.45) {$\mathcal{D}$};
-\node[align=center, font=\small] at (0.8,-0.75) {path connected, but cannot shrink\\ every curve to a point $\Rightarrow$ \emph{not}\\ simply connected};
+\node[align=center, font=\small] at (0.8,-0.75) {path connected, but cannot shrink\\ every curve to a point $\implies$ \emph{not}\\ simply connected};
 \end{scope}
 \end{tikzpicture}}
 
-\p{[See printed notes for an example of #{f} in a non-simply-connected domain.]}
+\p{\strong{Aside: an inexact differential on a non-simply-connected domain.} Consider the differential #{P\,dx + Q\,dy} with}
+
+##{P = -\frac{y}{x^2 + y^2} \quad\text{and}\quad Q = \frac{x}{x^2 + y^2}.}
+
+\p{We have}
+
+##{\frac{\partial P}{\partial y} = \frac{y^2 - x^2}{(x^2 + y^2)^2} = \frac{\partial Q}{\partial x},}
+
+\p{so that the condition #{\frac{\partial P}{\partial y} = \frac{\partial Q}{\partial x}} of the [exactness criterion](DE1N) is satisfied away from the origin, #{(x, y) = (0, 0)}. It follows that the differential is exact in a simply-connected region excluding the origin. Indeed, a suitable potential is #{\theta(x, y)}, where #{\theta} is the polar angle of plane-polar coordinates, with}
+
+##{x = r\cos\theta \quad\text{and}\quad y = r\sin\theta.}
+
+\p{This follows since #{\tan\theta = y/x} gives, for example,}
+
+##{\frac{1}{\cos^2\theta}\frac{\partial\theta}{\partial x} = -\frac{y}{x^2} \quad\implies\quad \frac{\partial\theta}{\partial x} = -\frac{y}{x^2 + y^2} = P.}
+
+\p{However, the differential is \em{not} exact in the non-simply-connected region #{0 < x^2 + y^2 \le 1} (which excludes the origin) since it cannot be written as the differential of a \em{single-valued} function throughout this domain. Rather, the potential #{\theta} changes by #{2\pi} in traversing any closed path that encircles the origin once.}

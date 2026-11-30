@@ -1,0 +1,11 @@
+\title{A derivative integral}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Evaluate and show}
+
+##{\int_0^\infty\delta'(x^2 - 1)x^2\,dx = -\frac14,}
+
+\p{using #{u = x^2 - 1} and (6.8) and (6.12).}

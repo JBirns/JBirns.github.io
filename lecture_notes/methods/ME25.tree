@@ -1,0 +1,9 @@
+\title{Bessel function of the second kind}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{(3.28) also works for #{m = \nu} (non-integer) if #{(n+m)! \to \Gamma(n+m+1)}. The second solution with #{p = -m} (#{m} an integer) is the \em{Neumann function} (Bessel function of the second kind)}
+
+##{Y_m(z) = \lim_{\nu\to m}\frac{J_\nu(z)\cos(\nu\pi) - J_{-\nu}(z)}{\sin\nu\pi}.}

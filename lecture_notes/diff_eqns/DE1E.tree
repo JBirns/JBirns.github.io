@@ -14,9 +14,9 @@
 
 ##{\frac{db}{dt} + k_bb = k_aa_0e^{-k_at}. \qquad (\ast)}
 
-\p{Try the P.I. #{b_p(t) = Ce^{-k_at}}: (#{\ast}) gives #{(k_b - k_a)Ce^{-k_at} = k_aa_0e^{-k_at} \Rightarrow C = \frac{k_aa_0}{k_b - k_a}} (#{k_b \neq k_a}).}
+\p{Try the P.I. #{b_p(t) = Ce^{-k_at}}: (#{\ast}) gives #{(k_b - k_a)Ce^{-k_at} = k_aa_0e^{-k_at} \implies C = \frac{k_aa_0}{k_b - k_a}} (#{k_b \neq k_a}).}
 
-\p{General solution #{b(t) = b_c(t) + b_p(t)} where #{\frac{db_c}{dt} + k_bb_c = 0 \Rightarrow b_c = De^{-k_bt}}. It follows that}
+\p{General solution #{b(t) = b_c(t) + b_p(t)} where #{\frac{db_c}{dt} + k_bb_c = 0 \implies b_c = De^{-k_bt}}. It follows that}
 
 ##{b(t) = De^{-k_bt} + \frac{k_aa_0}{k_b - k_a}e^{-k_at}.}
 

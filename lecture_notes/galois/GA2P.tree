@@ -4,7 +4,7 @@
 \author{JB00}
 \import{macros}
 
-\p{We saw in the proof of (i) #{\Rightarrow} (ii) that if #{L/K} is Galois and #{\alpha \in L}, then the minimal polynomial of #{\alpha} over #{K} is}
+\p{We saw in the proof of (i) #{\implies} (ii) that if #{L/K} is Galois and #{\alpha \in L}, then the minimal polynomial of #{\alpha} over #{K} is}
 
 ##{\prod_{i=1}^m (X - \alpha_i)}
 

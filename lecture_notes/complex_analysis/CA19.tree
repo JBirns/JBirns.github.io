@@ -7,7 +7,7 @@
 \p{Every non-constant polynomial with complex coefficients has a root in #{\mathbb{C}}.}
 
 \proof{
-\p{If #{p(z) = a_dz^d + a_{d-1}z^{d-1} + \cdots + a_0} has no root in #{\mathbb{C}}, then #{f(z) := \frac{1}{p(z)}} is entire (also). #{p} non-constant #{\Rightarrow} #{a_d \neq 0}, #{d \geq 1}. So}
+\p{If #{p(z) = a_dz^d + a_{d-1}z^{d-1} + \cdots + a_0} has no root in #{\mathbb{C}}, then #{f(z) := \frac{1}{p(z)}} is entire (also). #{p} non-constant #{\implies} #{a_d \neq 0}, #{d \geq 1}. So}
 
 ##{\frac{p(z)}{z^d} = a_d + a_{d-1} \cdot \frac{1}{z} + \cdots + a_0\frac{1}{z^d}}
 

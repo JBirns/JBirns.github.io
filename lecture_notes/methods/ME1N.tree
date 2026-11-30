@@ -1,0 +1,15 @@
+\title{Generalisation: linear response}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Driving forces often induce a linear response term #{\tilde\lambda wy}:}
+
+##{\mathcal{L}y - \tilde\lambda wy = f(x), \qquad (2.29)}
+
+\p{where #{\tilde\lambda} is not an eigenvalue, but is characteristic of the system (natural frequency) and so is fixed. The solution (2.28) becomes}
+
+##{y(x) = \sum_{n=1}^\infty \frac{a_n}{\lambda_n - \tilde\lambda}y_n(x), \qquad (2.30)}
+
+\p{again with #{\tilde\lambda \ne \lambda_n} #{\forall n}. (You can see that if #{\tilde\lambda \approx \lambda_n} we get resonance.)}

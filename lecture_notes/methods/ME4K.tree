@@ -1,0 +1,13 @@
+\title{Cauchy problem, well-posed}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A \em{Cauchy problem} is the PDE for #{\phi} together with auxiliary data (i.e. #{\phi} and its derivatives) specified on a surface (or curve in 2D), which is called \em{Cauchy data}. A Cauchy problem is \em{well-posed} if:}
+
+\ul{
+\li{\strong{(i)} a solution exists;}
+\li{\strong{(ii)} the solution is unique;}
+\li{\strong{(iii)} the solution depends continuously on the auxiliary data.}
+}

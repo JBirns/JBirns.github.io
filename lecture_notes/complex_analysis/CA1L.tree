@@ -7,7 +7,7 @@
 \p{Let #{f, g \colon U \to \mathbb{C}} be holomorphic on a domain #{U}. Let #{S := \lbrace z \in U : f(z) = g(z)\rbrace }. If #{S} has a non-isolated point (i.e. there exists #{w \in S} such that for all #{\varepsilon > 0}, #{(\mathbb{D}(w, \varepsilon) \setminus \lbrace w\rbrace ) \cap S \neq \emptyset}), then #{f(z) = g(z)} for all #{z \in U}.}
 
 \proof{
-\p{Define #{h(z) = f(z) - g(z)}, holomorphic on #{U}, and suppose #{w} is non-isolated in #{S}. Then for #{\varepsilon > 0} with #{\mathbb{D}(w, \varepsilon) \subseteq U}, the PIZ #{\Rightarrow} #{h \equiv 0} on #{\mathbb{D}(w, \varepsilon)}.}
+\p{Define #{h(z) = f(z) - g(z)}, holomorphic on #{U}, and suppose #{w} is non-isolated in #{S}. Then for #{\varepsilon > 0} with #{\mathbb{D}(w, \varepsilon) \subseteq U}, the PIZ #{\implies} #{h \equiv 0} on #{\mathbb{D}(w, \varepsilon)}.}
 
 \p{Given #{z \in U}, let #{\gamma \colon [0, 1] \to U} be a path with #{\gamma(0) = w}, #{\gamma(1) = z}. Consider the set}
 

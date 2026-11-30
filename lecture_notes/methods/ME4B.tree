@@ -1,0 +1,11 @@
+\title{Aliasing}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Take #{f = f_c + \delta f > f_c} (#{\delta f < f_c}) and show that}
+
+##{g_f(t_n) = A\cos\big(2\pi(f_c + \delta f)t_n + \phi\big) = A\cos\big(2\pi(f_c - \delta f)t_n - \phi\big). \qquad (8.40)}
+
+\p{So the effect of \em{undersampling} is to \em{alias} a “ghost signal” to frequency #{f_c - \delta f} (actually #{-(f_c - \delta f)}).}

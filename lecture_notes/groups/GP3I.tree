@@ -9,7 +9,7 @@
 
 ##{f(z) - f(w) = \frac{(ad - bc)(z - w)}{(cz + d)(cw + d)}.}
 
-\p{So #{ad - bc = 0 \Rightarrow f} constant (not interesting), and #{ad - bc \neq 0 \Rightarrow f} injective.}
+\p{So #{ad - bc = 0 \implies f} constant (not interesting), and #{ad - bc \neq 0 \implies f} injective.}
 
 \p{When does #{f(z) = g(z)}? Suppose there exist #{\geq 3} values of #{z} in #{\mathbb{C}} s.t.}
 
@@ -85,7 +85,7 @@
 ##{Az\bar{z} + \bar{B}z + B\bar{z} + C = 0, \qquad A, C \in \mathbb{R},\; |B|^2 > AC,
  \qquad (*)}
 
-\p{where #{z = \infty} is a solution #{\iff A = 0}. (#{A = 0 \Rightarrow} line; #{C = 0 \Rightarrow} through the origin.)}
+\p{where #{z = \infty} is a solution #{\iff A = 0}. (#{A = 0 \implies} line; #{C = 0 \implies} through the origin.)}
 
 \p{There is a unique circle passing through any #{3} distinct points in #{\mathbb{C}_\infty}.}
 

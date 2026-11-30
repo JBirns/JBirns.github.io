@@ -4,7 +4,7 @@
 \author{JB00}
 \import{macros}
 
-\p{Recall #{\frac{db}{dt} + k_bb = k_aa_0e^{-k_at}}. Integrating factor #{\mu}: #{\ln\mu = \int^t k_b\,dt = k_bt \Rightarrow \mu = e^{k_bt}}, so}
+\p{Recall #{\frac{db}{dt} + k_bb = k_aa_0e^{-k_at}}. Integrating factor #{\mu}: #{\ln\mu = \int^t k_b\,dt = k_bt \implies \mu = e^{k_bt}}, so}
 
 ##{\frac{d}{dt}(e^{k_bt}b) = k_aa_0e^{k_bt - k_at}.}
 

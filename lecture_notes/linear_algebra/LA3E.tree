@@ -3,7 +3,7 @@
 \author{JB00}
 \import{macros}
 
-\p{#{\Rightarrow} Quadratic algebra.}
+\p{#{\implies} Quadratic algebra.}
 
 \transclude{LA3F}
 

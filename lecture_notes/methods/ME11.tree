@@ -1,0 +1,33 @@
+\title{Self-adjoint boundary conditions}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For #{\mathcal{L}} in SL form (2.7),}
+
+##{\langle y_1, \mathcal{L}y_2\rangle - \langle \mathcal{L}y_1, y_2\rangle = \Big[-py_1y_2' + py_1'y_2\Big]_a^b,}
+
+\p{which is #{0} for suitable b.c.s at #{x = a, b}. Self-adjoint compatible b.c.s include:}
+
+\ul{
+\li{homogeneous: #{y(a) = y(b) = 0} or #{y'(a) = y'(b) = 0}, or mixed #{y + ky' = 0} (N.B. regular SL #{\equiv} homogeneous b.c.s);}
+\li{periodic: #{y(a) = y(b)};}
+\li{singular points of the ODE: #{p(a) = p(b) = 0};}
+\li{combinations of the above.}
+}
+
+\proof{
+\p{Substitute the SL form (2.7) into (2.10) to find}
+
+##{\begin{aligned}
+\langle y_1, \mathcal{L}y_2\rangle - \langle \mathcal{L}y_1, y_2\rangle
+&= \int_a^b \left[-y_1(py_2')' + y_1qy_2 + y_2(py_1')' - y_2qy_1\right]dx.
+\end{aligned}}
+
+\p{Now add #{-y_1'py_2' + y_1'py_2'}:}
+
+##{= \int_a^b\left[-(py_1y_2')' + (py_1'y_2)'\right]dx = \Big[-py_1y_2' + py_1'y_2\Big]_a^b}
+
+\p{(or integrate by parts).}
+}

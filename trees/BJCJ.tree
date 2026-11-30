@@ -8,6 +8,7 @@
 \subtree{\title{Michaelmas Term}
 \scope{\put\transclude/expanded{false}
     \transclude{LA00}
+    \transclude{ME00}
     }
 
 }\subtree{\title{Lent Term}

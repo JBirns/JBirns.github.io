@@ -1,0 +1,16 @@
+\title{Asymptotics of #{J_m}, #{Y_m}}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\p{Small #{z \to 0}:}
+##{\begin{gathered}
+J_0(z) \to 1, \qquad J_m(z) \to \frac1{m!}\left(\frac z2\right)^m, \\
+Y_0(z) \to \frac2\pi\ln\left(\frac z2\right), \qquad Y_m(z) \to -\frac{(m-1)!}{\pi}\left(\frac2z\right)^m \qquad (3.31)
+\end{gathered}}
+\p{(#{Y_m} is divergent as #{z \to 0}).}}
+\li{\p{Large #{z \to \infty}: oscillating solutions}
+##{J_m(z) \approx \sqrt{\frac{2}{\pi z}}\cos\left(z - \frac{m\pi}{2} - \frac\pi4\right), \qquad Y_m(z) \approx \sqrt{\frac{2}{\pi z}}\sin\left(z - \frac{m\pi}{2} - \frac\pi4\right). \qquad (3.32)}}
+}

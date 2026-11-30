@@ -1,0 +1,21 @@
+\title{Damped oscillator}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Solve}
+
+##{\mathcal{L}y \equiv y'' + 2py' + (p^2 + q^2)y = f(t)}
+
+\p{with damping #{p > 0} and homogeneous i.c.s #{y(0) = y'(0) = 0}. The FT is}
+
+##{(i\omega)^2\tilde y + 2ip\omega\tilde y + (p^2 + q^2)\tilde y = \tilde f, \qquad\text{so}\qquad \tilde y = \frac{\tilde f}{-\omega^2 + 2ip\omega + p^2 + q^2} \equiv \tilde R\tilde f.}
+
+\p{Invert using the convolution theorem (8.17):}
+
+##{y(t) = \int_0^t R(t - \tau)f(\tau)\,d\tau,}
+
+\p{with response}
+
+##{R(t - \tau) = \frac{1}{2\pi}\int_{-\infty}^\infty\frac{e^{i\omega(t-\tau)}}{p^2 + q^2 + 2ip\omega - \omega^2}\,d\omega.}

@@ -36,7 +36,7 @@
 
 ##{\frac{1}{4^n}I \leq \Big| \int_{\partial T^{(n)}} f(z)\,dz \Big| = \Big| \int_{\partial T^{(n)}} f(z) - f(w) - (z - w)f'(w)\,dz \Big|,}
 
-\p{\em{adding #{0} since these all have antiderivatives and so integrate to #{0}.} Since #{f} is differentiable at #{w}, for all #{\varepsilon > 0} there exists #{\delta > 0} such that #{|w - z| < \delta \Rightarrow |f(z) - f(w) - (z - w)f'(w)| < \varepsilon|z - w|}. So if #{n \gg 1} (in a way that depends on #{\varepsilon}) we have}
+\p{\em{adding #{0} since these all have antiderivatives and so integrate to #{0}.} Since #{f} is differentiable at #{w}, for all #{\varepsilon > 0} there exists #{\delta > 0} such that #{|w - z| < \delta \implies |f(z) - f(w) - (z - w)f'(w)| < \varepsilon|z - w|}. So if #{n \gg 1} (in a way that depends on #{\varepsilon}) we have}
 
 ##{\Big| \int_{\partial T^{(n)}} f(z) - f(w) - (z - w)f'(w)\,dz \Big| \leq \frac{L}{2^n}\sup_{z \in \partial T^{(n)}}|z - w|\,\varepsilon.}
 

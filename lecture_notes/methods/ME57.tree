@@ -1,0 +1,9 @@
+\title{Lower dimensions}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Show that the free-space Green’s functions in #{\mathbb{R}^2} and #{\mathbb{R}} are}
+
+##{G_2(\mathbf{r},\mathbf{r}') = \frac1{2\pi}\log|\mathbf{r} - \mathbf{r}'| + c_2, \qquad G_1(x,x') = \frac12|x - x'| + c_1.}

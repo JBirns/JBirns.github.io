@@ -1,0 +1,7 @@
+\title{Watch the weight!}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We can eliminate #{w(x)} by redefining #{\tilde y = \sqrt{w}\,y} and replacing #{\mathcal{L}y} by #{\frac{1}{\sqrt w}\mathcal{L}\big(\tilde y/\sqrt w\big)}, but it is generally simpler to keep #{w(x)}!}

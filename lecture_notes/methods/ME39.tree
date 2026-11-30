@@ -1,0 +1,23 @@
+\title{Dirac comb}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The \em{Dirac comb} comes from extending (6.14) periodically to all of #{\mathbb{R}}:}
+
+##{\sum_{m=-\infty}^\infty\delta(x - 2mL) = \frac1{2L}\sum_{n=-\infty}^\infty e^{in\pi x/L}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]
+\draw[->] (-5,0) -- (5,0) node[right] {$x$};
+\draw[thick,->] (-4,0) -- (-4,1.4);
+\draw[thick,->] (-2,0) -- (-2,1.4);
+\draw[thick,->] (0,0) -- (0,1.4);
+\draw[thick,->] (2,0) -- (2,1.4);
+\draw[thick,->] (4,0) -- (4,1.4);
+\node[below] at (-4,0) {$-4L$};
+\node[below] at (-2,0) {$-2L$};
+\node[below] at (0,0) {$0$};
+\node[below] at (2,0) {$2L$};
+\node[below] at (4,0) {$4L$};
+\end{tikzpicture}}

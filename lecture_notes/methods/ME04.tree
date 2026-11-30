@@ -1,0 +1,7 @@
+\title{Simple harmonic motion}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{y = A\sin\omega t}, where #{A} is the amplitude and the period is #{T = 2\pi /\omega}, with angular frequency #{\omega}. The frequency is #{1/T}.}

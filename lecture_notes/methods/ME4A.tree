@@ -1,0 +1,11 @@
+\title{Nyquist frequency}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The \em{Nyquist frequency}}
+
+##{f_c = \frac1{2\Delta} \qquad (8.37)}
+
+\p{is the highest frequency actually sampled at #{\Delta}.}

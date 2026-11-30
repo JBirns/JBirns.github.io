@@ -1,0 +1,7 @@
+\title{Green’s function for #{-y”}}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For #{-y'' = f(x)}, #{y(0) = y(1) = 0}, directly construct the Green’s function of §7.0 (i.e. with #{y_1 = x}, #{y_2 = \text{const}}).}

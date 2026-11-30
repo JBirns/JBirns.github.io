@@ -1,0 +1,9 @@
+\title{Symmetry of Green’s function}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Use (10.18) to show that the Green’s function is symmetric (third identity):}
+
+##{G(\mathbf{r};\mathbf{r}') = G(\mathbf{r}';\mathbf{r}) \quad \forall\mathbf{r}' \ne \mathbf{r}.}

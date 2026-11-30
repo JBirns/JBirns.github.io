@@ -1,0 +1,9 @@
+\title{Neumann b.c.s}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{(Just quoting here.) For Neumann b.c.s, specifying #{\frac{\partial\phi}{\partial n} = k(\mathbf{r})} on #{\partial D}, we have}
+
+##{\phi(\mathbf{r}') = \int_DG(\mathbf{r};\mathbf{r}')\big(-\rho(\mathbf{r})\big)\,d^3\mathbf{r} + \int_{\partial D}G(\mathbf{r};\mathbf{r}')\big(-k(\mathbf{r})\big)\,dS. \qquad (10.21)}

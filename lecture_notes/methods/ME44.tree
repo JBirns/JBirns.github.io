@@ -1,0 +1,7 @@
+\title{Inverse transforms of #{\sin}, #{\cos}}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Use duality to find #{\mathcal{F}^{-1}} for #{\sin\omega k}, #{\cos\omega k}.}

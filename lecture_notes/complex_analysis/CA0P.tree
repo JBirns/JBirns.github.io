@@ -8,4 +8,4 @@
 
 ##{\operatorname{length}(\gamma) := \int_a^b |\gamma'(t)|\,dt.}
 
-\p{We say #{\gamma} is \em{simple} if #{\gamma(t_1) = \gamma(t_2) \Rightarrow t_1 = t_2} or #{\lbrace t_1, t_2\rbrace  = \lbrace a, b\rbrace }. If #{\gamma} is simple, #{\operatorname{length}(\gamma)} is the length of the image of #{\gamma}.}
+\p{We say #{\gamma} is \em{simple} if #{\gamma(t_1) = \gamma(t_2) \implies t_1 = t_2} or #{\lbrace t_1, t_2\rbrace  = \lbrace a, b\rbrace }. If #{\gamma} is simple, #{\operatorname{length}(\gamma)} is the length of the image of #{\gamma}.}

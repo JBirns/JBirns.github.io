@@ -22,7 +22,7 @@ a_n(n - 1)n - a_{n-2}(n - 2)(n - 3) - 2a_{n-2}(n - 2) + 2a_{n-2} = 0 \\ \implies
 
 \p{a recurrence relation. #{a_0} and #{a_1} are not fixed, and so are arbitrary constants.}
 
-\p{Since #{a_3 = 0 \Rightarrow a_5 = 0 \Rightarrow a_7 = 0}, one solution is #{y = a_1x} (odd function of #{x}). The other, even solution: for #{n} even,}
+\p{Since #{a_3 = 0 \implies a_5 = 0 \implies a_7 = 0}, one solution is #{y = a_1x} (odd function of #{x}). The other, even solution: for #{n} even,}
 
 ##{\begin{gathered}
 a_n = \frac{n - 3}{n - 1}a_{n-2} = \Big( \frac{n - 3}{n - 1} \Big)\Big( \frac{n - 5}{n - 3} \Big)a_{n-4} = \cdots = \frac{-1}{n - 1}a_0 \\ \implies y  = a_0\Big[ 1 - x^2 - \frac{x^4}{3} - \frac{x^6}{5} - \cdots \Big].

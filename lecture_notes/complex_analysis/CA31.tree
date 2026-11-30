@@ -12,4 +12,4 @@
 
 \p{By Rouché’s, #{p(z)} has #{4} zeroes inside #{\mathbb{D}(0, 2)}.}
 
-\p{For #{|z| = 1}, #{|6z| = 6} and #{|z^4 + 3| \leq 4}. So using #{\gamma \colon |z| = 1}, #{f(z) = 6z}, #{g(z) = z^4 + 3}, we see #{p(z)} has #{1} zero inside #{\mathbb{D}(0, 1)}. Note this #{\Rightarrow} #{p(z)} has a real root, since roots come in complex conjugate pairs for polynomials over #{\mathbb{R}}.}
+\p{For #{|z| = 1}, #{|6z| = 6} and #{|z^4 + 3| \leq 4}. So using #{\gamma \colon |z| = 1}, #{f(z) = 6z}, #{g(z) = z^4 + 3}, we see #{p(z)} has #{1} zero inside #{\mathbb{D}(0, 1)}. Note this #{\implies} #{p(z)} has a real root, since roots come in complex conjugate pairs for polynomials over #{\mathbb{R}}.}

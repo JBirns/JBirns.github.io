@@ -1,0 +1,20 @@
+\title{Sampling theorem}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A bandwidth limited signal can be exactly represented after sampling at the discrete times #{t_n}:}
+
+##{g(t) = \sum_{n=-\infty}^\infty g_n\frac{\sin(\omega_{\max}t - \pi n)}{\omega_{\max}t - \pi n}. \qquad (8.44)}
+
+\proof{
+\p{Inverting using (8.42),}
+
+##{\begin{aligned}
+g(t) &= \frac1{2\pi}\int_{-\infty}^\infty\tilde g_{\text{per}}(\omega)\tilde h(\omega)e^{i\omega t}\,d\omega \\
+&= \frac1{2\omega_{\max}}\sum_{n=-\infty}^\infty g_n\int_{-\omega_{\max}}^{\omega_{\max}}\exp\left(i\omega\left(t - \frac{n\pi}{\omega_{\max}}\right)\right)d\omega,
+\end{aligned}}
+
+\p{which is a sinc function, giving (8.44).}
+}

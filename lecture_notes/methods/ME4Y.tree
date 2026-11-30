@@ -1,0 +1,146 @@
+\title{Solving PDEs with Green’s Functions}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\strong{10.1 Diffusion equation and Fourier transform}}
+
+\p{Recall the heat equation (4.3) for a conducting wire,}
+
+##{\frac{\partial\theta}{\partial t}(x,t) - D\frac{\partial^2\theta}{\partial x^2}(x,t) = 0, \qquad (10.1)}
+
+\p{with i.c.s #{\theta(x,0) = h(x)} and b.c.s #{\theta \to 0} as #{x \to \pm\infty}. Take the FT with respect to #{x} using (8.13):}
+
+##{\frac{\partial}{\partial t}\tilde\theta(k,t) = -Dk^2\tilde\theta(k,t).}
+
+\p{Integrate: #{\tilde\theta(k,t) = Ce^{-Dk^2t}}; with i.c.s #{\tilde\theta(k,0) = \tilde h(k)} we have #{\tilde\theta(k,t) = \tilde h(k)e^{-Dk^2t}}. Now invert:}
+
+##{\begin{aligned}
+\theta(x,t) &= \frac1{2\pi}\int_{-\infty}^\infty\tilde h(k)\underbrace{e^{-Dk^2t}}_{\tilde g \text{ for Gaussian (8.5)}}e^{ikx}\,dk \\
+&= \frac{1}{\sqrt{4\pi Dt}}\int_{-\infty}^\infty h(u)\exp\left(-\frac{(x-u)^2}{4Dt}\right)du \\
+&\equiv \int_{-\infty}^\infty h(u)S_d(x - u, t)\,du \qquad (10.2)
+\end{aligned}}
+
+\p{by the convolution theorem (8.17).}
+
+\transclude{ME4Z}
+
+\transclude{ME50}
+
+\p{\strong{10.2 Forced heat equation}}
+
+\p{Consider}
+
+##{\frac{\partial}{\partial t}\theta(x,t) - D\frac{\partial^2}{\partial x^2}\theta(x,t) = f(x,t), \qquad (10.6)}
+
+\p{with homogeneous i.c.s #{\theta(x,0) = 0}. Construct a 2D Green’s function #{G(x,t;\xi,\tau)} s.t.}
+
+##{\frac{\partial G}{\partial t} - D\frac{\partial^2G}{\partial x^2} = \delta(x - \xi)\delta(t - \tau), \qquad (10.7)}
+
+\p{with #{G(x,0;\xi,\tau) = 0}. Take the FT in #{x} using (8.21):}
+
+##{\frac{\partial\tilde G}{\partial t} + Dk^2\tilde G = e^{-ik\xi}\delta(t - \tau).}
+
+\p{Use the multiplying factor #{e^{Dk^2t}}:}
+
+##{\frac{\partial}{\partial t}\left[e^{Dk^2t}\tilde G\right] = e^{-ik\xi + Dk^2t}\delta(t - \tau).}
+
+\p{Integrate with respect to #{t} using #{\tilde G = 0} at #{t = 0}:}
+
+##{e^{Dk^2t}\tilde G = e^{-ik\xi}\int_0^te^{Dk^2t'}\delta(t' - \tau)\,dt' = e^{-ik\xi}e^{Dk^2\tau}H(t - \tau),}
+
+\p{so #{\tilde G(k,t;\xi,\tau) = H(t - \tau)e^{-ik\xi}e^{-Dk^2(t-\tau)}}.}
+
+\transclude{ME51}
+
+\transclude{ME52}
+
+\p{\strong{10.3 Forced wave equation}}
+
+\p{Consider}
+
+##{\frac{\partial^2\phi}{\partial t^2} - c^2\frac{\partial^2\phi}{\partial x^2} = f(x,t), \qquad (10.10)}
+
+\p{with #{\phi(x,0) = 0}, #{\phi_t(x,0) = 0}. Construct the Green’s function:}
+
+##{\frac{\partial^2G}{\partial t^2} - c^2\frac{\partial^2G}{\partial x^2} = \delta(x - \xi)\delta(t - \tau),}
+
+\p{with #{G = 0}, #{G_t = 0} at #{t = 0}. Take the FT with respect to #{x}:}
+
+##{\frac{\partial^2\tilde G}{\partial t^2} + c^2k^2\tilde G = e^{-ik\xi}\delta(t - \tau).}
+
+\p{Recall §7.4 for the IVP Green’s function (7.26):}
+
+##{\tilde G = \begin{cases} 0, & t < \tau,\\ e^{-ik\xi}\dfrac{\sin(kc(t - \tau))}{kc}, & t > \tau,\end{cases} \quad = e^{-ik\xi}\frac{\sin(kc(t - \tau))}{kc}H(t - \tau).}
+
+\transclude{ME53}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
+\draw[->] (-0.3,0) -- (7,0);
+\draw[->] (0,-0.2) -- (0,3) node[above] {$\tau$};
+\fill[red!25] (1.4,0) -- (3.4,2) -- (5.4,0) -- cycle;
+\draw[thick] (1.4,0) -- (3.4,2) -- (5.4,0);
+\draw[dashed] (0,2) -- (6.5,2);
+\draw[dashed] (3.4,0) -- (3.4,2);
+\node[left] at (0,2) {$ct$};
+\draw (-0.08,1) -- (0.08,1) node[left=4pt] {$c\tau$};
+\node[below] at (1.4,0) {$x - c(t-\tau)$};
+\node[below] at (3.4,-0.35) {$x$};
+\node[below] at (5.4,0) {$x + c(t-\tau)$};
+\draw (4.2,1.0) -- (5.2,1.8) node[right] {only $\xi$ in here!};
+\end{tikzpicture}}
+
+\transclude{ME54}
+
+\p{\strong{10.5 Poisson’s equation}}
+
+##{\nabla^2\phi = -\rho(\mathbf{x}) \qquad (10.13)}
+
+\p{on a domain #{D}, with Dirichlet b.c.s #{\phi = 0} on #{\partial D}.}
+
+\p{\strong{Fundamental solution}}
+
+\p{The #{\delta(\mathbf{x})} function in #{\mathbb{R}^3} has the following properties:}
+
+##{\delta(\mathbf{x} - \mathbf{x}') = 0 \quad \forall\mathbf{x} \ne \mathbf{x}', \qquad \int_D\delta(\mathbf{x} - \mathbf{x}')\,d\mathbf{x} = \begin{cases}1, & \mathbf{x}' \in D,\\ 0, & \text{otherwise},\end{cases} \qquad (10.14)}
+
+\p{and the sampling property #{\int_Df(\mathbf{x})\delta(\mathbf{x} - \mathbf{x}')\,d\mathbf{x} = f(\mathbf{x}')}.}
+
+\transclude{ME55}
+
+\transclude{ME56}
+
+\transclude{ME57}
+
+\p{\strong{Green’s identities}}
+
+\transclude{ME58}
+
+\transclude{ME59}
+
+\p{\strong{Dirichlet Green’s function}}
+
+\p{Solve #{\nabla^2\phi = -\rho} on #{D} with inhomogeneous b.c.s #{\phi(\mathbf{r}) = h(\mathbf{r})} on #{\partial D}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.7]
+\draw[thick] plot[smooth cycle] coordinates {(-1.5,0) (-1.2,1.2) (0.4,1.3) (1.6,1.0) (1.4,-0.6) (0.2,-1.2) (-1.2,-1.0)};
+\fill (0,0) circle (0.05) node[below] {$\mathbf{r}'$};
+\node at (0.9,0.6) {$D$};
+\node at (2.0,1.2) {$\partial D$};
+\end{tikzpicture}}
+
+\transclude{ME5A}
+
+\transclude{ME5B}
+
+\transclude{ME5C}
+
+\transclude{ME5D}
+
+\p{\strong{10.6 Method of images}}
+
+\p{For symmetric domains #{D}, we can construct Green’s functions with #{G = 0} on #{\partial D} by cancelling the boundary potential with an opposite mirror/image Green’s function placed outside #{D}.}
+
+\transclude{ME5E}
+
+\transclude{ME5F}

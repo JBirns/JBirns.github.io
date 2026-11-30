@@ -8,7 +8,7 @@
 
 ##{\frac{dy}{dx} + \frac{1 - x}{x}y = \frac{1}{x}, \quad \text{i.e.} \quad \frac{dy}{dx} + \Big( \frac{1}{x} - 1 \Big)y = \frac{1}{x}.}
 
-\p{Integrating factor #{\mu}: #{\ln\mu(x) = \int^x \frac{1}{u} - 1\,du = \ln x - x = \ln xe^{-x} \Rightarrow \mu(x) = xe^{-x}}. Hence}
+\p{Integrating factor #{\mu}: #{\ln\mu(x) = \int^x \frac{1}{u} - 1\,du = \ln x - x = \ln xe^{-x} \implies \mu(x) = xe^{-x}}. Hence}
 
 ##{\frac{d}{dx}(xe^{-x}y) = \frac{xe^{-x}}{x} = e^{-x} \implies xe^{-x}y(x) = -e^{-x} + c \implies y(x) = -\frac{1}{x} + \frac{c}{x}e^x}
 

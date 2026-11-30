@@ -9,9 +9,9 @@
 ##{M/K \text{ algebraic} \iff M/L \text{ and } L/K \text{ algebraic}.}
 
 \proof{
-\p{(#{\Rightarrow}) Every element of #{M} is algebraic over #{K}, hence algebraic over #{L}, so #{M/L} is algebraic. Also, as #{L \subset M}, #{L} is algebraic over #{K}.}
+\p{(#{\implies}) Every element of #{M} is algebraic over #{K}, hence algebraic over #{L}, so #{M/L} is algebraic. Also, as #{L \subset M}, #{L} is algebraic over #{K}.}
 
-\p{(#{\Leftarrow}) Let #{\alpha \in M}. We must show #{\alpha} is algebraic over #{K}. Since #{M/L} is algebraic, #{\alpha} is a root of some}
+\p{(#{\impliedby}) Let #{\alpha \in M}. We must show #{\alpha} is algebraic over #{K}. Since #{M/L} is algebraic, #{\alpha} is a root of some}
 
 ##{f(X) = c_n X^n + \cdots + c_1 X + c_0 \in L[X].}
 

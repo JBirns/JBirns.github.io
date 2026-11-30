@@ -1,0 +1,7 @@
+\title{Rate of convergence}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{f(x)} has continuous derivatives up to the #{p}th derivative, at which it is discontinuous, then the Fourier series converges as #{O(n^{-(p+1)})} as #{n \to \infty}.}

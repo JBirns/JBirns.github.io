@@ -15,7 +15,7 @@
 \p{Then #{(H \times K, *)} is a group:}
 
 \ul{
-\li{closure: #{H} a group #{\Rightarrow h_1h_2 \in H}; #{K} a group #{\Rightarrow k_1k_2 \in K};}
+\li{closure: #{H} a group #{\implies h_1h_2 \in H}; #{K} a group #{\implies k_1k_2 \in K};}
 \li{identity: #{(e_H, e_K)};}
 \li{inverse: #{(h, k)^{-1} = (h^{-1}, k^{-1})};}
 \li{associativity: since the group operations in both #{H} and #{K} are associative.}

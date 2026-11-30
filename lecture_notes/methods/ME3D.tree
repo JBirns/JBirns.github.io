@@ -1,0 +1,207 @@
+\title{Green’s Function}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\strong{7.0 Physical motivation: static forces on a string}}
+
+\p{Consider a massive static string (tension #{T}, density #{\mu}) with fixed ends:}
+
+##{y(0) = y(1) = 0. \qquad (7.1)}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1.2]
+\draw[->] (-0.4,0) -- (4.6,0) node[right] {$x$};
+\draw[->] (0,-1.1) -- (0,0.8) node[above] {$y$};
+\draw[thick] plot[domain=0:4,samples=40] (\x,{-0.2*(\x)*(4-\x)});
+\fill (1.6,-0.768) circle (0.04);
+\draw[->] (1.6,-0.768) -- (1.6,-1.4) node[below] {$-\mu\,\delta x\,g$};
+\node[above] at (1.6,-0.72) {$\delta x$};
+\node[above] at (4,0) {$L = 1$};
+\end{tikzpicture}}
+
+\p{By resolving forces, we have (3.3)}
+
+##{T\frac{\partial^2y}{\partial x^2} - \mu g = 0 \qquad (t\text{ independent}).}
+
+\p{So solve the inhomogeneous ODE subject to (7.1) with #{f(x) = -\frac{\mu g}{T}}:}
+
+##{-\frac{d^2y}{dx^2} = f(x). \qquad (7.2)}
+
+\p{\strong{Solution 1: direct integration for uniform mass density}}
+
+##{(7.2) \implies -y = -\frac{\mu g}{2T}x^2 + k_1x + k_2,}
+
+\p{and the b.c.s give}
+
+##{y(x) = \left(-\frac{\mu g}{T}\right)\frac12x(1-x). \qquad (7.3)}
+
+\p{\strong{Solution 2: superposition of point masses on a light string}}
+
+\p{Consider a point mass #{\delta m} (#{= \mu\,\delta x}) suspended at #{x = \xi_i}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1.3]
+\draw[->] (-0.3,0) -- (4.5,0) node[right] {$x$};
+\draw[->] (0,-1.2) -- (0,0.6) node[above] {$y$};
+\draw[thick] (0,0) -- (1.6,-0.8) -- (4,0);
+\fill (1.6,-0.8) circle (0.04);
+\draw[dashed] (1.6,0) -- (1.6,-0.8);
+\node[above] at (1.6,0) {$\xi_i$};
+\node[above] at (4,0) {$1$};
+\draw[->] (1.6,-0.8) -- (1.6,-1.4) node[below] {$F = -\delta m\,g$};
+\draw[dotted] (0.9,-0.8) -- (2.4,-0.8);
+\draw (1.15,-0.8) arc[start angle=180, end angle=153.4, radius=0.45];
+\node at (0.95,-0.68) {\small$\theta_1$};
+\draw (2.05,-0.8) arc[start angle=0, end angle=18.4, radius=0.45];
+\node at (2.3,-0.68) {\small$\theta_2$};
+\draw[->,thick] (0.8,-0.4) -- (0.45,-0.225) node[above left=-2pt] {$T$};
+\draw[->,thick] (2.8,-0.4) -- (3.15,-0.283) node[above right=-2pt] {$T$};
+\end{tikzpicture}}
+
+\p{(#{\uparrow}):}
+
+##{\begin{aligned}
+0 &= T(\sin\theta_1 + \sin\theta_2) - \delta m\,g = T\left(\left(\frac{-y_i}{\xi_i}\right) + \left(\frac{-y_i}{1 - \xi_i}\right)\right) - \delta m\,g \\
+\implies &-T\big(y_i(1-\xi_i) + y_i\xi_i\big) = \delta m\,g\,\xi_i(1 - \xi_i),
+\end{aligned}}
+
+\p{so #{y_i(\xi_i) = \left(\frac{-\delta m\,g}{T}\right)\xi_i(1-\xi_i)}. Hence the solution is}
+
+##{y_i(x) = \left(-\frac{\delta m\,g}{T}\right)\begin{cases} x(1-\xi_i), & x < \xi_i,\\ \xi_i(1-x), & x > \xi_i,\end{cases} \quad = f_iG(x,\xi_i),}
+
+\p{where #{f_i = -\frac{\delta m\,g}{T}} is the source and #{G(x,\xi_i)} is the solution for a unit point mass (Green’s function).}
+
+\p{Now sum #{N} point masses #{\delta m} at #{x = \lbrace \xi_i\rbrace }; by linearity #{y(x) = \sum_{i=1}^N f_iG(x,\xi_i)}, or in the continuum limit with #{f_i = -\frac{\delta m\,g}{T} = -\frac{\mu\,\delta x\,g}{T} \equiv f(x)\,dx}, where #{f(x) = -\frac{\mu g}{T}}. We have (#{x \to \xi}), integrating over all source positions,}
+
+##{\begin{aligned}
+y(x) &= \int_0^1 f(\xi)G(x,\xi)\,d\xi \qquad (7.5)\\
+&= \left(-\frac{\mu g}{T}\right)\Big[\underbrace{\int_0^x\xi(1-x)\,d\xi}_{G_2\text{ soln, } x > \xi} + \underbrace{\int_x^1 x(1-\xi)\,d\xi}_{G_1}\Big] \\
+&= \left(-\frac{\mu g}{T}\right)\left(\left[\frac{\xi^2}{2}(1-x)\right]_0^x + \left[x\left(\xi - \frac{\xi^2}{2}\right)\right]_x^1\right)
+\\
+&= \left(-\frac{\mu g}{T}\right)\left(\frac{x^2}{2}(1-x) - 0 + \frac x2 - x\left(x - \frac{x^2}{2}\right)\right) \\
+&= \left(-\frac{\mu g}{T}\right)\frac12x(1-x),
+\end{aligned}}
+
+\p{i.e. matching (7.3).}
+
+\p{\strong{7.2 Definition of Green’s function}}
+
+\p{We wish to solve the inhomogeneous ODE (§2.1) on #{a \le x \le b},}
+
+##{\mathcal{L}y \equiv \alpha(x)y'' + \beta(x)y' + \gamma(x)y = f(x), \qquad (7.6)}
+
+\p{where #{f} is the source, with #{\alpha \ne 0}, #{\beta}, #{\gamma} continuous and bounded, and homogeneous b.c.s #{y(a) = y(b) = 0}.}
+
+\transclude{ME3E}
+
+\transclude{ME3F}
+
+\p{So the solution (7.8) is given by the inverse operator #{\mathcal{L}^{-1} = \int d\xi\,G(x,\xi)}.}
+
+\transclude{ME3G}
+
+\p{\strong{7.3 Constructing #{G(x,\xi)}: boundary value problems}}
+
+\p{Solve #{\mathcal{L}G(x,\xi) = \delta(x - \xi)} on #{a \le x \le b} with #{G(a,\xi) = G(b,\xi) = 0}.}
+
+\p{\strong{1 & 2. Solves the homogeneous equation with homogeneous b.c.s}}
+
+\p{Assume two independent homogeneous solutions #{y_1(x)}, #{y_2(x)} are known. For #{a \le x < \xi}, #{G_1(x,\xi) = Ay_1(x) + By_2(x)} s.t. #{Ay_1(a) + By_2(a) = 0} (i.e. choose suitable #{A}, #{B}). This defines a complementary function (2.3) #{y_-(x)} s.t. #{y_-(a) = 0}:}
+
+##{G_1 = Cy_-(x) \quad\text{with } y_-(a) = 0. \qquad (7.14)}
+
+\p{For #{\xi < x \le b}, similarly find}
+
+##{G_2 = Dy_+(x) \quad\text{with } y_+(b) = 0, \qquad (7.15)}
+
+\p{where #{y_+(x)} is a complementary function (2.3).}
+
+\p{\strong{3. Why is #{G} continuous at #{x = \xi}?}}
+
+\p{Suppose #{G} were discontinuous; then locally #{G \propto H(x - \xi) + \cdots} (6.7), which implies #{G' \propto \delta(x - \xi)} and #{G'' \propto \delta'(x - \xi)}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
+\draw[->] (-0.2,0) -- (4,0) node[right] {$x$};
+\draw[->] (0,-0.2) -- (0,1.6);
+\draw[thick] (0.3,0) .. controls (1,0.3) and (1.6,0.5) .. (2,0.6);
+\draw[thick] (2,1.2) .. controls (2.5,1.1) and (3,0.5) .. (3.4,0);
+\draw[dashed] (2,0) -- (2,1.2);
+\node[below] at (0.3,0) {$a$};
+\node[below] at (2,0) {$\xi$};
+\node[below] at (3.4,0) {$b$};
+\end{tikzpicture}}
+
+\p{So the left-hand side #{\mathcal{L}G \propto \alpha(x)\delta'(x - \xi) + \beta(x)\delta(x - \xi) + \gamma(x)H(x - \xi)}, but there is no term #{\propto \delta'(x - \xi)} in #{\delta(x - \xi)}. ↯ Hence we have #{[G]_{\xi_-}^{\xi_+} = 0}, so}
+
+##{Cy_-(\xi) = Dy_+(\xi). \qquad (7.16)}
+
+\p{\strong{4. Why the jump condition for #{G'} at #{x = \xi}?}}
+
+\p{Integrate #{\mathcal{L}G = \delta(x - \xi)} across #{x = \xi}:}
+
+##{\begin{aligned}
+\text{LHS} &= \int_{\xi_-}^{\xi_+}\mathcal{L}G\,dx = \int_{\xi_-}^{\xi_+}\Big(\underbrace{\alpha G'' + \beta G'}_{\text{IBP}} + \gamma G\Big)\,dx \\
+&= \alpha(\xi)\big[G'\big]_{\xi_-}^{\xi_+} + \underbrace{(\beta - \alpha')\big[G\big]_{\xi_-}^{\xi_+}}_{0 \text{ by cty (7.16)}} + \underbrace{\int_{\xi_-}^{\xi_+}(\gamma - \beta' + \alpha'')G\,dx}_{= 0 \text{ by cty as } \xi_+ \to \xi_-},
+\end{aligned}}
+
+\p{where #{\alpha} moves out of the bracket by continuity, and}
+
+##{\text{RHS} = \int_{\xi_-}^{\xi_+}\delta(x - \xi)\,dx = 1.}
+
+\p{Thus #{[G']_{\xi_-}^{\xi_+} = \frac1{\alpha(\xi)}}, so}
+
+##{Dy_+'(\xi) - Cy_-'(\xi) = \frac{1}{\alpha(\xi)}. \qquad (7.17)}
+
+\transclude{ME3H}
+
+\transclude{ME3I}
+
+\transclude{ME3J}
+
+\transclude{ME3K}
+
+\transclude{ME3L}
+
+\p{\strong{Inhomogeneous b.c.s}}
+
+\p{Find #{y_p}, a solution to #{\mathcal{L}y = 0} satisfying the b.c.s (#{y(a) \ne 0}, #{y(b) \ne 0}). Find the Green’s function for #{\mathcal{L}y_g = f} with #{y_g(a) = y_g(b) = 0}, where #{y_g = y - y_p}.}
+
+\transclude{ME3M}
+
+\p{\strong{Higher-order ODEs (BVP)}}
+
+\p{If #{\mathcal{L}y = f(x)} is #{n}th order (e.g. #{\alpha(x)\frac{d^ny}{dx^n}}) with homogeneous b.c.s, then we can generalise the Green’s function #{\mathcal{L}G(x,\xi) = \delta(x - \xi)} with properties:}
+
+\ul{
+\li{\strong{(i)} [1 & 2.] #{G_1}, #{G_2} homogeneous solutions satisfying the homogeneous b.c.s;}
+\li{\strong{(ii)} [3.] continuity: #{G_1 = G_2}, #{G_1' = G_2'}, …, #{G_1^{(n-2)} = G_2^{(n-2)}} at #{x = \xi};}
+\li{\p{\strong{(iii)} [4.] jump in the #{(n-1)}th derivative:}
+##{\big[G^{(n-1)}\big]_{\xi_-}^{\xi_+} = G_2^{(n-1)}\big|_{\xi_+} - G_1^{(n-1)}\big|_{\xi_-} = \frac{1}{\alpha(\xi)}.}}
+}
+
+\p{(Example sheet 3, questions 3, 4.)}
+
+\p{\strong{Eigenfunction expansion of #{G(x,\xi)}}}
+
+\transclude{ME3N}
+
+\p{\strong{7.4 Constructing #{G(t,\tau)}: initial value problems}}
+
+\p{Solve #{\mathcal{L}y = f(t)} for #{t \ge a} with}
+
+##{y(a) = y'(a) = 0, \qquad (7.24)}
+
+\p{using #{G(t,\tau)} satisfying #{\mathcal{L}G = \delta(t - \tau)} with the same i.c.s.}
+
+\ul{
+\li{\p{For #{t < \tau}, #{G_1 = Ay_1(t) + By_2(t)} with}
+##{Ay_1(a) + By_2(a) = 0, \qquad Ay_1'(a) + By_2'(a) = 0,}
+\p{which forces #{y_1y_2' - y_2y_1' = 0} at #{a} unless #{A = B = 0}.
+So #{G_1(t,\tau) = 0}, #{a \le t < \tau}, i.e. no change until the impulse at #{t = \tau}.}}
+\li{\p{For #{t > \tau}: by #{G} continuous (7.12), #{G(\tau,\tau) = 0}, so choose #{G_2 = Dy_+(t)}, #{y_+(t) = Ay_1(t) + By_2(t)} s.t. #{y_+(\tau) = 0}. But by the discontinuity in #{G'} (7.13):}
+##{\big[G'\big]_{\tau_-}^{\tau_+} = G_2'(\tau,\tau) - G_1'(\tau,\tau) = G_2'(\tau,\tau) = Dy_+'(\tau) = \frac1{\alpha(\tau)},}
+\p{i.e. #{Ay_1'(\tau) + By_2'(\tau) = \frac1{\alpha(\tau)} \implies D(\tau) = \frac{1}{\alpha(\tau)y_+'(\tau)}} (or solve for #{A}, #{B}).}}
+}
+
+\transclude{ME3O}
+
+\transclude{ME3P}

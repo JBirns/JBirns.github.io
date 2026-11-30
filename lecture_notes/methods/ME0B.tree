@@ -1,0 +1,7 @@
+\title{Fourier’s theorem}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{f(x)} is a bounded periodic function of period #{2L} with a finite number of minima, maxima and discontinuities in #{0 \le x < 2L}, then the Fourier series (1.4)–(1.5) converges to #{f(x)} at all points where #{f(x)} is continuous. At discontinuous points, the series converges to the midpoint #{\tfrac12\big(f(x_+) + f(x_-)\big)}.}

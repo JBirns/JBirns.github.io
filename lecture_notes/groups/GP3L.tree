@@ -20,5 +20,5 @@
 
 \p{(from the proof of \ref{GP3K}). Clearly #{\Phi} is surjective.}
 
-\p{#{\begin{pmatrix} a & b \\ c & d \end{pmatrix} \in \ker\Phi} iff #{\frac{az + b}{cz + d} = z} for all #{z \in \mathbb{C}_\infty}. Let #{z = \infty \Rightarrow c = 0}; #{z = 0 \Rightarrow b = 0}; #{z = 1 \Rightarrow a = d}. So #{\ker\Phi = Z}. Finally apply the First Isomorphism Theorem.}
+\p{#{\begin{pmatrix} a & b \\ c & d \end{pmatrix} \in \ker\Phi} iff #{\frac{az + b}{cz + d} = z} for all #{z \in \mathbb{C}_\infty}. Let #{z = \infty \implies c = 0}; #{z = 0 \implies b = 0}; #{z = 1 \implies a = d}. So #{\ker\Phi = Z}. Finally apply the First Isomorphism Theorem.}
 }

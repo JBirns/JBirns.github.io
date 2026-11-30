@@ -10,7 +10,7 @@
 
 ##{J_0(r) = \frac{1}{\pi}\int_{-1}^1 \frac{1}{\sqrt{1 - s^2}}e^{irs}\,ds.}
 
-\p{Let #{s = z \in \mathbb{C}}, #{\phi = iz \Rightarrow u = -q}, #{v = p}. Constant-#{v} curves are vertical lines:}
+\p{Let #{s = z \in \mathbb{C}}, #{\phi = iz \implies u = -q}, #{v = p}. Constant-#{v} curves are vertical lines:}
 
 ##{C_1 \colon z = -1 + it,\; t \in [0, T]; \quad C_2 \colon z = t + iT,\; t \in [-1, 1]; \quad C_3 \colon z = 1 - it,\; t \in [-T, 0].}
 

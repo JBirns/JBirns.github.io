@@ -1,0 +1,11 @@
+\title{Bessel’s equation}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Substitute #{z \equiv \sqrt\lambda\,r} in (3.26) to find \em{Bessel’s equation}}
+
+##{z^2\frac{d^2R}{dz^2} + z\frac{dR}{dz} + (z^2 - m^2)R = 0, \qquad (3.27)}
+
+\p{sometimes written #{(zR')' + \left(z - \frac{m^2}{z}\right)R = 0}.}

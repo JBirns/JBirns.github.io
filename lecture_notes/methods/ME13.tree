@@ -1,0 +1,17 @@
+\title{Orthogonality of eigenfunctions}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Eigenfunctions of #{\mathcal{L}y_n = \lambda_n wy_n} with distinct eigenvalues are orthogonal with respect to #{w(x)} on #{a \le x \le b}:}
+
+##{\int_a^b wy_my_n\,dx = 0 \quad \forall n \ne m. \qquad (2.13)}
+
+\proof{
+\p{Consider #{\mathcal{L}y_n = \lambda_nwy_n} (2.12) with a second eigenvalue #{\lambda_m \ne \lambda_n}, #{\mathcal{L}y_m = \lambda_mwy_m}. Then from (2.10) we have}
+
+##{\int_a^b y_m\mathcal{L}y_n - y_n\mathcal{L}y_m\,dx = (\lambda_n - \lambda_m)\int_a^b wy_ny_m\,dx = 0,}
+
+\p{but since #{\lambda_m \ne \lambda_n}, #{\int_a^b wy_my_n\,dx = 0}.}
+}

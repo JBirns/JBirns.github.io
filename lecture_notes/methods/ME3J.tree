@@ -1,0 +1,7 @@
+\title{Constant #{\alpha W}}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Show #{\frac{d}{dx}\big(\alpha(x)W(x)\big) = 0} if #{\alpha' = \beta}, using (2.10) (self-adjoint form).}

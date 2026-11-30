@@ -1,0 +1,7 @@
+\title{Inverse of a Gaussian}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Show that #{\mathcal{F}^{-1}\left(e^{-k^2\sigma^2/4}\right) = f(x)}.}

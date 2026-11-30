@@ -1,0 +1,7 @@
+\title{General solution in cylindrical polars}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+##{\phi(r,\theta,z) = \sum_{m=0}^\infty\sum_{n=1}^\infty(a_{mn}\cos m\theta + b_{mn}\sin m\theta)J_m\left(\frac{j_{mn}}{a}r\right)e^{-j_{mn}z/a}. \qquad (5.11)}

@@ -8,4 +8,4 @@
 
 ##{df = P(x, y)\,dx + Q(x, y)\,dy.}
 
-\p{If (#{\ast}) is exact, #{df = 0 \Rightarrow f(x, y) = \text{constant}} is a solution.}
+\p{If (#{\ast}) is exact, #{df = 0 \implies f(x, y) = \text{constant}} is a solution.}

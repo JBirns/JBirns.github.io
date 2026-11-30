@@ -1,0 +1,9 @@
+\title{Eigenfunction expansion coefficients}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The coefficients in the expansion (2.16) are}
+
+##{a_n = \frac{\int_a^b w(x)y_n(x)f(x)\,dx}{\int_a^b w(x)y_n^2(x)\,dx}. \qquad (2.17)}

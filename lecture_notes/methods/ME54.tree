@@ -1,0 +1,7 @@
+\title{Relating to D’Alembert}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Relate (10.12) to D’Alembert’s solution with i.c.s (9.18) at #{t = 0}, #{\phi = 0}, #{\phi_t = g(x)}, as an example of Duhamel’s principle.}

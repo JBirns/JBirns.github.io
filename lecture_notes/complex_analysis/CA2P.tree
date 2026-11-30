@@ -24,7 +24,7 @@
 \node[below] at (0.45,0) {\small $\varepsilon$};
 \end{tikzpicture}}
 
-\p{Cauchy’s theorem #{\Rightarrow} #{\int_{\gamma_{R,\varepsilon}} \frac{e^{iz}}{z}\,dz = 0}. Jordan’s lemma #{\Rightarrow} #{\int_{C_R'} \frac{e^{iz}}{z}\,dz \to 0} as #{R \to \infty}. On #{C_\varepsilon'}, #{z = \varepsilon e^{i\theta}}, #{dz = i\varepsilon e^{i\theta}\,d\theta}, so}
+\p{Cauchy’s theorem #{\implies} #{\int_{\gamma_{R,\varepsilon}} \frac{e^{iz}}{z}\,dz = 0}. Jordan’s lemma #{\implies} #{\int_{C_R'} \frac{e^{iz}}{z}\,dz \to 0} as #{R \to \infty}. On #{C_\varepsilon'}, #{z = \varepsilon e^{i\theta}}, #{dz = i\varepsilon e^{i\theta}\,d\theta}, so}
 
 ##{\int_{C_\varepsilon'} \frac{e^{iz}}{z}\,dz = \int_0^\pi e^{i\varepsilon e^{i\theta}} \cdot i\,d\theta \to i\int_0^\pi 1\,d\theta = \pi i \text{ as } \varepsilon \to 0.}
 

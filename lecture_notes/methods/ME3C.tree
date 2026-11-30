@@ -1,0 +1,11 @@
+\title{Integrating the delta expansion}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\p{\strong{(i)} Integrate both sides of (#{*}) to show}
+##{\sum_{m=1}^\infty\frac{(-1)^{m+1}}{2m-1} = \frac\pi4 \quad\text{when } \xi = \tfrac12.}}
+\li{\strong{(ii)} Integrate twice and compare with the Green’s functions #{G(x,\xi)} of §1.6 or (2.31).}
+}

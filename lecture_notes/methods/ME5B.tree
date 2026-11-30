@@ -1,0 +1,21 @@
+\title{Solution with Dirichlet Green’s function}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+##{\phi(\mathbf{r}') = \int_DG(\mathbf{r};\mathbf{r}')\big(-\rho(\mathbf{r})\big)\,d^3\mathbf{r} + \int_{\partial D}h(\mathbf{r})\frac{\partial G(\mathbf{r};\mathbf{r}')}{\partial n}\,dS. \qquad (10.20)}
+
+\p{The first term is the Green’s function solution; the second yields the inhomogeneous b.c.s.}
+
+\proof{
+\p{Green’s second identity (10.18) with #{\nabla^2\phi = -\rho}, #{\nabla^2H = 0}:}
+
+##{\int_{\partial D}\left(\phi\frac{\partial H}{\partial n} - H\frac{\partial\phi}{\partial n}\right)dS = \int_DH\rho\,d^3\mathbf{r}. \qquad (\dagger)}
+
+\p{Now use #{G_{FS} = G - H} in Green’s third identity (10.19):}
+
+##{\phi(\mathbf{r}') = \int_D(G - H)(-\rho)\,d^3\mathbf{r} + \int_{\partial D}\left(\phi\frac{\partial(G - H)}{\partial n} - (G - H)\frac{\partial\phi}{\partial n}\right)dS.}
+
+\p{Subtract the #{H} terms above using (#{\dagger}) (#{G = 0}, #{\phi = h} on #{\partial D}).}
+}

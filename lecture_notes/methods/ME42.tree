@@ -1,0 +1,28 @@
+\title{Parseval’s theorem}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+##{\int_{-\infty}^\infty f(x)g^*(x)\,dx = \frac1{2\pi}\int_{-\infty}^\infty\tilde f(k)\tilde g^*(k)\,dk, \qquad (8.19)}
+
+\p{i.e. equivalently #{\langle g, f\rangle = \frac1{2\pi}\langle\tilde g, \tilde f\rangle_k} (see §2.2). Now with #{g = f},}
+
+##{\int_{-\infty}^\infty|f(x)|^2\,dx = \frac1{2\pi}\int_{-\infty}^\infty|\tilde f(k)|^2\,dk, \qquad (8.20)}
+
+\p{which is \em{Parseval’s theorem}.}
+
+\proof{
+\p{Consider #{h(x) = g^*(-x)}; then}
+
+##{\begin{aligned}
+\tilde h(k) &= \int_{-\infty}^\infty g^*(-x)e^{-ikx}\,dx = \left[\int_{-\infty}^\infty g(-x)e^{ikx}\,dx\right]^* \\
+&= \left[\int_{-\infty}^\infty g(y)e^{-iky}\,dy\right]^* = \tilde g^*(k),
+\end{aligned}}
+
+\p{with #{-x \to y}. Substitute into (8.17), #{g(x) \to g^*(-x)}:}
+
+##{\int_{-\infty}^\infty f(y)g^*(y - x)\,dy = \frac1{2\pi}\int_{-\infty}^\infty\tilde f(k)\tilde g^*(k)e^{ikx}\,dk.}
+
+\p{Take #{x = 0}, then the dummy variable #{y \to x} on the left-hand side.}
+}

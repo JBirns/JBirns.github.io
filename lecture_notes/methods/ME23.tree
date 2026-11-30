@@ -1,0 +1,25 @@
+\title{Bessel function of the first kind}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The \em{Bessel function of the first kind} is}
+
+##{J_m(z) = \left(\frac z2\right)^m\sum_{n=0}^\infty\frac{(-1)^n}{n!(n+m)!}\left(\frac z2\right)^{2n}. \qquad (3.28)}
+
+\proof{
+\p{\em{Derivation (Frobenius solution).} Substitute the power series #{R = z^p\sum_{n=0}^\infty a_nz^n} to obtain}
+
+##{\sum_n a_n\left[(n+p)(n+p-1)z^{n+p} + (n+p)z^{n+p} + z^{n+p+2} - m^2z^{n+p}\right] = 0.}
+
+\p{Equate powers of #{z}: the indicial equation (#{z^p}) is #{p^2 - m^2 = 0 \implies p = m, -m}. The regular solution #{p = m} has recursion relation}
+
+##{(n+m)^2a_n + a_{n-2} - m^2a_n = 0 \implies a_n = \frac{-1}{n(n+2m)}a_{n-2}.}
+
+\p{Put #{n \to 2n'} (to allow #{n'} to take all values in #{\mathbb{N}}) #{\implies a_{2n'} = \frac{-1}{4n'(n'+m)}a_{2n'-2}}. So stepping up from #{a_0} we have (dropping the #{'})}
+
+##{a_{2n} = \frac{(-1)^n}{2^{2n}n!(n+m)(n+m-1)\cdots(m+1)}a_0.}
+
+\p{Take #{a_0 = \frac{1}{2^mm!}} (convention) to find (3.28).}
+}

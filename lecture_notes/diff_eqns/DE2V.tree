@@ -13,7 +13,7 @@
 \p{The general solution of (#{\ast}) is #{y_n = A\phi_1^n + B\phi_2^n}, with #{A} and #{B} determined by the initial conditions:}
 
 ##{\begin{gathered}
-y_0 = 1 \Rightarrow 1 = A + B, \qquad y_1 = 1 \Rightarrow 1 = A\phi_1 + B\phi_2 \\ \implies A = \frac{\phi_1}{\sqrt{5}}, \quad B = -\frac{\phi_2}{\sqrt{5}} = \frac{1}{\phi_1\sqrt{5}}.
+y_0 = 1 \implies 1 = A + B, \qquad y_1 = 1 \implies 1 = A\phi_1 + B\phi_2 \\ \implies A = \frac{\phi_1}{\sqrt{5}}, \quad B = -\frac{\phi_2}{\sqrt{5}} = \frac{1}{\phi_1\sqrt{5}}.
 \end{gathered}}
 
 \p{It follows that}

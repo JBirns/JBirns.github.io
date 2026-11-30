@@ -1,0 +1,13 @@
+\title{Eigenvalues of self-adjoint matrices}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The eigenvalues of a self-adjoint matrix have the following properties:}
+
+\ul{
+\li{\strong{(i)} the eigenvalues are real, #{\lambda_n^* = \lambda_n};}
+\li{\strong{(ii)} if #{\lambda_n \ne \lambda_m} then the eigenvectors are orthogonal, #{\langle \mathbf{v}_n, \mathbf{v}_m\rangle = 0};}
+\li{\strong{(iii)} if we rescale our eigenvectors to be unit length then #{\lbrace \mathbf{v}_1, \mathbf{v}_2, \ldots, \mathbf{v}_N\rbrace } is an orthonormal basis.}
+}

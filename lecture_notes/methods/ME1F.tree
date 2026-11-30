@@ -1,0 +1,14 @@
+\title{Legendre polynomials}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{These \em{Legendre polynomials} #{P_\ell(x)} are eigenfunctions of (2.21) on #{-1 \le x \le 1}, with normalisation convention #{P_\ell(1) = 1} (i.e. not unit norm). (Good to know off the top of your head:)}
+
+##{\begin{aligned}
+\ell = 0,\; \lambda = 0, &\quad P_0(x) = 1, \\
+\ell = 1,\; \lambda = 2, &\quad P_1(x) = x, \\
+\ell = 2,\; \lambda = 6, &\quad P_2(x) = \tfrac12(3x^2 - 1), \\
+\ell = 3,\; \lambda = 12, &\quad P_3(x) = \tfrac12(5x^3 - 3x).
+\end{aligned}}

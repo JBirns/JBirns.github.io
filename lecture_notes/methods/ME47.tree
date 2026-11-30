@@ -1,0 +1,11 @@
+\title{Response function}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The response function takes the form}
+
+##{R(t) = \sum_j\sum_m\Gamma_{jm}\frac{t^{m-1}}{(m-1)!}e^{c_jt}, \qquad t > 0. \qquad (8.35)}
+
+\p{We can solve (8.31) in the Green’s function form (8.30) or directly invert #{\tilde R(\omega)\tilde I(\omega)} for polynomial #{\tilde I(\omega)}.}

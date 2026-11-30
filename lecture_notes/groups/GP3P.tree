@@ -19,5 +19,5 @@ z_\infty = \infty&:\; g(z) = \frac{z - z_0}{z_1 - z_0}; \\ z_1 = \infty&:\; g(z)
 
 \p{Similarly find #{h} s.t. #{h \colon w_0 \mapsto 0}, #{w_1 \mapsto 1}, #{w_\infty \mapsto \infty}. Then #{f = h^{-1}g \colon z_i \mapsto w_i} as required.}
 
-\p{Now to prove uniqueness, suppose #{f' \colon z_i \mapsto w_i}. Then #{f^{-1}f' \colon z_i \mapsto z_i}. Let #{g} be as above. Then #{gf^{-1}f'g^{-1}} maps #{0 \mapsto 0 \Rightarrow b = 0}; #{1 \mapsto 1 \Rightarrow a = d}; #{\infty \mapsto \infty \Rightarrow c = 0}. So #{gf^{-1}f'g^{-1} = \mathrm{id}}, so #{f^{-1}f' = \mathrm{id}}, so #{f' = f}.}
+\p{Now to prove uniqueness, suppose #{f' \colon z_i \mapsto w_i}. Then #{f^{-1}f' \colon z_i \mapsto z_i}. Let #{g} be as above. Then #{gf^{-1}f'g^{-1}} maps #{0 \mapsto 0 \implies b = 0}; #{1 \mapsto 1 \implies a = d}; #{\infty \mapsto \infty \implies c = 0}. So #{gf^{-1}f'g^{-1} = \mathrm{id}}, so #{f^{-1}f' = \mathrm{id}}, so #{f' = f}.}
 }

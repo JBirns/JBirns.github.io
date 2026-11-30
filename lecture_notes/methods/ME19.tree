@@ -1,0 +1,11 @@
+\title{Fourier series in SL form}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Recall the Fourier series (1.4) in SL form:}
+
+##{\mathcal{L}y_n = -\frac{d^2y_n}{dx^2} = \lambda_ny_n \qquad (1.21)}
+
+\p{with #{\lambda_n = \left(\frac{n\pi}{L}\right)^2} and orthogonality relations (1.1)–(1.3).}

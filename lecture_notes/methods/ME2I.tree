@@ -1,0 +1,13 @@
+\title{Heat conduction in a finite bar}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The solution is}
+
+##{\hat\Theta(x,t) = \sum_{n=1}^\infty\frac{1}{n\pi}\sin\left(\frac{n\pi x}{L}\right)e^{-Dn^2\pi^2t/L^2},}
+
+\p{or with the original b.c.s (4.9),}
+
+##{\Theta(x,t) = \frac{x+L}{2L} + \hat\Theta(x,t). \qquad (4.14)}

@@ -1,0 +1,13 @@
+\title{Unit sphere solution}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Solve #{\nabla^2\Phi = 0} for #{r < 1} given axisymmetric b.c.s at #{r = 1}, #{\Phi(1,\theta) = f(\theta)}. Regularity implies that #{b_\ell = 0}, so we have}
+
+##{f(\theta) = \sum_{\ell=0}^\infty a_\ell P_\ell(\cos\theta),}
+
+\p{or with #{f(\theta) = F(\cos\theta) = F(x)}, #{F(x) = \sum_{\ell=0}^\infty a_\ell P_\ell(x)}. So by (2.26),}
+
+##{a_\ell = \frac{2\ell+1}{2}\int_{-1}^1 F(x)P_\ell(x)\,dx.}

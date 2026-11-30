@@ -1,0 +1,15 @@
+\title{Fourier series}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We can express any “well behaved” periodic function #{f(x)} with period #{2L} as}
+
+##{f(x) = \frac12 a_0 + \sum_{n=1}^\infty a_n\cos\frac{n\pi x}{L} + \sum_{n=1}^\infty b_n\sin\frac{n\pi x}{L}, \qquad (1.4)}
+
+\p{where #{a_n}, #{b_n} are constants such that the right-hand side is convergent #{\forall x} where #{f} is continuous. At a discontinuity #{x}, the Fourier series approaches the midpoint (replace the left-hand side by)}
+
+##{\tfrac12\big(f(x_+) + f(x_-)\big),}
+
+\p{where #{f(x_+)} is the limit from above and #{f(x_-)} the limit from below.}

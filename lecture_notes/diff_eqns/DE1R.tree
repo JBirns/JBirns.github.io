@@ -40,11 +40,11 @@
 \node[right] at (4,-1) {\small $A = -1$};
 \end{tikzpicture}}
 
-\p{Some behaviour follows directly from the ODE: #{\dot{y} = 0} for all #{t} if #{|y| = 1} #{\Rightarrow} two \em{constant} solutions: #{y = \pm 1}.}
+\p{Some behaviour follows directly from the ODE: #{\dot{y} = 0} for all #{t} if #{|y| = 1} #{\implies} two \em{constant} solutions: #{y = \pm 1}.}
 
 \p{\strong{Slope fields & isoclines}}
 
-\p{#{\frac{dy}{dt} = f(t, y)} #{\Rightarrow} the gradient of the solution curve that passes through any point #{(t, y)}.}
+\p{#{\frac{dy}{dt} = f(t, y)} #{\implies} the gradient of the solution curve that passes through any point #{(t, y)}.}
 
 \p{\em{Slope field}: represents the gradient field by short “sticks”, one centred on each point.}
 

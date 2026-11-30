@@ -1,0 +1,7 @@
+\title{Parseval and Pythagoras}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Parseval’s theorem for functions is equivalent to Pythagoras’ theorem for vectors in #{\mathbb{R}^n}: we can find the norm of a linear combination by computing the sum of the norms of the components.}

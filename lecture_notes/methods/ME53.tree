@@ -1,0 +1,27 @@
+\title{Causal fundamental solution of the wave equation}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The Green’s function, or \em{causal fundamental solution}, is}
+
+##{G(x,t;\xi,\tau) = \frac1{2c}H\big(c(t - \tau) - |x - \xi|\big), \qquad (10.11)}
+
+\p{and the solution is}
+
+##{\phi(x,t) = \int_0^\infty\int_{-\infty}^\infty f(\xi,\tau)G(x,t;\xi,\tau)\,d\xi\,d\tau = \frac1{2c}\int_0^\infty\int_{x-c(t-\tau)}^{x+c(t-\tau)}f(\xi,\tau)\,d\xi\,d\tau. \qquad (10.12)}
+
+\proof{
+\p{Invert the FT, with #{A = x - \xi}, #{B = c(t - \tau)}:}
+
+##{\begin{aligned}
+G(x,t;\xi,\tau) &= \frac{H(t-\tau)}{2\pi c}\int_{-\infty}^\infty e^{ik(x-\xi)}\frac{\sin kc(t-\tau)}{k}\,dk \\
+&= \frac{H(t-\tau)}{2\pi c}\cdot2\int_0^\infty\frac{\cos kA\sin kB}{k}\,dk \\
+&= \frac{H(t-\tau)}{2\pi c}\int_0^\infty\frac{\sin k(A+B) - \sin k(A-B)}{k}\,dk \\
+&= \frac{H(t-\tau)}{4c}\big[\operatorname{sgn}(A+B) - \operatorname{sgn}(A-B)\big] \quad\text{by (8.16)} \\
+&= \frac{H(t-\tau)}{4c}\cdot2H(B - |A|).
+\end{aligned}}
+
+\p{Now with #{H(t - \tau) \implies B = c(t - \tau) > 0}, so it is only non-zero if #{|A| < B}, i.e. #{|x - \xi| < c(t - \tau)}.}
+}

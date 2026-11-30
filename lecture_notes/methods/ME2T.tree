@@ -1,0 +1,7 @@
+\title{Point charge potential}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Verify #{\Phi = \frac{1}{|\mathbf{r} - \mathbf{r}_0|}} satisfies #{\nabla^2\Phi = 0} where #{\mathbf{r} \ne \mathbf{r}_0}.}

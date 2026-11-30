@@ -1,0 +1,11 @@
+\title{Counterexample}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Take the square-wave Fourier series (1.7) and find}
+
+##{f'(x) \overset{?}{=} 4\sum_{m=1}^\infty \cos(2m-1)\pi x,}
+
+\p{which is unbounded!}

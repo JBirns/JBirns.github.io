@@ -1,0 +1,35 @@
+\title{Free-space Green’s function in #{\mathbb{R}^3}}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For #{\mathbf{x}'} arbitrary,}
+
+##{G(\mathbf{x};\mathbf{x}') = -\frac{1}{4\pi|\mathbf{x} - \mathbf{x}'|}. \qquad (10.16)}
+
+\p{The general solution of Poisson’s equation in #{\mathbb{R}^3} is}
+
+##{\phi(\mathbf{x}) = \frac1{4\pi}\int_{-\infty}^\infty\frac{\rho(\mathbf{x}')}{|\mathbf{x} - \mathbf{x}'|}\,d^3\mathbf{x}'.}
+
+\proof{
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
+\draw (0,0) circle (1.2);
+\fill (0,0) circle (0.04) node[below] {$\mathbf{x}'$};
+\draw[->] (0,0) -- (25:1.7) node[right] {$\mathbf{n}$};
+\node[above] at (25:0.6) {$r$};
+\node at (-0.5,0.6) {$B$};
+\node at (1.1,-1.1) {$S$};
+\end{tikzpicture}}
+
+\p{This is spherically symmetric about #{\mathbf{x}'} (ball #{B} with outward normal #{\mathbf{n}}), so the fundamental solution can only depend on the scalar distance: #{G(\mathbf{x},\mathbf{x}') = G(|\mathbf{x} - \mathbf{x}'|) = G(r)}. Without loss of generality #{\mathbf{x}' = 0}. Integrate (10.15) over the ball #{B} of radius #{r} around #{\mathbf{x}' = 0}:}
+
+##{\begin{aligned}
+\text{LHS} &= \int_B\nabla^2G\,d^3\mathbf{x} = \int_S\nabla G\cdot\mathbf{n}\,dS \quad\text{by the divergence theorem} \\
+&= \int_S\frac{\partial G}{\partial r}r^2\,d\Omega = 4\pi r^2\frac{\partial G}{\partial r}, \\
+\text{RHS} &= \int_B\delta(\mathbf{x})\,d^3\mathbf{x} = 1 \quad\text{by (10.14)},
+\end{aligned}}
+
+\p{where #{\Omega} is integrated over angles.
+Therefore #{\frac{\partial G}{\partial r} = \frac{1}{4\pi r^2} \implies G = -\frac1{4\pi r} + c}, but #{G \to 0} as #{r \to \infty \implies c = 0}.}
+}

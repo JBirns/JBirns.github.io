@@ -9,7 +9,7 @@
 ##{I(\gamma; w) = \frac{1}{2\pi i}\int_\gamma \frac{dz}{z - w}.}
 
 \proof{
-\p{#{\gamma} piecewise-#{C^1} #{\Rightarrow} #{r(t), \theta(t)} piecewise-#{C^1} as well, where #{\gamma(t) = w + r(t)e^{i\theta(t)}}. Then}
+\p{#{\gamma} piecewise-#{C^1} #{\implies} #{r(t), \theta(t)} piecewise-#{C^1} as well, where #{\gamma(t) = w + r(t)e^{i\theta(t)}}. Then}
 
 ##{\int_\gamma \frac{dz}{z - w} = \int_a^b \frac{\gamma'(t)}{\gamma(t) - w}\,dt = \int_a^b \frac{r'(t)}{r(t)} + i\theta'(t)\,dt = \big[ \ln r(t) + i\theta(t) \big]_a^b = 2\pi i\,I(\gamma; w),}
 

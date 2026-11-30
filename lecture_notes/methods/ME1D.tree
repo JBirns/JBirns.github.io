@@ -1,0 +1,20 @@
+\title{Best approximation}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The error in the partial sum (2.20) is minimised by the #{a_n} (2.17) for the #{N = \infty} expansion.}
+
+\proof{
+##{\begin{aligned}
+\frac{\partial\varepsilon_N}{\partial a_n} &= -2\int_a^b y_nw\left[f - \sum_{m=1}^N a_my_m\right]dx
+= -2\int_a^b\left(\underbrace{wfy_n}_{\text{defn of } a_n} - a_nwy_n^2\right)dx = 0
+\end{aligned}}
+
+\p{if #{a_n} is given by (2.17). It is minimal since}
+
+##{\frac{\partial^2\varepsilon_N}{\partial a_n^2} = 2\int_a^b wy_n^2\,dx \ge 0.}
+
+\p{Therefore #{a_n} is the best possible choice at all #{N}.}
+}

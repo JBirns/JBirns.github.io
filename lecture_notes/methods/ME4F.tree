@@ -1,0 +1,14 @@
+\title{Inverse DFT}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The \em{inverse DFT} is}
+
+##{\begin{aligned}
+h_m = h(t_m) &= \frac1{2\pi}\int_{-\infty}^\infty\tilde h(\omega)e^{i\omega t_m}\,d\omega = \int_{-\infty}^\infty\tilde h(f)e^{2\pi ift_m}\,df \\
+&\approx \frac1{\Delta N}\sum_{n=0}^{N-1}\Delta\,\tilde h_d(f_n)e^{2\pi imn/N} = \frac1N\sum_{n=0}^{N-1}\tilde h_ne^{2\pi imn/N}, \qquad (8.48)
+\end{aligned}}
+
+\p{or the interpolating Fourier series is #{h(t) = \frac1N\sum_{n=0}^{N-1}\tilde h_ne^{2\pi int/(N\Delta)}}.}

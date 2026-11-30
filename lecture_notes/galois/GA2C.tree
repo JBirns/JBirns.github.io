@@ -14,9 +14,9 @@
 }
 
 \proof{
-\p{(i) #{\Rightarrow} (ii) #{\Rightarrow} (iii) by definition.}
+\p{(i) #{\implies} (ii) #{\implies} (iii) by definition.}
 
-\p{(iii) #{\Rightarrow} (iv): done by \ref{GA2B}.}
+\p{(iii) #{\implies} (iv): done by \ref{GA2B}.}
 
-\p{(iv) #{\Rightarrow} (i): Let #{\beta \in L}. Applying \ref{GA2B} to #{L = K(\alpha_1, \ldots, \alpha_n, \beta)} shows #{\beta} is separable over #{K}.}
+\p{(iv) #{\implies} (i): Let #{\beta \in L}. Applying \ref{GA2B} to #{L = K(\alpha_1, \ldots, \alpha_n, \beta)} shows #{\beta} is separable over #{K}.}
 }

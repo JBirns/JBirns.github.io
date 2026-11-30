@@ -1,0 +1,15 @@
+\title{Initial radial profile}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{u(r,\theta,0) = \phi(r) = 1 - r^2 \implies} only #{m = 0}: #{B_{mn} = 0}, and #{A_{mn} = 0} for #{m \ne 0}. Also #{\frac{\partial u}{\partial t}(r,\theta,0) = 0 \implies C_{mn} = D_{mn} = 0}. So we only need to find}
+
+##{A_{0n} = \frac{2}{J_1(j_{0n})^2}\int_0^1 J_0(j_{0n}r)(1-r^2)\,r\,dr = \frac{2}{J_1(j_{0n})^2}\cdot\frac{2J_2(j_{0n})}{j_{0n}^2}.}
+
+\p{The solution is}
+
+##{u(r,\theta,t) = \sum_{n=1}^\infty A_{0n}J_0(j_{0n}r)\cos(j_{0n}ct).}
+
+\p{The fundamental mode is #{\omega_d = j_{01}c\left(\frac2d\right) \approx 4.8\frac cd}, where #{d} is the drum diameter. For comparison, the string fundamental (length #{d}) is #{\omega_s = \frac{\pi c}{d} \approx 0.65\,\omega_d}.}

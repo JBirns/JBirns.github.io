@@ -1,0 +1,9 @@
+\title{Inner product of periodic functions}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For periodic functions #{f} and #{g} on the interval #{0 \le x < 2L}, define the \em{inner product}}
+
+##{\langle f, g\rangle = \int_0^{2L} f(x)g(x)\,dx. \qquad (*)}

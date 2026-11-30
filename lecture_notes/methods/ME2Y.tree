@@ -1,0 +1,22 @@
+\title{Dirac delta function}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Define a generalised function #{\delta(x - \xi)} with the following properties:}
+
+##{\delta(x - \xi) = 0 \quad \forall x \ne \xi, \qquad \int_{-\infty}^\infty\delta(x - \xi)\,dx = 1. \qquad (6.1)}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
+\draw[->] (-1.5,0) -- (2,0) node[right] {$x$};
+\draw[thick,->] (0.5,0) -- (0.5,1.5);
+\node[below] at (0.5,0) {$\xi$};
+\node[right] at (0.6,1.4) {\small``infinitely high spike''};
+\end{tikzpicture}}
+
+\p{This acts as a linear operator #{\int dx\,\delta(x - \xi)} on an arbitrary function #{f(x)} to produce a number #{f(\xi)}, that is,}
+
+##{\int_{-\infty}^\infty dx\,\delta(x - \xi)f(x) = f(\xi), \qquad (6.2)}
+
+\p{provided #{f(x)} is well behaved at #{x = \xi, \pm\infty}.}

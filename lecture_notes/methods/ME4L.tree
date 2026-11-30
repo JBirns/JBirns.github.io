@@ -1,0 +1,11 @@
+\title{Directional derivative along a curve}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For a function #{\phi(x,y)} we can define a directional derivative along #{C}:}
+
+##{\left.\frac{d\phi}{ds}\right|_C = \frac{dx(s)}{ds}\frac{\partial\phi}{\partial x} + \frac{dy(s)}{ds}\frac{\partial\phi}{\partial y} = \mathbf{v}\cdot\nabla\phi\Big|_C. \qquad (9.1)}
+
+\p{If #{\mathbf{v}\cdot\nabla\phi = 0}, then #{\frac{d\phi}{ds} = 0} and #{\phi = } const along #{C}.}

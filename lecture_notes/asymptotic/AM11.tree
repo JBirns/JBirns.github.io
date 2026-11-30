@@ -7,7 +7,7 @@
 \ul{
 \li{\p{\strong{(i)} #{y'' - \frac{a^2}{x^3}y = 0}, #{a \in \mathbb{R}^+}, as #{x \to 0^+} (irregular singular point). #{y = e^{S(x)}}, #{S = S_0 + S_1 + \cdots}; assume #{S_0'' \ll (S_0')^2}.}
 \ul{
-\li{Leading order: #{(S_0')^2 = \frac{a^2}{x^3} \Rightarrow S_0 = \pm 2ax^{-1/2}}.}
+\li{Leading order: #{(S_0')^2 = \frac{a^2}{x^3} \implies S_0 = \pm 2ax^{-1/2}}.}
 \li{Next order: #{S_1 = \frac{3}{4}\log x}.}
 \li{Check assumptions: #{\frac{S_1}{S_0} \propto \sqrt{x}\log x}; #{\frac{S_1'}{S_0'} \propto \sqrt{x}}; #{\frac{S_1''}{S_0'S_1'} \propto \sqrt{x}} ✓.}
 }

@@ -1,0 +1,169 @@
+\title{Characteristics}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\strong{9.1 Well-posed Cauchy problems}}
+
+\p{Solving PDEs depends on the nature of the equations in combination with the boundary and/or initial data.}
+
+\transclude{ME4K}
+
+\p{\strong{9.2 Method of characteristics}}
+
+\p{Consider a parameterised curve given by #{(x(s), y(s))} with a tangent vector #{\mathbf{v} = \left(\frac{dx(s)}{ds}, \frac{dy(s)}{ds}\right)}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1]
+\draw[->] (-0.2,0) -- (5,0) node[right] {$x$};
+\draw[->] (0,-0.2) -- (0,3) node[above] {$y$};
+\draw[thick] (0.4,0.4) .. controls (1,1.6) and (2,1.1) .. (3,1.3) .. controls (3.6,1.45) and (4,2) .. (4.3,2.7);
+\fill (3,1.3) circle (0.05);
+\draw[->,thick] (3,1.3) -- (3.9,1.55) node[below right] {$\mathbf{v}$};
+\node[above left] at (3.7,1.9) {$C$};
+\node[right] at (4.3,2.7) {$(x(s), y(s))$};
+\end{tikzpicture}}
+
+\transclude{ME4L}
+
+\p{Now suppose we have a vector field}
+
+##{\mathbf{u} = (\alpha(x,y), \beta(x,y)) \qquad (9.2)}
+
+\p{with its family of integral curves #{C}, non-intersecting and filling #{\mathbb{R}^2} (i.e. at a point #{(x,y)}, the integral curve has tangent #{\mathbf{u}}).}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1]
+\draw[->] (-0.2,0) -- (6,0) node[right] {$x$};
+\draw[->] (0,-0.2) -- (0,3.6) node[above] {$y$};
+\draw[thick] (0.3,0.4) .. controls (1.5,0.5) and (2.5,0.6) .. (3,1.2) .. controls (3.4,1.6) and (4.5,1.6) .. (5.5,1.7);
+\draw[thick] (0.3,1.3) .. controls (1.5,1.4) and (2.5,1.5) .. (3,2.1) .. controls (3.4,2.5) and (4.5,2.5) .. (5.5,2.6);
+\draw[thick] (0.3,2.2) .. controls (1.5,2.3) and (2.5,2.4) .. (3,3.0) .. controls (3.4,3.4) and (4.5,3.4) .. (5.5,3.5);
+\draw[thick] (0.1,3.4) .. controls (0.8,2.2) and (1.3,0.8) .. (1.4,-0.3);
+\node[left] at (0.1,3.4) {$B$};
+\node[right] at (5.5,2.6) {$C$: $(x(s,t), y(s,t))$};
+\end{tikzpicture}}
+
+\p{Define a curve #{B} by #{(x(t), y(t))} transverse to #{\mathbf{u}}, such that its tangent #{\mathbf{w} = \left(\frac{dx(t)}{dt}, \frac{dy(t)}{dt}\right)} is nowhere parallel to #{\mathbf{u}}. Label each integral curve #{C} of #{\mathbf{u}} using #{t} at the intersection point with #{B}, then use #{s} to parameterise along the curve (i.e. take #{s = 0} at #{B}). Our integral curves #{(x(s,t), y(s,t))} satisfy}
+
+##{\frac{dx}{ds} = \alpha(x,y), \qquad \frac{dy}{ds} = \beta(x,y). \qquad (9.3)}
+
+\p{Solve these equations to find a family of characteristic curves along which #{t} remains constant (i.e. new coordinates #{(s,t)}).}
+
+\p{\strong{9.3 Characteristics of a first order PDE}}
+
+\p{Consider the first order linear PDE}
+
+##{\alpha(x,y)\frac{\partial\phi}{\partial x} + \beta(x,y)\frac{\partial\phi}{\partial y} = 0, \qquad (9.4)}
+
+\p{with specified Cauchy data on an initial curve #{B}, #{(x(t), y(t))}:}
+
+##{\phi(x(t), y(t)) = f(t). \qquad (9.5)}
+
+\p{Note from (9.1) and (9.2) that}
+
+##{\alpha\phi_x + \beta\phi_y = \mathbf{u}\cdot\nabla\phi = \left.\frac{d\phi}{ds}\right|_C}
+
+\p{is the directional derivative along the integral curve #{C} of #{\mathbf{u} = (\alpha, \beta)}, called the \em{characteristic curves} of the PDE. Now since #{\frac{d\phi}{ds} = \alpha\phi_x + \beta\phi_y = 0} from (9.4), the function #{\phi(x,y)} will be constant along the curves #{C}, i.e. the Cauchy data #{f(t)} defined on #{B} at #{s = 0} will be propagated along the curves #{C} to give the solution}
+
+##{\phi(s,t) = \phi\big(x(s,t), y(s,t)\big) = f(t). \qquad (9.6)}
+
+\p{To obtain #{\phi(x,y)}, transform coordinates from #{\phi(s,t)} using #{s = s(x,y)}, #{t = t(x,y)} (provided #{J = x_sy_t - x_ty_s \ne 0}) to finally obtain}
+
+##{\phi(x,y) = f\big(t(x,y)\big). \qquad (9.7)}
+
+\transclude{ME4M}
+
+\transclude{ME4N}
+
+\transclude{ME4O}
+
+\transclude{ME4P}
+
+\p{\strong{Inhomogeneous first order PDE}}
+
+\p{Solve}
+
+##{\alpha(x,y)\phi_x + \beta(x,y)\phi_y = \gamma(x,y) \qquad (9.9)}
+
+\p{with Cauchy data #{\phi(x(t), y(t)) = f(t)} on the curve #{B}. The characteristic curves #{C} are identical to the homogeneous case (9.4), but now (9.6) implies}
+
+##{\left.\frac{d\phi}{ds}\right|_C = \mathbf{u}\cdot\nabla\phi = \gamma(x,y), \qquad (9.10)}
+
+\p{with #{\phi = f(t)} at #{s = 0} on #{B}, i.e. #{f(t)} is no longer propagated constantly and so we must solve the ODE (9.10). So upgrade step (4) in the prescription to integrate along #{C}, before reverting to #{\phi(x,y)}.}
+
+\transclude{ME4Q}
+
+\p{\strong{9.4 Second order linear PDE classification}}
+
+\p{In 2D, the general second order linear PDE is}
+
+##{\mathcal{L}\phi \equiv a(x,y)\phi_{xx} + 2b(x,y)\phi_{xy} + c(x,y)\phi_{yy} + d(x,y)\phi_x + e(x,y)\phi_y + f(x,y)\phi = 0.}
+
+\p{The \em{principal part} is given by}
+
+##{\sigma_p(x,y,k_x,k_y) \equiv \mathbf{k}^TA\mathbf{k} = \begin{pmatrix}k_x & k_y\end{pmatrix}\begin{pmatrix}a(x,y) & b(x,y)\\ b(x,y) & c(x,y)\end{pmatrix}\begin{pmatrix}k_x\\ k_y\end{pmatrix}. \qquad (9.11)}
+
+\transclude{ME4R}
+
+\transclude{ME4S}
+
+\transclude{ME4T}
+
+\p{\strong{Characteristic curves}}
+
+\transclude{ME4U}
+
+\p{The curve can be written as #{y = y(x)}; by the chain rule}
+
+##{\frac{\partial f}{\partial x} + \frac{\partial f}{\partial y}\frac{dy}{dx} = 0 \implies \frac{f_x}{f_y} = -\frac{dy}{dx}. \qquad (9.13)}
+
+\p{Substituting into (9.12) we obtain}
+
+##{a\left(\frac{dy}{dx}\right)^2 - 2b\frac{dy}{dx} + c = 0,}
+
+\p{for which we have a quadratic solution}
+
+##{\frac{dy}{dx} = \frac{b \pm \sqrt{b^2 - ac}}{a}. \qquad (9.14)}
+
+\ul{
+\li{Hyperbolic, #{b^2 - ac > 0}: then 2 solutions.}
+\li{Parabolic, #{b^2 - ac = 0}: one solution.}
+\li{Elliptic, #{b^2 - ac < 0}: no real solutions.}
+}
+
+\transclude{ME4V}
+
+\transclude{ME4W}
+
+\p{\strong{9.5 General solution for the wave equation}}
+
+\transclude{ME4X}
+
+\p{\strong{Domain of dependence}}
+
+\p{Waves propagate at #{v = c}, so #{\phi(x,t)} is fully determined by the values of #{f}, #{g} in the interval #{[x - ct, x + ct]} at #{t = 0}: the backward/past light cone can influence #{(x,t)}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
+\draw[->] (-0.3,0) -- (7,0) node[right] {$x$};
+\draw[->] (0,-0.2) -- (0,3) node[above] {$t$};
+\fill[red!25] (0.6,0) -- (3.4,2.2) -- (6.2,0) -- cycle;
+\draw[thick] (0.6,0) -- (3.4,2.2) -- (6.2,0);
+\draw[dashed] (0,2.2) -- (6.5,2.2);
+\draw[dashed] (3.4,0) -- (3.4,2.2);
+\fill[red] (3.4,2.2) circle (0.06);
+\fill[red] (0.6,0) circle (0.05); \fill[red] (6.2,0) circle (0.05);
+\node[left] at (0,2.2) {$t$};
+\node[below] at (0.6,0) {$x - ct$};
+\node[below] at (3.4,0) {$x$};
+\node[below] at (6.2,0) {$x + ct$};
+\end{tikzpicture}}
+
+\p{While #{x = x_0} influences the region #{x_0 - ct \le x \le x_0 + ct}, its future light cone:}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
+\draw[->] (-0.3,0) -- (7,0) node[right] {$x$};
+\draw[->] (0,-0.2) -- (0,3) node[above] {$t$};
+\fill[red!25] (3.4,0) -- (0.9,2.5) -- (5.9,2.5) -- cycle;
+\draw[thick] (0.9,2.5) -- (3.4,0) -- (5.9,2.5);
+\fill[red] (3.4,0) circle (0.06);
+\node[below] at (3.4,0) {$x_0$};
+\end{tikzpicture}}

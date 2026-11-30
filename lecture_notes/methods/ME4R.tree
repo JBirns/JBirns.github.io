@@ -1,0 +1,13 @@
+\title{Elliptic, hyperbolic, parabolic}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The PDE is classified by the properties of the eigenvalues of #{A}:}
+
+\ul{
+\li{#{b^2 - ac < 0}: \em{elliptic} (#{\lambda_1}, #{\lambda_2} same sign);}
+\li{#{b^2 - ac > 0}: \em{hyperbolic} (#{\lambda_1}, #{\lambda_2} opposite sign);}
+\li{#{b^2 - ac = 0}: \em{parabolic} (#{\lambda_1} or #{\lambda_2 = 0}).}
+}

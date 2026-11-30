@@ -1,0 +1,13 @@
+\title{Legendre expansions}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Any #{f(x)} on #{-1 \le x \le 1} can be expressed as}
+
+##{f(x) = \sum_{\ell=0}^\infty a_\ell P_\ell(x), \qquad (2.25)}
+
+\p{where}
+
+##{a_\ell = \frac{2\ell+1}{2}\int_{-1}^1 f(x)P_\ell(x)\,dx. \qquad (2.26)}

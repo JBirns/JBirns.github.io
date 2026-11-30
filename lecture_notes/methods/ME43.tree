@@ -1,0 +1,16 @@
+\title{Fourier transforms of generalised functions}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{If #{f(x) = \delta(x - a)} then #{\tilde f(k) = e^{-ika}}.  (8.21)}
+\li{If #{f(x) = \delta(x)} then #{\tilde f(k) = \int_{-\infty}^\infty\delta(x)e^{-ikx}\,dx = 1}.  (8.22)}
+\li{If #{f(x) = 1} then #{\tilde f(k) = \int_{-\infty}^\infty e^{-ikx}\,dx = 2\pi\delta(k)}, by duality (8.14).  (8.23)}
+\li{\p{Trigonometric functions:}
+##{\begin{aligned}
+f(x) = \cos\omega x &\iff \tilde f(k) = \pi\big(\delta(k + \omega) + \delta(k - \omega)\big), \\
+f(x) = \sin\omega x &\iff \tilde f(k) = i\pi\big(\delta(k + \omega) - \delta(k - \omega)\big). \qquad (8.24)
+\end{aligned}}}
+}

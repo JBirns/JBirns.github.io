@@ -9,9 +9,9 @@
 ##{V \cong W \iff \dim_F V = \dim_F W.}
 
 \proof{
-\p{(#{\Leftarrow}) If #{\dim_F V = \dim_F W = n}, then #{V \cong F^n} and #{W \cong F^n} by \ref{LA1I}, so #{V \cong W} by transitivity.}
+\p{(#{\impliedby}) If #{\dim_F V = \dim_F W = n}, then #{V \cong F^n} and #{W \cong F^n} by \ref{LA1I}, so #{V \cong W} by transitivity.}
 
-\p{(#{\Rightarrow}) Let #{\alpha \colon V \to W} be an isomorphism and #{\mathcal{B}} a basis of #{V}.}
+\p{(#{\implies}) Let #{\alpha \colon V \to W} be an isomorphism and #{\mathcal{B}} a basis of #{V}.}
 
 \p{\strong{Claim:} #{\alpha(\mathcal{B})} is a basis of #{W}. Sketch:}
 

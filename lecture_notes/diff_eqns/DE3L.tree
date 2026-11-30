@@ -15,7 +15,7 @@
 
 ##{\frac{d\psi}{dt} = \frac{\partial\psi}{\partial t} + \frac{\partial\psi}{\partial x}\frac{dx}{dt} = \frac{\partial\psi}{\partial x}\Big( c + \frac{dx}{dt} \Big)}
 
-\p{using (#{\ast}). If we choose #{x(t)} such that #{\frac{dx}{dt} = -c} #{\Rightarrow} #{x = x_0 - ct} (#{x_0} constant along the path, labelling paths), then #{\frac{d\psi}{dt} = 0 \Rightarrow \psi = \text{const}} along the path. The paths #{x = x_0 - ct} are the \em{characteristics} of (#{\ast}).}
+\p{using (#{\ast}). If we choose #{x(t)} such that #{\frac{dx}{dt} = -c} #{\implies} #{x = x_0 - ct} (#{x_0} constant along the path, labelling paths), then #{\frac{d\psi}{dt} = 0 \implies \psi = \text{const}} along the path. The paths #{x = x_0 - ct} are the \em{characteristics} of (#{\ast}).}
 
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]
 \draw[->] (-0.5,0) -- (6.4,0) node[right] {$x$};
@@ -60,6 +60,6 @@
 
 ##{\implies \frac{\partial}{\partial t} - c\frac{\partial}{\partial x} = -2c\frac{\partial}{\partial\eta}, \qquad \frac{\partial}{\partial t} + c\frac{\partial}{\partial x} = 2c\frac{\partial}{\partial\xi}.}
 
-\p{The wave equation (#{\dagger}) becomes #{-4c^2\frac{\partial^2\psi}{\partial\eta\partial\xi} = 0 \Rightarrow \psi = f(\xi) + g(\eta)} [integrate twice].}
+\p{The wave equation (#{\dagger}) becomes #{-4c^2\frac{\partial^2\psi}{\partial\eta\partial\xi} = 0 \implies \psi = f(\xi) + g(\eta)} [integrate twice].}
 
 \transclude{DE3O}

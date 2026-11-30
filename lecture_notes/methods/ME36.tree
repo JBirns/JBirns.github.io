@@ -1,0 +1,7 @@
+\title{Advanced scaling}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Show (6.12) for #{g} with a single root #{x_1}.}

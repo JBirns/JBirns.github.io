@@ -1,0 +1,9 @@
+\title{Error function}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The \em{error function} is}
+
+##{\operatorname{erf}(z) = \frac{2}{\sqrt\pi}\int_0^z e^{-u^2}\,du.}

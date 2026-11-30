@@ -49,11 +49,11 @@
 
 ##{\sum_{i=1}^n c_i\mathbf{Y}_i(x) = \mathbf{0}.}
 
-\p{We see that #{\lbrace y_i(x)\rbrace } linearly dependent #{\Rightarrow} #{\lbrace \mathbf{Y}_i\rbrace } linearly dependent for all #{x}. The \em{fundamental matrix} #{(\mathbf{Y}_1\; \mathbf{Y}_2\; \cdots\; \mathbf{Y}_n)} has #{\det = 0} if the #{\lbrace \mathbf{Y}_i\rbrace } are linearly dependent.}
+\p{We see that #{\lbrace y_i(x)\rbrace } linearly dependent #{\implies} #{\lbrace \mathbf{Y}_i\rbrace } linearly dependent for all #{x}. The \em{fundamental matrix} #{(\mathbf{Y}_1\; \mathbf{Y}_2\; \cdots\; \mathbf{Y}_n)} has #{\det = 0} if the #{\lbrace \mathbf{Y}_i\rbrace } are linearly dependent.}
 
 \transclude{DE2C}
 
-\p{#{\lbrace y_i(x)\rbrace } linearly dependent #{\Rightarrow} #{W(x) = 0} for all #{x}. It follows that #{W(x) \neq 0} for some #{x} #{\Rightarrow} #{\lbrace y_i(x)\rbrace } linearly independent [a test for linear independence of #{n} functions].}
+\p{#{\lbrace y_i(x)\rbrace } linearly dependent #{\implies} #{W(x) = 0} for all #{x}. It follows that #{W(x) \neq 0} for some #{x} #{\implies} #{\lbrace y_i(x)\rbrace } linearly independent [a test for linear independence of #{n} functions].}
 
 \p{\strong{Caution:} #{W(x) = 0} does not necessarily imply linear dependence of the #{\lbrace y_i(x)\rbrace }.}
 

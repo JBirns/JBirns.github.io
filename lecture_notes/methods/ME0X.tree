@@ -1,0 +1,24 @@
+\title{Converting to SL form}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Multiplying (2.6) by the integrating factor}
+
+##{F(x) = \exp\left(\int^x \frac{\beta - \alpha'}{\alpha}\,dx\right) \qquad (2.8)}
+
+\p{puts it in SL form, with #{p(x) = F(x)\alpha(x)}, #{q(x) = -F(x)\gamma(x)} and #{w(x) = F(x)\rho(x)}. (Note #{F(x) > 0}.)}
+
+\proof{
+\p{Multiplying (2.6) by an integrating factor #{F(x)} we find}
+
+##{\begin{gathered}
+F\alpha y'' + F\beta y' + F\gamma y = -\lambda F\rho y, \\
+\frac{d}{dx}(F\alpha y') - F'\alpha y' - F\alpha'y' + F\beta y' + F\gamma y = -\lambda F\rho y.
+\end{gathered}}
+
+\p{Eliminating the #{y'} term: #{F'\alpha = F(\beta - \alpha') \implies \frac{F'}{F} = \frac{\beta - \alpha'}{\alpha}}. Thus #{F} is as in (2.8), and}
+
+##{(F\alpha y')' + F\gamma y = -\lambda F\rho y.}
+}

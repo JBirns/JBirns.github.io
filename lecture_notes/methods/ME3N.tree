@@ -1,0 +1,22 @@
+\title{Eigenfunction expansion of Green’s function}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{\mathcal{L}} is in SL form (2.7) with eigenfunctions #{y_n(x)} and eigenvalues #{\lambda_n}. Then}
+
+##{G(x,\xi) = \sum_{n=1}^\infty\frac{y_n(\xi)y_n(x)}{\lambda_n\mathcal{N}_n} = \sum_{n=1}^\infty\frac{Y_n(\xi)Y_n(x)}{\lambda_n} \quad\text{for unit normalised } Y_n. \qquad (7.23)}
+
+\p{This is obtained without using #{\delta(x - \xi)} in (2.31); c.f. §2.6 SL theory.}
+
+\proof{
+\p{Seek #{G(x,\xi) = \sum_{n=1}^\infty A_ny_n(x)} satisfying #{\mathcal{L}G = \delta(x - \xi)}:}
+
+##{\begin{aligned}
+\mathcal{L}G &= \sum_nA_n\mathcal{L}y_n(x) = \sum_nA_n\lambda_nw(x)y_n(x) && \text{by (2.12)} \\
+&= \delta(x - \xi) = w(x)\sum_n\frac{y_n(\xi)y_n(x)}{\mathcal{N}_n} && \text{by (6.15)},
+\end{aligned}}
+
+\p{with #{\mathcal{N}_n = \int wy_n^2\,dx}. So #{A_n(\xi) = \frac{y_n(\xi)}{\lambda_n\mathcal{N}_n}} by orthogonality (2.13).}
+}

@@ -1,0 +1,7 @@
+\title{Offset square wave}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Differentiate the “see-saw” Fourier series (1.8) with #{\xi = \frac12} to find the “offset square wave” Fourier series (1.7), with #{\tilde x = x + \frac12}.}

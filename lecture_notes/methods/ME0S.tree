@@ -1,0 +1,13 @@
+\title{Square wave source}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Take #{L = 1}, #{f(x) = 1} for #{0 \le x < 1}, an odd function. This has Fourier series (1.7), #{f(x) = 4\sum_m \frac{\sin(2m-1)\pi x}{(2m-1)\pi}}. So the solution (1.22) should be (#{n = 2m-1})}
+
+##{y(x) = \sum \frac{b_n}{\lambda_n}y_n = 4\sum_m \frac{\sin(2m-1)\pi x}{((2m-1)\pi)^3}.}
+
+\p{But this is the Fourier series (1.9) for}
+
+##{y(x) = \tfrac12 x(1-x). \qquad (1.23)}

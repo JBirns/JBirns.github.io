@@ -1,0 +1,100 @@
+\title{The Dirac Delta Function}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\strong{6.1 Definition of #{\delta(x)}}}
+
+\transclude{ME2Y}
+
+\transclude{ME2Z}
+
+\p{Some limiting approximations:}
+
+\ul{
+\li{\p{Discrete:}
+##{\delta(x) = \lim_{n\to\infty}\delta_n(x), \qquad \delta_n(x) = \begin{cases} 0, & x > 1/n,\\ n/2, & |x| \le 1/n,\\ 0, & x < -1/n.\end{cases}}}
+}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[xscale=2,yscale=1.4]
+\draw[->] (-1.4,0) -- (1.6,0) node[right] {$x$};
+\draw[->] (0,-0.1) -- (0,2.3);
+\draw[thick] (-1,0) -- (-1,0.5) -- (1,0.5) -- (1,0);
+\draw[thick] (-0.5,0) -- (-0.5,1) -- (0.5,1) -- (0.5,0);
+\draw[thick] (-0.1,0) -- (-0.1,2.1);
+\draw[thick] (0.1,0) -- (0.1,2.1);
+\node[below] at (-1,0) {$-1$};
+\node[below] at (-0.5,0) {$-\frac12$};
+\node[below] at (0.5,0) {$\frac12$};
+\node[below] at (1,0) {$1$};
+\end{tikzpicture}}
+
+\ul{
+\li{\p{Continuous:}
+##{\delta(x) = \lim_{\varepsilon\to0}\delta_\varepsilon(x), \qquad \delta_\varepsilon(x) = \frac{1}{\varepsilon\sqrt\pi}e^{-x^2/\varepsilon^2}. \qquad (6.3)}
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[xscale=1.2,yscale=0.8]
+\draw[->] (-2.2,0) -- (2.4,0) node[right] {$x$};
+\draw[->] (0,-0.1) -- (0,3.2);
+\draw[thick] plot[domain=-2:2,samples=60] (\x,{1/(1*sqrt(pi))*exp(-(\x)^2/1)*1.4});
+\draw[thick] plot[domain=-2:2,samples=80] (\x,{1/(0.5*sqrt(pi))*exp(-(\x)^2/0.25)*1.4});
+\draw[thick] plot[domain=-2:2,samples=120] (\x,{1/(0.25*sqrt(pi))*exp(-(\x)^2/0.0625)*1.4});
+\end{tikzpicture}}
+\p{Verify (6.2):}
+##{\begin{aligned}
+\int_{-\infty}^\infty f(x)\delta(x)\,dx &= \lim_{\varepsilon\to0}\int_{-\infty}^\infty\frac{1}{\varepsilon\sqrt\pi}e^{-x^2/\varepsilon^2}f(x)\,dx \\
+&= \lim_{\varepsilon\to0}\int_{-\infty}^\infty\frac1{\sqrt\pi}e^{-y^2}f(\varepsilon y)\,dy \qquad (y = x/\varepsilon) \\
+&= \lim_{\varepsilon\to0}\int_{-\infty}^\infty dy\,\frac1{\sqrt\pi}e^{-y^2}\left[f(0) + \varepsilon yf'(0) + \varepsilon^2\cdots\right] = f(0),
+\end{aligned}}
+\p{#{\forall f} well behaved at #{x = 0, \pm\infty}.}}
+\li{\p{Further examples (#{\lim n \to \infty}):}
+##{\begin{gathered}
+\delta_n(x) = \frac{\sin(nx)}{\pi x} = \frac1{2\pi}\int_{-n}^n e^{ikx}\,dk, \qquad (6.4)\\
+\delta_n(x) = \frac n2\operatorname{sech}^2(nx). \qquad (6.5)
+\end{gathered}}}
+}
+
+\p{\strong{6.2 Properties of #{\delta(x)}}}
+
+\transclude{ME30}
+
+\transclude{ME31}
+
+\transclude{ME32}
+
+\transclude{ME33}
+
+\transclude{ME34}
+
+\transclude{ME35}
+
+\transclude{ME36}
+
+\transclude{ME37}
+
+\transclude{ME38}
+
+\p{\strong{6.3 Eigenfunction expansions of #{\delta(x)}}}
+
+\p{\strong{Fourier series (complex)}}
+
+\p{For #{-L \le x \le L} represent #{\delta(x) = \sum_{n=-\infty}^\infty c_ne^{in\pi x/L}}. The Fourier series coefficients (1.14) are}
+
+##{c_n = \frac1{2L}\int_{-L}^L\delta(x)e^{-in\pi x/L}\,dx = \frac1{2L}.}
+
+\p{So}
+
+##{\delta(x) = \frac1{2L}\sum_{n=-\infty}^\infty e^{in\pi x/L}. \qquad (6.14)}
+
+\p{Take #{f(x) = \sum_{n=-\infty}^\infty d_ne^{in\pi x/L}}; then (using orthogonality (1.15))}
+
+##{\int_{-L}^L f^*(x)\delta(x)\,dx = \frac1{2L}\sum_n\sum_m d_m^*\int_{-L}^L e^{-im\pi x/L}e^{in\pi x/L}\,dx = \sum_n d_n^* = f^*(0).}
+
+\transclude{ME39}
+
+\p{\strong{General eigenfunctions}}
+
+\transclude{ME3A}
+
+\transclude{ME3B}
+
+\transclude{ME3C}

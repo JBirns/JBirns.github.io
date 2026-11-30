@@ -1,0 +1,32 @@
+\title{Heat equation}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The temperature satisfies the \em{heat (diffusion) equation}}
+
+##{\frac{\partial\theta}{\partial t} = D\nabla^2\theta, \qquad D = \frac{k}{c_V\rho}. \qquad (4.3)}
+
+\proof{
+\p{The rate of change of #{Q} due to heat flow is}
+
+##{\frac{dQ}{dt} = \int c_V\rho\frac{\partial\theta}{\partial t}\,dV. \qquad (*)}
+
+\p{Now integrate (4.1) over a surface #{S} enclosing #{V} to find the flux:}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]
+\draw (0,0) circle (1);
+\node at (0,0) {$V$};
+\node at (1.35,-0.6) {$S$};
+\draw[->] (-0.8,-0.6) -- (-1.9,-1.1) node[left] {$\hat{\mathbf{n}}\,dS$};
+\end{tikzpicture}}
+
+##{-\frac{dQ}{dt} = \int_S\mathbf{q}\cdot\hat{\mathbf{n}}\,dS = \int_S(-k\nabla\theta)\cdot\hat{\mathbf{n}}\,dS = \int -k\nabla^2\theta\,dV \qquad (\dagger)}
+
+\p{by Gauss’ law. Equating (#{*}) and (#{\dagger}) we find}
+
+##{\int\left(c_V\rho\frac{\partial\theta}{\partial t} - k\nabla^2\theta\right)dV = 0.}
+
+\p{This is true for all #{V}, so the integrand must vanish: #{\frac{\partial\theta}{\partial t} - \frac{k}{c_V\rho}\nabla^2\theta = 0}.}
+}

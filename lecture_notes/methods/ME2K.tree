@@ -1,0 +1,16 @@
+\title{Laplace’s equation}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\em{Laplace’s equation}}
+
+##{\nabla^2\phi = 0 \qquad (5.1)}
+
+\p{has a wide variety of applications in maths and physics, e.g. steady state heat flow, potential theory, etc. We solve (5.1) in a domain #{D} subject to b.c.s, either}
+
+\ul{
+\li{Dirichlet: #{\phi} given on the boundary surface #{\partial D}, or}
+\li{Neumann: #{\mathbf{n}\cdot\nabla\phi} given on the boundary surface #{\partial D}.}
+}

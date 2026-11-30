@@ -1,0 +1,11 @@
+\title{Classifying the standard equations}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{Wave equation (3.4), #{\frac1{c^2}\frac{\partial^2\phi}{\partial t^2} = \frac{\partial^2\phi}{\partial x^2}}: #{a = \frac1{c^2}}, #{b = 0}, #{c = -1} is hyperbolic.}
+\li{Heat equation (4.3): #{a = 0}, #{b = 0}, #{c = -D} is parabolic.}
+\li{Laplace equation (5.1): #{a = 1}, #{b = 0}, #{c = 1} is elliptic.}
+}

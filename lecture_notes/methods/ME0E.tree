@@ -1,0 +1,13 @@
+\title{Square wave, #{p = 0}}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{(Example sheet 1, question 5.) If}
+
+##{f(x) = \begin{cases} 1, & 0 \le x < 1,\\ -1, & -1 \le x < 0,\end{cases}}
+
+\p{then the Fourier series is}
+
+##{f(x) = 4\sum_{m=1}^\infty \frac{\sin(2m-1)\pi x}{(2m-1)\pi}. \qquad (1.7)}

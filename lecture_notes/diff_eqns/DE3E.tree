@@ -7,5 +7,21 @@
 \p{#{\mathsf{H}} is positive definite #{\iff} the signature is #{+, +, +, \ldots, +}. #{\mathsf{H}} is negative definite #{\iff} the signature is #{-, +, -, +, \ldots, (-1)^n}.}
 
 \proof{
-\p{\em{Proof (non-examinable).} [(#{\Rightarrow}) Consider #{\mathbf{x}\mathsf{H}\mathbf{x}^T} with #{\mathbf{x} = (x_1, x_2, 0, 0, \ldots, 0)}: this reduces to #{(x_1, x_2)\mathsf{H}_2\binom{x_1}{x_2}}. We can see then that #{\mathsf{H}} positive definite #{\Rightarrow} #{\mathsf{H}_k} positive definite for all #{k \in \mathbb{N}}, so #{|\mathsf{H}_k| > 0}.] Proof of the converse in the printed notes.}
+\p{\em{Proof (non-examinable).} [(#{\implies}) Consider #{\mathbf{x}\mathsf{H}\mathbf{x}^T} with #{\mathbf{x} = (x_1, x_2, 0, 0, \ldots, 0)}: this reduces to #{(x_1, x_2)\mathsf{H}_2\binom{x_1}{x_2}}. We can see then that #{\mathsf{H}} positive definite #{\implies} #{\mathsf{H}_k} positive definite for all #{k \in \mathbb{N}}, so #{|\mathsf{H}_k| > 0}.]}
+
+\p{(#{\impliedby}) Let us first sketch the proof of the converse in the positive-definite case. We aim to show that if the subdeterminants of the leading principal minors of a real-symmetric #{n \times n} matrix #{\mathsf{H}} are all positive, then #{\mathsf{H}} is positive definite. We start with #{\mathsf{H}_1}, which has a single element #{h_{11}}. If #{|\mathsf{H}_1| > 0}, then #{h_{11} > 0} and #{\mathsf{H}_1} is positive definite.}
+
+\p{We next show that if #{\mathsf{H}_k} is positive definite, and #{|\mathsf{H}_{k+1}| > 0}, then #{\mathsf{H}_{k+1}} is also positive definite. If #{|\mathsf{H}_{k+1}| > 0}, then its eigenvalues are either all positive, or all but two, four, etc., are positive and two, four, etc., are negative. We shall prove that it is not possible to have two or more negative eigenvalues by contradiction. Suppose that #{\mathsf{H}_{k+1}} does have two or more negative eigenvalues. Let two of the associated eigenvectors be #{\mathbf{u}} and #{\mathbf{v}}, with components #{u_i} and #{v_i} for #{i = 1, 2, \ldots, k+1}. Since these are the eigenvectors of a real-symmetric matrix, they may always be chosen to be orthogonal. Consider now the (row) vector}
+
+##{\mathbf{w} = v_{k+1}\mathbf{u} - u_{k+1}\mathbf{v},}
+
+\p{which by construction has no #{k+1} component. It follows that}
+
+##{\mathbf{w}\,\mathsf{H}_{k+1}\mathbf{w}^T = (v_{k+1})^2\,\mathbf{u}\,\mathsf{H}_{k+1}\mathbf{u}^T + (u_{k+1})^2\,\mathbf{v}\,\mathsf{H}_{k+1}\mathbf{v}^T < 0,}
+
+\p{since #{\mathbf{u}} and #{\mathbf{v}} are orthogonal eigenvectors of #{\mathsf{H}_{k+1}} with negative eigenvalues (so the cross terms vanish). However, since #{\mathbf{w}} has no #{k+1} component, evaluating #{\mathbf{w}\,\mathsf{H}_{k+1}\mathbf{w}^T} amounts to using #{(w_1, w_2, \ldots, w_k)} in the quadratic form constructed from #{\mathsf{H}_k}. As #{\mathsf{H}_k} is positive definite, #{\mathbf{w}\,\mathsf{H}_{k+1}\mathbf{w}^T > 0} so we have a contradiction. It follows that all the eigenvalues of #{\mathsf{H}_{k+1}} are positive and so it is a positive-definite matrix.}
+
+\p{Working through #{\mathsf{H}_1}, #{\mathsf{H}_2} up to #{\mathsf{H}_n = \mathsf{H}}, we see that if all have positive determinant, then they are all positive definite too. This establishes the converse in Sylvester’s criterion for the positive-definite case.}
+
+\p{To prove the negative-definite case, suppose that the determinants of the leading principal minors of the real-symmetric #{n \times n} matrix #{\mathsf{H}} have signature #{-, +, \ldots, (-1)^n}. Consider the matrix #{-\mathsf{H}}. Since multiplying a #{k \times k} matrix by #{-1} changes the determinant by #{(-1)^k}, the matrix #{-\mathsf{H}} will have signature #{+, +, \ldots, +}. As we have shown above, such a matrix must be positive definite. As #{-\mathsf{H}} is positive definite, #{\mathsf{H}} must be negative definite.}
 }

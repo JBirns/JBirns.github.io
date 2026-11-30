@@ -1,0 +1,7 @@
+\title{Response function is Green’s function}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Show #{\mathcal{L}R(t - \tau) = \delta(t - \tau)} using (8.21), i.e. the response function #{R(t - \tau)} is the Green’s function (example sheet 3, question 4).}

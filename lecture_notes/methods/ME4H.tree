@@ -1,0 +1,9 @@
+\title{Discrete convolution theorem}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The convolution theorem for #{g_m}, #{h_m} is}
+
+##{c_k = \sum_{m=0}^{N-1}g_mh_{k-m} \iff \tilde c_k = \tilde g_k\tilde h_k. \qquad (8.50)}

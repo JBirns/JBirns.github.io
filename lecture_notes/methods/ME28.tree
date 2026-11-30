@@ -1,0 +1,7 @@
+\title{Bessel zeros}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Define #{j_{mn}} to be the #{n}th zero of #{J_m(z)} (#{z > 0}): #{J_m(j_{mn}) = 0}.}

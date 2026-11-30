@@ -1,0 +1,148 @@
+\title{The Laplace Equation}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\transclude{ME2K}
+
+\p{\strong{5.1 3D Cartesian coordinates}}
+
+\p{Equation (5.1) becomes}
+
+##{\frac{\partial^2\phi}{\partial x^2} + \frac{\partial^2\phi}{\partial y^2} + \frac{\partial^2\phi}{\partial z^2} = 0. \qquad (5.2)}
+
+\p{Seek a separable solution #{\phi(x,y,z) = X(x)Y(y)Z(z)}:}
+
+##{X''YZ + XY''Z + XYZ'' = 0 \implies \frac{X''}{X} = -\frac{Y''}{Y} - \frac{Z''}{Z} = -\lambda_\ell \; \text{const},}
+
+\p{and #{\frac{Y''}{Y} = -\lambda_m} const, and #{\frac{Z''}{Z} = \lambda_n = \lambda_\ell + \lambda_m} const. The general solution from eigenmodes is}
+
+##{\phi(x,y,z) = \sum_{\ell,m,n}a_{\ell mn}X_\ell(x)Y_m(y)Z_n(z). \qquad (5.4)}
+
+\transclude{ME2L}
+
+\p{\strong{5.2 2D plane polar coordinates}}
+
+\p{Recall}
+
+##{\nabla^2\phi = \frac1r\frac{\partial}{\partial r}\left(r\frac{\partial\phi}{\partial r}\right) + \frac1{r^2}\frac{\partial^2\phi}{\partial\theta^2} = 0, \qquad (5.6)}
+
+\p{and try #{\phi(r,\theta) = R(r)\Theta(\theta)} to find}
+
+##{\Theta'' + \mu\Theta = 0 \quad\text{and}\quad r(rR')' - \mu R = 0.}
+
+\ul{
+\li{Polar equation: periodic b.c.s #{\implies \mu = m^2} (as before (3.25)), #{\Theta_m(\theta) = \cos m\theta} and #{\sin m\theta}.}
+\li{\p{Radial equation:}
+##{r(rR')' - m^2R = 0. \qquad (5.7)}
+\p{Try #{R = \alpha r^\beta \implies \beta^2 - m^2 = 0}, #{\beta = \pm m \implies R_m = r^m} and #{r^{-m}}. If #{m = 0}, #{(rR')' = 0 \implies rR' = \text{const} \implies R = \log r} #{\implies R_0 = \text{const}} and #{\log r}.}}
+}
+
+\transclude{ME2M}
+
+\transclude{ME2N}
+
+\p{\strong{5.3 3D cylindrical polar coordinates}}
+
+\p{Here}
+
+##{\nabla^2\phi = \frac1r\frac{\partial}{\partial r}\left(r\frac{\partial\phi}{\partial r}\right) + \frac1{r^2}\frac{\partial^2\phi}{\partial\theta^2} + \frac{\partial^2\phi}{\partial z^2} = 0. \qquad (5.9)}
+
+\p{Substitute #{\phi(r,\theta,z) = R(r)\Theta(\theta)Z(z)} to find}
+
+##{\Theta'' = -\mu\Theta, \qquad Z'' = \lambda Z, \qquad r(rR')' + (\lambda r^2 - \mu)R = 0.}
+
+\ul{
+\li{Polar: as before #{\mu_m = m^2}, #{\Theta_m = \cos m\theta, \sin m\theta}.}
+\li{\p{Radial: gives Bessel’s equation (3.26), #{r(rR')' + (k^2r^2 - m^2)R = 0} (with #{\lambda = k^2}), with solutions #{R = J_m(kr)} and #{Y_m(kr)}. Setting the b.c.s #{R = 0} at #{r = a} means #{J_m(ka) = 0 \implies k = j_{mn}/a}, where #{j_{mn}} is the #{n}th zero (see (3.33)). Radial eigenfunctions:}
+##{R_{mn} = J_m\left(\frac{j_{mn}}{a}r\right) \qquad (5.10)}
+\p{(eliminate #{Y_m}, since #{Y_m \to -\infty} as #{r \to 0}).}}
+\li{#{Z} equation: #{Z'' = k^2Z} implies #{Z = e^{-kz}, e^{kz}} (usually eliminate #{e^{kz}}, with #{Z \to 0} as #{z \to \infty}).}
+}
+
+\transclude{ME2O}
+
+\transclude{ME2P}
+
+\p{\strong{5.4 3D spherical polar coordinates}}
+
+\p{Recall that}
+
+##{x = r\sin\theta\cos\phi, \qquad y = r\sin\theta\sin\phi, \qquad z = r\cos\theta,}
+
+\p{and #{dV = r^2\sin\theta\,dr\,d\theta\,d\phi}, with #{0 \le r < \infty}, #{0 \le \theta \le \pi}, #{0 \le \phi < 2\pi}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1.2]
+\draw[->] (0,0) -- (0,1.6) node[above] {$z$};
+\draw[->] (0,0) -- (1.8,0) node[right] {$y$};
+\draw[->] (0,0) -- (-1,-0.7) node[below left] {$x$};
+\draw (0,0) -- (0.9,1.2) node[above right] {$r$};
+\draw[dashed] (0.9,1.2) -- (0.9,-0.35);
+\draw[dashed] (0,0) -- (0.9,-0.35);
+\draw (0,0.5) arc[start angle=90, end angle=53, radius=0.5];
+\node at (0.17,0.68) {\small$\theta$};
+\draw (-0.33,-0.23) arc[start angle=215, end angle=339, radius=0.4];
+\node at (0.05,-0.55) {\small$\phi$};
+\end{tikzpicture}}
+
+\p{Laplace’s equation (5.1), #{\nabla^2\Phi = 0}, becomes}
+
+##{\frac1{r^2}\frac{\partial}{\partial r}\left(r^2\frac{\partial\Phi}{\partial r}\right) + \frac{1}{r^2\sin\theta}\frac{\partial}{\partial\theta}\left(\sin\theta\frac{\partial\Phi}{\partial\theta}\right) + \frac{1}{r^2\sin^2\theta}\frac{\partial^2\Phi}{\partial\phi^2} = 0. \qquad (5.12)}
+
+\p{\strong{Axisymmetric case (no #{\phi}-dependence)}}
+
+\p{Seek separable #{\Phi(r,\theta) = R(r)\Theta(\theta)}:}
+
+##{\begin{gathered}
+(\sin\theta\,\Theta')' + \lambda\sin\theta\,\Theta = 0, \\
+(r^2R')' - \lambda R = 0. \qquad (5.13)
+\end{gathered}}
+
+\ul{
+\li{\p{Polar (Legendre’s) equation: substitute #{x = \cos\theta}, with #{\frac{dx}{d\theta} = -\sin\theta \implies \frac{d\Theta}{d\theta} = -\sin\theta\frac{d\Theta}{dx}}:}
+##{\begin{gathered}
+-\sin\theta\frac{d}{dx}\Big[-\underbrace{\sin^2\theta}_{1 - \cos^2\theta = 1 - x^2}\frac{d\Theta}{dx}\Big] + \lambda\sin\theta\,\Theta = 0 \\
+\implies \frac{d}{dx}\left((1-x^2)\frac{d\Theta}{dx}\right) + \lambda\Theta = 0,
+\end{gathered}}
+\p{which is Legendre’s equation (2.21) with eigenvalues #{\lambda_\ell = \ell(\ell+1)} and eigenfunctions}
+##{\Theta_\ell(\theta) = P_\ell(x) = P_\ell(\cos\theta) \qquad (5.14)}
+\p{(see §2.5).}}
+\li{Radial equation: #{(r^2R')' - \ell(\ell+1)R = 0}. Seek solutions #{R = \alpha r^\beta}: #{\beta(\beta+1) - \ell(\ell+1) = 0 \implies \left(\beta + \frac12\right)^2 = \left(\ell + \frac12\right)^2}, with two solutions #{\beta = \ell} and #{\beta = -\ell - 1} #{\implies R_\ell = r^\ell, r^{-\ell -1}}.}
+}
+
+\transclude{ME2Q}
+
+\transclude{ME2R}
+
+\transclude{ME2S}
+
+\p{\strong{Generating function for #{P_\ell(x)} (2.23a)}}
+
+\p{Consider a charge on the #{z}-axis at #{z = 1}, #{\mathbf{r}_0 = (0,0,1)}. Then the potential becomes}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1.1]
+\draw[->] (0,-0.5) -- (0,1.5) node[above] {$z$};
+\draw[->] (-1.2,0) -- (1.8,0) node[right] {$y$};
+\draw[->] (0.6,0.42) -- (-1,-0.7) node[below left] {$x$};
+\draw[dashed] (0,0) circle (1);
+\fill (0,1) circle (0.05) node[left] {$\mathbf{r}_0$};
+\draw[->] (0,0) -- (1.2,0.75) node[right] {$P$};
+\draw (0,1) -- (1.2,0.75);
+\end{tikzpicture}}
+
+##{\begin{aligned}
+\Phi(\mathbf{r}) = \frac{1}{|\mathbf{r} - \mathbf{r}_0|} &= \frac{1}{(x^2 + y^2 + (z-1)^2)^{1/2}} = \frac{1}{(r^2\sin^2\theta + r^2\cos^2\theta - 2r\cos\theta + 1)^{1/2}} \\
+&= \frac{1}{\sqrt{r^2 - 2r\cos\theta + 1}} = \frac{1}{\sqrt{r^2 - 2rx + 1}}, \qquad\text{where } x = \cos\theta.
+\end{aligned}}
+
+\transclude{ME2T}
+
+\p{We can represent any axisymmetric solution (5.12) as a sum (5.15) (with #{b_\ell = 0}) for #{r < 1}:}
+
+##{\frac{1}{\sqrt{r^2 - 2rx + 1}} = \sum_{\ell=0}^\infty a_\ell P_\ell(x)r^\ell.}
+
+\p{With normalisation at #{x = 1}, since we already have #{P_\ell(1) = 1}, we get #{\frac1{1-r} = \sum_{\ell=0}^\infty a_\ell r^\ell}, so #{a_\ell = 1} by the geometric series.}
+
+\transclude{ME2U}
+
+\transclude{ME2V}

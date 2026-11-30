@@ -1,0 +1,13 @@
+\title{Weighted inner product}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Define the inner product with respect to the weight #{w(x)} on #{a \le x \le b} as}
+
+##{\langle f, g\rangle_w \equiv \int_a^b w(x)f(x)^*g(x)\,dx = \langle wf, g\rangle = \langle f, wg\rangle. \qquad (2.14)}
+
+\p{So the orthogonality relation (2.13) becomes}
+
+##{\langle y_n, y_m\rangle_w = 0 \quad \forall n \ne m. \qquad (2.15)}

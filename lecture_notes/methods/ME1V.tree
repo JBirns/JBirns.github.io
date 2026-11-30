@@ -1,0 +1,19 @@
+\title{General string solution}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Since the wave equation (3.4) is linear (and we have homogeneous b.c.s (3.1)), we can add the solutions together to find the general string solution}
+
+##{y(x,t) = \sum_{n=1}^\infty\left(C_n\cos\frac{n\pi ct}{L} + D_n\sin\frac{n\pi ct}{L}\right)\sin\frac{n\pi x}{L}. \qquad (3.10)}
+
+\p{By construction (3.10) satisfies the b.c.s (3.1), so now impose the initial conditions (3.2). For #{t = 0} we have}
+
+##{y(x,0) = p(x) = \sum_{n=1}^\infty C_n\sin\frac{n\pi x}{L}, \qquad \frac{\partial y}{\partial t}(x,0) = q(x) = \sum_{n=1}^\infty\frac{n\pi c}{L}D_n\sin\frac{n\pi x}{L}}
+
+\p{by (3.10). So the coefficients are those for the Fourier sine series given by (1.11):}
+
+##{C_n = \frac2L\int_0^L p(x)\sin\frac{n\pi x}{L}\,dx, \qquad D_n = \frac{2}{n\pi c}\int_0^L q(x)\sin\frac{n\pi x}{L}\,dx. \qquad (3.11)}
+
+\p{Hence (3.10)–(3.11) is the solution to (3.4) satisfying (3.1)–(3.2).}

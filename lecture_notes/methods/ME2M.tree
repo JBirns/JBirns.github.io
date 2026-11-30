@@ -1,0 +1,7 @@
+\title{General solution in plane polars}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+##{\phi(r,\theta) = \frac{a_0}{2} + c_0\log r + \sum_{m=1}^\infty(a_m\cos m\theta + b_m\sin m\theta)r^m + \sum_{m=1}^\infty(c_m\cos m\theta + d_m\sin m\theta)r^{-m}. \qquad (5.8)}

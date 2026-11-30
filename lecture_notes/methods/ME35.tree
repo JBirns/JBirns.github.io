@@ -1,0 +1,7 @@
+\title{Scaling}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Prove (6.11) with #{u = ax} (noting the integration order when #{a < 0}).}

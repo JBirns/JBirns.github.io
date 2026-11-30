@@ -1,0 +1,11 @@
+\title{Generating function for Legendre polynomials}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The generating function for #{P_\ell(x)} is}
+
+##{\frac{1}{\sqrt{1 - 2xr + r^2}} = \sum_{\ell=0}^\infty P_\ell(x)r^\ell. \qquad (5.16)}
+
+\p{Expand the left-hand side with the binomial theorem to find #{P_\ell(x)} (the coefficient of the #{r^\ell} term). Use it to obtain the normalisation condition (2.24) (example sheet 2, question 5).}

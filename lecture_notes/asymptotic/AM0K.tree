@@ -294,7 +294,7 @@ F(x) &= \underbrace{\int_a^{c-\varepsilon} f(t)e^{ix\phi(t)}\,dt}_{= O(\frac{1}{
 \li{On constant-#{v} curves, #{u} is maximally increasing/decreasing, and vice versa.}
 }
 
-\p{E.g. #{\phi = z^2 \Rightarrow u = p^2 - q^2}, #{v = 2pq}.}
+\p{E.g. #{\phi = z^2 \implies u = p^2 - q^2}, #{v = 2pq}.}
 
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.7]
 \begin{scope}
@@ -427,7 +427,7 @@ F(x) &= \underbrace{\int_a^{c-\varepsilon} f(t)e^{ix\phi(t)}\,dt}_{= O(\frac{1}{
 \p{In particular, we can linearise #{C'} (treat it like a straight tangent line through #{z_0}). Then we can parameterise the curve more simply: #{z(t) = z_0 + te^{i\theta}}, #{\theta} constant. Along #{v}-constant curves, #{\phi(z) - \phi(z_0) \in \mathbb{R}}, so for a simple saddle,}
 ##{\phi(z) - \phi(z_0) = \frac{1}{2}\phi''(z_0)t^2e^{2i\theta} + \cdots = \frac{1}{2}|\phi''(z_0)|t^2e^{2i\theta + i\alpha},}
 \p{where #{\alpha = \arg(\phi''(z_0))}.
-So #{\sin(2\theta + \alpha) = 0 \Rightarrow \theta = -\frac{\alpha}{2} + \frac{n\pi}{2}}, #{n = 0, 1, 2, 3}; #{n = 1, 3} are the steepest descent rays.}
+So #{\sin(2\theta + \alpha) = 0 \implies \theta = -\frac{\alpha}{2} + \frac{n\pi}{2}}, #{n = 0, 1, 2, 3}; #{n = 1, 3} are the steepest descent rays.}
 \ul{
 \li{Put #{z(t)} into #{I(x)} and use Laplace’s method for #{n = 1, 3}.}
 \li{For non-simple saddles, see p. 37 in Stuart.}
@@ -465,10 +465,10 @@ So #{\sin(2\theta + \alpha) = 0 \Rightarrow \theta = -\frac{\alpha}{2} + \frac{n
 \node at (150:1.1) {$\frac{\pi}{3}$};
 \node[right, align=left] at (3.4,1.5) {need to go to $\infty$\\ in the shaded regions};
 \end{tikzpicture}}}
-\li{Find saddles: #{\phi = i(\frac{1}{3}z^3 + z)}, #{\phi' = i(z^2 + 1) = 0 \Rightarrow z = \pm i}.}
+\li{Find saddles: #{\phi = i(\frac{1}{3}z^3 + z)}, #{\phi' = i(z^2 + 1) = 0 \implies z = \pm i}.}
 \li{\p{Find constant-#{v} curves: #{\phi = u + iv}, #{z = p + iq}:}
 ##{u = \tfrac{1}{3}q^3 - p^2q - q, \qquad v = \tfrac{1}{3}p^3 - pq^2 + p = \text{const}.}
-\p{#{v = 0} on the upper saddle point #{\Rightarrow} #{p = 0} (steepest ascent for #{u}) or #{q = +\sqrt{\frac{1}{3}p^2 + 1}} (steepest descent for #{u}), which goes to #{\infty} at angle #{\sim \pi /6}.}}
+\p{#{v = 0} on the upper saddle point #{\implies} #{p = 0} (steepest ascent for #{u}) or #{q = +\sqrt{\frac{1}{3}p^2 + 1}} (steepest descent for #{u}), which goes to #{\infty} at angle #{\sim \pi /6}.}}
 }
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
 \draw[->] (-3,0) -- (3.2,0) node[right] {$p$};

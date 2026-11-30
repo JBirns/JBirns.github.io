@@ -1,0 +1,17 @@
+\title{Hermite equation}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Put the Hermite equation for the simple harmonic oscillator,}
+
+##{y'' - 2xy' + 2ny = 0,}
+
+\p{into SL form. Compare (2.6): #{\alpha = 1}, #{\beta = -2x}, #{\gamma = 0}, #{\lambda\rho = 2n}. By (2.8),}
+
+##{F = \exp\left(\int^x \frac{-2x - 0}{1}\,dx\right) = e^{-x^2}.}
+
+\p{Hence}
+
+##{\mathcal{L}y \equiv -\left(e^{-x^2}y'\right)' = 2ne^{-x^2}y. \qquad (2.9)}

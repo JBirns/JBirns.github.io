@@ -8,7 +8,7 @@
 
 \ul{
 \li{\strong{(i)} #{\frac{1}{1 + x^4} = \frac{1}{1 + (-x)^4}}, so #{\int_0^\infty = \frac{1}{2}\int_{-\infty}^\infty}.}
-\li{\strong{(ii)} #{|x| \gg 1 \Rightarrow \big| \frac{1}{1 + x^4} \big| \ll 1}.}
+\li{\strong{(ii)} #{|x| \gg 1 \implies \big| \frac{1}{1 + x^4} \big| \ll 1}.}
 }
 
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]

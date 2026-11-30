@@ -25,7 +25,7 @@
 \ul{
 \li{#{(0, 0)}: #{\binom{\dot{\xi}}{\dot{\eta}} = \begin{pmatrix} 8 & 0 \\ 0 & -1 \end{pmatrix}\binom{\xi}{\eta}}; eigenvalues #{8, -1}, eigenvectors #{\binom{1}{0}, \binom{0}{1}}: saddle node.}
 \li{#{(4, 0)}: #{\binom{\dot{\xi}}{\dot{\eta}} = \begin{pmatrix} -8 & -8 \\ 0 & 3 \end{pmatrix}\binom{\xi}{\eta}}; eigenvalues #{-8, 3}, eigenvectors #{\binom{1}{0}, \binom{8}{-11}}: saddle node.}
-\li{#{(1, 3)}: #{\binom{\dot{\xi}}{\dot{\eta}} = \begin{pmatrix} -2 & -2 \\ 3 & 0 \end{pmatrix}\binom{\xi}{\eta}}; eigenvalues #{-1 \pm i\sqrt{5}} (real part #{< 0}): stable spiral. At #{\binom{1}{0}}, #{\binom{\dot{\xi}}{\dot{\eta}} = \begin{pmatrix} -2 & -2 \\ 3 & 0 \end{pmatrix}\binom{1}{0} = \binom{-2}{3}} #{\Rightarrow} #{\dot{\eta} > 0} #{\to} the spiral is anticlockwise.}
+\li{#{(1, 3)}: #{\binom{\dot{\xi}}{\dot{\eta}} = \begin{pmatrix} -2 & -2 \\ 3 & 0 \end{pmatrix}\binom{\xi}{\eta}}; eigenvalues #{-1 \pm i\sqrt{5}} (real part #{< 0}): stable spiral. At #{\binom{1}{0}}, #{\binom{\dot{\xi}}{\dot{\eta}} = \begin{pmatrix} -2 & -2 \\ 3 & 0 \end{pmatrix}\binom{1}{0} = \binom{-2}{3}} #{\implies} #{\dot{\eta} > 0} #{\to} the spiral is anticlockwise.}
 }
 
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9, >=stealth]

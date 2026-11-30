@@ -1,0 +1,28 @@
+\title{#{-y\phi_{xx} + \phi_{yy} = 0}}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider}
+
+##{-y\phi_{xx} + \phi_{yy} = 0, \qquad (*)}
+
+\p{with #{a = -y}, #{b = 0}, #{c = 1}, #{b^2 - ac = y}. So it is hyperbolic for #{y > 0}, elliptic for #{y < 0} and parabolic for #{y = 0}. Find the characteristics for #{y > 0}, satisfying (9.14):}
+
+##{\frac{dy}{dx} = \frac{b \pm \sqrt{b^2 - ac}}{a} = \mp\frac1{\sqrt y} \implies \sqrt y\,dy = \mp dx \implies \frac23y^{3/2} \pm x = C_\pm,}
+
+\p{so the characteristic curves are #{u = \frac23y^{3/2} + x}, #{v = \frac23y^{3/2} - x}. The derivatives are #{u_x = 1}, #{u_y = y^{1/2}}, #{v_x = -1}, #{v_y = y^{1/2}}. Hence}
+
+##{\begin{gathered}
+\phi_x = \phi_uu_x + \phi_vv_x = \phi_u - \phi_v, \qquad \phi_y = y^{1/2}(\phi_u + \phi_v), \\
+\phi_{xx} = \phi_{uu} - 2\phi_{uv} + \phi_{vv}, \qquad \phi_{yy} = y(\phi_{uu} + 2\phi_{uv} + \phi_{vv}) + \frac{1}{2y^{1/2}}(\phi_u + \phi_v).
+\end{gathered}}
+
+\p{From (#{*}),}
+
+##{-y\phi_{xx} + \phi_{yy} = y\left(4\phi_{uv} + \frac{1}{2y^{3/2}}(\phi_u + \phi_v)\right), \qquad\text{with } u + v = \tfrac43y^{3/2}.}
+
+\p{So the canonical form is}
+
+##{\phi_{uv} + \frac{1}{6(u+v)}(\phi_u + \phi_v) = 0.}

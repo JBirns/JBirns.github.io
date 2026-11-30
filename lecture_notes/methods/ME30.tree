@@ -1,0 +1,22 @@
+\title{Heaviside function}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The unit step function}
+
+##{H(x) = \begin{cases} 1, & x \ge 0,\\ 0, & x < 0,\end{cases} \qquad (6.6)}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.7]
+\draw[->] (-1.6,0) -- (1.8,0) node[right] {$x$};
+\draw[->] (0,-0.3) -- (0,1.5) node[above] {$H(x)$};
+\draw[very thick] (-1.5,0) -- (0,0);
+\draw[very thick] (0,1) -- (1.5,1);
+\end{tikzpicture}}
+
+\p{is the integral of #{\delta(x)}:}
+
+##{H(x) = \int_{-\infty}^x\delta(u)\,du, \qquad (6.7)}
+
+\p{and we can identify #{H'(x) = \delta(x)}.}

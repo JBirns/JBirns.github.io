@@ -1,0 +1,7 @@
+\title{#{p = 3}}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{f(x) = (1-x^2)^2} with Fourier series coefficients #{a_n = O(1/n^4)} (example sheet 1, question 1).}

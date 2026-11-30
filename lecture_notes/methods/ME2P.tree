@@ -1,0 +1,9 @@
+\title{Semi-infinite circular wire}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Describe steady-state heat flow in a semi-infinite circular wire with b.c.s #{\phi = 0} at #{r = a}, #{\phi = T_0} at #{z = 0} and #{\phi \to 0} as #{z \to \infty} (see §3.9 and §5.3). Show that the solution is}
+
+##{\phi(r,\theta,z) = \sum_{n=1}^\infty\frac{2T_0}{j_{0n}J_1(j_{0n})}J_0\left(\frac{j_{0n}}{a}r\right)e^{-j_{0n}z/a}.}

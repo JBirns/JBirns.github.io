@@ -1,0 +1,11 @@
+\title{Green’s function as inverse}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{G(x,\xi)} depends only on #{\mathcal{L}} and the b.c.s and \em{not} on the forcing term #{f(x)}; it acts like}
+
+##{\mathcal{L}^{-1} \equiv \int d\xi\,G(x,\xi).}
+
+\p{(Recall for matrices #{A\mathbf{x} = \mathbf{b} \implies \mathbf{x} = A^{-1}\mathbf{b}}.)}

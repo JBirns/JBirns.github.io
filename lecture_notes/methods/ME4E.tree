@@ -1,0 +1,14 @@
+\title{Discrete Fourier transform}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The FT at frequency #{f_n} becomes}
+
+##{\begin{aligned}
+\tilde h(f_n) &= \int_{-\infty}^\infty h(t)e^{-2\pi if_nt}\,dt \approx \Delta\sum_{m=0}^{N-1}h_me^{-2\pi if_nt_m} \qquad \left(f_n = \tfrac{n}{N\Delta},\; t_m = m\Delta\right) \\
+&= \Delta\sum_{m=0}^{N-1}h_me^{-2\pi imn/N} \equiv \Delta\,\tilde h_d(f_n), \qquad (8.47)
+\end{aligned}}
+
+\p{recalling (§8.2) the Fourier series #{\to} FT Riemann integral, where #{\tilde h_d(f_n) \equiv \tilde h_n} is the \em{discrete Fourier transform}.}

@@ -1,0 +1,9 @@
+\title{Fourier inversion}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+##{\mathcal{F}^{-1}\big(\mathcal{F}(f)\big)(x) = f(x), \qquad (8.3)}
+
+\p{with a sufficient condition that #{f} and #{\tilde f} are absolutely integrable (i.e. #{\int_{-\infty}^\infty|f(x)|\,dx = M < \infty}, so #{f \to 0} as #{x \to \pm\infty}).}

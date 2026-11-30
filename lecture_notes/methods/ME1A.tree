@@ -1,0 +1,11 @@
+\title{Parseval’s identity}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If the eigenfunctions are complete, then the series expansion converges and}
+
+##{\int_a^b wf^2\,dx = \sum_{n=1}^\infty a_n^2\int_a^b wy_n^2\,dx = \sum_{n=1}^\infty A_n^2 \qquad (2.19)}
+
+\p{for unit norm #{Y_n} (2.18). (The integral #{\int_a^b wy_n^2\,dx} becomes #{L} for Fourier series.)}

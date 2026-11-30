@@ -1,0 +1,21 @@
+\title{Green’s function for the forced heat equation}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+##{G(x,t;\xi,\tau) = H(t - \tau)S_d(x - \xi, t - \tau), \qquad (10.8)}
+
+\p{where #{S_d} is the fundamental solution (10.3), and the general solution is}
+
+##{\theta(x,t) = \int_0^\infty\int_{-\infty}^\infty G(x,t;\xi,\tau)f(\xi,\tau)\,d\xi\,d\tau = \int_0^t\int_{-\infty}^\infty f(u,\tau)S_d(x - u, t - \tau)\,du\,d\tau. \qquad (10.9)}
+
+\proof{
+\p{Inverting we get the Green’s function}
+
+##{\begin{aligned}
+G(x,t;\xi,\tau) &= \frac{H(t-\tau)}{2\pi}\int_{-\infty}^\infty e^{ik(x-\xi)}e^{-Dk^2(t-\tau)}\,dk \\
+&= \frac{H(t')}{2\pi}\int_{-\infty}^\infty e^{ikx'}e^{-Dk^2t'}\,dk \qquad (t' = t - \tau,\; x' = x - \xi) \\
+&= \frac{H(t')}{\sqrt{4\pi Dt'}}e^{-x'^2/4Dt'} \quad\text{(see §8.1)}.
+\end{aligned}}
+}

@@ -1,0 +1,23 @@
+\title{Convolution theorem}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{\tilde h(k) = \tilde f(k)\tilde g(k)} then}
+
+##{h(x) = \int_{-\infty}^\infty f(y)g(x - y)\,dy \equiv f*g(x), \qquad (8.17)}
+
+\p{the \em{convolution}. By duality (8.14) we also have}
+
+##{h(x) = f(x)g(x) \iff \tilde h(k) = \frac1{2\pi}\int_{-\infty}^\infty\tilde f(p)\tilde g(k - p)\,dp. \qquad (8.18)}
+
+\proof{
+\p{We want to multiply FTs together in the frequency domain, #{\tilde h(k) = \tilde f(k)\tilde g(k)}, so consider the inverse}
+
+##{\begin{aligned}
+h(x) &= \frac1{2\pi}\int_{-\infty}^\infty\tilde f(k)\tilde g(k)e^{ikx}\,dk = \frac1{2\pi}\int_{-\infty}^\infty\left(\int_{-\infty}^\infty f(y)e^{-iky}\,dy\right)\tilde g(k)e^{ikx}\,dk \\
+&= \int_{-\infty}^\infty f(y)\left(\frac1{2\pi}\int_{-\infty}^\infty\tilde g(k)e^{ik(x-y)}\,dk\right)dy \quad\text{(see (8.9))} \\
+&= \int_{-\infty}^\infty f(y)g(x - y)\,dy.
+\end{aligned}}
+}

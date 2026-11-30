@@ -1,0 +1,15 @@
+\title{#{-d^2/dx^2} is self-adjoint}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{From §1.6, with #{\mathcal{L} = -\frac{d^2}{dx^2}} on #{[0, L]},}
+
+##{\begin{aligned}
+\langle \mathcal{L}f, g\rangle &= \int_0^L\left(-\frac{d^2f^*}{dx^2}\right)g\,dx
+= \underbrace{\left[-\frac{df^*}{dx}g\right]_0^L}_{=0 \text{ since } g(0) = g(L) = 0} + \int_0^L\frac{df^*}{dx}\frac{dg}{dx}\,dx \\
+&= \underbrace{\left[f^*\frac{dg}{dx}\right]_0^L}_{=0 \text{ similarly for } f} - \int_0^L f^*\frac{d^2g}{dx^2}\,dx = \langle f, \mathcal{L}g\rangle
+\end{aligned}}
+
+\p{for all #{f, g\colon [0, L] \to \mathbb{R}} satisfying the b.c.s. Thus #{\mathcal{L}} is a self-adjoint linear operator, and its corresponding eigenfunctions are orthogonal.}

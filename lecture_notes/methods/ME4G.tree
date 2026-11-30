@@ -1,0 +1,9 @@
+\title{Discrete Parseval}
+\taxon{Exercise}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Establish Parseval’s theorem:}
+
+##{\sum_{m=0}^{N-1}|h_m|^2 = \frac1N\sum_{n=0}^{N-1}|\tilde h_n|^2. \qquad (8.49)}

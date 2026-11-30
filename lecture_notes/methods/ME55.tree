@@ -1,0 +1,11 @@
+\title{Free-space Green’s function}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The \em{free-space Green’s function} is defined to be the solution of}
+
+##{\nabla^2G(\mathbf{x};\mathbf{x}') = \delta(\mathbf{x} - \mathbf{x}') \qquad (10.15)}
+
+\p{with homogeneous b.c.s on #{\mathbb{R}^3}, #{G \to 0} as #{\mathbf{x} \to \infty}.}

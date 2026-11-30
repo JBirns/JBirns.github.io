@@ -61,8 +61,8 @@ f(x_0 + \delta x, y_0 + \delta y) = f(x_0, y_0) + \Big( \delta x\frac{\partial f
 \p{If #{\mathsf{H}(\mathbf{x}_0)} is positive definite, #{\delta\mathbf{x}\mathsf{H}\delta\mathbf{x}^T > 0} for all #{\delta\mathbf{x}}, so #{f(\mathbf{x}) > f(\mathbf{x}_0)} in the vicinity of #{\mathbf{x}_0}:}
 
 \ul{
-\li{#{\mathsf{H}} positive definite #{\Rightarrow} local minimum;}
-\li{#{\mathsf{H}} negative definite #{\Rightarrow} local maximum;}
+\li{#{\mathsf{H}} positive definite #{\implies} local minimum;}
+\li{#{\mathsf{H}} negative definite #{\implies} local maximum;}
 \li{if indefinite, it may be a max, min, or a saddle.}
 }
 
@@ -97,8 +97,8 @@ f(x_0 + \delta x, y_0 + \delta y) = f(x_0, y_0) + \Big( \delta x\frac{\partial f
 \p{Contours of #{f} close to #{\mathbf{x}_0} satisfy #{\lambda_1\xi^2 + \lambda_2\eta^2 = \text{const}}.}
 
 \ul{
-\li{Max or min: #{\lambda_1} and #{\lambda_2} have the same sign #{\Rightarrow} elliptical contours.}
-\li{Saddle point: #{\lambda_1} and #{\lambda_2} have opposite signs #{\Rightarrow} hyperbolic contours.}
+\li{Max or min: #{\lambda_1} and #{\lambda_2} have the same sign #{\implies} elliptical contours.}
+\li{Saddle point: #{\lambda_1} and #{\lambda_2} have opposite signs #{\implies} hyperbolic contours.}
 }
 
 \transclude{DE3F}

@@ -8,6 +8,6 @@
 
 ##{\frac{\partial f}{\partial y} = -2ty = \begin{cases} -2t & \text{at } y = +1, \\ 2t & \text{at } y = -1. \end{cases}}
 
-\p{Near #{y = +1}: #{\frac{d\varepsilon}{dt} = -2t\varepsilon \Rightarrow \varepsilon(t) = \varepsilon_0e^{-t^2}} (#{\varepsilon_0} const). As #{t \to \infty}, #{\varepsilon \to 0} #{\Rightarrow} stable F.P.}
+\p{Near #{y = +1}: #{\frac{d\varepsilon}{dt} = -2t\varepsilon \implies \varepsilon(t) = \varepsilon_0e^{-t^2}} (#{\varepsilon_0} const). As #{t \to \infty}, #{\varepsilon \to 0} #{\implies} stable F.P.}
 
-\p{Near #{y = -1}: #{\frac{d\varepsilon}{dt} \simeq 2t\varepsilon \Rightarrow \varepsilon = \varepsilon_0e^{t^2}}. Now #{|\varepsilon(t)| \to \infty} as #{t \to \infty}, so trajectories diverge from #{y = -1} #{\Rightarrow} unstable F.P.}
+\p{Near #{y = -1}: #{\frac{d\varepsilon}{dt} \simeq 2t\varepsilon \implies \varepsilon = \varepsilon_0e^{t^2}}. Now #{|\varepsilon(t)| \to \infty} as #{t \to \infty}, so trajectories diverge from #{y = -1} #{\implies} unstable F.P.}

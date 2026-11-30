@@ -13,5 +13,5 @@
 }
 
 \proof{
-\p{It is clear that (iii) #{\Rightarrow} (i), (ii) and that (i), (ii) together #{\Rightarrow} (iii), so it suffices to show (i) and (ii) are equivalent. Note that #{\alpha} is injective iff #{n(\alpha) = 0}, and #{\alpha} is surjective iff #{r(\alpha) = \dim W = n}. By the rank–nullity theorem, #{n(\alpha) + r(\alpha) = n}, so the result follows immediately.}
+\p{It is clear that (iii) #{\implies} (i), (ii) and that (i), (ii) together #{\implies} (iii), so it suffices to show (i) and (ii) are equivalent. Note that #{\alpha} is injective iff #{n(\alpha) = 0}, and #{\alpha} is surjective iff #{r(\alpha) = \dim W = n}. By the rank–nullity theorem, #{n(\alpha) + r(\alpha) = n}, so the result follows immediately.}
 }

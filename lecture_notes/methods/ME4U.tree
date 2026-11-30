@@ -1,0 +1,11 @@
+\title{Characteristic curve}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A curve defined by #{f(x,y) = } const will be a \em{characteristic} if}
+
+##{\begin{pmatrix}f_x & f_y\end{pmatrix}\begin{pmatrix}a & b\\ b & c\end{pmatrix}\begin{pmatrix}f_x\\ f_y\end{pmatrix} = 0 \qquad (9.12)}
+
+\p{(a generalisation of the first order case #{\nabla f\cdot\mathbf{u} = 0}, #{\mathbf{u} = (\alpha, \beta)}).}

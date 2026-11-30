@@ -11,8 +11,38 @@ f^{(n)}(x) &= \sum_{r=0}^n \binom{n}{r}u^{(n-r)}(x)v^{(r)}(x) \\
 &= u^{(n)}v + nu^{(n-1)}v^{(1)} + \frac{n(n - 1)}{2!}u^{(n-2)}v^{(2)} + \cdots \\ &\qquad + \frac{n!}{m!(n - m)!}u^{(n-m)}v^{(m)} + \cdots + uv^{(n)}.
 \end{aligned}}
 
-\p{Note: #{u^{(0)} = u}.}
+\p{\strong{Note}: #{u^{(0)} = u}.}
 
 \proof{
-\p{See printed notes (induction).}
+\p{We prove this by induction. The Leibniz rule reduces to the product rule when #{n = 1}, and so is true in this case. We now show that it is true for #{n+1} if true for #{n \ge 1}.}
+
+\p{Differentiating the Leibniz rule for #{n} with the product rule, we have}
+
+##{\begin{aligned}
+f^{(n+1)} &= \frac{d}{dx}\sum_{r=0}^n \binom{n}{r}u^{(n-r)}v^{(r)} \\
+&= \sum_{r=0}^n \binom{n}{r}\left[u^{(n+1-r)}v^{(r)} + u^{(n-r)}v^{(r+1)}\right]. \qquad (\dagger)
+\end{aligned}}
+
+\p{The last term on the right is}
+
+##{\begin{aligned}
+\sum_{r=0}^n \binom{n}{r}u^{(n-r)}v^{(r+1)} &= \sum_{r=0}^{n-1} \binom{n}{r}u^{(n-r)}v^{(r+1)} + uv^{(n+1)} \\
+&= \sum_{r=1}^n \binom{n}{r-1}u^{(n+1-r)}v^{(r)} + uv^{(n+1)},
+\end{aligned}}
+
+\p{where we have relabelled #{r \to r - 1} in passing to the second line. Combining with the first term on the right of #{(\dagger)}, we have}
+
+##{\begin{aligned}
+f^{(n+1)} &= u^{(n+1)}v + \sum_{r=1}^n\left[\binom{n}{r} + \binom{n}{r-1}\right]u^{(n+1-r)}v^{(r)} + uv^{(n+1)} \\
+&= u^{(n+1)}v + \sum_{r=1}^n \binom{n+1}{r}u^{(n+1-r)}v^{(r)} + uv^{(n+1)} \\
+&= \sum_{r=0}^{n+1} \binom{n+1}{r}u^{(n+1-r)}v^{(r)}. \qquad (\ddagger)
+\end{aligned}}
+
+\p{Here, we have used \em{Pascal's rule},}
+
+##{\binom{n}{r} + \binom{n}{r+1} = \binom{n+1}{r+1},}
+
+\p{which follows from Pascal's triangle (or directly from the expression #{\binom{n}{r} = \frac{n!}{r!(n-r)!}} for the binomial coefficients).}
+
+\p{Equation #{(\ddagger)} is Leibniz's rule for #{n+1}, proving that if true for #{n}, it is also true for #{n+1}.}
 }

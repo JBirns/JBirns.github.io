@@ -1,0 +1,11 @@
+\title{Fundamental solution of the heat equation}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The \em{fundamental solution} is}
+
+##{S_d(x,t) = \frac{1}{\sqrt{4\pi Dt}}e^{-x^2/4Dt} \qquad (10.3)}
+
+\p{(#{\overset{\mathrm{FT}}{\iff} e^{-Dk^2t}}), also known as the \em{diffusion kernel} or \em{source function} (know how to derive (10.3) using derivatives or completing the square).}

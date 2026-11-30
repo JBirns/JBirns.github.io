@@ -1,0 +1,35 @@
+\title{Green’s third identity}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+##{\begin{gathered}
+\phi(\mathbf{r}') = \int_DG_{FS}(\mathbf{r};\mathbf{r}')\big(-\rho(\mathbf{r})\big)\,d^3\mathbf{r} \\
++ \int_{\partial D}\left(\phi(\mathbf{r})\frac{\partial G_{FS}}{\partial n}(\mathbf{r};\mathbf{r}') - G_{FS}(\mathbf{r};\mathbf{r}')\frac{\partial\phi}{\partial n}(\mathbf{r})\right)dS. \qquad (10.19)
+\end{gathered}}
+
+\proof{
+\p{Excise a small spherical ball #{B_\varepsilon} (radius #{\varepsilon}) about #{\mathbf{r}'} (without loss of generality #{\mathbf{r}' = 0}).}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
+\draw[thick] plot[smooth cycle] coordinates {(-2.5,0) (-1.8,1.4) (0,1.6) (2,1.8) (3,0.4) (2.2,-1.2) (0,-1.4) (-1.6,-1.3)};
+\draw (0.3,0.1) circle (0.3);
+\fill (0.3,0.1) circle (0.04);
+\node[below] at (0.3,-0.2) {$\mathbf{r}'$};
+\node[above right] at (0.5,0.25) {$B_\varepsilon$};
+\node at (2.6,1.4) {$D$};
+\end{tikzpicture}}
+
+\p{Take #{\phi} in (10.18) s.t. #{\nabla^2\phi = -\rho} and #{\psi \equiv G_{FS}(\mathbf{r};\mathbf{r}')}, the free-space Green’s function (#{\nabla^2G = 0}, #{\mathbf{r} \ne \mathbf{r}'}). Then}
+
+##{\text{RHS} = \int_{D - B_\varepsilon}(\phi\underbrace{\nabla^2G_{FS}}_{0} - G_{FS}\underbrace{\nabla^2\phi}_{-\rho})\,d^3\mathbf{r} = \int_{D - B_\varepsilon}G_{FS}\,\rho\,d^3\mathbf{r},}
+
+##{\text{LHS} = \int_{\partial D}\left(\phi\frac{\partial G_{FS}}{\partial n} - G_{FS}\frac{\partial\phi}{\partial n}\right)dS + \underbrace{\int_{S_\varepsilon}\left(\phi\frac{\partial G_{FS}}{\partial n} - G_{FS}\frac{\partial\phi}{\partial n}\right)dS}_{(*)},}
+
+\p{where #{S_\varepsilon = \partial B_\varepsilon}. For (#{*}) on #{S_\varepsilon}, take the limit as #{\varepsilon \to 0}:}
+
+##{(*) = \left(\phi\,\frac{-1}{4\pi\varepsilon^2} - \frac1{4\pi\varepsilon}\frac{\partial\phi}{\partial r}\right)4\pi\varepsilon^2 \to -\phi(0),}
+
+\p{with #{\phi} the average value (it exists since we assume #{\phi} non-singular) and #{\frac{\partial\phi}{\partial r}} the average derivative. Combining (with arbitrary #{\mathbf{r}'}) we get Green’s third identity.}
+}

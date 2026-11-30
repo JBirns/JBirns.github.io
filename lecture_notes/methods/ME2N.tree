@@ -1,0 +1,24 @@
+\title{Soap film on a unit disc}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Solve (5.6) with a distorted circular disc (wire) of radius #{r = 1}, with given b.c.s #{\phi(1,\theta) = f(\theta)}, to find #{\phi(r,\theta)} on #{r < 1}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1]
+\draw[->] (-1.9,0) -- (2.1,0) node[right] {$x$};
+\draw[->] (0,0) -- (0.35,0.9) node[above] {$y$};
+\draw[thick] plot[smooth cycle,samples=60,domain=0:350] ({1.5*cos(\x)},{0.55*sin(\x)+0.18*sin(3*\x)});
+\draw[dashed] (0,0) ellipse (1.5 and 0.55);
+\end{tikzpicture}}
+
+\p{Regularity at #{r = 0} implies #{c_m = d_m = 0} #{\forall m}, so (5.8) becomes}
+
+##{\phi(r,\theta) = \frac12a_0 + \sum_{m=1}^\infty(a_m\cos m\theta + b_m\sin m\theta)r^m.}
+
+\p{At #{r = 1}, #{\phi(1,\theta) = f(\theta) = \frac12a_0 + \sum(a_m\cos m\theta + b_m\sin m\theta)}. So the Fourier series coefficients (1.5) are}
+
+##{a_m = \frac1\pi\int_0^{2\pi}f(\theta)\cos m\theta\,d\theta, \qquad b_m = \frac1\pi\int_0^{2\pi}f(\theta)\sin m\theta\,d\theta.}
+
+\p{Note high harmonics are confined near the #{r = 1} edge because of the #{r^m} term.}

@@ -21,7 +21,7 @@
 \node[below right] at (0.6,0) {$w$};
 \end{tikzpicture}}
 
-\p{#{f = 1}, #{\phi = \operatorname{sech}w\sinh z - z}, #{\phi' = \operatorname{sech}w\cosh z - 1 = 0 \Rightarrow z_0 = w}, a saddle. What is the steepest descent curve through #{z_0}? #{z = w + te^{i\theta}}, and by Taylor expansion,}
+\p{#{f = 1}, #{\phi = \operatorname{sech}w\sinh z - z}, #{\phi' = \operatorname{sech}w\cosh z - 1 = 0 \implies z_0 = w}, a saddle. What is the steepest descent curve through #{z_0}? #{z = w + te^{i\theta}}, and by Taylor expansion,}
 
 ##{\phi - \phi_0 = \tanh w(\cos 2\theta + i\sin 2\theta)\frac{t^2}{2} + \cdots.}
 

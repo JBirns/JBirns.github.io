@@ -10,3 +10,5 @@
 \li{path connected (every pair of points can be connected by a path in #{\mathcal{D}}), and}
 \li{any closed curve can be shrunk continuously to a point in #{\mathcal{D}} without leaving #{\mathcal{D}}.}
 }
+
+\p{\strong{Remark.} This idea is discussed rigorously in algebraic topology, see [Hatcher ch.1](https://pi.math.cornell.edu/~hatcher/AT/AT+.pdf).}

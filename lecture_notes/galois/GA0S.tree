@@ -11,7 +11,7 @@
 \proof{
 \p{The case #{n = 1} was a remark in the last lecture.}
 
-\p{(#{\Rightarrow}) By induction on #{n}, using the Tower Law.}
+\p{(#{\implies}) By induction on #{n}, using the Tower Law.}
 
-\p{(#{\Leftarrow}) Clear since #{K(\alpha_i) \subset K(\alpha_1, \ldots, \alpha_n)}.}
+\p{(#{\impliedby}) Clear since #{K(\alpha_i) \subset K(\alpha_1, \ldots, \alpha_n)}.}
 }

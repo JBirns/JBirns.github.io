@@ -1,0 +1,14 @@
+\title{Sawtooth wave}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{f(x) = x}, #{-L \le x \le L}.}
+
+##{\text{LHS} = \int_{-L}^{L} x^2\,dx = \frac23 L^3, \qquad
+\text{RHS} = L\sum_{n=1}^\infty \frac{4L^2}{n^2\pi^2} \; \text{(from (1.6))} = \frac{4L^3}{\pi^2}\sum_{n=1}^\infty\frac{1}{n^2},}
+
+##{\implies \sum_{n=1}^\infty \frac1{n^2} = \frac{\pi^2}{6}}
+
+\p{(example sheet 1, question 3).}
