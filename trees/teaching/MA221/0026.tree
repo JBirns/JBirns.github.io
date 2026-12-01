@@ -21,68 +21,68 @@
   \li{[8] Solve for #{u(x,t)} if #{f(x)=x-x\cdot \mathcal U(x-1)}}
 }
 
-%\answer{
-%  \p{
-%    \strong{1.} Substituting #{u(x,t)=X(x)T(t)} into the PDE gives #{kX''T=XT'}. Dividing through by #{kXT} we get
-%    ##{\frac{X''}{X}=\frac{T'}{kT}}
-%    The left hand side depends only on #{x} and the right hand side only on #{t}, so both must equal some constant, which we call #{-\lambda}. This gives the two ODEs
-%    ##{X''+\lambda X=0, \qquad T'+k\lambda T=0}
-%    The boundary conditions become #{X'(0)T(t)=X'(2)T(t)=0} for all #{t>0}, and since we want #{T\not\equiv 0} (otherwise #{u\equiv 0}) we need #{X'(0)=X'(2)=0}. So our eigenvalue problem is
-%    ##{X''+\lambda X=0, \, 0<x<2, \, X'(0)=X'(2)=0}
-%  }
-%
-%  \p{
-%    This is exactly the eigenvalue problem from [Question 1](0025). For completeness, if #{\lambda<0} write #{\lambda=-\mu^2} with #{\mu>0}. Then #{X=A\cosh(\mu x)+B\sinh(\mu x)} and #{X'=A\mu\sinh(\mu x)+B\mu\cosh(\mu x)}. The condition #{X'(0)=0} gives #{B\mu=0} so #{B=0}, and then #{X'(2)=A\mu\sinh(2\mu)=0}. Since #{\sinh(2\mu)\neq 0} for #{\mu>0}, we need #{A=0}, so there are no non-zero solutions and hence no negative eigenvalues. The cases #{\lambda=0} and #{\lambda>0} are done in Question 1, which gives
-%    ##{\lambda_n=\frac{n^2\pi^2}{4}, \qquad X_n(x)=\cos\left(\frac{n\pi x}{2}\right), \, n=0,1,2,\dots}
-%  }
-%
-%  \p{
-%    \strong{2.} For each #{\lambda_n} we solve #{T'+k\lambda_n T=0}, i.e.
-%    ##{T'=-\frac{kn^2\pi^2}{4}T}
-%    This is separable (or first order linear), and solving gives
-%    ##{T_n(t)=e^{-\frac{kn^2\pi^2}{4}t}}
-%    up to a constant multiple. Note that for #{n=0} this is just #{T_0=1}. So each
-%    ##{u_n(x,t)=X_n(x)T_n(t)=\cos\left(\frac{n\pi x}{2}\right)e^{-\frac{kn^2\pi^2}{4}t}}
-%    satisfies the PDE and the boundary conditions. Since the PDE and boundary conditions are linear and homogeneous, any linear combination of these is also a solution, so we take the series solution
-%    ##{u(x,t)=\frac{a_0}{2}+\sum_{n=1}^\infty a_n\cos\left(\frac{n\pi x}{2}\right)e^{-\frac{kn^2\pi^2}{4}t}}
-%    where the #{a_n} are undetermined coefficients.
-%  }
-%
-%  \p{
-%    To determine them we use the initial condition. Setting #{t=0},
-%    ##{f(x)=u(x,0)=\frac{a_0}{2}+\sum_{n=1}^\infty a_n\cos\left(\frac{n\pi x}{2}\right)}
-%    which is the half-range cosine series of #{f} on #{0<x<2}. So
-%    ##{a_n=\frac{2}{2}\int_0^2 f(x)\cos\left(\frac{n\pi x}{2}\right)\,dx=\int_0^2 f(x)\cos\left(\frac{n\pi x}{2}\right)\,dx, \, n=0,1,2,\dots}
-%  }
-%
-%  \p{
-%    \strong{3.} If #{f(x)=5\cos(\frac{\pi}{2}x)+2\cos(\pi x)} then we don't need to compute any integrals: #{f} is already written as a cosine series. Comparing
-%    ##{5\cos\left(\frac{\pi x}{2}\right)+2\cos(\pi x)=\frac{a_0}{2}+\sum_{n=1}^\infty a_n\cos\left(\frac{n\pi x}{2}\right)}
-%    term by term, the #{n=1} term gives #{a_1=5}, the #{n=2} term gives #{a_2=2} (since #{\cos(\frac{2\pi x}{2})=\cos(\pi x)}), and all other #{a_n=0}. Therefore
-%    ##{u(x,t)=5\cos\left(\frac{\pi x}{2}\right)e^{-\frac{k\pi^2}{4}t}+2\cos(\pi x)e^{-k\pi^2 t}}
-%  }
-%
-%  \p{
-%    \strong{4.} The function #{\mathcal U(x-1)} is #{0} for #{x<1} and #{1} for #{x>1}, so
-%    ##{f(x)=x-x\cdot\mathcal U(x-1)=\begin{cases}x, & 0<x<1\\ 0, & 1<x<2\end{cases}}
-%    So the integrals for the coefficients only run over #{0<x<1}. For #{n=0},
-%    ##{a_0=\int_0^1 x\,dx=\frac12}
-%    so #{\frac{a_0}{2}=\frac14}.
-%  }
-%
-%  \p{
-%    For #{n\geq 1} we integrate by parts with #{u=x} and #{dv=\cos(\frac{n\pi x}{2})\,dx}, so #{du=dx} and #{v=\frac{2}{n\pi}\sin(\frac{n\pi x}{2})}:
-%    ##{\begin{align*}
-%      a_n&=\int_0^1 x\cos\left(\frac{n\pi x}{2}\right)\,dx\\
-%      &=\left[\frac{2x}{n\pi}\sin\left(\frac{n\pi x}{2}\right)\right]_0^1-\frac{2}{n\pi}\int_0^1\sin\left(\frac{n\pi x}{2}\right)\,dx\\
-%      &=\frac{2}{n\pi}\sin\left(\frac{n\pi}{2}\right)+\frac{4}{n^2\pi^2}\left[\cos\left(\frac{n\pi x}{2}\right)\right]_0^1\\
-%      &=\frac{2}{n\pi}\sin\left(\frac{n\pi}{2}\right)+\frac{4}{n^2\pi^2}\left(\cos\left(\frac{n\pi}{2}\right)-1\right)
-%    \end{align*}}
-%    Therefore
-%    ##{u(x,t)=\frac14+\sum_{n=1}^\infty\left[\frac{2}{n\pi}\sin\left(\frac{n\pi}{2}\right)+\frac{4}{n^2\pi^2}\left(\cos\left(\frac{n\pi}{2}\right)-1\right)\right]\cos\left(\frac{n\pi x}{2}\right)e^{-\frac{kn^2\pi^2}{4}t}}
-%  }
-%
-%  \p{
-%    \em{Remark.} As #{t\to\infty}, #{u\to\frac14}, which is the average value of #{f} over the rod. This makes sense physically: the ends are insulated (#{u_x=0}), so no heat escapes and the temperature evens out to the average of the initial temperature.
-%  }
-%}
+\answer{
+  \p{
+    \strong{1.} Substituting #{u(x,t)=X(x)T(t)} into the PDE gives #{kX''T=XT'}. Dividing through by #{kXT} we get
+    ##{\frac{X''}{X}=\frac{T'}{kT}}
+    The left hand side depends only on #{x} and the right hand side only on #{t}, so both must equal some constant, which we call #{-\lambda}. This gives the two ODEs
+    ##{X''+\lambda X=0, \qquad T'+k\lambda T=0}
+    The boundary conditions become #{X'(0)T(t)=X'(2)T(t)=0} for all #{t>0}, and since we want #{T\not\equiv 0} (otherwise #{u\equiv 0}) we need #{X'(0)=X'(2)=0}. So our eigenvalue problem is
+    ##{X''+\lambda X=0, \, 0<x<2, \, X'(0)=X'(2)=0}
+  }
+
+  \p{
+    This is exactly the eigenvalue problem from [Question 1](0025). For completeness, if #{\lambda<0} write #{\lambda=-\mu^2} with #{\mu>0}. Then #{X=A\cosh(\mu x)+B\sinh(\mu x)} and #{X'=A\mu\sinh(\mu x)+B\mu\cosh(\mu x)}. The condition #{X'(0)=0} gives #{B\mu=0} so #{B=0}, and then #{X'(2)=A\mu\sinh(2\mu)=0}. Since #{\sinh(2\mu)\neq 0} for #{\mu>0}, we need #{A=0}, so there are no non-zero solutions and hence no negative eigenvalues. The cases #{\lambda=0} and #{\lambda>0} are done in Question 1, which gives
+    ##{\lambda_n=\frac{n^2\pi^2}{4}, \qquad X_n(x)=\cos\left(\frac{n\pi x}{2}\right), \, n=0,1,2,\dots}
+  }
+
+  \p{
+    \strong{2.} For each #{\lambda_n} we solve #{T'+k\lambda_n T=0}, i.e.
+    ##{T'=-\frac{kn^2\pi^2}{4}T}
+    This is separable (or first order linear), and solving gives
+    ##{T_n(t)=e^{-\frac{kn^2\pi^2}{4}t}}
+    up to a constant multiple. Note that for #{n=0} this is just #{T_0=1}. So each
+    ##{u_n(x,t)=X_n(x)T_n(t)=\cos\left(\frac{n\pi x}{2}\right)e^{-\frac{kn^2\pi^2}{4}t}}
+    satisfies the PDE and the boundary conditions. Since the PDE and boundary conditions are linear and homogeneous, any linear combination of these is also a solution, so we take the series solution
+    ##{u(x,t)=\frac{a_0}{2}+\sum_{n=1}^\infty a_n\cos\left(\frac{n\pi x}{2}\right)e^{-\frac{kn^2\pi^2}{4}t}}
+    where the #{a_n} are undetermined coefficients.
+  }
+
+  \p{
+    To determine them we use the initial condition. Setting #{t=0},
+    ##{f(x)=u(x,0)=\frac{a_0}{2}+\sum_{n=1}^\infty a_n\cos\left(\frac{n\pi x}{2}\right)}
+    which is the half-range cosine series of #{f} on #{0<x<2}. So
+    ##{a_n=\frac{2}{2}\int_0^2 f(x)\cos\left(\frac{n\pi x}{2}\right)\,dx=\int_0^2 f(x)\cos\left(\frac{n\pi x}{2}\right)\,dx, \, n=0,1,2,\dots}
+  }
+
+  \p{
+    \strong{3.} If #{f(x)=5\cos(\frac{\pi}{2}x)+2\cos(\pi x)} then we don't need to compute any integrals: #{f} is already written as a cosine series. Comparing
+    ##{5\cos\left(\frac{\pi x}{2}\right)+2\cos(\pi x)=\frac{a_0}{2}+\sum_{n=1}^\infty a_n\cos\left(\frac{n\pi x}{2}\right)}
+    term by term, the #{n=1} term gives #{a_1=5}, the #{n=2} term gives #{a_2=2} (since #{\cos(\frac{2\pi x}{2})=\cos(\pi x)}), and all other #{a_n=0}. Therefore
+    ##{u(x,t)=5\cos\left(\frac{\pi x}{2}\right)e^{-\frac{k\pi^2}{4}t}+2\cos(\pi x)e^{-k\pi^2 t}}
+  }
+
+  \p{
+    \strong{4.} The function #{\mathcal U(x-1)} is #{0} for #{x<1} and #{1} for #{x>1}, so
+    ##{f(x)=x-x\cdot\mathcal U(x-1)=\begin{cases}x, & 0<x<1\\ 0, & 1<x<2\end{cases}}
+    So the integrals for the coefficients only run over #{0<x<1}. For #{n=0},
+    ##{a_0=\int_0^1 x\,dx=\frac12}
+    so #{\frac{a_0}{2}=\frac14}.
+  }
+
+  \p{
+    For #{n\geq 1} we integrate by parts with #{u=x} and #{dv=\cos(\frac{n\pi x}{2})\,dx}, so #{du=dx} and #{v=\frac{2}{n\pi}\sin(\frac{n\pi x}{2})}:
+    ##{\begin{align*}
+      a_n&=\int_0^1 x\cos\left(\frac{n\pi x}{2}\right)\,dx\\
+      &=\left[\frac{2x}{n\pi}\sin\left(\frac{n\pi x}{2}\right)\right]_0^1-\frac{2}{n\pi}\int_0^1\sin\left(\frac{n\pi x}{2}\right)\,dx\\
+      &=\frac{2}{n\pi}\sin\left(\frac{n\pi}{2}\right)+\frac{4}{n^2\pi^2}\left[\cos\left(\frac{n\pi x}{2}\right)\right]_0^1\\
+      &=\frac{2}{n\pi}\sin\left(\frac{n\pi}{2}\right)+\frac{4}{n^2\pi^2}\left(\cos\left(\frac{n\pi}{2}\right)-1\right)
+    \end{align*}}
+    Therefore
+    ##{u(x,t)=\frac14+\sum_{n=1}^\infty\left[\frac{2}{n\pi}\sin\left(\frac{n\pi}{2}\right)+\frac{4}{n^2\pi^2}\left(\cos\left(\frac{n\pi}{2}\right)-1\right)\right]\cos\left(\frac{n\pi x}{2}\right)e^{-\frac{kn^2\pi^2}{4}t}}
+  }
+
+  \p{
+    \em{Remark.} As #{t\to\infty}, #{u\to\frac14}, which is the average value of #{f} over the rod. This makes sense physically: the ends are insulated (#{u_x=0}), so no heat escapes and the temperature evens out to the average of the initial temperature.
+  }
+}

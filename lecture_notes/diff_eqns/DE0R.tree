@@ -7,3 +7,5 @@
 \p{For functions #{u} and #{v},}
 
 ##{\int uv'\,dx = uv - \int u'v\,dx.}
+
+\p{Observe that this is what you get when you integrate (and rearrange) the product rule.}
