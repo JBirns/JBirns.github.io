@@ -10,9 +10,7 @@ can use them, inside or outside of math.
 \def\m{—}
 
 % --- big texts
-\def\bigtext[body]{\<html:span>[style]{font-size: 1.5em}{\body}}
-\def\Bigtext[body]{\<html:span>[style]{font-size: 2em}{\body}}
-\def\BIGtext[body]{\<html:span>[style]{font-size: 3em}{\body}}
+\def\textsize[size][body]{\<html:span>[style]{font-size: \size}{\body}}
 
 % --- Use inside math, e.g. #{\R^n} or #{f \colon \C \to \C} ---
 \def\N{\mathbb{N}}

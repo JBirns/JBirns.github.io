@@ -21,3 +21,8 @@
 %%%\scope{\put\transclude/expanded{false}
 %%%    }
 %%%}
+
+\p{\strong{Courses I attended but I do not intend to create notes for:}}
+\ul{
+    \li{Complex Methods; [Professor Ulrich Sperhake's Notes](https://www.damtp.cam.ac.uk/user/us248/Lectures/lectures.html)}
+}

@@ -4,7 +4,7 @@
 \import{macros}
 \import{names} 
 
-\p{\bigtext{\strong{Solutions coming this afternoon}}}
+\p{\textsize{1.5em}{\strong{Solutions coming this afternoon}}}
 
 \transclude{0025}
 \transclude{0026}

@@ -13,3 +13,26 @@
 \transclude{\camII}
 
 \transclude{\othernotes}
+
+\subtree{
+    \title{Courses for which I intend to (eventually) create notes}
+    \ul{
+        \li{IA Numbers and Sets}
+        \li{IA Vectors and Matrices}
+        \li{IA Probability}
+        \li{IA Analysis}
+        \li{IB Markov Chains}
+        \li{IB Quantum Mechanics}
+        \li{IB Analysis and Topology}
+        \li{IB Electromagnetism}
+        \li{IB Statistics}
+        \li{IB Numerical Analysis}
+        \li{IB Groups, Rings and Modules}
+        \li{IB Optimisation}
+        \li{IB Variational Principles}
+        \li{II Linear Analysis}
+        \li{II Coding and Cryptography}
+        \li{II Number Theory}
+        \li{II Applied Probability}
+    }
+}
