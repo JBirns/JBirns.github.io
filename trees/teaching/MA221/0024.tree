@@ -4,7 +4,7 @@
 \import{macros}
 \import{names} 
 
-\p{\<html:span>[style]{font-size: 1.5em}{\strong{Solutions coming this afternoon}}}
+\p{\bigtext{\strong{Solutions coming this afternoon}}}
 
 \transclude{0025}
 \transclude{0026}

@@ -9,6 +9,11 @@ can use them, inside or outside of math.
 % --- em dash
 \def\m{—}
 
+% --- big texts
+\def\bigtext[body]{\<html:span>[style]{font-size: 1.5em}{\body}}
+\def\Bigtext[body]{\<html:span>[style]{font-size: 2em}{\body}}
+\def\BIGtext[body]{\<html:span>[style]{font-size: 3em}{\body}}
+
 % --- Use inside math, e.g. #{\R^n} or #{f \colon \C \to \C} ---
 \def\N{\mathbb{N}}
 \def\Z{\mathbb{Z}}
