@@ -1,0 +1,19 @@
+\title{Ever-larger sets}
+\taxon{Question}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Does every set #{X} inject into one of}
+
+##{\mathbb{N},\; \mathcal{P}(\mathbb{N}),\; \mathcal{P}(\mathcal{P}(\mathbb{N})),\; \dots\,?}
+
+\p{No, e.g.}
+
+##{X = \mathbb{N} \cup \mathcal{P}(\mathbb{N}) \cup \mathcal{P}(\mathcal{P}(\mathbb{N})) \cup \dots.}
+
+\p{Does every set #{X'} inject into one of #{X, \mathcal{P}(X), \mathcal{P}(\mathcal{P}(X)), \dots}? No, e.g. #{X' = X \cup \mathcal{P}(X) \cup \mathcal{P}(\mathcal{P}(X)) \cup \dots}.}
+
+\p{Does every set #{X''} inject into one of #{X', \mathcal{P}(X'), \mathcal{P}(\mathcal{P}(X')), \dots}? No, e.g. #{X'' = X' \cup \mathcal{P}(X') \cup \mathcal{P}(\mathcal{P}(X')) \cup \dots}.}
+
+\p{Does every set #{Y} inject into one of #{X, X', X'', \dots}? No, e.g. #{Y = X \cup X' \cup X'' \cup \dots}.}

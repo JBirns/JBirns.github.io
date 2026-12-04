@@ -1,0 +1,7 @@
+\title{Expectation of an indicator}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\mathbb{E}[\mathbf{1}_A] = \mathbb{P}(A)}. Important!}

@@ -1,0 +1,13 @@
+\title{Cartesian product}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Given sets #{A} and #{B}, we can form their \em{Cartesian product} (“#{A} cross #{B}”)}
+
+##{A \times B = \lbrace (a,b) : a \in A,\; b \in B\rbrace ,}
+
+\p{which is the set of \em{ordered pairs} #{(a,b)} with #{a \in A}, #{b \in B}. Here #{(a,b) = (a',b') \iff a = a'}, #{b = b'}. [Note we can define #{(a,b) = \lbrace \lbrace a\rbrace ,\lbrace a,b\rbrace \rbrace }.]}
+
+\p{We can extend to ordered triples and so on, e.g. #{\mathbb{R}^3 = \mathbb{R} \times \mathbb{R} \times \mathbb{R} = \lbrace (x,y,z) : x \in \mathbb{R},\; y \in \mathbb{R},\; z \in \mathbb{R}\rbrace }.}

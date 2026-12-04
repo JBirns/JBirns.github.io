@@ -1,0 +1,9 @@
+\title{Triangle inequality}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We think of #{|a - b|} as the “distance between #{a} and #{b} on the number line”, e.g. #{|2 - 9| = |9 - 2| = 7}. It is easy to check the \em{triangle inequality}}
+
+##{|a - b| \le |a - c| + |c - b|.}

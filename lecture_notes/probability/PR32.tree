@@ -1,0 +1,22 @@
+\title{Expectation of a function of a random variable}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f\colon \mathbb{R} \to \mathbb{R}} be a function. Then #{f(X)} is also a random variable (as #{X\colon \Omega \to \mathbb{R}}, #{f(X)\colon \Omega \to \mathbb{R}} is #{f} applied to #{X(\omega)}), and}
+
+##{\mathbb{E}[f(X)] = \sum_{x\in\operatorname{Im}(X)} f(x)\,\mathbb{P}(X = x)}
+
+\p{when it exists.}
+
+\proof{
+\p{Let #{A = \operatorname{Im}(f(X)) = \lbrace y : y = f(x),\; x \in \operatorname{Im}(X)\rbrace  = \lbrace f(x) : x \in \operatorname{Im}(X)\rbrace }. Start with the right-hand side:}
+
+##{\begin{aligned}
+\sum_{x\in\operatorname{Im}(X)} f(x)\,\mathbb{P}(X = x) &= \sum_{y\in A}\sum_{\substack{x\in\operatorname{Im}(X)\\ f(x)=y}} f(x)\,\mathbb{P}(X = x) = \sum_{y\in A}\sum_{\substack{x\in\operatorname{Im}(X)\\ f(x)=y}} y\,\mathbb{P}(X = x) \\
+&= \sum_{y\in A} y \sum_{\substack{x\in\operatorname{Im}(X)\\ f(x)=y}} \mathbb{P}(X = x) = \sum_{y\in A} y\,\mathbb{P}(f(X) = y),
+\end{aligned}}
+
+\p{by additivity and grouping terms. This is #{\mathbb{E}[f(X)]} by the formal definition.}
+}

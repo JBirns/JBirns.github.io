@@ -1,0 +1,11 @@
+\title{Axiom of Archimedes}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\mathbb{N}} is not bounded above in #{\mathbb{R}}.}
+
+\proof{
+\p{Suppose on the contrary that #{\mathbb{N}} is bounded above. Let #{c = \sup\mathbb{N}}. By definition, #{c - 1} is not an upper bound for #{\mathbb{N}}, so there exists #{n \in \mathbb{N}} such that #{n > c - 1}. But then #{n + 1 \in \mathbb{N}} with #{n + 1 > c}, contradicting the fact that #{c} was an upper bound.}
+}

@@ -1,0 +1,11 @@
+\title{Strong law of large numbers}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{With the same setup,}
+
+##{\mathbb{P}\Big(\frac{S_n}{n} \to \mu \text{ as } n \to \infty\Big) = 1:}
+
+\p{“almost sure convergence” or “convergence with probability #{1}”.}

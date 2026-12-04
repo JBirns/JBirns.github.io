@@ -1,0 +1,13 @@
+\title{Why prove things?}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We must start somewhere, and have agreed assumptions (\em{axioms}). We want to prove things because:}
+
+\ul{
+\li{we want to know they are true;}
+\li{we hope to gain insight into why they are true;}
+\li{we may find a proof is beautiful.}
+}

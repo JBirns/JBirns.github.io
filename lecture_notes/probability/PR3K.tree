@@ -1,0 +1,7 @@
+\title{Zero covariance does not imply independence}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Already seen: #{X, Y} independent #{\implies \operatorname{Cov}(X,Y) = 0}. The converse is \em{false}, i.e. zero covariance does \em{not} imply independence.}

@@ -1,0 +1,7 @@
+\title{Bounded sequence}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A sequence is \em{bounded} if #{\exists B \in \mathbb{R}} such that #{|a_n| \le B} for all #{n \in \mathbb{N}}.}

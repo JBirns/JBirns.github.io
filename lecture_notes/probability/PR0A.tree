@@ -1,0 +1,13 @@
+\title{#{\Omega} uncountable}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For example, take #{\Omega = [0,1]}: we want to choose a real number, all equally likely.}
+
+\ul{
+\li{If #{\mathbb{P}(\lbrace 0\rbrace ) = \alpha > 0} then #{\mathbb{P}\big(\lbrace 0, 1, \tfrac12, \dots, \tfrac1n\rbrace \big) = (n+1)\alpha}, which is a contradiction for #{n} large as then #{\mathbb{P} > 1}.}
+\li{So #{\mathbb{P}(\lbrace 0\rbrace ) = 0}, or #{\mathbb{P}(\lbrace 0\rbrace )} is undefined.}
+\li{What about #{\mathbb{P}(\lbrace x : x \le \frac13\rbrace )}? Do we “add up” all #{\mathbb{P}(\lbrace x\rbrace )} for #{x \le \frac13}?}
+}

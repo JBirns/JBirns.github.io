@@ -1,0 +1,11 @@
+\title{Convergence in distribution}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X_n)_{n\ge1}} and #{X} be random variables. Say #{X_n} \em{converges to #{X} in distribution}, and write #{X_n \xrightarrow{d} X}, if}
+
+##{F_{X_n}(x) \to F_X(x) \qquad (*)}
+
+\p{for all #{x \in \mathbb{R}} which are continuity points of #{F_X}.}

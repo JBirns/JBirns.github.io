@@ -1,0 +1,18 @@
+\title{Simultaneous congruences}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Note}
+
+##{x \equiv 5\; (12) \implies \begin{cases} x \equiv 1 & (4), \\ x \equiv 2 & (3). \end{cases}}
+
+\p{Is the converse true, i.e. do #{x \equiv 1\; (4)} and #{x \equiv 2\; (3)} imply that #{x \equiv 5\; (12)}? We inspect:}
+
+##{\begin{aligned}
+x \equiv 1\; (4) &: \quad x \equiv 1, \boxed{5}, 9 \bmod 12, \\
+x \equiv 2\; (3) &: \quad x \equiv 2, \boxed{5}, 8, 11 \bmod 12.
+\end{aligned}}
+
+\p{What about #{x \equiv 1\; (4)} and #{x \equiv 2\; (6)}?}

@@ -1,0 +1,9 @@
+\title{Variance of a binomial}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Returning to #{X \sim \operatorname{Bin}(n,p)}: as a sum of #{n} independent #{\operatorname{Bern}(p)},}
+
+##{\operatorname{Var}(\operatorname{Bin}(n,p)) = np(1-p).}

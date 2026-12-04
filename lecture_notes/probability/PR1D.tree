@@ -1,0 +1,11 @@
+\title{Fixed points of a random permutation}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\Omega = \lbrace \sigma : \sigma \text{ a permutation of } \lbrace 1,\dots,n\rbrace \rbrace } and #{A_i = \lbrace \sigma \in \Omega : \sigma(i) = i\rbrace }. Then #{\mathbb{P}(A_i) = \frac{(n-1)!}{n!} = \frac1n}, and for #{i \ne j},}
+
+##{\mathbb{P}(A_i \cap A_j) = \frac{(n-2)!}{n!} = \frac{1}{n(n-1)} \ne \frac{1}{n^2} = \mathbb{P}(A_i)\mathbb{P}(A_j).}
+
+\p{Here the #{(A_i)} are not independent.}

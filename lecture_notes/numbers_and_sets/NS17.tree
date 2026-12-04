@@ -1,0 +1,16 @@
+\title{#{\operatorname{hcf}(87,52)}}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{To obtain #{\operatorname{hcf}(87,52)} we run Euclid:}
+
+##{\begin{aligned}
+87 &= 1 \cdot 52 + 35, \\
+52 &= 1 \cdot 35 + 17, \\
+35 &= 2 \cdot 17 + 1, \\
+17 &= 17 \cdot 1.
+\end{aligned}}
+
+\p{So #{\operatorname{hcf}(87,52) = 1}.}

@@ -1,0 +1,7 @@
+\title{Logical equivalences}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Note, for example, that #{\neg(A \wedge B)} is equivalent to #{(\neg A) \vee (\neg B)}, by comparing truth tables. Also #{A \implies B} is equivalent to #{(\neg A) \vee B}, and hence to #{B \vee (\neg A)}, and hence to #{(\neg B) \implies (\neg A)}.}

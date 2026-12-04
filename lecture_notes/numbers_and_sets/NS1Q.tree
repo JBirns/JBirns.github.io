@@ -1,0 +1,9 @@
+\title{A Diophantine equation with no solutions}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Does #{2a^2 + 3b^3 = 1} have a solution with #{a, b \in \mathbb{Z}}?}
+
+\p{Answer: if there is a solution then we know that #{2a^2 \equiv 1 \bmod 3}, but #{2 \cdot 0^2 \equiv 0\; (3)}, #{2 \cdot 1^2 \equiv 2\; (3)}, #{2 \cdot 2^2 \equiv 2\; (3)}. So there is no solution.}

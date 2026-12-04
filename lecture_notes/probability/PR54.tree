@@ -1,0 +1,24 @@
+\title{CDFs of a die and a spinner}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For #{X} a die on #{\lbrace 1,\dots,6\rbrace }, the CDF is a right-continuous step function:}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[xscale=0.7,yscale=2.4]
+\draw[->] (-0.5,0) -- (7.5,0); \draw[->] (0,0) -- (0,1.15);
+\foreach \k in {1,...,6} {\draw[thick] (\k,\k /6) -- (\k+1,\k /6); \fill (\k,\k /6) circle (0.04); \node[below] at (\k,0) {$\k$};}
+\draw[thick] (-0.5,0) -- (1,0);
+\node[left] at (0,1) {$1$}; \node[left] at (0,0.5) {$\frac12$};
+\draw (0,1) -- (-0.08,1); \draw (0,0.5) -- (-0.08,0.5);
+\end{tikzpicture}}
+
+\p{For the angle of a Ludo spinner:}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]
+\draw[->] (-1,0) -- (6,0); \draw[->] (0,-0.2) -- (0,2.4);
+\draw[thick] (-1,0) -- (0,0) -- (3.5,2) -- (6,2);
+\node[below] at (3.5,0) {$2\pi$}; \node[left] at (0,2) {$1$};
+\draw[dashed] (3.5,0) -- (3.5,2);
+\end{tikzpicture}}

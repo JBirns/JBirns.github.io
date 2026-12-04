@@ -1,0 +1,30 @@
+\title{Intuitive meaning of the density}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
+\draw[->] (-0.3,0) -- (6,0); \draw[->] (0,-0.2) -- (0,2.5);
+\fill[pattern=north east lines,domain=2:3.5,variable=\x] (2,0) -- plot (\x,{0.8+1.2*exp(-0.6*(\x -2.3)^2)}) -- (3.5,0) -- cycle;
+\draw[thick,domain=0:5.8,samples=60] plot (\x,{0.8+1.2*exp(-0.6*(\x -2.3)^2)});
+\draw (2,0) -- (2,{0.8+1.2*exp(-0.6*0.09)});
+\draw (3.5,0) -- (3.5,{0.8+1.2*exp(-0.6*1.44)});
+\node[below] at (2,0) {$a$}; \node[below] at (3.5,0) {$b$};
+\node[above] at (2,2.05) {$f(x)$};
+\end{tikzpicture}}
+
+##{\mathbb{P}(x < X \le x + \delta x) = \int_x^{x+\delta x} f_X(u)\,du \approx \delta x \cdot f(x),}
+
+##{\mathbb{P}(a < X \le b) = \int_a^b f_X(x)\,dx = \mathbb{P}(a \le X \le b), \text{ etc.},}
+
+\p{since #{\mathbb{P}(X = a) = \mathbb{P}(X = b) = 0}. So for #{S \subseteq \mathbb{R}} (#{S} “nice”, e.g. an interval or a countable union of intervals),}
+
+##{\mathbb{P}(X \in S) = \int_S f_X(u)\,du.}
+
+\p{Key takeaway:}
+
+\ul{
+\li{The CDF is a collection of probabilities.}
+\li{The PDF is \em{not} a probability. How to use it? Integrate to get a probability.}
+}

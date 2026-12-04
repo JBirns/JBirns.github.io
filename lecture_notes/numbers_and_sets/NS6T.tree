@@ -1,0 +1,7 @@
+\title{Meaning of Schröder–Bernstein}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{This means that if “#{A} is at most as big as #{B}” and “#{B} is at most as big as #{A}”, then “#{A} is of the same size as #{B}”.}

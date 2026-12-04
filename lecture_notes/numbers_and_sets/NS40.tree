@@ -1,0 +1,11 @@
+\title{Non-uniqueness of decimal expansions}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Decimal expansions need not be unique, e.g. #{0.4799999\ldots = 0.48000\ldots}. Suppose #{0.a_1a_2a_3\ldots = 0.b_1b_2b_3\ldots}. We may suppose #{a_j = b_j} for all #{j < K}, for some #{K}, and #{a_K < b_K}. Then}
+
+##{\sum_{j=K+1}^\infty \frac{a_j}{10^j} \le \sum_{j=K+1}^\infty \frac9{10^j} = \frac{9}{10^{K+1}} \cdot \frac{1}{1 - \frac1{10}} = \frac{1}{10^K}.}
+
+\p{Hence we must have #{b_K = a_K + 1}, as if #{b_K \ge a_K + 2} then the remaining digits cannot make up for this, since they are bounded by #{\frac1{10^K}} and the difference is at least #{\frac{2}{10^K}}. And #{a_j = 9}, #{b_j = 0} for all #{j > K}.}

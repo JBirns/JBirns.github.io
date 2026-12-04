@@ -1,0 +1,9 @@
+\title{Variance of a Bernoulli}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim \operatorname{Bern}(p)}. Then #{\mathbb{E}[X] = 1 \times p = p}, #{\mathbb{E}[X^2] = 1^2 \times p = p}, and}
+
+##{\operatorname{Var}(X) = p - p^2 = p(1-p).}

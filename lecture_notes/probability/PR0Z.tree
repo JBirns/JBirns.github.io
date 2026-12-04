@@ -1,0 +1,16 @@
+\title{Intuition for sub-additivity}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]
+\begin{scope}
+\clip (0,0) circle (1);
+\fill[pattern=north east lines] (1.2,0) circle (1);
+\end{scope}
+\draw (0,0) circle (1) node[above left=0.6cm] {$A$};
+\draw (1.2,0) circle (1) node[above right=0.6cm] {$B$};
+\end{tikzpicture}}
+
+\p{#{\sum \mathbb{P}(A_n)} “double counts” some sub-events.}

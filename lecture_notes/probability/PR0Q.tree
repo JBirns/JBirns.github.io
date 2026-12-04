@@ -1,0 +1,9 @@
+\title{Asymptotic equivalence}
+\taxon{Notation}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For two sequences #{(a_n)}, #{(b_n)}, say #{a_n \sim b_n} as #{n \to \infty} if #{\frac{a_n}{b_n} \to 1} as #{n \to \infty}.}
+
+\p{For example, #{n^2 + 5n + \frac6n \sim n^2}. Non-example: #{\exp(n^2 + 5n + \frac6n) \not\sim \exp(n^2)}.}

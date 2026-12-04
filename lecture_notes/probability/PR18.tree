@@ -1,0 +1,12 @@
+\title{Comments on derangements}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\p{What if instead #{\Omega' = \lbrace \text{all functions } \lbrace 1,\dots,n\rbrace  \to \lbrace 1,\dots,n\rbrace \rbrace }? Let #{D = \lbrace f \in \Omega' : f(i) \ne i\; \forall i = 1,\dots,n\rbrace }. Then}
+##{\mathbb{P}(D) = \frac{(n-1)^n}{n^n} = \Big(1 - \frac1n\Big)^n \xrightarrow{n\to\infty} e^{-1}.}}
+\li{#{f(i)} is a random quantity associated to #{\Omega}: we will be able to study #{f(i)} as a \em{random variable}.}
+\li{We are allowed to toss a fair coin #{n} times, with #{\Omega = \lbrace H,T\rbrace ^n}. How do we toss an unfair coin #{n} times?}
+}

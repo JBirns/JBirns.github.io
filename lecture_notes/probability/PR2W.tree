@@ -1,0 +1,7 @@
+\title{Comments on linearity of expectation}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Independence is \em{not} a condition.}

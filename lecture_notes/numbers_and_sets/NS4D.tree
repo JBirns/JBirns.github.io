@@ -1,0 +1,18 @@
+\title{Complex numbers}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Some polynomials have no real roots, e.g. #{x^2 + 1}. We will try to define #{x} with #{x^2 = -1} “into existence”.}
+
+\p{The \em{complex numbers}, written #{\mathbb{C}}, consist of #{\mathbb{R}^2} (the set of all ordered pairs #{(a,b)} with #{a, b \in \mathbb{R}}) together with operations #{+} and #{\cdot} defined by}
+
+##{\begin{aligned}
+(a,b) + (c,d) &= (a + c, b + d), \\
+(a,b) \cdot (c,d) &= (ac - bd, ad + bc).
+\end{aligned}}
+
+\p{We can view #{\mathbb{R}} as contained in #{\mathbb{C}} by identifying #{a \in \mathbb{R}} with #{(a,0) \in \mathbb{C}}. Note that #{(a,0) + (b,0) = (a+b,0)} and #{(a,0) \cdot (b,0) = (ab,0)}.}
+
+\p{Now let #{i = (0,1)}. Then #{i^2 = (0,1) \cdot (0,1) = (-1,0)}. Note that every #{z \in \mathbb{C}} is of the form #{a + bi} with #{a, b \in \mathbb{R}}. Indeed, #{(a,b) = a(1,0) + b(0,1) = a + bi}.}

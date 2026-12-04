@@ -1,0 +1,7 @@
+\title{Unique solution of a linear congruence}
+\taxon{Corollary}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{(a,n) = 1}, then the congruence #{ax \equiv b\; (n)} has a unique solution. In particular, if #{(a,n) = 1} then there exists a unique inverse of #{a}, #{a^{-1}}, modulo #{n}.}

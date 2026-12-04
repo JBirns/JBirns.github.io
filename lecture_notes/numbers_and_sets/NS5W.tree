@@ -1,0 +1,20 @@
+\title{Equivalence classes partition}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\sim} be any equivalence relation on #{X}. Then the equivalence classes form a partition of #{X}.}
+
+\proof{
+\p{Since #{\sim} is reflexive, we have #{x \in [x]} for all #{x \in X}. Thus #{\bigcup_{x\in X}[x] = X}. It remains to show that for all #{x, y \in X}, either #{[x] \cap [y] = \varnothing} or #{[x] = [y]}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) ellipse (1.6 and 0.8);
+\draw (-0.4,0) circle (0.5); \draw (0.4,0) circle (0.5);
+\fill (-0.6,0.1) circle (0.03) node[above] {$x$}; \fill (0.6,0.1) circle (0.03) node[above] {$y$}; \fill (0,-0.1) circle (0.03) node[below] {$z$};
+\node[left] at (-1.7,-0.3) {$[x]$}; \node[right] at (1.7,0.3) {$[y]$};
+\end{tikzpicture}}
+
+\p{Suppose #{[x] \cap [y] \ne \varnothing}, and let #{z \in [x] \cap [y]}. Then #{z \sim x}, so by symmetry #{x \sim z}, and #{z \sim y}. Thus by transitivity, #{x \sim y}. Let now #{w \in [y]}; then #{y \sim w}. Since #{x \sim y} and #{y \sim w}, #{x \sim w} by transitivity. Thus #{w \in [x]}. Hence if #{[x] \cap [y] \ne \varnothing}, then #{[y] \subseteq [x]}; similarly, #{[x] \subseteq [y]}, so #{[x] = [y]}.}
+}

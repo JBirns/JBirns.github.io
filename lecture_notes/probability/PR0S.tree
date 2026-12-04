@@ -1,0 +1,32 @@
+\title{Weak Stirling}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+##{\log(n!) \sim n \log n.}
+
+\p{(Proof examinable.)}
+
+\proof{
+\p{#{\log(n!) = \log 2 + \log 3 + \dots + \log n}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]
+\draw[->] (0,-0.5) -- (0,2.5);
+\draw[->] (-0.3,0) -- (8,0);
+\draw[thick,domain=0.75:7.6,samples=60] plot (\x,{ln(\x)});
+\foreach \k in {2,...,7} {
+  \draw (\k -1,0) rectangle (\k,{ln(\k)});
+  \draw[dashed] (\k,0) -- (\k,{ln(\k)}) -- (\k+1,{ln(\k)}) -- (\k+1,0);
+}
+\foreach \k in {1,...,7} \node[below] at (\k,0) {$\k$};
+\end{tikzpicture}}
+
+\p{Comparing with the integral of #{\log x} (the “lower integral” and “upper integral”),}
+
+##{\int_1^n \log x \,dx \le \log(n!) \le \int_1^{n+1} \log x \,dx,}
+
+\p{that is,}
+
+##{\underbrace{n\log n - n + 1}_{\sim n\log n} \le \log(n!) \le \underbrace{(n+1)\log(n+1) - n}_{\sim n\log n}.}
+}

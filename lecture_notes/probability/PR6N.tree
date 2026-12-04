@@ -1,0 +1,23 @@
+\title{Central limit theorem}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{With the same setup as the weak law of large numbers, and demanding #{\sigma^2 < \infty},}
+
+##{\frac{S_n - n\mu}{\sqrt{n\sigma^2}} \xrightarrow{d} N(0,1) \quad\text{as } n \to \infty.}
+
+\proof{
+\p{\em{MGF proof.} Assume without loss of generality #{\mu = 0} and #{\sigma^2 = 1} (so #{\mathbb{E}[X_i^2] = 1}); in general use #{X \mapsto \frac{X-\mu}{\sqrt{\sigma^2}}}. The goal is #{\frac{S_n}{\sqrt n} \xrightarrow{d} N(0,1)}. Study the MGF of #{S_n/\sqrt n}:}
+
+##{m_{X_i}\Big(\frac{\theta}{\sqrt n}\Big) = 1 + \frac{\theta^2}{2n} + o\Big(\frac1n\Big),}
+
+\p{so}
+
+##{\begin{aligned}
+m_{S_n/\sqrt n}(\theta) &= \mathbb{E}\big[e^{\theta S_n/\sqrt n}\big] = \mathbb{E}\big[e^{S_n\frac{\theta}{\sqrt n}}\big] = m_{S_n}\Big(\frac{\theta}{\sqrt n}\Big) \\ &= \Big(m_{X_1}\Big(\frac{\theta}{\sqrt n}\Big)\Big)^n = \Big(1 + \frac{\theta^2}{2n} + o\Big(\frac1n\Big)\Big)^n \to e^{\theta^2/2},
+\end{aligned}}
+
+\p{which is the MGF of #{N(0,1)}.}
+}

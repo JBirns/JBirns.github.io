@@ -1,0 +1,9 @@
+\title{Union, intersection and difference}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{A} and #{B} are sets, then their \em{union} is #{A \cup B = \lbrace x : x \in A \text{ or } x \in B\rbrace } and their \em{intersection} is #{A \cap B = \lbrace x : x \in A \text{ and } x \in B\rbrace }. We say #{A} and #{B} are \em{disjoint} if #{A \cap B = \varnothing}.}
+
+\p{Note that we can view intersection as a special case of subset selection: #{A \cap B = \lbrace x \in A : x \in B\rbrace }. Similarly, we have the \em{set difference} #{A \setminus B = \lbrace x \in A : x \notin B\rbrace }.}

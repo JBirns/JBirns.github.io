@@ -1,0 +1,18 @@
+\title{MGF of the normal distribution}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim N(\mu,\sigma^2)}, so #{f_X(x) = \frac{1}{\sqrt{2\pi\sigma^2}}\exp\big(-\frac{(x-\mu)^2}{2\sigma^2}\big)}. Then (exercise: exploit the p.d.f. of #{N})}
+
+##{m_X(\theta) = \exp\Big(\theta\mu + \frac{\theta^2\sigma^2}{2}\Big).}
+
+\p{So for #{X_1 \sim N(\mu_1,\sigma_1^2)}, #{X_2 \sim N(\mu_2,\sigma_2^2)} independent,}
+
+##{\begin{aligned}
+m_{X_1+X_2}(\theta) &= \exp\Big(\theta\mu_1 + \frac{\theta^2\sigma_1^2}{2}\Big)\exp\Big(\theta\mu_2 + \frac{\theta^2\sigma_2^2}{2}\Big) \\
+&= \exp\Big(\theta(\mu_1 + \mu_2) + \frac{\theta^2}{2}(\sigma_1^2 + \sigma_2^2)\Big),
+\end{aligned}}
+
+\p{which is the MGF of #{N(\mu_1 + \mu_2, \sigma_1^2 + \sigma_2^2)}. This proves \ref{PR64}.}

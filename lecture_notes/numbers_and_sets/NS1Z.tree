@@ -1,0 +1,16 @@
+\title{Solving #{7x \equiv 4\; (30)}}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We have #{(7,30) = 1}, so by Euclid, #{13 \cdot 7 - 3 \cdot 30 = 1}. Therefore #{13 \cdot 7 \equiv 1\; (30)}, whence #{x \equiv 4 \cdot 13\; (30)}, i.e. #{x \equiv 22\; (30)}.}
+
+\p{Suppose #{x'} is also a solution, that is, #{7x' \equiv 4\; (30)}. Then #{7x \equiv 7x'\; (30)}, so #{x \equiv x'\; (30)}, since #{7} is a unit mod #{30}.}
+
+\p{Short form:}
+
+##{\begin{aligned}
+7x \equiv 4\; (30) &\iff 13 \cdot 7x \equiv 13 \cdot 4\; (30) && \text{since } 13 \text{ is a unit modulo } 30 \\
+&\iff x \equiv 22\; (30).
+\end{aligned}}

@@ -1,0 +1,11 @@
+\title{MGF of a sum of independent random variables}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1,\dots,X_n} be independent and #{X = X_1 + \dots + X_n}. Then}
+
+##{m_X(\theta) = \mathbb{E}[e^{\theta(X_1+\dots+X_n)}] = \mathbb{E}[e^{\theta X_1}]\cdots\mathbb{E}[e^{\theta X_n}] = \prod m_{X_i}(\theta)}
+
+\p{by independence.}

@@ -1,0 +1,15 @@
+\title{Tail integral formula}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{X \ge 0}, then}
+
+##{\mathbb{E}[X] = \int_0^\infty \mathbb{P}(X \ge x)\,dx.}
+
+\proof{
+##{\begin{aligned}
+\mathbb{E}[X] &= \int_0^\infty xf_X(x)\,dx = \int_0^\infty\Big(\int_0^x 1\,du\Big)f_X(x)\,dx \\ &= \int_{u=0}^\infty du\int_{x=u}^\infty f_X(x)\,dx = \int_0^\infty \mathbb{P}(X \ge u)\,du.
+\end{aligned}}
+}

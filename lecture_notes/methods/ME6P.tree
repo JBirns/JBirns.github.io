@@ -16,6 +16,6 @@
 \node[below] at (3.4,0) {$b$};
 \end{tikzpicture}}
 
-\p{So the left-hand side #{\mathcal{L}G \propto \alpha(x)\delta'(x - \xi) + \beta(x)\delta(x - \xi) + \gamma(x)H(x - \xi)}, but there is no term #{\propto \delta'(x - \xi)} in #{\delta(x - \xi)}. ↯ Hence we have #{[G]_{\xi_-}^{\xi_+} = 0}, so}
+\p{So the left-hand side #{\mathcal{L}G \propto \alpha(x)\delta'(x - \xi) + \beta(x)\delta(x - \xi) + \gamma(x)H(x - \xi)}, but there is no term #{\propto \delta'(x - \xi)} in #{\delta(x - \xi)}. ⨳ Hence we have #{[G]_{\xi_-}^{\xi_+} = 0}, so}
 
 ##{Cy_-(\xi) = Dy_+(\xi). \qquad (7.16)}

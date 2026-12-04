@@ -1,0 +1,29 @@
+\title{Periodic decimals are rational}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A real number #{x} with #{0 \le x < 1} is rational if and only if it has a periodic decimal expansion.}
+
+\proof{
+\p{A periodic decimal is rational: for example, if #{x = 0.7832147147147\ldots}, then}
+
+##{10^4x - 7832 = 0.147147147\ldots = 147\sum_{j=1}^\infty \frac{1}{10^{3j}} = 147 \cdot \frac{1}{10^3} \cdot \frac{1}{1 - \frac1{10^3}} \in \mathbb{Q}.}
+
+\p{Solving for #{x} gives #{x \in \mathbb{Q}}.}
+
+\p{Conversely, if #{x \in \mathbb{Q}}, then #{x} has a periodic decimal expansion. To see this, we write}
+
+##{x = \frac{p}{2^a5^bq}, \quad\text{where } a, b, p, q \in \mathbb{Z},\; a, b, q \ge 0,\; (q,10) = 1.}
+
+\p{Then #{10^{\max(a,b)}x = \frac kq = n + \frac cq}, where #{n, c \in \mathbb{Z}} and #{0 \le c < q}. By Fermat–Euler, #{10^{\varphi(q)} \equiv 1 \bmod q}, i.e. #{10^{\varphi(q)} - 1 = kq} for some #{k \in \mathbb{N}}. Hence, summing a geometric series with ratio #{10^{-\varphi(q)}},}
+
+##{\frac cq = \frac{kc}{kq} = \frac{kc}{10^{\varphi(q)} - 1} = kc\sum_{j=1}^\infty \frac{1}{(10^{\varphi(q)})^j}.}
+
+\p{Since #{0 \le kc < kq}, we can write #{kc} as a #{\varphi(q)}-digit number #{d_1d_2d_3\ldots d_{\varphi(q)}}. Then}
+
+##{\frac cq = 0.d_1d_2\ldots d_{\varphi(q)}d_1d_2\ldots d_{\varphi(q)}\ldots,}
+
+\p{and so #{x} is periodic.}
+}

@@ -1,0 +1,17 @@
+\title{Variance of a Poisson}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim \operatorname{Po}(\lambda)}, so #{\mathbb{E}[X] = \lambda} and #{\operatorname{Var}(X) = \mathbb{E}[X^2] - \lambda^2}.}
+
+\p{“Falling factorial trick”: sometimes #{\mathbb{E}[X(X-1)]} is easier than #{\mathbb{E}[X^2]} (more generally #{X(X-1)(X-2)\cdots(X-k+1)}). Here, with values of #{f} and the p.m.f.,}
+
+##{\mathbb{E}[X(X-1)] = \sum_{k\ge2} k(k-1)e^{-\lambda}\frac{\lambda^k}{k!} = \lambda^2 e^{-\lambda}\underbrace{\sum_{k\ge2}\frac{\lambda^{k-2}}{(k-2)!}}_{e^\lambda} = \lambda^2.}
+
+\p{So}
+
+##{\mathbb{E}[X^2] = \mathbb{E}[X(X-1) + X] = \mathbb{E}[X(X-1)] + \mathbb{E}[X] = \lambda^2 + \lambda,}
+
+\p{so #{\operatorname{Var}(X) = \lambda^2 + \lambda - \lambda^2 = \lambda}.}

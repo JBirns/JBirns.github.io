@@ -1,0 +1,11 @@
+\title{Independent random variables}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1,\dots,X_n} be discrete random variables. We say #{X_1,\dots,X_n} are \em{independent} if}
+
+##{\mathbb{P}(X_1 = x_1, X_2 = x_2, \dots, X_n = x_n) = \mathbb{P}(X_1 = x_1) \cdots \mathbb{P}(X_n = x_n) \quad \forall x_1,\dots,x_n \in \mathbb{R}.}
+
+\p{(It suffices to check this for all #{x_i \in \operatorname{Im}(X_i)}.)}

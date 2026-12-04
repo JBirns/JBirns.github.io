@@ -1,0 +1,15 @@
+\title{Multivariate change of variables}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X = (X_1,\dots,X_n)} on #{D}, let #{g\colon \mathbb{R}^n \to \mathbb{R}^n} be well-behaved, and #{U = g(X) = (U_1,\dots,U_n)}. Suppose the joint density #{f_X(x)} is continuous. Then #{U} has joint density}
+
+##{f_U(u) = f_X\big(g^{-1}(u)\big)\,|J(u)|, \qquad\text{where } J = \det\bigg(\Big(\frac{\partial[g^{-1}(u)]_i}{\partial u_j}\Big)_{i,j=1}^n\bigg)}
+
+\p{is the \em{Jacobian} (the determinant of an #{n \times n} matrix).}
+
+\proof{
+\p{\em{“Proof”.} This is the definition of multivariate integration by substitution.}
+}

@@ -1,0 +1,31 @@
+\title{Liouville, 1851}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The number #{\sum_{n=1}^\infty \frac{1}{10^{n!}}} is transcendental.}
+
+\proof{
+\p{Write #{L_n = \sum_{k=1}^n \frac1{10^{k!}}}, so #{L_n \to L} as #{n \to \infty}. Suppose there exists a polynomial #{p} of which #{L} is a root. Then by Fact A, there exists #{K} such that #{|p(x) - p(y)| \le K|x - y|} for all #{0 \le x, y \le 1}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1.2]
+\draw (0,0) -- (3,0); \draw (0,0) -- (0,1.8);
+\draw[thick] (0.3,1.4) .. controls (1.2,1.8) and (2.2,0.9) .. (2.6,-0.2);
+\node[above] at (1.6,1.5) {$p(x)$};
+\draw (1.9,0.1) -- (1.9,-0.1) node[below] {$L_n$};
+\draw (2.55,0.1) -- (2.55,-0.1) node[below] {$L$};
+\draw[|-|] (1.9,-0.7) -- node[below] {tiny} (2.55,-0.7);
+\draw[|-|] (-0.3,0) -- node[left,align=center] {not quite\\so tiny} (-0.3,0.8);
+\end{tikzpicture}}
+
+\p{Note that, by a geometric series with ratio #{\frac12} (since the terms decay faster than by a factor #{\frac12}),}
+
+##{|L - L_n| = \sum_{k=n+1}^\infty \frac1{10^{k!}} \le \frac{2}{10^{(n+1)!}}.}
+
+\p{Suppose #{p} has degree #{d}, i.e. #{p(x) = a_dx^d + a_{d-1}x^{d-1} + \dots + a_1x + a_0} with #{a_i \in \mathbb{Z}}, #{a_d \ne 0}. Notice that #{L_n = \frac{s}{10^{n!}}} for some #{s \in \mathbb{N}}, so #{p(L_n) = \frac{t}{10^{dn!}}} for some #{t \in \mathbb{Z}}. By Fact B, for sufficiently large #{n}, #{L_n} is not a root of #{p}. Hence #{|p(L_n)| \ge \frac{1}{10^{dn!}}}, i.e. #{|p(L_n) - p(L)| \ge \frac{1}{10^{dn!}}}. Therefore}
+
+##{\frac{1}{10^{dn!}} \le K\frac{2}{10^{(n+1)!}},}
+
+\p{a contradiction for sufficiently large #{n}, since the RHS decays faster as #{n \to \infty}.}
+}

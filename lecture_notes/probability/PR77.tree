@@ -1,0 +1,14 @@
+\title{Gaussian random vector}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A random vector #{(X,Y)} is \em{Gaussian} if #{bX + cY} is Gaussian for all #{b, c \in \mathbb{R}}, i.e. #{bX + cY \sim N(??, ??)}. As consequences,}
+
+##{\begin{aligned}
+\mathbb{E}[bX + cY] &= b\,\mathbb{E}[X] + c\,\mathbb{E}[Y], \\
+\operatorname{Var}(bX + cY) &= b^2\operatorname{Var}(X) + c^2\operatorname{Var}(Y) + 2bc\operatorname{Cov}(X,Y).
+\end{aligned}}
+
+\p{Linear algebra rewrite: a random vector #{X = (X_1,\dots,X_n) \in \mathbb{R}^n} is \em{Gaussian} if #{u^TX} is Gaussian for all #{u \in \mathbb{R}^n}.}

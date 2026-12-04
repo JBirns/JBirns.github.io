@@ -1,0 +1,20 @@
+\title{Congruences with #{(a,n) \ne 1}}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{What if #{ax \equiv b\; (n)} with #{(a,n) \ne 1}, say #{(a,n) = d > 1}? Then #{n \mid ax - b}, so #{d \mid ax - b} and #{d \mid a}, so if there is a solution, then #{d \mid b}.}
+
+\p{Conversely, if #{d \mid b}, then #{n = d \cdot n'}, #{a = d \cdot a'}, #{b = d \cdot b'}, and}
+
+##{\begin{aligned}
+ax \equiv b\; (n) &\iff ax - b = kn \text{ for some } k \in \mathbb{Z} \\
+&\iff d \cdot a'x - d \cdot b' = k \cdot d \cdot n' \text{ for some } k \in \mathbb{Z} \\
+&\iff a'x - b' = kn' \text{ for some } k \in \mathbb{Z} \\
+&\iff a'x \equiv b' \bmod n'.
+\end{aligned}}
+
+\p{Note #{(a', n') = 1}. So if #{(a,n) = d > 1}, the congruence #{ax \equiv b \bmod n} has no solution unless #{d \mid b}, in which case the solutions are exactly those of}
+
+##{\frac ad x \equiv \frac bd \bmod \frac nd.}

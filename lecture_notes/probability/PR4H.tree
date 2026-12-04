@@ -1,0 +1,19 @@
+\title{P.g.f. of a sum of independent random variables}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1,\dots,X_n} be independent random variables with p.g.f.s #{G_{X_1},\dots,G_{X_n}}, and let #{X = X_1 + \dots + X_n}. Then}
+
+##{G_X(z) = G_{X_1}(z)\cdots G_{X_n}(z).}
+
+\p{In the special case where the #{X_i} are IID, #{G_X(z) = \big(G_{X_1}(z)\big)^n}. Note: this is much nicer than the p.m.f. of #{X}!}
+
+\proof{
+##{\begin{aligned}
+G_X(z) &= \mathbb{E}[z^X] = \mathbb{E}[z^{X_1+\dots+X_n}] = \mathbb{E}[z^{X_1}z^{X_2}\cdots z^{X_n}] \\ &= \mathbb{E}[z^{X_1}]\cdots\mathbb{E}[z^{X_n}] = G_{X_1}(z)\cdots G_{X_n}(z),
+\end{aligned}}
+
+\p{since #{z^{X_i}} is a function of #{X_i} and the #{X_i} are independent.}
+}

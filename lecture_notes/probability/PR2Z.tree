@@ -1,0 +1,19 @@
+\title{Tail sum formula}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} take values in #{\lbrace 0,1,2,\dots\rbrace }. Then}
+
+##{\mathbb{E}[X] = \sum_{k\ge1} \mathbb{P}(X \ge k).}
+
+\proof{
+\p{Proof 1: carefully rearrange the summands (exercise).}
+
+\p{Proof 2: Write #{X = \sum_{k\ge1} \mathbf{1}_{\lbrace X\ge k\rbrace }} #{(*)} and take #{\mathbb{E}}:}
+
+##{\mathbb{E}[X] = \mathbb{E}\Big[\sum_{k\ge1} \mathbf{1}_{\lbrace X\ge k\rbrace }\Big] = \sum_{k\ge1} \mathbb{E}[\mathbf{1}_{\lbrace X\ge k\rbrace }] = \sum_{k\ge1} \mathbb{P}(X \ge k).}
+
+\p{As a sanity check of #{(*)}, e.g. if #{X = 7} then #{\mathbf{1}_{\lbrace X\ge1\rbrace } = \mathbf{1}_{\lbrace X\ge2\rbrace } = \dots = \mathbf{1}_{\lbrace X\ge7\rbrace } = 1} and #{\mathbf{1}_{\lbrace X\ge8\rbrace } = \mathbf{1}_{\lbrace X\ge9\rbrace } = \dots = 0}.}
+}

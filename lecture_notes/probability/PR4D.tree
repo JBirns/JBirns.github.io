@@ -1,0 +1,18 @@
+\title{Recovering the p.m.f. from the p.g.f.}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+##{\mathbb{P}(X = n) = \frac{1}{n!}G_X^{(n)}(0).}
+
+\proof{
+\p{Note #{G_X(0) = 0^0\,\mathbb{P}(X = 0) = \mathbb{P}(X = 0)}. The idea is to differentiate #{n} times:}
+
+##{\begin{aligned}
+\frac{d^n}{dz^n}G_X(z) &= \sum_{k\ge0}\frac{d^n}{dz^n}(z^k)\,\mathbb{P}(X = k) = \sum_{k\ge n} k(k-1)\cdots(k-n+1)z^{k-n}\,\mathbb{P}(X = k) \\
+&= \sum_{\ell\ge0} (\ell+1)(\ell+2)\cdots(\ell+n)z^\ell\,\mathbb{P}(X = \ell+n).
+\end{aligned}}
+
+\p{Evaluating at #{0}, #{G_X^{(n)}(0) = n!\,\mathbb{P}(X = n)}.}
+}

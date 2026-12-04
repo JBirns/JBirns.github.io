@@ -6,14 +6,16 @@
 
 \subtree{\title{Michaelmas Term}
 \scope{\put\transclude/expanded{false}
+    \transclude{NS00}
     \transclude{GP00}
     \transclude{DE00}
     }
 }
 
-%%%%\subtree{\title{Lent Term}
-%%%\scope{\put\transclude/expanded{false}
-%%%    }}
+\subtree{\title{Lent Term}
+\scope{\put\transclude/expanded{false}
+    \transclude{PR00}
+    }}
 
 \p{\strong{Courses I attended but I do not intend to create notes for:}
 \ul{

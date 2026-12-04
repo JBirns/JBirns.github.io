@@ -1,0 +1,7 @@
+\title{Comparing concentration}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For #{\lambda} large, the Poisson has #{\operatorname{Var}(X) = \mathbb{E}[X]}: more concentrated. For #{p} small (so #{Y} large), the geometric has #{\operatorname{Var}(Y)} of order #{\frac{1}{p^2} = (\mathbb{E}[Y])^2}.}

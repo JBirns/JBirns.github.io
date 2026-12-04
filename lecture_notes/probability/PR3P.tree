@@ -1,0 +1,7 @@
+\title{Standard deviation}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The quantity #{\sqrt{\operatorname{Var}(X)}} is called the \em{standard deviation} of #{X}. It has the same “units” as #{X} (it scales linearly), but does not have many nice properties.}

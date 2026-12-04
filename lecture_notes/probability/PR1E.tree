@@ -1,0 +1,16 @@
+\title{Independence and complements}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{A} is independent of #{B}, then #{A} is also independent of #{B^c}.}
+
+\proof{
+\p{By the law of total probability,}
+
+##{\begin{aligned}
+\mathbb{P}(A \cap B^c) &= \mathbb{P}(A) - \mathbb{P}(A \cap B) = \mathbb{P}(A) - \mathbb{P}(A)\mathbb{P}(B) \\
+&= \mathbb{P}(A)\big(1 - \mathbb{P}(B)\big) = \mathbb{P}(A)\mathbb{P}(B^c).
+\end{aligned}}
+}

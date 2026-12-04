@@ -1,0 +1,7 @@
+\title{Bounds on the #{k}th prime}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The first proof of \ref{NS0Z} tells us that the #{k}th prime is #{< 2^{2^k}}. The second proof tells us that it is #{< 4^k}. In fact, we know it is #{\sim k\log k} (prime number theorem).}

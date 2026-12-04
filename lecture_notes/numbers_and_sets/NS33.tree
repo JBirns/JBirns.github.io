@@ -1,0 +1,7 @@
+\title{#{\sup\lbrace 1 - \frac1n\rbrace  = 1}}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Back to \ref{NS2Y}: we have #{\sup(S) = 1}, for suppose #{c < 1} is an upper bound for #{S}. Then #{1 - \frac1n < c} for all #{n \in \mathbb{N}}, so #{1 - c < \frac1n}, i.e. #{0 < 1 - c < \frac1n} for all #{n \in \mathbb{N}}. This contradicts \ref{NS30}.}

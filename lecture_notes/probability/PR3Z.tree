@@ -1,0 +1,18 @@
+\title{Symmetric random walk}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The special case #{p = q = \frac12} is “symmetric”.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1]
+\draw (-0.5,0) -- (6.5,0);
+\foreach \x /\l in {1/i-2,2/i-1,3/i,4/i+1,5/i+2} {\fill (\x,0) circle (0.06); \node[below] at (\x,-0.1) {$\l$};}
+\draw[->] (3,0.1) to[bend right=40] node[above] {$q$} (2,0.1);
+\draw[->] (3,0.1) to[bend left=40] node[above] {$p$} (4,0.1);
+\end{tikzpicture}}
+
+\p{For example, #{\mathbb{P}(S_2 = x_0) = pq + qp = 2pq}.}
+
+\p{A useful interpretation: a gambler repeatedly plays a game where he wins £1 with probability #{p} and loses £1 with probability #{q}. Often he stops at £0.}

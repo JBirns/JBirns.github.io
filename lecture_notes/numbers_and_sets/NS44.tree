@@ -1,0 +1,11 @@
+\title{Euler’s number}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Define}
+
+##{e = 1 + \frac1{1!} + \underbrace{\frac1{2!}}_{= \frac12} + \underbrace{\frac1{3!}}_{\le \frac14} + \underbrace{\frac1{4!}}_{\le \frac18} + \dots}
+
+\p{Note that by \ref{NS3N} this series converges, because the partial sums are increasing and bounded above by #{1 + 1 + \frac12 + \frac14 + \frac18 + \dots = 3}. If we define #{0! = 1}, then #{e = \sum_{j=0}^\infty \frac1{j!}}.}

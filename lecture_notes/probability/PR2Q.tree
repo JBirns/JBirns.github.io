@@ -1,0 +1,22 @@
+\title{Expectation of a general random variable}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For general #{X} (not necessarily #{X \ge 0}),}
+
+##{\mathbb{E}[X] = \sum_{x\in\operatorname{Im}(X)} x\,\mathbb{P}(X = x),}
+
+\p{unless}
+
+##{\underbrace{\sum_{\substack{x>0\\ x\in\operatorname{Im}(X)}} x\,\mathbb{P}(X = x) = +\infty}_{A} \quad\text{and}\quad \underbrace{\sum_{\substack{x<0\\ x\in\operatorname{Im}(X)}} x\,\mathbb{P}(X = x) = -\infty}_{B},}
+
+\p{in which case we say #{\mathbb{E}[X]} is not defined. In summary:}
+
+\ul{
+\li{#{A \wedge B}: not defined;}
+\li{#{A \wedge \neg B}: #{\mathbb{E}[X] = +\infty};}
+\li{#{\neg A \wedge B}: #{\mathbb{E}[X] = -\infty} (some people say “not defined” in these two cases);}
+\li{#{\neg A \wedge \neg B}: #{X} is \em{integrable}, i.e. #{\sum_{x\in\operatorname{Im}(X)} |x|\,\mathbb{P}(X = x) < \infty}.}
+}

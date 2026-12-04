@@ -1,0 +1,15 @@
+\title{Basic binomial identities}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{By the definition, #{\binom n0 = 1}, #{\binom nn = 1}, #{\binom n1 = n} (#{n > 0}), and}
+
+##{\underbrace{\binom n0}_{\#\text{subsets of size } 0} + \underbrace{\binom n1}_{\text{size } 1} + \underbrace{\binom n2}_{\text{size } 2} + \dots + \underbrace{\binom nn}_{\text{size } n} = 2^n.}
+
+\p{Also, #{\binom nk = \binom n{n-k}} for all #{n \in \mathbb{N}_0}, #{0 \le k \le n} (e.g. #{\binom83 = \binom85}): specifying which #{k} elements to pick for our subset is the same as specifying which #{n-k} elements \em{not} to pick. Moreover,}
+
+##{\binom nk = \binom{n-1}{k-1} + \binom{n-1}{k} \quad \forall n \in \mathbb{N},\; 1 \le k \le n-1.}
+
+\p{Indeed, the number of subsets of #{\lbrace 1, 2, \dots, n\rbrace } of size #{k} that do not include #{n} is #{\binom{n-1}k}, while the number of subsets of #{\lbrace 1, 2, \dots, n\rbrace } of size #{k} that do include #{n} is #{\binom{n-1}{k-1}}.}

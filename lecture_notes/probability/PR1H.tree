@@ -1,0 +1,11 @@
+\title{Conditional probability}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(\Omega, \mathcal{F}, \mathbb{P})} be a probability space, and consider #{B \in \mathcal{F}} with #{\mathbb{P}(B) > 0}, and #{A \in \mathcal{F}}. The \em{conditional probability of #{A} given #{B}} is}
+
+##{\mathbb{P}(A \mid B) := \frac{\mathbb{P}(A \cap B)}{\mathbb{P}(B)}.}
+
+\p{This is “the probability of #{A} if we know #{B} happened” (e.g. revealing information in succession).}

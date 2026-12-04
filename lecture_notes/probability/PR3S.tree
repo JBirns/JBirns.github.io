@@ -1,0 +1,9 @@
+\title{Conditional expectation given an event}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(\Omega, \mathcal{F}, \mathbb{P})} be a probability space. Recall for #{B \in \mathcal{F}} with #{\mathbb{P}(B) > 0} we defined #{\mathbb{P}(A \mid B) = \frac{\mathbb{P}(A \cap B)}{\mathbb{P}(B)}}. For #{B \in \mathcal{F}} with #{\mathbb{P}(B) > 0} and #{X} a random variable, the \em{conditional expectation} is}
+
+##{\mathbb{E}[X \mid B] = \frac{\mathbb{E}[X\mathbf{1}_B]}{\mathbb{P}(B)}.}

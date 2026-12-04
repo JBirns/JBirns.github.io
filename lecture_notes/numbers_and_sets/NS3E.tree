@@ -1,0 +1,11 @@
+\title{#{1 - \frac1n \to 1}}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider #{\frac12, \frac23, \frac34, \frac45, \dots}, i.e. #{a_n = 1 - \frac1n}. Given #{\varepsilon > 0}, choose #{N > \frac1\varepsilon} (by the axiom of Archimedes). If #{n \ge N}, then}
+
+##{|a_n - 1| = \Big|1 - \frac1n - 1\Big| = \frac1n \le \frac1N < \varepsilon.}
+
+\p{Hence #{a_n \to 1} as #{n \to \infty}.}

@@ -1,0 +1,13 @@
+\title{Returning to zero}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We could ask for #{\mathbb{P}(X_n = 0)}, or #{\mathbb{P}(X_n = n) = \frac{1}{2^n}} (the probability of the path that always steps up).}
+
+\p{#{\mathbb{P}(X_n = 0) = 0} if #{n} is odd. If #{n} is even, the idea is to choose #{\frac n2} values of #{k} for which #{X_k = X_{k-1} + 1}, and the rest have #{X_k = X_{k-1} - 1}. So}
+
+##{\mathbb{P}(X_n = 0) = \binom{n}{n/2} 2^{-n} = \frac{n!}{2^n \big[(\frac n2)!\big]^2}.}
+
+\p{What happens when #{n} is large?}

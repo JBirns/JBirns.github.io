@@ -1,0 +1,15 @@
+\title{Why continuous random variables?}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We now focus on the case where #{\operatorname{Im}(X)} is an \em{interval} in #{\mathbb{R}}. Why?}
+
+\ul{
+\li{It is natural for measuring, e.g. a physical quantity, e.g. proportions.}
+\li{“Limits” of discrete random variables.}
+\li{Calculus tools allow nice calculations.}
+}
+
+\p{For example, a Ludo spinner.}

@@ -1,0 +1,9 @@
+\title{Inverse and unit modulo #{n}}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Given #{a, b \in \mathbb{Z}}, we say #{b} is an \em{inverse of #{a} modulo #{n}} if #{a \times b \equiv 1 \bmod n}. We say #{a} is \em{invertible modulo #{n}}, or is a \em{unit modulo #{n}}, if it has an inverse.}
+
+\p{For example, in #{\mathbb{Z}_{10}}, the inverse of #{3} is #{7}, and both #{3} and #{7} are therefore units modulo #{10}. But #{4} is \em{not} a unit modulo #{10}, since #{4x \not\equiv 1 \bmod 10} for all #{x \in \mathbb{Z}}.}

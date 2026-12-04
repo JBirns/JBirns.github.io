@@ -1,0 +1,30 @@
+\title{Random Walks and Gambler’s Ruin}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\transclude{PR3Y}
+
+\transclude{PR3Z}
+
+\transclude{PR40}
+
+\transclude{PR41}
+
+\transclude{PR42}
+
+\p{\strong{Solving linear recurrence equations}}
+
+\transclude{PR43}
+
+\transclude{PR44}
+
+\transclude{PR45}
+
+\transclude{PR46}
+
+\p{\strong{Unbounded random walk: gambler’s ruin}}
+
+\transclude{PR47}
+
+\transclude{PR48}

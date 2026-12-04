@@ -1,0 +1,17 @@
+\title{Extinction criterion}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Assume #{\mathbb{P}(X = 1) \ne 1}. Then #{q = 1}, i.e. “always finite/dies out”, if and only if #{\mu = \mathbb{E}[X] \le 1}.}
+
+\p{Comment: it is interesting that this depends on #{X} only through #{\mathbb{E}}.}
+
+\proof{
+\p{\em{Baby proof, subcritical case.} For #{\mu < 1}, by Markov’s inequality,}
+
+##{\mathbb{P}(Z_n \ge 1) \le \frac{\mathbb{E}[Z_n]}{1} = \mu^n \to 0.}
+
+\p{(Supercritical case: note that #{\mathbb{E}[Z_n] \to \infty} does \em{not} imply #{\mathbb{P}(Z_n = 0) \not\to 1}.)}
+}

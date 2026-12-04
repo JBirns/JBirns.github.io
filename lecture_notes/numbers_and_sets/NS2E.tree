@@ -1,0 +1,7 @@
+\title{When is #{-1} a square?}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{When is #{-1} a square modulo #{p} (if ever)? When #{p = 5}, #{2^2 = 4 \equiv -1\; (5)}. When #{p = 7}, #{0^2 = 0}, #{1^2 = 1}, #{2^2 = 4}, #{3^2 = 2 \bmod 7}; we don’t need to check #{4, 5, 6} since #{(-x)^2 = x^2}. When #{p = 13}, #{5^2 = 25 \equiv -1\; (13)}. No luck when #{p = 19}.}

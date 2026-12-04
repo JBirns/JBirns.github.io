@@ -1,0 +1,13 @@
+\title{Mean and variance of an exponential}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim \operatorname{Exp}(\lambda)}. Integrating by parts,}
+
+##{\begin{aligned}
+\mathbb{E}[X] &= \int_0^\infty \lambda xe^{-\lambda x}\,dx = \big[-xe^{-\lambda x}\big]_0^\infty + \int_0^\infty e^{-\lambda x}\,dx = \frac1\lambda, \\
+\mathbb{E}[X^2] &= \int_0^\infty \lambda x^2e^{-\lambda x}\,dx = \big[-x^2e^{-\lambda x}\big]_0^\infty + 2\underbrace{\int_0^\infty xe^{-\lambda x}\,dx}_{\mathbb{E}[X]\times 1/\lambda} = 0 + \frac{2}{\lambda^2}, \\
+\operatorname{Var}(X) &= \frac{2}{\lambda^2} - \frac{1}{\lambda^2} = \frac{1}{\lambda^2}.
+\end{aligned}}

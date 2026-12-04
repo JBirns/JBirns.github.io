@@ -1,0 +1,29 @@
+\title{Weak law of large numbers}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The idea is that #{\frac{S_n}{n}} “#{\to}” #{\mu}. Let #{(X_n)_{n\ge1}} be IID with #{\mu = \mathbb{E}[X_1] < \infty}, and set #{S_n = X_1 + \dots + X_n} for all #{n \ge 0}. Then for all #{\varepsilon > 0},}
+
+##{\mathbb{P}\Big(\Big|\frac{S_n}{n} - \mu\Big| > \varepsilon\Big) \to 0 \quad\text{as } n \to \infty.}
+
+\proof{
+\p{(Assuming #{\operatorname{Var}(X_1) = \sigma^2 < \infty}.) Note #{\mu} is also #{\mathbb{E}[\frac{S_n}{n}]}. By Chebyshev,}
+
+##{\mathbb{P}\Big(\Big|\frac{S_n}{n} - \mu\Big| > \varepsilon\Big) = \mathbb{P}(|S_n - n\mu| > \varepsilon n) \le \frac{\operatorname{Var}(S_n)}{\varepsilon^2n^2} = \frac{n\sigma^2}{\varepsilon^2n^2} \to 0 \quad\text{as } n \to \infty.}
+
+\p{Caution: #{\varepsilon > 0} is fixed, not #{\varepsilon \to 0}.}
+}
+
+\proof{
+\p{\em{Alternative proof via MGFs.} Comment: we know the MGF of #{S_n}, and want to study the MGF of #{\frac{S_n}{n}}. The key step is}
+
+##{m_{S_n/n}(\theta) = \mathbb{E}\big[e^{\theta\frac{S_n}{n}}\big] = \mathbb{E}\big[e^{\frac\theta nS_n}\big] = m_{S_n}\Big(\frac\theta n\Big).}
+
+\p{So}
+
+##{m_{S_n/n}(\theta) = m_{X_1}\Big(\frac\theta n\Big)\cdots m_{X_n}\Big(\frac\theta n\Big) = \Big(1 + \mu\frac\theta n + o\Big(\frac1n\Big)\Big)^n \to e^{\mu\theta},}
+
+\p{the MGF of the random variable #{X = \mu} with probability #{1}. So #{\frac{S_n}{n} \xrightarrow{d} \mu} by the continuity theorem.}
+}

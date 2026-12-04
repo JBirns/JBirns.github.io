@@ -1,0 +1,22 @@
+\title{Further properties of covariance}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For #{c, \lambda \in \mathbb{R}}:}
+
+\ul{
+\li{#{\operatorname{Cov}(c, X) = 0};}
+\li{#{\operatorname{Cov}(X + c, Y) = \operatorname{Cov}(X,Y)};}
+\li{#{\operatorname{Cov}(\lambda X, Y) = \lambda\operatorname{Cov}(X,Y)};}
+\li{#{\operatorname{Var}(X + Y) = \operatorname{Var}(X) + \operatorname{Var}(Y) + 2\operatorname{Cov}(X,Y)};}
+\li{\p{covariance is linear in each argument, i.e. #{\operatorname{Cov}\big(\sum \lambda_iX_i, Y\big) = \sum \lambda_i\operatorname{Cov}(X_i,Y)} and (applying this in two stages)}
+##{\operatorname{Cov}\Big(\sum_i \lambda_iX_i, \sum_j \mu_jY_j\Big) = \sum_{i=1}^n\sum_{j=1}^m \lambda_i\mu_j\operatorname{Cov}(X_i,Y_j).}}
+}
+
+\p{In particular,}
+
+##{\begin{aligned}
+\operatorname{Var}\Big(\sum_{i=1}^n X_i\Big) &= \operatorname{Cov}\Big(\sum_{i=1}^n X_i, \sum_{i=1}^n X_i\Big) = \sum_{i=1}^n \operatorname{Var}(X_i) + \sum_{i\ne j}\operatorname{Cov}(X_i,X_j) \\ &= \sum_{i=1}^n \operatorname{Var}(X_i) + 2\sum_{i<j}\operatorname{Cov}(X_i,X_j).
+\end{aligned}}

@@ -1,0 +1,24 @@
+\title{Independence of Gaussian pairs}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Returning to #{n = 2}: for a Gaussian vector #{(X_1,X_2)},}
+
+##{X_1, X_2 \text{ independent} \iff \operatorname{Cov}(X_1,X_2) = 0.}
+
+\p{(#{\Leftarrow} is false in general.)}
+
+\p{Why is this useful? Imagine #{X_1}, #{X_2} describe real-world parameters, e.g. height vs. 1km rowing time. Independence would be an interesting conclusion, and #{\operatorname{Cov}(?,?)} can be sampled.}
+
+\proof{
+\p{#{X = (X_1,X_2)} is independent if #{m_X((u_1,u_2))} splits as a product #{f_1(u_1)f_2(u_2)}. In our setting,}
+
+##{\begin{aligned}
+\exp(u^T\mu) &= \exp(u_1\mu_1)\exp(u_2\mu_2), \quad\text{which splits}, \\
+\exp\big(\tfrac12u^TVu\big) &= \exp\big(\tfrac12u_1^2\sigma_1^2\big)\exp\big(\tfrac12u_2^2\sigma_2^2\big)\exp\big(u_1u_2\operatorname{Cov}(X_1,X_2)\big),
+\end{aligned}}
+
+\p{which splits if and only if #{\operatorname{Cov} = 0}.}
+}

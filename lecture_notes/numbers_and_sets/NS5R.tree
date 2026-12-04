@@ -1,0 +1,14 @@
+\title{Properties of the examples}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For the relations of \ref{NS5P}:}
+
+##{\begin{array}{l|cccccc}
+& (1) & (2) & (3) & (4) & (5) & (6) \\ \hline
+\text{reflexive} & \text{✓} & \text{✓} & \times & \times & \text{✓} & \text{✓} \\
+\text{symmetric} & \text{✓} & \times & \text{✓} & \text{✓} & \text{✓} & \text{✓} \\
+\text{transitive} & \text{✓} & \text{✓} & \times & \text{✓} & \times & \text{✓}
+\end{array}}

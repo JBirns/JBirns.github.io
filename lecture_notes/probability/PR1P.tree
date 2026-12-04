@@ -1,0 +1,19 @@
+\title{Law of total probability}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(B_n)} be a finite or countable partition of #{\Omega} with #{B_n \in \mathcal{F}} for all #{n}, such that #{\mathbb{P}(B_n) > 0}. Then for all #{A \in \mathcal{F}},}
+
+##{\mathbb{P}(A) = \sum_n \mathbb{P}(A \mid B_n)\,\mathbb{P}(B_n).}
+
+\p{This is also called the “partition theorem”.}
+
+\proof{
+\p{Note that #{\bigcup_n (A \cap B_n) = A}, a disjoint union. So}
+
+##{\mathbb{P}(A) = \sum_{n\ge1} \mathbb{P}(A \cap B_n) = \sum_{n\ge1} \mathbb{P}(A \mid B_n)\,\mathbb{P}(B_n).}
+
+\p{As a check, #{\sum_n \mathbb{P}(A \cap B_n) = \sum_n \mathbb{P}(A)\,\mathbb{P}(B_n \mid A) = \mathbb{P}(A) \sum_n \mathbb{P}(B_n \mid A)}, and #{\sum_n \mathbb{P}(B_n \mid A) = 1}.}
+}

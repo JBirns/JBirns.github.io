@@ -1,0 +1,15 @@
+\title{Algebraic numbers are countable}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The set #{\mathbb{A}} of algebraic numbers is countable.}
+
+\proof{
+\p{It suffices to show that the set of all polynomials with integer coefficients is countable, as then #{\mathbb{A}} is a countable union of finite sets, so by \ref{NS6C} is countable. In fact, it suffices to show that for each #{d \in \mathbb{N}}, the set #{P_d} of all integer polynomials of degree #{d} is countable, again by \ref{NS6C}. But the map}
+
+##{P_d \to \mathbb{Z}^{d+1}, \quad p(x) = a_dx^d + a_{d-1}x^{d-1} + \dots + a_1x + a_0 \mapsto (a_d, a_{d-1}, \dots, a_1, a_0)}
+
+\p{is an injection, so since #{\mathbb{Z}^{d+1}} is countable, #{P_d} is countable.}
+}

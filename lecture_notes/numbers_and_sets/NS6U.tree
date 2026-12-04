@@ -1,0 +1,7 @@
+\title{#{\lbrack 0,1\rbrack} and #{\lbrack 0,1\rbrack \cup \lbrack 2,3\rbrack}}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Is there a bijection from #{[0,1]} to #{[0,1] \cup [2,3]}? Observe we have an injection #{f\colon [0,1] \to [0,1] \cup [2,3]}, #{x \mapsto x}, and an injection #{g\colon [0,1] \cup [2,3] \to [0,1]}, #{x \mapsto \frac x3}. So by Schröder–Bernstein there is a bijection between #{[0,1]} and #{[0,1] \cup [2,3]}.}

@@ -17,10 +17,8 @@
 \subtree{
     \title{Courses for which I intend to (eventually) create notes}
     \ul{
-        \li{IA Numbers and Sets}
         \li{IA Vectors and Matrices}
-        \li{IA Probability}
-        \li{IA Analysis}
+        \li{IA Real Analysis}
         \li{IB Markov Chains}
         \li{IB Quantum Mechanics}
         \li{IB Analysis and Topology}

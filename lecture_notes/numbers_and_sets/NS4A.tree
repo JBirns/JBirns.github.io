@@ -1,0 +1,11 @@
+\title{Number of roots of a polynomial}
+\taxon{Lemma}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{(Fact B.) A non-zero polynomial of degree #{d} has at most #{d} roots.}
+
+\proof{
+\p{Given a polynomial #{p} of degree #{d}, we may assume that the fact holds for all polynomials of degree #{< d}, and that #{p} has a root #{a}, say (otherwise we’re done). By long division, we may write #{p(x) = (x - a)q(x)} for some polynomial #{q} of degree #{d - 1}. So each root of #{p} is either #{a} or a root of #{q}. But by the induction hypothesis, #{q} has at most #{d - 1} roots.}
+}

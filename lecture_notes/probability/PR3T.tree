@@ -1,0 +1,9 @@
+\title{Conditioning a die on being prime}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a die, uniform on #{\lbrace 1,\dots,6\rbrace }. Then}
+
+##{\mathbb{E}[X \mid X \text{ prime}] = \frac{\frac16[0 + 2 + 3 + 0 + 5 + 0]}{\frac12} = \frac13(2 + 3 + 5) = \frac{10}{3}.}

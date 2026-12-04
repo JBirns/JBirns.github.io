@@ -1,0 +1,31 @@
+\title{Extinction probability is a fixed point}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Recall #{G} is the p.g.f. of #{X} and #{G_n} is the p.g.f. of #{Z_n}. We care about #{\lbrace Z_n = 0\rbrace }, with #{q_n = \mathbb{P}(Z_n = 0)}. Also}
+
+##{q_n = G_n(0) = \underbrace{G \circ \cdots \circ G}_{n}(0).}
+
+\p{Then the extinction probability #{q} satisfies #{G(q) = q}.}
+
+\proof{
+\p{#{G} is continuous and #{q_{n+1} = G(q_n)}. Letting #{n \to \infty}, #{q = G(q)}.}
+}
+
+\proof{
+\p{\em{Proof 2: law of total probability (revision of random sums).}}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]
+\fill (0,0) circle (0.06) node[left] {root};
+\foreach \y in {1.5,0.5,-0.5,-1.5} {\draw (0,0) -- (2,\y); \draw (2.9,\y) ellipse (0.9 and 0.3);}
+\end{tikzpicture}}
+
+\p{The total is finite #{\iff} all subtrees of the first generation are finite, and each subtree has the same distribution as the original. So}
+
+##{\begin{aligned}
+q = \mathbb{P}(\text{finite}) &= \sum_{k\ge0}\mathbb{P}(\text{all finite} \mid Z_1 = k)\,\mathbb{P}(Z_1 = k) = \sum_{k\ge0}\mathbb{P}(\text{finite})^k\,\mathbb{P}(Z_1 = k) \\
+&= \sum_{k\ge0} q^k\,\mathbb{P}(Z_1 = k) = G(q).
+\end{aligned}}
+}

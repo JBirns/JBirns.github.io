@@ -1,0 +1,7 @@
+\title{Cantor’s diagonal argument}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{This is known as a “diagonal argument”, due to Cantor (1870s). Note that it in fact shows that #{(0,1)} is uncountable.}

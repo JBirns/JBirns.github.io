@@ -1,0 +1,13 @@
+\title{Formula for binomial coefficients}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+##{\binom nk = \frac{n(n-1)(n-2)\cdots(n-k+1)}{k(k-1)(k-2)\cdots2\cdot1} = \frac{n!}{k!\,(n-k)!}.}
+
+\proof{
+\p{Given a set of size #{n}, there are #{n(n-1)(n-2)\cdots(n-k+1)} ways to pick #{k} elements, one by one, in order. But each subset of size #{k} is picked in #{k(k-1)(k-2)\cdots2\cdot1} different ways by this method. Hence the number of subsets of size #{k} in #{\lbrace 1, 2, \dots, n\rbrace } is}
+
+##{\frac{n(n-1)(n-2)\cdots(n-k+1)}{k(k-1)(k-2)\cdots2\cdot1}.}
+}

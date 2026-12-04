@@ -26,7 +26,7 @@ Q(u) = \phi(u, u) &= \phi\Big( \sum_{i=1}^p \lambda_iv_i, \sum_{j=1}^p \lambda_j
 \p{So #{\dim X = p} and #{\phi|_{X \times X}} is positive definite.}}
 \li{\p{\strong{2.} Suppose that #{\phi} is positive definite when restricted to another subspace #{X'}. Let #{X = \langle v_1, \ldots, v_p \rangle}, #{Y = \langle v_{p+1}, \ldots, v_n \rangle}. From the form of #{[\phi]_{\mathcal{B}}}, we know that #{\phi} is negative semi-definite on #{Y}. Hence #{Y \cap X' = \lbrace 0\rbrace }, since}
 ##{u \in Y \cap X',\; u \neq 0 \implies \phi(u, u) \leq 0 \; (u \in Y) \text{ and } \phi(u, u) > 0 \; (u \in X'),}
-\p{a contradiction ↯.
+\p{a contradiction ⨳.
 Therefore #{Y + X' = Y \oplus X'}, so #{\underbrace{\dim Y}_{n - p} + \dim X' \leq n}, so #{\dim X' \leq p}.}}
 }
 }

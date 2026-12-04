@@ -1,0 +1,15 @@
+\title{#{n^3 - n} is a multiple of #{3}}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For all positive integers #{n}, #{n^3 - n} is a multiple of #{3}.}
+
+\proof{
+\p{For any positive integer #{n}, we have}
+
+##{n^3 - n = n(n^2 - 1) = (n-1)n(n+1).}
+
+\p{One of the three consecutive integers #{n-1}, #{n}, #{n+1} must be a multiple of #{3}, and hence so must their product.}
+}

@@ -1,0 +1,11 @@
+\title{A false proof: proving the converse}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Assertion: for any positive integer #{n}, if #{n^2} is even then so is #{n}.}
+
+\p{“Proof”: given a positive integer #{n} which is even, we can write #{n = 2k} for some positive integer #{k}. Hence #{n^2 = (2k)^2 = 2(2k^2)}, which is even.}
+
+\p{Nonsense! We want to show “if #{A} then #{B}” but we have shown “if #{B} then #{A}”.}

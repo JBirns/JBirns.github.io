@@ -1,0 +1,11 @@
+\title{Gamma distribution}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{X \sim \Gamma(n,\lambda)}, the \em{Gamma distribution}, for #{\lambda > 0}, #{n \in \lbrace 1,2,\dots\rbrace }, has range #{\lbrack 0,\infty\rparen } and density}
+
+##{f_X(x) = e^{-\lambda x}\frac{\lambda^nx^{n-1}}{(n-1)!}.}
+
+\p{For #{n = 1} this is #{\operatorname{Exp}(\lambda)}; for #{n = 2} it is #{\lambda^2xe^{-\lambda x}}. So #{X + Y \sim \Gamma(2,\lambda)} in \ref{PR62}, and in fact #{X_1 + \dots + X_n \sim \Gamma(n,\lambda)} for #{X_i} IID #{\operatorname{Exp}(\lambda)}.}

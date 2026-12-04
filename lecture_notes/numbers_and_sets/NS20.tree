@@ -1,0 +1,13 @@
+\title{Solving #{10x \equiv 12\; (34)}}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+##{\begin{aligned}
+10x \equiv 12 \bmod 34 &\iff 10x = 12 + 34y, \quad y \in \mathbb{Z} \\
+&\iff 5x = 6 + 17y, \quad y \in \mathbb{Z} \\
+&\iff 5x \equiv 6\; (17).
+\end{aligned}}
+
+\p{So now we’re back in the situation of \ref{NS1Z} and solve as before.}

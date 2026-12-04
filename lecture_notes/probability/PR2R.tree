@@ -1,0 +1,13 @@
+\title{Non-integrable random variables}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Most examples in the course are integrable, except:}
+
+\ul{
+\li{\p{#{\mathbb{P}(X = n) = \frac{6}{\pi^2} \times \frac{1}{n^2}} (#{n \ge 1}). Note that #{\sum \mathbb{P}(X = n) = 1}. Then}
+##{\mathbb{E}[X] = \sum \frac{6}{\pi^2} \times \frac1n = +\infty.}}
+\li{#{\mathbb{P}(X = n) = \frac{3}{\pi^2} \times \frac{1}{n^2}}, #{n \in \mathbb{Z} \setminus \lbrace 0\rbrace }. Then #{\mathbb{E}[X]} is not defined. “It’s symmetric so #{\mathbb{E}[X] = 0}” is wrong for us.}
+}

@@ -1,0 +1,12 @@
+\title{Partition}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{(B_1, B_2, \dots)} with #{B_n \subseteq \Omega} is a \em{partition} of #{\Omega} if}
+
+\ul{
+\li{#{\Omega = \bigcup_n B_n};}
+\li{the #{(B_n)} are disjoint.}
+}

@@ -1,0 +1,14 @@
+\title{Negating quantifiers}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{An assertion may involve “quantifiers”, e.g. #{\forall n} or #{\exists x}.}
+
+##{\begin{aligned}
+\neg\big(\forall x\; A(x)\big) &\quad\text{means}\quad \exists x\; \neg A(x), \\
+\neg\big(\exists x\; B(x)\big) &\quad\text{means}\quad \forall x\; \neg B(x).
+\end{aligned}}
+
+\p{The order of quantifiers matters.}

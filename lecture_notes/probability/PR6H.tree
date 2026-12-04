@@ -1,0 +1,18 @@
+\title{Rescaled discrete uniforms}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_n = \frac1n\operatorname{Unif}(\lbrace 1,\dots,n\rbrace )} and #{X \sim \operatorname{Unif}[0,1]}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=3]
+\draw[->] (0,0) -- (1.2,0); \draw[->] (0,0) -- (0,1.1);
+\draw[thick] (0,0) -- (1,1) -- (1.15,1);
+\node[right] at (1.15,1) {$F_X$};
+\foreach \k in {1,...,12} \draw ({(\k -1)/12},{(\k -1)/12}) -- ({\k /12},{(\k -1)/12}) ({\k /12},{\k /12}) -- ({\k /12},{\k /12});
+\foreach \k in {1,...,12} \draw ({\k /12},{\k /12}) -- ({(\k+1)/12},{\k /12});
+\node[below] at (0,0) {$0$}; \node[below] at (1,0) {$1$};
+\end{tikzpicture}}
+
+\p{The staircase is #{F_{X_{12}}}. #{F_X} is continuous, and #{(*)} holds for all #{x \in [0,1]}.}

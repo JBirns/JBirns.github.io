@@ -1,0 +1,13 @@
+\title{Equivalence relation}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A relation #{R} is an \em{equivalence relation} if it is reflexive, symmetric and transitive. We often write #{a \sim b} for #{aRb}. So (1) and (6) are equivalence relations. We have seen another one:}
+
+\ul{
+\li{\strong{(7)} #{X = \mathbb{Z}} with #{a \sim b} if #{a \equiv b \bmod 5}.}
+}
+
+\p{This equivalence relation partitions #{\mathbb{Z}} into pieces consisting of related elements, namely #{\lbrace x \in \mathbb{Z} : x \equiv 0 \bmod 5\rbrace }, #{\lbrace x \in \mathbb{Z} : x \equiv 1 \bmod 5\rbrace }, …, #{\lbrace x \in \mathbb{Z} : x \equiv 4 \bmod 5\rbrace }.}

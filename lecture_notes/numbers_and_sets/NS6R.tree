@@ -1,0 +1,15 @@
+\title{Injections and surjections}
+\taxon{Lemma}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Given non-empty sets #{A} and #{B}, there exists an injection #{f\colon A \to B} #{\iff} there exists a surjection #{g\colon B \to A}.}
+
+\proof{
+\p{Suppose #{f\colon A \to B} is injective. Fix #{a_0 \in A}. Define}
+
+##{g\colon B \to A, \quad b \mapsto \begin{cases} \text{the unique } a \in A \text{ such that } f(a) = b & \text{if it exists}, \\ a_0 & \text{otherwise}. \end{cases}}
+
+\p{Then #{g} is surjective. Conversely, suppose #{g\colon B \to A} is surjective. Let #{f\colon A \to B}, #{a \mapsto} some #{b \in B} such that #{g(b) = a}. Then #{f} is injective.}
+}

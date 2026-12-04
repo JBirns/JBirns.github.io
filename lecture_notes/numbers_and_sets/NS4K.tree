@@ -1,0 +1,9 @@
+\title{Subset}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A set #{B} is a \em{subset} of #{A}, written “#{B \subseteq A}” or “#{B \subset A}”, if every element of #{B} is an element of #{A}. #{B} is said to be a \em{proper} subset if #{B \subseteq A} and #{B \ne A} (also written #{B \subsetneq A}). Note that #{A = B \iff A \subseteq B} and #{B \subseteq A}.}
+
+\p{If #{A} is a set and #{P} is a property of (some) elements of #{A}, we can write #{\lbrace x \in A : P(x)\rbrace } for the subset of #{A} comprising those elements for which #{P(x)} holds. For example, #{\lbrace n \in \mathbb{N} : n \text{ prime}\rbrace  = \lbrace 2, 3, 5, 7, \dots\rbrace  \subseteq \mathbb{N}}.}

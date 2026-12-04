@@ -1,0 +1,11 @@
+\title{Comments on transformations}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{A density is something to integrate over to get #{\mathbb{P}}.}
+\li{#{(*)} \em{is} integration by substitution.}
+\li{The proof uses CDFs (which \em{are} probabilities).}
+}

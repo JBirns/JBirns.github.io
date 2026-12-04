@@ -1,0 +1,11 @@
+\title{hcf via prime factorisations}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{What are the common factors of #{2^3 \cdot 3^7 \cdot 5 \cdot 11^3} and #{2^4 \cdot 3^2 \cdot 11 \cdot 13}? All numbers of the form #{2^a3^b5^c11^d13^e}, where #{e = c = 0}, #{0 \le a \le 3}, #{0 \le b \le 2}, #{0 \le d \le 1}. Thus the hcf is #{2^3 \cdot 3^2 \cdot 11}.}
+
+\p{In general, the hcf of #{p_1^{a_1}\cdots p_k^{a_k}} and #{p_1^{b_1}\cdots p_k^{b_k}}, where #{a_i, b_i \ge 0}, is}
+
+##{p_1^{\min\lbrace a_1,b_1\rbrace }\cdots p_k^{\min\lbrace a_k,b_k\rbrace }.}

@@ -1,0 +1,11 @@
+\title{Injective, surjective, bijective}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We say #{f\colon A \to B} is \em{injective} if #{\forall a, a' \in A}, #{a \ne a' \implies f(a) \ne f(a')}. Equivalently, #{f} is injective if #{f(a) = f(a') \implies a = a'}.}
+
+\p{We say #{f\colon A \to B} is \em{surjective} if #{\forall b \in B}, #{\exists a \in A} such that #{f(a) = b}.}
+
+\p{We say #{f\colon A \to B} is \em{bijective} if it is both injective and surjective. If #{f\colon A \to B} is a bijection, then everything in #{B} is “hit” exactly once (that is, #{f} pairs the elements of #{A} and #{B}). A \em{permutation} of #{A} is a bijection #{A \to A}.}

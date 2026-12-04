@@ -1,0 +1,7 @@
+\title{No infinitesimals}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\ref{NS30} immediately implies that #{\inf\lbrace \frac1n : n \in \mathbb{N}\rbrace  = 0}. \ref{NS2Z} and \ref{NS30} show that there are no “infinitely large” or “infinitely small” numbers in #{\mathbb{R}}.}

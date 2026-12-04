@@ -1,0 +1,18 @@
+\title{Harmonic series}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The series whose #{n}th term is #{a_n = \frac1n} is known as the \em{harmonic series}.}
+
+##{\begin{aligned}
+S_{2^k} &= 1 + \frac12 + \underbrace{\frac13 + \frac14}_{\text{each} \ge \frac14} + \underbrace{\frac15 + \frac16 + \frac17 + \frac18}_{\text{each} \ge \frac18} + \underbrace{\frac19 + \dots}_{\ge \frac1{16}} + \dots + \frac{1}{2^k} \\
+&\ge 1 + \frac12 + \frac14 + \frac14 + \frac18 + \frac18 + \frac18 + \frac18 + \frac1{16} + \dots + \frac{1}{2^k}.
+\end{aligned}}
+
+\p{In general,}
+
+##{\frac{1}{2^m + 1} + \frac{1}{2^m + 2} + \dots + \frac{1}{2^{m+1}} \ge \frac{2^m}{2^{m+1}} = \frac12.}
+
+\p{Hence #{S_{2^k} \ge 1 + \frac k2}, so the partial sums are increasing and unbounded, so #{\sum_{n=1}^\infty \frac1n} diverges.}

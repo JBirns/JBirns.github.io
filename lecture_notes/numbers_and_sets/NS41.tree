@@ -1,0 +1,7 @@
+\title{Periodic decimal expansion}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A decimal expansion is \em{periodic} if, after a finite number of terms, say #{\ell} digits, it repeats in blocks of length #{k}, say; i.e. there exist #{\ell, k} such that #{d_{n+k} = d_n} for all #{n > \ell}.}

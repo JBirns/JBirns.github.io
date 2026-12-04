@@ -1,0 +1,9 @@
+\title{Approximating #{(1+x)^n}}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+##{(1+x)^n = 1 + nx + \frac{n(n-1)}{2}x^2 + \binom n3x^3 + \dots + \binom n{n-1}x^{n-1} + x^n,}
+
+\p{so for small #{x}, a good approximation to #{(1+x)^n} is #{1 + nx}, e.g. #{(1.00001)^8 \approx 1.00008}. A better approximation is #{1 + nx + \frac{n(n-1)}{2}x^2}, e.g. #{(1.00001)^8 \approx 1.00008 + 28(0.00001)^2}.}

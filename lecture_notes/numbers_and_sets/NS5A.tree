@@ -1,0 +1,7 @@
+\title{Specify domain and range}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{When specifying a function we must specify its domain and range. For example, “Is the function #{f(x) = x^2} injective?” is meaningless, as #{f\colon \mathbb{N} \to \mathbb{N}}, #{x \mapsto x^2} is injective but #{f\colon \mathbb{Z} \to \mathbb{Z}}, #{x \mapsto x^2} is not.}

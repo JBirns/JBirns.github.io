@@ -1,0 +1,7 @@
+\title{A useful viewpoint}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{This is a useful viewpoint: it is now easy to see that there exists an equivalence relation on #{\mathbb{N}} with #{3} equivalence classes, of which two are infinite — simply take any partition of #{\mathbb{N}} with this property.}

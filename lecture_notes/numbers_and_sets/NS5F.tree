@@ -1,0 +1,13 @@
+\title{Composition}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Given #{f\colon A \to B} and #{g\colon B \to C}, the \em{composition} #{g \circ f\colon A \to C} is defined by #{a \mapsto g(f(a))}. Here “#{\circ}” is read “#{g} composed with #{f}” or “#{g} circle #{f}” or “#{g} after #{f}”.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\foreach \x /\l in {0/A,1.5/B,3/C} {\draw (\x,0) ellipse (0.4 and 0.8); \node[below] at (\x,-0.9) {$\l$};}
+\draw[->] (0.2,0.85) to[bend left] node[above] {$f$} (1.3,0.85);
+\draw[->] (1.7,0.85) to[bend left] node[above] {$g$} (2.8,0.85);
+\end{tikzpicture}}

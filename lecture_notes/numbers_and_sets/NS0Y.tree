@@ -1,0 +1,11 @@
+\title{Existence of prime factorisation}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Every natural number #{n \ge 2} can be written as a product of primes.}
+
+\proof{
+\p{By induction on #{n}. True for #{n = 2}. Let #{n > 2} and suppose that the claim holds up to and including #{n - 1}. If #{n} itself is a prime, we are done. If #{n} is composite, then #{n = a \cdot b} for some #{1 < a, b < n}. By the induction hypothesis, we have #{a = p_1\cdots p_k}, #{b = q_1\cdots q_\ell} for some primes #{p_1,\dots,p_k, q_1,\dots,q_\ell}. Hence #{n = ab = p_1\cdots p_kq_1\cdots q_\ell} is a product of primes.}
+}

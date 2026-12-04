@@ -1,0 +1,15 @@
+\title{Distributive laws}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\cup} and #{\cap} are both commutative and associative. Also, #{\cup} is distributive over #{\cap}, i.e. #{A \cup (B \cap C) = (A \cup B) \cap (A \cup C)}, and #{\cap} is distributive over #{\cup}, i.e. #{A \cap (B \cup C) = (A \cap B) \cup (A \cap C)}.}
+
+\proof{
+\p{To prove #{A \cap (B \cup C) = (A \cap B) \cup (A \cap C)}, we show that LHS #{\subseteq} RHS and RHS #{\subseteq} LHS, so LHS #{=} RHS.}
+
+\p{If #{x \in A \cap (B \cup C)}, then #{x \in A} and #{x \in B \cup C}, so #{x \in A} and (#{x \in B} or #{x \in C}). If #{x \in B}, then #{x \in A \cap B}, and if #{x \in C}, then #{x \in A \cap C}. Hence, in any case, #{x \in (A \cap B) \cup (A \cap C)}.}
+
+\p{Conversely, if #{x \in (A \cap B) \cup (A \cap C)}, then #{x \in A \cap B} or #{x \in A \cap C}. If #{x \in A \cap B} then #{x \in A} and #{x \in B \cup C}; if #{x \in A \cap C} then #{x \in A} and #{x \in B \cup C}. So, in any case, #{x \in A \cap (B \cup C)}.}
+}

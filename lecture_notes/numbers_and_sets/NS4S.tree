@@ -1,0 +1,7 @@
+\title{Which sets exist}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Moral: to guarantee that a given set exists, it should be obtained from known sets (e.g. #{\mathbb{N}}, #{\mathbb{R}}) in one of the ways described above.}

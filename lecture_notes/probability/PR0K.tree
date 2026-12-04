@@ -1,0 +1,15 @@
+\title{Multinomial coefficient}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\Omega} be finite with #{|\Omega| = n}. How many ways can we \em{partition} #{\Omega} into #{k} disjoint subsets #{\Omega_1,\dots,\Omega_k} with #{|\Omega_i| = n_i}, where #{\sum_{i=1}^k n_i = n}? Choosing the first part, then the second, and so on,}
+
+##{\begin{aligned}
+M &= \binom{n}{n_1}\binom{n-n_1}{n_2}\binom{n-n_1-n_2}{n_3}\cdots\underbrace{\binom{n-(n_1+n_2+\dots+n_{k-1})}{n_k}}_{=1} \\
+&= \frac{n!}{n_1!\,(n-n_1)!} \times \frac{(n-n_1)!}{n_2!\,(n-n_1-n_2)!} \times \dots \times \frac{[n-(n_1+\dots+n_{k-1})]!}{0!\,n_k!} \\
+&= \frac{n!}{n_1!\,n_2!\cdots n_k!} =: \binom{n}{n_1, n_2, \dots, n_k},
+\end{aligned}}
+
+\p{the \em{multinomial coefficient}.}

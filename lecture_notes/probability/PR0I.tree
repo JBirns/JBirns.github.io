@@ -1,0 +1,18 @@
+\title{Choosing uniformly from an infinite countable set}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For example, #{\Omega = \mathbb{N}} or #{\Omega = \mathbb{Q} \cap [0,1]}. Suppose this is possible.}
+
+\ul{
+\li{\p{[Case 1:] #{\mathbb{P}(\lbrace \omega\rbrace ) = \alpha > 0} for all #{\omega \in \Omega}. Then}
+##{\mathbb{P}(\Omega) = \sum_{\omega\in\Omega} \mathbb{P}(\lbrace \omega\rbrace ) = \sum_{\omega\in\Omega} \alpha = \infty,}
+\p{a contradiction since by (P2) #{\mathbb{P}(\Omega) = 1}.}}
+\li{\p{[Case 2:] #{\mathbb{P}(\lbrace \omega\rbrace ) = 0} for all #{\omega \in \Omega}. Then}
+##{\mathbb{P}(\Omega) = \sum_{\omega\in\Omega} \mathbb{P}(\lbrace \omega\rbrace ) = \sum_{\omega\in\Omega} 0 = 0,}
+\p{a contradiction.}}
+}
+
+\p{So this is not possible. But that is fine: there are lots of interesting probability measures on #{\mathbb{N}}.}

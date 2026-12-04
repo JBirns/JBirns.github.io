@@ -1,0 +1,13 @@
+\title{Expectation of a continuous random variable}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} have density #{f_X}. The \em{expectation} is}
+
+##{\mathbb{E}[X] := \int_{-\infty}^\infty xf_X(x)\,dx, \qquad\text{and}\qquad \mathbb{E}[g(X)] := \int_{-\infty}^\infty g(x)f_X(x)\,dx.}
+
+\p{Technical comment: this assumes at most one of #{\int_{-\infty}^0 |x|f_X(x)\,dx} and #{\int_0^\infty xf_X(x)\,dx} is infinite.}
+
+\p{Linearity of expectation, #{\mathbb{E}[\lambda X + \mu Y] = \lambda\,\mathbb{E}[X] + \mu\,\mathbb{E}[Y]}, holds as before.}

@@ -1,0 +1,20 @@
+\title{Law of total probability for conditional probabilities}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{C_1, C_2, \dots} is a partition of #{B}. Then}
+
+##{\mathbb{P}(A \mid B) = \sum_n \mathbb{P}(A \mid C_n)\,\mathbb{P}(C_n \mid B).}
+
+\p{(Semi non-examinable.)}
+
+\proof{
+##{\begin{aligned}
+\mathbb{P}(A \mid B) &= \frac{\mathbb{P}(A \cap B)}{\mathbb{P}(B)} = \frac{\mathbb{P}\big(A \cap (\bigcup_n C_n)\big)}{\mathbb{P}(B)} = \frac{\mathbb{P}\big(\bigcup_n (A \cap C_n)\big)}{\mathbb{P}(B)} = \frac{\sum_n \mathbb{P}(A \cap C_n)}{\mathbb{P}(B)} \\
+&= \frac{\sum_n \mathbb{P}(A \mid C_n)\,\mathbb{P}(C_n)}{\mathbb{P}(B)} = \sum_n \mathbb{P}(A \mid C_n)\,\frac{\mathbb{P}(B \cap C_n)}{\mathbb{P}(B)},
+\end{aligned}}
+
+\p{since #{\mathbb{P}(B \cap C_n) = \mathbb{P}(C_n)}. This is #{\sum_n \mathbb{P}(A \mid C_n)\,\mathbb{P}(C_n \mid B)}.}
+}

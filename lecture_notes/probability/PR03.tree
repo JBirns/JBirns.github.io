@@ -1,0 +1,21 @@
+\title{A die}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A die has outcomes #{1,\dots,6}.}
+
+\ul{
+\li{#{\mathbb{P}(2) = \frac16}.}
+\li{#{\mathbb{P}(\text{multiple of } 3) = \frac26 = \frac13}.}
+\li{#{\mathbb{P}(\text{prime}) = \frac36 = \frac12}.}
+\li{\p{#{\mathbb{P}(\text{prime or multiple of } 3) \ne \frac13 + \frac12 = \frac56}, since this counts #{3} twice. Instead,}
+##{\begin{aligned}
+\mathbb{P}(\text{prime or multiple of } 3) &= \frac46 = \frac23 \\
+&= \frac13 + \frac12 - \mathbb{P}(\text{prime and multiple of } 3) \\
+&= \frac56 - \frac16.
+\end{aligned}}}
+}
+
+\p{Does the inclusion–exclusion approach need to be a fundamental rule of probability? Let us consider #{\mathbb{P}(\text{not a multiple of } 3) = \frac23}, …}

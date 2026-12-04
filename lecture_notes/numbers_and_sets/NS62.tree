@@ -1,0 +1,7 @@
+\title{Sizes of infinite sets}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We would like to talk about sizes of infinite sets. For example, #{\mathbb{N}} “looks smaller than” #{\mathbb{Z}}, and “a lot smaller than” #{\mathbb{Q}}, which in turn “looks smaller than” #{\mathbb{R}}.}

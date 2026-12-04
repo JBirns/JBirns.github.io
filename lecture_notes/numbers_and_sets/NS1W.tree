@@ -1,0 +1,15 @@
+\title{Units modulo #{n}}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{n \ge 2}. Then #{a} is a unit modulo #{n} if and only if #{(a,n) = 1}.}
+
+\proof{
+##{\begin{aligned}
+(a,n) = 1 &\iff ax + ny = 1 \text{ for some } x, y \in \mathbb{Z} \\
+&\iff ax = 1 - ny \text{ for some } x, y \in \mathbb{Z} \\
+&\iff ax \equiv 1 \bmod n \text{ for some } x \in \mathbb{Z}.
+\end{aligned}}
+}

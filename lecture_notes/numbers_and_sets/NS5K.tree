@@ -1,0 +1,9 @@
+\title{One-sided inverses are not enough}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Hence #{f} in \ref{NS5J} is invertible with inverse #{g}.}
+
+\p{Warning: for #{f\colon \mathbb{N} \to \mathbb{N}}, #{x \mapsto x + 1} and #{g\colon \mathbb{N} \to \mathbb{N}}, #{x \mapsto \begin{cases} x - 1 & \text{if } x \ne 1 \\ 1 & \text{if } x = 1 \end{cases}}, we have #{g \circ f = \operatorname{id}_\mathbb{N}} but #{f \circ g \ne \operatorname{id}_\mathbb{N}}, because #{f \circ g(1) \ne 1}.}

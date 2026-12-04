@@ -1,0 +1,7 @@
+\title{The setting}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let us agree to write messages as sequences of numbers, e.g. #{A \to 00}, #{B \to 01}, …, #{Z \to 25}, #{! \to 26}, … I wish for my IA students to be able to send me messages in encrypted form, in such a way that I can decrypt them easily but the same is not true of any third-party observer.}

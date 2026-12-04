@@ -1,0 +1,7 @@
+\title{Security of RSA}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Note that in order to decrypt this message in this way you needed #{n} and #{d}, or #{n}, #{e} and #{\varphi(n)}. Finding #{\varphi(n)} is as hard as finding the prime factors of #{n}, which is believed to be computationally hard. It is not known if RSA can be broken without factorisation.}

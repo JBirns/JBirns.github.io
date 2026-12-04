@@ -1,0 +1,18 @@
+\title{Euclid’s algorithm}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+##{\begin{array}{l|ll|l}
+\text{Input} & a & b & a = 372,\; b = 162 \\ \hline
+\text{Step } 1 & a = q_1b + r_1, & q_1, r_1 \in \mathbb{Z},\; 0 \le r_1 \le b - 1 & 372 = 2 \cdot 162 + 48 \\
+\text{Step } 2 & b = q_2r_1 + r_2, & 0 \le r_2 < r_1 & 162 = 3 \cdot 48 + 18 \\
+\text{Step } 3 & r_1 = q_3r_2 + r_3, & 0 \le r_3 < r_2 & 48 = 2 \cdot 18 + 12 \\
+\quad\vdots & \quad\vdots & & 18 = 1 \cdot 12 + 6 \\
+\text{Step } n & r_{n-2} = q_nr_{n-1} + r_n, & 0 \le r_n < r_{n-1} & \\
+\text{Step } n+1 & r_{n-1} = q_{n+1}r_n + r_{n+1}, & r_{n+1} = 0 & 12 = 2 \cdot 6 \\ \hline
+\text{Output} & r_n & & 6
+\end{array}}
+
+\p{Note the algorithm terminates in at most #{b} steps because #{b > r_1 > r_2 > \dots \ge 0}.}

@@ -1,0 +1,23 @@
+\title{AM–GM inequality}
+\taxon{Corollary}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For #{x_1,\dots,x_n \in (0,\infty)},}
+
+##{\underbrace{\frac{x_1 + \dots + x_n}{n}}_{\text{arithmetic mean}} \ge \underbrace{\Big(\prod_{i=1}^n x_i\Big)^{1/n}}_{\text{geometric mean}}.}
+
+\proof{
+\p{Case #{n = 2}: #{\frac{x+y}{2} \ge \sqrt{xy}}; rearrange #{(\sqrt x - \sqrt y)^2 \ge 0}.}
+
+\p{General proof: let #{X} be a random variable taking values #{\lbrace x_1,\dots,x_n\rbrace }, each with probability #{\frac1n}. Take #{f(x) = -\log x}, which is convex since its second derivative is #{\frac{1}{x^2} \ge 0}. By Jensen, #{\mathbb{E}[f(X)] \ge f(\mathbb{E}[X])}:}
+
+##{-\Big(\frac{\log x_1 + \dots + \log x_n}{n}\Big) \ge -\log\Big(\frac{x_1 + \dots + x_n}{n}\Big),}
+
+\p{i.e.}
+
+##{\log\big((x_1\cdots x_n)^{1/n}\big) \le \log\Big(\frac{x_1 + \dots + x_n}{n}\Big).}
+
+\p{Since #{\log x} and #{e^x} are increasing, #{\big(\prod x_i\big)^{1/n} \le \frac{x_1 + \dots + x_n}{n}}.}
+}

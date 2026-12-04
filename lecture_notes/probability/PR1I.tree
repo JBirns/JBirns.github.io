@@ -1,0 +1,11 @@
+\title{Conditioning on an independent event}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{A}, #{B} are independent then}
+
+##{\mathbb{P}(A \mid B) = \frac{\mathbb{P}(A \cap B)}{\mathbb{P}(B)} = \frac{\mathbb{P}(A)\mathbb{P}(B)}{\mathbb{P}(B)} = \mathbb{P}(A):}
+
+\p{“knowing whether #{B} happened doesn’t affect the probability of #{A}”.}

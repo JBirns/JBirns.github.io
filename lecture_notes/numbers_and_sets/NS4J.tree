@@ -1,0 +1,9 @@
+\title{Set}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A \em{set} is a collection of mathematical objects, e.g. #{\mathbb{R}}, #{\mathbb{N}}, #{\lbrace 1,5,9\rbrace }, #{[-2,3]}. The order of elements in the set is immaterial, and elements are counted only once, e.g. #{\lbrace 1,3,7\rbrace  = \lbrace 1,7,3\rbrace } and #{\lbrace 3,4,4,8\rbrace  = \lbrace 3,4,8\rbrace }. We write #{x \in A} if #{x} is an element of the set #{A}, and #{x \notin A} if not.}
+
+\p{Two sets are equal if they have the same elements. That is, if #{\forall x}, #{x \in A \iff x \in B}, then #{A = B}. In particular, there is only one empty set #{\varnothing}.}

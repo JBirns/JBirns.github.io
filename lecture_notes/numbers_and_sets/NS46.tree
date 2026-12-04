@@ -1,0 +1,7 @@
+\title{Algebraic and transcendental numbers}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We say that a real number #{x} is \em{algebraic} if it is a root of a (non-zero) polynomial with integer coefficients (or rational coefficients — same thing!). A real number is \em{transcendental} if it is not algebraic.}

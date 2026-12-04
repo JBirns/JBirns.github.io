@@ -1,0 +1,9 @@
+\title{A false assertion}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Assertion: for any positive integer #{n}, if #{n^2} is a multiple of #{9}, then so is #{n}.}
+
+\p{This assertion is simply false: take #{n = 6}. To show “if #{A} then #{B}” is false, it is enough to show \em{one} instance where #{A} is true and #{B} is false.}

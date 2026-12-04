@@ -1,0 +1,23 @@
+\title{Studying #{N(\mu,\sigma^2)} via linear transformations}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim N(\mu,\sigma^2)}, and write #{\Phi} for the CDF of #{N(0,1)}. Then}
+
+\ul{
+\li{[(i)] #{X} has the same distribution as #{\mu + \sigma Z}, where #{Z \sim N(0,1)};}
+\li{[(ii)] #{X} has CDF #{F_X(x) = \Phi\big(\frac{x-\mu}{\sigma}\big)};}
+\li{[(iii)] #{\mathbb{E}[X] = \mu} and #{\operatorname{Var}(X) = \sigma^2}.}
+}
+
+\proof{
+\p{(i) Let #{g(z) = \mu + \sigma z}, so #{g^{-1}(x) = \frac{x-\mu}{\sigma}}. Then by \ref{PR5J}, #{g(Z)} has density}
+
+##{\frac1\sigma f_Z\Big(\frac{x-\mu}{\sigma}\Big) = \frac{1}{\sigma\sqrt{2\pi}}e^{-\frac{(x-\mu)^2}{2\sigma^2}}.}
+
+\p{(ii) #{F_{g(Z)}(x) = \mathbb{P}(g(Z) \le x) = \mathbb{P}\big(Z \le \frac{x-\mu}{\sigma}\big) = \Phi\big(\frac{x-\mu}{\sigma}\big)}.}
+
+\p{(iii) Using part (i), #{\mathbb{E}[X] = \mathbb{E}[\mu + \sigma Z] = \mu + \sigma\,\mathbb{E}[Z] = \mu} and #{\operatorname{Var}(\mu + \sigma Z) = \sigma^2\operatorname{Var}(Z) = \sigma^2}.}
+}

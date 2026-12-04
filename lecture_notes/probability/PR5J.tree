@@ -1,0 +1,30 @@
+\title{Density of a transformed random variable}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The goal is to view #{g(X)} as a continuous random variable in its own right, with its own density. Let}
+
+\ul{
+\li{#{X} be a continuous random variable with density #{f};}
+\li{#{g\colon \mathbb{R} \to \mathbb{R}} be continuous such that (i) #{g} is either \em{strictly} increasing or strictly decreasing, and (ii) #{g^{-1}} is differentiable.}
+}
+
+\p{Then #{g(X)} is a continuous random variable with density}
+
+##{\hat f(x) = f\big(g^{-1}(x)\big)\,\Big|\frac{d}{dx}g^{-1}(x)\Big|, \qquad (*)}
+
+\p{where #{\frac{d}{dx}g^{-1}(x)} is #{> 0} if #{g} is strictly increasing and #{< 0} if strictly decreasing.}
+
+\proof{
+\p{For #{g} strictly increasing,}
+
+##{F_{g(X)}(x) = \mathbb{P}(g(X) \le x) = \mathbb{P}\big(X \le g^{-1}(x)\big) = F_X\big(g^{-1}(x)\big).}
+
+\p{Differentiating,}
+
+##{F_{g(X)}'(x) = F_X'\big(g^{-1}(x)\big)\,\frac{d}{dx}\big(g^{-1}(x)\big) = f\big(g^{-1}(x)\big)\,\frac{d}{dx}g^{-1}(x).}
+
+\p{The case #{g} strictly decreasing is similar (exercise, revision?).}
+}

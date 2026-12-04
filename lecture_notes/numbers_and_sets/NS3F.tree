@@ -1,0 +1,11 @@
+\title{An interleaved sequence}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider #{0, \frac12, 0, \frac14, 0, \frac16, \dots}, i.e.}
+
+##{a_n = \begin{cases} \frac1n & n \text{ even}, \\ 0 & n \text{ odd}. \end{cases}}
+
+\p{Given #{\varepsilon > 0}, pick #{N > \frac1\varepsilon}. If #{n \ge N}, then #{|a_n - 0| \le \frac1n \le \frac1N < \varepsilon}. Hence #{a_n \to 0} as #{n \to \infty}.}

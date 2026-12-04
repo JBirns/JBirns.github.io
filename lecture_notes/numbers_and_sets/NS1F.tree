@@ -1,0 +1,11 @@
+\title{Euclid’s lemma}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{p} is a prime and #{p \mid ab}, then #{p \mid a} or #{p \mid b}. (Note: #{p \mid a} \em{or} #{p \mid b}, NOT \em{either} #{p \mid a} or #{p \mid b}.)}
+
+\proof{
+\p{Suppose #{p \mid ab} but #{p \nmid a}. We shall show #{p \mid b}. Since #{p} is prime, #{\operatorname{hcf}(a,p) = 1}. Thus by \ref{NS1A}, there exist #{x, y \in \mathbb{Z}} such that #{xp + ya = 1}. It follows that #{xpb + yab = b}, whence #{b} is a multiple of #{p} (as each of #{p} and #{ab} is).}
+}

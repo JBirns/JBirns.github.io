@@ -1,0 +1,21 @@
+\title{Density of a sum: convolution}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X}, #{Y} be independent with densities #{f_X}, #{f_Y}. Then #{Z = X + Y} has density}
+
+##{f_Z(z) = \int_{x=-\infty}^\infty f_Y(z - x)f_X(x)\,dx,}
+
+\p{the \em{convolution} of #{f_X} and #{f_Y}.}
+
+\proof{
+\p{Step 1: deduce the joint density #{f_{X,Y}(x,y) = f_X(x)f_Y(y)}. Step 2: the CDF of #{Z} is as follows, substituting #{y' = y + x} and then renaming #{y' \mapsto y}:}
+
+##{\begin{aligned}
+\mathbb{P}(X + Y \le z) &= \iint_{\lbrace x+y\le z\rbrace } f_{X,Y}(x,y)\,dx\,dy \\ &= \int_{x=-\infty}^{+\infty}\int_{y=-\infty}^{z-x} f_X(x)f_Y(y)\,dy\,dx \\
+&= \int_{x=-\infty}^\infty\int_{y'=-\infty}^z f_Y(y'-x)f_X(x)\,dy'\,dx \\
+&= \int_{y=-\infty}^z dy\Big(\int_{x=-\infty}^\infty f_Y(y-x)f_X(x)\,dx\Big),
+\end{aligned}}
+}

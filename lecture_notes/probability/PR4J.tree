@@ -1,0 +1,11 @@
+\title{Sum of independent Poissons}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim \operatorname{Po}(\lambda)} and #{Y \sim \operatorname{Po}(\mu)} be independent, so #{G_X(z) = e^{\lambda(z-1)}} and #{G_Y(z) = e^{\mu(z-1)}}. Study #{Z = X + Y}:}
+
+##{G_{X+Y}(z) = G_X(z)\,G_Y(z) = e^{\lambda(z-1)}e^{\mu(z-1)} = e^{(\lambda+\mu)(z-1)},}
+
+\p{which is the p.g.f. of #{\operatorname{Po}(\lambda + \mu)}. So #{X + Y \sim \operatorname{Po}(\lambda + \mu)}.}

@@ -1,0 +1,20 @@
+\title{Variance of a sum of independent random variables}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1,\dots,X_n} be independent. Then}
+
+##{\operatorname{Var}(X_1 + \dots + X_n) = \operatorname{Var}(X_1) + \dots + \operatorname{Var}(X_n).}
+
+\proof{
+\p{It suffices to prove #{n = 2}. Say #{\mathbb{E}[X] = \mu}, #{\mathbb{E}[Y] = \nu}. Then #{\mathbb{E}[X + Y] = \mu + \nu}, and}
+
+##{\begin{aligned}
+\operatorname{Var}(X + Y) &= \mathbb{E}[(X + Y - \mu - \nu)^2] \\ &= \mathbb{E}[(X - \mu)^2] + \mathbb{E}[(Y - \nu)^2] + 2\,\mathbb{E}[(X - \mu)(Y - \nu)] \\
+&= \operatorname{Var}(X) + \operatorname{Var}(Y) + 2\,\mathbb{E}[X - \mu]\,\mathbb{E}[Y - \nu] \\ &= \operatorname{Var}(X) + \operatorname{Var}(Y),
+\end{aligned}}
+
+\p{using \ref{PR3D} with #{f(X) = X - \mu}, #{g(Y) = Y - \nu}, and #{\mathbb{E}[X - \mu] = 0}.}
+}

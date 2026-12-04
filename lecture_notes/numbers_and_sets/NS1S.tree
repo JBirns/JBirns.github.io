@@ -1,0 +1,7 @@
+\title{Solving #{7x \equiv 2\; (10)}}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We observe #{3 \cdot 7 \equiv 1\; (10)}, so #{3 \cdot 7x \equiv 3 \cdot 2\; (10)}, i.e. #{x \equiv 6\; (10)}.}

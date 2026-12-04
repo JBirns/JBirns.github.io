@@ -1,0 +1,34 @@
+\title{Proofs and Logic}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\transclude{NS03}
+
+\transclude{NS04}
+
+\transclude{NS05}
+
+\p{\strong{Some proofs and non-proofs}}
+
+\transclude{NS06}
+
+\transclude{NS07}
+
+\transclude{NS08}
+
+\transclude{NS09}
+
+\transclude{NS0A}
+
+\transclude{NS0B}
+
+\transclude{NS0C}
+
+\p{\strong{Combining assertions}}
+
+\transclude{NS0D}
+
+\transclude{NS0E}
+
+\transclude{NS0F}

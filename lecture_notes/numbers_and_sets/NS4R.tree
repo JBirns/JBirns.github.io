@@ -1,0 +1,9 @@
+\title{No universal set}
+\taxon{Corollary}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Similarly, there is no “universal set” #{Y}, meaning that #{\forall x}, #{x \in Y}. Otherwise we could form #{X} above by subset selection:}
+
+##{X = \lbrace x \in Y : x \notin x\rbrace .}

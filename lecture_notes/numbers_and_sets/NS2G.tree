@@ -1,0 +1,7 @@
+\title{An explicit square root of #{-1}}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{When #{p \equiv 1\; (4)}, Wilson’s theorem tells us one solution to #{x^2 \equiv -1\; (p)}. For example, when #{p = 29 = 4 \cdot 7 + 1}, #{x = (2 \cdot 7)!} works.}

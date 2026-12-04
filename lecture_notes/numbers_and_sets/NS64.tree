@@ -1,0 +1,20 @@
+\title{Countable sets}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\strong{(1)} Any finite set is countable.}
+\li{\strong{(2)} #{\mathbb{N}} is countable.}
+\li{\p{\strong{(3)} #{\mathbb{Z}} is countable, as we may list it as #{0, 1, -1, 2, -2, 3, \dots}, i.e.}
+##{x_n = \begin{cases} \frac n2 & \text{if } n \text{ even}, \\ -\frac{n-1}{2} & \text{if } n \text{ odd}. \end{cases}}
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-2.6,0) -- (3.6,0) node[right] {$\mathbb{Z}$};
+\foreach \x in {-2,-1,0,1,2,3} {\draw (\x,0.1) -- (\x,-0.1); \node[below] at (\x,-0.1) {$\x$};}
+\draw[->] (0,0.1) to[bend left=60] (1,0.1);
+\draw[->] (1,0.1) to[bend right=60] (-1,0.1);
+\draw[->] (-1,0.1) to[bend left=60] (2,0.1);
+\draw[->] (2,0.1) to[bend right=50] (-2,0.1);
+\end{tikzpicture}}}
+}

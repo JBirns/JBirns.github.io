@@ -1,0 +1,7 @@
+\title{Contrapositive}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{To show that “if #{A} then #{B}” is true, we showed there is no case where #{A} is true and #{B} is false. In other words, showing #{A \implies B} is the same as showing #{\neg B \implies \neg A}.}

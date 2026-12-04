@@ -1,0 +1,7 @@
+\title{Starting point}
+\taxon{Notation}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\mathbb{P}_x(\,\cdot\,) = \mathbb{P}(\,\cdot \mid x_0 = x)}, the “measure of the random walk started from #{x_0}”. Similarly #{\mathbb{E}_x}.}

@@ -1,0 +1,15 @@
+\title{Binomial theorem}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For all #{a, b \in \mathbb{R}} and #{n \in \mathbb{N}},}
+
+##{(a+b)^n = \binom n0a^n + \binom n1a^{n-1}b + \binom n2a^{n-2}b^2 + \dots + \binom n{n-1}ab^{n-1} + \binom nnb^n.}
+
+\proof{
+\p{When we expand #{(a+b)^n = (a+b)(a+b)\cdots(a+b)}, we obtain terms of the form #{a^{n-k}b^k}, #{0 \le k \le n}, and the number of terms of the form #{a^{n-k}b^k} is #{\binom nk}, as we must specify #{k} brackets from which to pick #{b}. Hence}
+
+##{(a+b)^n = \sum_{k=0}^n \binom nka^{n-k}b^k.}
+}

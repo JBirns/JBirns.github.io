@@ -1,0 +1,20 @@
+\title{Motivation for the Poisson distribution}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider #{X_n \sim \operatorname{Bin}(n, \lambda /n)}, with #{n} large and #{\lambda /n} small. For example, take an “arrival process”:}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) -- (6,0);
+\foreach \x in {0,0.5,...,6} \draw (\x,0.1) -- (\x,-0.1);
+\node[below] at (0,-0.1) {$t = 0$};
+\node[below] at (6,-0.1) {$t = \lambda$};
+\end{tikzpicture}}
+
+\ul{
+\li{Split the time interval #{[0,\lambda]} into #{n} small intervals.}
+\li{The probability of an arrival in each small interval is #{p}, independently across intervals.}
+\li{The total number of arrivals is #{X_n}.}
+}

@@ -1,0 +1,7 @@
+\title{Partition}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Given a set #{X}, a \em{partition} of #{X} is a collection of pairwise disjoint subsets (called “parts”) whose union is #{X}; pairwise disjoint means that for any two of the subsets #{A} and #{B}, #{A \cap B = \varnothing}.}

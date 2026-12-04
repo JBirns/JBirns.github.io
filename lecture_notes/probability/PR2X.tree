@@ -1,0 +1,11 @@
+\title{Monotonicity of expectation}
+\taxon{Corollary}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{X \ge Y} (i.e. #{X(\omega) \ge Y(\omega)} for all #{\omega \in \Omega}) then #{\mathbb{E}[X] \ge \mathbb{E}[Y]}.}
+
+\proof{
+\p{#{X = (X - Y) + Y}, so #{\mathbb{E}[X] = \mathbb{E}[X - Y] + \mathbb{E}[Y]}, and #{X - Y \ge 0 \implies \mathbb{E}[X - Y] \ge 0} by \ref{PR2T}.}
+}

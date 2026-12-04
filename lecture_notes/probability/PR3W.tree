@@ -1,0 +1,16 @@
+\title{Random sums}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Application: two-stage randomness, where #{(B_n)} describes what happens in stage 1.}
+
+\p{Random sum (a random number of terms): let #{(X_n)_{n\ge1}} be IID (independent and identically distributed), and #{N \in \lbrace 0,1,2,\dots\rbrace } a random index independent of #{(X_n)}. Let #{S_n = X_1 + \dots + X_n} with #{\mathbb{E}[X_n] = \mu}, so #{\mathbb{E}[S_n] = n\mu}. Then}
+
+##{\begin{aligned}
+\mathbb{E}[S_N] &= \sum_{n\ge0}\mathbb{E}[S_N \mid N = n]\,\mathbb{P}(N = n) = \sum_{n\ge0}\mathbb{E}[S_n]\,\mathbb{P}(N = n) \\
+&= \sum_{n\ge0} n\mu\,\mathbb{P}(N = n) = \mu\sum_{n\ge0} n\,\mathbb{P}(N = n) = \mu\,\mathbb{E}[N].
+\end{aligned}}
+
+\p{The key step is #{\mathbb{E}[S_N \mid N = n] = \mathbb{E}[S_n \mid N = n] = \mathbb{E}[S_n]}, since #{S_n} and #{\lbrace N = n\rbrace } are independent.}

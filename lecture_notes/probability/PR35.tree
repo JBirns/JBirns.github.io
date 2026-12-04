@@ -1,0 +1,11 @@
+\title{Variance}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{variance} of #{X} is}
+
+##{\operatorname{Var}(X) = \mathbb{E}\big[(X - \mathbb{E}[X])^2\big].}
+
+\p{We have #{\operatorname{Var}(X) \ge 0} (property 1 of #{\mathbb{E}}), with equality if and only if #{\mathbb{P}(X = \mathbb{E}[X]) = 1}.}

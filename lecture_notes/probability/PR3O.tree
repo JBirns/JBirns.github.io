@@ -1,0 +1,13 @@
+\title{Comments on Chebyshev’s inequality}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Danger: what about applying Markov’s inequality to #{|X - \mu|} instead? But #{\mathbb{E}[|X - \mu|]} is less nice than #{\mathbb{E}[(X - \mu)^2]}.}
+
+\ul{
+\li{Chebyshev’s inequality gives better bounds than Markov’s inequality.}
+\li{Note it can apply to all random variables, not just #{\ge 0}.}
+\li{#{\operatorname{Var}(X) < \infty} is a stronger condition than #{\mathbb{E}[X] < \infty}.}
+}

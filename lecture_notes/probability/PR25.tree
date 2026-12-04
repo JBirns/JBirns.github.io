@@ -1,0 +1,14 @@
+\title{Properties of the p.m.f.}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{If #{x \notin \operatorname{Im}(X)} (i.e. #{X(\omega)} never takes value #{x}) then #{p_X(x) = \mathbb{P}(\lbrace \omega \in \Omega : X(\omega) = x\rbrace ) = \mathbb{P}(\varnothing) = 0}.}
+\li{\p{Since the events below are disjoint,}
+##{\begin{aligned}
+\sum_{x\in\operatorname{Im}(X)} p_X(x) &= \sum_{x\in\operatorname{Im}(X)} \mathbb{P}(\lbrace \omega \in \Omega : X(\omega) = x\rbrace ) \\ &= \mathbb{P}\Big(\bigcup_{x\in\operatorname{Im}(X)} \lbrace \omega \in \Omega : X(\omega) = x\rbrace \Big) = \mathbb{P}(\Omega) = 1,
+\end{aligned}}
+\p{since “every #{\omega \in \Omega} gets mapped to \em{some} #{X(\omega) \in \operatorname{Im}(X)}”.}}
+}

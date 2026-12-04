@@ -1,0 +1,11 @@
+\title{Independence of trivial events}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{A} is independent of #{B = \Omega} and of #{C = \varnothing}. More generally, if #{\mathbb{P}(B) = 0} or #{1}, then #{A} is independent of #{B}.}
+
+\proof{
+\p{#{\mathbb{P}(A \cap \Omega) = \mathbb{P}(A) = \mathbb{P}(A)\mathbb{P}(\Omega)}, and #{A \perp\mkern -10mu\perp \varnothing} by \ref{PR1E}. The general statement is an exercise.}
+}

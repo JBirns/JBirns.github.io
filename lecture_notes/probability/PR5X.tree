@@ -1,0 +1,11 @@
+\title{Marginal density}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X = (X_1,\dots,X_n)} have density #{f}. The \em{marginal density} #{f_{X_i}} of #{X_i} is}
+
+##{f_{X_i}(x_i) = \int_{-\infty}^\infty\cdots\int_{-\infty}^\infty f(x_1,\dots,x_n)\prod_{j\ne i}dx_j,}
+
+\p{“the density of #{X_i} viewed as a random variable in itself”.}

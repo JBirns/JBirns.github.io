@@ -1,0 +1,11 @@
+\title{Arbitrarily small reciprocals}
+\taxon{Corollary}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\forall t > 0}, #{\exists n \in \mathbb{N}} with #{\frac1n < t}.}
+
+\proof{
+\p{Given #{t > 0}, by \ref{NS2Z}, there exists #{n \in \mathbb{N}} such that #{n > \frac1t}. Hence #{\frac1n < t}.}
+}

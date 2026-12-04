@@ -1,0 +1,15 @@
+\title{Covariance matrix}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Write #{\mu = \mathbb{E}[X] \in \mathbb{R}^n}. The \em{covariance matrix} is}
+
+##{V = \big(\operatorname{Cov}(X_i,X_j)\big)_{i,j=1}^n \in \mathbb{R}^n \times \mathbb{R}^n,}
+
+\p{i.e. for #{n = 2},}
+
+##{V = \begin{pmatrix} \operatorname{Var}(X) & \operatorname{Cov}(X,Y) \\ \operatorname{Cov}(Y,X) & \operatorname{Var}(Y) \end{pmatrix},}
+
+\p{so #{V} is symmetric. In fact, #{u^TX \sim N(u^T\mu, u^TVu)}.}

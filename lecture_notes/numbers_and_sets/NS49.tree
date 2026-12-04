@@ -1,0 +1,18 @@
+\title{Polynomials are Lipschitz on #{\lbrack 0,1\rbrack}}
+\taxon{Lemma}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{(Fact A.) For any polynomial #{p}, there exists a constant #{K} such that #{|p(x) - p(y)| \le K|x - y|} for all #{0 \le x, y \le 1}.}
+
+\proof{
+\p{Suppose #{p(x) = a_dx^d + a_{d-1}x^{d-1} + \dots + a_1x + a_0}. Then}
+
+##{\begin{aligned}
+p(x) - p(y) &= a_d(x^d - y^d) + a_{d-1}(x^{d-1} - y^{d-1}) + \dots + a_1(x - y) \\
+&= (x - y)\big[a_d(x^{d-1} + x^{d-2}y + \dots + y^{d-1}) + \dots + a_1\big],
+\end{aligned}}
+
+\p{so #{|p(x) - p(y)| \le |x - y|\big[|a_d| + |a_{d-1}| + \dots + |a_1|\big]d}.}
+}

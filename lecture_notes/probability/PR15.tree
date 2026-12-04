@@ -1,0 +1,11 @@
+\title{Counting with inclusion–exclusion}
+\taxon{Corollary}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Take the uniform probability measure on #{\Omega}, #{|\Omega| < \infty}, i.e. #{\mathbb{P}(A) = \frac{|A|}{|\Omega|}} for all #{A \subseteq \Omega}. Then for all #{A_1,\dots,A_n \subseteq \Omega},}
+
+##{|A_1 \cup \dots \cup A_n| = \sum_{k=1}^n (-1)^{k+1} \sum_{i_1<\dots<i_k} |A_{i_1} \cap \dots \cap A_{i_k}|,}
+
+\p{and similarly for the Bonferroni inequalities.}

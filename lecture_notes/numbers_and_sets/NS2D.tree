@@ -1,0 +1,11 @@
+\title{Wilson’s theorem}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p} be prime. Then #{(p-1)! \equiv -1 \bmod p}.}
+
+\proof{
+\p{True for #{p = 2}, so we may assume #{p > 2}. Note that the units modulo #{p} come in pairs whose product is #{1}, together with some elements that are self-inverse, i.e. #{x} such that #{x \cdot x \equiv 1 \bmod p}. But by \ref{NS2B}, the only elements of #{\mathbb{Z}_p} that are self-inverse are #{+1} and #{-1}, so the remaining #{p - 3} elements of #{\mathbb{Z}_p} come in inverse pairs. [For example, when #{p = 11}, the pairs are #{\lbrace 2,6\rbrace }, #{\lbrace 3,4\rbrace }, #{\lbrace 5,9\rbrace }, #{\lbrace 7,8\rbrace } among #{1, 2, \dots, 10}.] Hence #{(p-1)!} is the product of #{\frac{p-3}{2}} pairs of inverses together with #{+1} and #{-1}, so #{(p-1)! \equiv -1 \bmod p}.}
+}

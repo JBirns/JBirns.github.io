@@ -1,0 +1,7 @@
+\title{Invertible function}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We say #{f\colon A \to B} is \em{invertible} if #{\exists g\colon B \to A} such that #{g \circ f = \operatorname{id}_A} and #{f \circ g = \operatorname{id}_B}.}

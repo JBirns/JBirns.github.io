@@ -1,0 +1,11 @@
+\title{Power set}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For any set #{X}, we can form the \em{power set} #{\mathcal{P}(X)} consisting of all subsets of #{X}, that is,}
+
+##{\mathcal{P}(X) = \lbrace Y : Y \subseteq X\rbrace .}
+
+\p{For example, if #{X = \lbrace 1,2\rbrace }, then #{\mathcal{P}(X) = \lbrace \varnothing, \lbrace 1\rbrace , \lbrace 2\rbrace , \lbrace 1,2\rbrace \rbrace }.}

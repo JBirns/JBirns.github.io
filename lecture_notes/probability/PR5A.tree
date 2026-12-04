@@ -1,0 +1,11 @@
+\title{Memoryless property}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{(Conditional probability works as before.) Let #{X \sim \operatorname{Exp}(\lambda)} and #{s, t > 0}. Then}
+
+##{\mathbb{P}(X \ge s + t \mid X \ge s) = \frac{\mathbb{P}(X \ge s+t)}{\mathbb{P}(X \ge s)} = \frac{e^{-\lambda(s+t)}}{e^{-\lambda s}} = e^{-\lambda t} = \mathbb{P}(X \ge t).}
+
+\p{Exercise: #{X} memoryless (a continuous random variable with a density) #{\iff X \sim \operatorname{Exp}(\lambda)}.}

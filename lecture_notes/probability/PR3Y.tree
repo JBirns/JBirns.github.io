@@ -1,0 +1,13 @@
+\title{Random walk}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X_n)_{n\ge1}} be IID random variables and #{S_n = x_0 + X_1 + \dots + X_n}. Then #{(S_0, S_1, S_2, \dots)} is a random process called a \em{random walk} started from #{x_0}.}
+
+\p{The main example in our course is the \em{simple random walk} (SRW) on #{\mathbb{Z}}:}
+
+##{\mathbb{P}(X_i = +1) = p, \qquad \mathbb{P}(X_i = -1) = q = 1 - p,}
+
+\p{with #{x_0 \in \mathbb{Z}} (often #{x_0 = 0}).}

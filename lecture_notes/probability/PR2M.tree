@@ -1,0 +1,11 @@
+\title{Expectation of a non-negative random variable}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(\Omega, \mathcal{F}, \mathbb{P})} be a probability space and #{X} a discrete random variable. For now, suppose #{X} only takes non-negative values, “#{X \ge 0}”. The \em{expectation} of #{X} (or \em{expected value}, or \em{mean}) is}
+
+##{\mathbb{E}[X] = \sum_{x\in\operatorname{Im}(X)} x\,\mathbb{P}(X = x) \quad \Big(= \sum_{\omega\in\Omega} X(\omega)\,\mathbb{P}(\lbrace \omega\rbrace )\Big).}
+
+\p{The first form is the best definition; the second is useful in proofs. It is “the average of the values taken by #{X}, weighted by #{p_X}”.}

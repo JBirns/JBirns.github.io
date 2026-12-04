@@ -1,0 +1,18 @@
+\title{Composition is associative}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Given #{f\colon A \to B}, #{g\colon B \to C}, #{h\colon C \to D}, we have #{h \circ (g \circ f) = (h \circ g) \circ f}.}
+
+\proof{
+\p{For every #{x \in A},}
+
+##{\begin{aligned}
+(h \circ (g \circ f))(x) &= h((g \circ f)(x)) = h(g(f(x))), \\
+((h \circ g) \circ f)(x) &= h \circ g(f(x)) = h(g(f(x))).
+\end{aligned}}
+
+\p{We may therefore drop the brackets and write #{h \circ g \circ f} without ambiguity.}
+}

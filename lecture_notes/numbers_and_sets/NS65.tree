@@ -1,0 +1,11 @@
+\title{Subsets of #{\mathbb{N}} are countable}
+\taxon{Lemma}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Any subset of #{\mathbb{N}} is countable.}
+
+\proof{
+\p{If #{S \subseteq \mathbb{N}} is non-empty, by WOP there is a least element #{s_1 \in S}. If #{S \setminus \lbrace s_1\rbrace  \ne \varnothing}, by WOP there is a least element #{s_2 \in S \setminus \lbrace s_1\rbrace }. If #{S \setminus \lbrace s_1, s_2\rbrace  \ne \varnothing}, … If at some point this process stops, then #{S = \lbrace s_1, s_2, \dots, s_n\rbrace } is finite. If it goes on forever, the map #{g\colon \mathbb{N} \to S} given by #{g(n) = s_n} is well defined and injective. It is also surjective because if #{k \in S}, then #{k \in \mathbb{N}}, and there are fewer than #{k} elements of #{S} less than #{k}, so #{k = s_n} for some #{n \le k}.}
+}

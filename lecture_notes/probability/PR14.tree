@@ -1,0 +1,34 @@
+\title{Bonferroni inequalities}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{What if we truncate the inclusion–exclusion principle? Recall the union bound #{\mathbb{P}(\bigcup A_i) \le \sum \mathbb{P}(A_i)} (countable sub-additivity). In general,}
+
+##{\begin{aligned}
+\mathbb{P}\Big(\bigcup_{i=1}^n A_i\Big) &\le \sum_{k=1}^r (-1)^{k+1} \sum_{i_1<\dots<i_k} \mathbb{P}(A_{i_1} \cap \dots \cap A_{i_k}), \quad r \text{ odd}, \\
+\mathbb{P}\Big(\bigcup_{i=1}^n A_i\Big) &\ge \sum_{k=1}^r (-1)^{k+1} \sum_{i_1<\dots<i_k} \mathbb{P}(A_{i_1} \cap \dots \cap A_{i_k}), \quad r \text{ even}.
+\end{aligned}}
+
+\p{When is it good to truncate at, e.g., #{r = 2}?}
+
+\proof{
+\p{Induction on #{r} and #{n}. Take #{r} odd. Then}
+
+##{\mathbb{P}\Big(\bigcup_{i=1}^n A_i\Big) = \mathbb{P}\Big(\bigcup_{i=1}^{n-1} A_i\Big) + \mathbb{P}(A_n) - \mathbb{P}\Big(\bigcup_{i=1}^{n-1} (A_i \cap A_n)\Big).}
+
+\p{By induction on #{n},}
+
+##{\mathbb{P}\Big(\bigcup_{i=1}^{n-1} A_i\Big) \le \sum_{\substack{J \subseteq \lbrace 1,\dots,n-1\rbrace \\ 1\le |J| \le r}} (-1)^{|J|+1}\, \mathbb{P}\Big(\bigcap_{i\in J} A_i\Big),}
+
+\p{and by induction on #{r}, applying the Bonferroni inequality to the #{A_i \cap A_n},}
+
+##{\mathbb{P}\Big(\bigcup_{i=1}^{n-1} (A_i \cap A_n)\Big) \ge \sum_{\substack{J \subseteq \lbrace 1,\dots,n-1\rbrace \\ 1\le |J| \le r-1}} (-1)^{|J|+1}\, \mathbb{P}\Big(\bigcap_{i\in J\cup\lbrace n\rbrace } A_i\Big),}
+
+\p{since #{J} does not include #{n} and we must have maximum size of #{r}. The same rearranging as before (#{(*)} from the proof of \ref{PR12}) gives}
+
+##{\mathbb{P}\Big(\bigcup_{i=1}^n A_i\Big) \le \sum_{\substack{I \subseteq \lbrace 1,\dots,n\rbrace \\ 1\le |I| \le r}} (-1)^{|I|+1}\, \mathbb{P}\Big(\bigcap_{i\in I} A_i\Big).}
+
+\p{The case #{r} even is similar.}
+}

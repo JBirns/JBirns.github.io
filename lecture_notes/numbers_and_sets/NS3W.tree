@@ -1,0 +1,15 @@
+\title{#{\sum \frac1{n^2}} converges}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{a_n = \frac1{n^2}}. Then}
+
+##{S_{2^k - 1} = 1 + \underbrace{\frac1{2^2} + \frac1{3^2}}_{\le 2 \cdot \frac1{2^2}} + \underbrace{\frac1{4^2} + \frac1{5^2} + \frac1{6^2} + \frac1{7^2}}_{\le 4 \cdot \frac1{4^2}} + \dots + \frac{1}{(2^k - 1)^2}.}
+
+\p{In general,}
+
+##{\frac{1}{(2^m)^2} + \frac{1}{(2^m + 1)^2} + \dots + \frac{1}{(2^{m+1} - 1)^2} \le \frac{2^m}{(2^m)^2} = \frac{1}{2^m}.}
+
+\p{So #{S_{2^k - 1} \le 1 + \frac12 + \frac1{2^2} + \dots + \frac{1}{2^{k-1}} < 2} (e.g. by \ref{NS3U}). By \ref{NS3N}, #{\sum_{n=1}^\infty \frac1{n^2}} converges, as its partial sums are increasing and bounded above. In fact #{\sum_{n=1}^\infty \frac1{n^2} = \frac{\pi^2}{6}}.}

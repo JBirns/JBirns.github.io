@@ -1,0 +1,11 @@
+\title{Positivity of expectation}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be discrete. If #{X \ge 0}, then #{\mathbb{E}[X] \ge 0}, with equality if and only if #{\mathbb{P}(X = 0) = 1}.}
+
+\proof{
+\p{#{\mathbb{E}[X] = \sum_{x\in\operatorname{Im}(X),\, x\ne0} x\,\mathbb{P}(X = x)}, a sum of non-negative terms.}
+}

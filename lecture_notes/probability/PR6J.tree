@@ -1,0 +1,15 @@
+\title{Consequences of convergence in distribution}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\p{\strong{(i)} If #{X} is a constant #{c}, then #{X_n \xrightarrow{d} X} is equivalent to: for all #{\varepsilon > 0},}
+##{\mathbb{P}(|X_n - c| > \varepsilon) \to 0 \quad\text{as } n \to \infty,}
+\p{“convergence in probability to a constant”.}}
+\li{\p{\strong{(ii)} If #{X} is a continuous random variable and #{X_n \xrightarrow{d} X}, then}
+##{\mathbb{P}(a \le X_n \le b) \to \mathbb{P}(a \le X \le b) \quad \forall a, b \in [-\infty,\infty].}}
+}
+
+\p{Warning: this does not say that \em{densities} converge; e.g. in \ref{PR6H} there is no density since #{X_n} is discrete.}

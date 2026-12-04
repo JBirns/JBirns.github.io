@@ -1,0 +1,18 @@
+\title{Arbitrary unions and intersections}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{A_1, A_2, A_3, \dots} are sets, then}
+
+##{\begin{aligned}
+\bigcap_{n=1}^\infty A_n &= A_1 \cap A_2 \cap A_3 \cap \dots = \lbrace x : x \in A_n\; \forall n \in \mathbb{N}\rbrace , \\
+\bigcup_{n=1}^\infty A_n &= A_1 \cup A_2 \cup A_3 \cup \dots = \lbrace x : x \in A_n \text{ for some } n \in \mathbb{N}\rbrace .
+\end{aligned}}
+
+\p{Warning: #{\bigcup_{n=1}^\infty A_n} is \em{not} the “limit” of anything!}
+
+\p{More generally, given an index set #{I} and a collection of sets #{A_i} indexed by #{I}, we write}
+
+##{\bigcap_{i\in I}A_i = \lbrace x : x \in A_i\; \forall i \in I\rbrace  \quad\text{and}\quad \bigcup_{i\in I}A_i = \lbrace x : x \in A_i \text{ for some } i \in I\rbrace .}

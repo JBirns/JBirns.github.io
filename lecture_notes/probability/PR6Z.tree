@@ -1,0 +1,13 @@
+\title{Equality in Jensen’s inequality}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{f} is \em{strictly} convex: for all #{t \in (0,1)} and all #{x \ne y},}
+
+##{f\big(tx + (1-t)y\big) < tf(x) + (1-t)f(y).}
+
+\p{Then equality holds in Jensen’s inequality \em{only} if #{X = \mathbb{E}[X]} with probability #{1}, i.e. #{X} is a constant random variable.}
+
+\p{Informal comment: Jensen’s inequality #{\ge} most other inequalities!}

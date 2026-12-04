@@ -1,0 +1,11 @@
+\title{Non-example: entries of a random permutation}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(\sigma(1), \dots, \sigma(n))} be uniform in #{\Sigma_n}. Then #{\sigma(1)} and #{\sigma(2)} are \em{not} independent. It suffices to find #{i_1, i_2} such that}
+
+##{\mathbb{P}(\sigma(1) = i_1, \sigma(2) = i_2) \ne \mathbb{P}(\sigma(1) = i_1)\,\mathbb{P}(\sigma(2) = i_2).}
+
+\p{For example, #{\mathbb{P}(\sigma(1) = 1, \sigma(2) = 1) = 0 \ne \mathbb{P}(\sigma(1) = 1)\,\mathbb{P}(\sigma(2) = 1) = \frac{1}{n^2}}.}

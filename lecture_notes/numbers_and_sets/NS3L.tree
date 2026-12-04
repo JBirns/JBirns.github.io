@@ -1,0 +1,11 @@
+\title{Convergent sequences are bounded}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A convergent sequence is bounded.}
+
+\proof{
+\p{If #{a_n \to \ell} as #{n \to \infty}, then there exists #{N \in \mathbb{N}} such that #{\forall n \ge N}, #{|a_n - \ell| < 1}. Hence #{|a_n| \le \max\lbrace |a_1|, |a_2|, \dots, |a_{N-1}|, |\ell| + 1\rbrace }.}
+}

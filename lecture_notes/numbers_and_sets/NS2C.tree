@@ -1,0 +1,7 @@
+\title{Roots of polynomials over #{\mathbb{Z}_p}}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{More generally, a nonzero polynomial of degree #{k} over #{\mathbb{Z}_p} has at most #{k} roots in #{\mathbb{Z}_p}.}

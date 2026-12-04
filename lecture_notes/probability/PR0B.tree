@@ -1,0 +1,16 @@
+\title{Complement rule}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\mathbb{P}(A^c) = 1 - \mathbb{P}(A)}.}
+
+\proof{
+\p{#{A} and #{A^c} are disjoint and #{A \cup A^c = \Omega}, so}
+
+##{\begin{aligned}
+\mathbb{P}(A) + \mathbb{P}(A^c) &= \mathbb{P}(\Omega) && \text{by axiom (P3)} \\
+&= 1 && \text{by axiom (P2)}.
+\end{aligned}}
+}

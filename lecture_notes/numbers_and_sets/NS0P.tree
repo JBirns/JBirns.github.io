@@ -1,0 +1,7 @@
+\title{Minimal counterexamples}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{WOP enables us to prove #{P(n)} is true #{\forall n \in \mathbb{N}} as follows: if not, then there exists a minimal counterexample, and we may try to derive a contradiction.}

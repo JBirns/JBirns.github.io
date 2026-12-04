@@ -1,0 +1,13 @@
+\title{MGFs in #{\mathbb{R}^n}}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Recap of MGFs in 1D: the distribution of #{X \in \mathbb{R}} is determined by the function #{m_X(\theta) = \mathbb{E}[e^{\theta X}]}, #{\theta \in (-\varepsilon,\varepsilon)}.}
+
+\p{MGF in #{\mathbb{R}^n}: the distribution of #{X \in \mathbb{R}^n} is determined by}
+
+##{m_X(u) = \mathbb{E}[e^{u^TX}], \qquad u \in (-\varepsilon,\varepsilon)^n,}
+
+\p{which is like the MGF of #{u^TX} with #{\theta = 1}.}

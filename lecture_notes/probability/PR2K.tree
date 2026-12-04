@@ -1,0 +1,25 @@
+\title{Poisson limit of binomials}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_n \sim \operatorname{Bin}(n, \lambda /n)}. Then for each fixed #{k},}
+
+##{\mathbb{P}(X_n = k) \xrightarrow{n\to\infty} e^{-\lambda}\frac{\lambda^k}{k!}.}
+
+\proof{
+##{\mathbb{P}(X_n = k) = \binom{n}{k}\Big(\frac{\lambda}{n}\Big)^k\Big(1 - \frac{\lambda}{n}\Big)^{n-k}.}
+
+\p{Fix #{k} and let #{n \to \infty}:}
+
+##{\mathbb{P}(X_n = k) = \underbrace{\frac{n!}{n^k (n-k)!}}_{\to 1} \times \frac{\lambda^k}{k!} \times \underbrace{\Big(1 - \frac{\lambda}{n}\Big)^n}_{\to e^{-\lambda}} \times \underbrace{\Big(1 - \frac{\lambda}{n}\Big)^{-k}}_{\to 1},}
+
+\p{where}
+
+##{\begin{aligned}
+\frac{n!}{n^k(n-k)!} &= \frac{n \times (n-1) \times \dots \times (n-k+1)}{n^k} \\ &= 1 \times \Big(1 - \frac1n\Big) \times \Big(1 - \frac2n\Big) \times \dots \times \Big(1 - \frac{k-1}{n}\Big) \to 1.
+\end{aligned}}
+
+\p{Hence #{\mathbb{P}(X_n = k) \to e^{-\lambda}\frac{\lambda^k}{k!}}.}
+}

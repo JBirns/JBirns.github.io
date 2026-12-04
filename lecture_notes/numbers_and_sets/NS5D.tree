@@ -1,0 +1,13 @@
+\title{Further examples of functions}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\strong{(1)} [(i)] For any set #{X}, we have an \em{identity function} #{\operatorname{id}_X\colon X \to X}, #{x \mapsto x}.}
+\li{\strong{(2)} [(ii)] Given a set #{X} and #{A \subseteq X}, we have the \em{indicator function} (or \em{characteristic function}) of #{A}, #{\mathbf{1}_A\colon X \to \lbrace 0,1\rbrace }, #{x \mapsto 1} if #{x \in A} and #{0} if #{x \notin A} (sometimes written #{\chi_A}).}
+\li{\strong{(3)} [(iii)] A sequence of reals #{x_1, x_2, \dots} is a function #{\mathbb{N} \to \mathbb{R}}, #{n \mapsto x_n}.}
+\li{\strong{(4)} [(iv)] The operation #{+} on #{\mathbb{N}} is a function #{\mathbb{N} \times \mathbb{N} \to \mathbb{N}}, #{(a,b) \mapsto a + b}.}
+\li{\strong{(5)} [(v)] A set #{X} has size #{n} iff there is a bijection #{\lbrace 1, 2, \dots, n\rbrace  \to X = \lbrace a_1, \dots, a_n\rbrace }, #{i \mapsto a_i}.}
+}

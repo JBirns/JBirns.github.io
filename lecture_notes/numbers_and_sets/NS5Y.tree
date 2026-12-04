@@ -1,0 +1,11 @@
+\title{Quotient}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Given an equivalence relation #{R} on a set #{X}, the \em{quotient} of #{X} by #{R} is}
+
+##{X/R = \lbrace [x] : x \in X\rbrace .}
+
+\p{For example, in (7), #{X/R} has size #{5}; in (1), #{X/R} has size #{10}. In fact, this explains why we sometimes write #{\mathbb{Z}/5\mathbb{Z}} instead of #{\mathbb{Z}_5}. The map #{q\colon X \to X/R}, #{x \mapsto [x]} is the \em{quotient map} (or \em{projection map}).}

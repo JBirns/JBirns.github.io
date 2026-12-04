@@ -1,0 +1,16 @@
+\title{Median}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a continuous random variable. The \em{median} of #{X} is the number #{m} such that #{\mathbb{P}(X \le m) = \mathbb{P}(X \ge m) = \frac12}, i.e.}
+
+##{\int_{-\infty}^m f_X(x)\,dx = \int_m^\infty f_X(x)\,dx = \frac12.}
+
+\p{Comments:}
+
+\ul{
+\li{For #{X \sim N(\mu,\sigma^2)}, and other distributions symmetric about their mean, the median is #{m = \mathbb{E}[X]}.}
+\li{Sometimes #{|X - m|} is better than #{|X - \mu|} for interpretation.}
+}

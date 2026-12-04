@@ -1,0 +1,29 @@
+\title{Logical connectives}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{A} and #{B} are assertions, we can (but usually don’t) write #{A \wedge B} for “#{A} AND #{B}”, #{A \vee B} for “#{A} OR #{B}”, and #{\neg A} for “NOT #{A}”. The truth of these assertions depends on the truth of #{A} and #{B}, summarised in the \em{truth table}:}
+
+##{\begin{array}{cc|c|c}
+A & B & A \wedge B & A \vee B \\ \hline
+F & F & F & F \\
+F & T & F & T \\
+T & F & F & T \\
+T & T & T & T
+\end{array}
+\qquad
+\begin{array}{c|c}
+A & \neg A \\ \hline
+T & F \\
+F & T
+\end{array}
+\qquad
+\begin{array}{cc|c}
+A & B & A \implies B \\ \hline
+F & F & T \\
+F & T & T \\
+T & F & F \\
+T & T & T
+\end{array}}

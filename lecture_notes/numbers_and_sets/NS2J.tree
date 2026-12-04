@@ -1,0 +1,15 @@
+\title{RSA scheme}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{(Rivest, Shamir, Adleman.) I think of two large primes #{p, q}. Let #{n = pq}, and pick an \em{encoding exponent} #{e} coprime to #{\varphi(n) = (p-1)(q-1)}. I publish the pair #{(n, e)}.}
+
+\p{To send me a message (i.e. a sequence of numbers) you chop it into pieces (numbers) #{M < n} and send me #{M^e \bmod n}, computed quickly by repeated squaring (a product of squares, e.g. #{4 + 2 + 1 = 7}).}
+
+\p{To decrypt, I work out #{d} such that #{ed \equiv 1 \bmod \varphi(n)}. Then I compute}
+
+##{(M^e)^d = M^{k\varphi(n)+1} \equiv M \bmod n}
+
+\p{for some #{k \in \mathbb{Z}}, by Fermat–Euler.}

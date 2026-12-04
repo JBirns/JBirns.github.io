@@ -1,0 +1,17 @@
+\title{Exponential distribution}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For #{\lambda > 0}, #{X \sim \operatorname{Exp}(\lambda)} if}
+
+##{f_X(x) = \begin{cases} \lambda e^{-\lambda x} & x > 0, \\ 0 & \text{otherwise}. \end{cases}}
+
+\p{Check: (i) #{f_X \ge 0}; (ii) #{\int_0^\infty f_X(x)\,dx = [-e^{-\lambda x}]_0^\infty = 1}. Then}
+
+##{F_X(x) = \mathbb{P}(X \le x) = \int_0^x \lambda e^{-\lambda u}\,du = 1 - e^{-\lambda x}.}
+
+\p{Remember: #{\mathbb{P}(X \ge x) = 1 - F_X(x) + \underbrace{\mathbb{P}(X = x)}_{0} = e^{-\lambda x}}.}
+
+\p{This is the “limit of a (rescaled) geometric distribution”, and a good way to model \em{arrival times}: “how long to wait before something happens”. There is a link to Poisson usage (Part II Applied Probability).}

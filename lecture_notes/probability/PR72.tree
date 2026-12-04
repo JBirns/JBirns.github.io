@@ -1,0 +1,17 @@
+\title{Inverse transform sampling}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a continuous random variable with CDF #{F}. If #{U \sim U[0,1]}, then}
+
+##{Y = F^{-1}(U) \sim X.}
+
+\proof{
+\p{The goal is to find the CDF of #{Y}:}
+
+##{\mathbb{P}(Y \le x) = \mathbb{P}\big(F^{-1}(U) \le x\big) = \mathbb{P}\big(U \le F(x)\big) = F(x).}
+
+\p{So the CDF of #{Y} equals the CDF of #{X}, and #{Y \sim X}.}
+}

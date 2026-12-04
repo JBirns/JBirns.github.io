@@ -1,0 +1,11 @@
+\title{Monotone convergence}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Every bounded monotonic sequence converges.}
+
+\proof{
+\p{Suppose #{(a_n)} is increasing. Then the set #{\lbrace a_n : n \ge 1\rbrace } is non-empty and is bounded above (because #{(a_n)} is bounded), so it has a supremum #{\ell}, say. Given #{\varepsilon > 0}, #{\ell - \varepsilon} is not an upper bound for #{\lbrace a_n : n \ge 1\rbrace }, so there exists #{N \in \mathbb{N}} with #{a_N > \ell - \varepsilon}, and hence (as #{(a_n)} is increasing) #{a_n > \ell - \varepsilon} for all #{n \ge N}. Thus #{\ell - \varepsilon < a_n \le \ell} for all #{n \ge N}. Hence #{\forall n \ge N}, #{|a_n - \ell| < \varepsilon}, so #{a_n \to \ell}. The decreasing case is similar.}
+}

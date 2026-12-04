@@ -1,0 +1,24 @@
+\title{#{-1} as a square modulo #{p}}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p} be an odd prime. Then #{-1} is a square mod #{p \iff p \equiv 1 \bmod 4}.}
+
+\proof{
+\p{Suppose #{p \equiv 1 \bmod 4}. By Wilson’s theorem,}
+
+##{\begin{aligned}
+-1 \equiv (p-1)! &\equiv 1 \cdot 2 \cdot 3\cdots\Big(\frac{p-1}{2}\Big)\Big(-\frac{p-1}{2}\Big)\cdots(-3)(-2)(-1) \bmod p \\
+&\equiv (-1)^{(p-1)/2}\Big(\Big(\frac{p-1}{2}\Big)!\Big)^2 \bmod p.
+\end{aligned}}
+
+\p{But if #{p = 4k+1} for some #{k \in \mathbb{Z}}, then #{-1 \equiv (-1)^{2k}\big((2k)!\big)^2\; (p)}. So #{-1} is a square #{(p)}.}
+
+\p{Suppose on the other hand that #{p \equiv -1\; (4)}, i.e. #{p = 4k+3}, #{k \in \mathbb{Z}}. If #{-1} were a square mod #{p}, i.e. if there were #{z \in \mathbb{Z}} such that #{z^2 \equiv -1 \bmod p}, then by Fermat’s little theorem,}
+
+##{z^{p-1} \equiv 1 \equiv z^{4k+2} \equiv (z^2)^{2k+1} \equiv (-1)^{2k+1} \equiv -1 \bmod p,}
+
+\p{a contradiction.}
+}

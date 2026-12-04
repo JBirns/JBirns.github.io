@@ -1,0 +1,11 @@
+\title{Cantor’s theorem}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In fact, the first proof of \ref{NS6K} shows the following: for any set #{X}, there is no bijection between #{X} and #{\mathcal{P}(X)}.}
+
+\proof{
+\p{Given any function #{f\colon X \to \mathcal{P}(X)}, we shall show that #{f} is not a surjection. Indeed, let #{S = \lbrace x \in X : x \notin f(x)\rbrace }. Then #{S} does not belong to the image of #{f}, since #{\forall x \in X}, #{S} and #{f(x)} differ in the element #{x}, and thus #{S \ne f(x)}.}
+}

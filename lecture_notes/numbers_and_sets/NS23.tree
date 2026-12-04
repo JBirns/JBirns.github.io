@@ -1,0 +1,9 @@
+\title{Chinese remainder theorem for several moduli}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\ref{NS22} can be extended, by induction, to more than two moduli: if #{m_1, m_2, \dots, m_k} are pairwise coprime, then for all #{a_1, a_2, \dots, a_k \in \mathbb{Z}}, there exists #{x \in \mathbb{Z}} such that}
+
+##{x \equiv a_1\; (m_1), \quad x \equiv a_2\; (m_2), \quad \dots, \quad x \equiv a_k\; (m_k).}

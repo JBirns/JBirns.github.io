@@ -1,0 +1,9 @@
+\title{Extinction probability}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The key event of interest is #{\lbrace Z_n = 0\rbrace }, “extinct by generation #{n}”; write #{q_n = \mathbb{P}(Z_n = 0)}. The \em{extinction probability} is}
+
+##{q = \mathbb{P}(Z_n = 0 \text{ for some } n \ge 1) \quad (= \mathbb{P}(\text{total population size is finite})).}

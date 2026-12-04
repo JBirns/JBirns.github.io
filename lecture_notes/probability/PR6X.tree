@@ -1,0 +1,7 @@
+\title{Second derivative test for convexity}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{f} is twice differentiable, then #{f} is convex #{\iff f''(x) \ge 0} for all #{x}. For example, #{f(x) = \frac1x} is convex on #{(0,\infty)} and concave on #{(-\infty,0)}.}

@@ -1,0 +1,11 @@
+\title{Binomial distribution}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{(“Toss a coin #{n} times, count the number of heads”.) #{X \sim \operatorname{Bin}(n,p)}, #{n \in \mathbb{Z}^+}, #{p \in [0,1]}, if #{\operatorname{Im}(X) = \lbrace 0,1,\dots,n\rbrace } and}
+
+##{p_X(k) = \mathbb{P}(X = k) = \binom{n}{k} p^k (1-p)^{n-k}.}
+
+\p{Check: #{\sum_{k=0}^n p_X(k) = \big(p + (1-p)\big)^n = 1}.}

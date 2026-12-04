@@ -1,0 +1,9 @@
+\title{Idea: Taylor expansion of the MGF}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Expand #{m_X(\theta)} as a Taylor series around #{0}:}
+
+##{m_X(\theta) = 1 + m_X'(0)\theta + \frac{m_X''(0)}{2!}\theta^2 + \dots = 1 + \theta\,\mathbb{E}[X] + \tfrac12\mathbb{E}[X^2]\theta^2 + o(\theta^2).}

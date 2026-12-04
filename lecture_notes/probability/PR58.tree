@@ -1,0 +1,15 @@
+\title{Uniform distribution}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{X \sim U[a,b]} (#{a, b \in \mathbb{R}}, #{a < b}) if}
+
+##{f_X(x) = \begin{cases} \dfrac{1}{b-a} & x \in [a,b], \\ 0 & \text{otherwise}, \end{cases}}
+
+\p{whose integral from #{-\infty} to #{\infty} is #{1}. Then}
+
+##{F_X(x) = \int_a^x f_X(u)\,du = \frac{x-a}{b-a} \quad\text{for } a \le x \le b.}
+
+\p{Q: is this a “limit of discrete uniform random variables”?}

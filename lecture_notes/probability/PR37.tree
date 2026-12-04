@@ -1,0 +1,18 @@
+\title{Variance under scaling and shifting}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{\lambda, c \in \mathbb{R}}:}
+
+\ul{
+\li{#{\operatorname{Var}(\lambda X) = \lambda^2\operatorname{Var}(X)};}
+\li{#{\operatorname{Var}(X + c) = \operatorname{Var}(X)}.}
+}
+
+\proof{
+\p{For the second, #{\mathbb{E}[X + c] = \mu + c}, so}
+
+##{\operatorname{Var}(X + c) = \mathbb{E}\big[(X + c - (\mu + c))^2\big] = \mathbb{E}[(X - \mu)^2] = \operatorname{Var}(X).}
+}

@@ -1,0 +1,24 @@
+\title{#{\mathbb{R}} is uncountable}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\mathbb{R}} is uncountable.}
+
+\proof{
+\p{If #{\mathbb{R}} were countable, we would be able to list all the reals as #{r_1, r_2, r_3, \dots}. Write #{r_n} in decimal form in some way:}
+
+##{\begin{aligned}
+r_1 &= n_1.d_{11}d_{12}d_{13}\ldots \\
+r_2 &= n_2.d_{21}d_{22}d_{23}\ldots \\
+r_3 &= n_3.d_{31}d_{32}d_{33}\ldots \\
+&\; \; \vdots
+\end{aligned}}
+
+\p{Define #{r = 0.d_1d_2d_3\ldots} by}
+
+##{d_n = \begin{cases} 1 & \text{if } d_{nn} \ne 1, \\ 2 & \text{if } d_{nn} = 1. \end{cases}}
+
+\p{This #{r} has only one decimal expansion and is not on our list (because #{\forall n \in \mathbb{N}}, #{r \ne r_n}). This contradicts the assumption that #{\mathbb{R}} is countable.}
+}

@@ -1,0 +1,7 @@
+\title{Sequence}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A \em{sequence} is an enumerated collection of objects in which repetitions are allowed and order matters. We write #{a_1, a_2, a_3, \dots} or #{(a_n)_{n=1}^\infty}.}

@@ -1,0 +1,7 @@
+\title{Concave function}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{f} is \em{concave} if #{-f} is convex: chords lie below the curve.}

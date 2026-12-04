@@ -1,0 +1,7 @@
+\title{Uniqueness of factorisation?}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Can a number have more than one factorisation into primes? Our proof of \ref{NS0Y} does not give uniqueness. Clearly #{21 = 3 \cdot 7} is unique. What about #{295869 = 3 \cdot 7 \cdot 73 \cdot 193}? Why is #{9049 \cdot 40099 \ne 6701 \cdot 54151}? We shall need \ref{NS1F}: if #{p} is a prime and #{p \mid ab} then #{p \mid a} or #{p \mid b}.}

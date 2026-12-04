@@ -1,0 +1,16 @@
+\title{Simple random walk}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+##{\Omega = \big\lbrace (X_0, X_1, \dots, X_n) : X_0 = 0,\; |X_k - X_{k-1}| = 1,\; k = 1,\dots,n\big\rbrace , \qquad |\Omega| = 2^n.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.55]
+\draw[->] (0,-2.2) -- (0,2.2);
+\draw[->] (0,0) -- (10,0);
+\draw[thick] (0,0) -- (1,1) -- (2,0) -- (3,-1) -- (4,0) -- (5,-1) -- (6,-2) -- (7,-1) -- (8,0) -- (9,1) -- (10,0);
+\foreach \x /\y in {0/0,1/1,2/0,3/-1,4/0,5/-1,6/-2,7/-1,8/0,9/1,10/0} \fill (\x,\y) circle (0.08);
+\node[left] at (0,0) {$0$};
+\node[below] at (10,0) {$n$};
+\end{tikzpicture}}

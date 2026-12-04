@@ -1,0 +1,13 @@
+\title{Mean and variance of a uniform}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{U \sim U[a,b]}. Then}
+
+##{\begin{aligned}
+\mathbb{E}[U] &= \int_a^b x\,\frac{dx}{b-a} = \frac{\frac12b^2 - \frac12a^2}{b-a} = \frac{a+b}{2}, \\
+\mathbb{E}[U^2] &= \int_a^b x^2\,\frac{dx}{b-a} = \frac{\frac13b^3 - \frac13a^3}{b-a} = \frac13(a^2 + ab + b^2), \\
+\operatorname{Var}(U) &= \frac13(a^2 + ab + b^2) - \Big(\frac{a+b}{2}\Big)^2 = \frac{(b-a)^2}{12}.
+\end{aligned}}

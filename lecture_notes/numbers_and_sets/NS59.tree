@@ -1,0 +1,11 @@
+\title{Domain, range and image}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Given #{f\colon A \to B}, we say #{A} is the \em{domain} of #{f} and #{B} is its \em{range}. The \em{image} of #{f} is the set}
+
+##{f(A) = \lbrace f(a) : a \in A\rbrace  = \lbrace b \in B : f(a) = b \text{ for some } a \in A\rbrace .}
+
+\p{The image of #{f} is also denoted #{\operatorname{im}(f)}. For example, if #{f\colon \mathbb{R} \to \mathbb{R}}, #{x \mapsto x^2}, then #{\operatorname{im}(f) = \lbrace y \in \mathbb{R} : y \ge 0\rbrace }.}

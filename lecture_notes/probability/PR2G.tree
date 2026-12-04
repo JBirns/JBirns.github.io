@@ -1,0 +1,13 @@
+\title{Geometric distribution}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{(“Waiting for success”.) #{X \sim \operatorname{Geom}(p)}, #{p \in \lparen 0,1\rbrack }: “toss a coin with #{\mathbb{P}(\text{head}) = p} until a head appears; count how many trials were needed”. Then #{\operatorname{Im}(X) = \lbrace 1,2,\dots\rbrace } and}
+
+##{p_X(k) = \mathbb{P}(X = k) = \mathbb{P}\big((k-1) \text{ failures, then success}\big) = (1-p)^{k-1} p.}
+
+\p{Check:}
+
+##{\sum_{k\ge1} (1-p)^{k-1} p = p \sum_{\ell\ge0} (1-p)^\ell = \frac{p}{1 - (1-p)} = 1.}

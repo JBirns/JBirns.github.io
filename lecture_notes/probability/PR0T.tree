@@ -1,0 +1,7 @@
+\title{Key idea: sandwiching}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The key idea is sandwiching between lower and upper integrals. This is useful here since #{\log x} is increasing and #{\log x} has a nice integral.}

@@ -1,0 +1,33 @@
+\title{Derangements}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Derangements are permutations with no fixed points (e.g. Secret Santa). Let}
+
+##{\begin{aligned}
+\Omega &= \lbrace \text{permutations of } \lbrace 1,\dots,n\rbrace \rbrace , \\
+D &= \lbrace \sigma \in \Omega : \sigma(i) \ne i\; \forall i \in \lbrace 1,\dots,n\rbrace \rbrace .
+\end{aligned}}
+
+\p{Is #{\mathbb{P}(D) = \frac{|D|}{|\Omega|}} large or small (e.g. when #{n \to \infty})?}
+
+\p{For all #{i \in \lbrace 1,\dots,n\rbrace }, let #{A_i = \lbrace \sigma \in \Omega : \sigma(i) = i\rbrace }. Then}
+
+\ul{
+\li{#{D = A_1^c \cap A_2^c \cap \dots \cap A_n^c = \big(\bigcup_{i=1}^n A_i\big)^c};}
+\li{#{\mathbb{P}(A_{i_1} \cap \dots \cap A_{i_k}) = \frac{(n-k)!}{n!}}.}
+}
+
+\p{By the inclusion–exclusion principle,}
+
+##{\begin{aligned}
+\mathbb{P}\Big(\bigcup_{i=1}^n A_i\Big) &= \sum_{k=1}^n (-1)^{k+1} \sum_{i_1<\dots<i_k} \mathbb{P}(A_{i_1} \cap \dots \cap A_{i_k}) \\ &= \sum_{k=1}^n (-1)^{k+1}\binom{n}{k}\frac{(n-k)!}{n!} = \sum_{k=1}^n \frac{(-1)^{k+1}}{k!}.
+\end{aligned}}
+
+\p{So}
+
+##{\mathbb{P}(D) = 1 - \mathbb{P}\Big(\bigcup_{i=1}^n A_i\Big) = 1 - \sum_{k=1}^n \frac{(-1)^{k+1}}{k!} = \sum_{k=0}^n \frac{(-1)^k}{k!},}
+
+\p{and as #{n \to \infty}, #{\mathbb{P}(D) \to e^{-1} \approx 0.37}.}

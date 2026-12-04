@@ -1,0 +1,7 @@
+\title{Reducing to the standard uniform}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Goal: relate #{U \sim U[a,b]} to #{\tilde U \sim U[0,1]}. Write #{U = (b-a)\tilde U + a} and carry all calculations over.}

@@ -1,0 +1,7 @@
+\title{Restricting the sample space}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider #{\Omega' = B} (especially in the finite/countable setting), with #{\mathcal{F}' = \lbrace \text{all subsets of } B\rbrace }. Then #{(\Omega', \mathcal{F}', \mathbb{P}(\,\cdot \mid B))} also satisfies the rules to be a probability space.}

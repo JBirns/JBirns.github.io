@@ -1,0 +1,11 @@
+\title{Gaussian random variable}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A random variable #{X} is \em{Gaussian} if #{X \sim N(\mu,\sigma^2)}.}
+
+\p{Motivation: if #{X}, #{Y} are independent Gaussians, then #{bX + cY} is Gaussian #{(*)}.}
+
+\p{Exercise: there exist joint random variables #{(X,Y)} such that #{X}, #{Y} are both Gaussian, but #{X + Y} is not Gaussian. Q: can we have dependent #{X}, #{Y} such that #{(*)} still holds?}

@@ -1,0 +1,9 @@
+\title{Arithmetic in #{\mathbb{C}}}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\mathbb{C}} obeys all the usual rules of arithmetic. In particular, it obeys (1)–(3) as set out for #{\mathbb{R}}, including that #{\forall z \ne 0}, #{\exists w} such that #{zw = 1}. Indeed, given #{z = a + bi}, note that #{(a + bi)(a - bi) = a^2 + b^2}, so}
+
+##{(a + bi)\frac{a - bi}{a^2 + b^2} = 1.}

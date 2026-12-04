@@ -1,0 +1,22 @@
+\title{Supremum of a closed interval}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{S = \lbrace x \in \mathbb{R} : 0 \le x \le 1\rbrace }.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-2.5,0) -- (2.8,0) node[right] {$\mathbb{R}$};
+\foreach \x in {-2,-1,0,1,2} {\draw (\x,0.1) -- (\x,-0.1); \node[below] at (\x,-0.1) {$\x$};}
+\draw[thick] (0,0.3) -- (1,0.3); \fill (0,0.3) circle (0.05); \fill (1,0.3) circle (0.05);
+\end{tikzpicture}}
+
+\p{Is #{2} an upper bound for #{S}? Yes: #{\forall x \in S}, #{x \le 2}. Is #{\frac34} an upper bound for #{S}? No: #{\frac78 \in S}, #{\frac78 > \frac34}. The #{\operatorname{LUB}(S) = 1} because}
+
+\ul{
+\li{#{1} is an upper bound (as #{\forall x \in S}, #{x \le 1});}
+\li{every other upper bound #{y} has #{y \ge 1} (as #{1 \in S}).}
+}
+
+\p{Hence #{\sup(S) = 1}. In notation, #{S = \lbrace x \in \mathbb{R} : 0 \le x \le 1\rbrace  = [0,1]}, a “closed interval”.}

@@ -1,0 +1,7 @@
+\title{Relation}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A \em{relation} on a set #{X} is a subset #{R \subseteq X \times X}. We usually write #{aRb} (“#{a} is related to #{b}”) for #{(a,b) \in R}.}

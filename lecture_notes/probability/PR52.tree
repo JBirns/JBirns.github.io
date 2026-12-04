@@ -1,0 +1,11 @@
+\title{Random variable}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A \em{random variable} #{X} on #{(\Omega, \mathcal{F}, \mathbb{P})} is a function #{X\colon \Omega \to \mathbb{R}} such that #{\lbrace X \le x\rbrace  \in \mathcal{F}} for all #{x \in \mathbb{R}}.}
+
+\p{Check: this is consistent with the previous definition when #{\Omega} is countable (or #{\operatorname{Im}(X)} is countable).}
+
+\p{Drawback: we can’t always take #{\mathcal{F}} = all subsets of #{\mathbb{R}} (technical aside, see later).}

@@ -1,0 +1,11 @@
+\title{Russell’s paradox}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Given a set #{A}, we can form #{\lbrace x \in A : P(x)\rbrace } for any property #{P}. But we \em{cannot} form #{\lbrace x : P(x)\rbrace }.}
+
+\proof{
+\p{Indeed, suppose #{X = \lbrace x : x \text{ is a set and } x \notin x\rbrace } were a set. Then #{X \in X} implies that #{X \notin X} ⨳, while #{X \notin X \implies X \in X} ⨳. This is known as \em{Russell’s paradox}.}
+}

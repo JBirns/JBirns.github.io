@@ -1,0 +1,14 @@
+\title{Composition is not commutative}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{f\colon \mathbb{R} \to \mathbb{R}}, #{x \mapsto 2x} and #{g\colon \mathbb{R} \to \mathbb{R}}, #{x \mapsto x + 1}, then}
+
+##{\begin{aligned}
+g \circ f(x) &= g(f(x)) = g(2x) = 2x + 1, \\
+f \circ g(x) &= f(g(x)) = f(x + 1) = 2(x + 1) = 2x + 2.
+\end{aligned}}
+
+\p{So in general, #{\circ} is \em{not} commutative: here #{f \circ g \ne g \circ f} since #{f \circ g(1) = 4 \ne 3 = g \circ f(1)}.}

@@ -1,0 +1,15 @@
+\title{Arithmetic modulo #{n} is well defined}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{a \equiv a'\; (n)} and #{b \equiv b'\; (n)}, then}
+
+##{a + b \equiv a' + b'\; (n) \quad\text{and}\quad ab \equiv a'b'\; (n).}
+
+\p{So we can do arithmetic modulo #{n}, with the usual rules inherited from arithmetic in #{\mathbb{Z}}.}
+
+\proof{
+\p{#{n \mid (a - a') + (b - b') = (a + b) - (a' + b')}, so #{a + b \equiv a' + b'\; (n)}. Similarly, #{n \mid (a - a')b + (b - b')a' = ab - a'b'}, so #{ab \equiv a'b'\; (n)}.}
+}

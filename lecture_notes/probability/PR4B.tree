@@ -1,0 +1,11 @@
+\title{PGF of a Bernoulli}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim \operatorname{Bern}(p)}. Then}
+
+##{G_X(z) = z^0\,\mathbb{P}(X = 0) + z^1\,\mathbb{P}(X = 1) = (1-p) + pz.}
+
+\p{(The case #{X \sim \operatorname{Bin}(n,p)} is saved for later.)}

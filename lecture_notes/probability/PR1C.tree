@@ -1,0 +1,11 @@
+\title{Fixed points of a random function}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\Omega' = \lbrace f : \lbrace 1,\dots,n\rbrace  \to \lbrace 1,\dots,n\rbrace \rbrace } and #{A_i := \lbrace f \in \Omega' : f(i) = i\rbrace }. Then}
+
+##{\mathbb{P}(A_i) = \frac{n^{n-1}}{n^n} = \frac1n, \qquad \mathbb{P}(A_{i_1} \cap \dots \cap A_{i_k}) = \frac{n^{n-k}}{n^n} = \frac{1}{n^k} = \prod_{j=1}^k \mathbb{P}(A_{i_j}).}
+
+\p{Hence #{(A_i)} are independent events.}

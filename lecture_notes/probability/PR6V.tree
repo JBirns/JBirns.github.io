@@ -1,0 +1,26 @@
+\title{Supporting lines of convex functions}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f} be convex. For all #{y} there exists a line #{\ell(x) = mx + c} such that}
+
+\ul{
+\li{#{\ell(x) \le f(x)} for all #{x};}
+\li{#{\ell(y) = f(y)}.}
+}
+
+\p{(Caution: we are not yet claiming #{\ell} is a tangent.)}
+
+\proof{
+\p{Convexity implies that for all #{x < y < z},}
+
+##{\frac{f(y) - f(x)}{y - x} \le \frac{f(z) - f(y)}{z - y}.}
+
+\p{So}
+
+##{M^- := \sup_{x<y}\frac{f(y) - f(x)}{y - x} \le \inf_{z>y}\frac{f(z) - f(y)}{z - y} =: M^+,}
+
+\p{and any value #{m \in [M^-, M^+]} works as the gradient of #{\ell(\cdot)}.}
+}

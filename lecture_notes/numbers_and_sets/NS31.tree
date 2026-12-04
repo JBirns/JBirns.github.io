@@ -1,0 +1,7 @@
+\title{Lower bound and infimum}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A set #{S} is said to be \em{bounded below} if #{\exists x} such that #{x \le y} for all #{y \in S}. Such an #{x} is called a \em{lower bound} for #{S}. If #{S} is non-empty and bounded below, then #{-S = \lbrace -y : y \in S\rbrace } is non-empty and bounded above, so it has a least upper bound, #{c} say. Hence #{-c} is the \em{greatest lower bound} of #{S}. We denote it by #{\operatorname{GLB}(S)} or #{\operatorname{infimum}(S)} or #{\inf(S)}.}

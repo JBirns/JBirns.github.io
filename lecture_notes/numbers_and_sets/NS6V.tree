@@ -1,0 +1,7 @@
+\title{Comparability of sets}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{It would also be nice to be able to say that for any two sets #{A} and #{B}, either #{A} injects into #{B} or #{B} injects into #{A}. This is true, but harder to prove (see Part II Logic and Set Theory).}

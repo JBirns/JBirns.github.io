@@ -1,0 +1,11 @@
+\title{#{\Omega} finite or countable}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{In general, #{\mathcal{F}} is all subsets of #{\Omega}, i.e. the power set #{\mathcal{P}(\Omega)}.}
+\li{#{\mathbb{P}(2)} is shorthand for #{\mathbb{P}(\lbrace 2\rbrace )}.}
+\li{#{\mathbb{P}} is determined by #{\big(\mathbb{P}(\lbrace \omega\rbrace ),\; \forall \omega \in \Omega\big)}, e.g. an unfair die.}
+}

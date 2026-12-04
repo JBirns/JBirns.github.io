@@ -1,0 +1,7 @@
+\title{Variance of a binomial: the goal}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim \operatorname{Bin}(n,p)}. Then #{\mathbb{E}[X] = np} by linearity, from the Bernoulli case, but #{\mathbb{E}[X^2]} is ugly… The goal is to study #{\operatorname{Var}(X_1 + \dots + X_n)} when the #{X_i} are independent, or not.}

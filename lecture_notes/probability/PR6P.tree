@@ -1,0 +1,9 @@
+\title{Continuity theorem for MGFs}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X_n)}, #{X} have MGFs #{m_{X_n}(\cdot)}, #{m_X(\cdot)}, with #{m_X(\theta) < \infty} for #{\theta \in (-\varepsilon,\varepsilon)}. If #{m_{X_n}(\theta) \to m_X(\theta)} for all #{\theta} such that #{m_X(\theta) < \infty}, then #{X_n \xrightarrow{d} X}.}
+
+\p{(Proof in Part II Probability and Measure.)}

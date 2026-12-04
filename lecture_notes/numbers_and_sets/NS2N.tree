@@ -1,0 +1,7 @@
+\title{Why go beyond #{\mathbb{Q}}?}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We have seen #{\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q}}. Why not stop here?}

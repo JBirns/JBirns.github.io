@@ -1,0 +1,7 @@
+\title{Interpreting injections and surjections}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Intuitively, we think of “#{A} bijects with #{B}” as saying that “#{A} and #{B} are of the same size”, “#{A} injects into #{B}” as saying “#{A} is at most as big as #{B}”, and “#{A} surjects onto #{B}” as “#{A} is at least as big as #{B}” (for #{B \ne \varnothing}). For these interpretations to make sense, we need that if “#{A} is at most as big as #{B}”, then “#{B} is at least as big as #{A}”, and conversely.}

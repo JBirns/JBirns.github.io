@@ -1,0 +1,7 @@
+\title{Domain of a probability measure}
+\taxon{Question}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Why #{\mathbb{P}\colon \mathcal{F} \to [0,1]} and not #{\mathbb{P}\colon \Omega \to [0,1]}?}

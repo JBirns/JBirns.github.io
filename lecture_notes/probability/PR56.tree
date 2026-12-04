@@ -1,0 +1,22 @@
+\title{Continuous random variable and density}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A random variable is \em{continuous} if #{F} is continuous. As a consequence,}
+
+##{F_X(x) = F_X(x^-) \iff \mathbb{P}(X \le x) = \mathbb{P}(X < x)\; \forall x \iff \mathbb{P}(X = x) = 0.}
+
+\p{In this course #{F} is also differentiable, so that}
+
+##{F_X(x) = \mathbb{P}(X \le x) = \int_{u=-\infty}^x f_X(u)\,du}
+
+\p{(cf. Part II Probability and Measure), where #{f_X\colon \mathbb{R} \to \mathbb{R}} has the properties}
+
+\ul{
+\li{#{f_X(x) \ge 0} for all #{x};}
+\li{#{\int_{-\infty}^\infty f_X(x)\,dx = 1}.}
+}
+
+\p{#{f_X} is the \em{probability density function} of #{X} (“PDF” or “density”).}

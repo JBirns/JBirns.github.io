@@ -1,0 +1,24 @@
+\title{Warning: change of range}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For example, let #{X, Y \ge 0} and #{Z = X + Y}. Then}
+
+##{f_{X,Z}(x,z) = h(x,z)\,\mathbf{1}_{\lbrace z \ge x\rbrace }}
+
+\p{for some function #{h}. So #{X} and #{Z} are not independent, even if #{h} splits as a product.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]
+\fill[pattern=north east lines] (0,0) rectangle (2.5,2);
+\draw[->] (0,0) -- (2.8,0) node[right] {$x$};
+\draw[->] (0,0) -- (0,2.3) node[above] {$y$};
+\begin{scope}[xshift=4cm]
+\fill[pattern=north east lines] (0,0) -- (2,2) -- (0,2) -- cycle;
+\draw[->] (0,0) -- (2.8,0) node[right] {$x$};
+\draw[->] (0,0) -- (0,2.3) node[above] {$z$};
+\draw (0,0) -- (2,2);
+\end{scope}
+\node at (8,1) {ranges shaded};
+\end{tikzpicture}}

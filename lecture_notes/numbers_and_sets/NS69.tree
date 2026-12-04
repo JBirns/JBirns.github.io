@@ -1,0 +1,7 @@
+\title{Countable means at most #{\mathbb{N}}}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We may thus view “countable” as meaning a set has size at most that of the naturals.}

@@ -1,0 +1,15 @@
+\title{Sum of independent normals}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1 \sim N(\mu_1,\sigma_1^2)} and #{X_2 \sim N(\mu_2,\sigma_2^2)} be independent. Then}
+
+##{X_1 + X_2 \sim N(\mu_1 + \mu_2, \sigma_1^2 + \sigma_2^2).}
+
+\p{Note: we already know #{\mathbb{E}[X_1 + X_2] = \mu_1 + \mu_2} and #{\operatorname{Var}(X_1 + X_2) = \sigma_1^2 + \sigma_2^2}. The interesting point is that the distribution is retained.}
+
+\proof{
+\p{A calculation exercise by the convolution method, or via generating functions (see later).}
+}

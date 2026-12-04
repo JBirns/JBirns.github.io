@@ -1,0 +1,11 @@
+\title{Moment generating function}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} have density #{f}. The \em{moment generating function} (MGF) of #{X} is}
+
+##{m_X(\theta) := \mathbb{E}[e^{\theta X}] = \int_{-\infty}^\infty e^{\theta x}f(x)\,dx}
+
+\p{whenever this is finite. Note: #{m_X(0) = 1}.}

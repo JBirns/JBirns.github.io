@@ -1,0 +1,7 @@
+\title{Comments on Markov’s inequality}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Is #{a = \mathbb{E}[X]/2} useful? No, it gives #{\mathbb{P} \le 2}. If #{a} is large, it is useful maybe. Markov’s inequality is also true for continuous random variables (later).}

@@ -1,0 +1,11 @@
+\title{Geometric series}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The series whose #{n}th term is #{a_n = r^n} for some #{|r| < 1} is known as the \em{geometric series}.}
+
+##{S_k = r + r^2 + r^3 + \dots + r^k = r \cdot \frac{1 - r^k}{1 - r} \to \frac{r}{1 - r} \quad\text{as } k \to \infty,}
+
+\p{since #{r^k \to 0}. Hence #{\sum_{n=1}^\infty r^n = \frac{r}{1-r}}.}

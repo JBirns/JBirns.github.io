@@ -1,0 +1,19 @@
+\title{Density of the rationals}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The rationals are \em{dense} in #{\mathbb{R}}, in the sense that for all #{a < b \in \mathbb{R}}, there exists #{c \in \mathbb{Q}} with #{a < c < b}.}
+
+\proof{
+\p{We may assume #{a \ge 0}, as you could add an integer to make #{a} positive (if negative), find #{c}, and subtract the integer again. By \ref{NS30}, there exists #{n \in \mathbb{N}} with #{\frac1n < b - a}. By the axiom of Archimedes, there exists #{N \in \mathbb{N}} such that #{N > b}. Let}
+
+##{T = \Big\lbrace k \in \mathbb{N} : \frac kn \ge b\Big\rbrace .}
+
+\p{Then #{Nn \in T}, so #{T \ne \varnothing}. By the well-ordering principle, #{T} has a least element #{m}. Set #{c = (m-1) \cdot \frac1n}. Since #{m - 1 \notin T}, #{c < b}. If #{c \le a}, then}
+
+##{\frac mn = c + \frac1n < a + b - a = b,}
+
+\p{but #{m \in T}. ⨳{} Hence #{a < c < b}.}
+}

@@ -1,0 +1,15 @@
+\title{Fermat–Euler theorem}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(a,m) = 1}. Then #{a^{\varphi(m)} \equiv 1 \bmod m}.}
+
+\proof{
+\p{Let #{U = \lbrace x \in \mathbb{N} : 0 < x < m,\; (x,m) = 1\rbrace } be the set of units modulo #{m}. Label the elements #{u_1, u_2, \dots, u_{\varphi(m)}}. Then #{au_1, au_2, \dots, au_{\varphi(m)}} are all distinct and invertible mod #{m} (since #{a} is a unit), and hence they are #{u_1, u_2, \dots, u_{\varphi(m)}} in some order. It follows that}
+
+##{au_1 \cdot au_2\cdots au_{\varphi(m)} \equiv u_1 \cdot u_2 \cdot u_3\cdots u_{\varphi(m)} \bmod m,}
+
+\p{that is, #{a^{\varphi(m)}z \equiv z}, where #{z = u_1u_2\cdots u_{\varphi(m)}} is a product of units mod #{m}, whence itself a unit. We may cancel it to obtain #{a^{\varphi(m)} \equiv 1 \bmod m}.}
+}

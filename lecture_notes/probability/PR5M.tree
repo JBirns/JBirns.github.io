@@ -1,0 +1,15 @@
+\title{Scaling an exponential}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim \operatorname{Exp}(\lambda)} and #{Y = cX}. Then}
+
+##{\mathbb{P}(Y \le x) = \mathbb{P}\Big(X \le \frac xc\Big) = 1 - e^{-\lambda x/c},}
+
+\p{the CDF of #{\operatorname{Exp}(\lambda /c)}. Alternatively,}
+
+##{\hat f(x) = \frac1c f\Big(\frac xc\Big) = \frac1c\lambda e^{-\lambda x/c} = \frac\lambda c e^{-(\lambda /c)x},}
+
+\p{the p.d.f. of #{\operatorname{Exp}(\lambda /c)}.}

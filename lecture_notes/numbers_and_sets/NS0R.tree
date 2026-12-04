@@ -1,0 +1,12 @@
+\title{Integers}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The \em{integers}, written #{\mathbb{Z}}, consist of all symbols #{n}, #{-n}, where #{n} is in the natural numbers, and #{0}. We can define #{+} and #{\cdot} etc. on #{\mathbb{Z}} from #{\mathbb{N}}, and check that the usual rules of arithmetic hold. We also have}
+
+\ul{
+\li{\strong{(10)} #{\forall a \in \mathbb{Z}}, #{a + 0 = a} (identity for #{+});}
+\li{\strong{(11)} #{\forall a \in \mathbb{Z}}, #{\exists b \in \mathbb{Z}} such that #{a + b = 0} (inverses for #{+}).}
+}

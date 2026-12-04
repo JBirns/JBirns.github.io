@@ -1,0 +1,9 @@
+\title{Factors of a number}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{What are the factors of #{n = 2^3 \times 3^7 \times 11}? All numbers of the form #{2^a3^b11^c} are factors, where #{0 \le a \le 3}, #{0 \le b \le 7}, #{0 \le c \le 1}. There are no others: if, for example, #{7 \mid n}, then we would have a factorisation of #{n} involving #{7}, which contradicts uniqueness of this factorisation.}
+
+\p{More generally, the factors of #{n = p_1^{a_1}\cdots p_k^{a_k}} are precisely the numbers of the form #{p_1^{b_1}p_2^{b_2}\cdots p_k^{b_k}}, where #{0 \le b_i \le a_i} for all #{i = 1,\dots,k}.}

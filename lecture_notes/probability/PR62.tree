@@ -1,0 +1,9 @@
+\title{Sum of two exponentials}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X, Y \overset{\text{IID}}{\sim} \operatorname{Exp}(\lambda)} and #{Z = X + Y}. Then}
+
+##{f_Z(z) = \int_{x=0}^z \lambda^2e^{-\lambda x}e^{-\lambda(z-x)}\,dx = \lambda^2\int_{x=0}^z e^{-\lambda z}\,dx = \lambda^2ze^{-\lambda z}.}

@@ -1,0 +1,24 @@
+\title{Variance of the number of fixed points}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(\sigma(1),\dots,\sigma(n))} be uniform on #{\Sigma_n}, #{A_i = \lbrace \sigma(i) = i\rbrace }, and}
+
+##{N = \mathbf{1}_{A_1} + \dots + \mathbf{1}_{A_n} = \#\text{ fixed points}.}
+
+\p{Already seen: #{\mathbb{E}[N] = n \times \frac1n = 1}. The goal is #{\operatorname{Var}(N)}. Note that #{A_i} and #{A_j} are \em{not} independent. Since #{\mathbf{1}_{A_i} \sim \operatorname{Bern}(\frac1n)}, #{\operatorname{Var}(\mathbf{1}_{A_i}) = \frac1n(1 - \frac1n)}. For #{i \ne j},}
+
+##{\begin{aligned}
+\operatorname{Cov}(\mathbf{1}_{A_i}, \mathbf{1}_{A_j}) &= \mathbb{E}[\mathbf{1}_{A_i}\mathbf{1}_{A_j}] - \mathbb{E}[\mathbf{1}_{A_i}]\,\mathbb{E}[\mathbf{1}_{A_j}] = \mathbb{E}[\mathbf{1}_{A_i\cap A_j}] - \mathbb{E}[\mathbf{1}_{A_i}]\,\mathbb{E}[\mathbf{1}_{A_j}] \\
+&= \mathbb{P}(A_i \cap A_j) - \mathbb{P}(A_i)\,\mathbb{P}(A_j) = \frac{1}{n(n-1)} - \frac1n \times \frac1n = \frac{1}{n^2(n-1)} > 0,
+\end{aligned}}
+
+\p{which doesn’t depend on #{i} and #{j}. So, with #{n(n-1)} ordered pairs #{i \ne j},}
+
+##{\begin{aligned}
+\operatorname{Var}(N) &= \sum_{i=1}^n \operatorname{Var}(\mathbf{1}_{A_i}) + \sum_{i\ne j}\operatorname{Cov}(\mathbf{1}_{A_i}, \mathbf{1}_{A_j}) \\ &= n \times \frac1n\Big(1 - \frac1n\Big) + n(n-1) \times \frac{1}{n^2(n-1)} = 1 - \frac1n + \frac1n = 1.
+\end{aligned}}
+
+\p{Compare with #{\operatorname{Bin}(n, \frac1n)}: #{\mathbb{E} = 1}, #{\operatorname{Var} = n \times \frac1n(1 - \frac1n) = 1 - \frac1n}.}

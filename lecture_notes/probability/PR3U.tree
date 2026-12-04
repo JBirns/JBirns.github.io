@@ -1,0 +1,13 @@
+\title{Conditional expectation via conditional p.m.f.}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+##{\mathbb{E}[X \mid B] = \sum_{x\in\operatorname{Im}X} x\,\mathbb{P}(X = x \mid B).}
+
+\proof{
+##{\text{RHS} = \sum_{x\in\operatorname{Im}X} x\,\frac{\mathbb{P}(\lbrace X = x\rbrace  \cap B)}{\mathbb{P}(B)} = \sum_{\substack{x\ne0\\ x\in\operatorname{Im}X}} x\,\frac{\mathbb{P}(X\mathbf{1}_B = x)}{\mathbb{P}(B)},}
+
+\p{and note #{\mathbb{E}[X\mathbf{1}_B] = \sum_{x\ne0,\, x\in\operatorname{Im}X} x\,\mathbb{P}(X\mathbf{1}_B = x)}.}
+}

@@ -1,0 +1,15 @@
+\title{MGF of the Gamma distribution}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim \Gamma(n,\lambda)}, so #{f_X(x) = e^{-\lambda x}\frac{\lambda^nx^{n-1}}{(n-1)!}}. The goal is to reduce to a p.d.f.:}
+
+##{\begin{aligned}
+m(\theta) &= \int_0^\infty e^{\theta x}e^{-\lambda x}\frac{\lambda^nx^{n-1}}{(n-1)!}\,dx = \int_0^\infty e^{-(\lambda -\theta)x}x^{n-1}\frac{\lambda^n}{(n-1)!}\,dx \\
+&= \Big(\frac{\lambda}{\lambda -\theta}\Big)^n\underbrace{\int_0^\infty e^{-(\lambda -\theta)x}x^{n-1}\frac{(\lambda -\theta)^n}{(n-1)!}\,dx}_{\text{p.d.f.\; of } \Gamma(n,\lambda -\theta),\; \text{provided } \theta<\lambda} \\
+&= \Big(\frac{\lambda}{\lambda -\theta}\Big)^n, \quad \theta < \lambda \quad (\text{and } \infty \text{ if } \theta \ge \lambda).
+\end{aligned}}
+
+\p{#{\operatorname{Exp}(\lambda)} has MGF #{\frac{\lambda}{\lambda -\theta}}, so we have proved that #{X_1 + \dots + X_n \sim \Gamma(n,\lambda)} for #{X_i} IID #{\operatorname{Exp}(\lambda)}.}

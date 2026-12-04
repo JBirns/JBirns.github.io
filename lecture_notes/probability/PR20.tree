@@ -1,0 +1,15 @@
+\title{Motivation for random variables}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Roll #{2} dice: #{\Omega = \lbrace 1,\dots,6\rbrace ^2 = \lbrace (i,j) : 1 \le i,j \le 6\rbrace }. We might}
+
+\ul{
+\li{restrict attention to the first die, e.g. #{\lbrace (i,j) : i = 3\rbrace } (#{X});}
+\li{look at the sum of the dice values, e.g. #{\lbrace (i,j) : i + j = 8\rbrace } (#{X + Y});}
+\li{look at the max of the dice, e.g. #{\lbrace (i,j) : i,j \le 4,\; i \text{ or } j = 4\rbrace }.}
+}
+
+\p{The goal is “random real-valued measurements”.}

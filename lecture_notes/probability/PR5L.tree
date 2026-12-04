@@ -1,0 +1,13 @@
+\title{Sanity check: two expressions for #{\mathbb{E}{[g(X)]}}}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Assume #{\operatorname{Im}(X) = \operatorname{Im}(g(X)) = (-\infty,\infty)}. The new expression is}
+
+##{\mathbb{E}[g(X)] = \int_{-\infty}^\infty x\hat f(x)\,dx = \int_{-\infty}^\infty x f\big(g^{-1}(x)\big)\frac{d}{dx}g^{-1}(x)\,dx.}
+
+\p{Substituting #{g^{-1}(x) = u}, so #{du = dx\,\frac{d}{dx}g^{-1}(x)},}
+
+##{\mathbb{E}[g(X)] = \int_{u=-\infty}^\infty g(u)f(u)\,du.}

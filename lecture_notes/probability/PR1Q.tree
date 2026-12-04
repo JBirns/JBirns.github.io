@@ -1,0 +1,11 @@
+\title{Bayes’ formula}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{With the same setup as the law of total probability,}
+
+##{\mathbb{P}(B_n \mid A) = \frac{\mathbb{P}(A \cap B_n)}{\mathbb{P}(A)} = \frac{\mathbb{P}(A \mid B_n)\,\mathbb{P}(B_n)}{\sum_m \mathbb{P}(A \mid B_m)\,\mathbb{P}(B_m)},}
+
+\p{where the denominator comes from the law of total probability.}

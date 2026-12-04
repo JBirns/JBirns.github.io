@@ -1,0 +1,9 @@
+\title{Variance of a continuous random variable}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+##{\operatorname{Var}(X) = \mathbb{E}\big[(X - \mathbb{E}[X])^2\big] = \mathbb{E}[X^2] - \mathbb{E}[X]^2,}
+
+\p{and #{\operatorname{Var}(aX + b) = a^2\operatorname{Var}(X)}.}

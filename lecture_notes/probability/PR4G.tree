@@ -1,0 +1,7 @@
+\title{Falling factorials as a basis}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Idea: find a general #{\mathbb{E}[f(X)]} using #{\mathbb{E}[\text{falling factorials of } X]}. Linear algebra aside: the falling factorials #{1, X, X(X-1), X(X-1)(X-2), \dots} form a \em{basis} for #{\mathbb{R}[X]}, the vector space of polynomials.}

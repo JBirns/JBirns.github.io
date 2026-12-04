@@ -1,0 +1,17 @@
+\title{#{n^2} even implies #{n} even}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For any positive integer #{n}, if #{n^2} is even then #{n} is even.}
+
+\proof{
+\p{Suppose, on the contrary, that #{n} is \em{not} even. Then by exclusion, #{n} is odd, so #{n = 2k+1} for some integer #{k}. Thus}
+
+##{n^2 = (2k+1)^2 = 4k^2 + 4k + 1 = 4(k^2 + k) + 1,}
+
+\p{which is odd, contradicting the assumption that #{n^2} is even. ⨳ (“contradiction”).}
+
+\p{This is a “proof by contradiction”.}
+}

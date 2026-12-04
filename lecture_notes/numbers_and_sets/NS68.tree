@@ -1,0 +1,11 @@
+\title{Subsets of countable sets}
+\taxon{Corollary}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Any subset of a countable set is countable.}
+
+\proof{
+\p{If #{Y \subseteq X} and #{X} is countable, then take the injection #{X \to \mathbb{N}} restricted to #{Y}.}
+}

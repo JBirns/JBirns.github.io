@@ -1,0 +1,17 @@
+\title{Fundamental theorem of arithmetic}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Every natural number #{\ge 2} is expressible as a product of primes, uniquely up to reordering.}
+
+\proof{
+\p{Existence of factorisation follows from \ref{NS0Y}. To see uniqueness, use induction on #{n}. True for #{n = 2}. Given #{n \ge 2}, suppose #{n = p_1p_2\cdots p_k = q_1q_2\cdots q_\ell}, where the #{p_i}, #{q_j} are prime. We want to show that #{k = \ell} and, after reordering, #{p_i = q_i} for all #{i = 1,\dots,k}.}
+
+\p{We have #{p_1 \mid n = q_1\cdots q_\ell}, so by \ref{NS1F}, #{p_1 \mid q_i} for some #{i}. Relabelling the #{q_i}, we may assume that #{p_1 \mid q_1}. Since #{q_1} is prime, it must be that #{p_1 = q_1}, so}
+
+##{\frac{n}{p_1} = p_2\cdots p_k = q_2\cdots q_\ell < n.}
+
+\p{By the induction hypothesis and after reordering, #{p_2 = q_2, \dots, p_k = q_\ell} (and #{k = \ell}).}
+}

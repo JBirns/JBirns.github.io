@@ -1,0 +1,15 @@
+\title{Sum of independent Bernoullis}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1,\dots,X_n} be independent random variables, each with the #{\operatorname{Bernoulli}(p)} distribution. Study #{S_n = X_1 + \dots + X_n}. Then}
+
+##{\begin{aligned}
+\mathbb{P}(S_n = k) &= \sum_{\substack{x_1+\dots+x_n = k\\ x_i\in\lbrace 0,1\rbrace }} \mathbb{P}(X_1 = x_1, \dots, X_n = x_n) \\ &= \sum_{x_1+\dots+x_n = k} \mathbb{P}(X_1 = x_1) \cdots \mathbb{P}(X_n = x_n) \\
+&= \sum_{x_1+\dots+x_n = k} p^{|\lbrace i : x_i = 1\rbrace |}(1-p)^{|\lbrace i : x_i = 0\rbrace |} = \sum_{x_1+\dots+x_n = k} p^k (1-p)^{n-k} \\
+&= \binom{n}{k} p^k (1-p)^{n-k}.
+\end{aligned}}
+
+\p{So #{S_n \sim \operatorname{Bin}(n,p)}.}

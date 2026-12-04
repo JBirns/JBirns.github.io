@@ -1,0 +1,9 @@
+\title{Linear Diophantine equations}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Is there a solution in integers #{x, y} to #{320x + 72y = 33}? No, as the LHS is always even and the RHS is odd.}
+
+\p{What about #{87x + 52y = 33}? Yes: as we had above (\ref{NS19}), there exist #{x', y' \in \mathbb{Z}} such that #{87x' + 52y' = 1}, so #{x = 33x'}, #{y = 33y'} is an integer solution.}

@@ -1,0 +1,11 @@
+\title{Limits preserve weak inequalities}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{a_n \le d} for all #{n} and #{a_n \to c} as #{n \to \infty}, then #{c \le d}.}
+
+\proof{
+\p{Suppose #{c > d}. Let #{\varepsilon = |c - d|}. Then there exists #{N \in \mathbb{N}} such that #{\forall n \ge N}, #{|a_n - c| < \varepsilon}. But #{|a_n - c| < \varepsilon \implies a_n > d}. ⨳}
+}

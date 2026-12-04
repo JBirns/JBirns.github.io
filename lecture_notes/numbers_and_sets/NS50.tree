@@ -1,0 +1,9 @@
+\title{Growth of binomial coefficients}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Note that the formula tells us, e.g., that}
+
+##{\binom n2 = \frac{n(n-1)}{2} \sim \frac{n^2}{2}, \qquad \binom n3 = \frac{n(n-1)(n-2)}{6} \sim \frac{n^3}{6} \quad\text{for large } n.}

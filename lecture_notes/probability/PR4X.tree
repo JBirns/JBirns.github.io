@@ -1,0 +1,19 @@
+\title{Extinction probability is the minimal fixed point}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Assume #{\mathbb{P}(X = 1) \ne 1}. Then #{q} is the \em{minimal} solution to #{z = G(z)} in #{[0,1]}.}
+
+\proof{
+\p{Let #{t} be the minimal solution. Reminder: #{G} is increasing. Since #{t \ge 0},}
+
+##{\begin{aligned}
+G(t) &\ge G(0), \\
+G(G(t)) &\ge G(G(0)), \\
+t = G(\cdots G(G(t))\cdots) &\ge G(\cdots G(G(0))\cdots) = q_n.
+\end{aligned}}
+
+\p{Letting #{n \to \infty}, #{t \ge q}. Note #{q} is a solution, so we must have #{q = t}.}
+}

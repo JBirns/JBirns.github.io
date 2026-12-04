@@ -1,0 +1,9 @@
+\title{Key sanity check}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Does the ordering of the subsets matter? For example, #{\Omega_2 = \lbrace 3,4,7\rbrace }, #{\Omega_3 = \lbrace 1,5,8\rbrace } is different from #{\Omega_2 = \lbrace 1,5,8\rbrace }, #{\Omega_3 = \lbrace 3,4,7\rbrace }.}
+
+\p{Yes! Notice that when we set it up it was a “time relevant” process. To make these cases (where the #{n_i} have shared values) indistinct, we divide by #{(\#\text{ shared values of } n_i)!} for each such #{n_i} (i.e. #{2!} above).}

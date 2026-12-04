@@ -1,0 +1,13 @@
+\title{Constructing a space from a p.m.f.}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Given a p.m.f. #{p_X}, we can always construct a probability space #{(\Omega, \mathcal{F}, \mathbb{P})} and a random variable defined on it with this p.m.f.:}
+
+\ul{
+\li{#{\Omega = \operatorname{Im}(X)}, i.e. #{\lbrace x \in \mathbb{R} : p_X(x) > 0\rbrace };}
+\li{#{\mathcal{F}} = all subsets of #{\Omega};}
+\li{#{\mathbb{P}(\lbrace x\rbrace ) = p_X(x)}, extended to all #{A \in \mathcal{F}}.}
+}

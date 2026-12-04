@@ -1,0 +1,9 @@
+\title{PGF of a Poisson}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim \operatorname{Po}(\lambda)}. Then}
+
+##{G_X(z) = \sum_{k\ge0} z^ke^{-\lambda}\frac{\lambda^k}{k!} = e^{-\lambda}\sum_{k\ge0}\frac{(\lambda z)^k}{k!} = e^{-\lambda}e^{\lambda z} = e^{\lambda(z-1)}.}

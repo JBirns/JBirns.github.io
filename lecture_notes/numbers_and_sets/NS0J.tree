@@ -1,0 +1,15 @@
+\title{Peano axioms}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We shall assume: the natural numbers, written #{\mathbb{N}}, is a set containing a special element ‘#{1}’ with an operation ‘#{+1}’ satisfying}
+
+\ul{
+\li{[(i)] #{\forall n \in \mathbb{N}}, #{n + 1 \ne 1};}
+\li{[(ii)] #{\forall m, n \in \mathbb{N}}, if #{m \ne n} then #{m + 1 \ne n + 1};}
+\li{[(iii)] for any property #{P(n)}, if #{P(1)} is true and #{\forall n \in \mathbb{N}}, #{P(n) \implies P(n+1)}, then #{P(n)} is true #{\forall n \in \mathbb{N}}.}
+}
+
+\p{(i)–(iii) are known as the \em{Peano axioms}; (iii) is called the \em{induction axiom}. (i) and (ii) capture the idea that any #{2} natural numbers are distinct; (iii) captures our intuitive notion that the list is complete (take #{P(n)} = “#{n} is on the list”).}

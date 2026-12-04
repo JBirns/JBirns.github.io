@@ -1,0 +1,9 @@
+\title{#{\mathbb{Q}} is countable}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+##{\mathbb{Q} = \bigcup_{n\in\mathbb{N}}\frac1n\mathbb{Z} = \bigcup_{n\in\mathbb{N}}\Big\lbrace \frac mn : m \in \mathbb{Z}\Big\rbrace ,}
+
+\p{so #{\mathbb{Q}} is a countable union of countable sets, hence countable.}

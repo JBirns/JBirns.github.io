@@ -1,0 +1,11 @@
+\title{Countable additivity}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(\Omega, \mathcal{F}, \mathbb{P})} be a probability space, with #{\mathbb{P}\colon \mathcal{F} \to [0,1]} (P1), #{\mathbb{P}(\Omega) = 1} (P2) and}
+
+##{\mathbb{P}\Big(\bigcup_{n\ge1} A_n\Big) = \sum_{n\ge1} \mathbb{P}(A_n) \quad \text{when } (A_n)_{n\ge1} \text{ disjoint} \qquad (P3)}
+
+\p{(“countable additivity”). What if the events are not disjoint?}

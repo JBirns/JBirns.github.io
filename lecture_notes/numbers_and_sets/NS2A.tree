@@ -1,0 +1,7 @@
+\title{#{(p-1)!} modulo #{p}}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{What is #{(p-1)! \bmod p}? When #{p = 5}, #{4! = 24 \equiv -1\; (5)}; when #{p = 7}, #{6! = 720 \equiv -1\; (7)}.}

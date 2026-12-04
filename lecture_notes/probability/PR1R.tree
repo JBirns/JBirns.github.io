@@ -1,0 +1,7 @@
+\title{Using Bayes’ formula}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Rephrasing for #{n = 2}: #{\mathbb{P}(B \mid A)\,\mathbb{P}(A) = \mathbb{P}(A \mid B)\,\mathbb{P}(B)}. This is useful if you know some of these: “you know the probability of something if it is or isn’t true, but you don’t know whether it is true”.}

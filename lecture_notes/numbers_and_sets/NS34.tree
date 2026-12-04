@@ -1,0 +1,23 @@
+\title{Existence of #{\sqrt2}}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{There exists #{x \in \mathbb{R}} such that #{x^2 = 2}.}
+
+\proof{
+\p{Let #{S = \lbrace x \in \mathbb{R} : x^2 < 2\rbrace }. Note that #{S} is non-empty since e.g. #{1 \in S}. It is also bounded above, e.g. by #{2}. Hence #{S} has a supremum, which we denote by #{c}, say. Observe that #{1 \le c \le 2}. We claim #{c^2 = 2}.}
+
+\p{Suppose, on the contrary, that #{c^2 < 2}. For #{0 < t < 1}, we have}
+
+##{(c + t)^2 = c^2 + 2ct + t^2 < c^2 + 5t < 2}
+
+\p{for small #{t} (namely, #{t < \frac{2 - c^2}{5}}). But this contradicts the assumption that #{c} was an upper bound for #{S} (since #{c + t \in S}).}
+
+\p{Suppose now that #{c^2 > 2}. For #{0 < t < 1}, we have}
+
+##{(c - t)^2 = c^2 - 2ct + t^2 > c^2 - 4t > 2}
+
+\p{for small #{t} (namely, #{t < \frac{c^2 - 2}{4}}). This contradicts the assumption that #{c} is the \em{least} upper bound for #{S} (since #{c - t} is an upper bound for #{S}).}
+}

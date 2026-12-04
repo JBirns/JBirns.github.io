@@ -1,0 +1,11 @@
+\title{Correlation}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Motivation: #{\operatorname{Cov}(100X_1, X_2) = 100\operatorname{Cov}(X_1,X_2)}, so “large covariance” doesn’t imply “very dependent”. The \em{correlation} of #{X}, #{Y} is}
+
+##{\operatorname{Corr}(X,Y) = \frac{\operatorname{Cov}(X,Y)}{\sqrt{\operatorname{Var}(X)\operatorname{Var}(Y)}} \in [-1,1],}
+
+\p{where the bound is a fact.}

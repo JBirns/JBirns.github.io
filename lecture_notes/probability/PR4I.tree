@@ -1,0 +1,9 @@
+\title{P.g.f. of a binomial}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim \operatorname{Bin}(n,p)}. Then #{X = X_1 + \dots + X_n} with #{X_i} IID #{\operatorname{Bern}(p)}, so}
+
+##{G_X(z) = (1 - p + pz)^n.}

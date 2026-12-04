@@ -1,0 +1,15 @@
+\title{Properties of units}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{a} is a unit modulo #{n}…}
+
+\ul{
+\li{\strong{(1)} … its inverse is unique. Suppose there exist #{b, b'} such that #{ab \equiv ab' \equiv 1 \bmod n}; then #{b \equiv b(ab') \equiv b'(ab) \equiv b' \pmod n}.}
+\li{\strong{(2)} … we can write #{a^{-1}} for its inverse,}
+\li{\strong{(3)} … and #{ab \equiv ac\; (n) \implies b \equiv c\; (n)}: “we can cancel units mod #{n}, multiplying both sides by #{a^{-1}}”.}
+}
+
+\p{This is \em{not} true in general: #{4 \cdot 3 \equiv 4 \cdot 8\; (10)} but #{3 \not\equiv 8\; (10)}.}

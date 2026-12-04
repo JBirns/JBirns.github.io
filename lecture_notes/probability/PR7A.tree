@@ -1,0 +1,18 @@
+\title{MGF of a Gaussian vector}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{X} is Gaussian, then}
+
+##{m_X(u) = \exp\big(u^T\mu + \tfrac12u^TVu\big).}
+
+\p{Logical overview: for #{X \in \mathbb{R}^n} Gaussian,}
+
+\ul{
+\li{the distribution is defined by the MGF;}
+\li{the MGF is defined by #{\mu} and #{V};}
+}
+
+\p{so the distribution of #{X} is defined by #{\mu} and #{V}.}

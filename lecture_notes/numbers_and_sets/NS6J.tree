@@ -1,0 +1,11 @@
+\title{Transcendental numbers exist}
+\taxon{Corollary}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{There are uncountably many transcendental numbers.}
+
+\proof{
+\p{If #{\mathbb{R} \setminus \mathbb{A}} were countable, then since #{\mathbb{A}} is countable, #{\mathbb{R} = (\mathbb{R} \setminus \mathbb{A}) \cup \mathbb{A}} would be countable. ⨳}
+}

@@ -1,0 +1,11 @@
+\title{Indicators for a die}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Roll a die, with outcome #{X \in \lbrace 1,\dots,6\rbrace }. Consider the events #{A = \lbrace 1 \text{ or } 2\rbrace }, #{B = \lbrace 1 \text{ or } 2 \text{ or } 3\rbrace }, #{C = \lbrace 1, 3 \text{ or } 5\rbrace }. Then}
+
+##{\mathbf{1}_A \sim \operatorname{Bern}(\tfrac13), \qquad \mathbf{1}_B \sim \operatorname{Bern}(\tfrac12), \qquad \mathbf{1}_C \sim \operatorname{Bern}(\tfrac12).}
+
+\p{Note that #{\mathbf{1}_A \le \mathbf{1}_B} for all outcomes, but #{\mathbf{1}_A \le \mathbf{1}_C} for all outcomes is \em{false}.}

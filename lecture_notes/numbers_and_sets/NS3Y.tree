@@ -1,0 +1,11 @@
+\title{Decimal expansion}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(d_n)} be a sequence with #{d_n \in \lbrace 0, 1, 2, \dots, 9\rbrace }. Then #{\sum_{n=1}^\infty \frac{d_n}{10^n}} converges to some limit #{r} where #{0 \le r < 1}, because the partial sums #{S_m = \sum_{n=1}^m \frac{d_n}{10^n}} are increasing and bounded above by}
+
+##{\sum_{n=1}^\infty \frac{9}{10^n} = \frac9{10} \times \frac{1}{1 - \frac1{10}} = 1.}
+
+\p{We say that #{0.d_1d_2d_3\ldots} is the \em{decimal expansion} of #{r}.}

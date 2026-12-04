@@ -1,0 +1,11 @@
+\title{Partial sums of #{\sum 2^{-k}}}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider #{\frac12, \frac12 + \frac14, \frac12 + \frac14 + \frac18, \dots}, so #{a_n = 1 - \frac1{2^n}} (by induction). Given #{\varepsilon > 0}, choose #{N > \frac1\varepsilon}. If #{n \ge N}, then}
+
+##{|a_n - 1| = \frac{1}{2^n} \le \frac1n \le \frac1N < \varepsilon.}
+
+\p{Hence #{a_n \to 1} as #{n \to \infty}.}

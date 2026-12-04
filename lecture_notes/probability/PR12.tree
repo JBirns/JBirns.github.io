@@ -1,0 +1,39 @@
+\title{Inclusion–exclusion principle}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{A_1,\dots,A_n \in \mathcal{F}}. Then}
+
+##{\begin{aligned}
+\mathbb{P}\Big(\bigcup_{i=1}^n A_i\Big) &= \sum_{i=1}^n \mathbb{P}(A_i) - \sum_{1\le i_1<i_2\le n} \mathbb{P}(A_{i_1} \cap A_{i_2}) + \sum_{1\le i_1<i_2<i_3\le n} \mathbb{P}(A_{i_1} \cap A_{i_2} \cap A_{i_3}) \\
+&\quad - \dots + (-1)^{n+1}\mathbb{P}(A_1 \cap \dots \cap A_n),
+\end{aligned}}
+
+\p{where, e.g., the third sum is over all triples which are distinct and unordered. In abbreviated form,}
+
+##{\mathbb{P}\Big(\bigcup_{i=1}^n A_i\Big) = \sum_{\substack{I \subseteq \lbrace 1,\dots,n\rbrace \\ I \ne \varnothing}} (-1)^{|I|+1}\, \mathbb{P}\Big(\bigcap_{i\in I} A_i\Big).}
+
+\proof{
+\p{Use induction #{n-1 \mapsto n}. The case #{n = 2} holds (example sheet). Using the #{n=2} case,}
+
+##{\mathbb{P}\Big(\bigcup_{i=1}^n A_i\Big) = \mathbb{P}\Big(\Big(\bigcup_{i=1}^{n-1} A_i\Big) \cup A_n\Big) = \mathbb{P}\Big(\bigcup_{i=1}^{n-1} A_i\Big) + \mathbb{P}(A_n) - \mathbb{P}\Big(A_n \cap \Big(\bigcup_{i=1}^{n-1} A_i\Big)\Big).}
+
+\p{The idea is that #{\big(\bigcup_{i=1}^{n-1} A_i\big) \cap A_n = \bigcup_{i=1}^{n-1} (A_i \cap A_n)}, and for #{J \subseteq \lbrace 1,\dots,n-1\rbrace },}
+
+##{\bigcap_{i\in J} (A_i \cap A_n) = \bigcap_{i \in J \cup \lbrace n\rbrace } A_i.}
+
+\p{Applying the inclusion–exclusion principle to #{A_i \cap A_n} for #{i = 1,\dots,n-1},}
+
+##{\begin{aligned}
+\mathbb{P}\Big(\bigcup_{i=1}^n A_i\Big) &= \sum_{\substack{J \subseteq \lbrace 1,\dots,n-1\rbrace \\ J \ne \varnothing}} (-1)^{|J|+1}\, \mathbb{P}\Big(\bigcap_{i\in J} A_i\Big) + \mathbb{P}(A_n) \\ &\quad - \sum_{\substack{J \subseteq \lbrace 1,\dots,n-1\rbrace \\ J \ne \varnothing}} (-1)^{|J|+1}\, \mathbb{P}\Big(\bigcap_{i\in J\cup\lbrace n\rbrace } A_i\Big). \qquad (*)
+\end{aligned}}
+
+\p{Now rearrange #{(*)}: writing #{J \cup \lbrace n\rbrace  \mapsto I}, we have #{-(-1)^{|J|+1} \mapsto +(-1)^{|I|+1}}, so}
+
+##{\begin{aligned}
+\mathbb{P}\Big(\bigcup_{i=1}^n A_i\Big) &= \sum_{\substack{I \subseteq \lbrace 1,\dots,n-1\rbrace \\ I \ne \varnothing}} (-1)^{|I|+1}\, \mathbb{P}\Big(\bigcap_{i\in I} A_i\Big) + \mathbb{P}(A_n) + \sum_{\substack{I \subseteq \lbrace 1,\dots,n\rbrace \\ n\in I,\; |I| \ge 2}} (-1)^{|I|+1}\, \mathbb{P}\Big(\bigcap_{i\in I} A_i\Big) \\
+&= \sum_{\substack{I \subseteq \lbrace 1,\dots,n\rbrace \\ I \ne \varnothing}} (-1)^{|I|+1}\, \mathbb{P}\Big(\bigcap_{i\in I} A_i\Big).
+\end{aligned}}
+}

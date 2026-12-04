@@ -1,0 +1,21 @@
+\title{Limit of a sequence}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We say the sequence #{a_1, a_2, a_3, \dots} \em{tends to the limit #{\ell \in \mathbb{R}} as #{n \to \infty}} if, #{\forall \varepsilon > 0}, #{\exists N \in \mathbb{N}} such that #{\forall n \ge N}, #{\ell - \varepsilon < a_n < \ell + \varepsilon}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (-3,0) -- (3,0);
+\draw (-1.5,0.15) -- (-1.5,-0.15) node[below] {$\ell - \varepsilon$};
+\draw (0,0.15) -- (0,-0.15) node[below] {$\ell$};
+\draw (1.5,0.15) -- (1.5,-0.15) node[below] {$\ell + \varepsilon$};
+\foreach \x in {-2.6,-1.9,-1.1,-0.6,-0.2,0.3,0.7,1.2,2.4} \node at (\x,0) {$\times$};
+\end{tikzpicture}}
+
+\p{More compactly: #{\forall \varepsilon > 0}, #{\exists N \in \mathbb{N}} such that #{\forall n \ge N}, #{|a_n - \ell| < \varepsilon}, where the \em{absolute value} #{|x|} of #{x \in \mathbb{R}} is defined by}
+
+##{|x| = \begin{cases} x & \text{if } x \ge 0, \\ -x & \text{if } x < 0. \end{cases}}
+
+\p{When #{a_n} tends to #{\ell} as #{n} tends to infinity, we also write “#{a_n \to \ell} as #{n \to \infty}”, or “#{\lim_{n\to\infty}a_n = \ell}”, or “#{(a_n)_{n=1}^\infty} converges to #{\ell}”. If there is a limit #{\ell} but it is not specified, we simply say “#{(a_n)_{n=1}^\infty} converges”. If #{(a_n)_{n=1}^\infty} does not converge, then we say it \em{diverges}.}

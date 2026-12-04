@@ -1,0 +1,26 @@
+\title{Conditional probability is a probability measure}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{#{\mathbb{P}(A \mid B) \ge 0}.}
+\li{#{\mathbb{P}(B \mid B) = \mathbb{P}(\Omega \mid B) = 1}, since #{\mathbb{P}(\Omega \cap B) = \mathbb{P}(B)}.}
+\li{\p{For #{(A_n)} disjoint events in #{\mathcal{F}},}
+##{\mathbb{P}\Big(\bigcup_{n\ge1} A_n \Bigm| B\Big) = \sum_{n\ge1} \mathbb{P}(A_n \mid B).}}
+}
+
+\p{So #{\mathbb{P}(\,\cdot \mid B)} is a function #{\mathcal{F} \to [0,1]} that satisfies all the rules to be a probability measure on #{\Omega}.}
+
+\proof{
+\p{For the last property,}
+
+##{\mathbb{P}\Big(\bigcup_{n\ge1} A_n \Bigm| B\Big) = \frac{\mathbb{P}\big((\bigcup_n A_n) \cap B\big)}{\mathbb{P}(B)} = \frac{\mathbb{P}\big(\bigcup_n (A_n \cap B)\big)}{\mathbb{P}(B)},}
+
+\p{and #{\bigcup_n (A_n \cap B)} is a \em{disjoint} union, so this is}
+
+##{\frac{\sum_n \mathbb{P}(A_n \cap B)}{\mathbb{P}(B)} = \sum_{n\ge1} \mathbb{P}(A_n \mid B).}
+
+\p{In summary: use the definition, and apply (P1), (P2), (P3) to the numerator.}
+}

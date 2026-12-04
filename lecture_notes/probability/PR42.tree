@@ -1,0 +1,25 @@
+\title{Expected absorption time recurrence}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let}
+
+##{T = \min\lbrace n \ge 0 : S_n = 0 \text{ or } S_n = a\rbrace ,}
+
+\p{the “first time #{S} hits #{\lbrace 0,a\rbrace }”, and let #{\tau_x = \mathbb{E}_x[T]} (started from #{x}). Then}
+
+##{\tau_x = 1 + p\,\tau_{x+1} + q\,\tau_{x-1}, \qquad \tau_0 = 0 = \tau_a.}
+
+\proof{
+\p{Apply the law of total expectation:}
+
+##{\begin{aligned}
+\tau_x = \mathbb{E}_x[T] &= p\,\mathbb{E}_x[T \mid S_1 = x+1] + q\,\mathbb{E}_x[T \mid S_1 = x-1] \\
+&= p\,\mathbb{E}_{x+1}[T + 1] + q\,\mathbb{E}_{x-1}[T + 1] \\
+&= p\big(1 + \mathbb{E}_{x+1}[T]\big) + q\big(\mathbb{E}_{x-1}[T] + 1\big) = 1 + p\,\tau_{x+1} + q\,\tau_{x-1},
+\end{aligned}}
+
+\p{using #{p + q = 1}. To interpret the second line: it is “as if we started from #{x \pm 1} and changed time by #{1} unit”. The boundary conditions #{\tau_0 = 0 = \tau_a} hold since “we’re already there”.}
+}

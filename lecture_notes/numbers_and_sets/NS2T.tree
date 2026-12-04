@@ -1,0 +1,7 @@
+\title{Upper bound and supremum}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We say that a set #{S} is \em{bounded above} if #{\exists x \in \mathbb{R}} such that #{x \ge y} for all #{y \in S}. Such an #{x} is called an \em{upper bound} for #{S}. #{x} is the \em{least upper bound} for #{S} if #{x} is an upper bound for #{S} and every other upper bound #{x'} satisfies #{x' \ge x}. When #{x} is a least upper bound for #{S}, we may write “#{\operatorname{LUB}(S) = x}” or “#{\operatorname{supremum}(S) = x}” or “#{\sup(S) = x}”.}

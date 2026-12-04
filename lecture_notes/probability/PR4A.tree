@@ -1,0 +1,11 @@
+\title{Probability generating function}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a random variable taking values in #{\lbrace 0,1,2,\dots\rbrace }. The \em{probability generating function} of #{X} is}
+
+##{G_X(z) = \mathbb{E}[z^X] = \sum_{k\ge0} z^k\,\mathbb{P}(X = k).}
+
+\p{Analytic comment: #{G_X\colon (-1,1) \to \mathbb{R}}. The idea is “to \em{encode} the distribution of #{X} as a function with nice analytic properties”.}

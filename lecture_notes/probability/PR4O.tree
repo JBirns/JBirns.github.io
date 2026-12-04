@@ -1,0 +1,11 @@
+\title{Reduction to random sums}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Write #{Z_n} for the number of individuals in generation #{n}. Then #{Z_0 = 1}, #{Z_1 = X}, and}
+
+##{Z_{n+1} = X_1^{(n)} + \dots + X_{Z_n}^{(n)},}
+
+\p{where #{X_k^{(n)}} is the number of children of the #{k}th individual in generation #{n}; these are IID with distribution #{X} and independent of #{Z_n}. Note: if #{Z_n = 0} then #{Z_{n+1} = Z_{n+2} = \dots = 0}.}

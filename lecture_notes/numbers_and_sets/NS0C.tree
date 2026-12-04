@@ -1,0 +1,13 @@
+\title{Every claim must be justified}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Assertion: every positive real is #{\ge 1}.}
+
+\p{“Proof”: let #{r} be the least positive real. Either #{r = 1} or #{r < 1} or #{r > 1} (“trichotomy”). If #{r < 1}, then #{0 < r^2 < r}, contradicting the assumption that #{r} is the least positive real. If #{r > 1}, then #{0 < \sqrt r < r}, contradicting the assumption that #{r} is the least positive real. Hence #{r = 1}, and so all positive reals are #{\ge 1}.}
+
+\p{Nonsense! We don’t know that there exists a smallest positive real.}
+
+\p{Moral: every claim must be justified.}

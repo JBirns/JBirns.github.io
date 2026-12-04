@@ -1,0 +1,15 @@
+\title{Limit of a sum}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{a_n \to c} as #{n \to \infty} and #{b_n \to d} as #{n \to \infty}, then #{a_n + b_n \to c + d} as #{n \to \infty}.}
+
+\proof{
+\p{Given #{\varepsilon > 0}, there exists #{N \in \mathbb{N}} such that #{\forall n \ge N}, #{|a_n - c| < \frac\varepsilon2}, and there exists #{M \in \mathbb{N}} such that #{\forall n \ge M}, #{|b_n - d| < \frac\varepsilon2}. Choose #{N^* = \max\lbrace M, N\rbrace }. Then #{\forall n \ge N^*}, by the triangle inequality,}
+
+##{|a_n + b_n - (c + d)| \le |a_n - c| + |b_n - d| < \frac\varepsilon2 + \frac\varepsilon2 = \varepsilon.}
+
+\p{This is an “#{\varepsilon /2} argument”.}
+}

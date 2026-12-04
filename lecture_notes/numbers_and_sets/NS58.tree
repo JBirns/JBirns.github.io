@@ -1,0 +1,7 @@
+\title{Classifying the examples}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In \ref{NS56}, (5) and (8) are not injective, but (6) and (7) are; (5) and (7) are not surjective, but (6) and (8) are. Example (6) is the only bijection.}

@@ -1,0 +1,20 @@
+\title{Uniqueness of limits}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We implicitly assumed that if a limit exists, then it is unique: if #{a_n \to \ell} and #{a_n \to k} as #{n \to \infty}, then #{\ell = k}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-1,0) -- (4,0);
+\draw (0.6,0.15) -- (0.6,-0.15) node[below] {$\ell$};
+\draw (2.4,0.15) -- (2.4,-0.15) node[below] {$k$};
+\draw (-0.03,0.17) arc (125:235:0.21); \draw (1.23,0.17) arc (55:-55:0.21); \draw (1.77,0.17) arc (125:235:0.21); \draw (3.0300000000000002,0.17) arc (55:-55:0.21);
+\end{tikzpicture}}
+
+\proof{
+\p{Suppose #{a_n \to \ell} and #{a_n \to k} as #{n \to \infty}, with #{\ell \ne k}. Choose #{\varepsilon = \frac12|\ell - k|}. Then there exists #{N \in \mathbb{N}} such that #{|a_n - \ell| < \varepsilon} for all #{n \ge N}, and there exists #{M \in \mathbb{N}} such that #{|a_n - k| < \varepsilon} for all #{n \ge M}. But then for any #{n \ge \max\lbrace N, M\rbrace }, by the triangle inequality,}
+
+##{2\varepsilon = |\ell - k| \le |a_n - \ell| + |a_n - k| < 2\varepsilon. \; \text{⨳}}
+}

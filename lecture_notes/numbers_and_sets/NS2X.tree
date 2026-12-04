@@ -1,0 +1,7 @@
+\title{Supremum versus maximum}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Warning: if #{S} has a greatest element, then by definition #{\sup(S) = \max(S) \in S}. But #{\sup(S)} can exist when #{\max(S)} does not, in which case #{\sup(S) \notin S}.}

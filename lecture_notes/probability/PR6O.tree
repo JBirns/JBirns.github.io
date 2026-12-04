@@ -1,0 +1,22 @@
+\title{Discussion: a three-stage summary}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\strong{(i)} The distribution of #{S_n} is concentrated on #{n\mu} (WLLN).}
+\li{\strong{(ii)} Fluctuations around #{n\mu} have order #{\sqrt n} (new and important).}
+\li{\strong{(iii)} The shape is normal (detail).}
+}
+
+\p{Usage:}
+
+\ul{
+\li{[(i)] #{S_n \overset{d}{\approx} N(n\mu, n\sigma^2)}.}
+\li{\p{[(ii)]}
+##{\begin{aligned}
+\mathbb{P}(a \le S_n \le b) &= \mathbb{P}\Big(\frac{a - n\mu}{\sqrt{n\sigma^2}} \le \frac{S_n - n\mu}{\sqrt{n\sigma^2}} \le \frac{b - n\mu}{\sqrt{n\sigma^2}}\Big) \\ &\approx \mathbb{P}\Big(\frac{a - n\mu}{\sqrt{n\sigma^2}} \le Z \le \frac{b - n\mu}{\sqrt{n\sigma^2}}\Big).
+\end{aligned}}
+\p{We get a nice answer if #{a = n\mu + z_a\sqrt n}, #{b = n\mu + z_b\sqrt n}.}}
+}

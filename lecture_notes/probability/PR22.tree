@@ -1,0 +1,11 @@
+\title{Notes on discrete random variables}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{We abbreviate #{\lbrace \omega \in \Omega : X(\omega) = x\rbrace } as #{\lbrace X = x\rbrace }. So #{\mathbb{P}(X = x)} is valid.}
+\li{Often #{\operatorname{Im}(X) = \mathbb{Z}} or #{\lbrace 0,1,2,\dots\rbrace } or #{\lbrace 0,1\rbrace } etc., \em{not} #{\lbrace \text{Heads}, \text{Tails}\rbrace }.}
+\li{If #{\Omega} is finite or countable and #{\mathcal{F}} is all subsets of #{\Omega}, both conditions hold automatically.}
+}

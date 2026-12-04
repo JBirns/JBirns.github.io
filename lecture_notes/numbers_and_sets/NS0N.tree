@@ -1,0 +1,7 @@
+\title{Well-ordering principle}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\em{Well-ordering principle} (WOP): if #{P(n)} holds for some #{n \in \mathbb{N}}, then there exists a least #{n \in \mathbb{N}} such that #{P(n)} holds. “Every non-empty subset of #{\mathbb{N}} has a minimal element.”}

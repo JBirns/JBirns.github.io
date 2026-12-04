@@ -1,0 +1,7 @@
+\title{Extinction iff #{\mu \le 1}}
+\taxon{Corollary}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{q = 1 \iff \mu \le 1}.}

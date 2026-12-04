@@ -1,0 +1,11 @@
+\title{Equivalence class}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{\sim} is an equivalence relation on #{X}, then the \em{equivalence class} of #{x \in X} is}
+
+##{[x] = \lbrace y \in X : y \sim x\rbrace .}
+
+\p{For example, in (1), #{[376] = \lbrace \text{all natural numbers ending in } 6\rbrace }; in (7), #{[12] = \lbrace y : y \equiv 2\; (5)\rbrace }.}

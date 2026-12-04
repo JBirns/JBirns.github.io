@@ -1,0 +1,7 @@
+\title{WPI and SPI are equivalent}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In fact, WPI and SPI are equivalent (exercise to prove). To see that WPI implies SPI, apply the former to #{Q(n)} = “#{P(m)\; \forall m \le n}”.}

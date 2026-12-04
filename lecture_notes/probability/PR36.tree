@@ -1,0 +1,13 @@
+\title{Alternative characterisation of variance}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+##{\operatorname{Var}(X) = \mathbb{E}[X^2] - (\mathbb{E}[X])^2 \quad (\ge 0).}
+
+\proof{
+\p{Write #{\mu = \mathbb{E}[X]}. Then}
+
+##{\operatorname{Var}(X) = \mathbb{E}[(X - \mu)^2] = \mathbb{E}[X^2 - 2\mu X + \mu^2] = \mathbb{E}[X^2] - 2\mu\,\mathbb{E}[X] + \mu^2 = \mathbb{E}[X^2] - \mu^2.}
+}

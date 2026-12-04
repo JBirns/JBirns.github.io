@@ -1,0 +1,19 @@
+\title{Bézout’s theorem}
+\taxon{Corollary}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{a, b \in \mathbb{N}}. Then the equation #{ax + by = c} has a solution in integers #{x, y} #{\iff \operatorname{hcf}(a,b) \mid c}.}
+
+\proof{
+\p{Let #{h = \operatorname{hcf}(a,b)}.}
+
+\p{(#{\Rightarrow}) Suppose there are #{x, y \in \mathbb{Z}} such that #{ax + by = c}. Then since #{h \mid a} and #{h \mid b}, #{h \mid c}.}
+
+\p{(#{\Leftarrow}) Conversely, suppose #{h \mid c}. But \ref{NS1A} implies that there exist #{x, y \in \mathbb{Z}} such that #{h = ax + by}. But then}
+
+##{c = \frac ch \cdot h = \frac ch(ax + by) = a\Big(\frac{xc}{h}\Big) + b\Big(\frac{yc}{h}\Big),}
+
+\p{and #{\frac ch \in \mathbb{Z}} by construction.}
+}

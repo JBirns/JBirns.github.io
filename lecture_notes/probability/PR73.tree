@@ -1,0 +1,35 @@
+\title{Rejection sampling}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Idea: uniform on #{[0,1]^d} is easy (take #{(U^{(1)},\dots,U^{(d)})} IID #{U[0,1]}). What about uniform on a region #{A \subseteq [0,1]^d}?}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=2]
+\draw (0,0) rectangle (1,1);
+\fill[pattern=north east lines] (0.2,0.25) -- (0.7,0.3) -- (0.55,0.85) -- cycle;
+\draw (0.2,0.25) -- (0.7,0.3) -- (0.55,0.85) -- cycle;
+\node at (0.62,0.75) {$A$};
+\node[below] at (0,0) {$0$}; \node[below] at (1,0) {$1$};
+\end{tikzpicture}}
+
+\p{The goal is the density}
+
+##{f(x) = \begin{cases} \dfrac{1}{\operatorname{area}(A)}, & x \in A, \\ 0, & x \notin A, \end{cases} \qquad\text{i.e.}\quad f(x) = \frac{\mathbf{1}_A}{\operatorname{area}(A)}}
+
+\p{(in higher dimensions, #{\operatorname{vol}(A)^{-1}}). Let #{U_1, U_2, \dots} be IID uniform on #{[0,1]^d} and let #{N = \min\lbrace n : U_n \in A\rbrace }. Then #{U_N} is uniform on #{A} (i.e. has density #{f}).}
+
+\proof{
+\p{Note #{\mathbb{P}(N < \infty) = 1} if #{\operatorname{area}(A) > 0}. The goal is}
+
+##{\mathbb{P}(U_N \in B) = \int_B f(x)\,dx = \frac{\operatorname{vol}(B)}{\operatorname{vol}(A)}}
+
+\p{for all #{B \subseteq A} with a well-defined volume (area in 2D). By the law of total probability, and independence,}
+
+##{\begin{aligned}
+\mathbb{P}(U_N \in B) &= \sum_{n\ge1}\mathbb{P}(U_N \in B, N = n) = \sum_{n\ge1}\mathbb{P}(U_1 \notin A, \dots, U_{n-1} \notin A, U_n \in B) \\
+&= \sum_{n\ge1}\mathbb{P}(U_1 \notin A)^{n-1}\,\mathbb{P}(U_n \in B) = \sum_{n\ge1}\big(1 - \operatorname{area}(A)\big)^{n-1} \times \operatorname{area}(B) \\
+&= \frac{\operatorname{area}(B)}{1 - (1 - \operatorname{area}(A))} = \frac{\operatorname{area}(B)}{\operatorname{area}(A)}.
+\end{aligned}}
+}

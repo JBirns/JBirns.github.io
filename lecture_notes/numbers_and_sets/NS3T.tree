@@ -1,0 +1,13 @@
+\title{Series}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In the reals, the sum of two numbers is defined, so by induction, finite sums are defined. But infinite sums are not! Nevertheless, e.g. #{1 - \frac12 + \frac13 - \frac14 + \frac15 - \dots = \ln 2}.}
+
+\p{Let #{(a_n)} be a sequence. Then #{S_k = \sum_{n=1}^k a_n} is the #{k}th \em{partial sum} of the \em{series} whose #{n}th term is #{a_n}. We write}
+
+##{\sum_{n=1}^\infty a_n = \lim_{k\to\infty}S_k}
+
+\p{if the limit exists.}

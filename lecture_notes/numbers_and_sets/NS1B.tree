@@ -1,0 +1,7 @@
+\title{Finding Bézout coefficients}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Euclid’s algorithm not only proves that such #{x, y \in \mathbb{Z}} exist, but it gives us a quick way to find them.}

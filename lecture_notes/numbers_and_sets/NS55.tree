@@ -1,0 +1,7 @@
+\title{Function}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Given sets #{A} and #{B}, a \em{function} #{f} from #{A} to #{B} is a “rule” that assigns to every #{x \in A} a unique element #{f(x) \in B}. More formally, a function from #{A} to #{B} is a subset #{f \subseteq A \times B} such that #{\forall x \in A}, there is a unique #{y \in B} such that #{(x,y) \in f}. If #{f} is a function from #{A} to #{B}, we write #{f\colon A \to B}. If #{(x,y) \in f}, we can write #{f(x) = y}, or #{x \mapsto y} (“maps to”).}

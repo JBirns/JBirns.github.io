@@ -1,0 +1,24 @@
+\title{Expectation of a binomial}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim \operatorname{Bin}(n,p)}. Then}
+
+##{\mathbb{E}[X] = \sum_{k=0}^n k\,\mathbb{P}(X = k) = \sum_{k=0}^n k\binom{n}{k}p^k(1-p)^{n-k}.}
+
+\p{Trick:}
+
+##{k\binom{n}{k} = \frac{k \times n!}{k!\,(n-k)!} = \frac{n!}{(k-1)!\,(n-k)!} = \frac{n \times (n-1)!}{(k-1)!\,(n-k)!} = n\binom{n-1}{k-1}.}
+
+\p{So}
+
+##{\begin{aligned}
+\mathbb{E}[X] &= n\sum_{k=1}^n \binom{n-1}{k-1}p^k(1-p)^{n-k} = np\sum_{k=1}^n \binom{n-1}{k-1}p^{k-1}(1-p)^{(n-1)-(k-1)} \\
+&= np\sum_{\ell=0}^{n-1}\binom{n-1}{\ell}p^\ell(1-p)^{(n-1)-\ell} = np\big(p + (1-p)\big)^{n-1} = np,
+\end{aligned}}
+
+\p{where the sum is over the p.m.f. of #{\operatorname{Bin}(n-1,p)}.}
+
+\p{Note: we would like to say #{\mathbb{E}[\operatorname{Bin}(n,p)] = \mathbb{E}[\operatorname{Bern}(p)] + \dots + \mathbb{E}[\operatorname{Bern}(p)]}.}

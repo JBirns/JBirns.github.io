@@ -1,0 +1,20 @@
+\title{Left and right inverses}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f\colon A \to B}. Then}
+
+\ul{
+\li{there exists #{g\colon B \to A} with #{g \circ f = \operatorname{id}_A \iff f} is injective;}
+\li{there exists #{g\colon B \to A} with #{f \circ g = \operatorname{id}_B \iff f} is surjective.}
+}
+
+\p{It follows that #{f\colon A \to B} is invertible iff #{f} is bijective. We write #{f^{-1}\colon B \to A} for the inverse of #{f} when it exists.}
+
+\proof{
+\p{Given #{f\colon A \to B}, when is there a map #{g\colon B \to A} such that #{g \circ f = \operatorname{id}_A}? If such a #{g} exists, and #{a, a' \in A} are such that #{f(a) = f(a')}, then #{gf(a) = gf(a')}, so #{a = a'}. Thus #{f} is injective. Conversely, if #{f} is injective, we can find #{g} such that #{g \circ f = \operatorname{id}_A}: if #{b \in f(A)}, let #{g(b) = a}, where #{a} is the unique element of #{A} with #{f(a) = b}; if #{b \notin f(A)}, let #{g(b)} be anything you like.}
+
+\p{Given #{f\colon A \to B}, when is there a map #{g\colon B \to A} such that #{f \circ g = \operatorname{id}_B}? We need #{f(g(B)) = B}, so #{f} must be surjective. Conversely, if #{f} is surjective we can find #{g\colon B \to A} with #{f \circ g = \operatorname{id}_B}: for each #{b \in B}, pick some #{a \in A} with #{f(a) = b} and put #{g(b) = a}.}
+}

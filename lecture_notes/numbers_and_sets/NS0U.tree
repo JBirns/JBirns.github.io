@@ -1,0 +1,19 @@
+\title{Rationals}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The \em{rationals}, written #{\mathbb{Q}}, consist of all expressions of the form #{\frac ab}, where #{a, b} are integers, #{b \ne 0}, and #{\frac ab} and #{\frac cd} are regarded as being the same if #{ad = bc}.}
+
+\p{Define}
+
+##{\frac ab + \frac cd = \frac{ad + bc}{bd},}
+
+\p{and check it does not matter how we wrote #{\frac ab} or #{\frac cd}. We similarly define multiplication, and ‘#{\frac ab < \frac cd}’, where #{b, d > 0}, if #{ad < bc}. Check that all preceding rules apply. In addition:}
+
+\ul{
+\li{\strong{(12)} #{\forall a \in \mathbb{Q}}, #{a \ne 0}, #{\exists b} such that #{ab = 1} (inverses for #{\times}).}
+}
+
+\p{Note #{\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q}}.}

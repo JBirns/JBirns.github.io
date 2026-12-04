@@ -1,0 +1,33 @@
+\title{Bertrand’s paradox}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Goal: choose a uniform chord of a circle. Two methods:}
+
+\ul{
+\li{[(i)] #{A}, #{B} uniform on the circumference;}
+\li{[(ii)] the midpoint #{M} uniform on the disc.}
+}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1]
+\draw (0,0) circle (1);
+\fill (0,0) circle (0.04) node[left] {$O$};
+\coordinate (A) at (80:1); \coordinate (B) at (-20:1);
+\draw (A) node[above] {$A$} -- (B) node[right] {$B$};
+\coordinate (M) at ($(A)!0.5!(B)$);
+\draw (0,0) -- (M) node[right] {$M$};
+\draw (0,0) -- (A);
+\draw (0,0) -- (0,-1) node[midway,left] {$r$};
+\end{tikzpicture}}
+
+\p{Conclusion: these give different distributions (unsurprising?).}
+
+\p{Method (i): with #{\Theta \sim \operatorname{Unif}\lbrack 0,\frac\pi2\rparen } the angle #{\angle AOM}, we have #{|AB| = 2r\sin\Theta} and #{|OM| = r\cos\Theta}. So}
+
+##{\mathbb{P}(|OM| \le \varepsilon r) \approx r\varepsilon \quad\text{when } \varepsilon \to 0.}
+
+\p{Method (ii):}
+
+##{\mathbb{P}(|OM| \le \varepsilon r) = \frac{\pi(\varepsilon r)^2}{\pi r^2} = \varepsilon^2.}

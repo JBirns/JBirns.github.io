@@ -1,0 +1,16 @@
+\title{Motivation for variance}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider}
+
+\ul{
+\li{#{U_n \sim \operatorname{Uniform}(\lbrace -n, -n+1, \dots, n\rbrace )};}
+\li{#{V_n \sim \operatorname{Uniform}(\lbrace -n, +n\rbrace )};}
+\li{#{Z_n = 0};}
+\li{#{S_n} = a random walk for #{n} steps, #{S_n \sim n - 2\operatorname{Bin}(n, \frac12)}.}
+}
+
+\p{All of these have #{\mathbb{E} = 0}. Variance will “measure how concentrated a random variable is around its mean”.}

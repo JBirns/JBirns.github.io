@@ -1,0 +1,7 @@
+\title{Motivating the definition of a limit}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{What does it mean for a sequence #{a_1, a_2, \dots} to tend to a limit #{\ell}? It is \em{not} enough that the terms get closer to #{\ell}: e.g. we would not want #{\frac12, \frac23, \frac34, \dots} to tend to #{37}. And it is \em{not} enough that the #{a_n} get arbitrarily close to #{\ell}, i.e. #{\forall \varepsilon > 0}, #{\exists n \in \mathbb{N}} such that #{\ell - \varepsilon < a_n < \ell + \varepsilon}: e.g. we would not want #{\frac12, 10, \frac23, 10, \frac34, 10, \dots} to tend to #{1}. We want the sequence to get \em{and stay} within #{\varepsilon} of #{\ell}.}

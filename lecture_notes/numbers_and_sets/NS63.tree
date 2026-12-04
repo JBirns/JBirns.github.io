@@ -1,0 +1,7 @@
+\title{Countable}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We say a set #{X} is \em{countable} if #{X} is finite or there is a bijection #{X \to \mathbb{N}}. That is, #{X} is countable #{\iff} we can list the elements of #{X} as #{x_1, x_2, x_3, \dots} (the list might terminate — the finite case).}

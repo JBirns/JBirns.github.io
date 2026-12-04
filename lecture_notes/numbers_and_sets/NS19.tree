@@ -1,0 +1,12 @@
+\title{Reversing Euclid’s algorithm}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We can reverse the algorithm of \ref{NS17}:}
+
+##{\begin{aligned}
+1 &= 35 - 2 \cdot 17 = 35 - 2 \cdot (52 - 1 \cdot 35) = -2 \cdot 52 + 3 \cdot 35 \\
+&= -2 \cdot 52 + 3 \cdot (87 - 1 \cdot 52) = -5 \cdot 52 + 3 \cdot 87.
+\end{aligned}}

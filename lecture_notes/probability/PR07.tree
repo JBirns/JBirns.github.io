@@ -1,0 +1,13 @@
+\title{The die as a probability space}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Back to the example: for a die, #{\Omega = \lbrace 1,2,\dots,6\rbrace } and #{\mathcal{F}} is all subsets of #{\Omega}.}
+
+\ul{
+\li{(F1): #{\mathbb{P}(1 \text{ or } 2 \text{ or } \dots \text{ or } 6) = 1}.}
+\li{(F2): #{\mathbb{P}(\text{not a multiple of } 3) = \frac23}, for instance.}
+\li{(F3): #{\mathcal{F}} is all subsets of #{\Omega}.}
+}

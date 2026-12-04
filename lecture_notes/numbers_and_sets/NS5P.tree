@@ -1,0 +1,14 @@
+\title{Relations on #{\mathbb{N}}}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\strong{(1)} #{aRb} if #{a, b} have the same final digit;}
+\li{\strong{(2)} #{aRb} if #{a \mid b};}
+\li{\strong{(3)} #{aRb} if #{a \ne b};}
+\li{\strong{(4)} #{aRb} if #{a = b = 1};}
+\li{\strong{(5)} #{aRb} if #{|a - b| \le 3};}
+\li{\strong{(6)} #{aRb} if either #{a, b \le 4} or #{a, b \ge 5}.}
+}

@@ -1,0 +1,17 @@
+\title{Forgetting lecture notes}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A lecture course is #{\frac23} on weekdays and #{\frac13} on weekends. Also}
+
+##{\mathbb{P}(\text{forgets notes} \mid \text{weekday}) = \tfrac18, \qquad \mathbb{P}(\text{forgets notes} \mid \text{weekend}) = \tfrac12.}
+
+\p{What is #{\mathbb{P}(\text{weekend} \mid \text{forgets notes})}? Let #{B_1 = \lbrace \text{weekday}\rbrace }, #{B_2 = \lbrace \text{weekend}\rbrace } and #{A = \lbrace \text{forgets notes}\rbrace }. By the law of total probability,}
+
+##{\mathbb{P}(A) = \sum_n \mathbb{P}(A \mid B_n)\,\mathbb{P}(B_n) = \frac23 \times \frac18 + \frac13 \times \frac12 = \frac14.}
+
+\p{By Bayes’ formula,}
+
+##{\mathbb{P}(B_2 \mid A) = \frac{\mathbb{P}(A \mid B_2)\,\mathbb{P}(B_2)}{1/4} = \frac{\frac13 \times \frac12}{\frac14} = \frac23.}

@@ -1,0 +1,24 @@
+\title{Properties of the CDF}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{#{F_X} is increasing, i.e. #{x \le y \implies F_X(x) \le F_X(y)}.}
+\li{#{\mathbb{P}(X > x) = 1 - F_X(x)}.}
+\li{#{\mathbb{P}(a < X \le b) = F_X(b) - F_X(a)}.}
+\li{\p{#{F_X} is right-continuous and has left limits, i.e.}
+##{\lim_{y\downarrow x}F_X(y) = F_X(x) \quad\text{and}\quad \lim_{y\uparrow x}F_X(y) = F_X(x^-) = \mathbb{P}(X < x).}}
+\li{#{\lim_{x\to\infty}F_X(x) = 1} and #{\lim_{x\to -\infty}F_X(x) = 0}.}
+}
+
+\proof{
+\p{Increasing: #{F_X(x) = \mathbb{P}(X \le x) \le \mathbb{P}(X \le y) = F_X(y)}. For the third property, #{\mathbb{P}(a < X \le b) = \mathbb{P}(X \le b) - \mathbb{P}(X \le a)}.}
+
+\p{Right-continuity: it suffices to prove #{F_X(x + \frac1n) \to F_X(x)} as #{n \to \infty}. The events #{A_n = \lbrace x < X \le x + \frac1n\rbrace } are \em{decreasing}, with #{\bigcap_{n\ge1}A_n = \varnothing}. So #{\mathbb{P}(A_n) = F_X(x + \frac1n) - F_X(x) \to 0}.}
+
+\p{Left limits: #{F_X(x - \frac1n)} is an \em{increasing} sequence bounded above by #{F_X(x)}. The events #{\lbrace X \le x - \frac1n\rbrace } are increasing, with #{\bigcup_{n\ge1}\lbrace X \le x - \frac1n\rbrace  = \lbrace X < x\rbrace } (caution: not #{\lbrace X \le x\rbrace }). So #{F_X(x - \frac1n) = \mathbb{P}(X \le x - \frac1n) \to \mathbb{P}(X < x)}.}
+
+\p{Limits at infinity: the events #{\lbrace X \le n\rbrace } are increasing with #{\bigcup_{n\ge1}\lbrace X \le n\rbrace  = \Omega}. So #{F_X(n) = \mathbb{P}(X \le n) \to \mathbb{P}(\Omega) = 1}. The limit #{\lim_{x\to -\infty}F_X(x) = 0} is similar.}
+}

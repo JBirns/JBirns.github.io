@@ -1,0 +1,7 @@
+\title{Constructing #{\mathbb{Q}} as a quotient}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{On #{\mathbb{Z} \times \mathbb{N}}, define #{(a,b)R(c,d)} if #{ad = bc}. It is easy to see that it is an equivalence relation. For example, #{[(1,2)] = \lbrace (1,2), (2,4), (3,6), \dots\rbrace }, so we could regard #{\mathbb{Z} \times \mathbb{N}/R} as a copy of #{\mathbb{Q}} by identifying #{[(a,b)]} with #{\frac ab \in \mathbb{Q}}. The quotient map is #{q\colon \mathbb{Z} \times \mathbb{N} \to \mathbb{Z} \times \mathbb{N}/R}, #{(a,b) \mapsto \frac ab}.}

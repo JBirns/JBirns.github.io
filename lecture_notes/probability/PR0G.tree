@@ -1,0 +1,11 @@
+\title{Well-shuffled deck of cards}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Take a uniformly chosen \em{permutation} of #{52} cards: #{\Omega = \lbrace \text{all permutations of } 52 \text{ cards}\rbrace }, so #{|\Omega| = 52!}. Then}
+
+##{\mathbb{P}(\text{first three cards have the same suit}) = \frac{52 \times 12 \times 11 \times 49!}{52!} = \frac{22}{425}.}
+
+\p{Note that #{\frac{12}{51} \times \frac{11}{50}} is \em{not} what we are doing here: we have done it by counting, as #{52!} is the number of arrangements of cards and #{52 \times 12 \times 11 \times 49!} is the number of arrangements with the property.}

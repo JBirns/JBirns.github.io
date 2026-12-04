@@ -1,0 +1,7 @@
+\title{Size of a set}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Write #{\mathbb{N}_0 = \mathbb{N} \cup \lbrace 0\rbrace }, i.e. #{\lbrace 0, 1, 2, \dots\rbrace }. Given #{n \in \mathbb{N}_0}, we say a set #{A} has \em{size} #{n} if we can write #{A = \lbrace a_1, a_2, \dots, a_n\rbrace } with the elements #{a_i} distinct. For example, #{\lbrace 1,3,7\rbrace } has size #{3}, and #{\varnothing} has size #{0}. We say #{A} is \em{finite} if #{\exists n \in \mathbb{N}_0} such that #{A} has size #{n}, and #{A} is \em{infinite} otherwise. If #{A} has size #{n}, we write #{|A| = n} or #{\#A = n}.}

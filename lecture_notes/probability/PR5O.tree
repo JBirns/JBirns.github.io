@@ -1,0 +1,13 @@
+\title{Normal distribution}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The key example is the \em{normal distribution} (also \em{Gaussian}), with range #{(-\infty,\infty)} and two parameters: the mean #{\mu \in (-\infty,\infty)} and the variance #{\sigma^2 \in (0,\infty)}. #{X \sim N(\mu, \sigma^2)} if}
+
+##{f_X(x) = \frac{1}{\sqrt{2\pi\sigma^2}}\exp\Big(-\frac{(x-\mu)^2}{2\sigma^2}\Big).}
+
+\p{The special case #{Z \sim N(0,1)} is the “standard normal”, with}
+
+##{f_Z(x) = \frac{1}{\sqrt{2\pi}}e^{-x^2/2} =: \phi(x).}

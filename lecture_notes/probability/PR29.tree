@@ -1,0 +1,11 @@
+\title{Bernoulli distribution}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{(A “(biased) coin toss”.) #{X \sim \operatorname{Bern}(p)}, #{p \in [0,1]}, if #{\operatorname{Im}(X) = \lbrace 0,1\rbrace } and}
+
+##{p_X(1) = \mathbb{P}(X = 1) = p, \qquad p_X(0) = \mathbb{P}(X = 0) = 1 - p.}
+
+\p{Key example: #{\mathbf{1}_A \sim \operatorname{Bern}(p)} with #{p = \mathbb{P}(A)}.}

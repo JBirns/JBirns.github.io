@@ -1,0 +1,11 @@
+\title{Binomial coefficient}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Given #{n \in \mathbb{N}_0} and #{0 \le k \le n}, we write #{\binom nk} for the number of subsets of an #{n}-element set that are of size #{k}. In other words,}
+
+##{\binom nk = \big|\lbrace S \subseteq \lbrace 1, 2, \dots, n\rbrace  : |S| = k\rbrace \big|.}
+
+\p{#{\binom nk} is called a \em{binomial coefficient}. For example, the subsets of size #{2} of #{\lbrace 1,2,3,4\rbrace } are precisely #{\lbrace 1,2\rbrace , \lbrace 1,3\rbrace , \lbrace 1,4\rbrace , \lbrace 2,3\rbrace , \lbrace 2,4\rbrace , \lbrace 3,4\rbrace }.}

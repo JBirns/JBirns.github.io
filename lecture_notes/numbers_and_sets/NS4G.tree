@@ -1,0 +1,7 @@
+\title{Fundamental theorem of algebra}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Every non-constant polynomial (even allowing complex coefficients) has a root in #{\mathbb{C}}. This is known as the \em{fundamental theorem of algebra}.}

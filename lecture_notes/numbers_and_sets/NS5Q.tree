@@ -1,0 +1,13 @@
+\title{Reflexive, symmetric, transitive}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{There are three properties that a relation might have that are of special interest:}
+
+\ul{
+\li{#{R} is \em{reflexive} if #{\forall x \in X}, #{xRx};}
+\li{#{R} is \em{symmetric} if #{\forall x, y \in X}, #{xRy \implies yRx} (this could be #{\iff}; it doesn’t matter);}
+\li{#{R} is \em{transitive} if #{\forall x, y, z \in X}, #{xRy} and #{yRz} implies #{xRz}.}
+}

@@ -1,0 +1,11 @@
+\title{Comments on the normal distribution}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{#{\frac{1}{\sqrt{2\pi}}} is a “normalising constant”, since we need #{\int f\,dx = 1}.}
+\li{#{e^{-x^2/2}} has very rapid decay as #{x \to \pm\infty}.}
+\li{#{N(\mu,\sigma^2)} is used for modelling non-negative quantities, because if #{\mu} is large, #{\mathbb{P}(N(\mu,\sigma^2) < 0)} is \em{very} small.}
+}

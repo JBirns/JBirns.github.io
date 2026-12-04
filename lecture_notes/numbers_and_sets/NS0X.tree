@@ -1,0 +1,7 @@
+\title{Prime}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A natural number #{n \ge 2} is said to be \em{prime} if its only factors are #{\pm1} and #{\pm n}. If #{n \ge 2} is not prime, then it is \em{composite}.}

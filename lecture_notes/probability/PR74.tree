@@ -1,0 +1,35 @@
+\title{Sampling from a bounded density}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Idea: let #{X} be a continuous random variable on #{[0,1]} whose density #{f} is \em{bounded}. Let}
+
+##{A = \lbrace (x,y) : x \in [0,1],\; y \le f_X(x)\rbrace ,}
+
+\p{i.e. the shaded region under the graph of #{f_X}, and let #{U = (U^{(1)}, U^{(2)})} be uniform on #{A}. Then #{U^{(1)} \sim X}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=2]
+\draw[->] (0,0) -- (1.2,0); \draw[->] (0,0) -- (0,1.1);
+\fill[pattern=north east lines,domain=0:1,variable=\x] (0,0) -- plot (\x,{0.35+0.5*sin(150*\x)}) -- (1,0) -- cycle;
+\draw[thick,domain=0:1,samples=40] plot (\x,{0.35+0.5*sin(150*\x)});
+\draw[dashed] (1,0) -- (1,1);
+\draw (0.2,0) -- (0.2,{0.35+0.5*sin(30)});
+\node[below] at (0,0) {$0$}; \node[below] at (0.2,0) {$u$}; \node[below] at (1,0) {$1$};
+\node[above] at (0.6,0.9) {$f_X$};
+\end{tikzpicture}}
+
+\p{More generally, in higher dimensions, let #{X} be a continuous random variable on #{[-K,K]^d} with bounded density, and let}
+
+##{A = \big\lbrace (\mathbf{x}, y) : \mathbf{x} \in [-K,K]^d,\; y \le f_X(\mathbf{x})\big\rbrace  \subseteq \mathbb{R}^{d+1}.}
+
+\p{Let #{U = (\mathbf{u}, u^+)} with #{\mathbf{u} \in \mathbb{R}^d}, #{u^+ \in \mathbb{R}}, be uniform on #{A}. Then #{\mathbf{u} \sim X}.}
+
+\proof{
+\p{The CDF of #{U^{(1)}} is}
+
+##{\mathbb{P}(U^{(1)} \le u) = \operatorname{area}\big(\lbrace (x,y) : x \le u,\; y \le f_X(x)\rbrace \big) = \int_0^u f_X(x)\,dx = F_X(u),}
+
+\p{the CDF of #{X}. The higher-dimensional case is similar.}
+}

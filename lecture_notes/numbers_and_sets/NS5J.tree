@@ -1,0 +1,7 @@
+\title{An invertible function}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f\colon \mathbb{R} \to \mathbb{R}}, #{x \mapsto 2x + 1} and #{g\colon \mathbb{R} \to \mathbb{R}}, #{x \mapsto \frac{x-1}{2}}. Indeed, for all #{x \in \mathbb{R}}, #{(g \circ f)(x) = g(2x + 1) = \frac{2x + 1 - 1}{2} = x}, so #{g \circ f = \operatorname{id}_\mathbb{R}}. Also, for all #{x \in \mathbb{R}}, #{(f \circ g)(x) = f\big(\frac{x-1}{2}\big) = 2\big(\frac{x-1}{2}\big) + 1 = x}, so #{f \circ g = \operatorname{id}_\mathbb{R}}.}

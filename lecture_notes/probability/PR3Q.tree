@@ -1,0 +1,11 @@
+\title{Chebyshev in standard deviations}
+\taxon{Corollary}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Rewriting Chebyshev with #{\lambda = k\sqrt{\sigma^2}} (“#{k} standard deviations from the mean”),}
+
+##{\mathbb{P}\big(|X - \mu| \ge k\sqrt{\sigma^2}\big) \le \frac{1}{k^2},}
+
+\p{a nice uniform statement.}

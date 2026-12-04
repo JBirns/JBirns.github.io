@@ -1,0 +1,9 @@
+\title{Probability mass function}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{probability mass function} (p.m.f.) of a discrete random variable #{X} is the function #{p_X\colon \mathbb{R} \to [0,1]} given by}
+
+##{p_X(x) = \mathbb{P}(X = x) \quad \forall x \in \mathbb{R}.}

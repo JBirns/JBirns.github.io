@@ -1,0 +1,34 @@
+\title{Discrete Probability Distributions}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{\strong{#{\Omega} finite}}
+
+\transclude{PR29}
+
+\transclude{PR2A}
+
+\p{\strong{More than one random variable}}
+
+\transclude{PR2B}
+
+\transclude{PR2C}
+
+\transclude{PR2D}
+
+\transclude{PR2E}
+
+\transclude{PR2F}
+
+\p{\strong{#{\Omega = \mathbb{N}}: ways of choosing a random integer}}
+
+\transclude{PR2G}
+
+\transclude{PR2H}
+
+\transclude{PR2I}
+
+\transclude{PR2J}
+
+\transclude{PR2K}

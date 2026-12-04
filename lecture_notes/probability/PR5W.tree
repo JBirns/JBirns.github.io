@@ -1,0 +1,11 @@
+\title{Independence of continuous random variables}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Random variables #{X_1,\dots,X_n} are \em{independent} if}
+
+##{\mathbb{P}(X_1 \le x_1, \dots, X_n \le x_n) = \mathbb{P}(X_1 \le x_1)\cdots\mathbb{P}(X_n \le x_n). \qquad (*)}
+
+\p{(What about any collection?) The goal is to convert this to a statement about densities.}

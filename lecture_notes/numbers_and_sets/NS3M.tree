@@ -1,0 +1,7 @@
+\title{Monotonic sequence}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We say a sequence #{(a_n)_{n=1}^\infty} is \em{monotonic} if it is either increasing or decreasing. It is \em{increasing} if #{a_{n+1} \ge a_n} for all #{n \in \mathbb{N}}, and \em{decreasing} if #{a_{n+1} \le a_n} for all #{n \in \mathbb{N}}.}

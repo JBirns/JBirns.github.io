@@ -1,0 +1,7 @@
+\title{#{n}th roots}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The same proof shows that #{\sqrt[n]x} exists for all #{n \in \mathbb{N}} and all #{x \in \mathbb{R}}, #{x > 0}; i.e. #{\forall n \in \mathbb{N}}, #{\forall x \in \mathbb{R}}, #{x > 0}, #{\exists y \in \mathbb{R}} such that #{y^n = x}.}

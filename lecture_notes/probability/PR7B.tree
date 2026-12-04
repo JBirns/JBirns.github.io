@@ -1,0 +1,7 @@
+\title{Density of a Gaussian vector}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+##{f_X(x) = \frac{1}{(2\pi)^{n/2}}\frac{1}{\sqrt{\det(V)}}\exp\big(-\tfrac12(x-\mu)^TV^{-1}(x-\mu)\big).}

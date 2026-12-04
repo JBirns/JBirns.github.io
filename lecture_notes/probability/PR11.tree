@@ -1,0 +1,12 @@
+\title{Inclusion–exclusion for two and three events}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We have #{\mathbb{P}(A \cup B) = \mathbb{P}(A) + \mathbb{P}(B) - \mathbb{P}(A \cap B)}. Similarly, for #{A, B, C \in \mathcal{F}},}
+
+##{\begin{aligned}
+\mathbb{P}(A \cup B \cup C) &= \mathbb{P}(A) + \mathbb{P}(B) + \mathbb{P}(C) - \mathbb{P}(A \cap B) - \mathbb{P}(A \cap C) - \mathbb{P}(B \cap C) \\
+&\quad + \mathbb{P}(A \cap B \cap C).
+\end{aligned}}

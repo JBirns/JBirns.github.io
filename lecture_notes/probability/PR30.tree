@@ -1,0 +1,21 @@
+\title{Markov’s inequality}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \ge 0} be a random variable. Then for all #{a > 0},}
+
+##{\mathbb{P}(X \ge a) \le \frac{\mathbb{E}[X]}{a}.}
+
+\p{The left-hand side is interesting (e.g. the probability of an extreme outcome), while the right-hand side is easy to study.}
+
+\proof{
+\p{Observe that}
+
+##{X \ge a\,\mathbf{1}_{\lbrace X\ge a\rbrace }. \qquad (!)}
+
+\p{Taking #{\mathbb{E}}, #{\mathbb{E}[X] \ge a\,\mathbb{E}[\mathbf{1}_{\lbrace X\ge a\rbrace }] = a\,\mathbb{P}(X \ge a)}. Then #{\mathbb{P}(X \ge a) \le \frac{\mathbb{E}[X]}{a}}.}
+
+\p{To parse (!): it means #{X(\omega) \ge a\,\mathbf{1}_{\lbrace X\ge a\rbrace }(\omega)}. Check: if #{X \in \lbrack 0,a\rparen } then the right-hand side is #{0}; if #{X \in \lbrack a,\infty\rparen } then the right-hand side is #{a}.}
+}

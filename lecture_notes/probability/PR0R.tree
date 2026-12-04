@@ -1,0 +1,9 @@
+\title{Stirling}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+##{n! \sim \sqrt{2\pi}\, n^{n+\frac12} e^{-n} \quad \text{as } n \to \infty.}
+
+\p{(Proof non-examinable.)}

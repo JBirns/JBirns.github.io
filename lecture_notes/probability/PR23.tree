@@ -1,0 +1,19 @@
+\title{Random arrival process}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{(Part II Applied Probability.) Consider a “random arrival process” with arrival times #{a_1, a_2, \dots} in #{t > 0}:}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0.15) -- (0,-0.15);
+\draw[->] (0,0) -- (7,0) node[right] {$t > 0$};
+\foreach \x /\l in {1/a_1,1.6/a_2,3.4/a_3,3.8/a_4,4.3/a_5,5.8/a_6} {\fill (\x,0) circle (0.06); \node[above] at (\x,0.05) {$\l$};}
+\end{tikzpicture}}
+
+\p{Let #{\Omega = \lbrace \text{countable subsets } (a_1, a_2, \dots) \text{ of } (0,\infty)\rbrace }, and let #{N_t} be the number of people arrived by time #{t},}
+
+##{N_t = \big|\lbrace a_i : a_i \le t\rbrace \big| \in \lbrace 0,1,2,\dots\rbrace .}
+
+\p{Then #{N_t} is a discrete random variable for each time #{t}.}

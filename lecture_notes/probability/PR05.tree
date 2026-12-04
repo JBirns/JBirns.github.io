@@ -1,0 +1,13 @@
+\title{#{\sigma}-algebra}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\Omega} be a \em{sample space}, a set of \em{outcomes}, and let #{\mathcal{F}} be a collection of subsets of #{\Omega} (called \em{events}). Then #{\mathcal{F}} is a \em{#{\sigma}-algebra} if}
+
+\ul{
+\li{[(F1)] #{\Omega \in \mathcal{F}};}
+\li{[(F2)] if #{A \in \mathcal{F}} then #{A^c \in \mathcal{F}} also, where #{A^c := \Omega \setminus A};}
+\li{[(F3)] for all countable collections #{(A_n)_{n\ge1}} in #{\mathcal{F}}, the union #{\bigcup_{n\ge1} A_n \in \mathcal{F}} also.}
+}

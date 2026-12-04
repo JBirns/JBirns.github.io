@@ -1,0 +1,11 @@
+\title{#{\mathbb{Z} \times \mathbb{Z}} is countable}
+\taxon{Corollary}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\mathbb{Z} \times \mathbb{Z}} is countable. By induction, #{\mathbb{Z}^k} is countable for any #{k \in \mathbb{N}}.}
+
+\proof{
+\p{Since #{\mathbb{Z}} is countable, there is an injection #{\mathbb{Z} \to \mathbb{N}}, so because #{\mathbb{N} \times \mathbb{N}} is countable, we have an injection #{\mathbb{Z} \times \mathbb{Z} \to \mathbb{N} \times \mathbb{N} \to \mathbb{N}}.}
+}

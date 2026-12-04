@@ -1,0 +1,15 @@
+\title{Counting fixed points}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Key application: counting problems. Let #{(\sigma(1),\dots,\sigma(n))} be uniform on #{\Sigma_n}, and let}
+
+##{Z = \big|\lbrace i : \sigma(i) = i\rbrace \big| = \#\text{ fixed points}.}
+
+\p{Let #{A_i = \lbrace \sigma(i) = i\rbrace } (recall the #{A_i} are \em{not} independent). The key step is #{Z = \mathbf{1}_{A_1} + \dots + \mathbf{1}_{A_n}}. Then}
+
+##{\mathbb{E}[Z] = \mathbb{E}[\mathbf{1}_{A_1} + \dots + \mathbf{1}_{A_n}] = \mathbb{E}[\mathbf{1}_{A_1}] + \dots + \mathbb{E}[\mathbf{1}_{A_n}] = \mathbb{P}(A_1) + \dots + \mathbb{P}(A_n) = \frac1n \times n = 1.}
+
+\p{Note this is the same answer as for #{\operatorname{Bin}(n, \frac1n)}.}

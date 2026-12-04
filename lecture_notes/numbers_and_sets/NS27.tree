@@ -1,0 +1,7 @@
+\title{Powers modulo #{p}}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{How do powers of an integer behave modulo #{p}? Modulo #{7}: #{2^1 \equiv 2}, #{2^2 \equiv 4}, #{2^3 \equiv 1}, #{2^4 \equiv 2}, then we repeat #{4, 1, 2, 4, 1, 2, \dots}. Modulo #{11}: #{2^1 \equiv 2}, #{2^2 \equiv 4}, #{2^3 \equiv 8}, #{2^4 \equiv 5}, #{2^5 \equiv 10}, #{2^6 \equiv 9}, #{2^7 \equiv 7}, #{2^8 \equiv 3}, #{2^9 \equiv 6}, #{2^{10} \equiv 1}, then repeat.}

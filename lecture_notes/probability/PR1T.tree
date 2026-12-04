@@ -1,0 +1,23 @@
+\title{Disease testing}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A proportion #{p} of the population are infected and #{(1-p)} are not. Suppose}
+
+##{\mathbb{P}(+\text{ve} \mid \text{infected}) = 1 - \alpha, \qquad \mathbb{P}(+\text{ve} \mid \text{not infected}) = \beta,}
+
+\p{where ideally both #{\alpha, \beta \in (0,1)} are small (and ideally #{p} is small). What is #{\mathbb{P}(\text{infected} \mid +\text{ve})}? By the law of total probability,}
+
+##{\mathbb{P}(+\text{ve}) = p(1-\alpha) + (1-p)\beta,}
+
+\p{and by Bayes’ formula,}
+
+##{\mathbb{P}(\text{infected} \mid +\text{ve}) = \frac{p(1-\alpha)}{p(1-\alpha) + (1-p)\beta}.}
+
+\p{Suppose #{p \ll \beta}, so #{p(1-\alpha) \ll (1-p)\beta}. Then}
+
+##{\mathbb{P}(\text{infected} \mid +\text{ve}) \sim \frac{p(1-\alpha)}{(1-p)\beta} \sim \frac{p}{\beta},}
+
+\p{which is small.}

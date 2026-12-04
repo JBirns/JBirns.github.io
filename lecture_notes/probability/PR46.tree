@@ -1,0 +1,32 @@
+\title{Expected absorption time}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For the inhomogeneous case (#{\tau_x}),}
+
+##{p\,\tau_{x+1} - \tau_x + q\,\tau_{x-1} = f(x) = -1.}
+
+\p{The plan is:}
+
+\ul{
+\li{find a particular integral: guess “one level more complicated than the general solution”;}
+\li{add on the general solution;}
+\li{solve for the boundary conditions.}
+}
+
+\p{For #{p \ne q}, the guess #{\tau_x = \frac{x}{q-p}} works as a particular integral. For #{p = q = \frac12}, guess #{\tau_x = Cx^2}; substituting in,}
+
+##{\frac C2(x+1)^2 - Cx^2 + \frac C2(x-1)^2 = -1 \implies C = -1.}
+
+\p{So #{\tau_x = A + Bx - x^2} (find #{A} and #{B} with the boundary conditions: the roots are #{0} and #{a}), and therefore}
+
+##{\tau_x = x(a - x).}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.6]
+\draw[->] (-0.3,0) -- (5,0);
+\draw[->] (0,-0.3) -- (0,2.3);
+\draw[thick,domain=0:4,samples=40] plot (\x,{0.5*\x *(4-\x)/2});
+\node[below] at (4,0) {$a$};
+\end{tikzpicture}}

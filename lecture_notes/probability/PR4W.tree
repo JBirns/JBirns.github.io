@@ -1,0 +1,33 @@
+\title{Facts about #{G}}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{#{G(0) = \mathbb{P}(X = 0) > 0};}
+\li{#{G(1) = 1};}
+\li{#{G'(1) = \mathbb{E}[X] = \mu};}
+\li{#{G} is smooth, with all derivatives #{\ge 0} on #{\lbrack 0,1\rparen }.}
+}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=2.2]
+\draw[->] (0,0) -- (1.2,0); \draw[->] (0,0) -- (0,1.15);
+\draw (0,0) -- (1.1,1.1);
+\draw[thick,domain=0:1,samples=40] plot (\x,{0.55+0.3*\x+0.15*\x *\x});
+\node[below] at (1,0) {$1$}; \node[below left] at (0,0) {$0$};
+\node at (0.5,1.15) {$\mu < 1$};
+\node[right,font=\small] at (1.02,1.0) {gradient $\mu < 1$};
+\begin{scope}[xshift=2.6cm]
+\draw[->] (0,0) -- (1.2,0); \draw[->] (0,0) -- (0,1.15);
+\draw (0,0) -- (1.1,1.1);
+\draw[thick,domain=0:1,samples=40] plot (\x,{0.2+0.1*\x+0.7*\x *\x});
+\fill (0.2857,0.2857) circle (0.025);
+\draw[<-] (0.27,0.32) -- (0.1,0.6) node[above,font=\small] {2nd sol\textsuperscript{n}};
+\node[below] at (1,0) {$1$};
+\node at (0.5,1.15) {$\mu > 1$};
+\node[right,font=\small] at (1.02,1.0) {gradient $\mu > 1$};
+\end{scope}
+\end{tikzpicture}}
+
+\p{Comment: when #{\mu > 1} there is exactly one solution of #{G(z) = z} on #{\lbrack 0,1\rparen }, by the IVT/Rolle on #{G(z) - z}.}

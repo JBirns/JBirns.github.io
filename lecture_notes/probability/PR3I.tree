@@ -1,0 +1,22 @@
+\title{Properties of covariance}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{#{\operatorname{Cov}(X,Y) = \operatorname{Cov}(Y,X)}.}
+\li{#{\operatorname{Cov}(X,X) = \operatorname{Var}(X)}.}
+\li{\p{Alternative characterisation:}
+##{\operatorname{Cov}(X,Y) = \mathbb{E}[XY] - \mathbb{E}[X]\,\mathbb{E}[Y].}
+\p{This is often more useful, and nice if #{\mathbb{E}[X] = 0}.}}
+}
+
+\proof{
+\p{Of the alternative characterisation, with #{\mu = \mathbb{E}[X]}, #{\nu = \mathbb{E}[Y]}:}
+
+##{\begin{aligned}
+\operatorname{Cov}(X,Y) &= \mathbb{E}[(X - \mu)(Y - \nu)] = \mathbb{E}[XY] - \mu\,\mathbb{E}[Y] - \nu\,\mathbb{E}[X] + \mu\nu \\
+&= \mathbb{E}[XY] - \mu\nu - \mu\nu + \mu\nu = \mathbb{E}[XY] - \mu\nu.
+\end{aligned}}
+}

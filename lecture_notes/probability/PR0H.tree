@@ -1,0 +1,24 @@
+\title{Coincident birthdays}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{There are #{n} people. What is the probability that at least two have the same birthday? Assume that there are no leap years (#{365} days) and that all birthdays are equally likely.}
+
+\p{Let #{\Omega = \lbrace 1,\dots,365\rbrace ^n} and #{\mathcal{F}} be all subsets of #{\Omega}. Let}
+
+##{\begin{aligned}
+A &= \lbrace \text{at least } 2 \text{ people share a birthday}\rbrace , \\
+A^c &= \lbrace \text{all } n \text{ birthdays different}\rbrace .
+\end{aligned}}
+
+\p{The key idea is that #{\mathbb{P}(A^c)} is “easier” than #{\mathbb{P}(A)}:}
+
+##{\mathbb{P}(A^c) = \frac{|A^c|}{|\Omega|} = \frac{365 \times 364 \times \dots \times (365 - n + 1)}{365^n}.}
+
+\p{So #{\mathbb{P}(A) = 1 - \mathbb{P}(A^c)}, and}
+
+##{n = 22 : \; \mathbb{P}(A) \approx 0.476, \qquad n = 23 : \; \mathbb{P}(A) \approx 0.507.}
+
+\p{For #{n \ge 366}, #{\mathbb{P}(A) = 1}.}

@@ -1,0 +1,15 @@
+\title{Joint density}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Allow random variables to take values in #{\mathbb{R}^n}, e.g. #{X = (X_1,\dots,X_n) \in \mathbb{R}^n}. Say #{X} has density #{f\colon \mathbb{R}^n \to \lbrack 0,\infty\rparen } if}
+
+##{\mathbb{P}(X_1 \le x_1, \dots, X_n \le x_n) = \int_{-\infty}^{x_1}\cdots\int_{-\infty}^{x_n} f(u_1,\dots,u_n)\prod du_i,}
+
+\p{integrating over #{\lparen -\infty,x_1\rbrack  \times \dots \times \lparen -\infty,x_n\rbrack }. As a consequence,}
+
+##{\mathbb{P}\big((X_1,\dots,X_n) \in A\big) = \int_A f(u)\,du}
+
+\p{for all measurable #{A \subseteq \mathbb{R}^n}. Vocabulary: #{f} is called a \em{multivariate density function}, or (especially when #{n = 2}) a \em{joint density}.}

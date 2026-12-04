@@ -1,0 +1,7 @@
+\title{A better proof of inclusion–exclusion}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A better proof is given later using indicator functions.}

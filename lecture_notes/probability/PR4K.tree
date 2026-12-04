@@ -1,0 +1,23 @@
+\title{P.g.f. of a random sum}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{(A sum of random variables, but with the number of terms random.) Let #{X_1, X_2, \dots} be IID with the same distribution as #{X}, taking values in #{\lbrace 0,1,2,\dots\rbrace }, and let #{N} be a random variable taking values in #{\lbrace 0,1,2,\dots\rbrace }, independent of #{(X_n)}. Then}
+
+##{G_{X_1+\dots+X_N}(z) = G_N\big(G_X(z)\big).}
+
+\p{(Comment: a perfect pairing with p.g.f.s.)}
+
+\proof{
+##{\begin{aligned}
+\mathbb{E}[z^{X_1+\dots+X_N}] &= \sum_{n\ge0}\mathbb{E}[z^{X_1+\dots+X_N} \mid N = n]\,\mathbb{P}(N = n) && \text{by LTE} \\
+&= \sum_{n\ge0}\mathbb{E}[z^{X_1+\dots+X_n} \mid N = n]\,\mathbb{P}(N = n) && \text{by our conditioning} \\
+&= \sum_{n\ge0}\mathbb{E}[z^{X_1+\dots+X_n}]\,\mathbb{P}(N = n) && (N, X_i) \text{ indep.} \\
+&= \sum_{n\ge0}\mathbb{E}[z^{X_1}]\cdots\mathbb{E}[z^{X_n}]\,\mathbb{P}(N = n) && \text{since } X_i \text{ indep.} \\
+&= \sum_{n\ge0}\big(G_X(z)\big)^n\,\mathbb{P}(N = n) = G_N\big(G_X(z)\big),
+\end{aligned}}
+
+\p{since #{\sum_n s^n\,\mathbb{P}(N = n) = \mathbb{E}[s^N] = G_N(s)}.}
+}

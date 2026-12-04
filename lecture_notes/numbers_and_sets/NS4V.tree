@@ -1,0 +1,19 @@
+\title{Number of subsets}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A set of size #{n} has exactly #{2^n} subsets, i.e. #{|A| = n \implies |\mathcal{P}(A)| = 2^n}.}
+
+\proof{
+\p{We may assume that our set is #{\lbrace 1, 2, \dots, n\rbrace }. To specify a subset #{S} of #{\lbrace 1, \dots, n\rbrace }, we must say if #{1 \in S} or #{1 \notin S}, then if #{2 \in S} or #{2 \notin S}, and so on. Hence the number of choices for #{S} is}
+
+##{\underbrace{2}_{1 \in S?} \cdot \underbrace{2}_{2 \in S?} \cdot \underbrace{2}_{3 \in S?}\cdots\underbrace{2}_{n \in S?} = 2^n.}
+}
+
+\proof{
+\p{\em{Second proof.} By induction on #{n}. Clearly true for #{n = 0}. Given #{n > 0} and #{T \subseteq \lbrace 1, 2, \dots, n-1\rbrace }, how many #{S \subseteq \lbrace 1, 2, \dots, n\rbrace } are there such that #{S \cap \lbrace 1, 2, \dots, n-1\rbrace  = T}? There are exactly #{2}, namely #{T} and #{T \cup \lbrace n\rbrace }. Hence the number of subsets of #{\lbrace 1, 2, \dots, n\rbrace } is}
+
+##{2 \times \#\text{subsets of } \lbrace 1, 2, \dots, n-1\rbrace  = 2 \cdot 2^{n-1} = 2^n.}
+}

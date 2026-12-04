@@ -1,0 +1,11 @@
+\title{Uniform choice}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\Omega} be finite, #{\Omega = \lbrace \omega_1,\dots,\omega_n\rbrace }, with #{\mathcal{F}} all subsets. \em{Uniform choice} (all outcomes equally likely) is given by}
+
+##{\mathbb{P}\colon \mathcal{F} \to [0,1], \qquad \mathbb{P}(A) = \frac{|A|}{|\Omega|}.}
+
+\p{In particular, #{\mathbb{P}(\lbrace \omega\rbrace ) = \frac{1}{|\Omega|}} for all #{\omega \in \Omega}.}

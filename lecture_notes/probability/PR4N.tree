@@ -1,0 +1,27 @@
+\title{Branching process}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{(“Modelling the growth of a population”; history: Bienaymé (1840s), Galton–Watson (1870s).) Consider a random branching tree. Let #{X} be a random variable on #{\lbrace 0,1,2,\dots\rbrace }.}
+
+\ul{
+\li{There is one individual at generation #{0}.}
+\li{It has a random number of children with distribution #{X}. If zero, end.}
+\li{Each child independently has some children, each with distribution #{X}.}
+\li{Continue.}
+}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.7, every node/.style={circle,fill,inner sep=1.2pt}]
+\node (r) at (0,0) {};
+\node[draw=none,fill=none] at (0,0.5) {``root''};
+\node (a) at (-1.5,-1.5) {}; \node (b) at (-0.3,-1.5) {}; \node (c) at (1.2,-1.5) {};
+\draw (r) -- (a); \draw (r) -- (b); \draw (r) -- (c);
+\node (a1) at (-2.3,-3) {}; \node (a2) at (-1.2,-3) {};
+\draw (a) -- (a1); \draw (a) -- (a2);
+\node (c1) at (0.4,-3) {}; \node (c2) at (1,-3) {}; \node (c3) at (1.6,-3) {}; \node (c4) at (2.2,-3) {};
+\draw (c) -- (c1); \draw (c) -- (c2); \draw (c) -- (c3); \draw (c) -- (c4);
+\end{tikzpicture}}
+
+\p{The goal is to study the number of individuals in each generation, and the total population size: is it finite or infinite?}

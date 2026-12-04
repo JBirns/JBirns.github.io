@@ -1,0 +1,31 @@
+\title{Chinese remainder theorem}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{m, n} be coprime, and #{a, b \in \mathbb{Z}}. Then there exists a unique solution modulo #{mn} to the simultaneous congruences}
+
+##{x \equiv a\; (m) \quad\text{and}\quad x \equiv b\; (n).}
+
+\p{That is, there exists a solution #{x} to #{x \equiv a\; (m)}, #{x \equiv b\; (n)}, and #{y} is a solution if and only if #{x \equiv y\; (mn)}.}
+
+\proof{
+\p{Existence: since #{\operatorname{hcf}(m,n) = 1}, there exist #{s, t \in \mathbb{Z}} with #{sm + tn = 1}. Note}
+
+##{\begin{aligned}
+sm &\equiv 1\; (n) \quad\text{and}\quad tn \equiv 1\; (m), \\
+sm &\equiv 0\; (m) \quad\text{and}\quad tn \equiv 0\; (n).
+\end{aligned}}
+
+\p{Hence #{x = a(tn) + b(sm) \equiv a \bmod m} and #{\equiv b \bmod n}, by construction.}
+
+\p{Uniqueness: suppose #{y} is also a solution, that is, #{y \equiv a\; (m)} and #{y \equiv b\; (n)}. Then}
+
+##{\begin{aligned}
+&\iff y \equiv x \bmod m \text{ and } y \equiv x \bmod n \\
+&\iff m \mid y - x \text{ and } n \mid y - x \\
+&\iff mn \mid y - x \quad\text{since } (m,n) = 1 \\
+&\iff y \equiv x \bmod mn.
+\end{aligned}}
+}

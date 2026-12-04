@@ -1,0 +1,23 @@
+\title{Bézout}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\forall a, b \in \mathbb{N}}, #{\exists x, y \in \mathbb{Z}} such that}
+
+##{xa + yb = \operatorname{hcf}(a,b):}
+
+\p{“we can write #{\operatorname{hcf}(a,b)} as a linear combination of #{a} and #{b}”.}
+
+\proof{
+\p{Run Euclid’s algorithm with input #{a, b}, to obtain an output #{r_n} say. At Step #{n}, we have #{r_n = xr_{n-1} + yr_{n-2}} for some #{x, y \in \mathbb{Z}}. But #{r_{n-1}} is expressible as #{xr_{n-2} + yr_{n-3}} for some #{x, y \in \mathbb{Z}}, from Step #{n-1}, whence #{r_n = xr_{n-2} + yr_{n-3}} for some #{x, y \in \mathbb{Z}}. Continuing by induction, we have for all #{i = 2,\dots,n-1}, #{r_n = xr_i + yr_{i-1}} for some #{x, y \in \mathbb{Z}}. Thus #{r_n = xa + yb} for some #{x, y \in \mathbb{Z}}, from Steps 1 and 2.}
+}
+
+\proof{
+\p{\em{Second proof.} Let #{h} be the least positive linear combination of #{a} and #{b}, i.e. the least positive integer of the form #{xa + yb} for some #{x, y \in \mathbb{Z}}. We shall show that #{h = \operatorname{hcf}(a,b)}.}
+
+\p{To verify (ii), observe that for #{d} such that #{d \mid a} and #{d \mid b}, we have #{d \mid ax + by} for all #{x, y \in \mathbb{Z}}, so in particular, #{d \mid h}.}
+
+\p{To verify (i), suppose that #{h \nmid a}. Then we can write #{a = qh + r} for some #{q, r \in \mathbb{Z}} with #{0 < r < h}. But #{r = a - qh = a - q(xa + yb)} is also a positive linear combination of #{a} and #{b} and strictly smaller than #{h}, contradicting the definition of #{h}. Therefore #{h \mid a}, and by the same argument, #{h \mid b}.}
+}

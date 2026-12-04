@@ -1,0 +1,7 @@
+\title{Coprime}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{When #{\operatorname{hcf}(a,b) = 1}, we also say that #{a} and #{b} are \em{coprime}.}

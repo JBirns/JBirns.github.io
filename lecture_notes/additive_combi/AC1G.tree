@@ -11,7 +11,7 @@
 
 ##{\eta|A|^3 \leq \sum_d r_{A-A}(d)^2 = \underbrace{\sum_{d \text{ popular}} r_{A-A}(d)^2}_{< \eta\frac{|A|}{2} \cdot |A|^2} + \underbrace{\sum_{d \text{ unpopular}} r_{A-A}(d)^2}_{< \eta\frac{|A|}{2}\sum_d r_{A-A}(d) = \eta\frac{|A|}{2} \cdot |A|^2} < \eta|A|^3,}
 
-\p{a contradiction ↯.}
+\p{a contradiction ⨳.}
 
 \p{Define a graph with vertex set #{A}, joining #{x} and #{y} by an edge if #{y - x} is a popular difference. Then}
 

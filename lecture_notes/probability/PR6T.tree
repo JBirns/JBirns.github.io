@@ -1,0 +1,7 @@
+\title{Motivation for Jensen’s inequality}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For #{f(x) = x^2}, we know #{\mathbb{E}[f(X)] \ge f(\mathbb{E}[X])} via #{\operatorname{Var}(X) \ge 0}. Q: what about general #{f}?}

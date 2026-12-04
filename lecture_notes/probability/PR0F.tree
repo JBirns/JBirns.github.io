@@ -1,0 +1,9 @@
+\title{Choosing without replacement}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Take #{n} indistinguishable marbles labelled #{\lbrace 1,\dots,n\rbrace }, and pick #{k \le n} marbles uniformly at random. Here}
+
+##{\Omega = \big\lbrace A \subseteq \lbrace 1,\dots,n\rbrace  : |A| = k\big\rbrace , \qquad |\Omega| = \binom{n}{k}.}

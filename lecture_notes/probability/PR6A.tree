@@ -1,0 +1,7 @@
+\title{MGFs determine distributions}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The MGF uniquely determines the distribution of a random variable whenever it exists for all #{\theta \in (-\varepsilon,\varepsilon)}, for some #{\varepsilon > 0}.}

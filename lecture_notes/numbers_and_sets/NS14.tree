@@ -1,0 +1,11 @@
+\title{Division algorithm}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{n, k \in \mathbb{N}}. Then we can write #{n = qk + r}, where #{q} and #{r} are integers with #{0 \le r \le k - 1}.}
+
+\proof{
+\p{By induction on #{n}. True for #{n = 1}. Suppose #{n - 1 = qk + r} for some #{q, r \in \mathbb{Z}}, #{0 \le r \le k - 1}. If #{r < k - 1}, then #{n = (n-1) + 1 = qk + (r+1)}. If #{r = k - 1} then #{n = (n-1) + 1 = qk + (k-1) + 1 = (q+1)k}.}
+}

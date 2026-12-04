@@ -1,0 +1,21 @@
+\title{Existence of decimal expansions}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Every #{x} with #{0 \le x < 1} has a decimal expansion.}
+
+\proof{
+\p{Pick #{d_1 \in \mathbb{Z}} maximal such that #{\frac{d_1}{10} \le x < 1}. Then #{d_1 \le 9} because #{x < 1}, and #{x - \frac{d_1}{10} < \frac1{10}} because #{d_1} is maximal.}
+
+\p{Pick #{d_2 \in \mathbb{Z}} maximal such that #{\frac{d_2}{100} \le x - \frac{d_1}{10}}. Then #{d_2 \le 9} because #{x - \frac{d_1}{10} < \frac1{10}}, and #{x - \frac{d_1}{10} - \frac{d_2}{100} < \frac1{100}} because #{d_2} is maximal.}
+
+\p{Inductively, pick #{d_n \in \mathbb{Z}} maximal with}
+
+##{\frac{d_n}{10^n} \le x - \sum_{j=1}^{n-1}\frac{d_j}{10^j}, \quad\text{so}\quad 0 \le x - \sum_{j=1}^n \frac{d_j}{10^j} < \frac{1}{10^n}.}
+
+\p{Since #{\frac1{10^n} \to 0} as #{n \to \infty}, #{x - \sum_{j=1}^n \frac{d_j}{10^j} \to 0}, i.e.}
+
+##{x = \sum_{j=1}^\infty \frac{d_j}{10^j} = 0.d_1d_2d_3\ldots}
+}

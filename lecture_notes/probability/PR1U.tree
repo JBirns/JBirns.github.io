@@ -1,0 +1,34 @@
+\title{Simpson’s paradox}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Do jelly beans make your tongue change colour?}
+
+##{\begin{array}{l|c|c|c}
+\text{Oxford} & \text{Change} & \text{No change} & \%\text{ change} \\ \hline
+\text{Blue} & 15 & 22 & 41\% \\
+\text{Green} & 5 & 8 & 38\%
+\end{array} \qquad \Delta = 3\%}
+
+##{\begin{array}{l|c|c|c}
+\text{Cambridge} & \text{Change} & \text{No change} & \%\text{ change} \\ \hline
+\text{Blue} & 10 & 3 & 77\% \\
+\text{Green} & 23 & 14 & 62\%
+\end{array} \qquad \Delta = 15\%}
+
+##{\begin{array}{l|c|c|c}
+\text{Total} & \text{Change} & \text{No change} & \%\text{ change} \\ \hline
+\text{Blue} & 25 & 25 & 50\% \\
+\text{Green} & 28 & 22 & 56\%
+\end{array}}
+
+\p{Let #{A = \lbrace \text{change colour}\rbrace }, #{B = \lbrace \text{blue}\rbrace }, #{B^c = \lbrace \text{green}\rbrace }, #{C = \lbrace \text{Cambridge}\rbrace }, #{C^c = \lbrace \text{Oxford}\rbrace }. Then}
+
+##{\begin{aligned}
+\mathbb{P}(A \mid B \cap C) &> \mathbb{P}(A \mid B^c \cap C), \\
+\mathbb{P}(A \mid B \cap C^c) &> \mathbb{P}(A \mid B^c \cap C^c),
+\end{aligned}}
+
+\p{but these #{\not\implies \mathbb{P}(A \mid B) > \mathbb{P}(A \mid B^c)}.}

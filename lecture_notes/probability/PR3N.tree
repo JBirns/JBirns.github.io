@@ -1,0 +1,17 @@
+\title{Chebyshev’s inequality}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a random variable with #{\mathbb{E}[X] = \mu} and #{\operatorname{Var}(X) = \sigma^2 < \infty}. Then}
+
+##{\mathbb{P}(|X - \mu| \ge \lambda) \le \frac{\operatorname{Var}(X)}{\lambda^2}.}
+
+\p{(Remember the proof, not the statement!)}
+
+\proof{
+\p{The idea is to apply Markov’s inequality to #{(X - \mu)^2}, a random variable #{\ge 0}, as the conditions for Markov require:}
+
+##{\mathbb{P}(|X - \mu| \ge \lambda) = \mathbb{P}\big((X - \mu)^2 \ge \lambda^2\big) \le \frac{\mathbb{E}[(X - \mu)^2]}{\lambda^2} = \frac{\operatorname{Var}(X)}{\lambda^2}.}
+}

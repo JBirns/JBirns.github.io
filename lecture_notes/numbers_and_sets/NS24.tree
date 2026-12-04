@@ -1,0 +1,7 @@
+\title{Euler’s totient function}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We denote by #{\varphi(m)} the number of integers #{a} such that #{1 \le a \le m} and #{(a,m) = 1}, that is, the number of units modulo #{m}. We call #{\varphi} the \em{Euler totient function}. Define #{\varphi(1) = 1}.}

@@ -1,0 +1,13 @@
+\title{Poisson distribution}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{X \sim \operatorname{Po}(\lambda)} (or #{\operatorname{Poi}(\lambda)}), “with parameter #{\lambda}”, #{\lambda \in (0,\infty)}, if #{\operatorname{Im}(X) = \lbrace 0,1,\dots\rbrace } and}
+
+##{\mathbb{P}(X = k) = e^{-\lambda}\frac{\lambda^k}{k!} \quad \forall k \ge 0.}
+
+\p{Note that}
+
+##{\sum_{k\ge0} \mathbb{P}(X = k) = e^{-\lambda}\sum_{k\ge0}\frac{\lambda^k}{k!} = e^{-\lambda}e^{\lambda} = 1.}

@@ -1,0 +1,15 @@
+\title{Fermat’s little theorem}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p} be prime. Then #{a^p \equiv a \bmod p} for all #{a \in \mathbb{Z}}. Equivalently, #{a^{p-1} \equiv 1 \bmod p} for all #{a \not\equiv 0 \bmod p}.}
+
+\proof{
+\p{If #{a \not\equiv 0 \bmod p}, then #{a} is a unit mod #{p}. Thus #{ax \equiv ay\; (p) \iff x \equiv y\; (p)}. Hence #{a, 2a, 3a, \dots, (p-1)a} are pairwise incongruent (distinct) modulo #{p} and #{\not\equiv 0\; (p)}, so they are #{1, \dots, p-1} in some order. Hence}
+
+##{a \cdot 2a \cdot 3a\cdots(p-1)a = a^{p-1}(p-1)! \equiv (p-1)! \bmod p.}
+
+\p{But #{(p-1)!} is a unit mod #{p} since it is a product of units, so we can cancel it to obtain #{a^{p-1} \equiv 1\; (p)}.}
+}

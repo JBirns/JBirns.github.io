@@ -1,0 +1,17 @@
+\title{#{(-1)^n} diverges}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider #{-1, 1, -1, 1, -1, 1, \dots}, i.e. #{a_n = (-1)^n}. If #{a_n} does not tend to #{\ell}, we write #{a_n \not\to \ell}. This means}
+
+##{\exists \varepsilon > 0\; \forall N \in \mathbb{N}\; \exists n \ge N : |a_n - \ell| \ge \varepsilon.}
+
+\p{Indeed, here we can show that e.g. #{a_n \not\to 0}: let #{\varepsilon = 1}; then #{|a_n - 0| = 1} for all #{n \in \mathbb{N}}.}
+
+\p{In fact, #{a_n} does not converge to any limit #{\ell \in \mathbb{R}}. For suppose #{a_n \to \ell} as #{n \to \infty} for some #{\ell \in \mathbb{R}}. Let #{\varepsilon = 1}. So there exists #{N \in \mathbb{N}} such that #{\forall n \ge N}, #{|a_n - \ell| < 1}; in particular #{|1 - \ell| < 1} and #{|-1 - \ell| < 1}. But then}
+
+##{2 = |1 - (-1)| \le |1 - \ell| + |-1 - \ell| < 2. \; \text{⨳}}
+
+\p{Hence #{a_n} diverges.}

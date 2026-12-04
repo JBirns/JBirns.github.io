@@ -1,0 +1,24 @@
+\title{Arithmetic on the naturals}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Now we can write #{2} for #{1+1}, #{3} for #{1+1+1}, etc., and we can define an operation ‘#{+k}’ for any #{k \in \mathbb{N}}: for every natural number #{n}, #{n + (k+1) = (n+k) + 1} (by induction, taking #{P(k)} = “#{+k} is well defined”). Similarly, we can define multiplication, powers, etc. We may check that the “normal” rules of arithmetic apply:}
+
+\ul{
+\li{\strong{(1)} #{\forall a, b}: #{a + b = b + a} (#{+} is commutative);}
+\li{\strong{(2)} #{\forall a, b}: #{a \times b = b \times a} (#{\times} is commutative);}
+\li{\strong{(3)} #{\forall a, b, c}: #{a + (b + c) = (a + b) + c} (#{+} is associative);}
+\li{\strong{(4)} #{\forall a, b, c}: #{a \times (b \times c) = (a \times b) \times c} (#{\times} is associative);}
+\li{\strong{(5)} #{\forall a, b, c}: #{a \times (b + c) = a \times b + a \times c} (#{\times} is distributive over addition).}
+}
+
+\p{We define ‘#{a < b}’ if #{a + c = b} for some #{c \in \mathbb{N}}. We may check}
+
+\ul{
+\li{\strong{(6)} #{\forall a, b, c}: #{a < b \implies a + c < b + c};}
+\li{\strong{(7)} #{\forall a, b, c}: #{a < b \implies ac < bc};}
+\li{\strong{(8)} #{\forall a, b, c}: #{a < b} and #{b < c \implies a < c};}
+\li{\strong{(9)} #{\forall a}: #{\neg(a < a)}.}
+}

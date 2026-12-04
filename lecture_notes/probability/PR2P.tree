@@ -1,0 +1,16 @@
+\title{Expectation of a Poisson}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim \operatorname{Po}(\lambda)}. Then}
+
+##{\begin{aligned}
+\mathbb{E}[X] &= \sum_{k\ge0} k\,\mathbb{P}(X = k) = \sum_{k\ge0} k \cdot e^{-\lambda}\frac{\lambda^k}{k!} = \sum_{k\ge1} e^{-\lambda}\frac{\lambda^k}{(k-1)!} \\
+&= \lambda\sum_{k\ge1} e^{-\lambda}\frac{\lambda^{k-1}}{(k-1)!} = \lambda\sum_{\ell\ge0} e^{-\lambda}\frac{\lambda^\ell}{\ell!} = \lambda.
+\end{aligned}}
+
+\p{Note: we would like to say #{\mathbb{E}[\operatorname{Po}(\lambda)] \approx \mathbb{E}[\operatorname{Bin}(n, \lambda /n)] = \lambda}. We can’t say this: it is not true in general that #{\mathbb{P}(X_n = k) \approx \mathbb{P}(X = k) \implies \mathbb{E}[X_n] \approx \mathbb{E}[X]}.}
+
+\p{Exercise: compute #{\mathbb{E}[X]} for #{X \sim \operatorname{Geom}(p)}.}

@@ -1,0 +1,13 @@
+\title{Classification of branching processes}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{#{\mu < 1}: \em{subcritical};}
+\li{#{\mu = 1}: \em{critical};}
+\li{#{\mu > 1}: \em{supercritical}.}
+}
+
+\p{The degenerate case #{\mathbb{P}(X = 1) = 1} is boring, so we exclude it.}

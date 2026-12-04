@@ -1,0 +1,7 @@
+\title{Proof}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A \em{proof} is a sequence of true statements, without logical gaps, that establishes some conclusion.}

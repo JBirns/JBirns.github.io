@@ -1,0 +1,26 @@
+\title{#{\mathbb{N} \times \mathbb{N}} is countable}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\mathbb{N} \times \mathbb{N}} is countable.}
+
+\proof{
+\p{Define #{a_1 = (1,1)} and #{a_n} inductively by, writing #{a_{n-1} = (p,q)},}
+
+##{a_n = \begin{cases} (p - 1, q + 1) & p \ne 1, \\ (1, p + q) & \text{otherwise}. \end{cases}}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.7]
+\draw[->] (0,0) -- (4.5,0) node[right] {$\mathbb{N}$};
+\draw[->] (0,0) -- (0,4) node[above] {$\mathbb{N}$};
+\foreach \x /\y /\l in {1/1/1,2/1/2,1/2/3,3/1/4,2/2/5,1/3/6,4/1/7,3/2/8,2/3/9,1/4/10} {\fill (\x -0.3,\y -0.3) circle (0.05); \node[below,font=\tiny] at (\x -0.3,\y -0.35) {$\l$};}
+\node at (4.2,1.7) {$\cdots$}; \node at (0.7,4.1) {$\vdots$};
+\end{tikzpicture}}
+
+\p{This list includes every point #{(x,y) \in \mathbb{N} \times \mathbb{N}}, by induction on #{x + y}.}
+}
+
+\proof{
+\p{\em{Second proof.} Define #{f\colon \mathbb{N} \times \mathbb{N} \to \mathbb{N}}, #{(x,y) \mapsto 2^x3^y}. Then #{f} is injective (unique factorisation).}
+}

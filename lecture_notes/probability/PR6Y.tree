@@ -1,0 +1,17 @@
+\title{Jensen’s inequality}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a random variable and #{f} convex. Then}
+
+##{\mathbb{E}[f(X)] \ge f(\mathbb{E}[X])}
+
+\p{(reversed if #{f} is concave).}
+
+\proof{
+\p{Set #{y = \mathbb{E}[X]} in \ref{PR6V}, giving #{\ell(x) = mx + c} such that #{\ell(y) = f(y) = f(\mathbb{E}[X])} and #{f \ge \ell}. Then}
+
+##{\mathbb{E}[f(X)] \ge \mathbb{E}[\ell(X)] = \mathbb{E}[mX + c] = m\,\mathbb{E}[X] + c = my + c = f(\mathbb{E}[X]).}
+}

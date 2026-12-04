@@ -1,0 +1,11 @@
+\title{Alternative geometric distribution}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Caution! An alternative is to “count how many failures before a success”. Then #{\operatorname{Im}(Y) = \lbrace 0,1,2,\dots\rbrace } and}
+
+##{p_Y(k) = \mathbb{P}(k \text{ failures then success}) = (1-p)^k p,}
+
+\p{with the same check.}

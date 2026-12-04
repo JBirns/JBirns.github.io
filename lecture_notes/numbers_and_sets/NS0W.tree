@@ -1,0 +1,9 @@
+\title{Divisibility}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Given #{a, b \in \mathbb{Z}}, we say “#{a} divides #{b}” if #{\exists c} such that #{b = ac}. We might also say “#{a} is a divisor of #{b}”, or “#{a} is a factor of #{b}”, or “#{b} is a multiple of #{a}”. We write #{a \mid b}.}
+
+\p{For any #{b \in \mathbb{Z}}, #{\pm1} and #{\pm b} are always factors; all other factors are called \em{proper}.}

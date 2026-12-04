@@ -1,0 +1,15 @@
+\title{Poisson thinning}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_i \sim \operatorname{Bern}(p)} and #{N \sim \operatorname{Po}(\lambda)}, so #{G_{X_i}(z) = (1-p) + pz} and #{G_N(s) = e^{\lambda(s-1)}}.}
+
+\p{Interpretation, “Poisson thinning”: “#{\operatorname{Po}(\lambda)} misprints, each gets found with probability #{1 - p}” (cf. Q7 on sheet 2). Let #{Y = X_1 + \dots + X_N}. Then}
+
+##{G_Y(z) = G_N\big(G_{X_i}(z)\big) = e^{\lambda[1 - p + pz - 1]} = e^{\lambda p(z-1)},}
+
+\p{the p.g.f. of #{\operatorname{Po}(\lambda p)}.}
+
+\p{In general, the p.m.f. of #{X_1 + \dots + X_N} is horrible, but #{G_N(G_X(z))} is nice.}

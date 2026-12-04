@@ -1,0 +1,7 @@
+\title{The second proof is not constructive}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The second proof of \ref{NS1A} tells us that #{\operatorname{hcf}(a,b)} exists and is a linear combination of #{a} and #{b}, but gives no way to find #{\operatorname{hcf}(a,b)} or the coefficients #{x, y}.}

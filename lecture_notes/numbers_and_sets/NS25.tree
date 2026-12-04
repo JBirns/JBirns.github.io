@@ -1,0 +1,11 @@
+\title{Totients of primes}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{When #{p} is prime, #{\varphi(p) = p - 1} and #{\varphi(p^2) = p^2 - p}. When #{p, q} are distinct primes,}
+
+##{\varphi(pq) = pq - p - q + 1,}
+
+\p{subtracting the #{q} multiples of #{p} and the #{p} multiples of #{q}, and adding #{1} since #{pq} was subtracted twice.}

@@ -1,0 +1,11 @@
+\title{Moments from the MGF}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{m(\theta)} exists for all #{\theta \in (-\varepsilon,\varepsilon)}. Then}
+
+##{m^{(n)}(0) = \frac{d^n}{d\theta^n}m(\theta)\Big|_{\theta=0} = \mathbb{E}[X^n],}
+
+\p{the “#{n}th moment”. Proof comment: #{\frac{\partial^n}{\partial\theta^n}e^{\theta x} = x^ne^{\theta x}}.}

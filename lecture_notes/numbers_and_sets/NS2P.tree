@@ -1,0 +1,7 @@
+\title{Square roots of naturals}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The same proof shows that if there exists #{x \in \mathbb{Q}} with #{x^2 = n} for some #{n \in \mathbb{N}}, then #{n} must be a square.}

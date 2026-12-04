@@ -1,0 +1,25 @@
+\title{What’s the point of Buffon’s needle?}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Calculate #{\pi} experimentally! Efficiency? Try #{n} times. The number of intersections is #{S_n \sim \operatorname{Bin}(n, p)} with #{p = \frac2\pi}, and the proportion of intersections is #{\hat p_n = \frac{S_n}{n}}. By the CLT,}
+
+##{\hat p_n \approx p + \sqrt{\frac{p(1-p)}{n}}Z, \quad Z \sim N(0,1), \qquad\text{i.e.}\quad \hat p_n - p \approx \sqrt{\frac{p(1-p)}{n}}Z.}
+
+\p{Estimate, by Taylor expansion since #{\hat p_n} is close to #{p} (and #{\frac2p = \pi}):}
+
+##{\hat\pi_n = \frac{2}{\hat p_n} \approx \frac2p - (\hat p_n - p)\frac{2}{p^2},}
+
+\p{i.e.}
+
+##{\hat\pi_n - \pi \approx -\frac{\pi^2}{2}\sqrt{\frac{p(1-p)}{n}}Z \approx \frac{-2.4}{\sqrt n}Z.}
+
+\p{So if you seek #{\hat\pi_n - \pi \approx O(10^{-k})}, i.e. correct to #{k} decimal places, you need #{n \sim 10^{2k}}.}
+
+\ul{
+\li{Historical interest.}
+\li{Not computationally efficient.}
+\li{Detailed calculation of sampling errors in other settings is on problem sheet 4.}
+}

@@ -1,0 +1,35 @@
+\title{Surjections}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Count surjections #{f\colon \lbrace 1,\dots,n\rbrace  \to \lbrace 1,\dots,m\rbrace }, where #{n \ge m}. Let}
+
+##{\begin{aligned}
+\Omega &= \big\lbrace f : \lbrace 1,\dots,n\rbrace  \to \lbrace 1,\dots,m\rbrace \big\rbrace  \quad (\text{all functions}), \\
+A &= \big\lbrace f : \operatorname{Im}(f) = \lbrace 1,\dots,m\rbrace \big\rbrace ,
+\end{aligned}}
+
+\p{and for all #{i \in \lbrace 1,\dots,m\rbrace } let #{B_i = \lbrace f \in \Omega : i \notin \operatorname{Im}(f)\rbrace }.}
+
+\p{Key observations:}
+
+\ul{
+\li{#{A = B_1^c \cap B_2^c \cap \dots \cap B_m^c = (B_1 \cup \dots \cup B_m)^c}.}
+\li{\p{#{|B_{i_1} \cap \dots \cap B_{i_k}|} is nice to calculate:}
+##{|B_{i_1} \cap \dots \cap B_{i_k}| = \big|\lbrace f \in \Omega : i_1,\dots,i_k \notin \operatorname{Im}(f)\rbrace \big| = (m-k)^n,}
+\p{the same for all #{i_1,\dots,i_k}.}}
+}
+
+\p{By the inclusion–exclusion principle,}
+
+##{\begin{aligned}
+|B_1 \cup \dots \cup B_m| &= \sum_{k=1}^m (-1)^{k+1} \sum_{i_1<\dots<i_k} |B_{i_1} \cap \dots \cap B_{i_k}| \\ &= \sum_{k=1}^m (-1)^{k+1}\binom{m}{k}(m-k)^n =: Q.
+\end{aligned}}
+
+\p{Then, absorbing #{m^n} as the #{k=0} term,}
+
+##{|A| = m^n - Q = \sum_{k=0}^m (-1)^k \binom{m}{k}(m-k)^n.}
+
+\p{Why is this non-negative? Because we counted something! We don’t need an algebraic reason.}

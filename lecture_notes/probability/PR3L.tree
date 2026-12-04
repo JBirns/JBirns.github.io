@@ -1,0 +1,9 @@
+\title{Variance of a sum without independence}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\operatorname{Var}(X + Y) = \operatorname{Var}(X) + \operatorname{Var}(Y)} if independent. But e.g. take #{Y = -X}, so #{\operatorname{Var}(Y) = \operatorname{Var}(-X) = \operatorname{Var}(X)}. Then}
+
+##{0 = \operatorname{Var}(0) = \operatorname{Var}(X + Y) \ne \operatorname{Var}(X) + \operatorname{Var}(Y) = 2\operatorname{Var}(X).}

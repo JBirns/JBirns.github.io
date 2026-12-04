@@ -1,0 +1,12 @@
+\title{Discrete random variable}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A \em{discrete random variable} #{X} on a probability space #{(\Omega, \mathcal{F}, \mathbb{P})} is a function #{X\colon \Omega \to \mathbb{R}} such that}
+
+\ul{
+\li{#{\lbrace \omega \in \Omega : X(\omega) = x\rbrace  \in \mathcal{F}};}
+\li{#{\operatorname{Im}(X) \; (= \lbrace X(\omega) : \omega \in \Omega\rbrace )} is finite or countable (i.e. a subset of #{\mathbb{R}}).}
+}

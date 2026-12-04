@@ -1,0 +1,17 @@
+\title{Square roots of #{1} modulo #{p}}
+\taxon{Lemma}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p} be prime. Then #{x^2 \equiv 1 \bmod p \iff x \equiv 1 \bmod p} or #{x \equiv -1 \bmod p}.}
+
+\p{Note that modulo #{8}, #{1^2 = 3^2 = 5^2 = 7^2 = 1}.}
+
+\proof{
+\p{#{x^2 \equiv 1 \bmod p \iff x^2 - 1 \equiv 0 \bmod p \iff (x+1)(x-1) \equiv 0 \bmod p}. Recall \ref{NS1F}: if #{p} is prime and #{p \mid ab} then #{p \mid a} or #{p \mid b}; so if #{p} is prime, then #{ab \equiv 0 \bmod p \iff a \equiv 0\; (p)} or #{b \equiv 0\; (p)}. Hence}
+
+##{\begin{aligned}
+x^2 \equiv 1 \bmod p &\iff x + 1 \equiv 0 \bmod p \text{ or } x - 1 \equiv 0\; (p) \\ &\iff x \equiv 1 \bmod p \text{ or } x \equiv -1 \bmod p.
+\end{aligned}}
+}

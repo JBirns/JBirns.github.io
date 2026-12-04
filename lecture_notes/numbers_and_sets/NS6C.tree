@@ -1,0 +1,19 @@
+\title{Countable unions of countable sets}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A countable union of countable sets is countable. (Very helpful!)}
+
+\proof{
+\p{We may assume that our countable sets are indexed by #{\mathbb{N}}, so given countable sets #{A_1, A_2, A_3, \dots} we wish to show #{\bigcup_{n\in\mathbb{N}}A_n} is countable. For each #{i \in \mathbb{N}}, since #{A_i} is countable, we may list its elements as #{a_1^{(i)}, a_2^{(i)}, a_3^{(i)}, \dots} (might terminate). Define}
+
+##{f\colon \bigcup_{n\in\mathbb{N}}A_n \to \mathbb{N}, \quad x \mapsto 2^i3^j,}
+
+\p{where #{x = a_j^{(i)}} for the least #{i} such that #{x \in A_i} (as #{x} could be in more than one of the #{A_i}). This is an injection.}
+}
+
+\proof{
+\p{\em{Second proof.} Let #{I} be a countable index set, and for each #{i \in I}, #{A_i} a countable set. Since #{I} is countable, there is an injection #{f\colon I \to \mathbb{N}}, and for each #{i \in I}, since #{A_i} is countable, there is an injection #{g_i\colon A_i \to \mathbb{N}}. We construct an injection #{h\colon A = \bigcup_{i\in I}A_i \to \mathbb{N} \times \mathbb{N}} as follows: for each #{x \in A}, pick #{m_x = \min\lbrace j \in \mathbb{N} : x \in A_i,\; f(i) = j\rbrace }, which exists by WOP. Let #{i_x} be such that #{f(i_x) = m_x} (#{i_x} is unique since #{f} is injective). Set #{h(x) = (m_x, g_{i_x}(x))}. This is an injection.}
+}

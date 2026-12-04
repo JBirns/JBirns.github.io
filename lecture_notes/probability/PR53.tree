@@ -1,0 +1,9 @@
+\title{Cumulative distribution function}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{cumulative distribution function} (CDF) of a random variable #{X} is the function #{F_X\colon \mathbb{R} \to [0,1]},}
+
+##{F_X(x) = \mathbb{P}(X \le x).}

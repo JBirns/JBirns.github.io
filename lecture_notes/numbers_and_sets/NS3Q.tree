@@ -1,0 +1,7 @@
+\title{Strict inequalities are not preserved}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Warning: if #{a_n < d} for all #{n} and #{a_n \to c} as #{n \to \infty}, we need \em{not} have #{c < d}. For example, #{\frac12, \frac12 + \frac14, \frac12 + \frac14 + \frac18, \dots}: each term is #{< 1}, but #{\lim_{n\to\infty}a_n = 1}.}

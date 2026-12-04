@@ -1,0 +1,11 @@
+\title{Covariance}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The goal is to study #{\operatorname{Var}(X + Y)} when #{X}, #{Y} are not independent. For two random variables #{X}, #{Y}, their \em{covariance} is}
+
+##{\operatorname{Cov}(X,Y) = \mathbb{E}\big[(X - \mathbb{E}[X])(Y - \mathbb{E}[Y])\big].}
+
+\p{It “measures how dependent #{X}, #{Y} are, and in which \em{direction}”: if #{X} large #{\implies} #{Y} larger, then #{\operatorname{Cov} > 0}; if #{X} large #{\implies} #{Y} smaller, then #{\operatorname{Cov} < 0}.}

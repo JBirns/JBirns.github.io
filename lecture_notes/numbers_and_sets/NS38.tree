@@ -1,0 +1,11 @@
+\title{Density of the irrationals}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The irrationals are also dense in #{\mathbb{R}}, i.e. for all #{a < b \in \mathbb{R}}, there exists #{c \in \mathbb{R} \setminus \mathbb{Q}} with #{a < c < b}.}
+
+\proof{
+\p{Take a rational #{c} with #{a\sqrt2 < c < b\sqrt2}. Then #{a < \frac{c}{\sqrt2} < b}.}
+}

@@ -1,0 +1,9 @@
+\title{Independence for sets of values}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1,\dots,X_n} be independent. Then for all countable #{A_1,\dots,A_n \subseteq \mathbb{R}},}
+
+##{\mathbb{P}(X_1 \in A_1, \dots, X_n \in A_n) = \mathbb{P}(X_1 \in A_1) \cdots \mathbb{P}(X_n \in A_n).}

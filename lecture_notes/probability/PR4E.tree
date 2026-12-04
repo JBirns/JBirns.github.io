@@ -1,0 +1,7 @@
+\title{The p.g.f. determines the distribution}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Key fact: the p.g.f. determines the p.m.f./distribution exactly.}

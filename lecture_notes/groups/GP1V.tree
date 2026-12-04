@@ -52,18 +52,18 @@
 \li{\p{#{|G| = 4}: by Lagrange, if #{1 \neq g \in G} then #{o(g) \mid 4}. If there exists #{g \in G} with #{o(g) = 4} then #{G \cong C_4}.}
 \p{Suppose not. Let #{1 \neq a \in G}; then #{o(a) = 2}. So #{G} is abelian (Sheet 1, Q7), so #{C_2 \cong \langle a \rangle \trianglelefteq G}. Let #{b \in G \setminus \langle a \rangle}. Then #{C_2 \cong \langle b \rangle \trianglelefteq G}. Also #{\langle a \rangle \cap \langle b \rangle = \lbrace e\rbrace }. Consider #{ab}:}
 \ul{
-\li{if #{ab = e} then #{a = b^{-1} = b} ↯;}
-\li{if #{ab = a} then #{b = e} ↯;}
-\li{if #{ab = b} then #{a = e} ↯.}
+\li{if #{ab = e} then #{a = b^{-1} = b} ⨳;}
+\li{if #{ab = a} then #{b = e} ⨳;}
+\li{if #{ab = b} then #{a = e} ⨳.}
 }
 \p{So #{G = \lbrace e, a, b, ab\rbrace  = \langle a \rangle\langle b \rangle \cong \langle a \rangle \times \langle b \rangle \cong C_2 \times C_2}.}
 \p{So there are two groups of order #{4}: #{C_4} and #{C_2 \times C_2}, both abelian.}}
 \li{#{|G| = 5}: #{G \cong C_5} by Lagrange.}
-\li{\p{#{|G| = 6}: if #{1 \neq g \in G} then #{o(g) = 2, 3} or #{6} by Lagrange. If all non-identity elements have order #{2} then #{|G|} is a power of #{2} ↯ (Sheet 1, Q7). So there exists #{b \in G} with #{o(b) = 3} (note if #{o(g) = 6} then #{o(g^2) = 3}). #{C_3 \cong \langle b \rangle \trianglelefteq G} since it has index #{2}. Let #{a \in G \setminus \langle b \rangle}. Then #{a^2 \in \langle b \rangle} (consider #{a\langle b \rangle \in G/\langle b \rangle}).}
+\li{\p{#{|G| = 6}: if #{1 \neq g \in G} then #{o(g) = 2, 3} or #{6} by Lagrange. If all non-identity elements have order #{2} then #{|G|} is a power of #{2} ⨳ (Sheet 1, Q7). So there exists #{b \in G} with #{o(b) = 3} (note if #{o(g) = 6} then #{o(g^2) = 3}). #{C_3 \cong \langle b \rangle \trianglelefteq G} since it has index #{2}. Let #{a \in G \setminus \langle b \rangle}. Then #{a^2 \in \langle b \rangle} (consider #{a\langle b \rangle \in G/\langle b \rangle}).}
 \p{If #{a^2 = b} or #{b^2} then #{o(a) = 6}, so #{G \cong C_6}.}
 \p{Suppose #{a^2 = e}. Also #{aba^{-1} \in \langle b \rangle} (since #{\langle b \rangle \trianglelefteq G}):}
 \ul{
-\li{if #{aba^{-1} = e} then #{b = e} ↯;}
+\li{if #{aba^{-1} = e} then #{b = e} ⨳;}
 \li{if #{aba^{-1} = b} then #{ab = ba}, so #{o(ab) = 6}, so #{G \cong C_6};}
 \li{if #{aba^{-1} = b^2 = b^{-1}}, then #{o(a) = 2}, #{o(b) = 3}, #{aba^{-1} = b^{-1}}, so #{G \cong D_6}.}
 }

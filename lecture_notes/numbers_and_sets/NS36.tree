@@ -1,0 +1,7 @@
+\title{Irrational}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A real that is not rational is called \em{irrational}. For example, #{\sqrt2, \sqrt3, \sqrt5, \sqrt6} are irrational. Also, #{2 + 3\sqrt5} is irrational. Indeed, if #{2 + 3\sqrt5 = \frac ab}, then #{\sqrt5 = \frac{a - 2b}{3b} \in \mathbb{Q}}. ⨳}

@@ -1,0 +1,11 @@
+\title{Alternative derivation of #{\mathbb{E}{[T_1]} = \infty}}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{(Non-examinable.) For #{p = \frac12}: to go from #{2} to #{0}, the walk must first go from #{2} to #{1} (a copy of #{T_1}), then from #{1} to #{0} (another copy of #{T_1}). So “random walk #{2 \mapsto 1}” #{=} “random walk #{1 \mapsto 0}” #{+1}, and}
+
+##{\mathbb{E}[T_1] = \tfrac12 \times 1 + \tfrac12\big(1 + \mathbb{E}[T_2]\big), \qquad \mathbb{E}[T_2] = 2\,\mathbb{E}[T_1].}
+
+\p{So #{\mathbb{E}[T_1] = 1 + \mathbb{E}[T_1]}, and we conclude #{\mathbb{E}[T_1] = \infty}.}

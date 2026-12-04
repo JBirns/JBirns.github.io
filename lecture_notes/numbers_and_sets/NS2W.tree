@@ -1,0 +1,22 @@
+\title{Supremum of an open interval}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{S = \lbrace x \in \mathbb{R} : 0 < x < 1\rbrace  = (0,1)}, an “open interval”.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-1,0) -- (2.5,0) node[right] {$\mathbb{R}$};
+\foreach \x in {0,1} {\draw (\x,0.1) -- (\x,-0.1); \node[below] at (\x,-0.1) {$\x$};}
+\draw[thick] (0,0.3) -- (1,0.3); \draw[fill=white] (0,0.3) circle (0.05); \draw[fill=white] (1,0.3) circle (0.05);
+\end{tikzpicture}}
+
+\p{Is #{2} an upper bound for #{S}? Yes: #{\forall x \in S}, #{x \le 2}. Is #{\frac34}? No: #{\frac78 \in S} and #{\frac78 > \frac34}. We have #{\sup(S) = 1} because}
+
+\ul{
+\li{#{1} is an upper bound: #{\forall x \in S}, #{x \le 1};}
+\li{no upper bound #{c} is such that #{c < 1}.}
+}
+
+\p{Indeed, #{c} is certainly #{> 0} (in fact #{c \ge \frac12} since #{\frac12 \in S}), so if #{c < 1}, then #{0 < c < 1}, so #{\frac{c+1}{2} \in S} with #{\frac{1+c}{2} > c}. ⨳}

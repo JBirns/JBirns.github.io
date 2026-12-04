@@ -1,0 +1,25 @@
+\title{Expectation of products of independent random variables}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X}, #{Y} be independent random variables and #{f, g} functions #{\mathbb{R} \to \mathbb{R}}. Then}
+
+##{\mathbb{E}[f(X)g(Y)] = \mathbb{E}[f(X)]\,\mathbb{E}[g(Y)]:}
+
+\p{it “splits as a product”.}
+
+\ul{
+\li{Key example 1: #{f(x) = g(x) = x}. Then #{\mathbb{E}[XY] = \mathbb{E}[X]\,\mathbb{E}[Y]}.}
+\li{Key example 2: #{f(x) = g(x) = z^x} or #{e^{tx}}.}
+}
+
+\proof{
+\p{(#{X}, #{Y} discrete.)}
+
+##{\begin{aligned}
+\mathbb{E}[f(X)g(Y)] &= \sum_{x,y\in\operatorname{Im}} f(x)g(y)\,\mathbb{P}(X = x, Y = y) \\ &= \sum_{x,y\in\operatorname{Im}} f(x)g(y)\,\mathbb{P}(X = x)\,\mathbb{P}(Y = y) \\
+&= \Big[\sum_{x\in\operatorname{Im}X} f(x)\,\mathbb{P}(X = x)\Big]\Big[\sum_{y\in\operatorname{Im}Y} g(y)\,\mathbb{P}(Y = y)\Big] \\ &= \mathbb{E}[f(X)]\,\mathbb{E}[g(Y)].
+\end{aligned}}
+}

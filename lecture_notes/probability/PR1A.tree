@@ -1,0 +1,13 @@
+\title{Independence of events}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(\Omega, \mathcal{F}, \mathbb{P})} be a probability space.}
+
+\ul{
+\li{Events #{A, B \in \mathcal{F}} are \em{independent} if #{\mathbb{P}(A \cap B) = \mathbb{P}(A)\mathbb{P}(B)} (denoted #{A \perp\mkern -10mu\perp B}).}
+\li{\p{A countable (possibly finite) collection of events #{(A_n)} is \em{independent} if for all distinct #{i_1,\dots,i_k} (a finite number of them) we have}
+##{\mathbb{P}(A_{i_1} \cap \dots \cap A_{i_k}) = \prod_{j=1}^k \mathbb{P}(A_{i_j}).}}
+}

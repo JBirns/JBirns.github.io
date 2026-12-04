@@ -1,0 +1,7 @@
+\title{Intuition for the naturals}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Intuitively, the natural numbers consist of #{1, 1+1, 1+1+1, 1+1+1+1, \dots}. How do you know you have captured all natural numbers? How do you know they are all distinct?}

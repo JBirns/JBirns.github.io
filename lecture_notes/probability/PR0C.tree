@@ -1,0 +1,11 @@
+\title{Further consequences of the axioms}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{#{\mathbb{P}(\varnothing) = 0}.}
+\li{If #{A \subseteq B} then #{\mathbb{P}(A) \le \mathbb{P}(B)}.}
+\li{#{\mathbb{P}(A \cup B) = \mathbb{P}(A) + \mathbb{P}(B) - \mathbb{P}(A \cap B)}.}
+}

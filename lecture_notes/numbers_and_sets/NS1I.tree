@@ -1,0 +1,11 @@
+\title{Non-unique factorisation}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{There are “arithmetical systems” (permitting addition, subtraction, multiplication) where factorisation is \em{not} unique. For example, consider #{\mathbb{Z}[\sqrt{-3}]}, meaning all complex numbers of the form #{x + y\sqrt{-3} = x + y\sqrt3\,i}, where #{x, y \in \mathbb{Z}}. We can add and multiply two elements of #{\mathbb{Z}[\sqrt{-3}]} to get another element of #{\mathbb{Z}[\sqrt{-3}]}, e.g.}
+
+##{(1 + \sqrt{-3})(1 - \sqrt{-3}) = 4.}
+
+\p{In #{\mathbb{Z}[\sqrt{-3}]} we can define what it means to be a “prime”, and both #{1 + \sqrt{-3}} and #{1 - \sqrt{-3}} are primes in this sense. But #{4 = 2 \times 2} also, so factorisation is not unique.}

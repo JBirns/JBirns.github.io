@@ -1,0 +1,15 @@
+\title{Extinction by generation #{n}}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{q_n \uparrow q} as #{n \to \infty}.}
+
+\proof{
+\p{Note #{\lbrace Z_n = 0\rbrace  \subseteq \lbrace Z_{n+1} = 0\rbrace }. Why? #{Z_n = 0 \implies Z_{n+1} = 0} (only one way, so #{\lbrace Z_{n+1} = 0\rbrace } is the bigger event). And #{\lbrace Z_n = 0 \text{ for some } n \ge 1\rbrace  = \bigcup_{n\ge1}\lbrace Z_n = 0\rbrace }, an increasing union. So continuity gives}
+
+##{\mathbb{P}(Z_n = 0) \uparrow \mathbb{P}\Big(\bigcup_{n\ge1}\lbrace Z_n = 0\rbrace \Big),}
+
+\p{i.e. #{q_n \uparrow q} as #{n \to \infty}.}
+}

@@ -1,0 +1,9 @@
+\title{Discrete comparison}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For #{X, Y \ge 0} independent discrete random variables,}
+
+##{\mathbb{P}(X + Y = k) = \sum_\ell \mathbb{P}(X = \ell)\,\mathbb{P}(Y = k - \ell).}

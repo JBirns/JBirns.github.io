@@ -1,0 +1,7 @@
+\title{Listing order matters}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Warning: in #{\mathbb{R}}, let #{S = \lbrace \frac12, \frac23, \frac34, \dots\rbrace  \cup \lbrace 1\rbrace }. Then #{S} is countable, as we can list it as #{1, \frac12, \frac23, \frac34, \dots}; but if we had tried to list the elements in increasing order (as in the proof of \ref{NS65}) then #{1} would not be on the list.}

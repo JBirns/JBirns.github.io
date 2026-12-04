@@ -1,0 +1,16 @@
+\title{Strategy}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider #{p\,h_{x+1} - h_x + q\,h_{x-1} = 0}, the homogeneous case (with boundary conditions #{h_0}, #{h_a}).}
+
+\ul{
+\li{This is analogous to differential equations.}
+\li{Solutions form a vector space. Is it obvious that its dimension is #{2}?}
+}
+
+\p{The plan (homogeneous case) is to find #{2} linearly independent solutions. Guess #{h_x = \lambda^x}. Then}
+
+##{p\lambda^{x+1} - \lambda^x + q\lambda^{x-1} = 0 \implies p\lambda^2 - \lambda + q = 0 \implies \lambda = 1 \text{ or } \lambda = q/p.}

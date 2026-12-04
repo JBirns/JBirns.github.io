@@ -1,0 +1,19 @@
+\title{Indicator function}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For an event #{A \in \mathcal{F}}, define #{\mathbf{1}_A\colon \Omega \to \mathbb{R}} by}
+
+##{\mathbf{1}_A(\omega) = \begin{cases} 1 & \text{if } \omega \in A, \\ 0 & \text{if } \omega \notin A, \end{cases}}
+
+\p{the “indicator function of #{A}”. Then #{\mathbf{1}_A} is a discrete random variable with image #{\lbrace 0,1\rbrace } and p.m.f.}
+
+##{\begin{aligned}
+p_{\mathbf{1}_A}(1) &= \mathbb{P}(\mathbf{1}_A = 1) = \mathbb{P}(A), \\
+p_{\mathbf{1}_A}(0) &= \mathbb{P}(\mathbf{1}_A = 0) = \mathbb{P}(A^c) = 1 - \mathbb{P}(A), \\
+p_{\mathbf{1}_A}(x) &= 0 \quad \forall x \notin \lbrace 0,1\rbrace .
+\end{aligned}}
+
+\p{This encodes “did #{A} happen?” as a real number.}

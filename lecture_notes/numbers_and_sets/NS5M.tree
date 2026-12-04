@@ -1,0 +1,20 @@
+\title{Preimage}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Given #{f\colon A \to B} and #{U \subseteq B}, we sometimes write}
+
+##{f^{-1}(U) = \lbrace a \in A : f(a) \in U\rbrace}
+
+\p{for the \em{preimage} of #{U}. This does not mean that #{f} has an inverse!}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) ellipse (0.9 and 1.2) node[below=1.25cm] {$A$};
+\draw (3,0) ellipse (0.9 and 1.2) node[below=1.25cm] {$B$};
+\draw (0,0.2) circle (0.4) node {\small $f^{-1}(U)$};
+\draw (3,0.2) circle (0.4) node {$U$};
+\draw (0,0.6) -- (3,0.6); \draw (0,-0.2) -- (3,-0.2);
+\draw[->] (1.2,1.1) -- node[above] {$f$} (1.8,1.1);
+\end{tikzpicture}}

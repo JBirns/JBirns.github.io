@@ -1,0 +1,17 @@
+\title{Law of total expectation}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(B_1, B_2, \dots)} be a finite or countably infinite partition of #{\Omega} with #{B_n \in \mathcal{F}} for all #{n} such that #{\mathbb{P}(B_n) > 0}, and #{X} a random variable. Then}
+
+##{\mathbb{E}[X] = \sum_n \mathbb{E}[X \mid B_n]\,\mathbb{P}(B_n).}
+
+\p{For example, taking #{X = \mathbf{1}_A} recovers the law of total probability.}
+
+\proof{
+##{\text{RHS} = \sum_n \mathbb{E}[X\mathbf{1}_{B_n}] = \mathbb{E}[X \cdot (\mathbf{1}_{B_1} + \mathbf{1}_{B_2} + \dots)] = \mathbb{E}[X \cdot 1] = \mathbb{E}[X],}
+
+\p{since the #{B_n} partition #{\Omega}.}
+}

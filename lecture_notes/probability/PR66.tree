@@ -1,0 +1,19 @@
+\title{Radial symmetry of the normal}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X, Y \overset{\text{IID}}{\sim} N(0,1)}. Write #{(X,Y) = (R\cos\Theta, R\sin\Theta)} (this is #{g^{-1}}), with range #{R > 0}, #{\Theta \in \lbrack 0,2\pi\rparen }. Then}
+
+##{f_{X,Y}(x,y) = \frac{1}{\sqrt{2\pi}}e^{-x^2/2}\frac{1}{\sqrt{2\pi}}e^{-y^2/2} = \frac{1}{2\pi}e^{-(x^2+y^2)/2},}
+
+\p{and}
+
+##{J = \begin{vmatrix} \cos\Theta & \sin\Theta \\ -R\sin\Theta & R\cos\Theta \end{vmatrix} = R\cos^2\Theta + R\sin^2\Theta = R.}
+
+\p{Top tip: #{|\text{Jacobian of } g^{-1}| = \frac{1}{|\text{Jacobian of } g|}}. So}
+
+##{f_{R,\Theta}(r,\theta) = \frac{r}{2\pi}e^{-r^2/2},}
+
+\p{which splits as a product #{f_\Theta(\theta) \times f_R(r)}, with marginal #{f_\Theta(\theta) = \frac{1}{2\pi}}. Conclusion: #{\Theta} and #{R} are independent, and #{\Theta} is uniform on #{\lbrack 0,2\pi\rparen }.}

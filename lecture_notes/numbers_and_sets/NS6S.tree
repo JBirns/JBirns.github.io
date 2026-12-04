@@ -1,0 +1,41 @@
+\title{Schröder–Bernstein theorem}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{f\colon A \to B} and #{g\colon B \to A} are injections, then there exists a bijection #{h\colon A \to B}.}
+
+\proof{
+\p{For #{a \in A}, write #{g^{-1}(a)} for the #{b \in B} (if it exists) such that #{g(b) = a}. Similarly, for #{b \in B}, write #{f^{-1}(b)} for the #{a \in A} (if it exists) such that #{f(a) = b}. We call}
+
+##{g^{-1}(a),\; f^{-1}(g^{-1}(a)),\; g^{-1}(f^{-1}(g^{-1}(a))),\; \dots}
+
+\p{the \em{ancestor sequence} of #{a \in A} (it might terminate). Similarly, we can define the ancestor sequence of #{b \in B}. Let}
+
+\ul{
+\li{#{A_0 = \lbrace a \in A : \text{the ancestor sequence of } a \text{ stops at an even time}\rbrace }, i.e. its last point is in #{A};}
+\li{#{A_1 = \lbrace a \in A : \text{the ancestor sequence of } a \text{ stops at an odd time}\rbrace };}
+\li{#{A_\infty = \lbrace a \in A : \text{the ancestor sequence of } a \text{ does not stop}\rbrace }.}
+}
+
+\p{Similarly define #{B_0}, #{B_1}, #{B_\infty}. Note that #{f} bijects #{A_0} with #{B_1} (observing that every #{b \in B_1} has at least one ancestor, so is #{f(a)} for some #{a \in A_0}), and similarly, #{g} bijects #{B_0} with #{A_1}. And #{f} (or #{g}) bijects #{A_\infty} with #{B_\infty}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) ellipse (0.8 and 1.4); \draw (3,0) ellipse (0.8 and 1.4);
+\draw (-0.75,0.45) -- (0.75,0.45); \draw (-0.75,-0.45) -- (0.75,-0.45);
+\draw (2.25,0.45) -- (3.75,0.45); \draw (2.25,-0.45) -- (3.75,-0.45);
+\node[left] at (-0.85,0.9) {$A_0$}; \node[left] at (-0.85,0) {$A_1$}; \node[left] at (-0.85,-0.9) {$A_\infty$};
+\node[right] at (3.85,0.9) {$B_0$}; \node[right] at (3.85,0) {$B_1$}; \node[right] at (3.85,-0.9) {$B_\infty$};
+\draw[->] (0.2,0.8) -- node[pos=0.65,above] {$f$} (2.8,0);
+\draw[->] (2.8,0.8) -- node[pos=0.65,above] {$g$} (0.2,0);
+\draw[->] (0.2,-0.9) -- node[below] {$f, g$} (2.8,-0.9);
+\node[below] at (0,-1.45) {$A$}; \node[below] at (3,-1.45) {$B$};
+\end{tikzpicture}}
+
+\p{Then the function #{h\colon A \to B} taking}
+
+##{a \mapsto \begin{cases} f(a) & \text{if } a \in A_0, \\ g^{-1}(a) & \text{if } a \in A_1, \\ f(a) & \text{if } a \in A_\infty \end{cases}}
+
+\p{is a bijection.}
+}

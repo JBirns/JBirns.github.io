@@ -1,0 +1,21 @@
+\title{Summary: proving (un)countability}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{To show that #{X} is uncountable:}
+
+\ul{
+\li{\strong{(1)} run a diagonal argument on #{X};}
+\li{\strong{(2)} inject an uncountable set into #{X}.}
+}
+
+\p{To show that #{X} is countable:}
+
+\ul{
+\li{\strong{(1)} list it (may fail);}
+\li{\strong{(2)} inject it into #{\mathbb{N}};}
+\li{\strong{(3)} use “countable unions of countable sets are countable”;}
+\li{\strong{(4)} if “in/near” #{\mathbb{R}}, consider #{\mathbb{Q}}.}
+}

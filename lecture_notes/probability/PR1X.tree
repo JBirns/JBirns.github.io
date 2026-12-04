@@ -1,0 +1,17 @@
+\title{Two aces}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Take a uniform permutation #{(\sigma(1),\dots,\sigma(52)) \in \Sigma_{52}} (“well-shuffled cards”), where #{\lbrace 1,2,3,4\rbrace } are aces. What is #{\mathbb{P}(\lbrace \sigma(1), \sigma(2) \text{ both aces}\rbrace )}? Let}
+
+##{A = \lbrace \sigma(1), \sigma(2) \text{ aces}\rbrace , \qquad B = \lbrace \sigma(1) \text{ is an ace}\rbrace  = \lbrace \sigma(1) \le 4\rbrace ,}
+
+\p{and #{C_1 = \lbrace \sigma(1) = 1\rbrace , \dots, C_4 = \lbrace \sigma(1) = 4\rbrace }. Note that}
+
+##{\mathbb{P}(A \mid C_i) = \mathbb{P}\big(\sigma(2) \in \lbrace 1,2,3,4\rbrace  \bigm| \sigma(1) = i\big) = \frac{3}{51}, \qquad i \le 4,}
+
+\p{by a previous example (\ref{PR1M}), and #{\mathbb{P}(C_1) = \dots = \mathbb{P}(C_4) = \frac{1}{52}}. So we conclude #{\mathbb{P}(A \mid B) = \frac{3}{51}}, and}
+
+##{\mathbb{P}(A) = \mathbb{P}(B) \times \mathbb{P}(A \mid B) = \frac{4}{52} \times \frac{3}{51}.}

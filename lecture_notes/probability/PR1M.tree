@@ -1,0 +1,15 @@
+\title{Uniform permutation}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Take a uniform permutation #{(\sigma(1), \dots, \sigma(n)) \in S_n}. Then for #{i_j} distinct, #{1 \le j \le k-1},}
+
+##{\mathbb{P}\big(\sigma(k) = i_k \bigm| \sigma(1) = i_1, \dots, \sigma(k-1) = i_{k-1}\big) = \begin{cases} 0 & \text{if } i_k \in \lbrace i_1,\dots,i_{k-1}\rbrace , \\ \dfrac{1}{n-k+1} & \text{if } i_k \notin \lbrace i_1,\dots,i_{k-1}\rbrace . \end{cases}}
+
+\proof{
+##{\mathbb{P}\big(\sigma(k) = i_k \bigm| \dots\big) = \frac{\mathbb{P}\big(\sigma(1) = i_1, \dots, \sigma(k) = i_k\big)}{\mathbb{P}\big(\sigma(1) = i_1, \dots, \sigma(k-1) = i_{k-1}\big)} = \frac{0 \text{ or } \frac{(n-k)!}{n!}}{\frac{(n-k+1)!}{n!}},}
+
+\p{which is #{0} or #{\frac{1}{n-k+1}}.}
+}

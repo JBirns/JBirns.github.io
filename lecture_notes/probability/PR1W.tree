@@ -1,0 +1,7 @@
+\title{Special case}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If all #{\mathbb{P}(C_n)} are equal, then the #{\mathbb{P}(C_n \mid B)} are all equal too (check!). Note #{\sum_n \mathbb{P}(C_n \mid B) = 1}. If, further, the #{\mathbb{P}(A \mid C_n)} are all equal, then #{\mathbb{P}(A \mid B) = \mathbb{P}(A \mid C_n)} also.}

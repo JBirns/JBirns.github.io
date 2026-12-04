@@ -1,0 +1,20 @@
+\title{Probability of reaching #{a} before #{0}}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+##{h_x = \begin{cases} \dfrac{(q/p)^x - 1}{(q/p)^a - 1} & p \ne q, \\[2ex] \dfrac{x}{a} & p = q = \frac12. \end{cases}}
+
+\proof{
+\p{Case #{q \ne p}: #{h_x = A + B(q/p)^x}. Use the boundary conditions to find #{A}, #{B}:}
+
+##{\begin{aligned}
+x = 0 &: \quad h_0 = 0 = A + B, \\
+x = a &: \quad h_a = 1 = A + B(q/p)^a.
+\end{aligned}}
+
+\p{Therefore #{h_x = \frac{(q/p)^x - 1}{(q/p)^a - 1}}.}
+
+\p{Case #{p = q = \frac12} (symmetric random walk): note #{h_x = x} is a solution (“#{x} is the average of #{x+1} and #{x-1}”), so the general solution is #{h_x = A + Bx}. The boundary conditions give #{h_0 = 0 = A} and #{h_a = 1 = A + Ba = Ba}, so #{B = \frac1a}. So #{h_x = \frac xa}.}
+}

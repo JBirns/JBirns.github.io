@@ -1,0 +1,19 @@
+\title{Decomposing a Gaussian pair}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{(X,Y)} is Gaussian then #{Y = aX + Z}, where #{Z} is Gaussian and #{(X,Z)} are independent.}
+
+\proof{
+\p{Define #{Z = Y - aX} for #{a \in \mathbb{R}}.}
+
+\p{Claim: #{(X,Z)} is Gaussian. Indeed, #{u_1X + u_2Z = u_1X + u_2(Y - aX) = (u_1 - au_2)X + u_2Y}, which is Gaussian by assumption.}
+
+\p{Goal: find #{a} such that #{\operatorname{Cov}(X,Z) = 0}. We have}
+
+##{\operatorname{Cov}(X,Z) = \operatorname{Cov}(X, Y - aX) = \operatorname{Cov}(X,Y) - a\operatorname{Var}(X),}
+
+\p{so take #{a = \frac{\operatorname{Cov}(X,Y)}{\operatorname{Var}(X)}}. Then #{\operatorname{Cov}(X,Z) = 0}, so #{X}, #{Z} are independent by \ref{PR7C}.}
+}

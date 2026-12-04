@@ -1,0 +1,13 @@
+\title{Least common multiple}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{What are the common multiples of the two numbers in \ref{NS1K}? All numbers of the form #{2^a \cdot 3^b \cdot 5^c \cdot 11^d \cdot 13^e}, where #{a \ge 4}, #{b \ge 7}, #{c \ge 1}, #{d \ge 3}, #{e \ge 1}, multiplied by any integer. Hence #{2^4 \cdot 3^7 \cdot 5 \cdot 11^3 \cdot 13} is a common multiple, and any other common multiple is a multiple of it. We say that it is the \em{least common multiple} (lcm) of our two numbers.}
+
+\p{In general, the lcm of #{p_1^{a_1}\cdots p_k^{a_k}} and #{p_1^{b_1}\cdots p_k^{b_k}}, with #{a_i, b_i \ge 0}, is}
+
+##{p_1^{\max\lbrace a_1,b_1\rbrace }\cdots p_k^{\max\lbrace a_k,b_k\rbrace }.}
+
+\p{Since #{\min\lbrace a_i,b_i\rbrace  + \max\lbrace a_i,b_i\rbrace  = a_i + b_i}, we have #{\operatorname{hcf}(x,y) \cdot \operatorname{lcm}(x,y) = x \cdot y} for all #{x, y}.}

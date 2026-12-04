@@ -1,0 +1,19 @@
+\title{Pascal’s triangle}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We obtain \em{Pascal’s triangle}:}
+
+##{\begin{array}{ccccccccccc}
+&&&&& 1 &&&&& \\
+&&&& 1 && 1 &&&& \\
+&&& 1 && 2 && 1 &&& \\
+&& 1 && 3 && 3 && 1 && \\
+& 1 && 4 && 6 && 4 && 1 & \\
+1 && 5 && 10 && 10 && 5 && 1 \\
+&&&&& \vdots &&&&&
+\end{array}}
+
+\p{where the row beginning #{1, 3} lists #{\binom3k} and the row beginning #{1, 4} lists #{\binom4k}. Each row starts and ends with a #{1}, and the remaining entries are the sum of the two terms immediately above.}

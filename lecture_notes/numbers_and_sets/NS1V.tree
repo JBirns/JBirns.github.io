@@ -1,0 +1,11 @@
+\title{Units modulo a prime}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p} be prime. Then every #{a \not\equiv 0\; (p)} is a unit modulo #{p}.}
+
+\proof{
+\p{We have #{\operatorname{hcf}(a,p) = 1}, so there exist #{x, y \in \mathbb{Z}} such that #{ax + py = 1} (by Euclid’s algorithm). Hence #{ax = 1 - py}, so #{ax \equiv 1 \bmod p} for some #{x \in \mathbb{Z}}.}
+}

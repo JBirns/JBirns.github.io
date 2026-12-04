@@ -1,0 +1,23 @@
+\title{Disjoint open intervals}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\lbrace A_i : i \in I\rbrace } be a family of open intervals of #{\mathbb{R}} which are pairwise disjoint (no interval ever overlaps). Here #{I} is any set that indexes the family, not necessarily #{\mathbb{N}}. Must the family be countable?}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-0.5,0) -- (6,0) node[right] {$\mathbb{R}$};
+\draw (0.07,0.17) arc (125:235:0.21); \node[below] at (0,-0.1) {$a$};
+\draw (1.43,0.17) arc (55:-55:0.21); \node[below] at (1.5,-0.1) {$b$};
+\foreach \x in {2.6,2.9,3.2,3.6} \node at (\x,0) {$\times$};
+\node at (2.2,0.1) {$\cdots$};
+\draw (4.27,0.17) arc (125:235:0.21); \node[below] at (4.2,-0.1) {$c$};
+\draw (5.13,0.17) arc (55:-55:0.21); \node[below] at (5.2,-0.1) {$d$};
+\end{tikzpicture}}
+
+\p{Warning: there is no “next” interval after #{(a,b)}. The family #{\lbrace A_i : i \in I\rbrace } is nevertheless countable.}
+
+\p{Proof 1: each interval #{A_i} contains a rational, and #{\mathbb{Q}} is countable, so since the intervals are disjoint, we have an injection from #{I} into #{\mathbb{Q}}. Hence the family #{\lbrace A_i : i \in I\rbrace } is countable.}
+
+\p{Proof 2: the set #{\lbrace i \in I : A_i \text{ has length} \ge 1\rbrace } is countable as it injects into #{\mathbb{Z}} (each such interval contains an integer). Similarly, the set #{\lbrace i \in I : A_i \text{ has length} \ge \frac12\rbrace } is countable as it injects into #{\frac12\mathbb{Z}}. More generally, for each #{n \in \mathbb{N}}, #{\lbrace i \in I : A_i \text{ has length} \ge \frac1n\rbrace } is countable. Now #{\lbrace A_i : i \in I\rbrace } is countable as it is a countable union of countable sets.}

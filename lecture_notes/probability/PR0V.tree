@@ -1,0 +1,17 @@
+\title{Counting compositions}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The number of compositions of #{m} with #{k} parts is}
+
+##{\binom{m+k-1}{m}.}
+
+\proof{
+\p{There is a bijection between compositions and sequences of #{m} stars and #{(k-1)} dividers. For example, the compositions}
+
+##{3+0+1+2 = 6 \qquad\text{and}\qquad 1+2+0+3 = 6}
+
+\p{are different, and the first corresponds to #{\star\star\star\,|\,|\,\star\,|\,\star\star}. Choosing the positions of the #{m} stars among the #{m+k-1} symbols gives the count.}
+}

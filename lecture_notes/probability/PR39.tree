@@ -1,0 +1,17 @@
+\title{Variance of a geometric}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{Y \sim \operatorname{Geom}(p) \in \lbrace 1,2,3,\dots\rbrace } (remember to specify whether it takes positive or non-negative values). Then #{\mathbb{E}[Y] = \frac1p} and #{\operatorname{Var}(Y) = \mathbb{E}[Y^2] - \frac{1}{p^2}}. Writing #{q = 1 - p},}
+
+##{\begin{aligned}
+\mathbb{E}[Y^2] &= \sum_{k=1}^\infty k^2 p(1-p)^{k-1} = \sum_{k=1}^\infty \big((k-1)+1\big)^2 pq^{k-1} \\
+&= \sum_{k=1}^\infty (k-1)^2pq^{k-1} + \sum_{k=1}^\infty pq^{k-1} + 2\sum_{k=1}^\infty (k-1)pq^{k-1} \\
+&= q\sum_{j=1}^\infty j^2pq^{j-1} + 1 + 2q\sum_{j=1}^\infty jpq^{j-1} = q\,\mathbb{E}[Y^2] + 2q\,\mathbb{E}[Y] + 1.
+\end{aligned}}
+
+\p{So #{p\,\mathbb{E}[Y^2] = \frac{2q}{p} + 1}, and}
+
+##{\operatorname{Var}(Y) = \frac{q}{p^2} = \frac{1-p}{p^2}.}

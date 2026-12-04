@@ -1,0 +1,13 @@
+\title{Mean and p.g.f. of generation sizes}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Write #{\mu = \mathbb{E}[X]}, let #{G} be the p.g.f. of #{X} and #{G_n} the p.g.f. of #{Z_n}. Then}
+
+##{\mathbb{E}[Z_n] = \mu^n, \qquad G_{n+1}(z) = G_n\big(G(z)\big), \qquad G_n(z) = \underbrace{G \circ \cdots \circ G}_{n\; G\text{s}}(z).}
+
+\proof{
+\p{The key observation is that #{Z_{n+1}} is a random sum, so #{\mathbb{E}[Z_{n+1}] = \mathbb{E}[X]\,\mathbb{E}[Z_n]} (\ref{PR3W}); by induction #{\mathbb{E}[Z_n] = (\mathbb{E}[X])^n}. Similarly, by \ref{PR4K}, #{G_{n+1}(z) = G_n(G(z))}, and we induct.}
+}

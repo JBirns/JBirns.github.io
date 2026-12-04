@@ -1,0 +1,24 @@
+\title{Pairwise independence does not imply independence}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Caution! “Pairwise independence” #{\not\implies} independence. Let}
+
+##{\Omega = \lbrace (H,H), (H,T), (T,H), (T,T)\rbrace , \qquad \mathbb{P}(\lbrace \omega\rbrace ) = \tfrac14\; \forall \omega \in \Omega,}
+
+\p{and}
+
+##{\begin{aligned}
+A &= \text{1st coin heads} = \lbrace (H,H),(H,T)\rbrace , \\
+B &= \text{2nd coin heads} = \lbrace (H,H),(T,H)\rbrace , \\
+C &= \text{same outcome} = \lbrace (H,H),(T,T)\rbrace .
+\end{aligned}}
+
+\p{Then #{\mathbb{P}(A) = \mathbb{P}(B) = \mathbb{P}(C) = \frac12} and #{A \cap B = A \cap C = B \cap C}, so}
+
+\ul{
+\li{#{\mathbb{P}(A \cap B) = \mathbb{P}(A \cap C) = \mathbb{P}(B \cap C) = \frac14}: pairwise independence holds;}
+\li{#{\mathbb{P}(A \cap B \cap C) = \frac14 \ne \mathbb{P}(A)\mathbb{P}(B)\mathbb{P}(C)}: independence fails.}
+}

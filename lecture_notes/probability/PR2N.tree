@@ -1,0 +1,11 @@
+\title{Uniform on a die}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be uniform on #{\lbrace 1,\dots,6\rbrace }. Then}
+
+##{\mathbb{E}[X] = \tfrac16 \times 1 + \tfrac16 \times 2 + \dots + \tfrac16 \times 6 = \tfrac72.}
+
+\p{Note that #{\mathbb{E}[X] \notin \operatorname{Im}(X)}.}
