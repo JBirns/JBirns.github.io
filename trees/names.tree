@@ -6,14 +6,14 @@
 \def\research{0003}
 \def\aboutsite{0002}
 \def\teaching{OHL8}
-\def\lecturenotes{LLAS}
-\def\camIA{FMRU}
-\def\camIB{BJCJ}
-\def\camII{5SW6}
-\def\othernotes{WYAV}
+\def\lecturenotes{NOTE}
+\def\camIA{NOIA}
+\def\camIB{NOIB}
+\def\camII{NOII}
+\def\othernotes{NOOT}
 \def\stevensinstitute{WH6R}
 \def\talks{001W}
 
 
-\def\unimodal{BMUU}
+\def\unimodal{0037}
 \def\logconcave{001X}

@@ -11,7 +11,7 @@
 
 \subtree{
   \taxon{Theorem}
-  \p{Log-concave sequences are [unimodal](BMUU).}
+  \p{Log-concave sequences are [unimodal](0037).}
   
   \proof{\p{The condition #{a_{i+1}a_{i-1}\le a_i^2} is equivalent to
   ##{\frac{a_{i-1}}{a_i} \le \frac{a_i}{a_{i+1}}}

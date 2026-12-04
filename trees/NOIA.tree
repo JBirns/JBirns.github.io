@@ -15,9 +15,8 @@
 %%%\scope{\put\transclude/expanded{false}
 %%%    }}
 
-
-\p{\strong{Courses I attended but I do not intend to create notes for:}}
+\p{\strong{Courses I attended but I do not intend to create notes for:}
 \ul{
     \li{Dynamics and Relativity; [Professor David Tong's Notes](https://www.davidtong.org/teaching/dynamics-and-relativity/)}
     \li{Vector Calculus; [Professor David Tong's Notes](https://www.davidtong.org/teaching/vector-calculus/)}
-}
+}}
