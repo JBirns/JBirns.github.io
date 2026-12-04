@@ -1,0 +1,32 @@
+\title{Mapping theorem}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\Pi} be a non-homogeneous Poisson process with intensity function #{\lambda}. Assume #{f\colon \mathbb{R}^d \to \mathbb{R}^s} satisfies}
+
+##{\Lambda(f^{-1}\lbrace y\rbrace ) = 0 \quad \forall y \in \mathbb{R}^s \qquad (*)}
+
+\p{and #{\mu(B) := \Lambda(f^{-1}(B)) = \int_{x:f(x)\in B}\lambda(x)\,dx < \infty} for all bounded #{B \subseteq \mathbb{R}^s}. Then #{f(\Pi)} is a non-homogeneous Poisson process on #{\mathbb{R}^s} with mean measure #{\mu = \Lambda \circ f^{-1}}.}
+
+\proof{
+\p{Assume that the points in #{f(\Pi)} are a.s. distinct, i.e. #{f} is injective on #{\Pi}. Then:}
+
+\ul{
+\li{#{M(B) = \#(f(\Pi) \cap B) = \#(\Pi \cap f^{-1}(B)) \sim \operatorname{Poi}(\Lambda(f^{-1}(B))) = \operatorname{Poi}(\mu(B))};}
+\li{if #{B_1, \dots, B_n} are disjoint, then #{f^{-1}(B_1), \dots, f^{-1}(B_n)} are disjoint sets, hence #{M(B_1), \dots, M(B_n)} are independent.}
+}
+
+\p{Thus #{f(\Pi)} is a Poisson process on #{\mathbb{R}^s} with mean measure #{\mu}. Thus it suffices to show that the points in #{f\lparen \Pi\rparen  \cap \lbrack 0,1\rparen ^s} are distinct a.s., without loss of generality. Let #{Q_{k,n} = \prod_{i=1}^s\lparen k_i2^{-n}, \lparen k_i + 1\rparen 2^{-n}\rbrack  \subseteq \mathbb{R}^s}. Then use #{(Q_{k,n}, k = 0, 1, \dots)} to cover #{\lbrack 0,1\rparen ^s}. Let #{N_k^n = \#(\Pi \cap f^{-1}(Q_{k,n}))}. Then #{N_k^n \sim \operatorname{Poi}(\Lambda(f^{-1}(Q_{k,n})))}, and write #{\mu(Q_{k,n}) =: \mu_k^n}. Then}
+
+##{\mathbb{P}(N_k^n \ge 2) = 1 - e^{-\mu_k^n} - \mu_k^ne^{-\mu_k^n} = 1 - e^{-\mu_k^n}(1 + \mu_k^n) \le 1 - (1 - \mu_k^n)(1 + \mu_k^n) = (\mu_k^n)^2,}
+
+\p{as #{e^{-\mu_k^n} \ge 1 - \mu_k^n}. Thus for any fixed #{n},}
+
+##{\mathbb{P}\lparen N_k^n \ge 2 \text{ for some } k\rparen  \le \sum_k\lparen \mu_k^n\rparen ^2 \le \underbrace{\max_k\mu_k^n}_{M_n\lparen \lbrack 0,1\rparen ^s\rparen }\cdot\underbrace{\sum_k\mu_k^n}_{\mu\lparen \lbrack 0,1\rparen ^s\rparen  < \infty}}
+
+\p{(with #{M_n} defined using the mean measure #{\mu}). Hence #{\max_k\mu_k^n \to 0} as #{n \to \infty}, by #{(*)} and \ref{AP4T} (\ref{AP4U}). So}
+
+##{\mathbb{P}\lparen f \text{ is not 1-1 on } f\lparen \Pi\rparen  \cap \lbrack 0,1\rparen ^s\rparen  = \mathbb{P}\lparen \forall n\; \exists k \text{ s.t.\; } N_k^n \ge 2\rparen  = \lim_{n\to\infty}\mathbb{P}\lparen \exists k \text{ s.t.\; } N_k^n \ge 2\rparen  = 0.}
+}

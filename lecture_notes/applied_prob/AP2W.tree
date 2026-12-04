@@ -1,0 +1,13 @@
+\title{Little’s formula for the #{M/M/1} queue}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+##{\mathbb{E}_\pi X_t = \mathbb{E}(Z - 1) = \mathbb{E}Z - 1 = \frac1{1 - \rho} - 1 = \frac\rho{1 - \rho} = \frac{\lambda}{\mu - \lambda}, \qquad (I)}
+
+\p{i.e. the \em{expected queue length at equilibrium} (the long-run average queue length, by the ergodic theorem). The expected wait time at equilibrium (long-run average wait time) is}
+
+##{\mathbb{E}_\pi W = \frac1{\mu - \lambda}. \qquad (II)}
+
+\p{The arrival rate (long-run average arrival rate) is #{\lambda} (III). That is, (I) #{=} (II) #{\times} (III) (\em{Little’s formula}).}

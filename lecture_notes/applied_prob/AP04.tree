@@ -1,0 +1,13 @@
+\title{Transition matrix}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We write #{P = (p_{xy})_{x,y\in I}} for the \em{transition matrix}, i.e.}
+
+##{p_{xy} = \mathbb{P}(X_1 = y \mid X_0 = x) = \mathbb{P}(X_{n+1} = y \mid X_n = x) \quad \forall n \in \mathbb{N}.}
+
+\p{It is a \em{stochastic matrix}, i.e. #{\sum_{y\in I}p_{xy} = 1} and #{p_{xy} \ge 0} for all #{x, y \in I}.}
+
+\p{The basic data associated to every time-homogeneous Markov chain is the transition matrix #{P} and the starting distribution #{\mu_0}, i.e. #{\mu_0(x) = \mathbb{P}(X_0 = x)} for all #{x \in I}.}

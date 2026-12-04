@@ -1,0 +1,16 @@
+\title{A non-explosive chain on #{\mathbb{Z}}}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{I = \mathbb{Z}} with #{q_{i,i+1} = q_{i,i-1} = 2^{|i|}}, and #{q_{ij} = 0} for all #{j \ne i, i+1, i-1}. Then #{-q_i = q_{ii} = -2^{|i|+1}} for all #{i \in \mathbb{Z}}, i.e. #{q_i = 2^{|i|+1}}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (-1,0) -- (4,0);
+\foreach \x /\l in {0/0,2/i-1,2.8/i,3.6/i+1} {\draw (\x,0.1) -- (\x,-0.1); \node[below] at (\x,-0.1) {$\l$};}
+\draw[->] (2.8,0.1) to[bend right=50] node[above] {\small $2^{|i|}$} (2,0.1);
+\draw[->] (2.8,0.1) to[bend left=50] node[above] {\small $2^{|i|}$} (3.6,0.1);
+\end{tikzpicture}}
+
+\p{Then the jump chain #{Y} is a simple symmetric random walk on #{\mathbb{Z}}, which is recurrent and irreducible, so #{x} is recurrent for #{Y} for all #{x \in \mathbb{Z}}. Hence by \ref{AP1C}(c), #{X} is non-explosive.}

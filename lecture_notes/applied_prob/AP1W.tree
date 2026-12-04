@@ -1,0 +1,13 @@
+\title{Recurrence and transience}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The state #{x} is called \em{recurrent} for #{X} if}
+
+##{\mathbb{P}_x(\lbrace t : X_t = x\rbrace  \text{ is unbounded}) = 1,}
+
+\p{and \em{transient} for #{X} if}
+
+##{\mathbb{P}_x(\lbrace t : X_t = x\rbrace  \text{ is unbounded}) = 0.}

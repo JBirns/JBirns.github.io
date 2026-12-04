@@ -1,0 +1,62 @@
+\title{Characterisations of the Poisson process}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X_t)_{t\ge0}} be an increasing right-continuous process taking values in #{\lbrace 0, 1, 2, \dots\rbrace } with #{X_0 = 0}. Let #{\lambda > 0}. Then the following are equivalent:}
+
+\ul{
+\li{\strong{(1)} [(a)] The holding times #{S_1, S_2, \dots} are IID #{\operatorname{Exp}(\lambda)} and the jump chain is given by #{Y_n = n} (#{Y_n = X_{J_n}}).}
+\li{\p{\strong{(2)} [(b)] (Infinitesimal.) #{X} has independent increments and, as #{h \downarrow 0}, uniformly in #{t} we have}
+##{\mathbb{P}(X_{t+h} - X_t = 1) = \lambda h + o(h), \qquad \mathbb{P}(X_{t+h} - X_t = 0) = 1 - \lambda h + o(h)}
+\p{(i.e. #{\mathbb{P}(X_{t+h} - X_t > 1) = o(h)}), where #{\frac{o(h)}{h} \to 0} as #{h \to 0}.}}
+\li{\strong{(3)} [(c)] #{X} has independent and stationary increments and for all #{t \ge 0}, #{X_t \sim \operatorname{Poi}(\lambda t)}, i.e. #{(X_{t+s} - X_t) \overset{d}{=} (X_s - X_0)} and #{\mathbb{P}(X_t = k) = e^{-\lambda t}\frac{(\lambda t)^k}{k!}}.}
+}
+
+\proof{
+\p{(a) #{\implies} (b): If (a) holds, by the Markov property the increments are independent and stationary. Using stationarity, we have uniformly in #{t}, as #{h \to 0},}
+
+##{\begin{aligned}
+\mathbb{P}(X_{t+h} - X_t = 0) &= \mathbb{P}(X_h = 0) = \mathbb{P}(S_1 > h) = e^{-\lambda h} = 1 - \lambda h + o(h), \\
+\mathbb{P}(X_{t+h} - X_t \ge 1) &= \mathbb{P}(X_h \ge 1) = \mathbb{P}(S_1 \le h) = 1 - e^{-\lambda h} = \lambda h + o(h), \\
+\mathbb{P}(X_{t+h} - X_t \ge 2) &= \mathbb{P}(X_h \ge 2) = \mathbb{P}(S_1 + S_2 \le h) \le \mathbb{P}(S_1 \le h, S_2 \le h) \\
+&= \mathbb{P}(S_1 \le h)\,\mathbb{P}(S_2 \le h) = (1 - e^{-\lambda h})^2 = o(h).
+\end{aligned}}
+
+\p{(b) #{\implies} (c): If #{X} satisfies (b), then #{(X_{t+s} - X_s)_{t\ge0}} also satisfies (b), and hence #{X} has stationary independent increments. The only thing to prove is #{X_t \sim \operatorname{Poi}(\lambda t)}. Set #{p_j(t) = \mathbb{P}(X_t = j)}. Since the increments are independent and #{X} is increasing, for #{j \ge 1},}
+
+##{\begin{aligned}
+p_j(t+h) &= \mathbb{P}(X_{t+h} = j) = \sum_{i=0}^j\mathbb{P}(X_t = i, X_{t+h} = j) \\ &= \sum_{i=0}^j\mathbb{P}(X_t = i, X_{t+h} - X_t = j - i) \\
+&= \sum_{i=0}^j\underbrace{\mathbb{P}(X_t = i)}_{p_i(t)}\mathbb{P}(X_{t+h} - X_t = j - i) \\
+&= p_j(t)(1 - \lambda h + o(h)) + p_{j-1}(t)(\lambda h + o(h)) + o(h),
+\end{aligned}}
+
+\p{i.e.}
+
+##{\frac{p_j(t+h) - p_j(t)}{h} = -\lambda p_j(t) + \lambda p_{j-1}(t) + o(1).}
+
+\p{As #{h \to 0},}
+
+##{\boxed{p_j'(t) = -\lambda p_j(t) + \lambda p_{j-1}(t).}}
+
+\p{Differentiating #{e^{\lambda t}p_j(t)} with respect to #{t}, we get}
+
+##{\big(e^{\lambda t}p_j(t)\big)' = \lambda e^{\lambda t}p_j(t) + e^{\lambda t}p_j'(t) = \lambda e^{\lambda t}p_{j-1}(t). \qquad (*)}
+
+\p{For #{j = 0}, #{p_0(t+h) = \mathbb{P}(X_{t+h} = 0) = p_0(t)(1 - \lambda h + o(h))}, i.e. #{\frac{p_0(t+h) - p_0(t)}{h} = -\lambda p_0(t) + o(1)}. Hence #{p_0'(t) = -\lambda p_0(t)}, i.e. #{p_0(t) = Ce^{-\lambda t}}, but #{C = 1} as #{p_0(0) = 1}, i.e. #{\boxed{p_0(t) = e^{-\lambda t}.}} Then}
+
+##{\big(e^{\lambda t}p_1(t)\big)' = \lambda e^{\lambda t}p_0(t) = \lambda, \quad\text{i.e.}\quad p_1(t) = \lambda te^{-\lambda t}.}
+
+\p{From #{(*)} and using induction, we get #{p_j(t) = \frac{(\lambda t)^j}{j!}e^{-\lambda t}}, that is, #{X_t \sim \operatorname{Poi}(\lambda t)}.}
+
+\p{(c) #{\implies} (a): For any #{n}, any #{t_1 \le t_2 \le \dots \le t_n} and #{m_1, m_2, \dots, m_n},}
+
+##{\begin{aligned}
+&\mathbb{P}(X_{t_1} = m_1, X_{t_2} = m_2, \dots, X_{t_n} = m_n) \\
+&\quad= \mathbb{P}(X_{t_1} = m_1, X_{t_2} - X_{t_1} = m_2 - m_1, \dots, X_{t_n} - X_{t_{n-1}} = m_n - m_{n-1}) \\
+&\quad= \underbrace{\mathbb{P}(X_{t_1} = m_1)}_{\operatorname{Poi}(\lambda t_1)}\underbrace{\mathbb{P}(X_{t_2} - X_{t_1} = m_2 - m_1)}_{\operatorname{Poi}(\lambda(t_2 - t_1))}\cdots\mathbb{P}(X_{t_n} - X_{t_{n-1}} = m_n - m_{n-1}).
+\end{aligned}}
+
+\p{Since (c) determines the f.d.d. and hence the distribution of the right-continuous process #{(X_t)_{t\ge0}}, and (a) #{\implies} (c), hence (c) #{\implies} (a).}
+}

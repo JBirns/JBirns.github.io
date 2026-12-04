@@ -1,0 +1,7 @@
+\title{Communication}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We now consider qualitative properties of minimal continuous-time Markov chains with countable state space. For states #{x, y \in I}, write #{x \to y} (#{x} \em{leads to} #{y}) if #{\mathbb{P}_x(X_t = y \text{ for some } t \ge 0) > 0}. We write #{x \leftrightarrow y} (#{x} \em{communicates with} #{y}) if #{x \to y} and #{y \to x}. Also define communicating classes, irreducibility, closed classes and absorbing states exactly as in the discrete-time setting.}

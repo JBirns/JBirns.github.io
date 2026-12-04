@@ -1,0 +1,7 @@
+\title{A jump matrix}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+##{Q = \begin{pmatrix} -1 & 1 & 0 \\ 1 & -2 & 1 \\ 1 & 2 & -3 \end{pmatrix}, \qquad \tilde P = \begin{pmatrix} 0 & 1 & 0 \\ \frac12 & 0 & \frac12 \\ \frac13 & \frac23 & 0 \end{pmatrix}.}

@@ -1,0 +1,20 @@
+\title{Output of a stationary queue}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Burke’s theorem (1956) states that the output of a stationary #{M/M/k} queue is again a Poisson process of the same rate as the arrival rate.}
+
+\p{Let #{A} and #{D} denote the arrival and departure processes associated with the queue, i.e. #{A_t}/#{D_t} is the number of customers arrived/departed until time #{t}. #{A} increases by #{+1} if #{X} increases by #{+1}, and #{D} increases by #{+1} if #{X} decreases. #{A} and #{D} are both increasing processes.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]
+\draw[->] (0,-0.2) -- (0,3) node[left] {$X_t$}; \draw[->] (-0.2,0) -- (8,0) node[right] {$t$};
+\draw[thick] (0,0.5) -- (0.9,0.5); \draw[fill=white] (0.9,0.5) circle (0.06);
+\draw[thick] (0.9,1.2) -- (2.6,1.2); \draw[fill=white] (2.6,1.2) circle (0.06);
+\draw[thick] (2.6,1.9) -- (3.6,1.9); \draw[fill=white] (3.6,1.9) circle (0.06);
+\draw[thick] (3.6,1.1) -- (4.8,1.1); \draw[fill=white] (4.8,1.1) circle (0.06);
+\draw[thick] (4.8,1.6) -- (5.6,1.6); \draw[fill=white] (5.6,1.6) circle (0.06);
+\draw[thick] (5.6,2.3) -- (6.2,2.3); \draw[fill=white] (6.2,2.3) circle (0.06);
+\draw[thick] (6.2,1.6) -- (7,1.6); \draw[fill=white] (7,1.6) circle (0.06);
+\end{tikzpicture}}

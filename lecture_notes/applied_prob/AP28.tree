@@ -1,0 +1,24 @@
+\title{Expected time spent before return}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Assume #{q_y > 0} and define #{\mu^x(y) = \mathbb{E}_x\big[\int_0^{T_x}\mathbf{1}(X_s = y)\,ds\big]}. Then #{\mu^x(y) = \frac{\nu^x(y)}{q_y}}.}
+
+\proof{
+\p{As before,}
+
+##{\begin{aligned}
+\mu^x(y) &= \mathbb{E}_x\Big[\int_0^{T_x}\mathbf{1}(X_s = y)\,ds\Big] = \mathbb{E}_x\Big[\sum_{n=0}^{H_x-1}S_{n+1}\mathbf{1}(Y_n = y)\Big] \\ &= \mathbb{E}_x\Big[\sum_{n=0}^\infty S_{n+1}\mathbf{1}(Y_n = y, n < H_x)\Big] \\
+&= \sum_{n=0}^\infty\mathbb{E}_x[S_{n+1}\mathbf{1}(Y_n = y, n < H_x)] \quad \text{by MCT} \\
+&= \sum_{n=0}^\infty\mathbb{E}_x[S_{n+1} \mid Y_n = y, n < H_x]\,\mathbb{P}_x(Y_n = y, n < H_x) \\
+&= \sum_{n=0}^\infty\frac1{q_y}\mathbb{P}_x(Y_n = y, n < H_x),
+\end{aligned}}
+
+\p{by the Markov property, since #{H_x} is a stopping time. So}
+
+##{\mu^x(y) = \frac1{q_y}\sum_{n=0}^\infty\mathbb{E}_x(\mathbf{1}(Y_n = y, n < H_x)) = \frac1{q_y}\mathbb{E}_x\Big(\sum_{n=0}^\infty\mathbf{1}(Y_n = y, n < H_x)\Big) = \frac1{q_y}\nu^x(y)}
+
+\p{by MCT.}
+}

@@ -1,0 +1,17 @@
+\title{Invariance and the semigroup}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim \operatorname{Markov}(Q)} with #{|I|} finite. Then #{\pi Q = 0} iff #{\pi P(t) = \pi} for all #{t \ge 0}.}
+
+\proof{
+\p{(#{\Rightarrow}) Let #{\pi Q = 0}. Then, since #{I} is finite,}
+
+##{\pi P(t) = \pi e^{tQ} = \pi\sum_k\frac{(tQ)^k}{k!} = \sum_k\pi\frac{(tQ)^k}{k!} = \pi I + \sum_{k=1}^\infty\frac{t^k}{k!}\underbrace{\pi Q^k}_{0} = \pi.}
+
+\p{(#{\Leftarrow}) If #{\pi P(t) = \pi} for all #{t}, then, since #{I} is finite,}
+
+##{\pi Q = \pi\frac{d}{dt}\Big|_{t=0}P(t) = \frac{d}{dt}\Big|_{t=0}\pi P(t) = \frac{d}{dt}\Big|_{t=0}\pi = 0.}
+}

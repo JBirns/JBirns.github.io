@@ -1,0 +1,17 @@
+\title{The inspection paradox}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{So the histograms of #{\xi} and #{L(t)} look like:}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
+\draw (-0.5,0) -- (6,0);
+\draw[thick,domain=-0.3:4,samples=50] plot (\x,{1.4*exp(-1.2*(\x -1.6)^2)});
+\draw[thick,domain=1:5.8,samples=50] plot (\x,{1.4*exp(-1.2*(\x -3.2)^2)});
+\draw[->] (1.6,1.7) -- (1.6,0.1); \node[below] at (1.6,0) {$\xi$};
+\draw[->] (3.2,1.7) -- (3.2,0.1); \node[below] at (3.2,0) {$L(t)$};
+\end{tikzpicture}}
+
+\p{and hence #{\mathbb{E}L(t) \ge \mathbb{E}\xi}. This is called the \em{inspection paradox} (by inspection, you increase the length of the interval).}

@@ -1,0 +1,7 @@
+\title{A positive recurrent chain with null recurrent jump chain}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Take #{q_i = 2^i} and #{\lambda = \mu} in \ref{AP29}. Then #{Y} is a simple symmetric random walk on #{\mathbb{Z}^+}, which is recurrent but not positive recurrent, i.e. null recurrent. Since #{\xi_i = 1} for all #{i} is invariant for #{Y}, #{\pi_i = \frac1{q_i} = \frac1{2^i}} is an invariant measure for #{X}, so #{X} has an invariant distribution. As #{Y} is recurrent, #{X} is non-explosive. Therefore #{X} is positive recurrent.}

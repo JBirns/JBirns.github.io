@@ -1,0 +1,23 @@
+\title{Continuous-time random process}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{X = (X(t) : t \ge 0)} (or #{X_t}) is a \em{(right-continuous) continuous-time random process} with values in #{I} if:}
+
+\ul{
+\li{\strong{(1)} [(a)] for all #{t \ge 0}, #{X(t)} is a random variable with values in #{I} (#{X(t)\colon \Omega \to I} in a measurable way, i.e. #{X(t,\omega) \in I});}
+\li{\strong{(2)} [(b)] for all #{\omega \in \Omega}, #{t \mapsto X(t,\omega)} is right-continuous (right-continuous sample path).}
+}
+
+\p{In our case this means: for all #{\omega, t} there exists #{\varepsilon(t,\omega) > 0} such that #{X_t(\omega) = X_s(\omega)} for all #{s \in [t, t+\varepsilon]}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]
+\draw[->] (0,-0.3) -- (0,2.3) node[left] {$X_t$};
+\draw[->] (-0.3,0) -- (6,0) node[right] {$t$};
+\node[left] at (0,0.9) {$I$};
+\draw[thick] (0,0.9) -- (1.2,0.9); \draw[fill=white] (1.2,0.9) circle (0.06);
+\draw[thick] (1.2,1.7) -- (2.6,1.7); \draw[fill=white] (2.6,1.7) circle (0.06);
+\draw[thick] (2.6,1.3) -- (4,1.3); \draw[fill=white] (4,1.3) circle (0.06);
+\end{tikzpicture}}

@@ -1,0 +1,13 @@
+\title{Burke’s theorem}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider an #{M/M/1} queue with #{\mu > \lambda > 0}, or an #{M/M/\infty} queue with #{\mu, \lambda > 0}. At equilibrium (i.e. #{X_0 \sim \pi}), #{D} is a Poisson process of rate #{\lambda}, and #{X_t} is independent of #{(D_s : 0 \le s \le t)}.}
+
+\proof{
+\p{As #{X} is a B&D chain, #{\pi} satisfies the detailed balance equations, so if #{X_0 \sim \pi}, then #{X} is reversible; thus for a fixed #{T > 0}, with #{\hat X_t = X_{T-t}}, we have #{(\hat X_t : 0 \le t \le T) \overset{d}{=} (X_t : 0 \le t \le T)}. Thus the arrival process #{\hat A} for #{\hat X} (until time #{T}) is #{\mathrm{PP}(\lambda)}. But #{\hat A_t = D_T - D_{T-t}}, so #{(D_T - D_{T-t} : 0 \le t \le T)} is a #{\mathrm{PP}(\lambda)}. By the time reversal of Poisson processes on #{[0,T]} according to #{(*)}, hence #{(D_t : 0 \le t \le T)} is a #{\mathrm{PP}(\lambda)}. Since #{T > 0} is arbitrary, this determines the f.d.d. of #{D} and hence determines #{D}. So #{D \sim \mathrm{PP}(\lambda)}.}
+
+\p{As #{X_0} is independent of #{(A_s : 0 \le s \le T)}, hence for the time-reversed process #{\hat X}, #{\hat X_T} is independent of #{(\hat A_s : 0 \le s \le T) = (D_T - D_{T-s} : 0 \le s \le T)}, i.e. #{X_T} is independent of #{(D_s : 0 \le s \le T)}.}
+}

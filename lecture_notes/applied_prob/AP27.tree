@@ -1,0 +1,40 @@
+\title{Positive recurrence and invariant distributions}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim \operatorname{Markov}(Q)} be irreducible. Then the following are equivalent:}
+
+\ul{
+\li{\strong{(1)} [(a)] every state is positive recurrent;}
+\li{\strong{(2)} [(b)] some state is positive recurrent;}
+\li{\strong{(3)} [(c)] #{X} is non-explosive (i.e. #{\mathbb{P}(\zeta = \infty) = 1}) and has an invariant distribution.}
+}
+
+\p{When (c) holds, the invariant distribution is given by #{\lambda(x) = \frac{1}{q_xm_x}} for all #{x}.}
+
+\proof{
+\p{(a) #{\implies} (b): trivial.}
+
+\p{(b) #{\implies} (c): Let #{x} be positive recurrent. By irreducibility, all states are recurrent, so #{Y} is recurrent, so #{X} is non-explosive, i.e. #{\mathbb{P}(\zeta = \infty) = 1}. As #{Y} is recurrent, #{\nu^x} is invariant for #{Y}, and hence #{\mu^x} is invariant for #{X} (\ref{AP23} and \ref{AP28}). We have to show it is normalisable. Now}
+
+##{\sum_y\mu^x(y) = \sum_y\mathbb{E}_x\Big[\int_0^{T_x}\mathbf{1}(X_s = y)\,ds\Big] = \mathbb{E}_x\Big[\int_0^{T_x}\underbrace{\sum_y\mathbf{1}(X_s = y)}_{=1}\,ds\Big] = \mathbb{E}_xT_x < \infty,}
+
+\p{as #{X} is non-explosive so #{X_s \in I} for all #{s}, and as #{x} is positive recurrent.}
+
+\p{(c) #{\implies} (a): by “#{\mu_x = \lambda_xq_x} is invariant for the jump chain”, #{\beta(y) = \lambda(y)q_y} for all #{y} is an invariant measure for #{Y}. Since #{\sum\lambda(y) = 1}, we have #{\lambda(x) > 0} for some #{x}. By irreducibility of #{X} (and hence #{Y}), for any #{y \in I} we have #{x \to y}, i.e. there exists #{n > 0} such that #{\tilde p_{xy}(n) > 0}. But #{\beta\tilde P^n = \beta}, so}
+
+##{\beta_y = \sum_z\beta_z\tilde p_{zy}(n) \ge \beta_x\tilde p_{xy}(n) = \underbrace{\lambda(x)}_{>0}\underbrace{q_x}_{>0}\underbrace{\tilde p_{xy}(n)}_{>0} > 0,}
+
+\p{i.e. #{\lambda(y) > 0}.}
+
+\p{Now fix any state #{x}. Then #{\lambda(x) > 0}. Define #{a^x(y) = \frac{\beta(y)}{\lambda(x)q_x}}, #{y \in I}. Then #{a^x(\cdot)} is an invariant measure for #{Y}, and #{a^x(x) = 1}. Since if #{Y} is irreducible and #{\lambda} is any invariant measure with #{\lambda(x) = 1}, then #{\lambda(y) \ge \nu^x(y)} for all #{y} (\ref{AP21}), we have #{a^x(y) \ge \nu^x(y)} for all #{y}. Then, by \ref{AP28},}
+
+##{\begin{aligned}
+m_x &= \sum_{y\in I}\mu^x(y) = \sum_{y\in I}\frac{\nu^x(y)}{q_y} \le \sum_y\frac{a^x(y)}{q_y} \\ &= \sum_y\frac{\beta(y)}{\lambda(x)q_xq_y} = \sum_y\frac{\lambda(y)}{\lambda(x)q_x} = \frac{1}{\lambda(x)q_x}\underbrace{\sum_y\lambda(y)}_{=1}
+\\ &= \frac{1}{\lambda(x)q_x} < \infty.
+\end{aligned}}
+
+\p{So #{m_x < \infty}, i.e. #{x} is positive recurrent. Also then #{X} (and hence #{Y}) is recurrent, so #{a^x(y) = \nu^x(y)} for all #{y}. Thus #{m_x = \frac{1}{\lambda(x)q_x}}, i.e. #{\lambda(x) = \frac{1}{m_xq_x}}.}
+}

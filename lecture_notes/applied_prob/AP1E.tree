@@ -1,0 +1,32 @@
+\title{An explosive chain on #{\mathbb{Z}}}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{I = \mathbb{Z}} with}
+
+##{q_{i,i+1} = 2^{|i|+1}, \qquad q_{i,i-1} = 2^{|i|}, \qquad q_{ij} = 0 \quad \forall j \ne i, i+1, i-1,}
+
+\p{so #{q_i = 3 \cdot 2^{|i|}} for all #{i \in \mathbb{Z}}. We cannot use \ref{AP1C} to say it is explosive, so we need to prove it directly. The jump chain #{Y} is a simple random walk on #{\mathbb{Z}} with #{\mathbb{P}(Y_{n+1} - Y_n = 1) = \frac23} and #{\mathbb{P}(Y_{n+1} - Y_n = -1) = \frac13}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (-1,0) -- (4,0);
+\foreach \x /\l in {0/0,2/i-1,2.8/i,3.6/i+1} {\draw (\x,0.1) -- (\x,-0.1); \node[below] at (\x,-0.1) {$\l$};}
+\draw[->] (2.8,0.1) to[bend right=50] node[above] {\small $\frac13$} (2,0.1);
+\draw[->] (2.8,0.1) to[bend left=50] node[above] {\small $\frac23$} (3.6,0.1);
+\end{tikzpicture}}
+
+\p{Let #{V_j = \#\text{visits to } j} (finite a.s. as #{Y} is transient) and #{N_k^j} the time of the #{k}th visit to state #{j}. Then, with #{(T_i)} IID #{\operatorname{Exp}(1)} independent of the #{V_j} (so that we may use independence and #{\mathbb{E}[T_i] = 1}),}
+
+##{\begin{aligned}
+\mathbb{E}[\zeta] &= \mathbb{E}\Big[\sum S_n\Big] = \mathbb{E}\Big[\sum_{j\in\mathbb{Z}}\sum_{k=1}^{V_j}S_{N_k^j+1}\Big] \\ &= \sum_{j\in\mathbb{Z}}\mathbb{E}\Big[\sum_{k=1}^{V_j}S_{N_k^j+1}\Big] && \text{by MCT} \\
+&= \sum_{j\in\mathbb{Z}}\mathbb{E}\Big[\sum_{k=1}^{V_j}\frac{T_{N_k^j+1}}{q_j}\Big] = \sum_{j\in\mathbb{Z}}\frac1{q_j}\mathbb{E}[V_j] \\
+&= \sum_{j\in\mathbb{Z}}\frac{1}{3 \cdot 2^{|j|}}\mathbb{E}(V_j).
+\end{aligned}}
+
+\p{But #{\mathbb{E}(V_j) \le 1 + \mathbb{E}_j[V_j] = 1 + \mathbb{E}_0(V_0)} (by symmetry) #{= C < \infty}, since #{Y} is transient. So}
+
+##{\mathbb{E}(\zeta) \le \frac C3\sum_{j\in\mathbb{Z}}\frac{1}{2^{|j|}} < \infty,}
+
+\p{i.e. #{\mathbb{P}(\zeta < \infty) = 1}: the chain is explosive.}

@@ -1,0 +1,9 @@
+\title{Time reversal of a Poisson process}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A Poisson process does not have an invariant distribution, so it is not reversible, but it still has the following time-reversal property: if #{N \sim \mathrm{PP}(\lambda)}, then for all #{T > 0}, defining #{\hat N(t) = N(T) - N(T-t)}, #{\hat N} is again a #{\mathrm{PP}(\lambda)} on #{[0,T]}. #{(*)}}
+
+\p{Indeed, conditioned on #{N(T) = n}, the distribution of the ordered jump times is #{\frac{n!}{T^n}\mathbf{1}(0 \le t_1 \le \dots \le t_n \le T)} (\ref{AP0R}).}

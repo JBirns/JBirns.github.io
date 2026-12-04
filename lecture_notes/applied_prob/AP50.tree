@@ -1,0 +1,24 @@
+\title{Conditioning property}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Recall for a Poisson process on #{\mathbb{R}^+} with rate #{\lambda}, given #{N_t = n}, the points #{0 \le J_1 \le J_2 \le \dots \le J_n \le t} are the order statistics of #{n} IID #{U[0,t]} random variables, i.e. the set #{\lbrace J_1, J_2, \dots, J_n\rbrace } is distributed as #{n} IID points from #{U[0,t]}.}
+
+\p{Let #{\Pi} be a Poisson process on #{\mathbb{R}^d} with intensity function #{\lambda}, and #{A \in \mathcal{B}(\mathbb{R}^d)} such that #{0 < \Lambda(A) < \infty}. Then conditional on #{\#\lbrace \Pi \cap A\rbrace  = N(A) = n}, the #{n} points in #{\lbrace \Pi \cap A\rbrace } have the same distribution as #{n} points chosen independently according to the probability distribution}
+
+##{\nu(B) = \frac{\Lambda(B)}{\Lambda(A)} = \int_B\frac{\lambda(x)}{\Lambda(A)}\,dx, \quad B \subseteq A,}
+
+\p{i.e. with density function #{\lambda(x)/\Lambda(A)}, #{x \in A}. In particular, when #{\lambda} is a constant function, the #{n} points are IID uniform on #{A} (one can simulate points in a Poisson process on #{\mathbb{R}^d} using this property).}
+
+\proof{
+\p{Write #{N(B) = \#(B \cap \Pi)}. Let #{A_1, A_2, \dots, A_k} be a partition of #{A}, so #{A = \bigcup_{i=1}^kA_i}, and let #{n = \sum_{i=1}^kn_i}. Then}
+
+##{\begin{aligned}
+&\mathbb{P}(N(A_1) = n_1, \dots, N(A_k) = n_k \mid N(A) = n) \\ &= \frac{\mathbb{P}(N(A_1) = n_1, \dots, N(A_k) = n_k)}{\mathbb{P}(N(A) = n)} \\ &= \frac{\prod_{i=1}^ke^{-\Lambda(A_i)}\Lambda(A_i)^{n_i}/n_i!}{e^{-\Lambda(A)}\Lambda(A)^n/n!} \\
+&= \frac{n!}{n_1!\cdots n_k!}\prod_{i=1}^k\Big(\frac{\Lambda(A_i)}{\Lambda(A)}\Big)^{n_i} = \frac{n!}{n_1!\cdots n_k!}\nu(A_1)^{n_1}\cdots\nu(A_k)^{n_k}.
+\end{aligned}}
+
+\p{This multinomial distribution is the same as for #{n} independent points chosen from #{\nu}. As this holds for any #{k \ge 1} and any partition #{A_1, \dots, A_k}, this characterises the distribution of #{\Pi \cap A \mid N(A) = n}.}
+}

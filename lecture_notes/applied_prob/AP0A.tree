@@ -1,0 +1,9 @@
+\title{Continuous-time Markov chain}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A continuous-time random process #{X = (X_t)_{t\ge0}} has the \em{Markov property} (and is then called a \em{Markov process}, or continuous-time Markov chain) if for all #{i_1, i_2, \dots \in I} and #{0 \le t_1 < t_2 < \dots < t_n},}
+
+##{\mathbb{P}(X_{t_n} = i_n \mid X_{t_{n-1}} = i_{n-1}, \dots, X_{t_0} = i_0) = \mathbb{P}(X_{t_n} = i_n \mid X_{t_{n-1}} = i_{n-1}).}

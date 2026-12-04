@@ -1,0 +1,7 @@
+\title{Regenerative process}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{(John Little, 1961.) A process #{(X_t, t \ge 0)} is \em{regenerative} if there exist random times #{\tau_n} such that the process regenerates, i.e. #{(X_{t+\tau_n} : t \ge 0) \overset{d}{=} (X_t : t \ge 0)} and #{(X_{t+\tau_n} : t \ge 0)} is independent of #{(X_t : t < \tau_n)}. Also #{\tau_0 = 0}, #{\tau_{n+1} > \tau_n}, and #{\tau_{n+1}} depends only on #{(X_{t+\tau_n} : t \ge 0)} (so that #{(\tau_{n+1} - \tau_n)} is IID).}

@@ -1,0 +1,11 @@
+\title{Existence and uniqueness of invariant measures}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be irreducible and recurrent, with generator #{Q}. Then #{X} has an invariant measure which is unique up to scalar multiples.}
+
+\proof{
+\p{Assume #{|I| > 1}. Then by irreducibility, #{q_x > 0} for all #{x}. Fix any #{x}. Then the jump chain #{Y} is also irreducible and recurrent, and hence #{\nu^x(y)} is invariant for #{Y} and is unique up to scalar multiples. Since #{q_y > 0}, setting #{\pi(y) = \frac{\nu^x(y)}{q_y}} for all #{y \in I}, by \ref{AP23} #{\pi} is invariant for #{X} and unique up to scalar multiples.}
+}

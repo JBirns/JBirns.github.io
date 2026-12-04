@@ -1,0 +1,23 @@
+\title{Jackson network}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A \em{network} of #{N} single-server queues with arrival rates #{\lambda_i} and service rates #{\mu_i}, #{i = 1, 2, \dots, N}. After each customer in queue #{i} is served, they move to queue #{j} with probability #{p_{ij}}, or exit the system with probability #{p_{i0} = 1 - \sum_{j=1}^Np_{ij}}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
+\foreach \y /\i in {0/1,-2/2,-4/3} {\draw[->] (0,\y) -- node[above] {$\lambda_\i$} (1.2,\y); \draw (1.2,\y -0.15) rectangle (2.4,\y+0.15); \node[above] at (1.8,\y+0.15) {$\mu_\i$};}
+\draw[->] (2.4,0.12) -- (3.8,0.55) node[right] {$p_{10}$};
+\draw[->] (2.4,-2.08) -- (4.2,-2.08) node[right] {$p_{20}$};
+\draw[->,rounded corners=3pt] (2.4,-0.12) -- (3,-0.12) -- (3,-1.1) -- node[above,pos=0.5] {\small $p_{12}$} (0.9,-1.1) -- (0.9,-1.92) -- (1.2,-1.92);
+\draw[->,rounded corners=3pt] (2.4,-1.92) -- (2.7,-1.92) -- (2.7,-0.6) -- node[above,pos=0.5] {\small $p_{21}$} (0.7,-0.6) -- (0.7,-0.08) -- (1.2,-0.08);
+\draw[->,rounded corners=3pt] (2.4,0) -- (3.4,0) -- (3.4,-2.9) -- node[above,pos=0.5] {\small $p_{13}$} (0.9,-2.9) -- (0.9,-3.92) -- (1.2,-3.92);
+\node at (1.8,-4.7) {$\vdots$};
+\end{tikzpicture}}
+
+\p{We assume #{p_{i0} > 0} for all #{i} and #{p_{ii} = 0} for all #{i \in [N]}, and the system is irreducible, i.e. a customer arriving in queue #{i} has a positive probability to visit queue #{j} at some later time, for all #{i \ne j}.}
+
+\p{Thus #{I = \lbrace 0, 1, 2, \dots\rbrace ^N}, where if #{x = (x_1, x_2, \dots, x_N)}, then #{x_i} denotes the number of customers in queue #{i}. If #{n = (n_1, n_2, \dots, n_N)} and #{e_i = (0, \dots, 0, 1, 0, \dots, 0)} (with the #{1} in the #{i}th place), then}
+
+##{\begin{cases} q_{n,n+e_i} = \lambda_i, & i \in [N], \\ q_{n,n-e_i+e_j} = \mu_ip_{ij}, & i, j \in [N] \text{ and } n_i \ge 1,\; i \ne j, \\ q_{n,n-e_i} = \mu_ip_{i0}, & i \in [N] \text{ and } n_i \ge 1. \end{cases}}

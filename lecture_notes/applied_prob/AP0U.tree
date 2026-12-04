@@ -1,0 +1,7 @@
+\title{Simple birth process}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{simple birth process} is when #{q_i = i\lambda}, #{i = 1, 2, \dots}. At time #{0}, there is only one individual, i.e. #{X_0 = 1}, and each individual has an exponential clock of parameter #{\lambda}, independently. If there are #{i} individuals, then the first clock rings after #{\operatorname{Exp}(i\lambda)} time. Then we have #{i+1} individuals, and by the memoryless property of the exponentials, the process begins afresh.}

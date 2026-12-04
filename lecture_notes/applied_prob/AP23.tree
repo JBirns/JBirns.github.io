@@ -1,0 +1,13 @@
+\title{Invariance via the jump chain}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim \operatorname{Markov}(Q)} and #{Y} its jump chain. Then #{\pi} is invariant for #{X} #{\iff} #{\mu} defined as #{\mu_x = q_x\pi_x} is invariant for #{Y}, i.e. #{\pi Q = 0 \iff \mu\tilde P = \mu}.}
+
+\proof{
+\p{Since #{q_x(\tilde p_{xy} - \delta_{xy}) = q_{xy}} (where #{\delta_{xy} = \mathbf{1}(x = y)}),}
+
+##{(\pi Q)_y = \sum_x\pi_xq_{xy} = \sum_x\pi_xq_x(\tilde p_{xy} - \delta_{xy}) = \sum_x\mu_x\tilde p_{xy} - \mu_y = (\mu\tilde P)_y - \mu_y.}
+}

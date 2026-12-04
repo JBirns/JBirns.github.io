@@ -1,0 +1,7 @@
+\title{Generalising the lemma}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The same proof (of the lemma) applies to any measure #{\Lambda} satisfying #{\Lambda(\lbrace k\rbrace ) = 0} for all #{k \in \mathbb{R}^d}.}

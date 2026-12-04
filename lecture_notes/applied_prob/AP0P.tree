@@ -1,0 +1,13 @@
+\title{Superposition via (b)}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Using (b):}
+
+##{\begin{aligned}
+\mathbb{P}(Z_{t+h} - Z_t = 0) &= \mathbb{P}(X_{t+h} - X_t = 0)\,\mathbb{P}(Y_{t+h} - Y_t = 0) \\
+&= (1 - \lambda h + o(h))(1 - \mu h + o(h)) = 1 - (\lambda + \mu)h + o(h), \\
+\mathbb{P}(Z_{t+h} - Z_t = 1) &= (\lambda + \mu)h + o(h).
+\end{aligned}}

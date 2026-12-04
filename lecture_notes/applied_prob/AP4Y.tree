@@ -1,0 +1,11 @@
+\title{Polar coordinates}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\Pi} be a Poisson process on #{\mathbb{R}^2} with constant rate #{\lambda}, and let #{f\colon \mathbb{R}^2 \to \mathbb{R}^2} be the polar-coordinate function #{f(x,y) = (r,\theta)}, where #{r = \sqrt{x^2 + y^2} \in \lbrack 0,\infty\rparen } and #{\theta = \tan^{-1}\lparen y/x\rparen  \in \lbrack 0, 2\pi\rparen }. If #{(x,y) = (0,0)} then #{(r,\theta) = (0,0)}. As #{f} is 1-1, #{f^{-1}\lbrace (r,\theta)\rbrace  = \lbrace (x,y)\rbrace } is a singleton, hence #{(*)} holds. Thus #{f(\Pi)} is a Poisson process on #{\mathbb{R}^2} with mean measure}
+
+##{\mu(B) = \int_{(x,y):f(x,y)\in B}\lambda\,dx\,dy = \int_{(r,\theta)\in B\cap S}\lambda r\,dr\,d\theta,}
+
+\p{where #{S = \lbrack 0,\infty\rparen  \times \lbrack 0,2\pi\rparen } (and #{r} is the Jacobian). Thus #{f(\Pi)} is a Poisson process on the strip #{S} with intensity function #{\lambda r}.}

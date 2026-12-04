@@ -1,0 +1,7 @@
+\title{Poisson processes are renewal processes}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If the #{\xi_i \sim \operatorname{Exp}(\lambda)} IID, then #{(N_t)} is a #{\mathrm{PP}(\lambda)}.}

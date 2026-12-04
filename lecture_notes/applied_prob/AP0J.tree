@@ -1,0 +1,32 @@
+\title{Markov property of the Poisson process}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X_t)_{t\ge0}} be a #{\mathrm{PP}(\lambda)}. Then for all #{s \ge 0}, the process #{(X_{s+t} - X_s)_{t\ge0}} is also a #{\mathrm{PP}(\lambda)} and is independent of #{(X_y)_{0\le y\le s}}.}
+
+\proof{
+\p{Set #{Y_t = X_{s+t} - X_s} for all #{t \ge 0}. Let #{i \in \mathbb{N}} and condition on #{\lbrace X_s = i\rbrace }. Then the jump times for the process #{Y} are #{J_{i+1} - s, J_{i+2} - s, \dots}, and the holding times are}
+
+##{T_1 = S_{i+1} - (s - J_i), \qquad T_j = S_{i+j} \quad \forall j \ge 2,}
+
+\p{where #{J}, #{S} are the jump and holding times for #{X}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]
+\draw[->] (0,-0.2) -- (0,2.2); \draw[->] (-0.2,0) -- (7,0);
+\node[left] at (0,1) {$i$};
+\draw[thick] (2,1) -- (4,1); \draw[fill=white] (4,1) circle (0.06); \fill (2,1) circle (0.06);
+\draw[thick] (4,1.8) -- (5.8,1.8);
+\draw[dotted] (0,1) -- (2,1);
+\foreach \x /\l in {2/J_i,3/s,4/J_{i+1},5.8/J_{i+2}} {\draw[dashed] (\x,0) -- (\x,2); \node[below] at (\x,0) {$\l$};}
+\draw[<->] (2,-0.7) -- node[below] {$S_{i+1}$} (4,-0.7);
+\draw[<->] (3,-1.3) -- node[below] {$T_1$} (4,-1.3);
+\end{tikzpicture}}
+
+\p{Since}
+
+##{\lbrace X_s = i\rbrace  = \lbrace J_i \le s\rbrace  \cap \lbrace \underbrace{J_{i+1}}_{S_{i+1} + J_i} > s\rbrace  = \lbrace J_i \le s\rbrace  \cap \lbrace S_{i+1} > s - J_i\rbrace ,}
+
+\p{and #{J_i} and #{S_{i+1}} are independent, by the memoryless property of the exponential distribution #{S_{i+1}}, we see that #{T_1 \sim \operatorname{Exp}(\lambda)} independent of #{X_s} and #{J_i}. Moreover, the times #{T_j}, #{j \ge 2}, are independent of #{S_1, S_2, \dots, S_{i+1}} and hence independent of #{(X_t)_{t\le s}}. They have exponential distribution with parameter #{\lambda}, are IID and independent of #{(X_t)_{t\le s}}. So #{Y} is a #{\mathrm{PP}(\lambda)} independent of #{(X_t)_{t\le s}}.}
+}

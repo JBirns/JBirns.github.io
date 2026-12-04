@@ -1,0 +1,19 @@
+\title{Ergodic theorem}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{Q} be an irreducible #{Q}-matrix and #{X \sim \operatorname{Markov}(\nu, Q)}. Then a.s.}
+
+##{\frac1t\int_0^t\mathbf{1}(X_s = x)\,ds \to \frac1{q_xm_x} \quad \text{as } t \to \infty,}
+
+\p{where #{m_x = \mathbb{E}_xT_x}. Also, in the positive recurrent case, with #{\pi} being the unique invariant distribution, if #{f\colon I \to \mathbb{R}} is bounded, then a.s.}
+
+##{\frac1t\int_0^tf(X_s)\,ds \to \sum_xf(x)\pi(x) \quad \text{as } t \to \infty,}
+
+\p{since}
+
+##{\frac1t\int_0^tf(X_s)\,ds = \frac1t\int_0^t\sum_xf(x)\mathbf{1}(X_s = x)\,ds = \sum_xf(x)\frac1t\int_0^t\mathbf{1}(X_s = x)\,ds \to \sum_xf(x)\pi(x).}
+
+\p{(The proof is exactly as for discrete-time Markov chains; for a proof see Sousi.)}

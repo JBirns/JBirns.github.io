@@ -1,0 +1,7 @@
+\title{Size-biased exponential}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{X \sim \operatorname{Exp}(\lambda)}, then #{\hat\mu(dx) = \lambda x \cdot \lambda e^{-\lambda x}\,dx = \lambda^2xe^{-\lambda x}\,dx}, i.e. #{\hat X \sim \Gamma(2,\lambda)}, i.e. #{\hat X} has the same distribution as #{X_1 + X_2}, with #{X_i \sim \operatorname{Exp}(\lambda)} IID.}

@@ -1,0 +1,21 @@
+\title{Holding times are memoryless}
+\taxon{Proposition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a right-continuous, time-homogeneous Markov chain on a countable state space #{I}. Suppose #{X} starts at #{x \in I}: how long does it stay at #{x}? We call #{S_x} the \em{holding time} at #{x}. Since #{X} is right-continuous, #{S_x > 0}. Then #{S_x} has the \em{memoryless property}: for #{s, t \ge 0},}
+
+##{\mathbb{P}(S_x > t + s \mid S_x > s) = \mathbb{P}(S_x > t).}
+
+\p{From the following theorem, we get that #{S_x} has exponential distribution and we call its parameter #{q_x}, i.e. #{S_x \sim \operatorname{Exp}(q_x)}, i.e. #{\mathbb{P}(S_x > t) = e^{-q_xt}}.}
+
+\proof{
+##{\begin{aligned}
+\mathbb{P}(S_x > t + s \mid S_x > s) &= \mathbb{P}(X_u = x\; \forall u \in [0, t+s] \mid X_u = x\; \forall u \in [0,s]) \\
+&= \mathbb{P}(X_u = x\; \forall u \in [s, t+s] \mid X_u = x\; \forall u \in [0,s]) \\
+&= \mathbb{P}(X_u = x\; \forall u \in [s, t+s] \mid X_s = x) \quad \text{(Markov)} \\
+&= \mathbb{P}(X_u = x\; \forall u \in [0,t] \mid X_0 = x) \quad \text{(time-homog.)} \\
+&= \mathbb{P}(S_x > t).
+\end{aligned}}
+}

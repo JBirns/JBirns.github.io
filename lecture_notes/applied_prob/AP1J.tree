@@ -1,0 +1,11 @@
+\title{Properties of the matrix exponential}
+\taxon{Proposition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For any #{r \times r} matrix #{A}, the exponential #{e^A} is a finite-dimensional matrix (the series converges). If #{A_1} and #{A_2} commute, then #{e^{A_1 + A_2} = e^{A_1}e^{A_2}}.}
+
+\proof{
+\p{Example sheet.}
+}

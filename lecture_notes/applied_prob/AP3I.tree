@@ -1,0 +1,37 @@
+\title{Recurrence of random walks}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(Y_i)} be IID #{\mathbb{Z}}-valued random variables and let #{S_n = Y_1 + \dots + Y_n} be the corresponding random walk starting from #{0}. If #{\mathbb{E}|Y_1| < \infty}, then #{S} is recurrent #{\iff \mathbb{E}Y_1 = 0}.}
+
+\proof{
+\p{By the SLLN, if #{\mathbb{E}Y_1 > 0} then #{S_n \to \infty} a.s. as #{n \to \infty}, and if #{\mathbb{E}Y_1 < 0} then #{S_n \to -\infty} a.s. as #{n \to \infty}; hence transient.}
+
+\p{Assume now #{\mathbb{E}Y_1 = 0}. By the SLLN, #{\frac{S_n}n \to 0} as #{n \to \infty} in probability, i.e. for all #{\varepsilon > 0}, #{\mathbb{P}(|\frac{S_n}n| \le \varepsilon) \to 1} as #{n \to \infty}. #{(*)} Fix any #{\varepsilon > 0}. Then for some sufficiently large #{n},}
+
+##{\min_{i\in[n]}\mathbb{P}(|S_i| \le \varepsilon n) \ge \tfrac12. \qquad (**)}
+
+\p{[By #{(*)}, there exists #{N_1} large so that for all #{n \ge N_1}, #{\mathbb{P}(|S_n| \le \varepsilon n) \ge \frac12}. Choose #{N_2 \ge N_1} such that #{\mathbb{P}(|S_i| \le \varepsilon N_2) \ge \frac12} for all #{i = 1, 2, \dots, N_1 - 1}. Then choosing #{n = N_2} in #{(**)} works.]}
+
+\p{Let}
+
+##{G_n(x) = \mathbb{E}_0[\#\text{visits to } x \text{ by time } n] = \mathbb{E}_0\Big[\sum_{k=0}^n\mathbf{1}(S_k = x)\Big] = \sum_{k=0}^n\mathbb{P}_0(S_k = x).}
+
+\p{So #{G_n(x)} is increasing in #{n}. Also #{G_n(x) \le G_n(0)} for all #{x}. Indeed, with #{T_x = \inf\lbrace j \ge 0 : S_j = x\rbrace },}
+
+##{G_n(x) = \sum_{k=0}^n\mathbb{P}(T_x = k)G_{n-k}(0) \le G_n(0)\sum_{k=0}^n\mathbb{P}_0(T_x = k) \le G_n(0)}
+
+\p{(the probabilities sum to at most #{1}). Thus}
+
+##{\begin{aligned}
+(2n\varepsilon + 1)G_n(0) &\ge \sum_{x:|x|\le n\varepsilon}G_n(x) = \sum_{x:|x|\le n\varepsilon}\sum_{k=0}^n\mathbb{P}_0(S_k = x) \\ &= \sum_{k=0}^n\sum_{x:|x|\le n\varepsilon}\mathbb{P}_0(S_k = x) = \sum_{k=0}^n\mathbb{P}_0(|S_k| \le n\varepsilon) \ge \frac n2
+\end{aligned}}
+
+\p{for #{n} as in #{(**)}. So}
+
+##{G_n(0) \ge \frac{n}{2(2n\varepsilon + 1)} \ge \frac1{8\varepsilon}}
+
+\p{(for #{n\varepsilon \ge 1}). So #{\mathbb{E}_0V_0 = \mathbb{E}_0[\#\text{visits to } 0] \ge G_n(0) \ge \frac1{8\varepsilon}}, true for all #{\varepsilon > 0}. Hence #{\mathbb{E}_0V_0 = \infty}.}
+}

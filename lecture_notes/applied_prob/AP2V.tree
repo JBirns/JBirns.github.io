@@ -1,0 +1,21 @@
+\title{#{M/M/1} queue}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\rho = \lambda /\mu}. Then the queue length #{X} is}
+
+##{\begin{cases} \text{transient} & \iff \rho > 1, \\ \text{recurrent} & \iff \rho \le 1, \\ \text{positive recurrent} & \iff \rho < 1. \end{cases}}
+
+\p{In the positive recurrent case, the invariant distribution (equilibrium/stationary distribution) is given by #{\pi(n) = (1 - \rho)\rho^n}, #{n = 0, 1, 2, \dots}, and if #{\rho < 1} and #{X_0 \sim \pi}, then the wait time for a customer (including the service time) that arrives at time #{t} is #{\operatorname{Exp}(\mu - \lambda)}.}
+
+\proof{
+\p{The jump chain #{Y} is a biased simple random walk on #{\mathbb{N}_0} with reflection at #{0}, stepping right with probability #{\frac{\lambda}{\lambda+\mu}} and left with probability #{\frac{\mu}{\lambda+\mu}}. Thus #{Y} is transient (hence #{X} transient) iff #{\lambda > \mu}, and #{Y} is recurrent (hence #{X} recurrent) iff #{\lambda \le \mu}. As #{\sup q_i = \lambda + \mu < \infty}, #{X} is non-explosive. So #{X} is positive recurrent iff it has an invariant distribution #{\pi}. As #{X} is a B&D chain, #{\pi} is invariant #{\iff} #{\pi} solves the detailed balance equations, i.e.}
+
+##{\pi(n)\lambda = \pi(n+1)\mu \quad \forall n, \qquad \pi(n+1) = \frac\lambda\mu\pi(n) = \Big(\frac\lambda\mu\Big)^2\pi(n-1) = \dots = \Big(\frac\lambda\mu\Big)^{n+1}\pi(0).}
+
+\p{#{\pi} is normalisable iff #{\frac\lambda\mu < 1}. So #{X} is positive recurrent iff #{\lambda /\mu < 1}. Also, when #{\rho < 1}, #{\pi(n) = (1 - \rho)\rho^n}, #{n = 0, 1, \dots}. So #{\pi} is the (shifted) geometric distribution, i.e. #{\pi \sim Z - 1} where #{Z \sim \operatorname{Geo}(1 - \rho)}.}
+
+\p{We now show that if #{\rho < 1} and #{X_0 \sim \pi}, then the wait time (including service time) for a customer arriving is #{\operatorname{Exp}(\mu - \lambda)}. The wait time is #{W = \sum_{i=1}^{X_t+1}T_i}, where the #{T_i} are IID #{\operatorname{Exp}(\mu)}, independent of #{X_t}. #{X_0 \sim \pi}, so #{X_t \sim \pi} (as #{\pi} is invariant and #{X} is recurrent), so #{X_t + 1 = Z \sim \operatorname{Geo}(1 - \rho)}. So #{W \sim \operatorname{Exp}(\mu(1 - \rho)) = \operatorname{Exp}(\mu - \lambda)}, by example sheet 1.}
+}

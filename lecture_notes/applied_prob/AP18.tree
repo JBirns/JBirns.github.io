@@ -1,0 +1,11 @@
+\title{Birth processes as Markov processes}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Birth processes are #{\operatorname{Markov}(Q, \lambda)} on #{I = \mathbb{N}} with}
+
+##{Q = \begin{pmatrix} -q_1 & q_1 & & \\ & -q_2 & q_2 & \\ & & -q_3 & q_3 \\ & & & \ddots \end{pmatrix}. \quad\text{Then}\quad \tilde P = \begin{pmatrix} 0 & 1 & & \\ & 0 & 1 & \\ & & 0 & \ddots \\ & & & \ddots \end{pmatrix},}
+
+\p{i.e. #{Y_n = Y_0 + n}.}

@@ -1,0 +1,20 @@
+\title{#{M/G/k} queue}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{In an #{M/G/k} queue (arrival / service / number of servers):}
+
+\ul{
+\li{#{M}: Markovian arrival, i.e. customers arrive according to a #{\mathrm{PP}(\lambda)};}
+\li{#{G}: service-time distribution (IID); (#{M} instead of #{G}: IID #{\operatorname{Exp}(\mu)} service times);}
+\li{#{k}: #{1} or #{\infty}.}
+}
+
+\p{Let #{X_t} denote the queue length at time #{t} (#{\#} waiting #{+} #{\#} being served), with state space #{I = \lbrace 0, 1, 2, \dots\rbrace }. In particular, for #{M/M/1} and #{M/M/\infty}, #{(X_t)_{t\ge0}} is a Markov process (for #{M/M/\infty}, #{X_t = \#} people being served). In fact it is a birth and death chain:}
+
+##{\begin{aligned}
+M/M/1&: \quad q_{i,i+1} = \lambda, \quad q_{i,i-1} = \mu; \\
+M/M/\infty&: \quad q_{i,i+1} = \lambda, \quad q_{i,i-1} = i\mu.
+\end{aligned}}

@@ -1,0 +1,14 @@
+\title{Applied Probability}
+\taxon{Lecture notes}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{These notes are based on lectures given by Dr [Sourav Sarkar](https://www.dpmms.cam.ac.uk/~ss2871/) and are not endorsed by him. This course is self-contained including the [examples sheets](https://www.dpmms.cam.ac.uk/study/II/AppliedProbability/2023-2024/).}
+
+\ol{
+    \li{[[AP01]]}
+    \li{[[AP2R]]}
+    \li{[[AP3L]]}
+    \li{[[AP4L]]}
+}

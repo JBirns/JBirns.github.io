@@ -1,0 +1,11 @@
+\title{Monotone convergence theorem}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{If #{X_n \ge 0} and #{X_n \uparrow X}, then #{\mathbb{E}(X_n) \to \mathbb{E}(X)}.}
+\li{If #{X_n \le C} for all #{n} and #{X_n \downarrow X}, then #{\mathbb{E}(X_n) \to \mathbb{E}(X)}.}
+\li{If #{X_n \ge 0}, then #{\mathbb{E}\big(\sum_{n=1}^\infty X_n\big) = \sum_{n=1}^\infty\mathbb{E}(X_n)}.}
+}

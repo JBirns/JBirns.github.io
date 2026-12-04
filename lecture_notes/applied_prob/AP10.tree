@@ -1,0 +1,11 @@
+\title{Markov property of birth processes}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a birth process with rates #{(q_i)}. Then conditional on #{X_s = i}, the process #{(X_{s+t})_{t\ge0}} is a birth process with rates #{(q_i, q_{i+1}, \dots)}, and independent of #{(X_r)_{r\le s}}.}
+
+\proof{
+\p{Similar to the Poisson process (\ref{AP0J}).}
+}

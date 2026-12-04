@@ -1,0 +1,13 @@
+\title{Explosion time and jump chain}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The (first) \em{explosion time} #{\zeta} is defined by}
+
+##{\zeta = \sup_n J_n = \sum_{n=1}^\infty S_n.}
+
+\p{The \em{jump chain} of #{(X_t)} is defined by setting #{Y_n = X_{J_n}} for all #{n}.}
+
+\p{We are not going to consider what happens to a chain after explosion. We thus set #{X_t = \infty} for all #{t \ge \zeta} (by adjoining a new state “#{\infty}” to #{I}) and we call such a chain \em{minimal}.}

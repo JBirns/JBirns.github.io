@@ -1,0 +1,13 @@
+\title{Alternating renewal process}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A machine breaks after time #{X_i}, then it takes time #{Y_i} to get fixed, with #{X_i, Y_i \ge 0} IID and independent of each other. Thus #{\xi_i = X_i + Y_i} is the length of the full cycle, which defines a renewal process. What is the fraction of time the machine runs in the long run?}
+
+\p{Associate to each renewal the reward #{R_i} corresponding to the amount of time the machine was running in cycle #{i}, so #{R_i = X_i}. Then #{(\xi_i, R_i)} is a renewal-reward process, and so}
+
+##{\frac{R(t)}t \xrightarrow{\text{a.s.}} \frac{\mathbb{E}R}{\mathbb{E}\xi} = \frac{\mathbb{E}[X]}{\mathbb{E}[X + Y]}}
+
+\p{(the time running up to #{t} lies between #{R(t)} and #{\sum_{i=1}^{N_t+1}R_i}, and #{\sum_{i=1}^{N_t+1}R_i - R(t) \le R_{N_t+1}} with #{\frac{R_{N_t+1}}t \xrightarrow{\mathbb{E}} 0} as #{t \to \infty}).}

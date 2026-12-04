@@ -1,0 +1,17 @@
+\title{Queues in tandem}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose there is an #{M/M/1} queue with parameters #{\lambda} and #{\mu_1}. After a customer is served, they immediately join a second single-server queue with rate #{\mu_2}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (0,0) -- node[above] {$\lambda$} (1,0); \draw (1,0) -- (6.5,0);
+\draw (1.8,-0.15) rectangle (3,0.15); \node[above] at (2.4,0.15) {$\mu_1$};
+\draw (4.2,-0.15) rectangle (5.4,0.15); \node[above] at (4.8,0.15) {$\mu_2$};
+\end{tikzpicture}}
+
+\p{Let #{(X, Y)} be the lengths of the two queues respectively. Thus #{I = \lbrace 0, 1, 2, \dots\rbrace ^2}, and the rates from #{(m,n)} are}
+
+##{\begin{cases} (m+1, n) & \text{rate } \lambda, \\ (m-1, n+1) & \text{rate } \mu_1 \text{ if } m \ge 1, \\ (m, n-1) & \text{rate } \mu_2 \text{ if } n \ge 1. \end{cases}}

@@ -1,0 +1,7 @@
+\title{Explosion in birth processes}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The main difference between Poisson processes and birth processes is the possibility of explosion in a birth process. If #{\zeta = \sup_{i\ge1}J_i = \sum_{i=1}^\infty S_i}, then the explosion occurs if #{\zeta < \infty}.}

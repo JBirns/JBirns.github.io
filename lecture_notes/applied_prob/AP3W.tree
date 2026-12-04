@@ -1,0 +1,13 @@
+\title{Size-biased uniform}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{X \sim U[0,1]}, then #{\hat\mu(dx) = 2x\,dx} on #{[0,1]} (the density function of #{\hat X}).}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1.5]
+\draw[->] (0,0) -- (1.4,0); \draw[->] (0,0) -- (0,1.2);
+\draw[thick] (0,0) -- (1,1); \draw[dashed] (1,1) -- (1,0);
+\node[below] at (0,0) {$0$}; \node[below] at (1,0) {$1$};
+\end{tikzpicture}}

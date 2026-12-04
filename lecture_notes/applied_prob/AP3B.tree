@@ -1,0 +1,42 @@
+\title{Jackson}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Assume that the traffic equations #{(*)} have solutions #{\bar\lambda_i} such that #{\bar\lambda_i < \mu_i} for all #{i \in [N]}. Then the Jackson network is positive recurrent with invariant distribution}
+
+##{\pi(n) = \prod_{i=1}^N(1 - \bar\rho_i)\bar\rho_i^{n_i}, \quad n = (n_1, \dots, n_N),}
+
+\p{where #{\bar\rho_i = \bar\lambda_i/\mu_i}, #{i \in [N]}. At equilibrium, the departure processes (to outside) from each queue form independent #{\mathrm{PP}(\bar\lambda_ip_{i0})} (example sheet 3, a similar proof to Burke).}
+
+\proof{
+\p{As the rates are bounded, #{X} is non-explosive. Hence it is enough to check #{\pi} is invariant. Let #{\pi(n) = \prod_{i=1}^N\bar\rho_i^{n_i}}, where #{n = (n_1, \dots, n_N)}. Let}
+
+##{A = \lbrace e_i : i = 1, \dots, N\rbrace , \qquad D_j = \lbrace -e_j + e_i : i \ne j,\; i = 1, \dots, N\rbrace  \cup \lbrace -e_j\rbrace .}
+
+\p{When a customer arrives, #{n \mapsto n + m} where #{m \in A}; when a customer departs from queue #{j}, #{n \mapsto n + m} where #{m \in D_j}. We will show}
+
+##{\begin{aligned}
+(A)&: \quad \sum_{m\in A}\pi(n)q_{n,n+m} = \sum_{m\in A}\pi(n+m)q_{n+m,n}, \\
+(D_j)&: \quad \sum_{m\in D_j}\pi(n)q_{n,n+m} = \sum_{m\in D_j}\pi(n+m)q_{n+m,n} \quad \forall j = 1, \dots, N.
+\end{aligned}}
+
+\p{Since #{I \setminus \lbrace n\rbrace  = \lbrace n + A\rbrace  \cup \lbrace n + D_1\rbrace  \cup \dots \cup \lbrace n + D_N\rbrace  \cup S}, where #{S} are the remaining states, with #{q_{n,m} = 0} for all #{m \in S}, the PDB is then satisfied and #{\pi} is invariant (then we can make it a distribution since it is summable).}
+
+\p{Fix #{j}. (#{D_j}): we need #{\sum_{m\in D_j}q_{n,n+m} = \sum_{m\in D_j}\frac{\pi(n+m)}{\pi(n)}q_{n+m,n}}.}
+
+##{\begin{aligned}
+\text{LHS} &= \sum_{m\in D_j}q_{n,n+m} = \mu_jp_{j0} + \sum_{i\ne j}\mu_jp_{ji} = \mu_j\sum_ip_{ji} = \mu_j, \\
+\text{RHS} &= \sum_{m\in D_j}\frac{\pi(n+m)}{\pi(n)}q_{n+m,n} = \frac{\pi(n - e_j)}{\pi(n)}q_{n-e_j,n} + \sum_{i\ne j}\frac{\pi(n - e_j + e_i)}{\pi(n)}q_{n-e_j+e_i,n} \\
+&= \frac1{\bar\rho_j}\lambda_j + \sum_{i\ne j}\frac{\bar\rho_i}{\bar\rho_j}\mu_ip_{ij} = \frac{\lambda_j}{\bar\rho_j} + \sum_{i\ne j}\frac{\bar\lambda_i}{\bar\rho_j}p_{ij} = \frac1{\bar\rho_j}\underbrace{\Big(\lambda_j + \sum_{i\ne j}\bar\lambda_ip_{ij}\Big)}_{= \bar\lambda_j \text{ by } (*)} = \frac{\bar\lambda_j}{\bar\rho_j} = \mu_j = \text{LHS}.
+\end{aligned}}
+
+\p{(#{A}): we need #{\sum_{m\in A}q_{n,n+m} = \sum_{m\in A}\frac{\pi(n+m)}{\pi(n)}q_{n+m,n}}. LHS #{= \sum_{m\in A}q_{n,n+m} = \sum_{i=1}^N\lambda_i}, and}
+
+##{\begin{aligned}
+\text{RHS} &= \sum_i\frac{\pi(n + e_i)}{\pi(n)}q_{n+e_i,n} = \sum_i\bar\rho_i\mu_ip_{i0} = \sum_i\bar\lambda_ip_{i0} = \sum_i\bar\lambda_i\Big(1 - \sum_{j=1}^Np_{ij}\Big) \\
+&= \sum_i\bar\lambda_i - \sum_j\sum_i\bar\lambda_ip_{ij} = \sum_i\bar\lambda_i - \sum_j(\bar\lambda_j - \lambda_j) && \text{by } (*) \\
+&= \sum_i\bar\lambda_i - \sum_j\bar\lambda_j + \sum_j\lambda_j = \sum_j\lambda_j = \text{LHS}.
+\end{aligned}}
+}

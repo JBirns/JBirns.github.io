@@ -1,0 +1,56 @@
+\title{Limiting distribution of current lifetime and excess}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\xi} be non-arithmetic. Let #{\mathbb{E}\xi = \frac1\lambda}. Then}
+
+##{(L(t), E(t)) \xrightarrow[t\to\infty]{d} (\hat\xi, U\hat\xi) \quad\text{and}\quad (L(t), A(t)) \xrightarrow[t\to\infty]{d} (\hat\xi, U\hat\xi),}
+
+\p{where #{U \sim U\lparen 0,1\rbrack } is independent of #{\hat\xi}, i.e. #{\mathbb{P}(L(t) \le x, E(t) \le y) \to \mathbb{P}(\hat\xi \le x, U\hat\xi \le y)} as #{t \to \infty}, for all #{x, y}.}
+
+\proof{
+\p{(Only for #{\xi} discrete, i.e. #{\xi} takes values in #{\mathbb{N}}, and time is discrete.) Let us first consider the process #{(E(t), t = 0, 1, 2, \dots)}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.55]
+\draw[->] (0,0) -- (0,4.6); \draw[->] (0,0) -- (11,0);
+\foreach \y in {1,2,3,4} \node[left] at (0,\y) {$\y$};
+\foreach \x /\y in {0/4,1/3,2/2,3/1,4/3,5/2,6/1} \fill[red] (\x,\y) circle (0.1);
+\foreach \x in {1,...,10} \draw (\x,0.1) -- (\x,-0.1);
+\draw[->,red] (9,0) -- node[right] {$\xi_3$} (9,4.4);
+\node[below] at (2,-0.2) {$\xi_1 = 4$}; \node[below] at (5.5,-0.2) {$\xi_2 = 3$}; \node[below] at (9,-0.2) {$S_3$};
+\end{tikzpicture}}
+
+\p{#{E(t) = T_{N_t+1} - t}. #{(E(t))} is a discrete-time Markov chain with transition probabilities #{p_{i,i-1} = 1} for #{i \ge 2}, and #{p_{1,n} = \mathbb{P}(\xi = n)} for all #{n = 1, 2, \dots}. #{I = \lbrace 1, 2, 3, \dots\rbrace } is irreducible and recurrent. To get its invariant distribution #{\pi} we solve #{\pi = \pi P}, i.e. #{\pi_k = \pi_{k+1} + \pi_1\mathbb{P}(\xi = k)} for all #{k}:}
+
+##{\begin{aligned}
+\pi_1 &= \pi_2 + \pi_1\mathbb{P}(\xi = 1), \quad\text{so } \pi_2 = \pi_1\mathbb{P}(\xi \ge 2), \\
+\pi_2 &= \pi_3 + \pi_1\mathbb{P}(\xi = 2), \quad\text{so } \pi_3 = \pi_1\mathbb{P}(\xi \ge 3), \\
+&\; \; \vdots
+\end{aligned}}
+
+\p{By induction, #{\pi_n = \pi_1\mathbb{P}(\xi \ge n)}. Hence}
+
+##{\pi_n = \frac{\mathbb{P}(\xi \ge n)}{\sum_n\mathbb{P}(\xi \ge n)} = \frac{\mathbb{P}(\xi \ge n)}{\mathbb{E}(\xi)} = \lambda\mathbb{P}(\xi \ge n) \quad \forall n = 1, 2, \dots}
+
+\p{As #{\xi} is non-arithmetic, #{(E(t))} is aperiodic, so for any integer #{y \in \lbrace 1, 2, \dots\rbrace }, #{\mathbb{P}(E(t) = y) \to \pi_y} as #{t \to \infty}. Hence}
+
+##{\mathbb{P}(E(t) \le y) \to \sum_{i\le y}\pi_i = \lambda\sum_{i=1}^y\mathbb{P}(\xi \ge i) = \lambda\int_0^y\mathbb{P}(\xi > x)\,dx.}
+
+\p{Now for #{((L(t), E(t)) : t = 0, 1, 2, \dots)}, this is a discrete-time Markov chain with state space #{I = \lbrace (n,k) : k \in [n], n \in \mathbb{N}\rbrace  \subseteq \mathbb{N} \times \mathbb{N}}, with transition probabilities}
+
+##{p_{(n,k)\to(n,k-1)} = 1 \text{ for } k \ge 2, \qquad p_{(n,1)\to(m,m)} = \mathbb{P}(\xi = m) \text{ for } m \in \mathbb{N}}
+
+\p{(not dependent on #{n}). This is again aperiodic, irreducible and recurrent, with invariant distribution #{\pi} satisfying #{\pi = \pi P}, i.e. #{\pi_{(n,k-1)} = \pi_{(n,k)}} for #{2 \le k \le n} and}
+
+##{\pi_{(n,n)} = \sum_m\pi_{(m,1)}\mathbb{P}(\xi = n) = C\,\mathbb{P}(\xi = n), \quad\text{where } C = \sum_m\pi_{(m,1)}.}
+
+\p{Then #{\pi_{(n,k)} = C\,\mathbb{P}(\xi = n)} for all #{k \le n}, #{n = 1, 2, \dots}. So}
+
+##{\begin{aligned}
+\pi_{(n,k)} &= \frac{\mathbb{P}(\xi = n)}{\sum_n\sum_{k=1}^n\mathbb{P}(\xi = n)} = \frac{\mathbb{P}(\xi = n)}{\sum_{n=1}^\infty n\,\mathbb{P}(\xi = n)} = \frac{\mathbb{P}(\xi = n)}{\mathbb{E}\xi} = \lambda\mathbb{P}(\xi = n) \\ &= \underbrace{\lambda n\,\mathbb{P}(\xi = n)}_{\mathbb{P}(\hat\xi = n)} \times \underbrace{\frac1n\mathbf{1}\lbrace k = 1, 2, \dots, n\rbrace }_{\text{given } \hat\xi = n, \text{ uniform in } \lbrace 1, \dots, n\rbrace }.
+\end{aligned}}
+
+\p{So #{\mathbb{P}(L(t) = n, E(t) = k) \to \pi(n,k)} as #{t \to \infty} for all integers #{n, k}, and #{\mathbb{P}(L(t) \le x, E(t) \le y) \to \sum_{n\le x,\,k\le y}\pi(n,k)}.}
+}

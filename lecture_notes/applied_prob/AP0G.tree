@@ -1,0 +1,29 @@
+\title{Memoryless property}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{S} be a positive random variable. Then #{S} has the memoryless property, i.e.}
+
+##{\mathbb{P}(S > t + s \mid S > s) = \mathbb{P}(S > t) \quad \forall s, t \ge 0,}
+
+\p{if and only if #{S} has an exponential distribution.}
+
+\proof{
+\p{(#{\Leftarrow}) Obvious.}
+
+\p{(#{\Rightarrow}) Set #{F(t) = \mathbb{P}(S > t)}. Then #{F(t+s) = F(t)F(s)} for all #{s, t \ge 0}. Since #{S > 0}, there exists #{n} large enough such that #{F(\frac1n) = \mathbb{P}(S > \frac1n) > 0}. Thus}
+
+##{F(1) = \underbrace{F(\tfrac1n)F(\tfrac1n)\cdots F(\tfrac1n)}_{n \text{ times}} = \big(F(\tfrac1n)\big)^n > 0.}
+
+\p{Set #{F(1) = e^{-\lambda}}, #{\lambda \ge 0}. Then for all #{k \in \mathbb{N}}, #{F(k) = (F(1))^k = e^{-k\lambda}}. For all #{p, q \in \mathbb{N}},}
+
+##{\big(F(\tfrac1q)\big)^q = F(\tfrac1q + \dots + \tfrac1q) = F(1) = e^{-\lambda},}
+
+\p{so}
+
+##{F(\tfrac1q) = e^{-\lambda /q} \implies F(\tfrac pq) = \big(F(\tfrac1q)\big)^p = e^{-\lambda p/q}.}
+
+\p{Since #{F} is decreasing, for any #{t \ge 0}, find #{r, s \in \mathbb{Q}} such that #{r \le t \le s}, and hence #{e^{-\lambda s} \le F(t) \le e^{-\lambda r}}. Let #{r \uparrow t}, #{s \downarrow t} with #{r, s \in \mathbb{Q}}; then we are done.}
+}

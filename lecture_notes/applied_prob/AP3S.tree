@@ -1,0 +1,16 @@
+\title{Size-biased picking}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Now suppose #{\mathbb{P}(\xi_1 > 0) = 1}. Let #{S_i = \xi_1 + \dots + \xi_i} for #{1 \le i \le n}. Use #{\frac{S_i}{S_n}}, #{1 \le i \le n}, to partition #{[0,1]} into #{n} sub-intervals of size #{Y_i = \frac{\xi_i}{S_n}}, #{i = 1, 2, \dots, n}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) -- (5,0);
+\foreach \x in {0,1,2.2,3.9,5} \draw (\x,0.12) -- (\x,-0.12);
+\node[below] at (0.5,-0.1) {$\frac{\xi_1}{S_n}$}; \node[below] at (1.6,-0.1) {$\frac{\xi_2}{S_n}$}; \node[below] at (4.45,-0.1) {$\frac{\xi_n}{S_n}$};
+\node at (3,-0.4) {$\cdots$};
+\end{tikzpicture}}
+
+\p{Let #{U \sim U[0,1]} be independent of #{(\xi_i)_{i=1}^n} and let #{\hat Y} denote the length of the interval containing #{U}. What is the distribution of #{\hat Y}? This is not the same as #{Y_1}, as #{U} tends to fall in bigger intervals.}

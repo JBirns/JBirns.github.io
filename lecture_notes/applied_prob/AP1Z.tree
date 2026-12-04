@@ -1,0 +1,24 @@
+\title{Recurrence criterion}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Recall for a discrete-time Markov chain #{Y}: #{x} is recurrent iff #{\sum_{n=0}^\infty p_{xx}(n) = \infty}, and transient iff #{\sum_{n=0}^\infty p_{xx}(n) < \infty}. Let #{X} be a continuous-time Markov chain. Then}
+
+##{\begin{aligned}
+x \text{ is recurrent for } X &\iff \int_0^\infty p_{xx}(t)\,dt = \infty, \\
+x \text{ is transient for } X &\iff \int_0^\infty p_{xx}(t)\,dt < \infty.
+\end{aligned}}
+
+\proof{
+\p{If #{q_x = 0}, then #{x} is recurrent and #{p_{xx}(t) = 1} for all #{t}, so #{\int_0^\infty p_{xx}(t)\,dt = \infty}. Hence assume #{q_x > 0}. Then}
+
+##{\begin{aligned}
+\int_0^\infty p_{xx}(t)\,dt &= \int_0^\infty\mathbb{P}_x(X_t = x)\,dt = \int_0^\infty\mathbb{E}_x(\mathbf{1}(X_t = x))\,dt \\ &= \mathbb{E}_x\int_0^\infty\mathbf{1}(X_t = x)\,dt \quad \text{by MCT} \\
+&= \mathbb{E}_x\Big[\sum_{n=0}^\infty\mathbf{1}(Y_n = x)S_{n+1}\Big] \\ &= \sum_{n=0}^\infty\mathbb{E}_x[\mathbf{1}(Y_n = x)S_{n+1}] \quad \text{by MCT} \\
+&= \sum_{n=0}^\infty\underbrace{\mathbb{E}_x(S_{n+1} \mid Y_n = x)}_{\operatorname{Exp}(q_x)}\mathbb{P}_x(Y_n = x) \\ &= \sum_{n=0}^\infty\frac1{q_x}\tilde p_{xx}(n) = \frac1{q_x}\sum_{n=0}^\infty\tilde p_{xx}(n).
+\end{aligned}}
+
+\p{So the result follows from the discrete-time Markov chain case.}
+}

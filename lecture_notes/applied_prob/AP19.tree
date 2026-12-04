@@ -1,0 +1,11 @@
+\title{Strong Markov property}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim \operatorname{Markov}(Q, \lambda)} and #{T} be a stopping time. Then conditional on #{T < \zeta} and #{X_T = x}, the process #{(X_{T+t})_{t\ge0}} is #{\operatorname{Markov}(Q, \delta_x)} and is independent of #{(X_s)_{s\le T}}.}
+
+\proof{
+\p{See Norris (6.5).}
+}

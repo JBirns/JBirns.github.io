@@ -1,0 +1,7 @@
+\title{Regeneration times for queues}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The #{M/G/1} queue is regenerative with regeneration times the ends of the #{n}th busy periods. The #{G/G/1} queue is regenerative with regeneration times as the arrival times of the first person after the #{n}th busy period.}

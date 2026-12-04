@@ -1,0 +1,11 @@
+\title{Size-biased distribution}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a non-negative random variable with distribution #{\mu} and #{\mathbb{E}X = m < \infty}. Then the \em{size-biased distribution} of #{\mu} is}
+
+##{\hat\mu(dy) = \frac1my\,\mu(dy).}
+
+\p{We write #{\hat X} for the random variable with distribution #{\hat\mu}.}

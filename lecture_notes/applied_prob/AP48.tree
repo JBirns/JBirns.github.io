@@ -1,0 +1,13 @@
+\title{Renewal-reward theorem}
+\taxon{Proposition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{\mathbb{E}|R| < \infty}, then as #{t \to \infty},}
+
+##{\frac{R(t)}t = \frac{\sum_{i=1}^{N_t}R_i}{N_t}\cdot\frac{N_t}t \xrightarrow{\text{a.s.}} \lambda\mathbb{E}R = \frac{\mathbb{E}R}{\mathbb{E}\xi} \quad\text{and}\quad \frac{\mathbb{E}R(t)}t \to \frac{\mathbb{E}R}{\mathbb{E}\xi}.}
+
+\proof{
+\p{Easy (as in the proof of \ref{AP3Q}).}
+}

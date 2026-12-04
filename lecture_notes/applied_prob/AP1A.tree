@@ -1,0 +1,24 @@
+\title{Three constructions of a #{\operatorname{Markov}(Q,\lambda)} process}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{(1) Let #{(Y_n)} be a discrete-time Markov chain with #{Y_0 \sim \lambda} and transition matrix #{\tilde P}, and #{(T_i)_{i\ge1}} IID #{\operatorname{Exp}(1)} independent of #{Y}. Recall: if #{T \sim \operatorname{Exp}(1)}, then #{T/\mu \sim \operatorname{Exp}(\mu)}. So set #{S_n = \frac{T_n}{q_{Y_{n-1}}}} and #{J_n = \sum_{i=1}^nS_i}, and set}
+
+##{X_t = \begin{cases} Y_n & \text{for } J_n \le t < J_{n+1}, \\ \infty & \text{otherwise}. \end{cases}}
+
+\p{(2) Let #{(T_n^y)_{n\ge1,\, y\in I}} be #{\operatorname{Exp}(1)} random variables. Let #{Y_0 \sim \lambda} and inductively define #{Y_n}, #{S_n} as follows: if #{Y_n = x}, then for all #{y \ne x}, define #{S_{n+1}^y = \frac{T_{n+1}^y}{q_{xy}} \sim \operatorname{Exp}(q_{xy})}, independent for different values of #{y}. Set #{S_{n+1} = \inf_{y\ne x}S_{n+1}^y}. Then #{S_{n+1} \sim \operatorname{Exp}(q_x)} where #{q_x = \sum_{y\ne x}q_{xy}}. Moreover, #{S_{n+1} = S_{n+1}^Z} for some random #{Z}, and then set #{Y_{n+1} = Z} if #{q_x > 0}. If #{q_x = 0}, set #{Y_{n+1} = x}. Note:}
+
+##{\mathbb{P}(Y_{n+1} = z \mid Y_n = x) = \mathbb{P}(Z = z) = \frac{q_{xz}}{q_x} = \tilde p_{xz},}
+
+\p{i.e. the rate at which we leave a state #{x} is #{q_x} and we transition from #{x} to #{z} at rate #{q_{xz}}.}
+
+\p{(3) For #{x \ne y}, let #{(N_t^{xy})_{x,y\in I}} be independent #{\mathrm{PP}(q_{xy})}. Let #{Y_0 \sim \lambda}, #{J_0 = 0} and define inductively}
+
+##{\begin{aligned}
+J_{n+1} &= \inf\lbrace t > J_n : N_t^{Y_n,y} \ne N_{J_n}^{Y_n,y} \text{ for some } y \ne Y_n\rbrace , \\
+Y_{n+1} &= \begin{cases} y & \text{if } J_{n+1} < \infty \text{ and } N_{J_{n+1}}^{Y_n,y} \ne N_{J_n}^{Y_n,y}, \\ Y_n & \text{if } J_{n+1} = \infty. \end{cases}
+\end{aligned}}
+
+\p{(Clearly the same as construction (2) — example sheet 1.)}

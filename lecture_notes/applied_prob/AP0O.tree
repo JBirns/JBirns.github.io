@@ -1,0 +1,11 @@
+\title{Superposition}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X}, #{Y} be two independent Poisson processes with rates #{\lambda}, #{\mu} respectively. Then #{Z_t = X_t + Y_t} is also a Poisson process with rate #{\lambda + \mu}.}
+
+\proof{
+\p{#{Z} has independent stationary increments since #{X} and #{Y} do and #{X \perp\mkern -10mu\perp Y}, and #{Z_t = X_t + Y_t \sim \operatorname{Poi}((\lambda + \mu)t)}. Using definition (c), we are done.}
+}

@@ -1,0 +1,28 @@
+\title{Hitting probabilities and mean hitting times}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{(h_A(x))_{x\in I}} and #{(k_A(x))_{x\in I}} are the minimal non-negative solutions to}
+
+##{\begin{cases} h_A(x) = 1 & \forall x \in A, \\ (Qh_A)(x) = \sum_{y\in I}q_{xy}h_A(y) = 0 & \forall x \notin A, \end{cases}}
+
+\p{and}
+
+##{\begin{cases} k_A(x) = 0 & \forall x \in A, \\ (Qk_A)(x) = \sum_{y\in I}q_{xy}k_A(y) = -1 & \forall x \notin A. \end{cases}}
+
+\proof{
+\p{(#{h}): The hitting probabilities are the same as those for the jump chain #{Y}: #{h_A(x) = 1} for all #{x \in A}, and #{h_A(x) = \sum_{y\ne x}\tilde p_{xy}h_A(y)} for all #{x \notin A}. Since #{\tilde p_{xy} = \frac{q_{xy}}{q_x}}, we can write this as #{q_xh_A(x) = \sum_{y\ne x}q_{xy}h_A(y)}, i.e. #{\sum_yq_{xy}h_A(y) = 0}.}
+
+\p{(#{k}): Clearly, if #{x \in A}, then #{T_A = 0}, so #{k_A(x) = 0}. Let #{x \notin A}. Then #{T_A \ge J_1}. So}
+
+##{\begin{aligned}
+k_A(x) = \mathbb{E}_x(T_A) &= \mathbb{E}_x(J_1) + \mathbb{E}_x[T_A - J_1] = \mathbb{E}_x(J_1) + \sum_{y\ne x}\mathbb{E}_x(T_A - J_1 \mid Y_1 = y)\tilde p_{xy} \\
+&= \mathbb{E}_x(J_1) + \sum_{y\ne x}\mathbb{E}_y(T_A)\tilde p_{xy} = \frac1{q_x} + \sum_{y\ne x}k_A(y)\frac{q_{xy}}{q_x}.
+\end{aligned}}
+
+\p{Then #{q_xk_A(x) = 1 + \sum_{y\ne x}k_A(y)q_{xy}}, i.e. #{\sum_yk_A(y)q_{xy} = -1}.}
+
+\p{The proof of minimality follows as in the discrete-time case.}
+}

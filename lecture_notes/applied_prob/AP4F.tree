@@ -1,0 +1,47 @@
+\title{Little’s formula}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a queue starting from #{0} that is regenerative with regeneration times #{\tau_n}. Let #{N} be the arrival process of #{X} and let #{W_i} be the waiting time of the #{i}th customer (including service time). Assume #{\mathbb{E}\tau_1 < \infty} and #{\mathbb{E}N_{\tau_1} < \infty}. Then a.s. the following limits exist and are deterministic:}
+
+\ul{
+\li{\strong{(1)} [(a)] long-run mean queue size: #{L = \lim_{t\to\infty}\frac1t\int_0^tX_s\,ds};}
+\li{\strong{(2)} [(b)] long-run average waiting time: #{W = \lim_{n\to\infty}\frac1n\sum_{i=1}^nW_i};}
+\li{\strong{(3)} [(c)] long-run average arrival rate: #{\lambda = \lim_{t\to\infty}\frac{N_t}t};}
+}
+
+\p{and #{L = \lambda W}.}
+
+\proof{
+\p{Set #{Y_n = \sum_{i=1}^{N_{\tau_n}}W_i}. Since #{X_0 = 0}, by the regeneration property #{X_{\tau_n} = 0} for all #{n}. Fix #{\tau_n \le t < \tau_{n+1}}. Then}
+
+##{\frac1{\tau_{n+1}}\int_0^{\tau_n}X_s\,ds \le \frac1t\int_0^tX_s\,ds \le \frac1{\tau_n}\int_0^{\tau_{n+1}}X_s\,ds.}
+
+\p{Now #{\int_0^{\tau_n}X_s\,ds = \sum_{i=1}^{N_{\tau_n}}W_i} (as customers who arrived until #{\tau_n} have finished service by #{\tau_n}, as #{X_{\tau_n} = 0}). So}
+
+##{\frac{Y_n}{\tau_{n+1}} \le \frac1t\int_0^tX_s\,ds \le \frac{Y_{n+1}}{\tau_n}.}
+
+\p{By the regeneration property, #{(Y_{n+1} - Y_n)_{n=0}^\infty} (the sums over customers who arrived in #{\lparen \tau_n, \tau_{n+1}\rbrack }) are IID, and #{Y_0 = 0}. So by the SLLN,}
+
+##{\frac{Y_n}{\tau_{n+1}} = \frac{Y_1 + (Y_2 - Y_1) + \dots + (Y_n - Y_{n-1})}{n} \times \frac{n+1}{\tau_{n+1}} \times \frac{n}{n+1} \xrightarrow{\text{a.s.}} \frac{\mathbb{E}Y_1}{\mathbb{E}\tau_1}.}
+
+\p{Similarly #{Y_{n+1}/\tau_n \to \mathbb{E}Y_1/\mathbb{E}\tau_1} a.s., and hence}
+
+##{\frac1t\int_0^tX_s\,ds \xrightarrow{\text{a.s.}} \frac{\mathbb{E}Y_1}{\mathbb{E}\tau_1} =: L.}
+
+\p{Similarly,}
+
+##{\frac{N_{\tau_n}}{\tau_{n+1}} \le \frac{N_t}t < \frac{N_{\tau_{n+1}}}{\tau_n}, \qquad N_{\tau_n} = \sum_{i=0}^{n-1}N\lparen \tau_i, \tau_{i+1}\rbrack ,}
+
+\p{where #{N\lparen \tau_i, \tau_{i+1}\rbrack  = N_{\tau_{i+1}} - N_{\tau_i}}. So #{\frac{N_{\tau_n}}{\tau_n} \to \frac{\mathbb{E}N_{\tau_1}}{\mathbb{E}\tau_1}} a.s. So #{\frac{N_t}t \to \lambda} a.s., where #{\lambda = \frac{\mathbb{E}N_{\tau_1}}{\mathbb{E}\tau_1}}. Lastly, for #{N_{\tau_n} \le k < N_{\tau_{n+1}}},}
+
+##{\frac{\sum_{i=1}^{N_{\tau_n}}W_i}{N_{\tau_{n+1}}} \le \frac{\sum_{i=1}^kW_i}{k} \le \frac{\sum_{i=1}^{N_{\tau_{n+1}}}W_i}{N_{\tau_n}}.}
+
+\p{Again}
+
+##{\frac{\sum_{i=1}^{N_{\tau_n}}W_i}{N_{\tau_{n+1}}} = \frac{Y_n}{N_{\tau_{n+1}}} = \underbrace{\frac{Y_n}{\tau_{n+1}}}_{\to L}\underbrace{\frac{\tau_{n+1}}{N_{\tau_{n+1}}}}_{\to 1/\lambda} \to W \quad \text{a.s.},}
+
+\p{and similarly for the upper bound. Then #{W = L/\lambda}, i.e. #{L = \lambda W}.}
+}

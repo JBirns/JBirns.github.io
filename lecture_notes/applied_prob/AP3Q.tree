@@ -1,0 +1,19 @@
+\title{Renewal law of large numbers}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Assume that #{\mathbb{E}\xi_1 = \frac1\lambda < \infty}. Then as #{t \to \infty}, #{\frac{N_t}t \to \lambda} a.s. Moreover #{\frac{\mathbb{E}N_t}t \to \lambda} (we will not prove the latter; see [GS 10.2]).}
+
+\proof{
+\p{We will only prove the first claim. First note that #{N_t < \infty} a.s. for a fixed #{t}, and #{N_t \to \infty} a.s. as #{t \to \infty}. Fix some #{t}: #{T_{N_t} \le t \le T_{N_t+1}}. Hence}
+
+##{\frac{T_{N_t}}{N_t} \le \frac t{N_t} \le \frac{T_{N_t+1}}{N_t}. \qquad (*)}
+
+\p{By the SLLN, #{\frac{T_n}n \to \mathbb{E}\xi_1 = \frac1\lambda} a.s. As #{N_t \to \infty} as #{t \to \infty} a.s.,}
+
+##{\frac{T_{N_t}}{N_t} \to \frac1\lambda \text{ a.s.} \quad\text{and}\quad \frac{T_{N_t+1}}{N_t} = \underbrace{\frac{T_{N_t+1}}{N_t+1}}_{\to 1/\lambda}\cdot\underbrace{\frac{N_t+1}{N_t}}_{\to 1} \to \frac1\lambda \text{ a.s.}}
+
+\p{Hence from #{(*)}, #{\frac t{N_t} \to \frac1\lambda} a.s. as #{t \to \infty}.}
+}

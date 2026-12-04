@@ -1,0 +1,27 @@
+\title{Sufficient conditions for non-explosion}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For birth processes, we characterised when non-explosion happens. In general, the next theorem gives sufficient conditions. Let #{X \sim \operatorname{Markov}(Q, \lambda)} on #{I}. Then #{\mathbb{P}(\zeta = \infty) = 1} (non-explosive), where #{\zeta = \sum_{i=1}^\infty S_i}, if any of the following holds:}
+
+\ul{
+\li{\strong{(1)} [(a)] #{I} is finite;}
+\li{\strong{(2)} [(b)] #{\sup_{x\in I}q_x < \infty};}
+\li{\strong{(3)} [(c)] #{X_0 = x}, and #{x} is recurrent for the jump chain #{Y}.}
+}
+
+\proof{
+\p{For (a) and (b): clearly (a) #{\implies} (b), so it is enough to prove (b). Let #{q = \sup_{x\in I}q_x}; then #{S_n = \frac{T_n}{q_{Y_{n-1}}} \ge \frac{T_n}{q}}, where #{(T_n)} are IID #{\operatorname{Exp}(1)}. So}
+
+##{\zeta = \sum_{n=1}^\infty S_n = \sum_{n=1}^\infty\frac{T_n}{q_{Y_{n-1}}} \ge \frac1q\sum_{n=1}^\infty T_n \to \infty \quad \text{a.s.},}
+
+\p{since by the SLLN, #{\frac1n\sum_{i=1}^nT_i \to \mathbb{E}[T_1] = 1} a.s.}
+
+\p{For (c): let #{(N_i)_{i\ge1}} be the times when the jump chain #{Y} visits #{x}. By recurrence, #{(N_i)_{i\ge1}} is an infinite sequence a.s. So, as #{S_i \ge 0},}
+
+##{\zeta = \sum_{n=1}^\infty S_n \ge \sum_{i=1}^\infty S_{N_i+1} = \sum_{i=1}^\infty\frac{T_{N_i+1}}{q_{Y_{N_i}}} = \frac1{q_x}\sum_{i=1}^\infty T_{N_i+1} = \infty}
+
+\p{a.s. by the SLLN, where the #{S_{N_i+1}} are independent #{\operatorname{Exp}(q_x)}.}
+}

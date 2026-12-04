@@ -1,0 +1,13 @@
+\title{Detailed balance and reversibility}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim \operatorname{Markov}(Q)} be irreducible and non-explosive, and #{\pi} a distribution such that #{X_0 \sim \pi}. Then #{\pi} and #{Q} are in detailed balance #{\iff} #{(X_t)_{t\ge0}} is reversible.}
+
+\proof{
+\p{(#{\Rightarrow}) Let #{\pi} and #{Q} be in detailed balance. Then #{\pi} is an invariant distribution by \ref{AP2M}. Also #{\hat Q = Q}. Then by \ref{AP2J}, #{(X_t)} is reversible.}
+
+\p{(#{\Leftarrow}) Suppose #{(X_t)} is reversible. Then by definition of reversibility, #{X_t \sim \pi} for all #{t}, i.e. #{\pi P(t) = \pi} for all #{t \ge 0}. Hence #{\pi} is invariant for #{Q} (\ref{AP2D}). Also, by reversibility, #{\hat Q = Q}, so #{\pi(x)q_{xy} = \pi(y)q_{yx}}, i.e. #{\pi} and #{Q} are in detailed balance.}
+}

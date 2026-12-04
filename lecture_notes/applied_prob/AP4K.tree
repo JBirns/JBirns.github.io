@@ -1,0 +1,7 @@
+\title{Wald-type identities}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{T_n = \xi_1 + \dots + \xi_n} with #{\xi_i} IID, then #{\mathbb{E}T_n = n\mathbb{E}\xi_1}. Exercise: show that #{\mathbb{E}(T_{N_t+1}) = \mathbb{E}\xi_1 \cdot \mathbb{E}(N_t + 1)}. In fact #{\mathbb{E}(T_{N_t+k}) = \mathbb{E}\xi_1 \cdot \mathbb{E}(N_t + k)} for all #{k = 1, 2, \dots}. But #{\mathbb{E}T_{N_t} \le (\mathbb{E}\xi_1)(\mathbb{E}N_t)}.}

@@ -1,0 +1,7 @@
+\title{Discrete skeletons}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For all #{h > 0}, #{Z_n = X(hn)} defines a discrete-time Markov chain.}

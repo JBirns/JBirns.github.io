@@ -1,0 +1,7 @@
+\title{Invariant distributions without recurrence}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{In fact, if #{X} is irreducible and #{\pi P(t) = \pi} for all #{t}, and #{\pi} is a distribution, then #{\pi} is invariant for #{X}, i.e. #{\pi Q = 0}. Fix #{t = 1}, #{Z_n = X_n}. Then #{\pi} is invariant for #{Z_n} #{\implies} #{Z_n} is positive recurrent #{\implies} #{Z_n} is recurrent #{\implies} #{X_n} is recurrent; then use \ref{AP2C} to get #{\pi Q = 0}.}

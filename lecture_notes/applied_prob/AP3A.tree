@@ -1,0 +1,21 @@
+\title{Solutions of the traffic equations}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{There exists a unique solution to #{(*)}.}
+
+\proof{
+\p{(Existence.) Let #{p_{00} = 1}. Then #{P = (p_{ij})_{i,j=0}^N} is a stochastic matrix. Then the corresponding discrete-time Markov chain #{(Z_n)} is absorbing at #{0}. Thus the communicating class #{\lbrace 1, 2, \dots, N\rbrace } is transient (as it is not closed). Thus, if #{V_i = \#} visits to state #{i} by #{Z}, then #{\mathbb{E}[V_i] < \infty} for all #{i \in [N]}, starting from any initial distribution. Let #{\mathbb{P}(Z_0 = i) = \frac{\lambda_i}{\lambda}}, #{i = 1, 2, \dots, N}, #{\lambda = \sum\lambda_i}. Then}
+
+##{\begin{aligned}
+\mathbb{E}[V_i] &= \mathbb{E}\Big(\sum_{n=0}^\infty\mathbf{1}(Z_n = i)\Big) = \sum_{n=0}^\infty\mathbb{E}(\mathbf{1}(Z_n = i)) && \text{by MCT} \\
+&= \frac{\lambda_i}\lambda + \sum_{n=0}^\infty\underbrace{\mathbb{P}(Z_{n+1} = i)}_{\sum_{j=1}^N\mathbb{P}(Z_n = j)p_{ji}} = \frac{\lambda_i}\lambda + \sum_{j=1}^Np_{ji}\sum_{n=0}^\infty\mathbb{P}(Z_n = j) && \text{by MCT} \\
+&= \frac{\lambda_i}\lambda + \sum_{j=1}^Np_{ji}\mathbb{E}V_j.
+\end{aligned}}
+
+\p{Multiply by #{\lambda} and let #{\bar\lambda_i = \lambda\mathbb{E}V_i}. Then #{\bar\lambda_i = \lambda_i + \sum_{j=1}^Np_{ji}\bar\lambda_j = \lambda_i + \sum_{j\ne i}\bar\lambda_jp_{ji}} (as #{p_{ii} = 0}), satisfying #{(*)}.}
+
+\p{(Uniqueness.) Example sheet 3.}
+}

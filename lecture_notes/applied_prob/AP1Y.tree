@@ -1,0 +1,22 @@
+\title{Recurrence via the jump chain}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be #{\operatorname{Markov}(Q)} with jump chain #{Y}. Then:}
+
+\ul{
+\li{\strong{(1)} [(a)] if #{x} is recurrent for #{Y}, then #{x} is recurrent for #{X};}
+\li{\strong{(2)} [(b)] if #{x} is transient for #{Y}, then #{x} is transient for #{X};}
+\li{\strong{(3)} [(c)] every state is either recurrent or transient for #{X};}
+\li{\strong{(4)} [(d)] recurrence and transience are class properties.}
+}
+
+\proof{
+\p{(a), (b) #{\implies} (c), (d) (results from discrete-time Markov chains, plus \ref{AP1Q} on communicating classes).}
+
+\p{(a): Suppose #{x} is recurrent for #{Y} and #{X_0 = x}. Then #{X} cannot be explosive by the sufficient condition \ref{AP1C}, i.e. #{\mathbb{P}(\zeta = \infty) = 1}. So #{J_n \uparrow \infty} with probability #{1} starting from #{x}; since #{X_{J_n} = Y_n} and #{Y} visits #{x} infinitely many times, the set #{\lbrace t : X_t = x\rbrace } is unbounded with probability #{1}.}
+
+\p{(b): If #{x} is transient, then #{q_x > 0} (else #{x} is absorbing for #{Y} and hence recurrent). Also, as #{x} is transient for #{Y}, a.s. there is a last visit to #{x} for #{Y}, i.e. #{N = \sup\lbrace n : Y_n = x\rbrace  < \infty} with probability #{1}. Hence #{J_N < \infty} with probability #{1}, and hence #{J_{N+1} = J_N + S_{N+1} < \infty} with probability #{1} (with #{S_{N+1}} an independent #{\operatorname{Exp}(q_x)}). And if #{t \in \lbrace s : X_s = x\rbrace }, then #{t < J_{N+1}}, so #{\sup\lbrace s : X_s = x\rbrace  \le J_{N+1} < \infty} a.s., hence #{x} is transient for #{X}.}
+}

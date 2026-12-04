@@ -1,0 +1,15 @@
+\title{#{Q}-matrix}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{Q = (q_{ij})_{i,j\in I}} is called a \em{#{Q}-matrix} (or \em{generator matrix}) if:}
+
+\ul{
+\li{\strong{(1)} [(a)] #{0 \le -q_{ii} < \infty} for all #{i};}
+\li{\strong{(2)} [(b)] #{\infty > q_{ij} \ge 0} for all #{i \ne j};}
+\li{\strong{(3)} [(c)] #{\sum_{j\in I}q_{ij} = 0} for all #{i}.}
+}
+
+\p{Write #{q_i = -q_{ii} = \sum_{j\ne i}q_{ij}} for all #{i \in I}.}

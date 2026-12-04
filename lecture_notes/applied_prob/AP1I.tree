@@ -1,0 +1,9 @@
+\title{Matrix exponential}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{I} is finite, the transition semigroup #{P} has a simple expression in terms of #{Q}. Let #{A} be a finite-dimensional square matrix. Its \em{exponential matrix} is defined as}
+
+##{e^A := \sum_{k=0}^\infty\frac{A^k}{k!} = I + A + \frac{A^2}{2!} + \cdots.}

@@ -1,0 +1,7 @@
+\title{Birth process}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A birth process is a generalisation of the Poisson process. For a Poisson process the rate of going from #{i} to #{i+1} is #{\lambda}. For the birth process, this is #{q_i > 0}. For each #{i} let #{S_i} be #{\operatorname{Exp}(q_i)} (i.e. #{\mathbb{P}(S_i > t) = e^{-q_it}} for all #{t \ge 0}) and #{S_1, S_2, \dots} are independent. Set #{J_i = S_1 + \dots + S_i} and #{X_t = i} if #{J_i \le t < J_{i+1}}. Then #{X} is called a \em{birth process}.}

@@ -1,0 +1,22 @@
+\title{Arrival and departure processes}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]
+\draw[->] (0,-0.2) -- (0,2.4) node[left] {$A_t$}; \draw[->] (-0.2,0) -- (8,0) node[right] {$t$};
+\draw[thick] (0,0) -- (0.9,0); \draw[fill=white] (0.9,0) circle (0.06);
+\draw[thick] (0.9,0.5) -- (2.6,0.5); \draw[fill=white] (2.6,0.5) circle (0.06);
+\draw[thick] (2.6,1) -- (5.6,1); \draw[fill=white] (5.6,1) circle (0.06);
+\draw[thick] (5.6,1.5) -- (6.2,1.5); \draw[fill=white] (6.2,1.5) circle (0.06);
+\draw[thick] (6.2,2) -- (7,2); \draw[fill=white] (7,2) circle (0.06);
+\begin{scope}[yshift=-3cm]
+\draw[->] (0,-0.2) -- (0,2.4) node[left] {$D_t$}; \draw[->] (-0.2,0) -- (8,0) node[right] {$t$};
+\draw[thick] (0,0) -- (3.6,0); \draw[fill=white] (3.6,0) circle (0.06);
+\draw[thick] (3.6,0.5) -- (7,0.5); \draw[fill=white] (7,0.5) circle (0.06);
+\draw[thick] (7,1) -- (7.6,1); \draw[fill=white] (7.6,1) circle (0.06);
+\end{scope}
+\end{tikzpicture}}
+
+\p{So #{X(t) = X_t = X(0) + A(t) - D(t)}. We know #{A \sim \mathrm{PP}(\lambda)}. What is #{D}?}

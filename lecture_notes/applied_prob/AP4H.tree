@@ -1,0 +1,15 @@
+\title{Proof of the remark on Little’s formula}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Proving the first comment in \ref{AP4G}:}
+
+##{\frac{\sum_{i=1}^{N_t-X_t}W_i}{t} \le \frac1t\int_0^tX_s\,ds \le \frac{\sum_{i=1}^{N_t}W_i}{t},}
+
+\p{where}
+
+##{\frac{\sum_{i=1}^{N_t-X_t}W_i}{t} = \underbrace{\frac{\sum_{i=1}^{N_t-X_t}W_i}{N_t - X_t}}_{\to W \text{ by (b)}}\cdot\underbrace{\frac{N_t - X_t}{t}}_{\to\lambda \text{ by (c) and } X_t/t \to 0}, \qquad \frac{\sum_{i=1}^{N_t}W_i}{t} = \underbrace{\frac{\sum_{i=1}^{N_t}W_i}{N_t}}_{\to W \text{ by (b)}}\cdot\underbrace{\frac{N_t}t}_{\to\lambda \text{ by (c)}}}
+
+\p{a.s.}

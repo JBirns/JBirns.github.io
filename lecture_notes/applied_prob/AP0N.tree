@@ -1,0 +1,15 @@
+\title{Direct proof of (a) implies (c)}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We can show (a) #{\implies} (c) directly:}
+
+##{\begin{aligned}
+\mathbb{P}(X_t = n) &= \mathbb{P}(S_1 + \dots + S_n \le t < S_1 + \dots + S_{n+1}) \\
+&= \mathbb{P}(S_1 + \dots + S_n \le t) - \mathbb{P}(S_1 + \dots + S_{n+1} \le t) \\
+&= \int_0^t\lambda e^{-\lambda x}\frac{(\lambda x)^{n-1}}{(n-1)!}\,dx - \int_0^t\lambda e^{-\lambda x}\frac{(\lambda x)^n}{n!}\,dx = \frac{(\lambda t)^n}{n!}e^{-\lambda t}
+\end{aligned}}
+
+\p{by integration by parts.}

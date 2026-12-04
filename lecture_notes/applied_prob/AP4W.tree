@@ -1,0 +1,7 @@
+\title{Motivation}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f\colon \mathbb{R}^d \to \mathbb{R}^s} be some (measurable) function. For #{\Pi} a Poisson process on #{\mathbb{R}^d}, what can we say about the set #{f(\Pi) = \lbrace f(x) \in \mathbb{R}^s : x \in \Pi \cap \mathbb{R}^d\rbrace }? When is #{f(\Pi)} a Poisson process on #{\mathbb{R}^s}?}

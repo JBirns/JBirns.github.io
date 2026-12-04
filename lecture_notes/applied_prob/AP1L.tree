@@ -1,0 +1,27 @@
+\title{#{Q}-matrices and stochastic semigroups}
+\taxon{Proposition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{I} be a finite state space and #{Q} a matrix. Then #{Q} is a #{Q}-matrix #{\iff P(t) = e^{tQ}} is a stochastic matrix for all #{t \ge 0}.}
+
+\proof{
+\p{Non-negativity: from #{t \downarrow 0}, #{P(t) = e^{tQ} = I + tQ + O(t^2)}. Hence for all #{x \ne y}, #{q_{xy} \ge 0 \iff p_{xy}(t) \ge 0} for all #{t} sufficiently small. Since #{P(t) = (P(t/n))^n} for all #{n}, we get #{q_{xy} \ge 0} for all #{x \ne y} #{\iff p_{xy}(t) \ge 0} for all #{t \ge 0}, for all #{x, y}.}
+
+\p{Row sums: (#{\Rightarrow}) Assume now that #{Q} is a #{Q}-matrix. Then #{\sum_yq_{xy} = 0} for all #{x}, and then for all #{n \ge 2},}
+
+##{\sum_y(Q^n)_{xy} = \sum_y\sum_z(Q^{n-1})_{xz}q_{zy} = \sum_z(Q^{n-1})_{xz}\sum_yq_{zy} = 0}
+
+\p{since #{I} is finite (i.e. #{Q\mathbf{1} = 0}, then #{Q^n\mathbf{1} = 0}), i.e. #{Q^n} also has row sums #{0}. Hence, as #{p_{xy}(t) = \mathbf{1}(x = y) + \sum_{k=1}^\infty\frac{t^k(Q^k)_{xy}}{k!}},}
+
+##{\sum_yp_{xy}(t) = 1 + \sum_y\sum_{k=1}^\infty\frac{t^k(Q^k)_{xy}}{k!} = 1 + \sum_{k=1}^\infty\frac{t^k}{k!}\sum_y(Q^k)_{xy} = 1}
+
+\p{since #{I} is finite, i.e. #{P(t)} is a stochastic matrix.}
+
+\p{(#{\Leftarrow}) Assume #{P(t)} is a stochastic matrix. Then #{Q = \frac{d}{dt}\big|_{t=0}P(t)}. Hence, since #{I} is finite,}
+
+##{\sum_yq_{xy} = \sum_y\frac{d}{dt}\Big|_{t=0}p_{xy}(t) = \frac{d}{dt}\Big|_{t=0}\sum_yp_{xy}(t) = \frac{d}{dt}(1) = 0,}
+
+\p{i.e. #{Q} is a #{Q}-matrix.}
+}

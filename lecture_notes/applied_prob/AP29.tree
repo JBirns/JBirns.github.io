@@ -1,0 +1,19 @@
+\title{An explosive chain with an invariant distribution}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} on #{\mathbb{Z}^+} have #{Q} given by}
+
+##{q_{i,i+1} = \lambda q_i, \qquad q_{i,i-1} = \mu q_i, \qquad q_{ij} = 0 \text{ otherwise},}
+
+\p{with #{q_i} to be chosen (and #{\lambda + \mu = 1}). The jump chain #{Y} moves right with probability #{\frac{\lambda}{\mu+\lambda}} and left with probability #{\frac{\mu}{\mu+\lambda}}, so #{Y} is a simple random walk on #{\mathbb{Z}^+} with these probabilities, and #{\xi_i = \big(\frac\lambda\mu\big)^i} is an invariant measure for #{Y} by detailed balance.}
+
+\p{Let #{q_i = 2^i} and #{\lambda = \frac{3\mu}{2}}. Then}
+
+##{\pi_i = \frac1{q_i}\Big(\frac\lambda\mu\Big)^i = \frac1{2^i}\Big(\frac32\Big)^i = \Big(\frac34\Big)^i, \quad i = 0, 1, \dots}
+
+\p{is an invariant measure for #{X} which is normalisable, so #{X} has an invariant distribution.}
+
+\p{Is #{X} positive recurrent? The jump chain #{Y} moves right with probability #{\frac35} and left with probability #{\frac25}: #{Y} is a biased random walk with drift towards #{\infty}, so it is transient, so #{X} is transient. So no: #{X} is not non-explosive (by \ref{AP27}).}

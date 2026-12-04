@@ -1,0 +1,17 @@
+\title{Olbers’ paradox}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{(Heinrich Wilhelm Olbers.) Suppose stars are distributed on #{\mathbb{R}^3} as a Poisson process #{\Pi} with constant intensity #{\lambda}. For #{x \in \Pi}, let #{B_x} be the brightness of the star at location #{x}, where the #{B_x} are IID random variables with #{\mathbb{E}B_x = \beta}. The intensity of light striking an observer at the origin #{O} from a star of brightness #{B} a distance #{r} away is #{cB/r^2}, for some constant #{c > 0}. Hence the total intensity of light at #{O} from all stars within distance #{a} from #{O} is}
+
+##{I_a = \sum_{x\in\Pi\cap B_a(0)}\frac{cB_x}{|x|^2}.}
+
+\p{Let #{N_a = \#(\Pi \cap B_a(0))}. Then given #{N_a = n}, the #{n} stars are IID uniform on #{B_a(0)}. Thus, with #{U} uniform on #{B_a(0)},}
+
+##{\mathbb{E}(I_a \mid N_a = n) = n \cdot c \cdot \beta\,\mathbb{E}\frac1{|U|^2} = nc\beta\int_{x\in B_a(0)}\frac1{|x|^2}\cdot\frac1{|B_a(0)|}\,dx.}
+
+\p{Thus, as #{N_a \sim \operatorname{Poi}(\lambda|B_a(0)|)},}
+
+##{\mathbb{E}(I_a) = \mathbb{E}(N_a)c\beta\int_{B_a(0)}\frac1{|x|^2}\frac1{|B_a(0)|}\,dx = \lambda c\beta\int_{B_a(0)}\frac1{|x|^2}\,dx.}

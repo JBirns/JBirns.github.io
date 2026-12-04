@@ -1,0 +1,7 @@
+\title{Invariant measure}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim \operatorname{Markov}(Q)} and let #{\lambda} be a measure. It is called \em{invariant} (or \em{infinitesimally invariant}) if #{\lambda Q = 0}.}

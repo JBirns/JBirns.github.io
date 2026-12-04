@@ -1,0 +1,7 @@
+\title{Positive and null recurrence}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{T_x = \inf\lbrace t \ge J_1 : X_t = x\rbrace } be the \em{first return time} to #{x}. A recurrent state #{x} is called \em{positive recurrent} if #{\mathbb{E}_xT_x = m_x < \infty}. Otherwise it is \em{null recurrent}.}

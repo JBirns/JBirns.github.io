@@ -1,0 +1,25 @@
+\title{#{M/M/\infty} queue}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The queue length #{X} is positive recurrent for all #{\mu, \lambda > 0}, with invariant distribution #{\operatorname{Poi}(\rho)}, where #{\rho = \lambda /\mu}.}
+
+\proof{
+\p{#{q_{i,i+1} = \lambda}, #{q_{i,i-1} = i\mu}. This is a B&D chain, so it is enough to solve the detailed balance equations: #{\pi(n-1)\lambda = \pi(n)n\mu}, so}
+
+##{\pi(n) = \frac1n\Big(\frac\lambda\mu\Big)\pi(n-1) = \dots = \frac1{n!}\Big(\frac\lambda\mu\Big)^n\pi(0).}
+
+\p{So #{\pi} is summable, and #{\pi(n) = e^{-\rho}\frac{\rho^n}{n!}}, where #{\rho = \frac\lambda\mu}.}
+
+\p{To conclude #{X} is positive recurrent, we need to show #{X} is non-explosive. So it is enough to show #{Y} (the jump chain) is recurrent. We show that #{Y} is positive recurrent, i.e. has an invariant distribution (since it is discrete). But #{\nu} is an invariant measure for #{Y}, where}
+
+##{\nu(n) = q_n\pi(n) = e^{-\rho}\frac{\rho^n}{n!}(\lambda + n\mu).}
+
+\p{So it is enough to show #{\nu} is summable:}
+
+##{\nu(n) = e^{-\rho}\frac{\rho^n}{n!}(\rho\mu + n\mu) = \mu e^{-\rho}\frac{\rho^n}{n!}(\rho + n),}
+
+\p{and #{\sum\frac{\rho^{n+1}}{n!} < \infty} and #{\sum\frac{n\rho^n}{n!} = \rho\sum\frac{\rho^{n-1}}{(n-1)!} < \infty}. So #{\sum\nu(n) < \infty}. Hence #{X} is positive recurrent.}
+}

@@ -1,0 +1,7 @@
+\title{Stochastic domination}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{In fact, for any fixed #{t > 0}, #{\mathbb{P}(L(t) \ge x) \ge \mathbb{P}(\xi \ge x)} for all #{x}, i.e. #{L(t)} is \em{stochastically larger} than #{\xi}.}

@@ -1,0 +1,16 @@
+\title{Length of the interval containing #{U}}
+\taxon{Proposition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+##{\mathbb{P}(\hat Y \in dy) = ny\,\mathbb{P}(Y_1 \in dy),}
+
+\p{i.e. #{\mathbb{P}(\hat Y \in [y, y + dy]) \approx ny\,\mathbb{P}(Y_1 \in [y, y + dy])}, i.e. #{f_{\hat Y}(y) = nyf_{Y_1}(y)}.}
+
+\proof{
+##{\begin{aligned}
+\mathbb{P}(\hat Y \in dy) &= \sum_{i=1}^n\mathbb{P}\Big(\hat Y \in dy, \frac{S_{i-1}}{S_n} < U \le \frac{S_i}{S_n}\Big) \\ &= \sum_{i=1}^n\mathbb{P}\Big(\frac{\xi_i}{S_n} \in dy, \frac{S_{i-1}}{S_n} < U \le \frac{S_i}{S_n}\Big) \\
+&= \sum_{i=1}^n\underbrace{\mathbb{P}\Big(\frac{S_{i-1}}{S_n} < U \le \frac{S_i}{S_n}\Bigm|\frac{\xi_i}{S_n} \in dy\Big)}_{y}\underbrace{\mathbb{P}\Big(\frac{\xi_i}{S_n} \in dy\Big)}_{\mathbb{P}(Y_i \in dy)} \\ &= \sum_{i=1}^ny\,\mathbb{P}(Y_i \in dy) = ny\,\mathbb{P}(Y_1 \in dy).
+\end{aligned}}
+}

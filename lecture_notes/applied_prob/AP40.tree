@@ -1,0 +1,7 @@
+\title{Arithmetic random variable}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A random variable #{\xi} is called \em{arithmetic} if #{\mathbb{P}(\xi \in k\mathbb{Z}) = 1} for some #{k \ge 1}, #{k \in \mathbb{Z}}, and \em{non-arithmetic} if for all #{k > 1}, #{k \in \mathbb{Z}}, #{\mathbb{P}(\xi \in k\mathbb{Z}) < 1}.}

@@ -12,10 +12,10 @@
     }
 }
 
-%%%\subtree{\title{Lent Term}
-%%%\scope{\put\transclude/expanded{false}
-%%%    }
-%%%}
+\subtree{\title{Lent Term}
+\scope{\put\transclude/expanded{false}
+    \transclude{AP00}}
+}
 
 \p{\strong{Courses I attended but I do not intend to create notes for:}}
 \ul{

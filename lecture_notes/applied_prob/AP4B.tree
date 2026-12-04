@@ -1,0 +1,24 @@
+\title{Optimal replacement strategy}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A car has random lifetime #{V}. The replacement cost of the car is #{C_1} if the car has not failed yet, and #{C_1 + C_2 > C_1} if the car fails. What is the optimal schedule for replacing the car?}
+
+\p{Strategy: we buy a new car and then after a fixed time #{T > 0}, if it is still running we give it away. This is a renewal-reward process with #{\xi_i = \min(V_i, T)}, where the #{V_i}’s are IID with distribution #{V}, and reward (the cost of the #{i}th cycle) #{R_i = C_1 + C_2\mathbf{1}(V_i < T)}. By the renewal-reward theorem, #{\frac{R(t)}t \to \frac{\mathbb{E}R}{\mathbb{E}\xi}} a.s. and in expectation. So we have to minimise #{\frac{\mathbb{E}R}{\mathbb{E}\xi}}:}
+
+##{\begin{aligned}
+\mathbb{E}R &= C_1 + C_2\mathbb{P}(V \le T) = C_1 + C_2F(T), \quad\text{where } F \text{ is the CDF of } V, \\
+\mathbb{E}\xi &= \int_0^\infty\mathbb{P}(\xi > x)\,dx = \int_0^T\mathbb{P}(V > x)\,dx = \int_0^T\bar F(x)\,dx, \quad\text{where } \bar F(x) = 1 - F(x).
+\end{aligned}}
+
+\p{So minimise}
+
+##{g(T) = \frac{\mathbb{E}R}{\mathbb{E}\xi} = \frac{C_1 + C_2F(T)}{\int_0^T\bar F(x)\,dx}.}
+
+\p{For example, suppose #{V \sim U(0,2)}: #{F(T) = T/2} if #{T \le 2}, and #{\bar F(x) = 1 - x/2} for #{0 \le x \le 2}. So #{\int_0^T\bar F(x)\,dx = T - T^2/4}. Then}
+
+##{g(T) = \frac{C_1 + C_2T/2}{T - T^2/4} = \frac{4C_1 + 2C_2T}{4T - T^2}}
+
+\p{is minimised at #{T^* = 2(\sqrt{a^2 + 2a} - a) < 2}, where #{a = C_1/C_2}.}

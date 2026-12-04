@@ -1,0 +1,11 @@
+\title{Discrete skeletons and recurrence}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Fix #{t > 0}. Set #{Z_n = X_{nt}}, where #{X} is a continuous-time Markov chain. Then #{Z} is a discrete-time Markov chain, and a state #{x} is recurrent for #{X} #{\iff} #{x} is recurrent for #{Z}.}
+
+\proof{
+\p{Example sheet.}
+}

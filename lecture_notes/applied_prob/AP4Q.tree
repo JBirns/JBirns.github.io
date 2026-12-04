@@ -1,0 +1,7 @@
+\title{Spatial Poisson processes on #{\mathbb{R}}}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{\Pi} is a spatial Poisson process of constant intensity #{\lambda > 0} on #{\mathbb{R}}, then for all #{t > 0}, #{N_t = N([0,t])} is a standard #{\mathrm{PP}(\lambda)} on #{\mathbb{R}^+}.}

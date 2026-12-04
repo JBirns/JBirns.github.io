@@ -1,0 +1,18 @@
+\title{Partial detailed balance}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a Markov process on state space #{I} and #{\pi} a measure on #{I}. Assume that for each #{x \in I}, there is a partition of #{I \setminus \lbrace x\rbrace } as #{I \setminus \lbrace x\rbrace  = I_1^x \cup I_2^x \cup \cdots} such that for all #{x} and all #{i \ge 1},}
+
+##{\sum_{y\in I_i^x}\pi(x)q_{xy} = \sum_{y\in I_i^x}\pi(y)q_{yx}. \qquad (PDB)}
+
+\p{Then #{\pi} is an invariant measure, i.e. #{\pi Q = 0}.}
+
+\proof{
+##{\begin{aligned}
+(\pi Q)_y &= \sum_x\pi(x)q_{xy} = \sum_{x\ne y}\pi(x)q_{xy} + \pi(y)q_{yy} = \sum_i\underbrace{\sum_{x\in I_i^y}\pi(x)q_{xy}}_{\pi(y)\sum_{x\in I_i^y}q_{yx} \text{ by PDB}} + \pi(y)q_{yy} \\
+&= \pi(y)\sum_{x\ne y}q_{yx} + \pi(y)q_{yy} = \pi(y)\sum_xq_{yx} = 0.
+\end{aligned}}
+}

@@ -1,0 +1,47 @@
+\title{Time reversal}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim \operatorname{Markov}(Q)} be irreducible and non-explosive, with invariant distribution #{\pi}. Let #{X_0 \sim \pi}. Fix #{T > 0} and set #{\hat X_t = X_{T-t}} for #{0 \le t \le T}. Then #{\hat X \sim \operatorname{Markov}(\hat Q)} with invariant distribution #{\pi}, where #{\hat Q_{xy} = \hat q_{xy} = q_{yx}\pi(y)/\pi(x)}. Also #{\hat Q} is irreducible and non-explosive.}
+
+\proof{
+\p{Note that #{\hat Q} is a #{Q}-matrix: #{\hat q_{xy} \ge 0} for #{x \ne y}, and}
+
+##{\sum_y\hat q_{xy} = \frac1{\pi(x)}\sum_y\pi(y)q_{yx} = \frac1{\pi(x)}(\pi Q)_x = 0,}
+
+\p{as #{\pi} is invariant for #{Q}, so #{\pi Q = 0}. Also #{\hat Q} is irreducible, and}
+
+##{(\pi\hat Q)_y = \sum_x\pi_x\hat q_{xy} = \sum_x\pi(y)q_{yx} = \pi(y)\sum_xq_{yx} = 0,}
+
+\p{as #{Q} is a #{Q}-matrix. So #{\pi} is invariant for #{\hat Q}.}
+
+\p{Now let #{0 = t_0 \le t_1 \le \dots \le t_n = T}, #{x_0, x_1, \dots, x_n \in I}, and let #{s_i = t_i - t_{i-1}}. Then}
+
+##{\begin{aligned}
+&\mathbb{P}(\hat X_{t_0} = x_0, \hat X_{t_1} = x_1, \dots, \hat X_{t_n} = x_n) \\ &= \mathbb{P}(X_T = x_0, X_{T-t_1} = x_1, \dots, X_{T-t_{n-1}} = x_{n-1}, X_0 = x_n) \\
+&= \pi(x_n)p_{x_nx_{n-1}}(s_n)\cdots p_{x_1x_0}(s_1)
+\end{aligned}}
+
+\p{by the Markov property (going from #{X_0 = x_n}, the next step backwards). Define #{\hat p_{xy}(t) = p_{yx}(t)\frac{\pi(y)}{\pi(x)}}. So}
+
+##{\begin{aligned}
+\pi(x_n)p_{x_nx_{n-1}}(s_n)\cdots p_{x_1x_0}(s_1) &= \pi(x_n)\hat p_{x_{n-1}x_n}(s_n)\frac{\pi(x_{n-1})}{\pi(x_n)}\cdots\hat p_{x_0x_1}(s_1)\frac{\pi(x_0)}{\pi(x_1)} \\ &= \pi(x_0)\hat p_{x_0x_1}(s_1)\cdots\hat p_{x_{n-1}x_n}(s_n).
+\end{aligned}}
+
+\p{So #{\hat X} is Markov with transition semigroup #{(\hat P(t))}. We need to show #{\hat P(t)} is the minimal non-negative solution to the Kolmogorov backward equation with #{\hat Q}. Indeed, as #{P' = PQ}, so #{p_{yx}' = \sum_zp_{yz}q_{zx}},}
+
+##{\begin{aligned}
+\hat p_{xy}'(t) &= \frac{\pi(y)}{\pi(x)}p_{yx}'(t) = \frac{\pi(y)}{\pi(x)}\sum_zp_{yz}(t)q_{zx} = \frac1{\pi(x)}\sum_z\hat p_{zy}(t)\pi(z)q_{zx} \\
+&= \sum_z\hat p_{zy}(t)\hat q_{xz} = (\hat Q\hat P(t))_{xy},
+\end{aligned}}
+
+\p{as #{\frac{\pi(z)}{\pi(x)}q_{zx} = \hat q_{xz}}. In the same way, we can show that #{\hat P} is the minimal non-negative solution to #{\hat P'(t) = \hat Q\hat P(t)}.}
+
+\p{Non-explosive: as #{X} is irreducible, non-explosive and has an invariant distribution, #{X} is positive recurrent, hence recurrent. For all #{t},}
+
+##{\sum_y\hat p_{xy}(t) = \frac1{\pi(x)}\sum_y\pi(y)p_{yx}(t) = \frac1{\pi(x)}\pi(x) = 1}
+
+\p{by \ref{AP2C}. So #{\mathbb{P}_x(t < \hat\zeta) = \sum_y\mathbb{P}_x(\hat X_t = y, t < \hat\zeta) = \sum_y\hat p_{xy}(t) = 1}. So #{\mathbb{P}_x(\hat\zeta = \infty) = \lim_{t\to\infty}\mathbb{P}_x(t < \hat\zeta) = 1}, i.e. #{\hat Q} is non-explosive.}
+}

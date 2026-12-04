@@ -1,0 +1,21 @@
+\title{Recap: discrete time}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Recall that for a discrete-time Markov chain, #{\pi} is an \em{invariant measure} iff #{\pi P = \pi}, and it is an \em{invariant distribution} if in addition #{\sum_i\pi_i = 1}. Then #{Y_0 \sim \pi \implies Y_n \sim \pi} for all #{n}.}
+
+\ul{
+\li{Recurrent #{\implies} there exists an invariant measure.}
+\li{Recurrent #{+} irreducible #{\implies} unique invariant measure up to scalar multiples.}
+\li{Recurrent #{\not\implies} invariant distribution, e.g. SRW on #{\mathbb{Z}}.}
+\li{Positive recurrent #{\iff} invariant distribution.}
+\li{Transient #{\not\implies} no invariant measure, e.g. SRW on #{\mathbb{Z}^3}.}
+}
+
+\p{Indeed, if #{Y} is a discrete-time Markov chain, irreducible and recurrent, and #{x \in I}, then}
+
+##{\nu^x(y) = \mathbb{E}_x\Big(\sum_{n=0}^{H_x-1}\mathbf{1}(Y_n = y)\Big), \quad\text{where } H_x = \inf\lbrace n \ge 1 : Y_n = x\rbrace ,}
+
+\p{is an invariant measure and #{0 < \nu^x(y) < \infty}, #{\nu^x(x) = 1}. If #{Y} is irreducible and #{\lambda} is any invariant measure with #{\lambda(x) = 1}, then #{\lambda(y) \ge \nu^x(y)} for all #{y}, and if #{Y} is recurrent, then #{\lambda(y) = \nu^x(y)} for all #{y}.}

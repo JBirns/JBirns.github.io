@@ -1,0 +1,30 @@
+\title{Superposition of spatial Poisson processes}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\Pi_1} and #{\Pi_2} be two independent Poisson processes with intensity functions #{\lambda_1}, #{\lambda_2}. Then #{\Pi = \Pi_1 \cup \Pi_2} is a Poisson process with intensity function #{\lambda = \lambda_1 + \lambda_2}.}
+
+\proof{
+\p{Let #{N_1(A) = \#(A \cap \Pi_1)} and #{N_2(A) = \#(A \cap \Pi_2)} for #{A \in \mathcal{B}(\mathbb{R}^d)}. Then by definition, #{N_i(A) \sim \operatorname{Poi}(\Lambda_i(A))}, where #{\Lambda_i(A) = \int_A\lambda_i(x)\,dx}, and #{N_1(A)} and #{N_2(A)} are independent. Define #{S(A) = N_1(A) + N_2(A)} for all #{A \in \mathcal{B}(\mathbb{R}^d)}; then #{S(A) \sim \operatorname{Poi}(\Lambda_1(A) + \Lambda_2(A)) = \operatorname{Poi}(\Lambda(A))}, where #{\Lambda(A) = \int_A(\lambda_1 + \lambda_2)(x)\,dx}. Also, if #{A_1, \dots, A_n} are disjoint, then #{S(A_1), \dots, S(A_n)} are independent.}
+
+\p{Are we done? No, as}
+
+##{\begin{aligned}
+\#(A \cap (\Pi_1 \cup \Pi_2)) &= \#(A \cap \Pi_1) + \#(A \cap \Pi_2) - \#(A \cap (\Pi_1 \cap \Pi_2)) \\ &= N_1(A) + N_2(A) - \#(A \cap (\Pi_1 \cap \Pi_2)).
+\end{aligned}}
+
+\p{We need to show #{S(A) = \#(\Pi \cap A)}, i.e. that #{\Pi_1 \cap \Pi_2 \cap A = \varnothing} a.s. for all #{A \in \mathcal{B}(\mathbb{R}^d)}. It is enough to show this for all bounded #{A}. For any #{n \in \mathbb{N}},}
+
+##{\begin{aligned}
+\mathbb{P}(\Pi_1 \cap \Pi_2 \cap A \ne \varnothing) &\le \sum_{k\in\mathbb{Z}^d}\mathbb{P}(\Pi_1 \cap \Pi_2 \cap A \cap Q_{k,n} \ne \varnothing) \\
+&\le \sum_{k\in\mathbb{Z}^d}\mathbb{P}(N_1(Q_{k,n} \cap A) \ge 1, N_2(Q_{k,n} \cap A) \ge 1) \\
+&= \sum_{k\in\mathbb{Z}^d}\mathbb{P}(N_1(Q_{k,n} \cap A) \ge 1)\,\mathbb{P}(N_2(Q_{k,n} \cap A) \ge 1) \\
+&= \sum_{k\in\mathbb{Z}^d}\big(1 - e^{-\Lambda_1(Q_{k,n}\cap A)}\big)\big(1 - e^{-\Lambda_2(Q_{k,n}\cap A)}\big) \\
+&\le \sum_{k\in\mathbb{Z}^d}\Lambda_1(Q_{k,n} \cap A)\Lambda_2(Q_{k,n} \cap A) \quad (1 - e^{-x} \le x) \\
+&\le \underbrace{\Big[\max_{k\in\mathbb{Z}^d}\Lambda_1(Q_{k,n} \cap A)\Big]}_{M_n(A)}\underbrace{\sum_{k\in\mathbb{Z}^d}\Lambda_2(Q_{k,n} \cap A)}_{\le \Lambda_2(A) < \infty} \\ &= M_n(A)\cdot\Lambda_2(A),
+\end{aligned}}
+
+\p{using the independence of #{N_1} and #{N_2}, with #{M_n} defined using #{\Lambda_1}. So it is enough to show that #{M_n(A) \to 0} as #{n \to \infty}. Clearly, when the intensity function #{\lambda} is a constant (or bounded), #{M_n(A) \le \lambda \cdot 2^{-nd} \to 0} as #{n \to \infty}. In general, this is \ref{AP4T}.}
+}

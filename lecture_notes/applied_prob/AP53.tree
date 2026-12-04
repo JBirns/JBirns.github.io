@@ -1,0 +1,15 @@
+\title{Distance to the nearest star}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Exercise: let stars be distributed in space as a Poisson process on #{\mathbb{R}^3} with constant intensity #{\lambda}, and let the observer be at the origin #{O}. Find the distribution of the distance #{D} of the star closest to the observer.}
+
+\p{Method 1: use #{f\colon (x,y,z) \to (r,\theta,\phi) \to r} and the mapping theorem.}
+
+\p{Method 2 (easier):}
+
+##{\mathbb{P}(D > r) = \mathbb{P}(N(B_r(0)) = 0) = e^{-\frac43\lambda\pi r^3},}
+
+\p{since #{N(B_r(0)) \sim \operatorname{Poi}(\lambda\frac43\pi r^3)}. The derivative gives the distribution.}

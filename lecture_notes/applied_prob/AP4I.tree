@@ -1,0 +1,16 @@
+\title{Inspection paradox}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{L(t) = T_{N_t+1} - T_{N_t} = \xi_{N_t+1}}, where #{T_n = \xi_1 + \dots + \xi_n}. Then #{\mathbb{P}(L(t) \ge x) \ge \mathbb{P}(\xi_1 \ge x)} for all #{x}.}
+
+\proof{
+##{\begin{aligned}
+\mathbb{P}(L(t) \ge x) &= \mathbb{P}(\xi_{N_t+1} \ge x) = \sum_{n=0}^\infty\mathbb{P}(\xi_{N_t+1} \ge x, N_t = n) \\ &= \sum_{n=0}^\infty\mathbb{P}(\xi_{n+1} \ge x, T_n \le t < T_n + \xi_{n+1}) \\
+&= \sum_{n=0}^\infty\int_0^t\mathbb{P}(\xi_{n+1} \ge x, \xi_{n+1} > t - s)f_{T_n}(s)\,ds \quad \text{(independence)} \\
+&\ge \sum_{n=0}^\infty\int_0^t\underbrace{\mathbb{P}(\xi_{n+1} \ge x)}_{\mathbb{P}(\xi_1 \ge x)}\mathbb{P}(\xi_{n+1} > t - s)f_{T_n}(s)\,ds \\
+&= \mathbb{P}(\xi_1 \ge x)\sum_{n=0}^\infty\int_0^t\mathbb{P}(\xi_{n+1} > t - s)f_{T_n}(s)\,ds \\ &= \mathbb{P}(\xi_1 \ge x)\underbrace{\sum_{n=0}^\infty\mathbb{P}(N_t = n)}_{1} = \mathbb{P}(\xi_1 \ge x).
+\end{aligned}}
+}

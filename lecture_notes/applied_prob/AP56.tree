@@ -1,0 +1,11 @@
+\title{The night sky}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Converting to spherical coordinates,}
+
+##{\mathbb{E}(I_a) = \lambda c\beta\int_{(r,\theta,\phi)\in B_a(0)}\sin\theta\,dr\,d\theta\,d\phi = \lambda c\beta \cdot 4\pi a.}
+
+\p{In particular, #{\mathbb{E}(I_a) \to \infty} as #{a \to \infty}, which suggests the night sky should be infinitely bright.}

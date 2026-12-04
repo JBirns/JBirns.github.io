@@ -1,0 +1,13 @@
+\title{Hitting times and probabilities}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{Y} be the jump chain associated with #{X}, and #{A \subseteq I}. Set}
+
+##{T_A = \inf\lbrace t \ge 0 : X_t \in A\rbrace , \qquad H_A = \inf\lbrace n \ge 0 : Y_n \in A\rbrace ,}
+
+##{h_A(x) = \mathbb{P}_x(T_A < \infty), \qquad k_A(x) = \mathbb{E}_x[T_A].}
+
+\p{Since #{X} is minimal, #{\lbrace T_A < \infty\rbrace  = \lbrace H_A < \infty\rbrace }, and on this event #{T_A = J_{H_A}}.}

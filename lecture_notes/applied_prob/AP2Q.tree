@@ -1,0 +1,20 @@
+\title{Birth and death chains satisfy detailed balance}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A measure #{\pi} is invariant for a B&D chain #{\iff} it solves the detailed balance equations.}
+
+\proof{
+\p{(#{\Leftarrow}) Obvious (from \ref{AP2M}).}
+
+\p{(#{\Rightarrow}) Now let #{\pi} be an invariant measure, i.e. #{\pi Q = 0}. We shall show #{\pi(x)\lambda_x = \pi(x+1)\mu_{x+1}} for all #{x}. #{(\pi Q)_j = 0 \implies \sum_i\pi(i)q_{ij} = 0}, so}
+
+##{\begin{aligned}
+\pi(j-1)q_{j-1,j} + \pi(j)q_{jj} + \pi(j+1)q_{j+1,j} &= 0 \quad \forall j \ge 1, \qquad (I) \\
+\pi(1)\mu_1 - \pi(0)\lambda_0 &= 0 \quad (j = 0). \qquad (II)
+\end{aligned}}
+
+\p{So (I) reads #{\pi(j+1)\mu_{j+1} - \pi(j)\lambda_j = \pi(j)\mu_j - \pi(j-1)\lambda_{j-1}} for all #{j \ge 1}, and with (II), #{\pi(j+1)\mu_{j+1} = \pi(j)\lambda_j} by induction.}
+}

@@ -1,0 +1,9 @@
+\title{Borel sets}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Fact: let #{\tilde{\mathcal{B}}\lparen \mathbb{R}^d\rparen  = \lbrace \prod_{i=1}^d\lparen a_i, b_i\rbrack  : a_i < b_i\rbrace } be the set of \em{boxes} in #{\mathbb{R}^d}. For #{A \in \tilde{\mathcal{B}}(\mathbb{R}^d)}, the volume is #{|A| = \prod_{i=1}^d(b_i - a_i)}. The \em{Borel #{\sigma}-algebra} #{\mathcal{B}(\mathbb{R}^d)} is the smallest #{\sigma}-algebra containing all the elements of #{\tilde{\mathcal{B}}(\mathbb{R}^d)} (sets in #{\mathcal{B}(\mathbb{R}^d)} are the “countable unions and intersections” of boxes). For #{A \in \mathcal{B}(\mathbb{R}^d)}, the “volume” (Lebesgue measure) #{|A|} is defined. Elements in #{\mathcal{B}(\mathbb{R}^d)} are called \em{Borel sets}.}
+
+\p{For a function #{f\colon \mathbb{R}^d \to \mathbb{R}^s}, we say #{f} is \em{measurable} if #{f^{-1}B = \lbrace x \in \mathbb{R}^d : f(x) \in B\rbrace  \subseteq \mathbb{R}^d} is in #{\mathcal{B}(\mathbb{R}^d)} for all #{B \in \mathcal{B}(\mathbb{R}^s)}.}

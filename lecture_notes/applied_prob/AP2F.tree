@@ -1,0 +1,15 @@
+\title{Convergence to equilibrium}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim \operatorname{Markov}(Q)} be irreducible and non-explosive, and let #{\lambda} be an invariant distribution. Then for all #{x, y \in I},}
+
+##{p_{xy}(t) \to \lambda(y) \quad \text{as } t \to \infty.}
+
+\proof{
+\p{Fix #{\varepsilon > 0}. Fix #{h > 0} such that #{q_xh < \frac\varepsilon2}. Let #{Z_n = X_{nh}}, #{n = 0, 1, 2, \dots}. Then #{(Z_n)} is a Markov chain, and it is irreducible and aperiodic (as #{p_{xy}(h) > 0} for all #{x, y}, as #{X} is irreducible). As #{X} is positive recurrent, hence recurrent, #{\lambda P(h) = \lambda} by the previous theorem, so #{\lambda} is the invariant distribution for #{Z}. By the discrete-time Markov chain result, #{p_{xy}(nh) = \mathbb{P}_x(Z_n = y) \to \lambda(y)} as #{n \to \infty}. Thus there exists #{n_0 \in \mathbb{N}} such that for all #{n \ge n_0}, #{|p_{xy}(nh) - \lambda(y)| < \frac\varepsilon2}. Let #{t \ge n_0h}. Then #{nh \le t \le (n+1)h} for some #{n \ge n_0}. So}
+
+##{|p_{xy}(t) - \lambda(y)| \le \underbrace{|p_{xy}(t) - p_{xy}(nh)|}_{\le q_x(t - nh) \le q_xh < \frac\varepsilon2 \text{ by the lemma}} + \underbrace{|p_{xy}(nh) - \lambda(y)|}_{\le \frac\varepsilon2 \text{ as } n \ge n_0} < \varepsilon.}
+}

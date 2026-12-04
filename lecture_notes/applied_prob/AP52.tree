@@ -1,0 +1,33 @@
+\title{Colouring theorem}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Recall the thinning/colouring theorem for #{\mathrm{PP}(\lambda)} on #{\mathbb{R}^+}, which can be viewed as a complementary superposition theorem. Let #{\Pi} be a (non-homogeneous) Poisson process on #{\mathbb{R}^d} with intensity function #{\lambda\colon \mathbb{R}^d \to \mathbb{R}}. Colour the points #{x \in \Pi} independently as follows:}
+
+\ul{
+\li{a point #{x \in \Pi} is coloured red with probability #{\gamma(x)};}
+\li{a point #{x \in \Pi} is coloured blue, independently, with probability #{1 - \gamma(x)};}
+}
+
+\p{where #{\gamma\colon \mathbb{R}^d \to [0,1]}. Let #{\Gamma \subseteq \Pi} be the set of red points and #{\Sigma \subseteq \Pi} the set of blue points. Then #{\Gamma} and #{\Sigma} are independent Poisson processes on #{\mathbb{R}^d} with intensity functions #{\gamma(x)\lambda(x)} and #{(1 - \gamma(x))\lambda(x)} respectively.}
+
+\proof{
+\p{Let #{A \in \mathcal{B}(\mathbb{R}^d)} with #{\Lambda(A) < \infty}. Condition on #{\#(\Pi \cap A) = n}. Then #{\Pi \cap A} consists of #{n} points chosen independently with density #{\frac{\lambda(x)}{\Lambda(A)}}, #{x \in A}. By the independence of the points, their colours are independent of one another. The probability that a given point is coloured red is (the point is chosen with density #{\lambda(x)/\Lambda(A)}, and coloured red independently with probability #{\gamma(x)} at the point #{x})}
+
+##{\bar\gamma = \int_A\frac{\gamma(x)\lambda(x)}{\Lambda(A)}\,dx.}
+
+\p{Thus given #{N(A) = n}, the number of red points in #{A} is #{\operatorname{Bin}(n, \bar\gamma)}. Let #{N_r} and #{N_b} be the numbers of red and blue points in #{A}. Then, with #{n = n_r + n_b},}
+
+##{\mathbb{P}(N_r = n_r, N_b = n_b \mid N(A) = n) = \mathbb{P}(N_r = n_r \mid N(A) = n) = \frac{n!}{n_r!\,n_b!}\bar\gamma^{n_r}(1 - \bar\gamma)^{n_b}.}
+
+\p{Thus}
+
+##{\begin{aligned}
+\mathbb{P}(N_r = n_r, N_b = n_b) &= \mathbb{P}(N(A) = n)\frac{n!}{n_r!\,n_b!}\bar\gamma^{n_r}(1 - \bar\gamma)^{n_b} \\ &= e^{-\Lambda(A)}\frac{\Lambda(A)^{n_r+n_b}}{(n_r + n_b)!}\cdot\frac{(n_r + n_b)!}{n_r!\,n_b!}\bar\gamma^{n_r}(1 - \bar\gamma)^{n_b} \\
+&= e^{-\bar\gamma\Lambda(A)}\frac{(\bar\gamma\Lambda(A))^{n_r}}{n_r!}\cdot e^{-(1-\bar\gamma)\Lambda(A)}\frac{((1 - \bar\gamma)\Lambda(A))^{n_b}}{n_b!}.
+\end{aligned}}
+
+\p{Thus the numbers of red and blue points in #{A} are independent #{\operatorname{Poi}(\bar\gamma\Lambda(A))} and #{\operatorname{Poi}((1 - \bar\gamma)\Lambda(A))} respectively, where #{\bar\gamma\Lambda(A) = \int_A\gamma(x)\lambda(x)\,dx}. The independence of the numbers of red/blue points in disjoint sets #{A_1, \dots, A_k} follows from the corresponding independence over disjoint sets property of #{\Pi}.}
+}

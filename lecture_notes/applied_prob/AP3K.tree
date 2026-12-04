@@ -1,0 +1,17 @@
+\title{Expected busy period}
+\taxon{Proposition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For the #{M/G/1} queue with #{\lambda < \mu}, the length of the busy period #{B} satisfies #{\mathbb{E}B = \frac1{\mu - \lambda}}.}
+
+\proof{
+\p{Intuition: the expected size of the tree is #{1 + \rho + \rho^2 + \dots = \frac1{1-\rho}}, so #{\mathbb{E}B = \frac1{1-\rho} \times \frac1\mu = \frac1{\mu - \lambda}}. This doesn’t quite work, as the tree size is not independent of the service distribution.}
+
+\p{Note that #{B = \xi_1 + \sum_{i=1}^{A_1}B_i}, where the #{B_i} are independent and distributed as #{B}. #{\xi_1} and #{A_1} are not independent, but the #{B_i} and #{A_1} are independent. Then}
+
+##{\mathbb{E}B = \mathbb{E}\xi_1 + \mathbb{E}A_1\mathbb{E}B = \frac1\mu + \rho\,\mathbb{E}B \implies \mathbb{E}B = \frac1{1-\rho}\cdot\frac1\mu = \frac1{\mu - \lambda}.}
+
+\p{Complete as an exercise.}
+}

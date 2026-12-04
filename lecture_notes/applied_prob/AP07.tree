@@ -1,0 +1,9 @@
+\title{Finite-dimensional distributions}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Fact (without proof): a right-continuous random process is determined by its \em{finite-dimensional distributions} (fdd):}
+
+##{\mathbb{P}(X_{t_0} = i_0, X_{t_1} = i_1, \dots, X_{t_n} = i_n), \quad n \ge 0,\; t_k \ge 0,\; i_k \in I.}

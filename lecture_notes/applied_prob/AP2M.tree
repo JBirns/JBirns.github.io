@@ -1,0 +1,11 @@
+\title{Detailed balance implies invariance}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{Q} and #{\lambda} are in detailed balance, then #{\lambda} is invariant for #{Q}, i.e. #{\lambda Q = 0}.}
+
+\proof{
+\p{#{(\lambda Q)_y = \sum_x\lambda(x)q_{xy} = \lambda(y)\sum_xq_{yx} = 0}, as #{Q} is a #{Q}-matrix.}
+}

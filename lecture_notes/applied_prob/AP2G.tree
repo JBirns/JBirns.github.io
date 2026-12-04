@@ -1,0 +1,18 @@
+\title{Continuity of the semigroup}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For the semigroup #{P(t)}:}
+
+##{|p_{xy}(t+h) - p_{xy}(t)| \le 1 - e^{-q_xh} \le q_xh \quad \forall x, y \in I,\; t, h > 0.}
+
+\proof{
+##{\begin{aligned}
+|p_{xy}(t+h) - p_{xy}(t)| &= \Big|\sum_zp_{xz}(h)p_{zy}(t) - p_{xy}(t)\Big| \\ &= \Big|\underbrace{\sum_{z\ne x}p_{xz}(h)\underbrace{p_{zy}(t)}_{\in[0,1]}}_{\in[0,\sum_{z\ne x}p_{xz}(h)] = [0, 1 - p_{xx}(h)]} - \underbrace{\underbrace{p_{xy}(t)}_{\in[0,1]}(1 - p_{xx}(h))}_{\in[0, 1 - p_{xx}(h)]}\Big| \\
+&\le 1 - p_{xx}(h) \le \mathbb{P}_x(J_1 \le h) = 1 - e^{-q_xh} \le q_xh,
+\end{aligned}}
+
+\p{since #{J_1 \sim \operatorname{Exp}(q_x)} and #{e^x \ge 1 + x} for all #{x}.}
+}

@@ -1,0 +1,14 @@
+\title{Motivation: waiting for a bus}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose buses arrive “every 10 min” according to the following models:}
+
+\ul{
+\li{\strong{(1)} [(a)] buses always arrive exactly every 10 mins;}
+\li{\strong{(2)} [(b)] buses arrive according to #{\mathrm{PP}(\frac1{10})}, i.e. the next bus arrives after an independent #{\operatorname{Exp}(\frac1{10})} time (mean #{10}).}
+}
+
+\p{I arrive at the bus station at time #{t}. For large #{t}, how long do I have to wait on average?}

@@ -1,0 +1,21 @@
+\title{Embedded chain at departures}
+\taxon{Proposition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{Z_n = X(D_n) = X_{D_n}}, #{n = 0, 1, \dots} (#{D_0 = 0}) is a discrete-time Markov chain with transition probabilities}
+
+##{\begin{pmatrix} p_0 & p_1 & p_2 & \cdots \\ p_0 & p_1 & p_2 & \cdots \\ 0 & p_0 & p_1 & p_2 & \cdots \\ 0 & 0 & p_0 & p_1 & \cdots \\ 0 & 0 & 0 & p_0 & \cdots \\ \vdots & & & & \ddots \end{pmatrix}}
+
+\p{(rows indexed by #{0, 1, 2, 3, \dots}), where #{p_k = \mathbb{E}\big[e^{-\lambda\xi_1}(\lambda\xi_1)^k/k!\big]}.}
+
+\proof{
+\p{Let #{A_{n+1}} be the number of customers arriving after time #{D_n} and during the service time of the #{(n+1)}th customer, i.e. #{\xi_{n+1}}. Then the #{A_n} are independent (by the independent increment property of Poisson processes) and given #{\xi_n}, #{A_n \sim \operatorname{Poi}(\lambda\xi_n)}, i.e.}
+
+##{\mathbb{P}(A_n = k) = \mathbb{E}[\mathbb{P}(A_n = k \mid \xi_n)] = \mathbb{E}\big(e^{-\lambda\xi_n}(\lambda\xi_n)^k/k!\big) = \mathbb{E}\big[e^{-\lambda\xi_1}(\lambda\xi_1)^k/k!\big] = p_k}
+
+\p{by the law of total expectation. Now}
+
+##{X(D_{n+1}) = \begin{cases} A_{n+1} & \text{if } X(D_n) = 0, \\ A_{n+1} + X(D_n) - 1 & \text{if } X(D_n) > 0. \end{cases}}
+}

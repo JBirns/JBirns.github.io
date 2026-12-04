@@ -1,0 +1,7 @@
+\title{Current reward}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{In fact, for the current reward #{r(t) = \mathbb{E}[R_{N_t+1}]}, #{r(t) \to \lambda\mathbb{E}[R\xi]} as #{t \to \infty}. The factor #{\xi} comes from the size-biasing: the reward #{R} has been biased by the size of the renewal interval containing #{t}.}

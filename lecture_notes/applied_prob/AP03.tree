@@ -1,0 +1,13 @@
+\title{Stochastic process and Markov property}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A sequence of random variables is called a \em{stochastic process}. It is said to have the \em{Markov property} when the future and the past are independent given the present.}
+
+\p{The process #{X = (X_n)_{n\in\mathbb{N}}} is called a \em{discrete-time Markov chain} with state space #{I} if for all #{x_0, \dots, x_n \in I} we have}
+
+##{\mathbb{P}(X_n = x_n \mid X_{n-1} = x_{n-1}, \dots, X_1 = x_1, X_0 = x_0) = \mathbb{P}(X_n = x_n \mid X_{n-1} = x_{n-1}).}
+
+\p{If #{\mathbb{P}(X_{n+1} = y \mid X_n = x)} is independent of #{n}, the chain is called \em{time-homogeneous}.}

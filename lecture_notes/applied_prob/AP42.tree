@@ -1,0 +1,20 @@
+\title{Distribution of #{U\hat\xi}}
+\taxon{Proposition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+##{\mathbb{P}(U\hat\xi \le y) = \lambda\int_0^y\mathbb{P}(\xi > z)\,dz. \qquad (*)}
+
+\proof{
+##{\begin{aligned}
+\mathbb{P}(U\hat\xi \le y) &= \int_0^1\mathbb{P}(\hat\xi \le y/u)\,du = \int_0^1\int_0^{y/u}\lambda x\,\mathbb{P}(\xi \in dx)\,du \\
+&= \int_0^\infty\lambda x\,\mathbb{P}(\xi \in dx)\int_0^{y/x\wedge1}du = \int_0^\infty\lambda(y \wedge x)\,\mathbb{P}(\xi \in dx)
+\end{aligned}}
+
+\p{by MCT/Fubini. Also}
+
+##{\begin{aligned}
+\lambda\int_0^y\mathbb{P}(\xi > z)\,dz &= \lambda\int_0^y\int_z^\infty\mathbb{P}(\xi \in dx)\,dz \\ &= \lambda\int_0^\infty\mathbb{P}(\xi \in dx)\int_0^{x\wedge y}dz = \int_0^\infty\lambda(y \wedge x)\,\mathbb{P}(\xi \in dx) = \text{LHS}.
+\end{aligned}}
+}

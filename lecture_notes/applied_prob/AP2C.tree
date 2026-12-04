@@ -1,0 +1,43 @@
+\title{Invariance for recurrent chains}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim \operatorname{Markov}(Q)} be irreducible and recurrent, and #{\lambda} be a measure. Then #{\lambda Q = 0 \iff \lambda P(s) = \lambda} for all #{s > 0}.}
+
+\proof{
+\p{Let #{\mu^x(y) = \mathbb{E}_x\big[\int_0^{T_x}\mathbf{1}(X_s = y)\,ds\big]}. We have #{\mu^x(y) = \frac{\nu^x(y)}{q_y}}, so as #{Y} is recurrent, #{\nu^x} is invariant for #{Y}, so #{\mu^x} is invariant for #{X}, i.e. #{\mu^xQ = 0}.}
+
+\p{We shall show #{\mu^xP(s) = \mu^x} for all #{s > 0}. For any #{s > 0}, by the strong Markov property (#{T_x < \zeta = \infty} with probability #{1}, as #{Y} is recurrent),}
+
+##{\mathbb{E}_x\Big[\int_0^s\mathbf{1}(X_t = y)\,dt\Big] = \mathbb{E}_x\Big[\int_{T_x}^{T_x+s}\mathbf{1}(X_t = y)\,dt\Big].}
+
+\p{Thus, substituting #{t = u + s}, #{0 \le u \le T_x},}
+
+##{\begin{aligned}
+\mu^x(y) &= \mathbb{E}_x\Big[\int_0^{T_x}\mathbf{1}(X_t = y)\,dt\Big] = \mathbb{E}_x\Big[\int_0^s\mathbf{1}(X_t = y)\,dt\Big] + \mathbb{E}_x\Big[\int_s^{T_x}\mathbf{1}(X_t = y)\,dt\Big] \\
+&= \mathbb{E}_x\Big[\int_s^{T_x+s}\mathbf{1}(X_t = y)\,dt\Big] \\ &= \mathbb{E}_x\Big[\int_0^\infty\mathbf{1}(X_{u+s} = y, u < T_x)\,du\Big] \\
+&= \int_0^\infty\mathbb{P}_x(X_{u+s} = y, u < T_x)\,du \quad \text{by MCT.}
+\end{aligned}}
+
+\p{Now}
+
+##{\begin{aligned}
+\mathbb{P}_x(X_{u+s} = y, u < T_x) &= \sum_{z\in I}\mathbb{P}_x(X_u = z, X_{u+s} = y, u < T_x) \\
+&= \sum_{z\in I}\mathbb{P}_x(X_u = z, u < T_x)\underbrace{\mathbb{P}(X_{u+s} = y \mid X_u = z, u < T_x)}_{= \mathbb{P}(X_{u+s} = y \mid X_u = z) = p_{zy}(s)} \\ &= \sum_{z\in I}\mathbb{P}_x(X_u = z, u < T_x)p_{zy}(s),
+\end{aligned}}
+
+\p{as #{\lbrace T_x > u\rbrace  = \lbrace T_x \le u\rbrace ^c} depends on #{(X_r)_{r\le u}}. So}
+
+##{\begin{aligned}
+&\int_0^\infty\mathbb{P}_x(X_{u+s} = y, u < T_x)\,du \\ &= \int_0^\infty\sum_{z\in I}p_{zy}(s)\\ &\qquad \times \mathbb{E}_x(\mathbf{1}(X_u = z, u < T_x))\,du \\
+&= \sum_{z\in I}p_{zy}(s)\underbrace{\mathbb{E}_x\Big[\int_0^\infty\mathbf{1}(X_u = z, u < T_x)\,du\Big]}_{\mathbb{E}_x[\int_0^{T_x}\mathbf{1}(X_u = z)\,du]} \\ &= \sum_{z\in I}p_{zy}(s)\mu^x(z)
+\end{aligned}}
+
+\p{by MCT. Thus #{\mu^x(y) = \sum_{z\in I}\mu^x(z)p_{zy}(s)}, i.e. #{\mu^xP(s) = \mu^x}.}
+
+\p{Now any measure #{\lambda} satisfying #{\lambda Q = 0} is unique up to scalar multiple. Also any measure #{\lambda} satisfying #{\lambda P(s) = \lambda} for all #{s > 0} is unique up to scalar multiple. Indeed, fix #{s} and consider #{Z_n = X_{ns}}; by \ref{AP2B}, #{(Z_n)} is a Markov chain and is recurrent, and #{\lambda} is an invariant measure for #{Z}, so is unique up to scalar multiple. Thus}
+
+##{\lambda Q = 0 \iff \lambda \text{ is a scalar multiple of } \mu^x \iff \lambda P(s) = \lambda \; \forall s.}
+}

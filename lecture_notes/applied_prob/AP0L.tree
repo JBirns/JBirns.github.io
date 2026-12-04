@@ -1,0 +1,11 @@
+\title{Strong Markov property of the Poisson process}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Similar to the proof above, one can show the \em{strong Markov property} (SMP) for Poisson processes. Let #{(X_t)_{t\ge0}} be a #{\mathrm{PP}(\lambda)} and #{T} a stopping time. Then conditional on #{T < \infty}, the process #{(X_{T+t} - X_T)_{t\ge0}} is a #{\mathrm{PP}(\lambda)} and independent of #{(X_s)_{s\le T}}.}
+
+\proof{
+\p{Similar to \ref{AP0J}.}
+}

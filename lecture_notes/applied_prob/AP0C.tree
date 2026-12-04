@@ -1,0 +1,15 @@
+\title{Transition probabilities and semigroup}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{transition probabilities} are #{p_{ij}(s,t) = \mathbb{P}(X_t = j \mid X_s = i)}, #{s \le t}, #{i, j \in I}. The chain is called \em{time-homogeneous} if this depends only on #{(t - s)}, i.e. #{p_{ij}(s,t) = p_{ij}(0, t-s)}, and we write it as #{p_{ij}(t - s)}.}
+
+\p{As in the discrete case, a (time-homogeneous) Markov process is characterised by:}
+
+\ul{
+\li{its initial distribution #{\lambda_i = \mathbb{P}(X_0 = i)}, #{i \in I};}
+\li{\p{its transition matrices #{(P(t))_{t\ge0} = (p_{ij}(t))_{t\ge0,\, i,j\in I}}, the \em{transition semigroup}, where}
+##{P(t)_{ij} = \mathbb{P}(X_t = j \mid X_0 = i) = \mathbb{P}(X_{s+t} = j \mid X_s = i) \quad \forall i, j \in I,\; s \ge 0.}}
+}

@@ -1,0 +1,17 @@
+\title{Mesh of the mean measure}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{Q_{k,n} = \prod_{i=1}^d\lparen k_i2^{-n}, \lparen k_i + 1\rparen 2^{-n}\rbrack } for #{k = (k_1, \dots, k_d) \in \mathbb{Z}^d}, #{n \in \mathbb{N}} (an “#{n}-box”), and #{M_n(A) = \max_{k\in\mathbb{Z}^d}\Lambda(Q_{k,n} \cap A)}. Then #{M_n(A) \to 0} as #{n \to \infty} for any non-negative measurable function #{\lambda} and bounded #{A \in \mathcal{B}(\mathbb{R}^d)}.}
+
+\proof{
+\p{Without loss of generality, assume #{A} is a finite union of #{Q_{k,0}}. Clearly #{0 \le M_{n+1}(A) \le M_n(A)}, and thus #{M_n(A) \to \delta \ge 0}. To show #{\delta = 0}: if #{\delta > 0}, then for all #{n}, there exists #{k_n \in \mathbb{Z}^d} such that #{\Lambda(Q_{k_n,n}) \ge \delta}. Colour a box #{Q_{k,n}} black if for all #{m \ge n}, there exists a box #{Q_{k_m,m} \subseteq Q_{k,n}} such that #{\Lambda(Q_{k_m,m}) \ge \delta}.}
+
+\p{Now since #{A} is a finite union of #{Q_{k,0}}, there is one of them such that #{Q_{k,0}} contains infinitely many boxes with #{\Lambda}-measure #{\ge \delta}. Moreover, since #{\Lambda} is monotonic, the #{0}-box #{Q_{k,0}} is black. Continuing similarly, #{Q_{k,0}} contains some black #{1}-box, and hence we get a nested sequence of black boxes #{Q_0 \supseteq Q_1 \supseteq Q_2 \supseteq \cdots} such that #{Q_n} is an #{n}-box and #{\Lambda(Q_n) \ge \delta} for all #{n}. But}
+
+##{\lim_{n\to\infty}\Lambda(Q_n) = \Lambda\Big(\bigcap_nQ_n\Big) = 0,}
+
+\p{since #{\bigcap_nQ_n} contains at most one point: #{\int\lambda(x)\mathbf{1}_{Q_n}\,dx \to \int\lambda(x)\mathbf{1}_{\cap_nQ_n}\,dx} by MCT, since #{\Lambda(Q_0) < \infty}. ⨳}
+}

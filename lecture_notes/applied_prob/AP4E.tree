@@ -1,0 +1,7 @@
+\title{Queues are regenerative}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An #{M/G/1} queue or #{G/G/1} queue is regenerative, with #{\tau_n} the end of the #{n}th busy period.}

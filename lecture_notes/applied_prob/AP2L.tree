@@ -1,0 +1,9 @@
+\title{Detailed balance}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A measure #{\lambda} and a #{Q}-matrix #{Q} are said to be in \em{detailed balance} if for all #{x, y \in I},}
+
+##{\lambda(x)q_{xy} = \lambda(y)q_{yx}.}

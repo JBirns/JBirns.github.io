@@ -1,0 +1,69 @@
+\title{Rényi}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Complete information about a Poisson process is captured by the “void probabilities”. Let #{\Pi} be a countable random subset of #{\mathbb{R}^d} and let #{\lambda\colon \mathbb{R}^d \to \mathbb{R}} be a non-negative measurable function with #{\Lambda(A) = \int_A\lambda(x)\,dx < \infty} for all bounded #{A \in \mathcal{B}(\mathbb{R}^d)}. If}
+
+##{\mathbb{P}(\Pi \cap A = \varnothing) = e^{-\Lambda(A)} \qquad (*)}
+
+\p{for any #{A} that is a finite union of #{n}-boxes #{Q_{k,n} = \prod_{i=1}^d\lparen k_i2^{-n}, \lparen k_i + 1\rparen 2^{-n}\rbrack }, #{k = (k_1, \dots, k_d) \in \mathbb{Z}^d}, #{n \in \mathbb{N}}, then #{\Pi} is a Poisson process with intensity function #{\lambda}.}
+
+\proof{
+\p{Let #{A \subseteq \mathbb{R}^d} be bounded and open (the proof can be extended to any bounded #{A \in \mathcal{B}(\mathbb{R}^d)}, which we skip). Let #{I_{k,n} = \mathbf{1}(Q_{k,n} \cap \Pi \ne \varnothing)}. Then, since #{A} is open,}
+
+##{N(A) = \#(\Pi \cap A) = \lim_{n\to\infty}\sum_{k:Q_{k,n}\subseteq A}I_{k,n}.}
+
+\p{Fix #{n}; note that the #{I_{k,n}}’s are independent. Indeed, for #{k_1, k_2 \in \mathbb{Z}^d}, #{k_1 \ne k_2}, #{Q_{k_1,n}} and #{Q_{k_2,n}} are disjoint, so by #{(*)}}
+
+##{\begin{aligned}
+\mathbb{P}(I_{k_1,n} = 0, I_{k_2,n} = 0) &= \mathbb{P}(Q_{k_1,n} \cap \Pi = \varnothing, Q_{k_2,n} \cap \Pi = \varnothing) \\ &= \mathbb{P}((Q_{k_1,n} \cup Q_{k_2,n}) \cap \Pi = \varnothing) \\
+&= e^{-\Lambda(Q_{k_1,n}\cup Q_{k_2,n})} = e^{-\Lambda(Q_{k_1,n})}e^{-\Lambda(Q_{k_2,n})} \\ &= \mathbb{P}(I_{k_1,n} = 0)\,\mathbb{P}(I_{k_2,n} = 0).
+\end{aligned}}
+
+\p{Let #{N_n(A) = \sum_{k:Q_{k,n}\subseteq A}I_{k,n}}. Then #{N_n(A) \le N_{n+1}(A)}, so #{N(A)} is the increasing limit of #{N_n(A)}, i.e. #{N_n(A) \uparrow N(A)}. Also}
+
+##{\Lambda(A) = \lim_n\sum_{k:Q_{k,n}\subseteq A}\Lambda(Q_{k,n}). \qquad (§)}
+
+\p{Thus, for a fixed #{n}, as the #{I_{k,n}}’s are independent, for #{s \in (0,1)},}
+
+##{\mathbb{E}[s^{N_n(A)}] = \prod_{k:Q_{k,n}\subseteq A}\mathbb{E}[s^{I_{k,n}}] = \prod_{k:Q_{k,n}\subseteq A}\big(s + (1-s)e^{-\Lambda(Q_{k,n})}\big),}
+
+\p{since #{\mathbb{E}[s^{I_{k,n}}] = \mathbb{P}(Q_{k,n} \cap \Pi = \varnothing) + s\,\mathbb{P}(Q_{k,n} \cap \Pi \ne \varnothing) = e^{-\Lambda(Q_{k,n})} + s(1 - e^{-\Lambda(Q_{k,n})})} by #{(*)}. Let #{\Lambda(Q_{k,n}) = \alpha}. Then}
+
+##{e^{-(1-s)\alpha} \le s + (1-s)e^{-\alpha} \le e^{-(1-s)\alpha + O(\alpha^2)}.}
+
+\p{Lower bound: by convexity of #{x \mapsto e^{-x\alpha}}, #{\alpha \ge 0} (i.e. Jensen): #{s \cdot 1 + (1-s)e^{-\alpha} \ge e^{-(1-s)\alpha}}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=2]
+\draw[->] (0,0) -- (1.3,0); \draw[->] (0,0) -- (0,1.15);
+\draw[thick,domain=0:1.2,samples=40] plot (\x,{exp(-1.6*\x)});
+\draw (0,1) -- (1,{exp(-1.6)});
+\foreach \x /\l in {0/0,0.35/1-s,1/1} {\draw (\x,0.03) -- (\x,-0.03); \node[below] at (\x,0) {\small $\l$};}
+\draw[dashed] (0.35,0) -- (0.35,{0.65+0.35*exp(-1.6)});
+\node[right] at (1.05,0.45) {\small $s\cdot1 + (1-s)e^{-\alpha}$};
+\node[right] at (0.5,0.75) {\small $e^{-(1-s)\alpha}$};
+\node[left] at (0,1) {$1$};
+\end{tikzpicture}}
+
+\p{Upper bound:}
+
+##{\log(s + (1-s)e^{-\alpha}) = \log\big(e^{-\alpha}(1 - s + se^\alpha)\big) = -\alpha + \log\big(1 + s(e^\alpha - 1)\big) \le -\alpha + s(e^\alpha - 1),}
+
+\p{since #{e^x \ge 1 + x} for all #{x}, i.e. #{x \ge \log(1 + x)}. Now #{e^\alpha - 1 \le \alpha + O(\alpha^2)}, so #{\log(s + (1-s)e^{-\alpha}) \le -(1-s)\alpha + O(\alpha^2)}. Thus}
+
+##{\prod_{k:Q_{k,n}\subseteq A}e^{-(1-s)\Lambda(Q_{k,n})} \le \mathbb{E}[s^{N_n(A)}] \le \prod_{k:Q_{k,n}\subseteq A}e^{-(1-s)\Lambda(Q_{k,n}) + O(\Lambda(Q_{k,n})^2)},}
+
+\p{i.e.}
+
+##{e^{-(1-s)\sum_k\Lambda(Q_{k,n})} \le \mathbb{E}(s^{N_n(A)}) \le e^{-(1-s)\sum_k\Lambda(Q_{k,n}) + O(M_n(A)\Lambda(A))},}
+
+\p{since #{\sum_k\Lambda^2(Q_{k,n}) \le \max_k\Lambda(Q_{k,n})\sum_k\Lambda(Q_{k,n}) \le M_n(A)\Lambda(A)}. Taking the limit as #{n \to \infty}, using (§) and \ref{AP4T},}
+
+##{\lim_{n\to\infty}\mathbb{E}(s^{N_n(A)}) = e^{-(1-s)\Lambda(A)}.}
+
+\p{As #{N_n(A) \uparrow N(A)} and #{s \in (0,1)}, #{s^{N_n(A)} \downarrow s^{N(A)}}, and #{s^{N_n(A)} \le 1}, so by MCT, #{\lim_{n\to\infty}\mathbb{E}(s^{N_n(A)}) = \mathbb{E}(s^{N(A)})}. Hence #{\mathbb{E}(s^{N(A)}) = e^{-(1-s)\Lambda(A)}}, the p.g.f. of #{\operatorname{Poi}(\Lambda(A))}. Hence #{N(A) \sim \operatorname{Poi}(\Lambda(A))}.}
+
+\p{Also, #{N(A_1), \dots, N(A_k)} are independent for disjoint open sets #{A_1, \dots, A_k}, because for each fixed #{n \in \mathbb{N}} the #{N_n(A_i)} (sums of independent indicators) are independent for #{i = 1, \dots, k}, and #{N_n(A_i) \to N(A_i)} as #{n \to \infty}. Hence #{\Pi} is a Poisson process with intensity function #{\lambda}.}
+}

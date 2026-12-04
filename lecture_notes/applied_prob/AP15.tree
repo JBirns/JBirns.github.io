@@ -1,0 +1,7 @@
+\title{Jump matrix}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Given a #{Q}-matrix #{Q}, define a \em{jump matrix} #{\tilde P} as follows: for #{x \ne y} with #{q_x \ne 0}, define #{\tilde p_{xy} = \frac{q_{xy}}{q_x}} and #{\tilde p_{xx} = 0}; if #{q_x = 0}, define #{\tilde p_{xx} = 1} and #{\tilde p_{xy} = 0} for all #{y \ne x}. Then #{\tilde P} is a stochastic matrix.}

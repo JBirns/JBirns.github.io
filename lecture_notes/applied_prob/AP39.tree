@@ -1,0 +1,11 @@
+\title{Traffic equations}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We say a vector #{\bar\lambda = (\bar\lambda_1, \dots, \bar\lambda_N)} satisfies the \em{traffic equations} if for all #{1 \le i \le N},}
+
+##{\bar\lambda_i = \lambda_i + \sum_{j\ne i}\bar\lambda_jp_{ji}. \qquad (*)}
+
+\p{#{\bar\lambda_i} is called the \em{effective arrival rate} at queue #{i}.}

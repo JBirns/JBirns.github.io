@@ -1,0 +1,11 @@
+\title{Exponential renewals}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\xi \sim \operatorname{Exp}(\lambda)}; find #{\mathbb{P}(A(t) \le y)}, #{\mathbb{P}(E(t) \le y)} for large #{t}, and #{\mathbb{P}(L(t) \le y)}. (#{E(t) \sim \operatorname{Exp}(\lambda)} for all #{t}, by the memoryless property.)}
+
+##{\lim_{t\to\infty}\mathbb{P}(A(t) \le y) = \mathbb{P}(U\hat\xi \le y) = \lambda\int_0^y\mathbb{P}(\xi > x)\,dx = \lambda\int_0^ye^{-\lambda x}\,dx = 1 - e^{-\lambda y}}
+
+\p{by #{(*)}, i.e. #{A(t) \xrightarrow{d} \operatorname{Exp}(\lambda)} as #{t \to \infty}. Exercise: calculate #{\mathbb{P}(A(t) \le y)} for all #{t}.}

@@ -1,0 +1,20 @@
+\title{Poisson process}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We are now going to look at the simplest (and most important) example of a continuous-time Markov chain, the Poisson process (on #{\mathbb{R}^+}). Suppose that #{S_1, S_2, \dots} are IID random variables with #{S_1 \sim \operatorname{Exp}(\lambda)} (i.e. #{\mathbb{P}(S_1 > t) = e^{-\lambda t}}, #{t \ge 0}). Define the jump times #{J_0 = 0}, #{J_1 = S_1}, #{J_n = S_1 + \dots + S_n} for all #{n \in \mathbb{N}}, and set #{X_t = i} if #{J_i \le t < J_{i+1}}, #{i \in \mathbb{N}}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]
+\draw[->] (0,-0.2) -- (0,3.4); \draw[->] (-0.2,0) -- (6,0);
+\foreach \y in {1,2,3} {\node[left] at (0,\y) {$\y$}; \draw[dotted] (0,\y) -- (5.5,\y);}
+\draw[thick] (0,0) -- (1.2,0); \draw[thick] (1.2,1) -- (2.8,1); \draw[thick] (2.8,2) -- (4.9,2); \draw[thick] (4.9,3) -- (5.5,3);
+\foreach \x /\y in {1.2/1,2.8/2,4.9/3} {\fill (\x,\y) circle (0.06); \draw[fill=white] (\x,\y -1) circle (0.06); \draw (\x,0) -- (\x,3.2);}
+\foreach \x /\l in {0/J_0,1.2/J_1,2.8/J_2,4.9/J_3} \node[below] at (\x,0) {$\l$};
+\node[below] at (0.6,-0.45) {$S_1$}; \node[below] at (2,-0.45) {$S_2$}; \node[below] at (3.85,-0.45) {$S_3$};
+\end{tikzpicture}}
+
+\p{Then #{X} (often denoted #{N}) is called a \em{Poisson process} of parameter/rate #{\lambda}, written #{\mathrm{PP}(\lambda)}.}
+
+\p{Note: (1) #{I = \lbrace 0, 1, 2, \dots\rbrace }; (2) #{X} is increasing and right-continuous. We sometimes refer to the jump times #{(J_i)} of a Poisson process as its “points”, and #{X_t = \#} points in #{[0,t]}.}

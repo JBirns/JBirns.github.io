@@ -1,0 +1,21 @@
+\title{Recurrence of the #{M/G/1} queue}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\rho = \lambda /\mu}. If #{\rho \le 1}, the queue is recurrent, in the sense that it will empty out a.s. If #{\rho > 1}, the queue is transient, i.e. there is a positive probability it will never empty out.}
+
+\proof{
+\p{Assuming the lemma, we prove the theorem. #{X} is transient/recurrent in the sense of the theorem #{\iff} #{X(D_n)} is transient/recurrent in the usual sense. While #{X(D_n) > 0}, #{X(D_n)} has the steps of a random walk on #{\mathbb{Z}} with step distribution #{Y_1 = A_1 - 1}. But}
+
+##{\mathbb{E}Y_1 = \mathbb{E}(A_1 - 1) = \mathbb{E}A_1 - 1 = \mathbb{E}(\mathbb{E}(A_1 \mid \xi_1)) - 1 = \mathbb{E}(\lambda\xi_1) - 1 = \lambda\mathbb{E}(\xi_1) - 1 = \frac\lambda\mu - 1 = \rho - 1.}
+
+\p{If #{\rho = 1} then #{\mathbb{E}Y_1 = 0} and #{X} is recurrent by the lemma. If #{\rho < 1}, then #{X(D_n)} is a biased random walk towards #{0}, hence #{X} is recurrent. If #{\rho > 1}, then #{X} is transient.}
+}
+
+\proof{
+\p{\em{Second proof.} We will use a hidden branching structure. Recall from IA: in a Galton–Watson branching process, with #{Z_i} IID with the same offspring distribution, if #{\mathbb{E}Z \le 1} the process dies off a.s. (and #{Z_1 \ne 1} with probability #{1}).}
+
+\p{A customer #{C_2} is an offspring of #{C_1} if #{C_2} arrives during the service of #{C_1}. This defines a branching tree. The offspring distribution is IID and distributed as #{A_1}. This is a Galton–Watson branching process (from Probability IA). Recurrence (i.e. the queue empties out a.s.) #{\iff} the branching process is finite a.s. #{\iff \mathbb{E}A_1 \le 1}, i.e. #{\rho \le 1}.}
+}

@@ -1,0 +1,14 @@
+\title{#{M/G/1} queue}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Recall arrivals follow a #{\mathrm{PP}(\lambda)}, with a single server. The service time of the #{n}th customer is #{\xi_n \ge 0}, and #{(\xi_n)_{n\ge1}} are IID with #{\mathbb{E}\xi_1 = \frac1\mu}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (0,0) -- node[below] {$\mathrm{PP}(\lambda)$} (1.6,0); \draw (1.6,0) -- (5,0);
+\draw (2,-0.15) rectangle (3.4,0.15); \node[above] at (2.7,0.15) {$G$}; \node[below] at (2.7,-0.15) {1 server};
+\end{tikzpicture}}
+
+\p{#{(X_t)_{t\ge0}}, the queue length, is no longer a Markov chain (as #{\xi_n} is not memoryless). Let #{D_n} be the departure time of the #{n}th customer.}

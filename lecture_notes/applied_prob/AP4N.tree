@@ -1,0 +1,7 @@
+\title{From #{\mathbb{R}^+} to #{\mathbb{R}^d}}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{(Grimmett–Stirzaker §6.13.) The standard Poisson process on #{\mathbb{R}^+} can be encoded by the set of jump/arrival times #{0 < J_1 < J_2 < \cdots}, #{\Pi = \lbrace J_1, J_2, \dots\rbrace  \subseteq \lbrack 0,\infty\rparen }. #{\Pi} is a countable random subset of #{\lbrack 0,\infty\rparen }. A spatial Poisson process is a random countable subset #{\Pi \subset \mathbb{R}^d} with certain properties.}

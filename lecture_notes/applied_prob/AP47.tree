@@ -1,0 +1,16 @@
+\title{Renewal-reward process}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{On top of the renewal structure, there is a reward associated to each renewal, which could be a function of the renewal. Let #{(\xi_i, R_i)} be IID pairs of random variables (note #{\xi_i}, #{R_i} need \em{not} be independent), with #{\xi \ge 0}, #{\mathbb{E}\xi = \frac1\lambda < \infty}. Let #{(N_t : t \ge 0)} be the renewal process associated with the #{\xi_i}’s and let #{R(t)} be the total reward until time #{t}, i.e.}
+
+##{R(t) = \sum_{i=1}^{N_t}R_i.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) -- (5,0);
+\foreach \x in {0,1.3,2.6,3.9,5} \draw (\x,0.12) -- (\x,-0.12);
+\foreach \x /\i in {0.65/1,1.95/2,3.25/3} {\node[below] at (\x,-0.1) {$\xi_\i$}; \node[above] at (\x+0.65,0.1) {$R_\i$};}
+\node[below] at (5,-0.12) {$t$};
+\end{tikzpicture}}

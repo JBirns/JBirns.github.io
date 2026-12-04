@@ -1,0 +1,7 @@
+\title{Non-explosive processes}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\mathrm{PP}(\lambda)} and the simple birth process #{\mathrm{SBP}(\lambda)} are non-explosive a.s.}
