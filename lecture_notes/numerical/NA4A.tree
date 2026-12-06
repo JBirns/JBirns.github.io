@@ -1,0 +1,10 @@
+\title{Applications of QR}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{Solution to the linear least squares problem (Lecture 16);}
+\li{the QR-algorithm for determining eigenvalues (Part II Numerical Analysis).}
+}

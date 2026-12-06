@@ -1,0 +1,106 @@
+\title{LU factorisation}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{\strong{Introduction}}
+
+\transclude{NA33}
+
+\transclude{NA34}
+
+\transclude{NA35}
+
+\p{\strong{LU factorisation}}
+
+\transclude{NA36}
+
+\transclude{NA37}
+
+\transclude{NA38}
+
+\transclude{NA39}
+
+\transclude{NA3A}
+
+\transclude{NA3B}
+
+\transclude{NA3C}
+
+\transclude{NA3D}
+
+\p{\strong{Pivoting}}
+
+\p{The LU algorithm fails if #{a_{kk}^{(k-1)} = 0}. A remedy is to exchange rows of #{A^{(k-1)}} by picking a suitable \em{pivotal equation}, i.e. the equation which is used to eliminate one unknown from certain of the other equations.}
+
+\p{This technique is called \em{column pivoting} and it means that, having obtained #{A^{(k-1)}}, we exchange two rows of #{A^{(k-1)}} so that the element of largest magnitude in the #{k}-th column is in the \em{pivotal position} #{(k,k)}. In other words,}
+
+##{|a_{k,k}^{(k-1)}| = \max_{j = k, \dots, n} |a_{j,k}^{(k-1)}|.}
+
+\p{The exchange of rows #{k} and #{m} can be regarded as the pre-multiplication of the relevant matrix #{A^{(k-1)}} by a permutation matrix #{P_{km}}. Since}
+
+##{P_{km} A^{(k-1)} = P_{km} A - \sum_{i=1}^{k-1} (P_{km} \boldsymbol{\ell}_i) \boldsymbol{u}_i^T,}
+
+\p{the same exchange is required in the portion of #{L} that has been formed already (i.e. in the first #{k - 1} columns). Also, we need to record the permutation of rows to solve for the right-hand side and/or to compute the determinant.}
+
+\transclude{NA3E}
+
+\p{\strong{Examples}}
+
+\transclude{NA3F}
+
+\transclude{NA3G}
+
+\transclude{NA3H}
+
+\p{\strong{Existence and uniqueness of the LU factorisation}}
+
+\transclude{NA3I}
+
+\transclude{NA3J}
+
+\transclude{NA3K}
+
+\transclude{NA3L}
+
+\transclude{NA3M}
+
+\transclude{NA3N}
+
+\p{\strong{Symmetric positive definite and diagonally dominant matrices}}
+
+\p{Here we consider two important classes of matrices which are strictly regular, hence possess an LU factorisation.}
+
+\transclude{NA3O}
+
+\transclude{NA3P}
+
+\transclude{NA3Q}
+
+\transclude{NA3R}
+
+\transclude{NA3S}
+
+\transclude{NA3T}
+
+\transclude{NA3U}
+
+\transclude{NA3V}
+
+\p{\strong{Sparse and band matrices}}
+
+\transclude{NA3W}
+
+\transclude{NA3X}
+
+\p{It is frequently required to solve \em{very} large systems #{A\boldsymbol{x} = \boldsymbol{b}} with sparse matrices (say, #{n = 10^5} is considered small in this context). The LU factorisation of such #{A} makes sense only if #{L} and #{U} inherit much of the sparsity of #{A} (so that the cost of computing #{U\boldsymbol{x}}, say, is comparable with that of #{A\boldsymbol{x}}). To this end the following theorem is useful.}
+
+\transclude{NA3Y}
+
+\transclude{NA3Z}
+
+\transclude{NA40}
+
+\transclude{NA41}
+
+\transclude{NA42}

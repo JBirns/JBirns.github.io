@@ -1,0 +1,19 @@
+\title{LU factorisation by outer products}
+\taxon{Method}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We present a method of the LU factorisation that is based on the direct approach. If #{A = LU}, and #{\boldsymbol{\ell}_k} and #{\boldsymbol{u}_k^T} are the columns and the rows of the matrices #{L} and #{U} respectively, then}
+
+##{A = \begin{bmatrix} \boldsymbol{\ell}_1 & \boldsymbol{\ell}_2 & \cdots & \boldsymbol{\ell}_n \end{bmatrix} \begin{bmatrix} \boldsymbol{u}_1^T \\ \boldsymbol{u}_2^T \\ \vdots \\ \boldsymbol{u}_n^T \end{bmatrix} = \sum_{k=1}^n \boldsymbol{\ell}_k \boldsymbol{u}_k^T.}
+
+\p{Since the leading #{k - 1} elements of #{\boldsymbol{\ell}_k} and #{\boldsymbol{u}_k^T} are zero for #{k \ge 2}, it follows that the first #{k - 1} columns and rows of the matrix #{\boldsymbol{\ell}_k \boldsymbol{u}_k^T} are zeros as well. Hence #{\boldsymbol{u}_1^T}, which is the 1st row of the matrix #{\boldsymbol{\ell}_1 \boldsymbol{u}_1^T}, coincides with the 1st row of #{A}, while #{\boldsymbol{\ell}_1 \cdot u_{11} = \boldsymbol{\ell}_1 \cdot a_{11}} coincides with the 1st column of #{A}. Subtracting and letting}
+
+##{A^{(1)} := A - \boldsymbol{\ell}_1 \boldsymbol{u}_1^T}
+
+\p{we obtain similarly that #{\boldsymbol{u}_2^T} and #{\boldsymbol{\ell}_2 \cdot a_{22}^{(1)}} are the 2nd row and the 2nd column of #{A^{(1)}} respectively, so that we proceed further with}
+
+##{A^{(2)} := A^{(1)} - \boldsymbol{\ell}_2 \boldsymbol{u}_2^T,}
+
+\p{and so on.}

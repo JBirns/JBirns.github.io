@@ -1,0 +1,11 @@
+\title{The cost of Givens}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{There are less than #{mn} rotations and each rotation replaces two rows by their linear combinations, hence the total cost of computing #{R} is #{\mathcal{O}(mn^2)}.}
+
+\p{If the matrix #{Q} is required in an explicit form, set #{\Omega = I} and, for each successive rotation, replace #{\Omega} by #{\Omega^{[p,q]} \Omega}. The final #{\Omega} is the product of all the rotations, in correct order, and we let #{Q = \Omega^T}. The extra cost is #{\mathcal{O}(m^2 n)}.}
+
+\p{If only one vector #{Q^T \boldsymbol{b}} is required, we multiply the vector by successive rotations, the cost being #{\mathcal{O}(mn)}.}

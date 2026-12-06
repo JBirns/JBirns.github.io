@@ -1,0 +1,14 @@
+\title{Simplest quadrature formulae}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{With #{w \equiv 1}:}
+
+\ul{
+\li{the \em{rectangle rule}: #{I(f) \approx (b-a) f(a)}  (1-point, non-Gaussian, exact on constants);}
+\li{the \em{midpoint rule}: #{I(f) \approx (b-a) f\bigl(\frac{a+b}{2}\bigr)}  (1-point, Gaussian, exact on linear functions);}
+\li{the \em{trapezoidal rule}: #{I(f) \approx (b-a)\bigl[\frac12 f(a) + \frac12 f(b)\bigr]}  (2-point, non-Gaussian, exact on linear functions);}
+\li{the \em{Simpson rule}: #{I(f) \approx (b-a)\bigl[\frac16 f(a) + \frac23 f\bigl(\frac{a+b}{2}\bigr) + \frac16 f(b)\bigr]}  (3-point, non-Gaussian, but of higher accuracy: exact on cubics).}
+}

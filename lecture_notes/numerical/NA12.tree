@@ -1,0 +1,7 @@
+\title{Formulae exact on polynomials}
+\taxon{Method}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Another method is to require from the formula (4.2) to be \em{exact on #{\mathcal{P}_n}}, that is to become an equality for any #{f \in \mathcal{P}_n}. In this case the number #{N} of terms (almost) need not be restricted, and if #{N > n}, then it is certainly not a polynomial of degree #{n} that substitutes the function. If #{N < n}, then the formula is of \em{high accuracy}. However, if #{N = n}, then both methods are the same.}

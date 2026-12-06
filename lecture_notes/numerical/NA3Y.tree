@@ -1,0 +1,28 @@
+\title{Inheritance of zeros}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{A = LU} be the LU factorisation (without pivoting) of a sparse matrix. Then}
+
+\ol{
+\li{all leading zeros in the rows of #{A} to the left of the diagonal are inherited by #{L};}
+\li{all leading zeros in the columns of #{A} above the diagonal are inherited by #{U}.}
+}
+
+\p{For example (with #{\ast} denoting a possibly nonzero entry):}
+
+##{\begin{bmatrix} \ast & \ast & \ast & \ast & \ast \\ 0 & \ast & 0 & \ast & 0 \\ 0 & 0 & \ast & \ast & 0 \\ 0 & \ast & \ast & \ast & \ast \\ 0 & 0 & 0 & \ast & \ast \end{bmatrix} = \begin{bmatrix} 1 & & & & \\ 0 & 1 & & & \\ 0 & 0 & 1 & & \\ 0 & \ast & \ast & 1 & \\ 0 & 0 & 0 & \ast & 1 \end{bmatrix} \begin{bmatrix} \ast & \ast & \ast & \ast & \ast \\ & \ast & 0 & \ast & 0 \\ & & \ast & \ast & 0 \\ & & & \ast & \ast \\ & & & & \ast \end{bmatrix}.}
+
+\proof{
+\p{Let #{a_{i,1} = a_{i,2} = \cdots = 0} be the leading zeros in the #{i}-th row. Then, since #{u_{kk} \ne 0}, we obtain}
+
+##{\begin{aligned}
+0 = a_{i,1} &= \ell_{i,1} u_{11} & &\Rightarrow & \ell_{i,1} &= 0, \\
+0 = a_{i,2} &= \ell_{i,1} u_{12} + \ell_{i,2} u_{22} & &\Rightarrow & \ell_{i,2} &= 0, \\
+0 = a_{i,3} &= \ell_{i,1} u_{13} + \ell_{i,2} u_{23} + \ell_{i,3} u_{33} & &\Rightarrow & \ell_{i,3} &= 0, \quad \text{and so on.}
+\end{aligned}}
+
+\p{Similarly for the leading zeros in the #{j}-th column.}
+}

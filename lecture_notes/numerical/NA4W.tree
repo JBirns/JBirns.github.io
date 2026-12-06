@@ -1,0 +1,11 @@
+\title{Least squares in #{\mathbb{R}^m}}
+\taxon{Problem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Given #{A \in \mathbb{R}^{m \times n}} and #{\boldsymbol{y} \in \mathbb{R}^m}, find}
+
+##{\boldsymbol{c}^* = \mathop{\mathrm{arg\,min}}_{\boldsymbol{c} \in \mathbb{R}^n} \Vert A\boldsymbol{c} - \boldsymbol{y}\Vert ,}
+
+\p{i.e. find (the argument) #{\boldsymbol{c}^* \in \mathbb{R}^n} which minimises (the functional) #{\Vert A\boldsymbol{c} - \boldsymbol{y}\Vert }.}

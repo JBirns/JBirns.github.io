@@ -1,0 +1,33 @@
+\title{Gram–Schmidt orthonormalisation}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\mathbb{X}} be an inner product space, and let elements #{\boldsymbol{a}_1, \dots, \boldsymbol{a}_n \in \mathbb{X}} be linearly independent. Then there exist elements #{\boldsymbol{q}_1, \dots, \boldsymbol{q}_n \in \mathbb{X}} such that}
+
+##{\begin{aligned}
+\sum_{j=1}^k r_{jk} \boldsymbol{q}_j &= \boldsymbol{a}_k, \qquad k = 1, \dots, n, \qquad (14.2) \\
+(\boldsymbol{q}_i, \boldsymbol{q}_j) &= \delta_{ij}, \qquad i, j = 1, \dots, n. \qquad (14.3)
+\end{aligned}}
+
+\proof{
+\p{From the first equation of (14.2), since #{\boldsymbol{a}_1 \ne \boldsymbol{0}},}
+
+##{r_{11} \boldsymbol{q}_1 = \boldsymbol{a}_1, \quad \Vert \boldsymbol{q}_1\Vert  = 1 \quad \Rightarrow \quad r_{11}^2 = (\boldsymbol{a}_1, \boldsymbol{a}_1) \quad \Rightarrow \quad r_{11} = \Vert \boldsymbol{a}_1\Vert , \quad \boldsymbol{q}_1 = \boldsymbol{a}_1 / \Vert \boldsymbol{a}_1\Vert .}
+
+\p{Suppose that the elements #{\boldsymbol{q}_j} which satisfy (14.2)–(14.3) are constructed for all #{j < k}. The next element #{\boldsymbol{q}_k} should be part of the orthonormal set #{\boldsymbol{q}_1, \dots, \boldsymbol{q}_{k-1}, \boldsymbol{q}_k}, and it should satisfy}
+
+##{r_{kk} \boldsymbol{q}_k + \sum_{j=1}^{k-1} r_{jk} \boldsymbol{q}_j = \boldsymbol{a}_k.
+ \qquad (14.4)}
+
+\p{Multiplying both sides of (14.4) by #{\boldsymbol{q}_j} (in the scalar product sense) and using orthonormality, we find the first #{k - 1} coefficients}
+
+##{r_{jk} = (\boldsymbol{q}_j, \boldsymbol{a}_k), \qquad j = 1, \dots, k-1.}
+
+\p{Substituting them back into (14.4) we obtain}
+
+##{r_{kk} \boldsymbol{q}_k = \boldsymbol{a}_k - \sum_{j=1}^{k-1} (\boldsymbol{q}_j, \boldsymbol{a}_k) \boldsymbol{q}_j =: \boldsymbol{b}_k \quad \Rightarrow \quad r_{kk} = \Vert \boldsymbol{b}_k\Vert , \quad \boldsymbol{q}_k = \boldsymbol{b}_k / \Vert \boldsymbol{b}_k\Vert .}
+
+\p{By construction, each #{\boldsymbol{q}_j} is a linear combination of #{(\boldsymbol{a}_i)_{i \le j}}, hence #{\boldsymbol{b}_k := \boldsymbol{a}_k - \sum_{j=1}^{k-1} c_j \boldsymbol{a}_j} is non-zero since #{(\boldsymbol{a}_i)} are linearly independent, i.e. #{\boldsymbol{q}_k} is well-defined.}
+}

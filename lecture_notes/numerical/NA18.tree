@@ -1,0 +1,13 @@
+\title{Gauss–Legendre}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For #{[a,b] = [-1,1]} and #{w(x) \equiv 1}, the underlying orthogonal polynomials are the \em{Legendre polynomials}. The corresponding weights and nodes of the Gaussian quadratures are as follows.}
+
+##{\begin{array}{lll}
+P_1(x) = x & x_0 = 0 & a_0 = 2; \\[2pt]
+P_2(x) = \frac32 \bigl(x^2 - \frac13\bigr) & x_0 = -\frac{1}{\sqrt3},\; x_1 = \frac{1}{\sqrt3} & a_0 = 1,\; a_1 = 1; \\[2pt]
+P_3(x) = \frac52 \bigl(x^3 - \frac35 x\bigr) & x_0 = -\sqrt{\frac35},\; x_1 = 0,\; x_2 = \sqrt{\frac35} & a_0 = \frac59,\; a_1 = \frac89,\; a_2 = \frac59.
+\end{array}}

@@ -1,0 +1,17 @@
+\title{Orthogonal matrix}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An #{m \times n} matrix #{Q} (#{m \ge n}) is called \em{orthogonal} if #{Q^T Q = I}, e.g.}
+
+##{Q = \frac13 \begin{bmatrix} 2 & 2 & 1 \\ 1 & -2 & 2 \\ 2 & -1 & -2 \end{bmatrix}.}
+
+\p{Thus, the columns #{\boldsymbol{q}_1, \dots, \boldsymbol{q}_n \in \mathbb{R}^m} of the orthogonal #{Q} satisfy #{\boldsymbol{q}_i^T \boldsymbol{q}_j = \delta_{ij}}, i.e. they are \em{orthonormal} with respect to the Euclidean inner product in #{\mathbb{R}^m}. For a square #{Q} we get}
+
+##{Q^{-1} = Q^T, \qquad I = Q^T Q = QQ^T = (Q^T)^T Q^T,}
+
+\p{therefore, #{Q^T} is also an orthogonal matrix, so that the rows of #{Q} are orthonormal as well. In particular, the column and the row elements of an orthogonal #{Q \in \mathbb{R}^{n \times n}} satisfy #{\sum_{i=1}^n q_{ij}^2 = \sum_{j=1}^n q_{ij}^2 = 1}. It follows also that a square orthogonal #{Q} is nonsingular. Moreover}
+
+##{1 = \det I = \det(QQ^T) = \det Q \det Q^T = (\det Q)^2 \quad \Rightarrow \quad \det Q = \pm 1.}

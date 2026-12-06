@@ -1,0 +1,27 @@
+\title{Characterisation by the normal equations}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The vector #{\boldsymbol{c}^* \in \mathbb{R}^n} is a solution to the least squares problem #{\iff} #{A^T(A\boldsymbol{c}^* - \boldsymbol{y}) = \boldsymbol{0}}.}
+
+\proof{
+\p{If #{\boldsymbol{c}^*} is a solution then it minimises the quadratic form}
+
+##{F(\boldsymbol{c}) := \Vert A\boldsymbol{c} - \boldsymbol{y}\Vert ^2 = (A\boldsymbol{c} - \boldsymbol{y}, A\boldsymbol{c} - \boldsymbol{y}) = \boldsymbol{c}^T A^T A\boldsymbol{c} - 2\boldsymbol{c}^T A^T \boldsymbol{y} + \boldsymbol{y}^T \boldsymbol{y},}
+
+\p{hence the gradient #{\nabla F = \bigl[\frac{\partial F}{\partial c_1}, \dots, \frac{\partial F}{\partial c_n}\bigr]^T} must vanish at #{\boldsymbol{c} = \boldsymbol{c}^*}. So,}
+
+##{\tfrac12 \nabla F(\boldsymbol{c}) = A^T A\boldsymbol{c} - A^T \boldsymbol{y}, \qquad \text{hence} \quad A^T(A\boldsymbol{c}^* - \boldsymbol{y}) = \boldsymbol{0}.}
+
+\p{Conversely, if #{A^T(A\boldsymbol{c}^* - \boldsymbol{y}) = \boldsymbol{0}}, then, for any #{\boldsymbol{c}' \in \mathbb{R}^n}, with #{\boldsymbol{c} := \boldsymbol{c}' - \boldsymbol{c}^*}, we find that}
+
+##{\begin{aligned}
+\Vert A\boldsymbol{c}' - \boldsymbol{y}\Vert ^2 &= \bigl(A\boldsymbol{c} + [A\boldsymbol{c}^* - \boldsymbol{y}],\, A\boldsymbol{c} + [A\boldsymbol{c}^* - \boldsymbol{y}]\bigr) \\
+&= (A\boldsymbol{c}^* - \boldsymbol{y}, A\boldsymbol{c}^* - \boldsymbol{y}) + 2\bigl(A^T[A\boldsymbol{c}^* - \boldsymbol{y}], \boldsymbol{c}\bigr) + (A\boldsymbol{c}, A\boldsymbol{c}) \\
+&= \Vert A\boldsymbol{c}^* - \boldsymbol{y}\Vert ^2 + \Vert A\boldsymbol{c}\Vert ^2 \ge \Vert A\boldsymbol{c}^* - \boldsymbol{y}\Vert ^2,
+\end{aligned}}
+
+\p{i.e. #{\boldsymbol{c}^*} is the least squares solution. Moreover, if #{A} is of full rank and #{\boldsymbol{c} = \boldsymbol{c}' - \boldsymbol{c}^* \ne \boldsymbol{0}}, then the last inequality is strict, hence #{\boldsymbol{c}^*} is unique.}
+}

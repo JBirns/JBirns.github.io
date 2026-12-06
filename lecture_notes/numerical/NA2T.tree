@@ -1,0 +1,11 @@
+\title{Explicit RK is not A-stable}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{No explicit Runge–Kutta method may be A-stable (or even #{A_0}-stable).}
+
+\proof{
+\p{See Exercise 6 on Example Sheet 2.}
+}

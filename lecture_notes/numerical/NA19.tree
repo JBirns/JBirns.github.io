@@ -1,0 +1,9 @@
+\title{Gauss–Chebyshev}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For #{[a,b] = [-1,1]} and #{w(x) = (1-x^2)^{-1/2}}, the orthogonal polynomials are the \em{Chebyshev polynomials} and the quadrature rule is particularly attractive:}
+
+##{T_{n+1}(x) = \cos(n+1)\arccos x, \qquad x_i = \cos\tfrac{2i+1}{2n+2}\pi, \qquad a_i = \frac{\pi}{n+1}, \qquad i = 0, \dots, n.}

@@ -1,0 +1,17 @@
+\title{The Zadunaisky device}
+\taxon{Technique}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose that the ODE #{\boldsymbol{y}' = \boldsymbol{f}(t, \boldsymbol{y})}, #{\boldsymbol{y}(0) = \boldsymbol{y}_0}, is solved by an arbitrary numerical method of order #{p} and that we have stored (not necessarily equidistant) past solution values #{\boldsymbol{y}_n, \boldsymbol{y}_{n-1}, \dots, \boldsymbol{y}_{n-p}}. We form an interpolating #{p}th degree polynomial (with vector coefficients) #{\boldsymbol{q}} such that #{\boldsymbol{q}(t_{n-i}) = \boldsymbol{y}_{n-i}}, #{i = 0, 1, \dots, p}, and consider the differential equation}
+
+##{\boldsymbol{z}' = \boldsymbol{f}(t, \boldsymbol{z}) + \boldsymbol{q}'(t) - \boldsymbol{f}(t, \boldsymbol{q}), \qquad \boldsymbol{z}(t_n) = \boldsymbol{y}_n.
+ \qquad (11.7)}
+
+\p{There are two important observations with regard to (11.7).}
+
+\ol{
+\li{Since #{\boldsymbol{q}(t) - \boldsymbol{y}(t) = \mathcal{O}(h^{p+1})}, the term #{\boldsymbol{q}'(t) - \boldsymbol{f}(t, \boldsymbol{q})} is usually small (because #{\boldsymbol{y}'(t) - \boldsymbol{f}(t, \boldsymbol{y}(t)) \equiv \boldsymbol{0}}). Therefore, (11.7) is a small perturbation of the original ODE.}
+\li{The exact solution of (11.7) is known: #{\boldsymbol{z}(t) = \boldsymbol{q}(t)}. Now, having produced #{\boldsymbol{y}_{n+1}} with our numerical method, we proceed to evaluate #{\boldsymbol{z}_{n+1}} as well, \em{using exactly the same method and implementation details}. We then evaluate the error in #{\boldsymbol{z}_{n+1}}, namely #{\boldsymbol{z}_{n+1} - \boldsymbol{q}(t_{n+1})}, and use it as an estimate of the error in #{\boldsymbol{y}_{n+1}}.}
+}

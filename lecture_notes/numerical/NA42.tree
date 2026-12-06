@@ -1,0 +1,13 @@
+\title{Fill-in and reordering}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The LU factorisation of}
+
+##{A = \begin{bmatrix} 5 & 1 & 1 & 1 & 1 \\ 1 & 1 & & & \\ 1 & & 1 & & \\ 1 & & & 1 & \\ 1 & & & & 1 \end{bmatrix} = \begin{bmatrix} 1 & & & & \\ \frac15 & 1 & & & \\ \frac15 & -\frac14 & 1 & & \\ \frac15 & -\frac14 & -\frac13 & 1 & \\ \frac15 & -\frac14 & -\frac13 & -\frac12 & 1 \end{bmatrix} \begin{bmatrix} 5 & 1 & 1 & 1 & 1 \\ & \frac45 & -\frac15 & -\frac15 & -\frac15 \\ & & \frac34 & -\frac14 & -\frac14 \\ & & & \frac23 & -\frac13 \\ & & & & \frac12 \end{bmatrix}}
+
+\p{has significant fill-in. However, exchanging the first and the last rows and columns yields}
+
+##{PAP^T = \begin{bmatrix} 1 & & & & 1 \\ & 1 & & & 1 \\ & & 1 & & 1 \\ & & & 1 & 1 \\ 1 & 1 & 1 & 1 & 5 \end{bmatrix} = \begin{bmatrix} 1 & & & & \\ & 1 & & & \\ & & 1 & & \\ & & & 1 & \\ 1 & 1 & 1 & 1 & 1 \end{bmatrix} \begin{bmatrix} 1 & & & & 1 \\ & 1 & & & 1 \\ & & 1 & & 1 \\ & & & 1 & 1 \\ & & & & 1 \end{bmatrix}.}

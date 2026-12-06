@@ -1,0 +1,33 @@
+\title{Existence of LU}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A matrix #{A} admits an LU factorisation #{\iff} it is strictly regular.}
+
+\proof{
+\p{(#{\Rightarrow}) This part follows from the scheme (where we partition matrices into blocks):}
+
+##{\left[\begin{array}{c|c} A_k & B_{k,n-k} \\ \hline C_{n-k,k} & D_{n-k} \end{array}\right] = A = LU = \left[\begin{array}{c|c} L_k & O_{k,n-k} \\ \hline X_{n-k,k} & L_{n-k}' \end{array}\right] \cdot \left[\begin{array}{c|c} U_k & Y_{k,n-k} \\ \hline O_{n-k,k} & U_{n-k}' \end{array}\right].}
+
+\p{Multiplying blocks we obtain #{A_k = L_k U_k}, and since #{L_k, U_k} are nonsingular, so is #{A_k}.}
+
+\p{(#{\Leftarrow}) We use induction. For #{n = 1} the result is trivial. Assume the result for #{(n-1) \times (n-1)} matrices. Partition the #{n \times n} matrix #{A} as}
+
+##{A = \left[\begin{array}{c|c} A_{n-1} & \boldsymbol{b} \\ \hline \boldsymbol{c}^T & a_{nn} \end{array}\right].}
+
+\p{Let us show that we can get}
+
+##{A = LU \quad \text{with} \quad L = \left[\begin{array}{c|c} L_{n-1} & \boldsymbol{0} \\ \hline \boldsymbol{x}^T & 1 \end{array}\right], \qquad U = \left[\begin{array}{c|c} U_{n-1} & \boldsymbol{y} \\ \hline \boldsymbol{0}^T & u_{nn} \end{array}\right],}
+
+\p{where #{L_{n-1}}, #{U_{n-1}}, #{\boldsymbol{x}^T}, #{\boldsymbol{y}} and #{u_{nn}} are to be determined. Multiplying out these block matrices we see that we want to have}
+
+##{A = \left[\begin{array}{c|c} A_{n-1} & \boldsymbol{b} \\ \hline \boldsymbol{c}^T & a_{nn} \end{array}\right] = \left[\begin{array}{c|c} L_{n-1} U_{n-1} & L_{n-1} \boldsymbol{y} \\ \hline \boldsymbol{x}^T U_{n-1} & \boldsymbol{x}^T \boldsymbol{y} + 1 \cdot u_{nn} \end{array}\right].}
+
+\p{In virtue of the induction assumption, #{L_{n-1}} and #{U_{n-1}} exist and are nonsingular. Then #{L_{n-1} \boldsymbol{y} = \boldsymbol{b}}, #{\boldsymbol{x}^T U_{n-1} = \boldsymbol{c}^T} can be solved to get}
+
+##{\boldsymbol{y} = L_{n-1}^{-1} \boldsymbol{b}, \qquad \boldsymbol{x}^T = \boldsymbol{c}^T U_{n-1}^{-1}, \qquad u_{nn} = a_{nn} - \boldsymbol{x}^T \boldsymbol{y}.}
+
+\p{So, there exists a factorisation #{A = LU} with #{\ell_{ii} = 1}, but we need also #{U} to be nonsingular, which it is because #{\det U = \det A} and #{\det A \ne 0} by strict regularity.}
+}

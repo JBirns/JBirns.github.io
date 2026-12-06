@@ -1,0 +1,14 @@
+\title{Highest-order methods for #{s = 1, 2}}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For #{s = 1} and #{s = 2} the highest order (implicit) methods have the form}
+
+\ol{
+\li{one-step order 2: #{\boldsymbol{y}_{n+1} - \boldsymbol{y}_n = h\bigl(\frac12 \boldsymbol{f}_{n+1} + \frac12 \boldsymbol{f}_n\bigr)} (trapezoidal rule);}
+\li{two-step order 4: #{\boldsymbol{y}_{n+2} - \boldsymbol{y}_n = h\bigl(\frac13 \boldsymbol{f}_{n+2} + \frac43 \boldsymbol{f}_{n+1} + \frac13 \boldsymbol{f}_n\bigr)} (Simpson rule).}
+}
+
+\p{Obviously, the root condition for both methods is fulfilled. However, for #{s \ge 3}, the #{s}-step methods of order #{2s} do not satisfy the root condition and that makes them not very useful for numerical implementation. In fact, we should not go very far in our search for the higher order multistep methods because of the following restriction.}

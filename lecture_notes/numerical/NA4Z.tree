@@ -1,0 +1,7 @@
+\title{Orthogonality of the residual}
+\taxon{Corollary}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Optimality of #{\boldsymbol{c}^*} #{\iff} the vector #{A\boldsymbol{c}^* - \boldsymbol{y}} is orthogonal to all columns of #{A}.}

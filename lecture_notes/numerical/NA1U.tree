@@ -1,0 +1,11 @@
+\title{The order of Euler’s method}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{From (6.5), it follows that}
+
+##{\boldsymbol{\eta}_{n+1} = \tfrac12 h^2 \boldsymbol{y}''(\tau_n) = \mathcal{O}(h^2)}
+
+\p{and we deduce that Euler’s method is of order #{1} (which is justified by (6.4)).}

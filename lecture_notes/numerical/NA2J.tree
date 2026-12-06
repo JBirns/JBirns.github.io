@@ -1,0 +1,27 @@
+\title{Two-stage methods of order 2}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let us analyse the order of two-stage methods}
+
+##{\begin{aligned}
+\boldsymbol{k}_1 &= \boldsymbol{f}(t_n, \boldsymbol{y}_n), \\
+\boldsymbol{k}_2 &= \boldsymbol{f}(t_n + c_2 h, \boldsymbol{y}_n + c_2 h \boldsymbol{k}_1), \\
+\boldsymbol{y}_{n+1} &= \boldsymbol{y}_n + h(b_1 \boldsymbol{k}_1 + b_2 \boldsymbol{k}_2).
+\end{aligned}}
+
+\p{Taylor-expanding #{\boldsymbol{k}_2} about #{(t_n, \boldsymbol{y}_n)}, and using #{\boldsymbol{k}_1 = \boldsymbol{f}}, we obtain}
+
+##{\boldsymbol{k}_2 = \boldsymbol{f}(t_n + c_2 h, \boldsymbol{y}_n + c_2 h \boldsymbol{f}) = \boldsymbol{f} + c_2 h\bigl[\boldsymbol{f}_t + \boldsymbol{f}_y \boldsymbol{f}\bigr] + \mathcal{O}(h^2).}
+
+\p{But #{\boldsymbol{y}'(t) = \boldsymbol{f}(t, \boldsymbol{y})}, hence #{\boldsymbol{y}'' = \boldsymbol{f}_t + \boldsymbol{f}_y \boldsymbol{y}' = \boldsymbol{f}_t + \boldsymbol{f}_y \boldsymbol{f}}; therefore, substituting the exact solution #{\boldsymbol{y}_n = \boldsymbol{y}(t_n)} into the scheme, we obtain #{\boldsymbol{k}_1 = \boldsymbol{y}'} and #{\boldsymbol{k}_2 = \boldsymbol{y}' + c_2 h \boldsymbol{y}'' + \mathcal{O}(h^2)}. Consequently, the RK method produces}
+
+##{\boldsymbol{y}(t_{n+1}) = \boldsymbol{y} + (b_1 + b_2) h \boldsymbol{y}' + b_2 c_2 h^2 \boldsymbol{y}'' + \mathcal{O}(h^3),}
+
+\p{and we deduce that it is of order #{2} if}
+
+##{b_1 + b_2 = 1, \qquad b_2 c_2 = \tfrac12.}
+
+\p{It is easy to demonstrate that no such method may be of order #{\ge 3} (e.g. by applying it to #{y' = y}).}

@@ -1,0 +1,9 @@
+\title{The first Dahlquist barrier}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If an #{s}-step method converges, then it has the order}
+
+##{p \le \begin{cases} s & \text{for explicit methods,} \\ s+1 & \text{if } s \text{ is odd,} \\ s+2 & \text{if } s \text{ is even.} \end{cases}}

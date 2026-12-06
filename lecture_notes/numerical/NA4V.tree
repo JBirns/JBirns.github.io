@@ -1,0 +1,46 @@
+\title{Linear least squares}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{\strong{Statement of the problem}}
+
+\p{Consider the problem of finding a vector #{\boldsymbol{c} \in \mathbb{R}^n} such that #{A\boldsymbol{c} = \boldsymbol{y}} where a matrix #{A \in \mathbb{R}^{m \times n}} and a vector #{\boldsymbol{y} \in \mathbb{R}^m} are given and #{m > n}. When there are more equations than unknowns, the system #{A\boldsymbol{c} = \boldsymbol{y}} is called \em{overdetermined}. In general, an overdetermined system has no solution, but we would like to have #{A\boldsymbol{c}} and #{\boldsymbol{y}} close in a sense. Choosing the Euclidean distance #{\Vert \boldsymbol{z}\Vert  = \bigl(\sum_{i=1}^m z_i^2\bigr)^{1/2}} as a measure of closeness, we obtain the following problem.}
+
+\transclude{NA4W}
+
+\transclude{NA4X}
+
+\p{\strong{Normal equations}}
+
+\transclude{NA4Y}
+
+\transclude{NA4Z}
+
+\transclude{NA50}
+
+\transclude{NA51}
+
+\transclude{NA52}
+
+\transclude{NA53}
+
+\p{\strong{QR and least squares}}
+
+\p{An alternative is provided by the QR factorisation. Suppose that #{A = QR}, with an orthogonal #{Q \in \mathbb{R}^{m \times m}} and an upper triangular #{R \in \mathbb{R}^{m \times n}}. Then, since an orthogonal mapping is length-preserving, i.e. #{\Vert Q^T \boldsymbol{x}\Vert ^2 = \Vert \boldsymbol{x}\Vert ^2} for any #{\boldsymbol{x} \in \mathbb{R}^m}, we have}
+
+##{\Vert A\boldsymbol{c} - \boldsymbol{y}\Vert  = \Vert Q^T(A\boldsymbol{c} - \boldsymbol{y})\Vert  = \Vert R\boldsymbol{c} - Q^T \boldsymbol{y}\Vert ,}
+
+\p{therefore we may seek #{\boldsymbol{c} \in \mathbb{R}^n} that minimises #{\Vert R\boldsymbol{c} - Q^T \boldsymbol{y}\Vert }.}
+
+\p{Suppose for simplicity that #{\operatorname{rank} R = \operatorname{rank} A = n}. Then the bottom #{m - n} rows of #{R} are zero, thus we cannot approach the corresponding components of #{Q^T \boldsymbol{y}} by #{R\boldsymbol{c}} no matter what the #{c_i}s are. So, we should try to match all the others as best as we can; therefore we find #{\boldsymbol{c}} by solving the (nonsingular) linear system given by the first #{n} equations of}
+
+##{R\boldsymbol{c} = Q^T \boldsymbol{y}.}
+
+\p{A similar (although more complicated) algorithm applies when #{\operatorname{rank} R \le n - 1}. Note that we don’t require #{Q} explicitly and need to evaluate only #{Q^T \boldsymbol{y}}.}
+
+\p{\strong{Examples}}
+
+\transclude{NA54}
+
+\transclude{NA55}

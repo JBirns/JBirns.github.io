@@ -1,0 +1,21 @@
+\title{Order conditions}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The multistep method (7.1) is of order #{p \ge 1} if and only if}
+
+##{\sum_{m=0}^s a_m = 0, \qquad \sum_{m=0}^s m^k a_m = k \sum_{m=0}^s m^{k-1} b_m, \qquad k = 1, \dots, p.
+ \qquad (7.2)}
+
+\proof{
+\p{Substituting the exact solution and expanding into Taylor series about #{t_n}, we obtain}
+
+##{\begin{aligned}
+&\sum_{m=0}^s a_m \boldsymbol{y}(t_{n+m}) - h \sum_{m=0}^s b_m \boldsymbol{y}'(t_{n+m}) \\ &= \sum_{m=0}^s a_m \sum_{k=0}^\infty \frac{(mh)^k}{k!} \boldsymbol{y}^{(k)}(t_n) \\ &\quad - h \sum_{m=0}^s b_m \sum_{k=1}^\infty \frac{(mh)^{k-1}}{(k-1)!} \boldsymbol{y}^{(k)}(t_n) \\
+&= \Bigl(\sum_{m=0}^s a_m\Bigr) \boldsymbol{y}(t_n) \\ &\quad + \sum_{k=1}^\infty \frac{h^k}{k!} \Bigl(\sum_{m=0}^s m^k a_m - k \sum_{m=0}^s m^{k-1} b_m\Bigr) \boldsymbol{y}^{(k)}(t_n).
+\end{aligned}}
+
+\p{Thus, to obtain the local truncation error of order #{\mathcal{O}(h^{p+1})} regardless of the choice of #{\boldsymbol{y}}, it is necessary and sufficient that the coefficients of #{h^k} vanish for #{k \le p}, i.e. that (7.2) are satisfied.}
+}

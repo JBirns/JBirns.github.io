@@ -1,0 +1,9 @@
+\title{Chebyshev interpolation points}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For #{f \in C^{n+1}[-1,1]}, the best choice of interpolating points is #{\Delta_* = (x_i^*) = \bigl(\cos\frac{2i+1}{2n+2}\pi\bigr)_{i=0}^n}, giving}
+
+##{\boxed{\Vert f - p_{\Delta_*}\Vert _\infty \le \frac{1}{2^n}\,\frac{1}{(n+1)!}\,\Vert f^{(n+1)}\Vert _\infty \,}}

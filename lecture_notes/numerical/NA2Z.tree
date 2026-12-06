@@ -1,0 +1,18 @@
+\title{A condition for convergence}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Given an implicit multistep method, say (11.4), let a simple iteration method (11.5)–(11.6) be applied to determine #{\boldsymbol{y}_{n+2}}. Further, let #{\boldsymbol{f}} satisfy a Lipschitz condition with a constant #{L}, and let #{h} satisfy #{hL|b_2| < 1}. Then the sequence #{(\boldsymbol{y}_{n+2}^{(\ell)})} converges to a solution #{\boldsymbol{y}_{n+2}} of (11.4).}
+
+\proof{
+\p{The simple iteration provides the relation}
+
+##{\begin{aligned}
+\Vert \boldsymbol{y}_{n+2}^{(\ell+2)} - \boldsymbol{y}_{n+2}^{(\ell+1)}\Vert  &= h|b_2| \bigl\Vert \boldsymbol{f}(t_{n+2}, \boldsymbol{y}_{n+2}^{(\ell+1)}) - \boldsymbol{f}(t_{n+2}, \boldsymbol{y}_{n+2}^{(\ell)})\bigr\Vert  \le hL|b_2| \Vert \boldsymbol{y}_{n+2}^{(\ell+1)} - \boldsymbol{y}_{n+2}^{(\ell)}\Vert  \\
+&\le (hL|b_2|)^\ell \Vert \boldsymbol{y}_{n+2}^{(1)} - \boldsymbol{y}_{n+2}^{(0)}\Vert .
+\end{aligned}}
+
+\p{Thus, #{hL|b_2| < 1} implies that #{(\boldsymbol{y}_{n+2}^{(\ell)})} is a Cauchy sequence, so it converges to a limit, #{\boldsymbol{y}_{n+2}} say. Further, #{\boldsymbol{y}_{n+2}^{(\ell+1)} \to \boldsymbol{y}_{n+2}} and #{\boldsymbol{y}_{n+2}^{(\ell)} \to \boldsymbol{y}_{n+2}} in (11.6) show that #{\boldsymbol{y}_{n+2}} satisfies (11.4).}
+}

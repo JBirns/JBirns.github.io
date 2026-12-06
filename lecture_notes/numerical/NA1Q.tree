@@ -1,0 +1,12 @@
+\title{Euler’s method}
+\taxon{Method}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We approximate #{\boldsymbol{y}'} by the first difference #{\boldsymbol{y}'(t) \approx \frac1h \bigl(\boldsymbol{y}(t+h) - \boldsymbol{y}(t)\bigr)}, thus obtaining the \em{Euler method}}
+
+##{\boldsymbol{y}_{n+1} = \boldsymbol{y}_n + h \boldsymbol{f}(t_n, \boldsymbol{y}_n), \qquad n = 0, 1, \dots
+ \qquad (6.3)}
+
+\p{On #{[t_n, t_{n+1}]}, it approximates #{\boldsymbol{y}(t)} with a straight line with slope #{\boldsymbol{f}(t_n, \boldsymbol{y}_n)}.}

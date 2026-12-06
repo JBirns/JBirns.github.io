@@ -1,0 +1,17 @@
+\title{Cholesky factorisation}
+\taxon{Corollary}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A positive definite matrix #{A} admits the \em{Cholesky factorisation}}
+
+##{A = \widetilde{L} \widetilde{L}^T,}
+
+\p{where #{\widetilde{L}} is a lower triangular matrix.}
+
+\proof{
+\p{Since #{A = LDL^T} with a positive diagonal matrix #{D}, we can write}
+
+##{A = LDL^T = (LD^{1/2})(D^{1/2} L^T) =: \widetilde{L} \widetilde{L}^T.}
+}

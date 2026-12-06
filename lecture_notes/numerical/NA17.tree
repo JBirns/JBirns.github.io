@@ -1,0 +1,7 @@
+\title{Gaussian quadrature}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A quadrature with #{n+1} nodes that is exact on #{\mathcal{P}_{2n+1}} is called \em{Gaussian quadrature}.}

@@ -1,0 +1,15 @@
+\title{Householder reflection}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Given any nonzero #{\boldsymbol{u} \in \mathbb{R}^m}, the #{m \times m} matrix}
+
+##{H = H_{\boldsymbol{u}} = I - \frac{2}{\Vert \boldsymbol{u}\Vert ^2} \boldsymbol{u}\boldsymbol{u}^T}
+
+\p{is called a \em{Householder transformation}, or a \em{Householder reflection}. Since}
+
+##{H\boldsymbol{u} = -\boldsymbol{u}, \qquad H\boldsymbol{v} = \boldsymbol{v} \quad \text{if} \quad \boldsymbol{u}^T \boldsymbol{v} = 0,}
+
+\p{this transformation reflects any vector #{\boldsymbol{x} \in \mathbb{R}^m} with respect to the #{(m-1)}-dimensional hyperplane orthogonal to #{\boldsymbol{u}}. Each such matrix #{H} is symmetric and (since reflection is an isometry) orthogonal.}

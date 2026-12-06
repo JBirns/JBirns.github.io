@@ -1,0 +1,21 @@
+\title{LU factorisation with pivoting}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Next to each matrix we record the current order of the original rows. First the 4th row (largest entry #{12} in the first column) is moved to the top and eliminated with; then, in the second column, the largest remaining entry is in the last row, which is swapped into the second position:}
+
+##{\begin{bmatrix} -3 & 2 & 3 & -1 \\ 6 & -2 & -6 & 0 \\ -9 & 4 & 10 & 3 \\ 12 & -4 & -13 & -5 \end{bmatrix} \; \begin{matrix} 1 \\ 2 \\ 3 \\ 4 \end{matrix}
+\to \begin{bmatrix} 12 & -4 & -13 & -5 \\ 6 & -2 & -6 & 0 \\ -9 & 4 & 10 & 3 \\ -3 & 2 & 3 & -1 \end{bmatrix} \; \begin{matrix} 4 \\ 2 \\ 3 \\ 1 \end{matrix}
+\to \begin{bmatrix} 12 & -4 & -13 & -5 \\ \frac12 & 0 & \frac12 & \frac52 \\ -\frac34 & 1 & \frac14 & -\frac34 \\ -\frac14 & 1 & -\frac14 & -\frac94 \end{bmatrix}}
+
+##{\to \begin{bmatrix} 12 & -4 & -13 & -5 \\ -\frac34 & 1 & \frac14 & -\frac34 \\ \frac12 & 0 & \frac12 & \frac52 \\ -\frac14 & 1 & -\frac14 & -\frac94 \end{bmatrix} \; \begin{matrix} 4 \\ 3 \\ 2 \\ 1 \end{matrix}
+\to \begin{bmatrix} 12 & -4 & -13 & -5 \\ -\frac34 & 1 & \frac14 & -\frac34 \\ \frac12 & 0 & \frac12 & \frac52 \\ -\frac14 & 1 & -\frac12 & -\frac32 \end{bmatrix}
+\to \begin{bmatrix} 12 & -4 & -13 & -5 \\ -\frac34 & 1 & \frac14 & -\frac34 \\ \frac12 & 0 & \frac12 & \frac52 \\ -\frac14 & 1 & -1 & 1 \end{bmatrix},}
+
+\p{i.e.}
+
+##{A = P^T LU, \qquad P = \begin{bmatrix} & & & 1 \\ & & 1 & \\ & 1 & & \\ 1 & & & \end{bmatrix},}
+
+##{L = \begin{bmatrix} 1 & & & \\ -\frac34 & 1 & & \\ \frac12 & 0 & 1 & \\ -\frac14 & 1 & -1 & 1 \end{bmatrix}, \quad U = \begin{bmatrix} 12 & -4 & -13 & -5 \\ & 1 & \frac14 & -\frac34 \\ & & \frac12 & \frac52 \\ & & & 1 \end{bmatrix}.}

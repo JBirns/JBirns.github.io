@@ -1,0 +1,7 @@
+\title{Strictly regular}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A square matrix #{A} is called \em{strictly regular} if all its leading submatrices #{A_k = (a_{ij})_{i,j=1}^k} (the matrix #{A} itself as well) are nonsingular.}

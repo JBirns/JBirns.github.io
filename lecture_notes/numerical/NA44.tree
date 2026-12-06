@@ -1,0 +1,22 @@
+\title{Inner product}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An \em{inner product} on a real vector space #{\mathbb{X}} is a function #{(\cdot,\cdot) : \mathbb{X} \times \mathbb{X} \to \mathbb{R}} which satisfies the following axioms}
+
+\ol{
+\li{#{(x,x) \ge 0} for all #{x \in \mathbb{X}}, with equality only if #{x = 0};}
+\li{#{(x,y) = (y,x)} for all #{x, y \in \mathbb{X}};}
+\li{#{(\alpha x, y) = \alpha(x,y)} for all #{\alpha \in \mathbb{R}} and #{x, y \in \mathbb{X}};}
+\li{#{(x + y, z) = (x,z) + (y,z)} for all #{x, y, z \in \mathbb{X}}.}
+}
+
+\p{A vector space with an inner product is called an \em{inner product} space. If #{(x,y) = 0}, then the vectors #{x, y} are called \em{orthogonal}. A set of vectors #{(x_i) \in \mathbb{X}} is called \em{orthonormal} if}
+
+##{(x_i, x_j) = \delta_{ij} := \begin{cases} 1, & i = j; \\ 0, & i \ne j. \end{cases}}
+
+\p{For #{x \in \mathbb{X}}, the function #{\Vert x\Vert  := (x,x)^{1/2}} is called the \em{norm} of #{x} (induced by the given inner product), and we have the Cauchy–Schwarz inequality}
+
+##{(x,y) \le \Vert x\Vert \,\Vert y\Vert  \qquad \forall x, y \in \mathbb{X}.}

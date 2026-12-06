@@ -1,0 +1,7 @@
+\title{LDU factorisation}
+\taxon{Corollary}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A strictly regular matrix #{A} has a unique factorisation #{A = LDU} where both #{L} and #{U} have unit diagonal.}

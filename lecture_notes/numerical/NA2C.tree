@@ -1,0 +1,20 @@
+\title{Adams and BDF via the polynomial criterion}
+\taxon{Method}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let us look at construction of both Adams methods and BDF formulae from a different (although equivalent) point of view, namely using the polynomial criterion for the #{p}-order methods:}
+
+##{\sum_{m=0}^s a_m Q(m) = \sum_{m=0}^s b_m Q'(m) \qquad \forall Q \in \mathcal{P}_p.}
+
+\ol{
+\li{\p{For Adams methods, the left-hand side is #{Q(s) - Q(s-1) = \int_{s-1}^s Q'(t)\, dt}, therefore letting #{q = Q'} we are looking for the quadrature formula (of numerical integration)}
+##{\int_{s-1}^s q(t)\, dt = \sum_{m=0}^s b_m q(m),}
+\p{which should be valid for all polynomials #{q} of degree #{s} (if #{b_s \ne 0}) or of degree #{s-1} (if #{b_s = 0}). By the Lagrange interpolating formula, we can write #{q} as #{q(t) = \sum_{m=0}^s \ell_m(t) q(m)}, where #{\ell_m} are the fundamental Lagrange polynomials satisfying #{\ell_m(k) = \delta_{mk}}, and it follows that}
+##{b_m = \int_{s-1}^s \ell_m(t)\, dt, \qquad \ell_m(t) = \frac{\omega(t)}{(t-m)\,\omega'(m)}, \qquad \omega(t) = \prod_{m=0}^s (t - m).}}
+\li{\p{For BDF, we are looking for the formulae of numerical (backward) differentiation instead,}
+##{\sum_{m=0}^s a_m Q(m) = Q'(s),}
+\p{which should be valid for all polynomials of degree #{s}. Again, from the Lagrange interpolating formula #{Q(t) = \sum_{m=0}^s \ell_m(t) Q(m)}, it follows that #{a_m = \ell_m'(s)}, and using the explicit form of #{\ell_m} given above we derive}
+##{a_s = \sum_{m=1}^s \frac1m, \qquad a_m = \frac{(-1)^{s-m}}{s-m} \binom{s}{m}.}}
+}

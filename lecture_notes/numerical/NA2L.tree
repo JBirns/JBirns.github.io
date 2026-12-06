@@ -1,0 +1,37 @@
+\title{A two-stage implicit method}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider the 2-stage implicit method}
+
+##{\begin{aligned}
+\boldsymbol{k}_1 &= \boldsymbol{f}\bigl(t_n, \boldsymbol{y}_n + \tfrac14 h(\boldsymbol{k}_1 - \boldsymbol{k}_2)\bigr), \\
+\boldsymbol{k}_2 &= \boldsymbol{f}\bigl(t_n + \tfrac23 h, \boldsymbol{y}_n + \tfrac{1}{12} h(3\boldsymbol{k}_1 + 5\boldsymbol{k}_2)\bigr), \\
+\boldsymbol{y}_{n+1} &= \boldsymbol{y}_n + \tfrac14 h(\boldsymbol{k}_1 + 3\boldsymbol{k}_2).
+\end{aligned}}
+
+\p{We analyse its order with respect to scalar \em{autonomous} equations of the form #{y' = f(y)}. For brevity, we use the convention that all functions are evaluated at #{y = y(t_n)}. Thus,}
+
+##{\begin{aligned}
+k_1 &= f + \tfrac14 h f_y (k_1 - k_2) + \tfrac{1}{32} h^2 f_{yy} (k_1 - k_2)^2 + \mathcal{O}(h^3), \\
+k_2 &= f + \tfrac{1}{12} h f_y (3k_1 + 5k_2) + \tfrac{1}{288} h^2 f_{yy} (3k_1 + 5k_2)^2 + \mathcal{O}(h^3).
+\end{aligned}}
+
+\p{Substitution #{k_1 = f + \mathcal{O}(h)}, #{k_2 = f + \mathcal{O}(h)} in the above equations (#{h}-terms) yields}
+
+##{\begin{aligned}
+k_1 &= f + \mathcal{O}(h^2), \\
+k_2 &= f + \tfrac23 h f_y f + \mathcal{O}(h^2).
+\end{aligned}}
+
+\p{Substituting again, we obtain}
+
+##{\begin{aligned}
+k_1 &= f - \tfrac16 h^2 f_y^2 f + \mathcal{O}(h^3), \\
+k_2 &= f + \tfrac23 h f_y f + h^2 \bigl(\tfrac{5}{18} f_y^2 f + \tfrac29 f_{yy} f^2\bigr) + \mathcal{O}(h^3), \\
+y(t_{n+1}) &= y + hf + \tfrac12 h^2 f_y f + \tfrac16 h^3 (f_y^2 f + f_{yy} f^2) + \mathcal{O}(h^4).
+\end{aligned}}
+
+\p{But #{y' = f} implies #{y'' = f_y f} and #{y''' = f_y^2 f + f_{yy} f^2} and we deduce from Taylor’s theorem that the method is at least of order #{3}. (It is easy to verify that it isn’t of order #{4}, for example applying it to the equation #{y' = y}.)}

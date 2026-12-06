@@ -1,0 +1,17 @@
+\title{Effect of a Givens rotation}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{A} be an #{m \times n} matrix and, for any #{1 \le p \le q \le m}, let #{\widetilde{A} = \Omega^{[p,q]} A}. Then}
+
+\ol{
+\li{#{\widetilde{a}_{qp} = 0};}
+\li{the #{p}-th and the #{q}-th rows of #{\widetilde{A}} are linear combinations of the #{p}-th and #{q}-th rows of #{A};}
+\li{all other rows of #{\widetilde{A}} remain the same as those of #{A}.}
+}
+
+\proof{
+\p{Follows immediately from the form of #{\Omega^{[p,q]}}.}
+}

@@ -1,0 +1,11 @@
+\title{Maximal degree of exactness}
+\taxon{Claim}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{No quadrature formula with #{n+1} nodes is exact for all #{p \in \mathcal{P}_m} if #{m \ge 2n+2}.}
+
+\proof{
+\p{Take #{p(x) = \prod_{i=0}^n (x - x_i)^2 \ge 0}. Then #{p \in \mathcal{P}_{2n+2}}, and #{I(p) > 0}, but #{\sum_{i=0}^n a_i p(x_i) = 0} for any #{a_i}s. Hence the integral and the quadrature do not match.}
+}

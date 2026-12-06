@@ -1,0 +1,33 @@
+\title{Error of Simpson’s rule}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Simpson’s rule,}
+
+##{\int_{-1}^1 f(t)\, dt \approx \int_{-1}^1 p_2(t)\, dt = \tfrac13 f(-1) + \tfrac43 f(0) + \tfrac13 f(1),}
+
+\p{is exact on #{\mathcal{P}_2}, hence the error on #{C^3[-1,1]} is}
+
+##{e(f) = \int_{-1}^1 f(t)\, dt - \tfrac13 f(-1) - \tfrac43 f(0) - \tfrac13 f(1) = \frac{1}{2!} \int_{-1}^1 K(t) f'''(t)\, dt,}
+
+\p{where with #{g_t(x) := (x-t)_+^2}}
+
+##{\begin{aligned}
+K(t) = e(g_t) &= \int_{-1}^1 (x-t)_+^2\, dx - \tfrac13 (-1-t)_+^2 - \tfrac43 (0-t)_+^2 - \tfrac13 (1-t)_+^2 \\
+&= \begin{cases} \frac13 (1-t)^3 - \frac43 t^2 - \frac13 (1-t)^2 \\ \frac13 (1-t)^3 - \frac13 (1-t)^2 \end{cases}
+= \begin{cases} -\frac13 t (1+t)^2, & t \in [-1,0], \\ -\frac13 t (1-t)^2, & t \in [0,1]. \end{cases}
+\end{aligned}}
+
+\p{Now, #{K(t)} changes its sign at #{t = 0}, so its #{L_1}-norm has the value}
+
+##{\Vert K\Vert _1 := \int_{-1}^1 |K(t)|\, dt = \Bigl(\int_{-1}^0 - \int_0^1\Bigr) K(t)\, dt = 2 \cdot \tfrac13 \bigl(\tfrac12 - \tfrac23 + \tfrac14\bigr) = \tfrac{1}{18},}
+
+\p{so that}
+
+##{|e(f)| \le \frac{1}{2!}\,\frac{1}{18}\, \Vert f'''\Vert _\infty = \frac{1}{36} \Vert f'''\Vert _\infty.}
+
+\p{The constant #{c = \frac{1}{36}} is sharp again: since #{K(t)} changes its sign at one point #{t = 0}, we get equality for #{f'''(t) = C \operatorname{sgn} t}, e.g. for #{f(x) = |x|^3}. For this #{f} its third derivative has a jump, but for any #{\epsilon > 0} it can be approximated by #{f_\epsilon \in C^3} for which the constant would be #{c > \frac{1}{36} - \epsilon}, i.e.}
+
+##{e(f_\epsilon) > \Bigl(\frac{1}{36} - \epsilon\Bigr) \Vert f_\epsilon'''\Vert _\infty.}

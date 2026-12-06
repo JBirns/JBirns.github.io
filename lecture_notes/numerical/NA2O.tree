@@ -1,0 +1,7 @@
+\title{Stiff ODEs}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We say that the ODE #{\boldsymbol{y}' = \boldsymbol{f}(t, \boldsymbol{y})} is \em{stiff} if (for some methods) we need to depress #{h} to maintain \em{stability} well beyond requirements of accuracy.}

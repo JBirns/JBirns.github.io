@@ -1,0 +1,22 @@
+\title{BDF polynomial}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The polynomial #{\rho(w) = \sum_{m=0}^s a_m w^m} of the #{s}-step #{s}-order BDF method (8.1) has the form}
+
+##{\rho(w) = \sum_{k=1}^s \frac{1}{k} w^{s-k} (w-1)^k.
+ \qquad (8.2)}
+
+\proof{
+\p{We need to fulfil the #{s}-order condition #{\rho(e^z) - z\sigma(e^z) = \mathcal{O}(z^{s+1})} which, with #{w = e^z} and #{\sigma(w) = w^s}, becomes}
+
+##{\rho(w) = w^s \log w + \mathcal{O}(|w-1|^{s+1}).}
+
+\p{But we have #{\log w = -\log\bigl(\frac1w\bigr) = -\log\bigl(1 - \frac{w-1}{w}\bigr)}, and #{\log(1-x) = -\sum_{k=1}^\infty \frac1k x^k}, therefore}
+
+##{w^s \log w = w^s \sum_{k=1}^s \frac1k \Bigl(\frac{w-1}{w}\Bigr)^k + \mathcal{O}(|w-1|^{s+1}),}
+
+\p{and the first term is a polynomial of degree #{s}, hence the result.}
+}

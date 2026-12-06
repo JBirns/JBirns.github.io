@@ -1,0 +1,19 @@
+\title{The Parseval identity}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{[a,b]} is finite, then #{\displaystyle\sum_{k=0}^\infty \frac{(f, Q_k)^2}{\Vert Q_k\Vert ^2} = \Vert f\Vert ^2}.}
+
+\proof{
+\p{\em{Proof (incomplete).} Let}
+
+##{\sigma_n^2 := \Vert p^*\Vert ^2 = \sum_{k=0}^n \frac{(f, Q_k)^2}{\Vert Q_k\Vert ^2},}
+
+\p{hence}
+
+##{\inf_{p \in \mathcal{P}_n} \Vert f - p\Vert ^2 = \Vert f - p^*\Vert ^2 = \Vert f\Vert ^2 - \sigma_n^2.}
+
+\p{According to the \em{Weierstrass theorem}, any function in #{C[a,b]} can be approximated arbitrarily close by a polynomial, hence #{\lim_{n \to \infty} \inf_{p \in \mathcal{P}_n} \Vert f - p\Vert ^2 = 0} and we deduce that #{\sigma_n^2 \to \Vert f\Vert ^2} as #{n \to \infty}.}
+}

@@ -1,0 +1,7 @@
+\title{Root condition}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We say that a polynomial obeys the \em{root condition} if all its zeros reside in #{|w| \le 1} and all zeros of unit modulus are simple. (If #{\rho} obeys the root condition, the method (7.1) is sometimes said to be \em{zero-stable}.)}

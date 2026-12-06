@@ -1,0 +1,16 @@
+\title{Nodal polynomial}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let us introduce the so-called \em{nodal} polynomial}
+
+##{\omega(x) := \prod_{i=0}^n (x - x_i).}
+
+\p{Then, in the expression (1.1) for #{\ell_i}, the numerator is simply #{\omega(x)/(x - x_i)} while the denominator is equal to #{\omega'(x_i)}. With that we arrive at a compact Lagrange form}
+
+##{\boxed{p(x) = \sum_{i=0}^n f(x_i)\,\ell_i(x) = \sum_{i=0}^n \frac{f(x_i)}{\omega'(x_i)}\,\frac{\omega(x)}{x - x_i}}
+ \qquad (1.2)}
+
+\p{The Lagrange forms (1.1)–(1.2) for the interpolating polynomials are easy to manipulate, but they are unsuitable for numerical evaluation. An alternative is the \em{Newton form} which has an \em{adaptive} nature.}

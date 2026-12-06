@@ -1,0 +1,11 @@
+\title{Exactness on polynomials}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Since the Taylor expansion of polynomials of degree #{p} contains only #{\mathcal{O}(h^k)} terms with #{k \le p}, the multistep method is of order #{p} iff}
+
+##{\sum_{m=0}^s a_m Q(t_{n+m}) = h \sum_{m=0}^s b_m Q'(t_{n+m}), \qquad \forall Q \in \mathcal{P}_p.}
+
+\p{In particular, taking #{Q(x) = x^k} for #{k = 0, \dots, p} and #{t_{n+m} = m}, #{h = 1}, we obtain (7.2).}

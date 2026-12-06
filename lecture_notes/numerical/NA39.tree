@@ -1,0 +1,18 @@
+\title{In-place LU factorisation}
+\taxon{Algorithm}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Notice that we can use the matrix #{A} itself to store the elements of #{L} and #{U}, in the subdiagonal and in the upper triangular portions of #{A}, respectively. So, the previous method allows computing of the LU factorisation as follows.}
+
+##{\begin{aligned}
+&\textbf{for } k = 1 \textbf{ to } n-1 \textbf{ do} \\
+&\qquad \textbf{for } i = k+1 \textbf{ to } n \textbf{ do} \\
+&\qquad\qquad a_{ik} := a_{ik} / a_{kk} \qquad\qquad\qquad\qquad \text{this is } \ell_{ik} := a_{ik}/a_{kk} \\
+&\qquad\qquad \textbf{for } m = k+1 \textbf{ to } n \textbf{ do} \qquad\qquad\quad\; \; \text{here } u_{km} := a_{km} \\
+&\qquad\qquad\qquad a_{im} := a_{im} - a_{ik} a_{km} \qquad\qquad \text{this is } a_{im} := a_{im} - \ell_{ik} u_{km} \\
+&\qquad\qquad \textbf{end} \\
+&\qquad \textbf{end} \\
+&\textbf{end}
+\end{aligned}}

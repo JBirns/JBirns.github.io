@@ -1,0 +1,45 @@
+\title{Data fitting}
+\taxon{Discussion}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Problems of this form occur frequently when we collect #{m} observations #{(x_i, y_i)} (which, typically, are prone to measurement error) and wish to exploit them to form an #{n}-variable linear model (given a priori by some reasons)}
+
+##{f(x_i) \approx y_i, \quad i = 1, \dots, m, \qquad f(x) = c_1 \phi_1(x) + c_2 \phi_2(x) + \cdots + c_n \phi_n(x)}
+
+\p{(e.g. trying to put some planet observations on, or near, an ellipse). That is, with #{f} being a linear combination of the #{\phi_j}’s (as above), we want to determine particular values #{c_j = c_j^*} such that #{f(x_i)} would fit #{(y_i)} in a certain way:}
+
+##{A\boldsymbol{c} = \begin{bmatrix} \phi_1(x_1) & \cdots & \phi_n(x_1) \\ \vdots & & \vdots \\ \phi_1(x_n) & \cdots & \phi_n(x_n) \\ \vdots & & \vdots \\ \phi_1(x_m) & \cdots & \phi_n(x_m) \end{bmatrix} \begin{bmatrix} c_1 \\ \vdots \\ c_n \end{bmatrix} = \begin{bmatrix} f(x_1) \\ \vdots \\ f(x_n) \\ \vdots \\ f(x_m) \end{bmatrix} \approx \begin{bmatrix} y_1 \\ \vdots \\ y_n \\ \vdots \\ y_m \end{bmatrix} = \boldsymbol{y}.}
+
+\p{Of course, there will be many ways of doing this, but it is customary to determine the #{c_j^*}’s so as to minimise the sum of squares of the deviation, i.e. to minimise}
+
+##{\sum_{i=1}^m \bigl[f(x_i) - y_i\bigr]^2 = \Vert A\boldsymbol{c} - \boldsymbol{y}\Vert ^2,}
+
+\p{for this leads to a \em{linear} system of equations for determination of the unknowns #{(c_j^*)}.}
+
+\p{The following figure shows least squares straight line data fitting for the data in the table.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (0,0) -- (7,0) node[right] {$x$};
+\draw[->] (0,-0.6) -- (0,4.8) node[above] {$y$};
+\foreach \t in {2,4,6,8,10,12} \draw (0.55*\t,0.05) -- (0.55*\t,-0.05) node[below] {\scriptsize $\t$};
+\foreach \t in {2,4,6,8} \draw (0.05,0.55*\t) -- (-0.05,0.55*\t) node[left] {\scriptsize $\t$};
+\fill (0.550,0.000) circle (1.2pt);
+\fill (1.100,0.330) circle (1.2pt);
+\fill (1.650,0.974) circle (1.2pt);
+\fill (2.200,1.056) circle (1.2pt);
+\fill (2.750,1.821) circle (1.2pt);
+\fill (3.300,1.936) circle (1.2pt);
+\fill (3.850,2.525) circle (1.2pt);
+\fill (4.400,2.921) circle (1.2pt);
+\fill (4.950,3.185) circle (1.2pt);
+\fill (5.500,3.883) circle (1.2pt);
+\fill (6.050,3.944) circle (1.2pt);
+\draw (0.275,-0.198) -- (6.600,4.506);
+\end{tikzpicture}}
+
+##{\begin{array}{c|c}
+x_i & y_i \\ \hline
+1 & 0.00 \\ 2 & 0.60 \\ 3 & 1.77 \\ 4 & 1.92 \\ 5 & 3.31 \\ 6 & 3.52 \\ 7 & 4.59 \\ 8 & 5.31 \\ 9 & 5.79 \\ 10 & 7.06 \\ 11 & 7.17
+\end{array}}

@@ -1,0 +1,12 @@
+\title{Multistep method}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{It is often useful to use several past solution values in computing a new value. Thus, assuming that #{\boldsymbol{y}_n, \boldsymbol{y}_{n+1}, \dots, \boldsymbol{y}_{n+s-1}} are available, where #{s \ge 1}, we say that}
+
+##{\sum_{m=0}^s a_m \boldsymbol{y}_{n+m} = h \sum_{m=0}^s b_m \boldsymbol{f}_{n+m}, \qquad n = 0, 1, \dots,
+ \qquad (7.1)}
+
+\p{where #{a_s = 1}, and #{\boldsymbol{f}_{n+m} = \boldsymbol{f}(t_{n+m}, \boldsymbol{y}_{n+m})}, is an \em{#{s}-step method}. If #{b_s = 0}, the method is \em{explicit}, otherwise it is \em{implicit}. If #{s \ge 2}, we need to obtain extra \em{starting values} #{\boldsymbol{y}_1, \dots, \boldsymbol{y}_{s-1}} by a different time-stepping method.}

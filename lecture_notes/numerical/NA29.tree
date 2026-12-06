@@ -1,0 +1,12 @@
+\title{Backward differentiation formulae}
+\taxon{Method}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{As another exercise in applying \ref{NA27} (and for future applications) let us construct #{s}-step #{s}-order methods such that #{\sigma(w) = b_s w^s} for some non-zero #{b_s}, say #{b_s = 1}. In other words,}
+
+##{\sum_{m=0}^s a_m \boldsymbol{y}_{n+m} = h\boldsymbol{f}_{n+s}, \qquad n = 0, 1, \dots.
+ \qquad (8.1)}
+
+\p{Such methods are called \em{backward differentiation formulae (BDF)}, and their coefficients #{(a_m)} can be obtained from the following expression.}

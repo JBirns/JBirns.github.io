@@ -1,0 +1,22 @@
+\title{LU with pivoting, #{3 \times 3}}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Next to each matrix we record the current order of the original rows.}
+
+##{\begin{bmatrix} 2 & 1 & 1 \\ 4 & 1 & 0 \\ -2 & 2 & 1 \end{bmatrix} \; \begin{matrix} 1 \\ 2 \\ 3 \end{matrix}
+\to \begin{bmatrix} 4 & 1 & 0 \\ 2 & 1 & 1 \\ -2 & 2 & 1 \end{bmatrix} \; \begin{matrix} 2 \\ 1 \\ 3 \end{matrix}
+\to \begin{bmatrix} 4 & 1 & 0 \\ \frac12 & \frac12 & 1 \\ -\frac12 & \frac52 & 1 \end{bmatrix}}
+
+##{\to \begin{bmatrix} 4 & 1 & 0 \\ -\frac12 & \frac52 & 1 \\ \frac12 & \frac12 & 1 \end{bmatrix} \; \begin{matrix} 2 \\ 3 \\ 1 \end{matrix}
+\to \begin{bmatrix} 4 & 1 & 0 \\ -\frac12 & \frac52 & 1 \\ \frac12 & \frac15 & \frac45 \end{bmatrix},}
+
+\p{so that}
+
+##{PA = LU \; \Rightarrow \; A = P^T LU, \qquad P = \begin{bmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 1 & 0 & 0 \end{bmatrix},}
+
+##{L = \begin{bmatrix} 1 & & \\ -\frac12 & 1 & \\ \frac12 & \frac15 & 1 \end{bmatrix}, \quad U = \begin{bmatrix} 4 & 1 & 0 \\ & \frac52 & 1 \\ & & \frac45 \end{bmatrix}.}
+
+\p{An important advantage of column pivoting is that every element of #{L} has magnitude at most one. This avoids not just division by zero (which is not the case in the previous example) but also tends to reduce the chance of very large numbers occurring during the factorisation, a phenomenon that might lead to \em{ill conditioning} and to accumulation of \em{round-off error}.}

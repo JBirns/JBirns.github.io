@@ -1,0 +1,22 @@
+\title{Error as the next term}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p_n \in \mathcal{P}_n} interpolate #{f \in C[a,b]} at #{n+1} distinct points #{x_0, \dots, x_n}. Then for any #{x \notin (x_i)}}
+
+##{\boxed{f(x) - p_n(x) = f[x_0, \dots, x_n, x]\,\omega(x)}
+ \qquad (1.6)}
+
+\proof{
+\p{Given #{x_0, \dots, x_n}, let #{\bar{x} := x_{n+1}} be any other point. Then, by (1.3), the corresponding polynomials #{p_n} and #{p_{n+1}} are related by}
+
+##{p_{n+1}(x) = p_n(x) + f[x_0, \dots, x_n, \bar{x}]\,\omega(x), \qquad \omega(x) := \prod_{i=0}^n (x - x_i).}
+
+\p{In particular, putting #{x = \bar{x}}, and noticing that #{p_{n+1}(\bar{x}) = f(\bar{x})}, we obtain}
+
+##{f(\bar{x}) = p_n(\bar{x}) + f[x_0, \dots, x_n, \bar{x}]\,\omega(\bar{x}),}
+
+\p{the latter equality being the same as (1.6).}
+}

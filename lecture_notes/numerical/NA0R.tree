@@ -1,0 +1,29 @@
+\title{The three-term recurrence relation}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Monic orthogonal polynomials satisfy the relation}
+
+##{Q_{n+1}(x) = (x - a_n) Q_n(x) - b_n Q_{n-1}(x), \qquad n = 0, 1, \dots
+ \qquad (3.3)}
+
+\p{where #{Q_{-1}(x) \equiv 0}, #{Q_0(x) \equiv 1}, and}
+
+##{a_n := \frac{(xQ_n, Q_n)}{(Q_n, Q_n)}, \qquad b_n := \frac{(Q_n, Q_n)}{(Q_{n-1}, Q_{n-1})} > 0.}
+
+\proof{
+\p{Based on (3.2), let us look at the coefficients of the expansion}
+
+##{xQ_n(x) = \sum_{k=0}^{n+1} c_k Q_k(x), \qquad c_k = \frac{(xQ_n, Q_k)}{(Q_k, Q_k)} = \frac{(Q_n, xQ_k)}{(Q_k, Q_k)}.}
+
+\ul{
+\li{#{k = n+1}: #{c_{n+1} = 1}, since both #{xQ_n(x)} and #{Q_{n+1}(x)} are monic polynomials of degree #{n+1}.}
+\li{#{k = n}: #{c_n = a_n}.}
+\li{#{k = n-1}: because of monicity, we have the equality #{xQ_{n-1} = Q_n + p_{n-1}} where #{p_{n-1} \in \mathcal{P}_{n-1}}, so that #{(Q_n, xQ_{n-1}) = (Q_n, Q_n + p_{n-1}) = (Q_n, Q_n)}, hence #{c_{n-1} = b_n}.}
+\li{#{k < n-1}: then #{xQ_k \in \mathcal{P}_{n-1}}, and we obtain #{(Q_n, xQ_k) = 0}, thus #{c_k = 0}.}
+}
+
+\p{It follows that #{xQ_n(x) = Q_{n+1} + a_n Q_n + b_n Q_{n-1}}, and that is equivalent to (3.3).}
+}

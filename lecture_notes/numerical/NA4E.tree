@@ -1,0 +1,19 @@
+\title{Orthogonal iff norm-preserving}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A matrix #{Q} is orthogonal #{\iff} #{\Vert Q\boldsymbol{x}\Vert  = \Vert \boldsymbol{x}\Vert } for all #{\boldsymbol{x} \in \mathbb{R}^m} (i.e. the mapping #{Q} preserves the Euclidean norm #{\Vert \boldsymbol{x}\Vert  = \sqrt{(\boldsymbol{x}, \boldsymbol{x})}}).}
+
+\proof{
+\p{Set #{S := Q^T Q}. Then}
+
+##{\Vert Q\boldsymbol{x}\Vert ^2 = (Q\boldsymbol{x}, Q\boldsymbol{x}) = (Q^T Q\boldsymbol{x}, \boldsymbol{x}) =: (S\boldsymbol{x}, \boldsymbol{x}).}
+
+\p{If #{Q} is orthogonal, then #{S = I}, i.e. #{\Vert Q\boldsymbol{x}\Vert ^2 = (\boldsymbol{x}, \boldsymbol{x}) = \Vert \boldsymbol{x}\Vert ^2}. Conversely, if #{Q} is norm-preserving, then}
+
+##{(S\boldsymbol{x}, \boldsymbol{x}) = (\boldsymbol{x}, \boldsymbol{x}) \quad \forall \boldsymbol{x} \in \mathbb{R}^m \qquad (\text{and } S = S^T).}
+
+\p{Taking #{\boldsymbol{x} = \boldsymbol{e}_i}, we get #{s_{ii} = (S\boldsymbol{e}_i, \boldsymbol{e}_i) = 1}, while the choice #{\boldsymbol{x} = \boldsymbol{e}_i + \boldsymbol{e}_j} will provide #{s_{ii} + 2s_{ij} + s_{jj} = 2}, whence #{s_{ij} = 0}, i.e. #{S = I}, using symmetry of #{S}.}
+}

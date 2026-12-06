@@ -1,0 +1,64 @@
+\title{Approximation of linear functionals}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Given a vector space #{\mathbb{X}} (e.g. #{\mathbb{R}^n}, or #{C^m[a,b]}), a \em{linear functional} is any linear mapping}
+
+##{\lambda : \mathbb{X} \to \mathbb{R}, \quad \text{so } \lambda(\alpha f + \beta g) = \alpha\lambda(f) + \beta\lambda(g) \text{ for all } f, g \in \mathbb{X} \text{ and } \alpha, \beta \in \mathbb{R}.}
+
+\p{We will treat the space #{\mathbb{X} = C^{n+1}[a,b]}, and the functionals}
+
+##{\text{(1)}\; \; \lambda(f) = f^{(k)}(\bar{x}) \; \text{ with } \bar{x}, k \text{ fixed}, \qquad \text{(2)}\; \; \lambda(f) = \int_a^b f(x)\, w(x)\, dx.
+ \qquad (4.1)}
+
+\p{Our goal is to find an approximation of the form}
+
+##{\lambda(f) \approx \sum_{i=0}^N a_i f(x_i), \qquad f \in C^{n+1}[a,b].
+ \qquad (4.2)}
+
+\p{For the functionals (1) and (2) in (4.1), this is called \em{numerical differentiation} and \em{numerical integration}, respectively.}
+
+\transclude{NA11}
+
+\transclude{NA12}
+
+\transclude{NA13}
+
+\p{\strong{Numerical integration}}
+
+\p{A formula of numerical integration (with some #{w(x) \ge 0})}
+
+##{\lambda(f) := I(f) := \int_a^b f(x)\, w(x)\, dx \approx \sum_{i=0}^n a_i f(x_i), \qquad f \in C[a,b],}
+
+\p{is called a \em{quadrature formula} with \em{nodes} #{(x_i)} and \em{weights} #{(a_i)}. By \ref{NA13}, for any #{n+1} \em{fixed} #{(x_i)}, the interpolating formula #{a_i = I(\ell_i)} is exact on #{\mathcal{P}_n}. Can one find a \em{quadrature of higher accuracy} which is exact on #{\mathcal{P}_m} with some #{m > n}? Since we are free in choosing #{n+1} nodes #{(x_i)}, we may hope to increase the degree of accuracy from degree #{n} up to #{2n+1}. More is impossible.}
+
+\transclude{NA14}
+
+\p{Our next goal is to show that #{m = 2n+1} can be attained. For this we need}
+
+\transclude{NA15}
+
+\transclude{NA16}
+
+\transclude{NA17}
+
+\transclude{NA18}
+
+\transclude{NA19}
+
+\transclude{NA1A}
+
+\p{\strong{Numerical differentiation}}
+
+\p{Consider the interpolating formulae for numerical differentiation}
+
+##{\lambda(f) = f^{(k)}(\bar{x}) \approx \sum_{i=0}^n a_i f(x_i), \qquad a_i = \lambda(\ell_i) = \ell_i^{(k)}(\bar{x}),}
+
+\p{which are exact on the polynomials of degree #{n}. The simplest ones are with #{n = k}, i.e. #{f^{(k)}(\bar{x}) \approx p^{(k)}(\bar{x})} where #{p} is the interpolating polynomial of degree #{k}. But #{p^{(k)}(\bar{x})} is #{k!} times the leading coefficient of #{p}, i.e. #{k!\, f[x_0, \dots, x_k]}, and we obtain the simplest rules}
+
+##{f^{(k)}(\bar{x}) \approx k!\, f[x_0, \dots, x_k].}
+
+\transclude{NA1B}
+
+\transclude{NA1C}

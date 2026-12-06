@@ -1,0 +1,31 @@
+\title{Error of a three-point derivative formula}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Take formula (4.4):}
+
+##{f'(0) \approx p_2'(0) = -\tfrac32 f(0) + 2f(1) - \tfrac12 f(2).}
+
+\p{It is exact on #{\mathcal{P}_2}, hence the error on #{C^3[0,2]} can be expressed as}
+
+##{e(f) := f'(0) - \bigl[-\tfrac32 f(0) + 2f(1) - \tfrac12 f(2)\bigr] = \frac{1}{2!} \int_0^2 K(t) f'''(t)\, dt.}
+
+\p{Here, with #{g_t(x) := (x-t)_+^2}, the Peano kernel #{K} has the form}
+
+##{\begin{aligned}
+K(t) = e(g_t) &= 2(0-t)_+^1 + \tfrac32 (0-t)_+^2 - 2(1-t)_+^2 + \tfrac12 (2-t)_+^2 \\
+&= \begin{cases} -2(1-t)^2 + \frac12 (2-t)^2 \\ \frac12 (2-t)^2 \end{cases}
+= \begin{cases} 2t - \frac32 t^2, & t \in [0,1], \\ \frac12 (2-t)^2, & t \in [1,2]. \end{cases}
+\end{aligned}}
+
+\p{So, #{K(t) \ge 0}, and integration gives the value}
+
+##{\Vert K\Vert _1 := \int_0^2 |K(t)|\, dt = \Bigl(\int_0^1 + \int_1^2\Bigr) K(t)\, dt = \frac12 + \frac16 = \frac23.}
+
+\p{Therefore, we have the estimate}
+
+##{|e(f)| \le \frac{1}{2!}\,\frac23\, \Vert f'''\Vert _\infty = \frac13 \Vert f'''\Vert _\infty.}
+
+\p{The constant #{c = \frac13} is sharp: since #{K(t) \ge 0}, we will get equality for #{f''' \equiv \text{const}}, e.g. for #{f(x) = x^3}.}

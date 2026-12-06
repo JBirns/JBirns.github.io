@@ -1,0 +1,102 @@
+\title{QR factorisation}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{\strong{Inner product spaces}}
+
+\transclude{NA44}
+
+\transclude{NA45}
+
+\transclude{NA46}
+
+\p{\strong{Orthogonal matrices}}
+
+\transclude{NA47}
+
+\p{\strong{QR factorisation}}
+
+\transclude{NA48}
+
+\transclude{NA49}
+
+\transclude{NA4A}
+
+\p{\strong{The Gram–Schmidt orthogonalisation}}
+
+\p{Let #{A = QR} be sought. If we denote the columns of #{A} and #{Q} by #{(\boldsymbol{a}_j)} and #{(\boldsymbol{q}_j)} respectively, then it follows from (14.1) that, given #{(\boldsymbol{a}_k) \in \mathbb{R}^m}, we want to find an orthonormal set #{(\boldsymbol{q}_j) \in \mathbb{R}^m} that satisfies}
+
+##{\boldsymbol{a}_k = \sum_{j=1}^k r_{jk} \boldsymbol{q}_j, \qquad k = 1, \dots, n.}
+
+\p{The latter problem can be solved for a general inner product space #{\mathbb{X}}.}
+
+\transclude{NA4B}
+
+\transclude{NA4C}
+
+\transclude{NA4D}
+
+\p{\strong{Further properties of orthogonal matrices}}
+
+\p{The Gram–Schmidt algorithm is very unstable: round-off errors accumulate rapidly and, even for moderate values of #{n}, the computed matrix #{Q} is no longer orthogonal. Much better algorithms are based on constructing #{Q} as a composition of certain elementary orthogonal mappings.}
+
+\transclude{NA4E}
+
+\p{A mapping which preserves the distance between any two points (as an orthogonal mapping #{Q} does) is called an \em{isometry}. It is clear that the composition of two isometrical mappings is an isometry itself. So, the following is true.}
+
+\transclude{NA4F}
+
+\p{The simplest isometries in #{\mathbb{R}^m} are \em{rotations} and \em{reflections}. So, the idea of the next two algorithms is quite clear geometrically: given a sequence of vectors #{(\boldsymbol{a}_i)} we can always determine a sequence of elementary rotations (reflections) in #{\mathbb{R}^m} that brings the coordinates of #{(\boldsymbol{a}_i)} to the triangular form.}
+
+\p{\strong{Givens rotations}}
+
+\p{Consider a problem: given #{a, b \in \mathbb{R}}, find #{c, s \in \mathbb{R}} such that, with some #{r},}
+
+##{c^2 + s^2 = 1, \qquad \begin{bmatrix} c & s \\ -s & c \end{bmatrix} \begin{bmatrix} a \\ b \end{bmatrix} = \begin{bmatrix} r \\ 0 \end{bmatrix}.}
+
+\p{A solution always exists and is given by}
+
+##{c = \frac{a}{\sqrt{a^2 + b^2}} =: \cos\phi, \qquad s = \frac{b}{\sqrt{a^2 + b^2}} =: \sin\phi.}
+
+\p{Generally, for any vector #{\boldsymbol{a}_p \in \mathbb{R}^m} (the #{p}-th column of a matrix), we can find a matrix #{\Omega^{[p,q]}} such that}
+
+##{\Omega^{[p,q]} \boldsymbol{a}_p = \begin{bmatrix} 1 & & & & & & \\ & \ddots & & & & & \\ & & c & & s & & \\ & & & \ddots & & & \\ & & -s & & c & & \\ & & & & & \ddots & \\ & & & & & & 1 \end{bmatrix} \begin{bmatrix} a_{1p} \\ \vdots \\ a_{pp} \\ \vdots \\ a_{qp} \\ \vdots \\ a_{np} \end{bmatrix} = \begin{bmatrix} a_{1p} \\ \vdots \\ r \\ \vdots \\ 0 \\ \vdots \\ a_{np} \end{bmatrix},}
+
+##{c = \frac{a_{pp}}{\sqrt{a_{pp}^2 + a_{qp}^2}}, \qquad s = \frac{a_{qp}}{\sqrt{a_{pp}^2 + a_{qp}^2}},}
+
+\p{where the entries #{c, s, -s, c} sit in rows and columns #{p} and #{q}, and #{\Omega^{[p,q]}} coincides with the identity matrix elsewhere; #{r} and #{0} are the #{p}-th and #{q}-th entries of the result. Such a matrix #{\Omega^{[p,q]}} is called a \em{Givens rotation}. The mapping #{\Omega^{[p,q]}} rotates the vectors in the two-dimensional plane spanned by #{\boldsymbol{e}_p} and #{\boldsymbol{e}_q} (clockwise by the angle #{\phi}), hence it is orthogonal.}
+
+\transclude{NA4G}
+
+\p{From this lemma it follows that we can subsequently annihilate the subdiagonal elements, column by column, and this implies the next statement.}
+
+\transclude{NA4H}
+
+\transclude{NA4I}
+
+\transclude{NA4J}
+
+\p{\strong{Householder transformations}}
+
+\transclude{NA4K}
+
+\transclude{NA4L}
+
+\transclude{NA4M}
+
+\transclude{NA4N}
+
+\transclude{NA4O}
+
+\transclude{NA4P}
+
+\transclude{NA4Q}
+
+\transclude{NA4R}
+
+\transclude{NA4S}
+
+\transclude{NA4T}
+
+\transclude{NA4U}

@@ -1,0 +1,12 @@
+\title{The class #{\Lambda_0}}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Denote by #{\Lambda_0} the set of linear functionals which are linear combinations of the functionals of two types:}
+
+\ol{
+\li{#{\mu(f) = f^{(k)}(\bar{x})} with #{0 \le k \le n}, #{\bar{x} \in [a,b]};}
+\li{#{\mu(f) = \int_a^{\bar{x}} f(x)\, w(x)\, dx}, #{\bar{x} \in [a,b]}.}
+}

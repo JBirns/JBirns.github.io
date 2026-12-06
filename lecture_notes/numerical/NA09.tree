@@ -1,0 +1,11 @@
+\title{Horner scheme}
+\taxon{Method}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Finally, evaluation of #{p} at a given point #{x} using the Newton formula (provided that divided differences #{A_k := f[x_0, \dots, x_k]} are known) requires just #{n} multiplications, as long as we do it by the \em{Horner scheme}}
+
+##{\begin{aligned}
+p_n(x) = \Bigl\lbrace  \cdots \bigl\lbrace  \lbrace A_n (x - x_{n-1}) + A_{n-1}\rbrace  (x - x_{n-2}) &+ A_{n-2} \bigr\rbrace  (x - x_{n-3}) \\ &+ \cdots + A_1 \Bigr\rbrace  (x - x_0) + A_0.
+\end{aligned}}

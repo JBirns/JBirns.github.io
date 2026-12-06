@@ -1,0 +1,19 @@
+\title{Least squares by normal equations}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Using the normal solution, find the least squares approximation to the data}
+
+##{\begin{array}{c|c} x_i & y_i \\ \hline -1 & 2 \\ 0 & 1 \\ 1 & 0 \end{array}}
+
+\p{by a function #{f = c_1 \phi_1 + c_2 \phi_2}, where #{\phi_1(x) = x} and #{\phi_2(x) = 1 + x - x^2}.}
+
+\p{We solve the system of normal equations:}
+
+##{A = (\phi_j(x_i)) = \begin{bmatrix} -1 & -1 \\ 0 & 1 \\ 1 & 1 \end{bmatrix}, \qquad \underbrace{\begin{bmatrix} 2 & 2 \\ 2 & 3 \end{bmatrix}}_{A^T A} \begin{bmatrix} c_1 \\ c_2 \end{bmatrix} = \underbrace{\begin{bmatrix} -2 \\ -1 \end{bmatrix}}_{A^T \boldsymbol{y}} \quad \Rightarrow \quad \boldsymbol{c}^* = \begin{bmatrix} -2 \\ 1 \end{bmatrix}.}
+
+\p{The error is}
+
+##{A\boldsymbol{c}^* - \boldsymbol{y} = \begin{bmatrix} 1 \\ 1 \\ -1 \end{bmatrix} - \begin{bmatrix} 2 \\ 1 \\ 0 \end{bmatrix} = \begin{bmatrix} -1 \\ 0 \\ -1 \end{bmatrix} \quad \Rightarrow \quad \Vert A\boldsymbol{c}^* - \boldsymbol{y}\Vert  = \sqrt2.}

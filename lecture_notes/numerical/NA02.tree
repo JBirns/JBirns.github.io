@@ -1,0 +1,18 @@
+\title{Existence and uniqueness}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Given #{f \in C[a,b]} and #{n+1} distinct points #{(x_i)_{i=0}^n \in [a,b]}, there is exactly one polynomial #{p \in \mathcal{P}_n} such that #{p(x_i) = f(x_i)} for all #{i}.}
+
+\proof{
+\ol{
+\li{\p{There is \em{at least one} polynomial interpolant #{p \in \mathcal{P}_n}, the one in the \em{Lagrange form},}
+##{p(x) = \sum_{i=0}^n f(x_i)\,\ell_i(x) \quad \text{with} \quad \ell_i(x) := \prod_{\substack{j=0\\ j \ne i}}^n \frac{x - x_j}{x_i - x_j}, \quad i = 0,\dots,n;
+ \qquad (1.1)}
+\p{the #{\ell_i} are called the \em{fundamental} Lagrange polynomials. Each #{\ell_i} is the product of #{n} linear factors, hence #{\ell_i \in \mathcal{P}_n}. It also equals #{1} at #{x_i} and vanishes at #{x_j \ne x_i}, i.e. #{\ell_i(x_j) = \delta_{ij}}. Therefore #{p \in \mathcal{P}_n} and}
+##{p(x_j) = \sum_{i=0}^n f(x_i)\,\ell_i(x_j) = f(x_j).}}
+\li{There is \em{at most one} polynomial interpolant #{p \in \mathcal{P}_n} to #{f} on #{(x_i)_{i=0}^n}. For if there are two, #{p, q \in \mathcal{P}_n}, then the polynomial #{r := p - q} is of degree #{n} and vanishes at #{n+1} points, whence #{r \equiv 0}.}
+}
+}

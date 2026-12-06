@@ -1,0 +1,7 @@
+\title{Error control}
+\taxon{Problem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The step size #{h} is not some preordained quantity: it is a parameter of the method (in reality, many parameters, since we may vary it from step to step). The basic input of a well-written computer package for ODEs is not the step size but the \em{error tolerance}: the level of precision, as required by the user. The choice of #{h > 0} is an important tool at our disposal to keep a local estimate of the error beneath the required tolerance in the solution interval. In other words, we need not just a \em{time-stepping algorithm}, but also mechanisms for \em{error control} and for amending the step size.}

@@ -1,0 +1,14 @@
+\title{The Peano kernel theorem}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\lambda \in \Lambda_0} and let #{\lambda(f) \approx \sum_{i=0}^N a_i f(x_i)} be an approximation formula which is exact on #{\mathcal{P}_n}. Then the error functional #{e_\lambda} (and any other functional from #{\Lambda_0} that vanishes on #{\mathcal{P}_n}) has the integral representation}
+
+##{e_\lambda(f) = \frac{1}{n!} \int_a^b K_{e_\lambda}(t) f^{(n+1)}(t)\, dt.
+ \qquad (5.4)}
+
+\proof{
+\p{The formula follows from (5.3), where we put #{e_\lambda} instead of #{\mu}, and use the assumptions #{e_\lambda \in \Lambda_0} and #{e_\lambda(q_n) = 0}.}
+}

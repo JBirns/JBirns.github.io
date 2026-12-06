@@ -1,0 +1,20 @@
+\title{Triangular matrices}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An \em{upper triangular} matrix #{U} has #{u_{ij} = 0} if #{i > j}. Then #{\det U = \prod u_{ii}}. Also, we can solve #{U\boldsymbol{x} = \boldsymbol{y}} by the so-called \em{back-substitution}}
+
+##{x_n = y_n / u_{nn}, \qquad x_i = \Bigl(y_i - \sum_{j=i+1}^n u_{ij} x_j\Bigr) \Big / u_{ii}, \qquad i = n-1, \dots, 1.}
+
+\p{Similarly, a \em{lower triangular} matrix #{L} (such that #{\ell_{ij} = 0} if #{i < j}) allows us to solve #{L\boldsymbol{y} = \boldsymbol{b}} directly by the \em{forward substitution}. Hence, if we manage to factorise #{A} as}
+
+##{A = LU,}
+
+\p{then solution of the system #{A\boldsymbol{x} = \boldsymbol{b}} can be split into two cases}
+
+##{A\boldsymbol{x} = L\underbrace{U\boldsymbol{x}}_{\boldsymbol{y}} = \boldsymbol{b} \quad \Rightarrow \quad \text{(1) } L\boldsymbol{y} = \boldsymbol{b}, \quad \text{(2) } U\boldsymbol{x} = \boldsymbol{y},
+ \qquad (12.2)}
+
+\p{both being solved sufficiently easily, as we have seen.}

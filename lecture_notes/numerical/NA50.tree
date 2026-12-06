@@ -1,0 +1,7 @@
+\title{Geometric picture}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{This corollary has a clear geometrical visualisation. If we denote the columns of #{A} as #{(\boldsymbol{a}_j)_{j=1}^n}, then the least squares problem is the problem of finding the value #{\min_{\boldsymbol{c}} \bigl\Vert \sum_{j=1}^n c_j \boldsymbol{a}_j - \boldsymbol{y}\bigr\Vert }, which is the minimum of the Euclidean distance between a given vector #{\boldsymbol{y}} and vectors in the plane #{\mathcal{A} := \operatorname{span}(\boldsymbol{a}_j)}. Geometrically it is clear that this minimum is attained when #{\boldsymbol{a}^* = \sum_{j=1}^n c_j^* \boldsymbol{a}_j = A\boldsymbol{c}^*} is the foot of the perpendicular from #{\boldsymbol{y}} onto the plane #{\mathcal{A}}, i.e. when #{\boldsymbol{y} - \sum c_j \boldsymbol{a}_j = \boldsymbol{y} - A\boldsymbol{c}^*} is orthogonal to all vectors #{\boldsymbol{a}_j} (columns of #{A}).}

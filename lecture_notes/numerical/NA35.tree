@@ -1,0 +1,13 @@
+\title{Orthogonal matrices}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An orthogonal matrix #{Q} satisfies #{Q^T Q = I}, i.e. #{Q^{-1} = Q^T}, so that a solution to #{Q\boldsymbol{x} = \boldsymbol{y}} is simply #{\boldsymbol{x} = Q^T \boldsymbol{y}}. If}
+
+##{A = QR}
+
+\p{where #{Q} is orthogonal and #{R} is upper triangular, then again one can solve the system #{A\boldsymbol{x} = \boldsymbol{b}} in two simple steps}
+
+##{A\boldsymbol{x} = QR\boldsymbol{x} = \boldsymbol{b} \quad \Rightarrow \quad \text{(1) } Q\boldsymbol{y} = \boldsymbol{b}, \quad \text{(2) } R\boldsymbol{x} = \boldsymbol{y}.}

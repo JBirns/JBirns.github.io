@@ -1,0 +1,14 @@
+\title{The cost for band matrices}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{(Question 5.) In the case of a banded #{A}, we need just}
+
+\ol{
+\li{#{\mathcal{O}(nr^2)} operations to factorise and}
+\li{#{\mathcal{O}(nr)} operations to solve a linear system (after factorisation).}
+}
+
+\p{This must be compared with #{\mathcal{O}(n^3)} and #{\mathcal{O}(n^2)} operations respectively for an #{n \times n} \em{dense} matrix. If #{r \ll n} this represents a very substantial saving!}

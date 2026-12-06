@@ -1,0 +1,7 @@
+\title{Testing positive definiteness}
+\taxon{Method}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{One can check if a symmetric matrix is positive definite by trying to form its #{LDL^T} factorisation.}

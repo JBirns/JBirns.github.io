@@ -1,0 +1,11 @@
+\title{Constructing multistep methods}
+\taxon{Technique}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A useful procedure to generate multistep methods which are convergent and of high order is as follows. According to (7.2), order #{p \ge 1} implies #{\rho(1) = 0}. Choose an arbitrary #{s}-degree polynomial #{\rho} that obeys the root condition and such that #{\rho(1) = 0}. To maximise order, we let #{\sigma} be the polynomial of degree #{s} for implicit methods (alternatively, of degree #{s-1} for explicit methods) arising from the truncation of the Taylor expansion of #{\frac{\rho(w)}{\log w}} about the point #{w = 1}. Thus, for example, for an \em{implicit method},}
+
+##{\sigma(w) = \frac{\rho(w)}{\log w} + \mathcal{O}(|w-1|^{s+1}) \quad \Leftrightarrow \quad \rho(e^z) - z\sigma(e^z) = \mathcal{O}(z^{s+2})}
+
+\p{and (7.3) implies order at least #{s+1} (for explicit methods order #{s}).}

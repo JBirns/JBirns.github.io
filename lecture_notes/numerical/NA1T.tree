@@ -1,0 +1,15 @@
+\title{Local truncation error and order}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{local truncation error} of a general numerical method #{\boldsymbol{y}_{n+1} = \varphi_h(t_n, \boldsymbol{y}_0, \dots, \boldsymbol{y}_n)} for solving (6.1) is the error of the method on the true solution, i.e. the value #{\boldsymbol{\eta}_{n+1}} such that}
+
+##{\boldsymbol{y}(t_{n+1}) = \varphi_h\bigl(t_n, \boldsymbol{y}(t_0), \boldsymbol{y}(t_1), \dots, \boldsymbol{y}(t_n)\bigr) + \boldsymbol{\eta}_{n+1}.}
+
+\p{The \em{order} of the method is the largest integer #{p \ge 0} such that}
+
+##{\boldsymbol{\eta}_{n+1} = \mathcal{O}(h^{p+1})}
+
+\p{for all #{h > 0}, #{n \ge 0} and all sufficiently smooth functions #{\boldsymbol{f}} in (6.1). Note that, unless #{p \ge 1}, the method is an unsuitable approximation to (6.1): in particular, #{p \ge 1} is necessary for convergence.}

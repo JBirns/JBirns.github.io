@@ -1,0 +1,77 @@
+\title{Error of approximation}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Given a linear functional #{\lambda} and an approximation formula #{\lambda(f) \approx \sum_{i=0}^N a_i f(x_i)}, we are interested in the error (which is a linear functional as well)}
+
+##{e_\lambda(f) := \lambda(f) - \sum_{i=0}^N a_i f(x_i).}
+
+\p{If #{\lambda} acts on #{f \in C^{n+1}[a,b]}, then it is natural to seek an estimate in terms of #{\Vert f^{(n+1)}\Vert _\infty}, i.e.}
+
+##{|e_\lambda(f)| \le c_\lambda \Vert f^{(n+1)}\Vert _\infty, \qquad \forall f \in C^{n+1}[a,b].
+ \qquad (5.1)}
+
+\p{Since #{f^{(n+1)} \equiv 0} on #{\mathcal{P}_n}, such an estimate can exist only if}
+
+##{e_\lambda(f) = 0 \quad \text{on } \mathcal{P}_n,}
+
+\p{i.e. the approximation formula \em{must be exact on #{\mathcal{P}_n}} (e.g. it can be interpolating of degree #{n}).}
+
+\p{If (5.1) holds with some #{c_\lambda} and moreover, for any #{\epsilon > 0}, there is an #{f_\epsilon \in C^{n+1}[a,b]} such that}
+
+##{|e_\lambda(f_\epsilon)| > (c_\lambda - \epsilon)\, \Vert f_\epsilon^{(n+1)}\Vert _\infty,}
+
+\p{then the constant #{c_\lambda} in inequality (5.1) is called \em{least} or \em{sharp}. The next section gives a general approach to obtaining \em{sharp} estimates for the error functionals #{e_\lambda} that vanish on #{\mathcal{P}_n}.}
+
+\p{\strong{The Peano kernel theorem}}
+
+\p{Our point of departure is the \em{Taylor formula with an integral remainder term},}
+
+##{f(x) = \sum_{i=0}^n \frac{1}{i!} (x-a)^i f^{(i)}(a) + \frac{1}{n!} \int_a^x (x-t)^n f^{(n+1)}(t)\, dt,
+ \qquad (5.2)}
+
+\p{where the sum is the \em{Taylor polynomial} #{q_n} to #{f} (at the point #{a}). One can verify (5.2) by integration by parts. It is standard to write the remainder in the slightly different form, which makes the range of integration independent of #{x}:}
+
+##{R(x) = \frac{1}{n!} \int_a^b (x-t)_+^n f^{(n+1)}(t)\, dt, \qquad \text{with} \quad (x-t)_+^n := \bigl(\max\lbrace x-t, 0\rbrace \bigr)^n.}
+
+\p{Let #{\mu} be a linear functional on #{C^{n+1}}. Then}
+
+##{\mu(f) = \mu(q_n) + \mu(R) = \mu(q_n) + \frac{1}{n!}\, \mu\Bigl(\int_a^b (x-t)_+^n f^{(n+1)}(t)\, dt\Bigr).}
+
+\p{Let us put formally #{\mu} under the integration sign (that is, exchange the action of #{\mu} and of #{\int_a^b}), so that, for any \em{fixed} value of #{t}, it will act on the function}
+
+##{g_t(\bullet) := (\bullet - t)_+^n,}
+
+\p{a function, say, of #{x} which (for a given #{t}) is defined as #{g_t(x) := (x-t)_+^n}, #{x \in [a,b]}. To each value #{t \in \mathbb{R}} there corresponds a value #{\mu(g_t) \in \mathbb{R}}, thus we have a function}
+
+##{K_\mu(t) := \mu(g_t) := \mu\bigl((\bullet - t)_+^n\bigr), \qquad t \in \mathbb{R}.}
+
+\p{It is called the \em{Peano kernel} of the functional #{\mu}. So, formally, we may write}
+
+##{\mu(f) = \mu(q_n) + \frac{1}{n!} \int_a^b K_\mu(t) f^{(n+1)}(t)\, dt.
+ \qquad (5.3)}
+
+\transclude{NA1E}
+
+\transclude{NA1F}
+
+\transclude{NA1G}
+
+\p{\strong{Sharp error bounds}}
+
+\transclude{NA1H}
+
+\transclude{NA1I}
+
+\p{Finally, here are two general results on the sharp constants in numerical integration and numerical differentiation.}
+
+\transclude{NA1J}
+
+\transclude{NA1K}
+
+\p{\strong{Examples}}
+
+\transclude{NA1L}
+
+\transclude{NA1M}

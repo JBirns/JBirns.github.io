@@ -1,0 +1,18 @@
+\title{Chebyshev recurrence}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The Chebyshev polynomials #{T_n} satisfy the recurrence relation}
+
+##{\begin{aligned}
+T_0(x) &\equiv 1, \quad T_1(x) = x, \qquad (2.4) \\
+T_{n+1}(x) &= 2x T_n(x) - T_{n-1}(x), \quad n \ge 1. \qquad (2.5)
+\end{aligned}}
+
+\p{In particular, #{T_n} is indeed an algebraic polynomial of degree #{n} with the leading coefficient #{2^{n-1}}.}
+
+\proof{
+\p{Expressions (2.4) are straightforward; the recurrence follows via the substitution #{x = \cos\theta} into the identity #{\cos(n+1)\theta + \cos(n-1)\theta = 2\cos\theta\cos n\theta}.}
+}

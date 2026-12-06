@@ -1,0 +1,7 @@
+\title{Reordering to reduce fill-in}
+\taxon{Method}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{\ref{NA3Y} suggests that for a factorisation of a sparse but not nicely structured matrix #{A} one might try to reorder its rows and columns by a preliminary calculation so that many of the zero elements become leading zero elements in rows and columns, thus reducing the fill-in in #{L} and #{U}.}

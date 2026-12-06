@@ -1,0 +1,15 @@
+\title{Pythagoras}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{By orthogonality of #{Q_k}, the norm of the extremal #{p^*} is equal to}
+
+##{\Vert p^*\Vert ^2 = \Bigl\Vert \sum_{k=0}^n c_k^* Q_k\Bigr\Vert ^2 = \sum_{k=0}^n |c_k^*|^2 \Vert Q_k\Vert ^2 = \sum_{k=0}^n \frac{(f, Q_k)^2}{\Vert Q_k\Vert ^2},}
+
+\p{hence formula (3.5) takes the form}
+
+##{\Vert f - p^*\Vert ^2 = \Vert f\Vert ^2 - \Vert p^*\Vert ^2,}
+
+\p{which is reminiscent of the Pythagoras theorem.}

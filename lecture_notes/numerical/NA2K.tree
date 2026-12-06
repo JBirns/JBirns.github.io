@@ -1,0 +1,14 @@
+\title{General Runge–Kutta method}
+\taxon{Method}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A general #{s}-stage \em{Runge–Kutta method} is}
+
+##{\begin{aligned}
+\boldsymbol{k}_i &= \boldsymbol{f}\Bigl(t_n + c_i h, \boldsymbol{y}_n + h \sum_{j=1}^s a_{ij} \boldsymbol{k}_j\Bigr), \qquad i = 1, \dots, s, \\
+\boldsymbol{y}_{n+1} &= \boldsymbol{y}_n + h \sum_{i=1}^s b_i \boldsymbol{k}_i.
+\end{aligned}}
+
+\p{The explicit RK method corresponds to the case when #{a_{ij} = 0} for #{i \le j}. Otherwise, an RK method is \em{implicit}.}

@@ -1,0 +1,24 @@
+\title{Linear systems}
+\taxon{Problem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The basic problem of numerical analysis is: solve}
+
+##{A\boldsymbol{x} = \boldsymbol{b}.
+ \qquad (12.1)}
+
+\p{The formula}
+
+##{\det A = \sum_\sigma (-1)^{\operatorname{sgn}\sigma} a_{1,\sigma(1)} a_{2,\sigma(2)} \cdots a_{n,\sigma(n)}}
+
+\p{gives an opportunity to solve (12.1) explicitly by Cramer’s rule with the small detail that it costs #{n!} multiplications. Given a computer with #{10^9} flops/sec, this way of solving an #{n \times n} system will take}
+
+\ol{
+\li{#{n = 10}: #{t = 10^{-4}} sec;}
+\li{#{n = 20}: #{t = 17} min;}
+\li{#{n = 30}: #{t = 400\,000} years.}
+}
+
+\p{Thus we have to look at methods from a more constructive and practical point of view.}

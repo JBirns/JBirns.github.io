@@ -1,0 +1,7 @@
+\title{Positive definite}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A matrix #{A} is called \em{(symmetric) positive definite} (SPD-matrix) if #{\boldsymbol{x}^T A \boldsymbol{x} > 0} for all #{\boldsymbol{x} \ne \boldsymbol{0}} and #{A = A^T}.}

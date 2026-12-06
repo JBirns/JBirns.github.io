@@ -1,0 +1,24 @@
+\title{Classical orthogonal polynomials}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Classical examples of orthogonal (non-monic) polynomials include}
+
+##{\begin{array}{l|c|c}
+\text{Name} & \text{Interval} & \text{Weight function} \\ \hline
+\text{Legendre } P_n & \lbrack -1,1\rbrack  & w\lparen x\rparen  \equiv 1 \\
+\text{Chebyshev } T_n & \lbrack -1,1\rbrack  & w\lparen x\rparen  = \lparen 1-x^2\rparen ^{-1/2} \\
+\text{Laguerre } L_n & \lbrack 0,\infty\rparen  & w\lparen x\rparen  = e^{-x} \\
+\text{Hermite } H_n & \lparen -\infty,\infty\rparen  & w\lparen x\rparen  = e^{-x^2}
+\end{array}}
+
+\p{with recurrences}
+
+##{\begin{aligned}
+\text{Legendre:} \quad & (n+1)P_{n+1}(x) = (2n+1)xP_n(x) - nP_{n-1}(x), \\
+\text{Chebyshev:} \quad & T_{n+1}(x) = 2xT_n(x) - T_{n-1}(x), \\
+\text{Laguerre:} \quad & (n+1)L_{n+1}(x) = (2n+1-x)L_n(x) - nL_{n-1}(x), \\
+\text{Hermite:} \quad & H_{n+1}(x) = 2xH_n(x) - 2nH_{n-1}(x).
+\end{aligned}}

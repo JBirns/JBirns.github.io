@@ -1,0 +1,22 @@
+\title{Order via #{\rho} and #{\sigma}}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The multistep method (7.1) is of order #{p \ge 1} if and only if}
+
+##{\rho(e^z) - z\sigma(e^z) = \mathcal{O}(z^{p+1}), \qquad z \to 0.
+ \qquad (7.3)}
+
+\proof{
+\p{Expanding again into Taylor series,}
+
+##{\begin{aligned}
+\rho(e^z) - z\sigma(e^z) &= \sum_{m=0}^s a_m e^{mz} - z \sum_{m=0}^s b_m e^{mz} \\ &= \sum_{m=0}^s a_m \sum_{k=0}^\infty \frac{1}{k!} m^k z^k - z \sum_{m=0}^s b_m \sum_{k=0}^\infty \frac{1}{k!} m^k z^k \\
+&= \sum_{k=0}^\infty \frac{z^k}{k!} \sum_{m=0}^s m^k a_m - \sum_{k=1}^\infty \frac{z^k}{(k-1)!} \sum_{m=0}^s m^{k-1} b_m \\
+&= \Bigl(\sum_{m=0}^s a_m\Bigr) + \sum_{k=1}^\infty \frac{z^k}{k!} \Bigl(\sum_{m=0}^s m^k a_m - k \sum_{m=0}^s m^{k-1} b_m\Bigr).
+\end{aligned}}
+
+\p{The theorem follows from (7.2).}
+}

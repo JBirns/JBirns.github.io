@@ -1,0 +1,20 @@
+\title{Forward and back substitutions}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Then the solution to the system}
+
+##{A\boldsymbol{x} = \boldsymbol{b}, \qquad \boldsymbol{b} = [3, -2, 2, 0]^T}
+
+\p{proceeds in two steps}
+
+##{A\boldsymbol{x} = L\underbrace{U\boldsymbol{x}}_{\boldsymbol{y}} = \boldsymbol{b} \quad \Rightarrow \quad \text{(1) } L\boldsymbol{y} = \boldsymbol{b}, \quad \text{(2) } U\boldsymbol{x} = \boldsymbol{y}.}
+
+\ol{
+\li{\p{Forward substitution (solving from the top down):}
+##{\begin{bmatrix} 1 & & & \\ -2 & 1 & & \\ 3 & -1 & 1 & \\ -4 & 2 & -1 & 1 \end{bmatrix} \begin{bmatrix} y_1 \\ y_2 \\ y_3 \\ y_4 \end{bmatrix} = \begin{bmatrix} 3 \\ -2 \\ 2 \\ 0 \end{bmatrix} \quad \Rightarrow \quad \boldsymbol{y} = \begin{bmatrix} 3 \\ 4 \\ -3 \\ 1 \end{bmatrix}.}}
+\li{\p{Back substitution (solving from the bottom up):}
+##{\begin{bmatrix} -3 & 2 & 3 & -1 \\ & 2 & 0 & -2 \\ & & 1 & 4 \\ & & & -1 \end{bmatrix} \begin{bmatrix} x_1 \\ x_2 \\ x_3 \\ x_4 \end{bmatrix} = \begin{bmatrix} 3 \\ 4 \\ -3 \\ 1 \end{bmatrix} \quad \Rightarrow \quad \boldsymbol{x} = \begin{bmatrix} 1 \\ 1 \\ 1 \\ -1 \end{bmatrix}.}}
+}

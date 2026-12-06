@@ -1,0 +1,7 @@
+\title{One-step method}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A one-step method for solving (6.1) is a map #{\boldsymbol{y}_{n+1} = \varphi(t_n, \boldsymbol{y}_n)}, i.e. an algorithm which allows #{\boldsymbol{y}_{n+1}} to depend only on #{t_n}, #{\boldsymbol{y}_n}, #{h} and #{\boldsymbol{f}}.}

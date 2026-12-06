@@ -1,0 +1,11 @@
+\title{Generalised Rolle}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{g \in C^k[a,b]} is zero at #{k + \ell} distinct points, then #{g^{(k)}} has at least #{\ell} distinct zeros in #{[a,b]}.}
+
+\proof{
+\p{By Rolle’s theorem, if #{\phi \in C^1} is zero at two points, then #{\phi'} is zero at an intermediate point. So, we deduce that #{g'} vanishes at least at #{(k-1)+\ell} distinct points. Next, applying Rolle to #{g'}, we conclude that #{g''} vanishes at #{(k-2)+\ell} points, and so on.}
+}

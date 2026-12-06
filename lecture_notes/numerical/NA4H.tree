@@ -1,0 +1,11 @@
+\title{QR by Givens rotations}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For any matrix #{A}, there exist Givens matrices #{\Omega^{[p,q]}} such that}
+
+##{R := \bigl(\Omega^{[m-1,m]}\bigr) \cdots \bigl(\Omega^{[2,m]} \cdots \Omega^{[2,3]}\bigr) \bigl(\Omega^{[1,m]} \cdots \Omega^{[1,3]} \Omega^{[1,2]}\bigr) A}
+
+\p{is an upper triangular matrix.}

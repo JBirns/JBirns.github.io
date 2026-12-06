@@ -1,0 +1,9 @@
+\title{Strictly diagonally dominant}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A matrix #{A} is called \em{strictly diagonally dominant} (by rows) if}
+
+##{|a_{ii}| > \sum_{j \ne i} |a_{ij}| \quad \text{for all } i, \qquad \text{e.g.} \quad A = \begin{bmatrix} 6 & -2 & 1 \\ 1 & 4 & 2 \\ 2 & 1 & -5 \end{bmatrix}.}

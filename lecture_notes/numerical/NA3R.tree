@@ -1,0 +1,13 @@
+\title{A positive definite matrix}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The matrix below is positive definite.}
+
+##{\begin{bmatrix} 2 & 6 & -2 \\ 6 & 21 & 0 \\ -2 & 0 & 16 \end{bmatrix} \to \begin{bmatrix} 2 & 6 & -2 \\ 3 & 3 & 6 \\ -1 & 6 & 14 \end{bmatrix} \to \begin{bmatrix} 2 & 6 & -2 \\ 3 & 3 & 6 \\ -1 & 2 & 2 \end{bmatrix}}
+
+##{\Rightarrow \quad L = \begin{bmatrix} 1 & & \\ 3 & 1 & \\ -1 & 2 & 1 \end{bmatrix}, \quad D = \begin{bmatrix} 2 & & \\ & 3 & \\ & & 2 \end{bmatrix}.}
+
+\p{The only application of this method is during exams. Normally, we know whether the matrix in question is positive definite by some a priori reasons. Say, a Gram matrix with #{a_{ij} = [\boldsymbol{x}^{(i)}]^T \boldsymbol{x}^{(j)}}, where vectors #{\boldsymbol{x}^{(i)}} are linearly independent, is positive definite.}

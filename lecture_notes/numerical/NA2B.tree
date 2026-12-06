@@ -1,0 +1,11 @@
+\title{Two-step BDF}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For #{s = 2}, we obtain #{\frac32 \boldsymbol{y}_{n+2} - 2\boldsymbol{y}_{n+1} + \frac12 \boldsymbol{y}_n = h\boldsymbol{f}_{n+2}}, or with the standard normalisation}
+
+##{\boldsymbol{y}_{n+2} - \tfrac43 \boldsymbol{y}_{n+1} + \tfrac13 \boldsymbol{y}_n = \tfrac23 h\boldsymbol{f}_{n+2}.}
+
+\p{\em{Warning.} We cannot take it for granted that BDF methods are convergent (i.e. that #{\rho(w)} in (8.2) satisfies the root condition). In fact, this is the case if and only if #{s \le 6}, thus they cannot be used outside this range.}

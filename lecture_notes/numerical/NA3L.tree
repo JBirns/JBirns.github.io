@@ -1,0 +1,11 @@
+\title{Singular #{U}}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Both theorems are for the LU factorisation with a \em{nonsingular} #{U}. If we required only #{\ell_{ii} = 1}, then \em{some} singular matrices #{A} may be LU factorised, and in many ways:}
+
+##{\begin{bmatrix} 0 & 1 \\ 0 & 1 \end{bmatrix} = \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix} \begin{bmatrix} 0 & 1 \\ 0 & 1 \end{bmatrix} = \begin{bmatrix} 1 & 0 \\ \frac12 & 1 \end{bmatrix} \begin{bmatrix} 0 & 1 \\ 0 & \frac12 \end{bmatrix}.}
+
+\p{(See Question 3 about LU factorisation with arbitrary #{U}.) There is no LU factorisation (whatsoever) for regular but not strictly regular matrices, e.g. for #{\begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}}. On the other hand, \em{every} regular matrix #{A} admits an LU factorisation with pivoting, i.e. for every nonsingular matrix #{A} there exists a permutation matrix #{P} such that #{PA = LU}.}

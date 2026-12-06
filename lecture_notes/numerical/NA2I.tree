@@ -1,0 +1,43 @@
+\title{Explicit Runge–Kutta methods}
+\taxon{Method}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose that we wish to solve the ODE #{y' = f(t)}, with #{y(0) = y_0}. The exact solution is #{y(t_{n+1}) = y(t_n) + \int_{t_n}^{t_{n+1}} f(t)\, dt} and we can approximate the integral by the quadrature (9.1) scaling it to the interval #{[t_n, t_{n+1}]}. In that way, we obtain the time-stepping scheme}
+
+##{y_{n+1} = y_n + h \sum_{i=1}^s b_i f(t_n + c_i h), \qquad h = t_{n+1} - t_n.}
+
+\p{Can we generalise this to genuine ODEs of the form #{\boldsymbol{y}' = \boldsymbol{f}(t, \boldsymbol{y})}? Formally, #{\boldsymbol{y}(t_{n+1}) = \boldsymbol{y}(t_n) + \int_{t_n}^{t_{n+1}} \boldsymbol{f}(t, \boldsymbol{y}(t))\, dt}, and this can be approximated as before by}
+
+##{\boldsymbol{y}_{n+1} = \boldsymbol{y}_n + h \sum_{i=1}^s b_i \boldsymbol{f}\bigl(t_n + c_i h, \boldsymbol{y}(t_n + c_i h)\bigr),
+ \qquad (9.2)}
+
+\p{except that, of course, the vectors #{\boldsymbol{y}(t_n + c_i h)} are unknown. But they can be approximated by another quadrature using approximate values of #{\boldsymbol{y}(t_n + c_j h)} obtained earlier:}
+
+##{\boldsymbol{y}(t_n + c_i h) = \boldsymbol{y}(t_n) + \int_{t_n}^{t_n + c_i h} \boldsymbol{f}(t, \boldsymbol{y}(t))\, dt \approx \boldsymbol{y}(t_n) + h \sum_{j=1}^{i-1} a_{ij} \boldsymbol{f}\bigl(t_n + c_j h, \boldsymbol{y}(t_n + c_j h)\bigr),}
+
+\p{so that applying #{\boldsymbol{f}} to both sides of this formula we obtain}
+
+##{\boldsymbol{f}\bigl(t_n + c_i h, \boldsymbol{y}(t_n + c_i h)\bigr) \approx \boldsymbol{f}\Bigl(t_n + c_i h, \boldsymbol{y}(t_n) + h \sum_{j=1}^{i-1} a_{ij} \boldsymbol{f}\bigl(t_n + c_j h, \boldsymbol{y}(t_n + c_j h)\bigr)\Bigr).
+ \qquad (9.3)}
+
+\p{Finally, from (9.2)–(9.3), letting #{\boldsymbol{k}_i \approx \boldsymbol{f}\bigl(t_n + c_i h, \boldsymbol{y}(t_n + c_i h)\bigr)}, we arrive at the general form of an \em{#{s}-stage explicit Runge–Kutta method} (RK):}
+
+##{\begin{aligned}
+\boldsymbol{k}_i &= \boldsymbol{f}\Bigl(t_n + c_i h, \boldsymbol{y}_n + h \sum_{j=1}^{i-1} a_{ij} \boldsymbol{k}_j\Bigr), \qquad i = 1, \dots, s, \\
+\boldsymbol{y}_{n+1} &= \boldsymbol{y}_n + h \sum_{i=1}^s b_i \boldsymbol{k}_i.
+\end{aligned}}
+
+\p{Here are the same formulae with more details:}
+
+##{\begin{aligned}
+\boldsymbol{k}_1 &= \boldsymbol{f}(t_n, \boldsymbol{y}_n), & c_1 &= 0, \\
+\boldsymbol{k}_2 &= \boldsymbol{f}(t_n + c_2 h, \boldsymbol{y}_n + h a_{21} \boldsymbol{k}_1), & c_2 &= a_{21}, \\
+\boldsymbol{k}_3 &= \boldsymbol{f}\bigl(t_n + c_3 h, \boldsymbol{y}_n + h(a_{31} \boldsymbol{k}_1 + a_{32} \boldsymbol{k}_2)\bigr), & c_3 &= a_{31} + a_{32}, \\
+&\; \; \vdots & &\; \; \vdots \\
+\boldsymbol{k}_s &= \boldsymbol{f}\Bigl(t_n + c_s h, \boldsymbol{y}_n + h \sum_{j=1}^{s-1} a_{sj} \boldsymbol{k}_j\Bigr), & c_s &= \sum_{j=1}^{s-1} a_{sj}, \\
+\boldsymbol{y}_{n+1} &= \boldsymbol{y}_n + h \sum_{i=1}^s b_i \boldsymbol{k}_i, & \textstyle\sum b_i &= 1.
+\end{aligned}}
+
+\p{Here, the equalities #{c_i = \sum_{j=1}^{i-1} a_{ij}} (as well as #{\sum b_i = 1}) simply say that the quadratures are exact on constants: a reasonable (although not necessary for #{a_{ij}}) requirement. A more sophisticated choice of the RK coefficients #{a_{ij}} is motivated in the first instance by order considerations.}

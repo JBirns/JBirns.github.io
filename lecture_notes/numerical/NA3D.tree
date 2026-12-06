@@ -1,0 +1,7 @@
+\title{LU and Gaussian elimination}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{At the #{k}-th step of the LU-algorithm the multipliers #{\ell_{ik}} are chosen so that the outcome of the operation #{A^{(k)} = A^{(k-1)} - \boldsymbol{\ell}_k \boldsymbol{u}_k^T} is that the #{k}th column of #{A^{(k)}} is zero. This is equivalent to Gaussian elimination of the unknown #{x_k} from the system #{A\boldsymbol{x} = \boldsymbol{b}}. The only yet important difference between LU and Gaussian elimination is that we do not consider the right-hand side #{\boldsymbol{b}} until the factorisation is complete. This is useful e.g. when there are many right-hand sides, in particular if not all the #{\boldsymbol{b}}’s are known at the outset (as, say, in the multigrid method). In Gaussian elimination the solution for each new #{\boldsymbol{b}} would require #{\mathcal{O}(n^3)} computational operations, whereas with LU factorisation #{\mathcal{O}(n^3)} operations are required for the initial factorisation, but then the solution for each new #{\boldsymbol{b}} only requires #{\mathcal{O}(n^2)} operations (for back- and forward-substitutions).}

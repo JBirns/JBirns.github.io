@@ -1,0 +1,22 @@
+\title{QR by Gram–Schmidt}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{QR factorisation by Gram–Schmidt of}
+
+##{A = \begin{bmatrix} 2 & 4 & 5 \\ 1 & -1 & 1 \\ 2 & 1 & -1 \end{bmatrix}.}
+
+##{\begin{aligned}
+r_{11} &= \Vert \boldsymbol{a}_1\Vert  = 3, & \boldsymbol{q}_1 &= \boldsymbol{a}_1 / r_{11} = \tfrac13 \begin{bmatrix} 2 \\ 1 \\ 2 \end{bmatrix}; \\
+r_{12} &= (\boldsymbol{q}_1, \boldsymbol{a}_2) = 3, & \boldsymbol{b}_2 &= \boldsymbol{a}_2 - r_{12} \boldsymbol{q}_1 = \begin{bmatrix} 4 \\ -1 \\ 1 \end{bmatrix} - 3 \cdot \tfrac13 \begin{bmatrix} 2 \\ 1 \\ 2 \end{bmatrix} = \begin{bmatrix} 2 \\ -2 \\ -1 \end{bmatrix}, \\
+r_{22} &= \Vert \boldsymbol{b}_2\Vert  = 3, & \boldsymbol{q}_2 &= \boldsymbol{b}_2 / r_{22} = \tfrac13 \begin{bmatrix} 2 \\ -2 \\ -1 \end{bmatrix}; \\
+r_{13} &= (\boldsymbol{q}_1, \boldsymbol{a}_3) = 3, & r_{23} &= (\boldsymbol{q}_2, \boldsymbol{a}_3) = 3, \\
+& & \boldsymbol{b}_3 &= \boldsymbol{a}_3 - r_{13} \boldsymbol{q}_1 - r_{23} \boldsymbol{q}_2 \\ & & &= \begin{bmatrix} 5 \\ 1 \\ -1 \end{bmatrix} - 3 \cdot \tfrac13 \begin{bmatrix} 2 \\ 1 \\ 2 \end{bmatrix} - 3 \cdot \tfrac13 \begin{bmatrix} 2 \\ -2 \\ -1 \end{bmatrix} = \begin{bmatrix} 1 \\ 2 \\ -2 \end{bmatrix}, \\
+r_{33} &= \Vert \boldsymbol{b}_3\Vert  = 3, & \boldsymbol{q}_3 &= \boldsymbol{b}_3 / r_{33} = \tfrac13 \begin{bmatrix} 1 \\ 2 \\ -2 \end{bmatrix}.
+\end{aligned}}
+
+\p{So,}
+
+##{A = \begin{bmatrix} 2 & 4 & 5 \\ 1 & -1 & 1 \\ 2 & 1 & -1 \end{bmatrix} = \underbrace{\frac13 \begin{bmatrix} 2 & 2 & 1 \\ 1 & -2 & 2 \\ 2 & -1 & -2 \end{bmatrix}}_{Q} \cdot \underbrace{\begin{bmatrix} 3 & 3 & 3 \\ & 3 & 3 \\ & & 3 \end{bmatrix}}_{R}.}

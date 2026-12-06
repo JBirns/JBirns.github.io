@@ -1,0 +1,11 @@
+\title{Normal equations}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Thus, we may find the optimal #{\boldsymbol{c}^*} by solving the #{n \times n} system}
+
+##{A^T A\boldsymbol{c}^* = A^T \boldsymbol{y}.}
+
+\p{This system is called the \em{normal} equations, #{A^T A} is the \em{Gram} matrix, and #{\boldsymbol{c}^*} is the \em{normal} solution.}

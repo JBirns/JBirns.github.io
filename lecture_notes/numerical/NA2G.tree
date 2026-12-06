@@ -1,0 +1,20 @@
+\title{Runge–Kutta methods}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\transclude{NA2H}
+
+\transclude{NA2I}
+
+\p{\strong{Order of Runge–Kutta methods}}
+
+\transclude{NA2J}
+
+\transclude{NA2K}
+
+\transclude{NA2L}
+
+\transclude{NA2M}
+
+\p{Thus, the highest order of an #{s}-stage implicit RK method is #{2s}; it corresponds to collocation at zeros of the Legendre polynomial (Gauss–Legendre RK method). Construction of explicit methods with high order is a kind of art.}

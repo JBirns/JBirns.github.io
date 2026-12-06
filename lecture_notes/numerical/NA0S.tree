@@ -1,0 +1,11 @@
+\title{Recurrence for non-monic polynomials}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{(Q_k)} have leading coefficients #{(\alpha_k)}, then the recurrence takes the form}
+
+##{Q_{n+1}(x) = \frac{\alpha_{n+1}}{\alpha_n}(x - a_n) Q_n(x) - \frac{\alpha_{n+1}\alpha_{n-1}}{\alpha_n^2}\, b_n Q_{n-1}(x), \qquad n = 0, 1, \dots}
+
+\p{and, with an appropriate choice of #{(\alpha_k)}, may become very simple.}

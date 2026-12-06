@@ -1,0 +1,20 @@
+\title{Divided difference table}
+\taxon{Method}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The recursive formula (1.5) allows for fast evaluation of the \em{divided difference table}}
+
+##{\begin{array}{c|lllll}
+x_i & f[\ast] = f(\ast) & f[\ast,\ast] & f[\ast,\ast,\ast] & f[\ast,\ast,\ast,\ast] \\ \hline
+x_0 & \to f[x_0] \searrow & & & \\
+ & & f[x_0,x_1] \searrow & & \\
+x_1 & \to f[x_1] \nearrow\searrow & & f[x_0,x_1,x_2] \searrow & \\
+ & & f[x_1,x_2] \nearrow\searrow & & f[x_0,x_1,x_2,x_3] \\
+x_2 & \to f[x_2] \nearrow\searrow & & f[x_1,x_2,x_3] \nearrow & \\
+ & & f[x_2,x_3] \nearrow & & \\
+x_3 & \to f[x_3] \nearrow & & &
+\end{array}}
+
+\p{This can be done in #{\mathcal{O}(n^2)} operations and the outcome is the numbers #{\lbrace f[x_0, \dots, x_k]\rbrace _{k=0}^n} at the head of the columns which can be used in the Newton form (1.4).}

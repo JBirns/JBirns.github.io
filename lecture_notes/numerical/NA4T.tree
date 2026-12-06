@@ -1,0 +1,9 @@
+\title{Practical computation}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For practical computations notice the following. For a matrix #{B}, respectively a vector #{\boldsymbol{x}}, one should compute the products #{H_{\boldsymbol{u}} B} and #{H_{\boldsymbol{u}} \boldsymbol{x}} as}
+
+##{H_{\boldsymbol{u}} B = B - \frac{2}{\Vert \boldsymbol{u}\Vert ^2} \boldsymbol{u}(\boldsymbol{u}^T B), \qquad H_{\boldsymbol{u}} \boldsymbol{x} = \boldsymbol{x} - 2\frac{\boldsymbol{u}^T \boldsymbol{x}}{\Vert \boldsymbol{u}\Vert ^2} \boldsymbol{u}.}

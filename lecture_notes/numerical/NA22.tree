@@ -1,0 +1,19 @@
+\title{The 2-step Adams–Bashforth method}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The 2-step \em{Adams–Bashforth method} is}
+
+##{\boldsymbol{y}_{n+2} - \boldsymbol{y}_{n+1} = h\bigl[\tfrac32 \boldsymbol{f}_{n+1} - \tfrac12 \boldsymbol{f}_n\bigr].
+ \qquad (7.4)}
+
+\p{Therefore #{\rho(w) = w^2 - w}, #{\sigma(w) = \frac32 w - \frac12} and}
+
+##{\begin{aligned}
+\rho(e^z) - z\sigma(e^z) &= \bigl[1 + 2z + 2z^2 + \tfrac43 z^3\bigr] - \bigl[1 + z + \tfrac12 z^2 + \tfrac16 z^3\bigr] \\ &\quad - \tfrac32 z\bigl[1 + z + \tfrac12 z^2\bigr] + \tfrac12 z + \mathcal{O}(z^4) \\
+&= \tfrac{5}{12} z^3 + \mathcal{O}(z^4).
+\end{aligned}}
+
+\p{Hence the method is of order #{2}.}

@@ -1,0 +1,11 @@
+\title{The LU factorisation of a matrix}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{By the \em{LU factorisation} of a (nonsingular) matrix #{A} we understand a representation of #{A} as a product}
+
+##{A = LU,}
+
+\p{where #{L} is a lower triangular matrix with unit diagonal and #{U} is a nonsingular upper triangular matrix.}

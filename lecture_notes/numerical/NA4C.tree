@@ -1,0 +1,19 @@
+\title{Gram–Schmidt algorithm}
+\taxon{Algorithm}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We may put the previous construction in the following algorithm.}
+
+##{\begin{aligned}
+&\textbf{for } k = 1 \textbf{ to } n \textbf{ do} \\
+&\qquad \boldsymbol{b}_k := \boldsymbol{a}_k \\
+&\qquad \textbf{for } j = 1 \textbf{ to } k-1 \textbf{ do} \qquad\qquad \text{void if } k = 1 \\
+&\qquad\qquad r_{jk} := (\boldsymbol{q}_j, \boldsymbol{a}_k) \\
+&\qquad\qquad \boldsymbol{b}_k := \boldsymbol{b}_k - r_{jk} \boldsymbol{q}_j \\
+&\qquad \textbf{end} \\
+&\qquad r_{kk} := \sqrt{(\boldsymbol{b}_k, \boldsymbol{b}_k)} \\
+&\qquad \boldsymbol{q}_k := \boldsymbol{b}_k / r_{kk} \\
+&\textbf{end}
+\end{aligned}}

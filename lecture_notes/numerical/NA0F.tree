@@ -1,0 +1,30 @@
+\title{Interpolation error}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f \in C^{n+1}[a,b]}, and let #{p_n \in \mathcal{P}_n} interpolate #{f} at #{n+1} points #{(x_i)_{i=0}^n \in [a,b]}, and let #{\omega(x) := \prod_{i=0}^n (x - x_i)}. Then for every #{x \in [a,b]} there exists #{\xi \in [a,b]} such that}
+
+##{\boxed{f(x) - p_n(x) = \frac{1}{(n+1)!}\,\omega(x)\,f^{(n+1)}(\xi)}
+ \qquad (2.1)}
+
+\proof{
+\p{If #{x} coincides with any #{x_i} from the interpolating set, then both sides of (2.1) vanish, hence the formula trivially holds. So, we let #{x} be any other fixed point, and consider the function}
+
+##{\phi(t) := \bigl[f(t) - p(t)\bigr] - c_x\,\omega(t),}
+
+\p{with \em{some} constant #{c_x}. For \em{any} #{c_x}, #{\phi(t) = 0} at #{n+1} points #{t = x_i}, and we choose \em{particular} #{c_x} so that #{\phi(t) = 0} at #{t = x} as well, i.e.}
+
+##{c_x := \frac{f(x) - p(x)}{\omega(x)}.}
+
+\p{Then #{\phi} has #{n+2} distinct zeros and, by Rolle’s theorem, #{\phi^{(n+1)}(\xi) = 0} for some #{\xi \in [a,b]}. So,}
+
+##{0 = \phi^{(n+1)}(\xi) = \bigl[f^{(n+1)}(\xi) - p^{(n+1)}(\xi)\bigr] - c_x\,\omega^{(n+1)}(\xi) = f^{(n+1)}(\xi) - c_x\,(n+1)!,}
+
+\p{whence}
+
+##{c_x := \frac{f(x) - p(x)}{\omega(x)} = \frac{1}{(n+1)!} f^{(n+1)}(\xi),}
+
+\p{and that is the same as (2.1).}
+}

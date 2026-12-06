@@ -1,0 +1,15 @@
+\title{Zeros of orthogonal polynomials}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{Q_{n+1}} be orthogonal to all #{p_n \in \mathcal{P}_n} on #{[a,b]}. Then all the zeros of #{Q_{n+1}} are real, distinct and lie in the interval #{(a,b)}.}
+
+\proof{
+\p{Denote by #{k} the number of the sign changes of #{Q_{n+1}} in #{(a,b)} and assume that #{k \le n}. If #{k = 0} set #{p_k \equiv 1}, and if #{1 \le k \le n} set #{p_k(x) := \prod_{i=1}^k (x - t_i)} where the #{t_i}s are the points where a sign change of #{Q_{n+1}} occurs. Then #{p_k \in \mathcal{P}_k}, #{k \le n}, hence #{(Q_{n+1}, p_k) = 0}. On the other hand, by construction, #{Q_{n+1}(x) p_k(x)} does not change sign throughout #{[a,b]} and vanishes at a finite number of points, hence}
+
+##{|(Q_{n+1}, p_k)| := \Bigl|\int_a^b Q_{n+1}(x) p_k(x) w(x)\, dx\Bigr| = \int_a^b |Q_{n+1}(x) p_k(x)|\, w(x)\, dx > 0,}
+
+\p{a contradiction. Thus #{k \ge n+1} (hence #{k = n+1}) and the statement follows.}
+}

@@ -1,0 +1,16 @@
+\title{The order of the theta method}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{It follows from (6.6) and Taylor’s theorem that the local truncation error of the theta method is}
+
+##{\begin{aligned}
+\boldsymbol{y}(t_{n+1}) - \boldsymbol{y}(t_n) &- h\bigl[\theta \boldsymbol{y}'(t_n) + (1-\theta) \boldsymbol{y}'(t_{n+1})\bigr] \\
+&= \bigl[h\boldsymbol{y}'(t_n) + \tfrac12 h^2 \boldsymbol{y}''(t_n) + \tfrac16 h^3 \boldsymbol{y}'''(t_n)\bigr] \\
+&\quad - \theta h \boldsymbol{y}'(t_n) - (1-\theta) h \bigl[\boldsymbol{y}'(t_n) + h\boldsymbol{y}''(t_n) + \tfrac12 h^2 \boldsymbol{y}'''(t_n)\bigr] + \mathcal{O}(h^4) \\
+&= \bigl(\theta - \tfrac12\bigr) h^2 \boldsymbol{y}''(t_n) + \bigl(\tfrac12 \theta - \tfrac13\bigr) h^3 \boldsymbol{y}'''(t_n) + \mathcal{O}(h^4).
+\end{aligned}}
+
+\p{Therefore the theta method is of order #{1}, except that the trapezoidal rule is of order #{2}.}

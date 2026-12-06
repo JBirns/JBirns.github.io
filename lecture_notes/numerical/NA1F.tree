@@ -1,0 +1,7 @@
+\title{Exchanging #{\mu} and the integral}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{(Without proof.) If #{\mu \in \Lambda_0}, then equality (5.3) is valid (i.e. the exchange of #{\mu} and #{\int_a^b} is justified).}

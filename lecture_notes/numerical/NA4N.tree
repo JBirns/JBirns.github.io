@@ -1,0 +1,7 @@
+\title{Choosing the sign of #{\gamma}}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For calculations by hand, it is recommended to choose #{\operatorname{sgn}\gamma = \operatorname{sgn} a_1} as it leads to smaller numbers involved. However, numerically, it is the opposite choice that provides better stability.}

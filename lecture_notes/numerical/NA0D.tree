@@ -1,0 +1,20 @@
+\title{Divided differences and derivatives}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{[\bar{a}, \bar{b}]} be the smallest interval that contains #{x_0, \dots, x_k} and let #{f \in C^k[\bar{a}, \bar{b}]}. Then there exists #{\xi \in [\bar{a}, \bar{b}]} such that}
+
+##{\boxed{f[x_0, \dots, x_k] = \frac{1}{k!} f^{(k)}(\xi)}
+ \qquad (1.7)}
+
+\proof{
+\p{Let #{p \in \mathcal{P}_k} be the interpolating polynomial to #{f} on #{(x_i)}. The error function #{f - p} has at least #{k+1} zeros in #{[\bar{a}, \bar{b}]} so, by Rolle’s theorem, #{f^{(k)} - p^{(k)}} must vanish at some #{\xi \in [\bar{a}, \bar{b}]}, i.e.}
+
+##{p^{(k)}(\xi) = f^{(k)}(\xi).}
+
+\p{On the other hand, if #{p(x) = a_k x^k + (\text{lower order terms})}, then for any #{\xi}}
+
+##{p^{(k)}(\xi) = k!\, a_k =: k!\, f[x_0, \dots, x_k].}
+}

@@ -1,0 +1,7 @@
+\title{Convergence}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{T > 0} be given, and suppose that, for every #{h > 0}, a method produces the sequence #{\boldsymbol{y}_n = \boldsymbol{y}_{n,h}}, where #{0 \le n \le \lfloor T/h \rfloor}. We say that the method \em{converges} if #{\max_n \Vert \boldsymbol{y}_n - \boldsymbol{y}(t_n)\Vert  \to 0} as #{h \to 0}. It follows that if #{nh \to t} as #{h \to 0} and #{n \to \infty}, then we have convergence #{\boldsymbol{y}_{n,h} \to \boldsymbol{y}(t)} to the exact solution of (6.1), uniformly for #{t \in [0,T]}.}

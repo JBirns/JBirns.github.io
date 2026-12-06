@@ -1,0 +1,17 @@
+\title{The Chebyshev polynomials}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The Chebyshev polynomials #{T_n}, on line 2 in the table above, were introduced in Lecture 2 as}
+
+##{T_n(x) = \cos n \arccos x, \qquad x \in [-1,1],}
+
+\p{where we also proved the three-term recurrence relation. Let us show that they are indeed orthogonal with the weight #{w(x) = (1-x^2)^{-1/2}}. With the substitution #{x = \cos\theta}, #{\theta \in [0,\pi]}, we have #{T_n(x) = \cos n\theta} and}
+
+##{\begin{aligned}
+(T_n, T_m)_w &:= \int_{-1}^1 T_n(x) T_m(x) \frac{dx}{\sqrt{1-x^2}} = \int_0^\pi \cos n\theta \cos m\theta \, d\theta \\
+&= \frac12 \int_{-\pi}^\pi \cos n\theta \cos m\theta \, d\theta \\
+&= \frac14 \int_{-\pi}^\pi \bigl[\cos(n+m)\theta + \cos(n-m)\theta\bigr] \, d\theta = 0, \qquad n \ne m.
+\end{aligned}}

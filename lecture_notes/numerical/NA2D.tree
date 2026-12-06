@@ -1,0 +1,7 @@
+\title{Maximal order of multistep methods}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{There are no #{s}-step methods of order #{2s+1}. The implicit and explicit methods of order #{2s} and #{2s-1}, respectively, do exist and are unique.}

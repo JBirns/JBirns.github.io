@@ -1,0 +1,46 @@
+\title{An A-stable implicit RK method}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider the 2-stage 3rd-order method from \ref{NA2L}}
+
+##{\begin{aligned}
+\boldsymbol{k}_1 &= \boldsymbol{f}\bigl(t_n, \boldsymbol{y}_n + \tfrac14 h(\boldsymbol{k}_1 - \boldsymbol{k}_2)\bigr), \\
+\boldsymbol{k}_2 &= \boldsymbol{f}\bigl(t_n + \tfrac23 h, \boldsymbol{y}_n + \tfrac{1}{12} h(3\boldsymbol{k}_1 + 5\boldsymbol{k}_2)\bigr), \\
+\boldsymbol{y}_{n+1} &= \boldsymbol{y}_n + \tfrac14 h(\boldsymbol{k}_1 + 3\boldsymbol{k}_2).
+\end{aligned}}
+
+\p{Applying it to #{y' = \lambda y}, we have}
+
+##{\begin{aligned}
+hk_1 &= h\lambda\bigl(y_n + \tfrac14 hk_1 - \tfrac14 hk_2\bigr), \\
+hk_2 &= h\lambda\bigl(y_n + \tfrac14 hk_1 + \tfrac{5}{12} hk_2\bigr).
+\end{aligned}}
+
+\p{This is a linear system, whose solution (with #{z = \lambda h}) is}
+
+##{\begin{bmatrix} hk_1 \\ hk_2 \end{bmatrix} = \begin{bmatrix} 1 - \frac14 z & \frac14 z \\ -\frac14 z & 1 - \frac{5}{12} z \end{bmatrix}^{-1} \begin{bmatrix} zy_n \\ zy_n \end{bmatrix} = \frac{1}{\det(A)} \begin{bmatrix} 1 - \frac{5}{12} z & -\frac14 z \\ \frac14 z & 1 - \frac14 z \end{bmatrix} \begin{bmatrix} zy_n \\ zy_n \end{bmatrix}.}
+
+\p{We need #{\frac14 (hk_1 + 3hk_2) = \frac{z(1 - \frac16 z)}{\det(A)}\, y_n}, therefore}
+
+##{y_{n+1} = y_n + \tfrac14 h(k_1 + 3k_2) = \Bigl(1 + \frac{z(1 - \frac16 z)}{1 - \frac23 z + \frac16 z^2}\Bigr) y_n = \frac{1 + \frac13 z}{1 - \frac23 z + \frac16 z^2}\, y_n.}
+
+\p{Let}
+
+##{r(z) = \frac{1 + \frac13 z}{1 - \frac23 z + \frac16 z^2}.}
+
+\p{Then #{y_{n+1} = r(z) y_n}, therefore, by induction, #{y_n = r(z)^n y_0} and we deduce that}
+
+##{\mathcal{D} = \lbrace z \in \mathbb{C} : |r(z)| < 1\rbrace .}
+
+\p{We wish to prove that #{|r(z)| < 1} for every #{z \in \mathbb{C}^-}, since this is equivalent to A-stability. This will be done by a technique that can be applied to other RK methods. According to the \em{maximum modulus principle} from Complex Methods, if #{g} is analytic in a complex domain #{\Omega} then #{|g|} attains its maximum on #{\partial\Omega}. We let #{g = r}. This is a rational function, hence its only singularities are the poles #{2 \pm i\sqrt2} and #{g} is analytic in #{\Omega = \mathbb{C}^- = \lbrace z \in \mathbb{C} : \operatorname{Re} z < 0\rbrace }. Therefore, it attains its maximum modulus either at #{z = \infty} or on #{\partial\Omega = i\mathbb{R}}. Clearly, #{r(z) \to 0} as #{z \to \infty}, and}
+
+##{\text{A-stability} \quad \Leftrightarrow \quad |r(z)| < 1, \; z \in \mathbb{C}^- \quad \Leftrightarrow \quad |r(it)| \le 1, \; t \in \mathbb{R}.}
+
+\p{In turn,}
+
+##{|r(it)|^2 \le 1 \quad \Leftrightarrow \quad \bigl|1 - \tfrac23 it - \tfrac16 t^2\bigr|^2 - \bigl|1 + \tfrac13 it\bigr|^2 \ge 0.}
+
+\p{But the last expression is #{\bigl(1 - \frac16 t^2\bigr)^2 + \frac49 t^2 - \bigl(1 + \frac19 t^2\bigr) = \frac{1}{36} t^4 \ge 0}, and it follows that the method is A-stable.}

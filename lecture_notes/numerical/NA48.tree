@@ -1,0 +1,24 @@
+\title{The QR factorisation of a matrix}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{QR factorisation} of an #{m \times n} matrix #{A} is the representation}
+
+##{A = QR,}
+
+\p{where #{Q} is an #{m \times m} \em{orthogonal} matrix and #{R} is an #{m \times n} \em{upper triangular} matrix,}
+
+##{\underbrace{\begin{bmatrix} a_{11} & \cdots & a_{1n} \\ \vdots & & \vdots \\ a_{n1} & \cdots & a_{nn} \\ \vdots & & \vdots \\ a_{m1} & \cdots & a_{mn} \end{bmatrix}}_{n}
+= \underbrace{\begin{bmatrix} q_{11} & \cdots & q_{1n} & \cdots & q_{1m} \\ \vdots & & \vdots & & \vdots \\ q_{n1} & \cdots & q_{nn} & \cdots & q_{nm} \\ \vdots & & \vdots & & \vdots \\ q_{m1} & \cdots & q_{mn} & \cdots & q_{mm} \end{bmatrix}}_{m \ge n}
+\underbrace{\begin{bmatrix} r_{11} & r_{12} & \cdots & r_{1n} \\ & r_{22} & & \vdots \\ & & \ddots & \vdots \\ & & & r_{nn} \\ 0 & \cdots & \cdots & 0 \\ \vdots & & & \vdots \\ 0 & \cdots & \cdots & 0 \end{bmatrix}}_{n}.}
+
+\p{Due to the bottom zero elements of #{R}, the columns #{\boldsymbol{q}_{n+1}, \dots, \boldsymbol{q}_m} are inessential for the representation itself, hence we can safely write}
+
+##{\begin{bmatrix} a_{11} & \cdots & a_{1n} \\ \vdots & & \vdots \\ a_{n1} & \cdots & a_{nn} \\ \vdots & & \vdots \\ a_{m1} & \cdots & a_{mn} \end{bmatrix}
+= \begin{bmatrix} q_{11} & \cdots & q_{1n} \\ \vdots & & \vdots \\ q_{n1} & \cdots & q_{nn} \\ \vdots & & \vdots \\ q_{m1} & \cdots & q_{mn} \end{bmatrix}
+\begin{bmatrix} r_{11} & r_{12} & \cdots & r_{1n} \\ & r_{22} & & \vdots \\ & & \ddots & \vdots \\ & & & r_{nn} \end{bmatrix}.
+ \qquad (14.1)}
+
+\p{The latter formula is called the \em{reduced} QR factorisation.}

@@ -1,0 +1,17 @@
+\title{Reflecting one vector onto another}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For any two vectors #{\boldsymbol{a}, \boldsymbol{b} \in \mathbb{R}^m} of equal length, the Householder transformation #{H_{\boldsymbol{u}}} with #{\boldsymbol{u} = \boldsymbol{a} - \boldsymbol{b}} reflects #{\boldsymbol{a}} onto #{\boldsymbol{b}},}
+
+##{\boldsymbol{u} = \boldsymbol{a} - \boldsymbol{b}, \quad \Vert \boldsymbol{a}\Vert  = \Vert \boldsymbol{b}\Vert  \quad \Rightarrow \quad H_{\boldsymbol{u}} \boldsymbol{a} = \boldsymbol{b}.}
+
+\p{In particular, for any #{\boldsymbol{a} \in \mathbb{R}^m}, the choice #{\boldsymbol{b} = \gamma \boldsymbol{e}_1} implies}
+
+##{\boldsymbol{u} = \boldsymbol{a} - \gamma \boldsymbol{e}_1, \quad \gamma = \pm\Vert \boldsymbol{a}\Vert  \quad \Rightarrow \quad H_{\boldsymbol{u}} \boldsymbol{a} = \gamma \boldsymbol{e}_1.}
+
+\proof{
+\p{Draw a picture.}
+}

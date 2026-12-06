@@ -1,0 +1,18 @@
+\title{Chebyshev polynomial}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{Chebyshev polynomial} of degree #{n} on #{[-1,1]} is defined by}
+
+##{T_n(x) = \cos n\theta, \qquad x = \cos\theta, \quad \theta \in [0,\pi].}
+
+\p{Or just #{T_n(x) = \cos n \arccos x}, with #{x \in [-1,1]}. One sees at once that, on #{[-1,1]},}
+
+\ol{
+\li{\p{#{T_n} takes its maximal absolute value #{1} with alternating signs #{n+1} times:}
+##{\Vert T_n\Vert _\infty = 1, \quad T_n(t_k) = (-1)^k, \quad t_k = \cos\tfrac{\pi k}{n}, \quad k = 0,\dots,n;}}
+\li{\p{#{T_n} has #{n} distinct zeros:}
+##{T_n(x_k^*) = 0, \quad x_k^* = \cos\tfrac{2k-1}{2n}\pi, \quad k = 1,\dots,n.}}
+}

@@ -1,0 +1,13 @@
+\title{The cost}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{It is only multiplications and divisions that matter. At the #{k}-th step of the LU algorithm we perform #{(n - k)} divisions to determine the components of #{\boldsymbol{\ell}_k} and #{(n - k)^2} multiplications for finding #{\boldsymbol{\ell}_k \boldsymbol{u}_k^T}. Hence}
+
+##{N_{LU} = \sum_{k=1}^{n-1} \bigl[(n-k)^2 + (n-k)\bigr] = \tfrac13 n^3 + \mathcal{O}(n^2).}
+
+\p{Solving #{L\boldsymbol{y} = \boldsymbol{b}} by forward substitution we use #{k} multiplications/divisions to determine #{y_k}, and similarly for back substitutions, thus}
+
+##{N_F = N_B \sim \tfrac12 n^2.}

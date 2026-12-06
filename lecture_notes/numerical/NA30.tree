@@ -1,0 +1,17 @@
+\title{Embedded Runge–Kutta methods}
+\taxon{Technique}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The situation is more complicated with RK, since no single error constant determines local growth of the error. The approach of \em{embedded RK} requires, again, two (typically explicit) methods: an RK method of #{s} stages and order #{p}, say, and another method, of #{s + m} stages, #{m \ge 1}, and order #{p + 1}, such that \em{the first #{s} stages of both methods are identical}. (This means that the cost of implementing the higher-order method is marginal, once we have computed the lower-order approximation.) For example, consider}
+
+##{\begin{aligned}
+\boldsymbol{k}_1 &= \boldsymbol{f}(t_n, \boldsymbol{y}_n), \\
+\boldsymbol{k}_2 &= \boldsymbol{f}\bigl(t_n + \tfrac12 h, \boldsymbol{y}_n + \tfrac12 h\boldsymbol{k}_1\bigr), \\
+\boldsymbol{y}_{n+1}^{[1]} &= \boldsymbol{y}_n + h\boldsymbol{k}_2 \qquad \text{(order 2)}; \\
+\boldsymbol{k}_3 &= \boldsymbol{f}(t_n + h, \boldsymbol{y}_n - h\boldsymbol{k}_1 + 2h\boldsymbol{k}_2), \\
+\boldsymbol{y}_{n+1}^{[2]} &= \boldsymbol{y}_n + \tfrac16 h(\boldsymbol{k}_1 + 4\boldsymbol{k}_2 + \boldsymbol{k}_3) \qquad \text{(order 3)}.
+\end{aligned}}
+
+\p{The first three lines form the order-2 method, and all five lines the order-3 method. We thus estimate #{\boldsymbol{y}(t_{n+1}) - \boldsymbol{y}_{n+1}^{[1]} \approx \boldsymbol{y}_{n+1}^{[2]} - \boldsymbol{y}_{n+1}^{[1]}}. (It might look paradoxical, at least at first glance, but the only purpose of the higher-order method is to provide error control for the lower-order one!)}

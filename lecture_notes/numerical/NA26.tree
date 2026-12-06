@@ -1,0 +1,7 @@
+\title{The Dahlquist equivalence theorem}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The multistep method (7.1) is convergent if and only if it is of order #{p \ge 1} and the polynomial #{\rho} obeys the root condition.}

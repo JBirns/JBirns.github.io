@@ -1,0 +1,15 @@
+\title{Uniqueness of LU}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The LU factorisation is unique, i.e.}
+
+##{A = L_1 U_1 = L_2 U_2 \quad \text{implies} \quad L_1 = L_2, \quad U_1 = U_2.}
+
+\proof{
+\p{Actually, this fact follows from \ref{NA38} because at each of its steps the vectors #{\boldsymbol{\ell}_k} and #{\boldsymbol{u}_k} are uniquely determined. Here is an independent proof.}
+
+\p{The equality #{L_1 U_1 = L_2 U_2} implies #{L_2^{-1} L_1 = U_2 U_1^{-1}} #{(=: V, \text{say})}. The inverse of a lower triangular matrix and the product of such matrices are lower triangular matrices. The same is true for upper triangular matrices. Consequently, #{V} is simultaneously lower and upper triangular, hence it is diagonal. Since #{L_2^{-1} L_1} has unit diagonal, we obtain #{V = I}.}
+}

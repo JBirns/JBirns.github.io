@@ -1,0 +1,19 @@
+\title{Existence of QR}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Every matrix #{A} has a QR factorisation. If #{A} is (square) non-singular, then a factorisation #{A = QR} where #{R} has a positive main diagonal is unique.}
+
+\proof{
+\p{Three algorithms of the QR factorisation are given below:}
+
+\ol{
+\li{the Gram–Schmidt orthogonalisation (for the reduced version),}
+\li{the Givens rotations and}
+\li{the Householder reflections.}
+}
+
+\p{For the second part, let #{A = QR} be non-singular. Then #{A^T A = R^T R} is positive definite, and there is a unique Cholesky factorisation #{A^T A = \widetilde{L} \widetilde{L}^T} with #{\widetilde{L}} having a positive main diagonal. Thus, #{R^T = \widetilde{L}} is uniquely determined.}
+}

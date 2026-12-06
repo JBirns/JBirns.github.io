@@ -1,0 +1,9 @@
+\title{Error of Gaussian quadrature}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Given #{n \in \mathbb{N}} and #{w(x) \ge 0}, let #{(a_i)_{i=0}^n} and #{(x_i)_{i=0}^n} be the weights and nodes of the Gaussian quadrature, respectively, i.e. #{(x_i)} are zeros of the orthogonal polynomial #{Q_{n+1}}. Then we have the sharp inequality}
+
+##{\Bigl| \int_a^b f(x)\, w(x)\, dx - \sum_{i=0}^n a_i f(x_i) \Bigr| \le \frac{1}{(2n+2)!} \Vert Q_{n+1}\Vert _2^2\, \Vert f^{(2n+2)}\Vert _\infty.}

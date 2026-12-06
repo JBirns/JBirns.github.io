@@ -1,0 +1,38 @@
+\title{Convergence of Euler’s method}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose that #{\boldsymbol{f}} satisfies the Lipschitz condition (6.2). Then the Euler method (6.3) converges, and the error #{\boldsymbol{e}_n = \boldsymbol{y}(t_n) - \boldsymbol{y}_n} admits the estimate}
+
+##{\Vert \boldsymbol{e}_n\Vert  \le c_0 h.
+ \qquad (6.4)}
+
+\proof{
+\p{The Taylor series for the exact solution #{\boldsymbol{y}} provides #{\boldsymbol{y}(t_{n+1}) = \boldsymbol{y}(t_n) + h\boldsymbol{y}'(t_n) + \frac12 h^2 \boldsymbol{y}''(\tau_n)}, where #{\tau_n} is a point in the interval #{[t_n, t_{n+1}]}. Therefore, using the identity #{\boldsymbol{y}'(t) = \boldsymbol{f}(t, \boldsymbol{y}(t))}, we may write}
+
+##{\boldsymbol{y}(t_{n+1}) = \boldsymbol{y}(t_n) + h\boldsymbol{f}\bigl(t_n, \boldsymbol{y}(t_n)\bigr) + \tfrac12 h^2 \boldsymbol{y}''(\tau_n).
+ \qquad (6.5)}
+
+\p{By subtracting formula (6.3) from this equation, and assuming that #{\frac12 \Vert \boldsymbol{y}''\Vert _\infty = c}, we find that the errors #{\boldsymbol{e}_n = \boldsymbol{y}(t_n) - \boldsymbol{y}_n} satisfy the following relations}
+
+##{\begin{aligned}
+\Vert \boldsymbol{e}_{n+1}\Vert  &\le \Vert \boldsymbol{e}_n\Vert  + h\bigl\Vert \boldsymbol{f}\bigl(t_n, \boldsymbol{y}(t_n)\bigr) - \boldsymbol{f}(t_n, \boldsymbol{y}_n)\bigr\Vert  + ch^2 \\
+&\overset{(\ast)}{\le} \Vert \boldsymbol{e}_n\Vert  + \lambda h \Vert \boldsymbol{y}(t_n) - \boldsymbol{y}_n\Vert  + ch^2 = (1 + \lambda h)\Vert \boldsymbol{e}_n\Vert  + ch^2,
+\end{aligned}}
+
+\p{where in #{(\ast)} we used the Lipschitz condition on #{\boldsymbol{f}}. Consequently, by induction,}
+
+##{\Vert \boldsymbol{e}_{n+1}\Vert  \le (1 + \lambda h)^m \Vert \boldsymbol{e}_{n+1-m}\Vert  + ch^2 \sum_{i=0}^{m-1} (1 + \lambda h)^i, \qquad m = 1, 2, \dots, n+1.}
+
+\p{In particular, letting #{m = n+1} and bearing in mind that #{\boldsymbol{e}_0 = \boldsymbol{0}}, we have}
+
+##{\Vert \boldsymbol{e}_{n+1}\Vert  \le ch^2 \sum_{i=0}^n (1 + \lambda h)^i = ch^2 \frac{(1 + \lambda h)^{n+1} - 1}{(1 + \lambda h) - 1} \le \frac{ch}{\lambda} (1 + \lambda h)^{n+1}.}
+
+\p{Since #{1 + \lambda h \le e^{\lambda h}} and #{(n+1)h \le T}, we obtain that #{(1 + \lambda h)^{n+1} \le e^{\lambda T}}, therefore}
+
+##{\Vert \boldsymbol{e}_n\Vert  \le \frac{c e^{\lambda T}}{\lambda} h \to 0 \quad (h \to 0), \qquad \text{uniformly for } 0 \le nh \le T,}
+
+\p{and the theorem is true.}
+}

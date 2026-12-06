@@ -1,0 +1,11 @@
+\title{Convergence of a multistep method}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let a multistep method (7.1) be applied to the usual ODE (6.1), and let #{\tilde{e}(h)} and #{e(h)} be the numbers}
+
+##{\tilde{e}(h) := \max\lbrace \Vert \boldsymbol{y}(t_i) - \boldsymbol{y}_i\Vert  : i = 0, \dots, s-1\rbrace , \qquad e(h) := \max\lbrace \Vert \boldsymbol{y}(t_i) - \boldsymbol{y}_i\Vert  : i = 0, \dots, N\rbrace .}
+
+\p{The method is defined to be convergent if, for every ODE whose right-hand side satisfies the Lipschitz condition, the limits #{h \to 0} and #{\tilde{e}(h) \to 0} imply #{e(h) \to 0}.}

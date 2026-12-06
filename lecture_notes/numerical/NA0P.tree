@@ -1,0 +1,20 @@
+\title{Existence of orthogonal polynomials}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For every #{n \in \mathbb{N}}, there exists a unique monic orthogonal polynomial #{Q_n \in \mathcal{P}_n}. Any #{p \in \mathcal{P}_n} is uniquely expressible as a linear combination}
+
+##{p = \sum_{k=0}^n c_k Q_k, \qquad c_k = (p, Q_k)/\Vert Q_k\Vert ^2.
+ \qquad (3.2)}
+
+\proof{
+\p{We apply the Gram–Schmidt orthogonalisation algorithm for the linearly independent sequence of monomials #{(1, x, \dots, x^n, \dots)}. Starting with #{Q_0 \equiv 1} we set}
+
+##{Q_n(x) := x^n - \sum_{k=0}^{n-1} \frac{(x^n, Q_k)}{(Q_k, Q_k)}\, Q_k(x), \qquad n = 1, 2, \dots.}
+
+\p{Then, from construction, #{(Q_n, Q_k) = 0}, i.e. #{Q_n} is orthogonal to each previous #{Q_k}. Also, we have #{x^n \in \operatorname{span}(Q_k)_{k=0}^n}, hence #{\mathcal{P}_n = \operatorname{span}(Q_k)_{k=0}^n}. Therefore #{Q_n \perp \mathcal{P}_{n-1}}, and any #{p \in \mathcal{P}_n} has an expansion (3.2). Each coefficient #{c_k} in (3.2) is uniquely determined by multiplying both sides (in the scalar product sense) with #{Q_k}.}
+
+\p{If #{\widetilde{Q}_n} is another #{n}-th monic orthogonal polynomial, then #{p := Q_n - \widetilde{Q}_n} belongs to #{\mathcal{P}_{n-1}}, therefore #{(p,p) = (Q_n - \widetilde{Q}_n, p) = 0}. Hence #{p \equiv 0} (by the scalar product property), i.e. #{\widetilde{Q}_n \equiv Q_n}.}
+}

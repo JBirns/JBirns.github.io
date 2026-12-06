@@ -1,0 +1,12 @@
+\title{Quadrature formulae}
+\taxon{Revision}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We may approximate the integral by the quadrature}
+
+##{\int_0^1 f(t)\, dt \approx \sum_{i=1}^s b_i f(c_i),
+ \qquad (9.1)}
+
+\p{where, for given knots #{c_i}, the weights #{b_i} are chosen to make this quadrature exact for all polynomials of degree #{s-1}, that is #{b_i = \int_0^1 \ell_i(t)\, dt}, where #{\ell_i} are fundamental Lagrange polynomials, i.e. #{\ell_i(c_j) = \delta_{ij}}. If #{\omega(t) = \prod_{i=1}^s (t - c_i)} is orthogonal to all polynomials of degree #{s-1} on #{[0,1]}, then we obtain the Gaussian quadrature: the formula that is exact for all polynomials of degree #{2s-1}.}

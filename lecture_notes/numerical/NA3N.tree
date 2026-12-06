@@ -1,0 +1,15 @@
+\title{#{LDL^T} factorisation}
+\taxon{Corollary}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A strictly regular symmetric matrix #{A} admits the unique representation #{A = LDL^T}.}
+
+\proof{
+\p{By strict regularity, #{A = LDU}, and by symmetry,}
+
+##{LDU = A = A^T = U^T D L^T.}
+
+\p{Since the LDU factorisation is unique, #{U = L^T}.}
+}

@@ -1,0 +1,25 @@
+\title{Reflecting onto #{\gamma \boldsymbol{e}_1}}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{To reflect}
+
+##{\boldsymbol{a} = \begin{bmatrix} a_1 \\ a_2 \\ a_3 \end{bmatrix} \xrightarrow{H_{\boldsymbol{u}}} \begin{bmatrix} \gamma \\ 0 \\ 0 \end{bmatrix} = \gamma \boldsymbol{e}_1}
+
+\p{with some #{\boldsymbol{u}} and #{\gamma}, we should set #{\gamma = \Vert \boldsymbol{a}\Vert } or #{\gamma = -\Vert \boldsymbol{a}\Vert } to have equal lengths of vectors #{\boldsymbol{a}} and #{\gamma \boldsymbol{e}_1}, and take}
+
+##{\boldsymbol{u} = \begin{bmatrix} a_1 - \Vert \boldsymbol{a}\Vert  \\ a_2 \\ a_3 \end{bmatrix} \quad \text{or} \quad \boldsymbol{u} = \begin{bmatrix} a_1 + \Vert \boldsymbol{a}\Vert  \\ a_2 \\ a_3 \end{bmatrix},}
+
+\p{respectively. For example, we can reflect}
+
+##{\boldsymbol{a} = \begin{bmatrix} 2 \\ 1 \\ 2 \end{bmatrix} \to \begin{bmatrix} \gamma \\ 0 \\ 0 \end{bmatrix} = \gamma \boldsymbol{e}_1}
+
+\p{either with}
+
+##{\gamma = 3 \; \Rightarrow \; \boldsymbol{u} = \begin{bmatrix} -1 \\ 1 \\ 2 \end{bmatrix} \; \Rightarrow \; H_{\boldsymbol{u}} \boldsymbol{a} = \frac13 \begin{bmatrix} 2 & 1 & 2 \\ 1 & 2 & -2 \\ 2 & -2 & -1 \end{bmatrix} \begin{bmatrix} 2 \\ 1 \\ 2 \end{bmatrix} = \begin{bmatrix} 3 \\ 0 \\ 0 \end{bmatrix},}
+
+\p{or with}
+
+##{\gamma = -3 \; \Rightarrow \; \boldsymbol{u} = \begin{bmatrix} 5 \\ 1 \\ 2 \end{bmatrix} \; \Rightarrow \; H_{\boldsymbol{u}} \boldsymbol{a} = \frac{1}{15} \begin{bmatrix} -10 & -5 & -10 \\ -5 & 14 & -2 \\ -10 & -2 & 11 \end{bmatrix} \begin{bmatrix} 2 \\ 1 \\ 2 \end{bmatrix} = \begin{bmatrix} -3 \\ 0 \\ 0 \end{bmatrix}.}

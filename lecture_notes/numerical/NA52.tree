@@ -1,0 +1,15 @@
+\title{Fitting a straight line}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The least squares approximation to the data plotted in \ref{NA4X} by a straight line}
+
+##{f(x) = c_1 + c_2 x \qquad (\phi_1(x) = 1, \; \phi_2(x) = x)}
+
+\p{results in the problem #{\Vert A\boldsymbol{c} - \boldsymbol{y}\Vert ^2 \to \min}, whose normal solution is given by}
+
+##{A = (\phi_j(x_i)) = \begin{bmatrix} 1 & 1 \\ 1 & 2 \\ 1 & 3 \\ \vdots & \vdots \\ 1 & 11 \end{bmatrix},}
+
+##{\underbrace{\begin{bmatrix} 11 & 66 \\ 66 & 506 \end{bmatrix}}_{A^T A} \begin{bmatrix} c_1^* \\ c_2^* \end{bmatrix} = \underbrace{\begin{bmatrix} 41.04 \\ 328.05 \end{bmatrix}}_{A^T \boldsymbol{y}} \quad \Rightarrow \quad \begin{bmatrix} c_1^* \\ c_2^* \end{bmatrix} = \begin{bmatrix} -0.7314 \\ 0.7437 \end{bmatrix}.}

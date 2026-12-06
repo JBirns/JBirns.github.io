@@ -1,0 +1,25 @@
+\title{A three-point formula for the derivative}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Take #{n = 2}, #{k = 1}, #{[a,b] = [0,2]}. (Of course, one can transform any formula to any interval.)}
+
+##{f'(0) \approx p_2'(0) = -\tfrac32 f(0) + 2f(1) - \tfrac12 f(2).
+ \qquad (4.4)}
+
+\p{Here (and in any other formula), given the nodes #{(x_i)}, in our case #{(0,1,2)}, we can find the corresponding coefficients #{(a_i)} in two ways.}
+
+\ol{
+\li{\p{We determine the fundamental Lagrange polynomials #{\ell_i} (such that #{\ell_i(x_j) = \delta_{ij}}),}
+##{\ell_0(x) = \tfrac12 (x-1)(x-2), \qquad \ell_1(x) = -x(x-2), \qquad \ell_2(x) = \tfrac12 x(x-1),}
+\p{and set #{a_i = \lambda(\ell_i)}:}
+##{a_0 = \ell_0'(0) = -\tfrac32, \qquad a_1 = \ell_1'(0) = 2, \qquad a_2 = \ell_2'(0) = -\tfrac12.}}
+\li{\p{Sometimes it is easier to solve the system of linear equations which arises if we require the formula to be exact on monomials #{(x^m)}:}
+##{\left\lbrace  \begin{aligned}
+a_0 + a_1 + a_2 &= 0 & &(f(x) = 1), \\
+a_1 + 2a_2 &= 1 & &(f(x) = x), \\
+a_1 + 4a_2 &= 0 & &(f(x) = x^2),
+\end{aligned} \right. \quad \Rightarrow \quad a_2 = -\tfrac12, \quad a_1 = 2, \quad a_0 = -\tfrac32.}}
+}

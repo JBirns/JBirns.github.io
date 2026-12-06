@@ -1,0 +1,11 @@
+\title{Interpolating iff exact}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The formula #{\lambda(f) \approx \sum_{i=0}^n a_i f(x_i)} is interpolating #{\iff} it is exact on #{\mathcal{P}_n}.}
+
+\proof{
+\p{The interpolating formula (4.3) is exact on #{\mathcal{P}_n} by definition. Conversely, if the formula in the lemma is exact on #{\mathcal{P}_n}, take #{f(x) = \ell_j(x)} to obtain #{\lambda(\ell_j) = \sum_{i=0}^n a_i \ell_j(x_i) = a_j}, i.e. (4.3).}
+}

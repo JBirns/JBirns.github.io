@@ -1,0 +1,23 @@
+\title{Sharp error bound}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Under the assumptions of the previous theorem, for any #{f \in C^{n+1}}, we have the sharp inequality}
+
+##{|e_\lambda(f)| \le c_\lambda \Vert f^{(n+1)}\Vert _\infty, \qquad c_\lambda = \frac{1}{n!} \Vert K_{e_\lambda}\Vert _1,
+ \qquad (5.5)}
+
+\p{where #{\Vert K_{e_\lambda}\Vert _1 := \int_a^b |K_{e_\lambda}(t)|\, dt}, and #{\Vert f^{(n+1)}\Vert _\infty := \max_{t \in [a,b]} |f^{(n+1)}(t)|}.}
+
+\proof{
+\p{Applying the inequality}
+
+##{\Bigl| \int_a^b g(t) h(t)\, dt \Bigr| \le \int_a^b |g(t)|\, dt \cdot \max_{t \in [a,b]} |h(t)| =: \Vert g\Vert _1 \Vert h\Vert _\infty
+ \qquad (5.6)}
+
+\p{to the right-hand side of (5.4), we obtain (5.5).}
+
+\p{Let us show that the constant #{c_\lambda} in (5.5) is \em{sharp} (the least possible). In (5.6), equality occurs if we take #{h(t) = \operatorname{sgn} g(t)}. Therefore, we get equality in (5.5) taking #{f_0} with #{f_0^{(n+1)}(t) = \operatorname{sgn} K_{e_\lambda}(t)}.}
+}

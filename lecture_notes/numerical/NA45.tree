@@ -1,0 +1,9 @@
+\title{Euclidean inner product}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For #{\mathbb{X} = \mathbb{R}^m}, the following rule defines the so-called Euclidean inner product}
+
+##{(\boldsymbol{u}, \boldsymbol{v}) := \boldsymbol{u}^T \boldsymbol{v} := \sum_{i=1}^m u_i v_i, \qquad \boldsymbol{u}, \boldsymbol{v} \in \mathbb{R}^m.}

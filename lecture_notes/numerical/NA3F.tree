@@ -1,0 +1,17 @@
+\title{LU factorisation of a #{4 \times 4} matrix}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Subtracting multiples of the 1st row (2nd #{-} 1st#{\cdot(-2)}, 3rd #{-} 1st#{\cdot 3}, 4th #{-} 1st#{\cdot(-4)}), then of the 2nd row (3rd #{-} 2nd#{\cdot(-1)}, 4th #{-} 2nd#{\cdot 2}), then of the 3rd row (4th #{-} 3rd#{\cdot(-1)}), and storing multipliers below the diagonal:}
+
+##{\begin{bmatrix} -3 & 2 & 3 & -1 \\ 6 & -2 & -6 & 0 \\ -9 & 4 & 10 & 3 \\ 12 & -4 & -13 & -5 \end{bmatrix}
+\to \begin{bmatrix} -3 & 2 & 3 & -1 \\ -2 & 2 & 0 & -2 \\ 3 & -2 & 1 & 6 \\ -4 & 4 & -1 & -9 \end{bmatrix}}
+
+##{\to \begin{bmatrix} -3 & 2 & 3 & -1 \\ -2 & 2 & 0 & -2 \\ 3 & -1 & 1 & 4 \\ -4 & 2 & -1 & -5 \end{bmatrix}
+\to \begin{bmatrix} -3 & 2 & 3 & -1 \\ -2 & 2 & 0 & -2 \\ 3 & -1 & 1 & 4 \\ -4 & 2 & -1 & -1 \end{bmatrix},}
+
+\p{i.e.}
+
+##{A = LU, \qquad L = \begin{bmatrix} 1 & & & \\ -2 & 1 & & \\ 3 & -1 & 1 & \\ -4 & 2 & -1 & 1 \end{bmatrix}, \qquad U = \begin{bmatrix} -3 & 2 & 3 & -1 \\ & 2 & 0 & -2 \\ & & 1 & 4 \\ & & & -1 \end{bmatrix}.}

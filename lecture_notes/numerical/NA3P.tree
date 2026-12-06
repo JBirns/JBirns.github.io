@@ -1,0 +1,13 @@
+\title{Positive definiteness via #{LDL^T}}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{A} be a real #{n \times n} symmetric matrix. It is positive definite if and only if it has the #{LDL^T} factorisation in which the diagonal elements of #{D} are all positive.}
+
+\proof{
+\p{Suppose that #{A = LDL^T} with #{D > 0}, and let #{\boldsymbol{x} \in \mathbb{R}^n \setminus \lbrace \boldsymbol{0}\rbrace }. Since #{L} is nonsingular, #{\boldsymbol{y} := L^T \boldsymbol{x} \ne \boldsymbol{0}}. Then #{\boldsymbol{x}^T A \boldsymbol{x} = \boldsymbol{y}^T D \boldsymbol{y} = \sum_{k=1}^n d_{kk} y_k^2 > 0}, hence #{A} is positive definite.}
+
+\p{Conversely, if #{A} is (symmetric) positive definite, then it is strictly regular. Indeed, if #{A_k \boldsymbol{x} = \boldsymbol{0}} for some #{k \le n} and some #{\boldsymbol{x} \in \mathbb{R}^k}, then for #{\boldsymbol{x}_* = (x_1, \dots, x_k, 0, \dots, 0) \in \mathbb{R}^n} we obtain #{\boldsymbol{x}_*^T A \boldsymbol{x}_* = \boldsymbol{x}^T A_k \boldsymbol{x} = 0}, a contradiction to the positive definiteness of #{A}. Thus, by \ref{NA3N} it admits an #{LDL^T} factorisation. Take #{\boldsymbol{x}} such that #{L^T \boldsymbol{x} = \boldsymbol{e}_k = [0, \dots, 1, \dots, 0]^T}. Then #{0 < \boldsymbol{x}^T A \boldsymbol{x} = \boldsymbol{e}_k^T D \boldsymbol{e}_k = d_{kk}}.}
+}

@@ -1,0 +1,42 @@
+\title{Error bounds for polynomial interpolation}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Here we study the \em{interpolation error}}
+
+##{e_n(x) = f(x) - p_n(x), \qquad p_n \in \mathcal{P}_n,}
+
+\p{for the class of differentiable functions #{f} that possess #{n+1} continuous derivatives on the interval #{[a,b]}; we denote this class by #{C^{n+1}[a,b]}.}
+
+\transclude{NA0F}
+
+\p{The equality (2.1) with the value #{f^{(n+1)}(\xi)} for \em{some} #{\xi} is of hardly any use. Usually one has a bound for #{f^{(n+1)}} in terms of some \em{norm}, e.g. the #{L_\infty}-norm (the \em{max-norm})}
+
+##{\Vert g\Vert _\infty := \Vert g\Vert _{L_\infty[a,b]} := \max_{t \in [a,b]} |g(t)|.}
+
+\p{Then estimate (2.1) takes the form}
+
+##{\boxed{|f(x) - p_n(x)| \le \frac{1}{(n+1)!}\,|\omega(x)|\,\Vert f^{(n+1)}\Vert _\infty}
+ \qquad (2.2)}
+
+\p{If we want to find the maximal error over the interval, then maximising first the right- and then the left-hand side over #{x \in [a,b]} we get yet one more error bound for polynomial interpolation}
+
+##{\boxed{\Vert f - p_\Delta\Vert _\infty \le \frac{1}{(n+1)!}\,\Vert \omega_\Delta\Vert _\infty\,\Vert f^{(n+1)}\Vert _\infty}
+ \qquad (2.3)}
+
+\p{Here we put the lower index in #{\omega_\Delta} in order to emphasise dependence of #{\omega(x) := \prod_{i=0}^n (x - x_i)} on the sequence of interpolating points #{\Delta := (x_i)_{i=0}^n}. The choice of #{\Delta} makes a big difference!}
+
+\transclude{NA0G}
+
+\transclude{NA0H}
+
+\transclude{NA0I}
+
+\transclude{NA0J}
+
+\transclude{NA0K}
+
+\transclude{NA0L}
+
+\transclude{NA0M}

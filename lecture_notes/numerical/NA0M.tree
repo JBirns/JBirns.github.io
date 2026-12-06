@@ -1,0 +1,9 @@
+\title{Chebyshev interpolation of the exponential}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For #{f(x) = e^x} and #{x \in [-1,1]}, the error of approximation provided by the interpolating polynomial of degree #{9} with #{10} Chebyshev knots is bounded by}
+
+##{|e^x - p_9(x)| \le \frac{1}{2^9}\,\frac{1}{10!}\,e \le 1.5 \cdot 10^{-9}.}

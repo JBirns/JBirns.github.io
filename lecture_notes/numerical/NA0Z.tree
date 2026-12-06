@@ -1,0 +1,7 @@
+\title{Parseval for other systems}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An analogous identity is valid for the trigonometric system (and actually for any complete orthogonal system).}

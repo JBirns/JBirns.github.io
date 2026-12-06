@@ -1,0 +1,32 @@
+\title{Stability interval of 3-step Adams–Bashforth}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider the 3-step 3rd-order Adams–Bashforth method}
+
+##{y_{n+3} - y_{n+2} = h\bigl(\tfrac{23}{12} f_{n+2} - \tfrac43 f_{n+1} + \tfrac{5}{12} f_n\bigr).}
+
+\p{With #{f = \lambda y}, the characteristic polynomial is}
+
+##{p(x) = \bigl(x^3 - x^2\bigr) - z\bigl(\tfrac{23}{12} x^2 - \tfrac43 x + \tfrac{5}{12}\bigr).}
+
+\p{We have then}
+
+##{p(1) = -z, \qquad p(-1) = -2 - \tfrac{11}{3} z,}
+
+\p{so we guess that #{\bigl(-\frac{6}{11}, 0\bigr)} is the stability interval #{I = \mathcal{D} \cap \mathbb{R}}.}
+
+\ol{
+\li{\p{If #{z > 0}, then}
+##{p(1) = -z < 0, \qquad p(+\infty) = +\infty,}
+\p{hence #{p} has a root #{x_* > 1}, thus no stability.}}
+\li{\p{If #{z < -\frac{6}{11}}, then}
+##{p(-1) = -2 - \tfrac{11}{3} z > 0, \qquad p(-\infty) = -\infty,}
+\p{hence #{p} has a root #{x_* < -1}, and there is no stability either.}}
+\li{\p{For #{z \in \bigl(-\frac{6}{11}, 0\bigr)}, we have}
+##{p(-1) = -2 - \tfrac{11}{3} z < 0, \qquad p(0) = -\tfrac{5}{12} z > 0,}
+##{p\bigl(\tfrac12\bigr) = -\tfrac18 - \tfrac{11}{48} z < 0, \quad p(1) = -z > 0,}
+\p{hence all three roots of #{p} are real and reside within #{(-1,1)}; therefore the method is stable for #{z = \lambda h \in \bigl(-\frac{6}{11}, 0\bigr)}.}}
+}

@@ -1,0 +1,7 @@
+\title{Calculation of #{Q} and #{Q^T \boldsymbol{b}}}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If the matrix #{Q} is required in an explicit form, set #{\Omega = I} initially and, for each successive reflection, replace #{\Omega} by #{H_{\boldsymbol{u}} \Omega}. As in the case of Givens rotations, by the end of the computation, #{Q = \Omega^T}. The same algorithm is used to calculate the vector #{\boldsymbol{c} = Q^T \boldsymbol{b}}.}

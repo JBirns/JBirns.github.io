@@ -1,0 +1,22 @@
+\title{Characterisation of Gaussian quadrature}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let a quadrature with #{n+1} nodes #{(x_i)_{i=0}^n} be exact on #{\mathcal{P}_n} (i.e. interpolating). Then it is exact on #{\mathcal{P}_{2n+1}} if and only if its nodes #{(x_i)_{i=0}^n} are the zeros of the #{(n+1)}-st orthogonal polynomial #{Q_{n+1}}.}
+
+\proof{
+\ol{
+\li{\p{If a quadrature with #{n+1} nodes #{(x_i)} is exact for all #{p \in \mathcal{P}_{2n+1}}, then letting #{Q_{n+1}(x) := \prod_{i=0}^n (x - x_i) \in \mathcal{P}_{n+1}} and taking any #{q_n \in \mathcal{P}_n} we find}
+##{\int_a^b Q_{n+1}(x) q_n(x) w(x)\, dx = \sum_{i=0}^n a_i \bigl[Q_{n+1}(x_i) q_n(x_i)\bigr] = 0,}
+\p{i.e. #{Q_{n+1}} is orthogonal to all #{q_n \in \mathcal{P}_n}.}}
+\li{\p{Conversely, let #{(x_i)_{i=0}^n} be the zeros of the orthogonal #{Q_{n+1}}. Given any #{p_{2n+1} \in \mathcal{P}_{2n+1}}, we can represent it uniquely as}
+##{p_{2n+1}(x) = Q_{n+1}(x) r_n(x) + s_n(x), \qquad \text{with some } r_n, s_n \in \mathcal{P}_n}
+\p{(in fact, #{s_n} interpolates #{p_{2n+1}} at the points #{(x_i)}). Since #{Q_{n+1}} is orthogonal to #{r_n}, we have}
+##{I(p_{2n+1}) = \int_a^b p_{2n+1}(x)\, w(x)\, dx = \int_a^b s_n(x)\, w(x)\, dx = I(s_n).}
+\p{On the other hand, because #{Q_{n+1}(x_i) = 0},}
+##{\sum_{i=0}^n a_i p_{2n+1}(x_i) = \sum_{i=0}^n a_i s_n(x_i).}
+\p{But #{s_n \in \mathcal{P}_n}, while the quadrature is exact on #{\mathcal{P}_n}, hence #{I(s_n) = \sum a_i s_n(x_i)}, i.e. the right-hand sides of the two previous equalities coincide, therefore the left-hand sides coincide too, i.e. #{I(p_{2n+1}) = \sum a_i p_{2n+1}(x_i)}.}}
+}
+}

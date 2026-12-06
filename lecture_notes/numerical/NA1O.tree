@@ -1,0 +1,21 @@
+\title{The initial value problem}
+\taxon{Problem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We wish to approximate the exact solution of the \em{ordinary differential equation (ODE)}}
+
+##{\boldsymbol{y}' = \boldsymbol{f}(t, \boldsymbol{y}), \qquad 0 \le t \le T,
+ \qquad (6.1)}
+
+\p{where #{\boldsymbol{y} \in \mathbb{R}^d} and the function #{\boldsymbol{f} : \mathbb{R} \times \mathbb{R}^d \to \mathbb{R}^d} is sufficiently ‘smooth’. In principle, it is enough for #{\boldsymbol{f}} to satisfy the Lipschitz condition with respect to the second argument to ensure that the solution exists and is unique, namely there exists #{\lambda > 0} such that}
+
+##{\Vert \boldsymbol{f}(t, \boldsymbol{x}) - \boldsymbol{f}(t, \boldsymbol{y})\Vert  \le \lambda \Vert \boldsymbol{x} - \boldsymbol{y}\Vert , \qquad t \in [0,T], \quad \boldsymbol{x}, \boldsymbol{y} \in \mathbb{R}^d.
+ \qquad (6.2)}
+
+\p{Yet, for simplicity, we henceforth assume that #{\boldsymbol{f}} is analytic: in other words, we are always able to expand locally into Taylor series.}
+
+\p{The equation (6.1) is accompanied by the initial condition #{\boldsymbol{y}(0) = \boldsymbol{y}_0}.}
+
+\p{For a small \em{time step} #{h > 0}, we let #{t_n = nh} and our purpose is to approximate #{\boldsymbol{y}_{n+1} \approx \boldsymbol{y}(t_{n+1})}, from #{\boldsymbol{y}_0, \boldsymbol{y}_1, \dots, \boldsymbol{y}_n} and equation (6.1).}

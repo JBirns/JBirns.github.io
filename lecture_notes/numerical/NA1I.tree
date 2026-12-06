@@ -1,0 +1,11 @@
+\title{Sharpness on #{C^{n+1}}}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A minor problem in the above proof of sharpness of #{c_\lambda} is that the sign-function #{f_0^{(n+1)}} that provides equality in (5.5) is not continuous, whereas we consider #{f \in C^{n+1}}.}
+
+\p{Informally, we just \em{allow} the functions with piecewise continuous #{(n+1)}-st derivative, like #{|x|^{n+1}}, to be considered together with #{f \in C^{n+1}}.}
+
+\p{Formally, we can approximate a discontinuous sign-function #{f_0^{(n+1)}} by a continuous function #{f_\epsilon^{(n+1)}} changing its values on arbitrarily small intervals, say of length #{\epsilon'}, around the jumps. This will change the integral value in (5.4) by #{\epsilon''}, hence for such #{f_\epsilon} we get the estimate #{e_\lambda(f_\epsilon) > (c_\lambda - \epsilon) \Vert f_\epsilon^{(n+1)}\Vert _\infty}. Thus, #{c_\lambda} in (5.5) is the least possible constant on #{C^{n+1}} as well.}

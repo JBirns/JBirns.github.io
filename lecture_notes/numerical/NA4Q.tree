@@ -1,0 +1,11 @@
+\title{Householder reflections in action}
+\taxon{Method}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For a #{4 \times 3} matrix:}
+
+##{\begin{bmatrix} \ast & \ast & \ast \\ \ast & \ast & \ast \\ \ast & \ast & \ast \\ \ast & \ast & \ast \end{bmatrix} \xrightarrow{H_1} \begin{bmatrix} \bullet & \bullet & \bullet \\ 0 & \bullet & \bullet \\ 0 & \bullet & \bullet \\ 0 & \bullet & \bullet \end{bmatrix} \xrightarrow{H_2} \begin{bmatrix} \ast & \ast & \ast \\ 0 & \bullet & \bullet \\ 0 & 0 & \bullet \\ 0 & 0 & \bullet \end{bmatrix} \xrightarrow{H_3} \begin{bmatrix} \ast & \ast & \ast \\ 0 & \ast & \ast \\ 0 & 0 & \bullet \\ 0 & 0 & 0 \end{bmatrix}}
+
+\p{The #{\bullet}-elements have changed through a single reflection while the #{\ast}-elements remain the same.}

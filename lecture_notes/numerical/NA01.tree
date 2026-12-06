@@ -1,0 +1,48 @@
+\title{Polynomial interpolation}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{\strong{Lagrange and Newton polynomials}}
+
+\p{Let #{f : [a,b] \to \mathbb{R}} be a real-valued continuous function defined on some interval #{[a,b]} and let #{(x_i)_{i=0}^n} be #{n+1} distinct points in #{[a,b]}. We wish to construct a polynomial #{p} of degree #{n} which interpolates #{f} at these points, i.e. satisfies}
+
+##{p(x_i) = f(x_i), \quad i = 0,\dots,n, \qquad p \in \mathcal{P}_n.}
+
+\transclude{NA02}
+
+\transclude{NA03}
+
+\transclude{NA04}
+
+\transclude{NA05}
+
+\p{With this definition we arrive at the Newton formula for the interpolating polynomial.}
+
+\transclude{NA06}
+
+\p{To make this formula of any use, we need an expression for #{f[x_0, \dots, x_k]}. One such can be derived from the Lagrange formula (1.2) by identifying the leading coefficient of #{p}. This turns out to be}
+
+##{f[x_0, \dots, x_n] = \sum_{i=0}^n \frac{f(x_i)}{\omega'(x_i)}, \qquad \omega(x) := \prod_{i=0}^n (x - x_i).}
+
+\p{However, this expression has computational disadvantages as the Lagrange form itself. A useful way to calculate divided differences is again an adaptive (or recurrence) approach.}
+
+\transclude{NA07}
+
+\transclude{NA08}
+
+\transclude{NA09}
+
+\p{\strong{Examples}}
+
+\transclude{NA0A}
+
+\p{\strong{Some further formulas}}
+
+\transclude{NA0B}
+
+\p{This theorem shows the error to be “like the next term” in the Newton form. However, we cannot evaluate the right-hand side of (1.6) without knowing the number #{f(x)}. But as we now show, we can relate it to the #{(n+1)}-st derivative of #{f}. For this we need a version of Rolle’s theorem.}
+
+\transclude{NA0C}
+
+\transclude{NA0D}

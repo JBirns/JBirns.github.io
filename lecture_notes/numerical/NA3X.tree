@@ -1,0 +1,15 @@
+\title{Band matrix}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A matrix #{A} is called a \em{band matrix} if there exists an integer #{r < n} such that}
+
+##{a_{ij} = 0 \quad \text{for all } |i - j| > r.}
+
+\p{In other words, all nonzero elements of #{A} reside in a band of width #{2r+1} along the main diagonal.}
+
+##{r = 1: \; \begin{bmatrix} \ast & \ast &  &  &  &  &  \\ \ast & \ast & \ast &  &  &  &  \\  & \ast & \ast & \ast &  &  &  \\  &  & \ast & \ast & \ast &  &  \\  &  &  & \ast & \ast & \ast &  \\  &  &  &  & \ast & \ast & \ast \\  &  &  &  &  & \ast & \ast \end{bmatrix}, \qquad r = 2: \; \begin{bmatrix} \ast & \ast & \ast &  &  &  &  \\ \ast & \ast & \ast & \ast &  &  &  \\ \ast & \ast & \ast & \ast & \ast &  &  \\  & \ast & \ast & \ast & \ast & \ast &  \\  &  & \ast & \ast & \ast & \ast & \ast \\  &  &  & \ast & \ast & \ast & \ast \\  &  &  &  & \ast & \ast & \ast \end{bmatrix},}
+
+##{r = 3: \; \begin{bmatrix} \ast & \ast & \ast & \ast &  &  &  \\ \ast & \ast & \ast & \ast & \ast &  &  \\ \ast & \ast & \ast & \ast & \ast & \ast &  \\ \ast & \ast & \ast & \ast & \ast & \ast & \ast \\  & \ast & \ast & \ast & \ast & \ast & \ast \\  &  & \ast & \ast & \ast & \ast & \ast \\  &  &  & \ast & \ast & \ast & \ast \end{bmatrix}.}

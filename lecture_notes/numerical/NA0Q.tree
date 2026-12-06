@@ -1,0 +1,7 @@
+\title{Gram–Schmidt is impractical}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For practical construction of orthogonal polynomials the Gram–Schmidt algorithm is not of much help, for it suffers the same problem as the Gram–Schmidt algorithm in Euclidean space: loss of accuracy due to imprecisions in calculation of scalar products. A considerably better procedure is provided by the next theorem.}

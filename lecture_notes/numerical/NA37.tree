@@ -1,0 +1,7 @@
+\title{Nonsingularity}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Nonsingularity of #{U} (and #{A}) is a natural requirement in all practical applications. Theoretically it is not necessary; see Question 1 on Examples Sheet 3.}

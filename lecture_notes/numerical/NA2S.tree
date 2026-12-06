@@ -1,0 +1,7 @@
+\title{The second Dahlquist barrier}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{No multistep method of order #{p \ge 3} may be A-stable. (The #{p = 2} barrier for A-stability is attained by the trapezoidal rule.)}

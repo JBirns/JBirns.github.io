@@ -1,0 +1,32 @@
+\title{The Milne device}
+\taxon{Technique}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose that we wish to monitor the error of the trapezoidal rule (TR),}
+
+##{\boldsymbol{y}_{n+1} = \boldsymbol{y}_n + h\bigl[\tfrac12 \boldsymbol{f}(t_n, \boldsymbol{y}_n) + \tfrac12 \boldsymbol{f}(t_n, \boldsymbol{y}_{n+1})\bigr].}
+
+\p{We already know that the order is #{2}; more precisely (see \ref{NA1W}) the truncation error satisfies}
+
+##{\boldsymbol{y}(t_{n+1}) - \boldsymbol{y}_{n+1}^{\mathrm{TR}} = c_{\mathrm{TR}} h^3 \boldsymbol{y}'''(t_n) + \mathcal{O}(h^4), \qquad c_{\mathrm{TR}} = -\frac{1}{12},
+ \qquad (11.1)}
+
+\p{where the number #{c_{\mathrm{TR}} = -\frac{1}{12}} is called the \em{error constant} of TR. Unfortunately, this error estimate does not help much because the value #{\boldsymbol{y}'''(t_n)} is unknown. However, each multistep method (but not RK!) has its own error constant. For example, the 2nd-order 2-step Adams–Bashforth method (AB)}
+
+##{\boldsymbol{y}_{n+1} - \boldsymbol{y}_n = h\bigl[\tfrac32 \boldsymbol{f}(t_n, \boldsymbol{y}_n) - \tfrac12 \boldsymbol{f}(t_{n-1}, \boldsymbol{y}_{n-1})\bigr],}
+
+\p{has the error constant #{c_{\mathrm{AB}} = \frac{5}{12}} (see \ref{NA22}), i.e.}
+
+##{\boldsymbol{y}(t_{n+1}) - \boldsymbol{y}_{n+1}^{\mathrm{AB}} = c_{\mathrm{AB}} h^3 \boldsymbol{y}'''(t_n) + \mathcal{O}(h^4), \qquad c_{\mathrm{AB}} = \frac{5}{12}.
+ \qquad (11.2)}
+
+\p{The idea behind the \em{Milne device} is to use two multistep methods of the same order, one explicit and the second implicit (e.g. the two methods just mentioned), to estimate the local error of the implicit method. Subtracting (11.2) from (11.1), we obtain the estimate #{h^3 \boldsymbol{y}'''(t_n) \approx -\frac{\boldsymbol{y}_{n+1}^{\mathrm{AB}} - \boldsymbol{y}_{n+1}^{\mathrm{TR}}}{c_{\mathrm{AB}} - c_{\mathrm{TR}}}}, therefore}
+
+##{\boldsymbol{y}(t_{n+1}) - \boldsymbol{y}_{n+1}^{\mathrm{TR}} \approx -\frac{c_{\mathrm{TR}}}{c_{\mathrm{AB}} - c_{\mathrm{TR}}} \bigl(\boldsymbol{y}_{n+1}^{\mathrm{AB}} - \boldsymbol{y}_{n+1}^{\mathrm{TR}}\bigr) = \frac16 \bigl(\boldsymbol{y}_{n+1}^{\mathrm{AB}} - \boldsymbol{y}_{n+1}^{\mathrm{TR}}\bigr),
+ \qquad (11.3)}
+
+\p{and we use the right-hand side as an estimate of the local error.}
+
+\p{Note that TR is a far better method than AB: it is A-stable, hence its \em{global} behaviour is superior. We employ AB \em{solely} to estimate the local error (well, and for some other things). This adds very little to the overall cost of TR, since AB is an explicit method.}

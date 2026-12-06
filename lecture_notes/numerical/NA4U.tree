@@ -1,0 +1,7 @@
+\title{Deciding between Givens and Householder}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{A} is dense, it is in general more convenient to use Householder reflections. Givens rotations come into their own, however, when #{A} has many leading zeros in its rows. In an extreme case, if an #{n \times n} matrix #{A} consists of zeros underneath the first subdiagonal, they can be ‘rotated away’ in just #{n - 1} Givens rotations, at the cost of #{\mathcal{O}(n^2)} operations!}

@@ -1,0 +1,21 @@
+\title{Least squares by QR}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We wish to find #{\boldsymbol{c} \in \mathbb{R}^3} that minimises #{\Vert A\boldsymbol{c} - \boldsymbol{y}\Vert }, where}
+
+##{A = \frac12 \begin{bmatrix} 1 & 3 & 6 \\ 1 & 1 & 2 \\ 1 & 3 & 4 \\ 1 & 1 & 0 \end{bmatrix}, \qquad \boldsymbol{y} = \begin{bmatrix} 1 \\ 1 \\ 1 \\ 0 \end{bmatrix}.}
+
+\p{We QR-factorise}
+
+##{A = \frac12 \begin{bmatrix} 1 & 3 & 6 \\ 1 & 1 & 2 \\ 1 & 3 & 4 \\ 1 & 1 & 0 \end{bmatrix} = \underbrace{\frac12 \begin{bmatrix} 1 & 1 & 1 & 1 \\ 1 & -1 & 1 & -1 \\ 1 & 1 & -1 & -1 \\ 1 & -1 & -1 & 1 \end{bmatrix}}_{Q} \times \underbrace{\begin{bmatrix} 1 & 2 & 3 \\ 0 & 1 & 2 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{bmatrix}}_{R}.}
+
+\p{We thus need to solve the least squares problem}
+
+##{\underbrace{\begin{bmatrix} 1 & 2 & 3 \\ 0 & 1 & 2 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{bmatrix}}_{R} \begin{bmatrix} c_1 \\ c_2 \\ c_3 \end{bmatrix} \approx \underbrace{\frac12 \begin{bmatrix} 3 \\ 1 \\ 1 \\ -1 \end{bmatrix}}_{Q^T \boldsymbol{y}}.}
+
+\p{No matter what the #{c_i}’s are, we cannot approach the fourth component on the right-hand side, but all others can be matched. So, we solve the ‘top’ square system}
+
+##{\begin{bmatrix} 1 & 2 & 3 \\ 0 & 1 & 2 \\ 0 & 0 & 1 \end{bmatrix} \begin{bmatrix} c_1 \\ c_2 \\ c_3 \end{bmatrix} = \frac12 \begin{bmatrix} 3 \\ 1 \\ 1 \end{bmatrix} \quad \Rightarrow \quad \boldsymbol{c}^* = \frac12 \begin{bmatrix} 2 \\ -1 \\ 1 \end{bmatrix}, \qquad \Vert A\boldsymbol{c}^* - \boldsymbol{y}\Vert  = \Vert R\boldsymbol{c}^* - Q^T \boldsymbol{y}\Vert  = \tfrac12.}

@@ -1,0 +1,13 @@
+\title{Linear stability domain}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose that a numerical method, applied to #{y' = \lambda y}, #{y(0) = 1}, with constant #{h}, produces the solution sequence #{\lbrace y_n\rbrace }. We call the set}
+
+##{\mathcal{D} = \lbrace z := \lambda h \in \mathbb{C} : \lim_{n \to \infty} y_n = 0\rbrace}
+
+\p{the \em{linear stability domain} of the method.}
+
+\p{Noting that the set of #{\lambda \in \mathbb{C}} for which #{y(t) = e^{\lambda t} \to 0} as #{t \to \infty} is the left half-plane #{\mathbb{C}^- = \lbrace z \in \mathbb{C} : \operatorname{Re} z < 0\rbrace }, we say that the method is \em{A-stable} if #{\mathbb{C}^- \subseteq \mathcal{D}}.}

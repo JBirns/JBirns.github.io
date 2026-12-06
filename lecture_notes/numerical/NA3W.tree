@@ -1,0 +1,7 @@
+\title{Sparse matrix}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A matrix #{A \in \mathbb{R}^{n \times n}} is called a \em{sparse} matrix if nearly all elements of #{A} are zero. Most useful examples are band matrices and block band matrices.}

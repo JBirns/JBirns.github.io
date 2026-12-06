@@ -1,0 +1,12 @@
+\title{High-order RK methods}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\omega(t) = \prod_{i=1}^s (t - c_i)} be orthogonal on the interval #{[0,1]} to all polynomials of degree #{r - 1 \le s - 1}, let #{\ell_i} be the fundamental Lagrange polynomials of degree #{s-1} for the knots #{c_i}, and let}
+
+##{a_{ij} = \int_0^{c_i} \ell_j(t)\, dt, \qquad b_i = \int_0^1 \ell_i(t)\, dt.
+ \qquad (9.4)}
+
+\p{Then the (highly implicit) #{s}-stage RK method with parameters (9.4) is of order #{s + r}.}

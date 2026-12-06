@@ -1,0 +1,7 @@
+\title{LU of band matrices}
+\taxon{Corollary}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{A} is a band matrix and #{A = LU}, then #{\ell_{ij} = u_{ij} = 0} for all #{|i - j| > r}, i.e. #{L} and #{U} are band matrices with the same band width as #{A}.}

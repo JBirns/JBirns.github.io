@@ -1,0 +1,9 @@
+\title{Optimal nodal polynomial}
+\taxon{Corollary}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For #{\Delta = (x_i)_{i=0}^n \subset [-1,1]}, let #{\omega_\Delta(x) = \prod_{i=0}^n (x - x_i)}. Then, for all #{n}, we have}
+
+##{\inf_\Delta \Vert \omega_\Delta\Vert _\infty = \Vert \omega_{\Delta_*}\Vert _\infty = 1/2^n.}

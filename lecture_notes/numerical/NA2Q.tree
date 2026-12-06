@@ -1,0 +1,15 @@
+\title{Stability domains of one-step methods}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{For Euler’s method, as we have already seen, #{y_n \to 0} iff #{|1 + \lambda h| < 1}, therefore its linear stability domain is #{\mathcal{D} = \lbrace z \in \mathbb{C} : |1 + z| < 1\rbrace }.}
+\li{\p{Solving #{y' = \lambda y} with the \em{trapezoidal rule}: #{y_{n+1} = y_n + h\bigl(\frac12 f_n + \frac12 f_{n+1}\bigr)}, we obtain #{y_{n+1} = \bigl[(1 + \frac12 \lambda h)/(1 - \frac12 \lambda h)\bigr] y_n}; thus, by induction, #{y_n = \bigl[(1 + \frac12 \lambda h)/(1 - \frac12 \lambda h)\bigr]^n y_0}. Therefore}
+##{z \in \mathcal{D} \quad \Leftrightarrow \quad \Bigl| \frac{1 + \frac12 z}{1 - \frac12 z} \Bigr| < 1 \quad \Leftrightarrow \quad \operatorname{Re} z < 0,}
+\p{and we deduce that #{\mathcal{D} = \mathbb{C}^-}. Hence, the method is A-stable.}}
+\li{For \em{backward Euler}: #{y_{n+1} = y_n + \lambda h y_{n+1}}, we get #{y_{n+1} = (1 - \lambda h)^{-1} y_n}, whence #{\mathcal{D} = \lbrace z \in \mathbb{C} : |1 - z| > 1\rbrace }, and the method is also A-stable.}
+}
+
+\p{Note that A-stability does not mean that \em{any} step size will do. We need to choose #{h} small enough to ensure the right accuracy, but we don’t want to depress it much further to prevent instability.}

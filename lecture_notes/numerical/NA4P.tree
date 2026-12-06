@@ -1,0 +1,23 @@
+\title{QR by Householder reflections}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For any matrix #{A}, there exist Householder matrices #{H_k} such that}
+
+##{R := H_{n-1} \cdots H_2 H_1 A}
+
+\p{is an upper triangular matrix.}
+
+\proof{
+\p{We take #{H_1 = H_{\boldsymbol{u}}} with the vector #{\boldsymbol{u} = \boldsymbol{a} - \gamma \boldsymbol{e}_1}, and #{\boldsymbol{a}} being the first column of #{A}. Then #{H_1 A} has #{\gamma \boldsymbol{e}_1} as its first column. Explicitly,}
+
+##{\boldsymbol{a} = \begin{bmatrix} a_1 \\ a_2 \\ \vdots \\ a_m \end{bmatrix} \; \Rightarrow \; \boldsymbol{u} = \begin{bmatrix} a_1 - \gamma \\ a_2 \\ \vdots \\ a_m \end{bmatrix}, \quad \gamma = \pm\Vert \boldsymbol{a}\Vert  \; \Rightarrow \; H_1 \boldsymbol{a} = \begin{bmatrix} \gamma \\ 0 \\ \vdots \\ 0 \end{bmatrix}.}
+
+\p{Suppose that the first #{k - 1} columns of #{C := H_{k-1} \cdots H_1 A} have an upper triangular form, and let #{\boldsymbol{c}} be the #{k}-th column of #{C}. So, we define the next #{H_k = H_{\boldsymbol{u}}} taking #{\boldsymbol{u}} by the following rule}
+
+##{\boldsymbol{c} = \begin{bmatrix} c_1 \\ \vdots \\ c_{k-1} \\ c_k \\ c_{k+1} \\ \vdots \\ c_m \end{bmatrix} \; \Rightarrow \; \boldsymbol{u} = \begin{bmatrix} 0 \\ \vdots \\ 0 \\ c_k - \gamma \\ c_{k+1} \\ \vdots \\ c_m \end{bmatrix}, \quad \gamma^2 = \sum_{i=k}^m c_i^2 \; \Rightarrow \; H_k \boldsymbol{c} = \begin{bmatrix} c_1 \\ \vdots \\ c_{k-1} \\ \gamma \\ 0 \\ \vdots \\ 0 \end{bmatrix}.}
+
+\p{The conclusion (that the bottom #{m - k} components of #{H_k \boldsymbol{c}} will vanish) is due to \ref{NA4L}. Also, because of its zero components at the first #{k - 1} positions, such a #{\boldsymbol{u}} is orthogonal to the previous #{k - 1} columns of #{C}, hence they remain invariant under the reflection #{H_k C} (as well as the first #{k - 1} rows of #{C}). Therefore, the first #{k} columns of #{H_k C} have an upper triangular form, and we can proceed further by induction.}
+}

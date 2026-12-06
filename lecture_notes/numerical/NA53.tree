@@ -1,0 +1,7 @@
+\title{Drawbacks of the normal equations}
+\taxon{Discussion}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{However, the approach based on the normal solution has three disadvantages. Firstly, #{A^T A} might be singular; secondly, a sparse #{A} might be replaced by a dense #{A^T A}; and finally, forming #{A^T A} might lead to loss of accuracy.}

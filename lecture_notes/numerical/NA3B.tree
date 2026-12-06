@@ -1,0 +1,13 @@
+\title{Uses of LU factorisation}
+\taxon{Application}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{One can use the LU factorisation in the following problems.}
+
+\ol{
+\li{Solution of linear systems (see (12.2)).}
+\li{Calculation of the determinant: #{\det A = \det L \det U = \prod u_{ii}}.}
+\li{Calculation of the inverse of #{A}: #{A^{-1} = U^{-1} L^{-1}}.}
+}

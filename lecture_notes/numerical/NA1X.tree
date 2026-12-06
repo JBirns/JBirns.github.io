@@ -1,0 +1,64 @@
+\title{Multistep methods}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{\strong{Order of the multistep methods}}
+
+\transclude{NA1Y}
+
+\transclude{NA1Z}
+
+\transclude{NA20}
+
+\p{Given a multistep method (7.1), we define two polynomials of degree #{s}:}
+
+##{\rho(w) = \sum_{m=0}^s a_m w^m, \qquad \sigma(w) = \sum_{m=0}^s b_m w^m.}
+
+\transclude{NA21}
+
+\p{The reason that (7.3) is equivalent to (7.2) (and that their proofs are almost identical) is due to the (informal) relation between the Taylor series and the exponent #{e^{hD}}, where #{D} is the operator of differentiation. Namely}
+
+##{f(x+h) = \Bigl(I + hD + \frac12 h^2 D^2 + \cdots\Bigr) f(x) = e^{hD} f(x).}
+
+\transclude{NA22}
+
+\p{\strong{Convergence}}
+
+\transclude{NA23}
+
+\transclude{NA24}
+
+\transclude{NA25}
+
+\transclude{NA26}
+
+\p{For the method (7.4) we have #{\rho(w) = w(w-1)}, and the root condition is obeyed. However, for (7.5) we obtain #{\rho(w) = (w+5)(w-1)}, the root condition fails and we deduce that there is no convergence.}
+
+\p{\strong{Construction}}
+
+\transclude{NA27}
+
+\transclude{NA28}
+
+\transclude{NA29}
+
+\transclude{NA2A}
+
+\transclude{NA2B}
+
+\transclude{NA2C}
+
+\p{\strong{Higher order and convergence (non-examinable)}}
+
+\transclude{NA2D}
+
+\transclude{NA2E}
+
+\transclude{NA2F}
+
+\p{So, in \ref{NA28}, the Adams–Bashforth methods are optimal in the sense that they attain the bound #{p = s} for explicit methods, and the Adams–Moulton methods for odd #{s} are also optimal, with #{p = s+1}.}
+
+\p{An optimal implicit method with even number of steps #{s} with order #{p = s+2} is given for example by #{\rho(w) = w^s - 1}. This method corresponds to the quadrature (where #{q = Q'}, with #{Q \in \mathcal{P}_{s+2}})}
+
+##{\int_0^s q(t)\, dt = \sum_{m=0}^s b_m q(m) \qquad \forall q \in \mathcal{P}_{s+1}.}

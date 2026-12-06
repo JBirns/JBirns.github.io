@@ -1,0 +1,18 @@
+\title{Recurrence relation}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For distinct #{x_0, x_1, \dots, x_k} (with #{k \ge 1}), we have}
+
+##{\boxed{f[x_0, \dots, x_k] = \frac{f[x_1, \dots, x_k] - f[x_0, \dots, x_{k-1}]}{x_k - x_0}}
+ \qquad (1.5)}
+
+\proof{
+\p{Let #{q_0, q_1 \in \mathcal{P}_{k-1}} be the polynomials such that #{q_0} interpolates #{f} on #{\lbrace x_0, x_1, \dots, x_{k-1}\rbrace } and #{q_1} interpolates #{f} on #{\lbrace x_1, \dots, x_{k-1}, x_k\rbrace }, and consider the polynomial}
+
+##{p(x) := \frac{x - x_0}{x_k - x_0}\, q_1(x) + \frac{x_k - x}{x_k - x_0}\, q_0(x), \qquad p \in \mathcal{P}_k.}
+
+\p{One readily sees that #{p(x_i) = f(x_i)} for all #{i}, hence #{p} is the #{k}-th degree interpolating polynomial for #{f}. Moreover, the leading coefficient of #{p} is equal to the difference of those of #{q_1} and #{q_0} divided by #{x_k - x_0}, and that is exactly what the recurrence (1.5) says.}
+}

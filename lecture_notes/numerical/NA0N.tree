@@ -1,0 +1,49 @@
+\title{Orthogonal polynomials}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{\strong{The three-term recurrence relation}}
+
+\p{Consider #{\mathbb{X} = C[a,b]}, the space of all continuous real-valued functions #{f : [a,b] \to \mathbb{R}}, and define a \em{scalar (or inner) product} on #{C[a,b]} by}
+
+##{(f,g) := (f,g)_w := \int_a^b f(x) g(x)\, w(x)\, dx.
+ \qquad (3.1)}
+
+\p{Here #{w}, the so-called \em{weight function}, is a fixed positive function, such that the integral #{\int h(x) w(x)\, dx} exists for all #{h \in C[a,b]}.}
+
+\p{We denote by #{\mathcal{P}_n} the space of all algebraic polynomials of degree (at most) #{n}, i.e. #{p \in \mathcal{P}_n} if #{p(x) = \sum_{k=0}^n a_k x^k}. If the \em{leading} coefficient #{a_n} equals #{1}, then #{p} is called a \em{monic} polynomial.}
+
+\transclude{NA0O}
+
+\transclude{NA0P}
+
+\transclude{NA0Q}
+
+\transclude{NA0R}
+
+\transclude{NA0S}
+
+\p{\strong{Examples}}
+
+\transclude{NA0T}
+
+\transclude{NA0U}
+
+\p{\strong{Least squares polynomial fitting}}
+
+\p{Let #{f} be a continuous function defined on some interval #{[a,b]}, and suppose we wish to approximate #{f} by a polynomial of degree #{n}. If we equip #{C[a,b]} with the distance #{\Vert f - g\Vert  := (f-g, f-g)^{1/2}} induced by a scalar product #{(f,g) = \int_a^b f(x)g(x)\, w(x)\, dx}, then it is natural to seek a polynomial}
+
+##{p^* := \mathop{\mathrm{arg\,min}}_{p \in \mathcal{P}_n} \Vert f - p\Vert ,}
+
+\p{for which the distance #{\Vert f - p^*\Vert } is as small as possible. Such a polynomial is called a (\em{weighted}) \em{least squares approximant}.}
+
+\transclude{NA0V}
+
+\transclude{NA0W}
+
+\transclude{NA0X}
+
+\transclude{NA0Y}
+
+\transclude{NA0Z}

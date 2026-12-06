@@ -1,0 +1,58 @@
+\title{Stiff ODEs: linear stability and A-stability}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider the linear scalar ODE}
+
+##{y' = \lambda y, \qquad y(0) = 1, \qquad \text{where } \lambda < 0.}
+
+\p{The exact solution is #{y(t) = e^{\lambda t}} which decays to zero as #{t \to \infty}, so we would like a numerical method to maintain the same property for the sequence #{(y_n)}. However, if we solve this ODE with forward Euler’s method, then #{y_{n+1} = y_n + \lambda h y_n = (1 + \lambda h)^{n+1}}, and in order to have #{y_n \to 0}, we should require}
+
+##{y_n \to 0 \quad \Leftrightarrow \quad |1 + \lambda h| < 1 \quad \Leftrightarrow \quad h < \frac{2}{|\lambda|}.}
+
+\p{For large #{\lambda < 0}, say #{\lambda = -100}, this could be a severe restriction on #{h}.}
+
+\p{It is important to realise that this restriction, necessary to recovery of correct asymptotic behaviour, has \em{nothing} to do with local accuracy, since, for large #{n}, the genuine solution #{y(t_n)} is exceedingly small. So, this restriction is solely to prevent an unbounded growth in the numerical solution.}
+
+\transclude{NA2O}
+
+\transclude{NA2P}
+
+\transclude{NA2Q}
+
+\p{\strong{Stability of multistep methods}}
+
+\p{By definition, the number #{z = \lambda h} is in the linear stability domain #{\mathcal{D}} of a multistep method}
+
+##{\sum_{m=0}^s a_m y_{n+m} = h \sum_{m=0}^s b_m f_{n+m}
+ \qquad (10.1)}
+
+\p{if the sequence #{(y_n)} which is a solution to the recurrence relation arising from (10.1) with #{f_n = \lambda y_n} satisfies #{y_n \to 0}. The latter is true if and only if the roots of the (characteristic) equation}
+
+##{p(x) := \rho(x) - z\sigma(x) = \sum_{m=0}^s a_m x^m - z \sum_{m=0}^s b_m x^m = 0
+ \qquad (10.2)}
+
+\p{are less than one in absolute value.}
+
+\p{If #{z = \lambda h} is on the boundary of the linear stability domain #{\mathcal{D}}, then the characteristic polynomial #{p} has a root #{x} of modulus #{1}, i.e. #{x = e^{it}}. Substituting such an #{x} into (10.2), we get that the boundary of #{\mathcal{D}} is the curve #{z(t) = \frac{\rho(e^{it})}{\sigma(e^{it})}}.}
+
+\p{If we need to determine the real stability interval #{I = \mathcal{D} \cap \mathbb{R}}, then it is highly likely that #{z_1 = \frac{\rho(1)}{\sigma(1)}} and #{z_2 = \frac{\rho(-1)}{\sigma(-1)}} are the end-points of #{I}. Further, since #{\rho(1) = 0}, this interval for many methods is #{I = \bigl(\frac{\rho(-1)}{\sigma(-1)}, 0\bigr)}. Still some further work is needed to prove that this is indeed the case.}
+
+\transclude{NA2R}
+
+\transclude{NA2S}
+
+\p{However, some high-order multistep methods are still of good use. Stability properties of BDF, say, are satisfactory for most stiff equations. The point is that, in many stiff linear systems in applications, the eigenvalues are not just in #{\mathbb{C}^-} but also well away from #{i\mathbb{R}}. All BDF methods of order #{p \le 6} (i.e. all convergent BDF methods) share the feature that their linear stability domain #{\mathcal{D}} includes a wedge about #{(-\infty, 0)}: such methods are said to be \em{#{A_0}-stable}.}
+
+\p{\strong{Stability of Runge–Kutta methods}}
+
+\transclude{NA2T}
+
+\p{Unlike multistep or explicit Runge–Kutta methods, implicit high-order RK may be A-stable. For an #{s}-stage method, its linear stability domain #{\mathcal{D}} is determined from the relation}
+
+##{y_{n+1} = r(z) y_n, \qquad r(z) = \frac{p(z)}{q(z)}, \qquad p, q \in \mathcal{P}_s,}
+
+\p{where #{r(z)} is a rational function of degree #{s}, and the inequality #{|r(z)| < 1} for #{z \in \mathbb{C}^-} is possible.}
+
+\transclude{NA2U}

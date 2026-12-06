@@ -1,0 +1,15 @@
+\title{Diagonal dominance implies LU}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{A} is strictly diagonally dominant (by rows), then it is strictly regular, hence the LU factorisation exists.}
+
+\proof{
+\p{Take any #{\boldsymbol{x} = (x_1, \dots, x_n) \ne \boldsymbol{0}} and let #{x_i} be its largest absolute value component, i.e. #{|x_i| \ge |x_j|}. Then, for the #{i}-th component of #{A\boldsymbol{x}}, the strict diagonal dominance gives the value}
+
+##{|(A\boldsymbol{x})_i| = \Bigl|a_{ii} x_i + \sum_{j \ne i} a_{ij} x_j\Bigr| \ge |a_{ii}|\,|x_i| - \sum_{j \ne i} \underbrace{|a_{ij}|}_{\textstyle\sum < |a_{ii}|}\, \underbrace{|x_j|}_{\le |x_i|} > 0.}
+
+\p{Hence #{A\boldsymbol{x} \ne \boldsymbol{0}} for any #{\boldsymbol{x} \ne \boldsymbol{0}}, i.e. #{A} is nonsingular. The leading submatrices of a strictly diagonally dominant matrix are (even more) strictly diagonally dominant, hence the strict regularity of #{A}.}
+}

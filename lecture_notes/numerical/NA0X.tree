@@ -1,0 +1,15 @@
+\title{Choosing the degree}
+\taxon{Method}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose we want to approximate #{f \in C[a,b]} with a prescribed accuracy #{\epsilon}, i.e. to find #{n = n(\epsilon)} such that}
+
+##{\Vert f - p^*\Vert  \le \epsilon, \qquad p^* \in \mathcal{P}_n.}
+
+\p{From (3.5), it follows that the required value #{n} can be calculated by summing the terms of #{\frac{(f, Q_k)^2}{\Vert Q_k\Vert ^2}} until we reach the bound}
+
+##{\sum_{k=0}^n \frac{(f, Q_k)^2}{\Vert Q_k\Vert ^2} \ge \Vert f\Vert ^2 - \epsilon^2.}
+
+\p{The next theorem assures that this bound can be reached.}

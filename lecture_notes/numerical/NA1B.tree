@@ -1,0 +1,12 @@
+\title{Finite differences}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{The \em{forward difference}: #{f'(x) \approx f[x, x+h] = \dfrac{f(x+h) - f(x)}{h}}  (2-point, exact on linear functions).}
+\li{The \em{central difference}: #{f'(x) \approx f[x-h, x+h] = \dfrac{f(x+h) - f(x-h)}{2h}}  (2-point, of higher accuracy, exact on quadratics).}
+\li{\p{The \em{second central difference} (3-point, of higher accuracy, exact on cubics):}
+##{f''(x) \approx 2f[x-h, x, x+h] = \frac{f(x-h) - 2f(x) + f(x+h)}{h^2}.}}
+}

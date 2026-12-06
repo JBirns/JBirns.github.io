@@ -1,0 +1,9 @@
+\title{Weighted inner product on functions}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Another example, which we used in Lecture 3 in the construction of orthogonal polynomials, is the inner product on the space #{C[a,b]} of real-valued continuous functions on #{[a,b]} with respect to a fixed positive \em{weight function} #{w}. It is given by the rule}
+
+##{(f,g)_w := \int_a^b \bigl[f(x) g(x)\bigr] w(x)\, dx, \qquad f, g \in C[a,b].}

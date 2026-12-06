@@ -1,0 +1,17 @@
+\title{Newton formula}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Given #{n+1} distinct points #{(x_i)_{i=0}^n}, let #{p_n \in \mathcal{P}_n} be the polynomial that interpolates #{f} at these points. Then it may be written in the Newton form}
+
+##{\begin{aligned}
+p_n(x) &= f[x_0] + f[x_0,x_1]\,(x - x_0) + f[x_0,x_1,x_2]\,(x - x_0)(x - x_1) + \cdots \\
+&\quad \cdots + f[x_0,x_1,\dots,x_n]\,(x - x_0)(x - x_1)\cdots(x - x_{n-1}),
+\end{aligned}}
+
+\p{or, more compactly,}
+
+##{\boxed{p_n(x) = \sum_{k=0}^n f[x_0, \dots, x_k] \prod_{i=0}^{k-1} (x - x_i)}
+ \qquad (1.4)}

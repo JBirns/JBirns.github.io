@@ -1,0 +1,28 @@
+\title{Least squares approximant}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(Q_k)_{k=0}^n} be polynomials orthogonal with respect to a given inner product. Then the least squares approximant to any #{f \in C[a,b]} from #{\mathcal{P}_n} is given by the formula}
+
+##{p^* = p^*(f) = \sum_{k=0}^n c_k^* Q_k, \qquad c_k^* = \frac{(f, Q_k)}{\Vert Q_k\Vert ^2},
+ \qquad (3.4)}
+
+\p{and the value of the least squares approximation is}
+
+##{\Vert f - p^*\Vert ^2 = \Vert f\Vert ^2 - \sum_{k=0}^n \frac{(f, Q_k)^2}{\Vert Q_k\Vert ^2}.
+ \qquad (3.5)}
+
+\proof{
+\p{Let #{p = \sum_{k=0}^n c_k Q_k}. Then}
+
+##{\begin{aligned} F(c) := (f - p, f - p) &= \Bigl(f - \sum_{k=0}^n c_k Q_k,\, f - \sum_{k=0}^n c_k Q_k\Bigr) \\ &= \Vert f\Vert ^2 - 2\sum_{k=0}^n c_k (f, Q_k) + \sum_{k=0}^n c_k^2 \Vert Q_k\Vert ^2. \end{aligned}
+ \qquad (3.6)}
+
+\p{The right-hand side is a quadratic polynomial in each #{c_k}, therefore it attains its minimum when}
+
+##{\frac{\partial F}{\partial c_k}\Big|_{c_k = c_k^*} = -2(f, Q_k) + 2c_k^* \Vert Q_k\Vert ^2 = 0, \qquad k = 0, \dots, n,}
+
+\p{hence conclusion (3.4). Putting optimal #{c_k^*} into (3.6) we obtain (3.5).}
+}

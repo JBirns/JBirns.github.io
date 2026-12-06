@@ -1,0 +1,27 @@
+\title{Theta methods}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For #{\theta \in [0,1]}, we consider methods of the form}
+
+##{\boldsymbol{y}_{n+1} = \boldsymbol{y}_n + h\bigl[\theta \boldsymbol{f}(t_n, \boldsymbol{y}_n) + (1-\theta) \boldsymbol{f}(t_{n+1}, \boldsymbol{y}_{n+1})\bigr], \qquad n = 0, 1, \dots.
+ \qquad (6.6)}
+
+\ol{
+\li{\p{If #{\theta = 1}, we recover Euler’s method, and the choices #{\theta = 0} and #{\theta = \frac12} are known as}
+##{\begin{aligned}
+\text{Backward Euler:} \quad & \boldsymbol{y}_{n+1} = \boldsymbol{y}_n + h\boldsymbol{f}(t_{n+1}, \boldsymbol{y}_{n+1}), \\
+\text{Trapezoidal rule:} \quad & \boldsymbol{y}_{n+1} = \boldsymbol{y}_n + \tfrac12 h \bigl[\boldsymbol{f}(t_n, \boldsymbol{y}_n) + \boldsymbol{f}(t_{n+1}, \boldsymbol{y}_{n+1})\bigr].
+\end{aligned}}}
+\li{If #{\theta \in \lbrack 0,1\rparen }, then the theta method (6.6) is \em{implicit}: each time step requires the solution of a system of #{d} (in general, nonlinear) algebraic equations for the unknown vector #{\boldsymbol{y}_{n+1}}.}
+}
+
+\p{Solution of nonlinear algebraic equations #{\boldsymbol{F}(\boldsymbol{y}) = \boldsymbol{0}} can be done by iteration. For example,}
+
+##{\begin{aligned}
+\text{Direct iteration:} \quad & \boldsymbol{y}^{[k+1]} = \boldsymbol{y}^{[k]} - \boldsymbol{F}(\boldsymbol{y}^{[k]}), \\
+\text{Newton--Raphson (N-R):} \quad & \boldsymbol{y}^{[k+1]} = \boldsymbol{y}^{[k]} - \bigl[J_{\boldsymbol{F}}(\boldsymbol{y}^{[k]})\bigr]^{-1} \boldsymbol{F}(\boldsymbol{y}^{[k]}), \\
+\text{Modified N-R:} \quad & \boldsymbol{y}^{[k+1]} = \boldsymbol{y}^{[k]} - \bigl[J_{\boldsymbol{F}}(\boldsymbol{y}^{[0]})\bigr]^{-1} \boldsymbol{F}(\boldsymbol{y}^{[k]}).
+\end{aligned}}

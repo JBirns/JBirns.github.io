@@ -1,0 +1,24 @@
+\title{Predictor–corrector pairs}
+\taxon{Implementation}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{To implement the \em{Milne device}, we work with a \em{pair} of multistep methods of the same order, one explicit (\em{predictor}) and the other implicit (\em{corrector}), e.g.}
+
+##{\begin{aligned}
+\text{Predictor:} \quad & \boldsymbol{y}_{n+2}^{\mathrm{P}} = \boldsymbol{y}_{n+1} + h\bigl[\tfrac{5}{12} \boldsymbol{f}_{n-1} - \tfrac43 \boldsymbol{f}_n + \tfrac{23}{12} \boldsymbol{f}_{n+1}\bigr], \\
+\text{Corrector:} \quad & \boldsymbol{y}_{n+2}^{\mathrm{C}} = \boldsymbol{y}_{n+1} + h\bigl[-\tfrac{1}{12} \boldsymbol{f}_n + \tfrac23 \boldsymbol{f}_{n+1} + \tfrac{5}{12} \boldsymbol{f}_{n+2}\bigr],
+\end{aligned}
+ \qquad (11.4)}
+
+\p{the third-order Adams–Bashforth and Adams–Moulton methods respectively. Depending on whether the error tolerance #{\epsilon} has been achieved (from the estimate similar to (11.3)) we amend the step size #{h} (this can be done with polynomial interpolation).}
+
+\p{The predictor is employed not just to estimate the error of the corrector, but also to provide \em{an initial guess in the solution of the implicit corrector equations}, which then can be solved, say, by simple (direct) iteration (see \ref{NA1V}). In the latter case, the formulae are as follows}
+
+##{\begin{aligned}
+\boldsymbol{y}_{n+2}^{(1)} &= \boldsymbol{y}_{n+1} + h\bigl[\tfrac{5}{12} \boldsymbol{f}_{n-1} - \tfrac43 \boldsymbol{f}_n + \tfrac{23}{12} \boldsymbol{f}_{n+1}\bigr], \qquad (11.5) \\
+\boldsymbol{y}_{n+2}^{(\ell+1)} &= \boldsymbol{y}_{n+1} + h\bigl[-\tfrac{1}{12} \boldsymbol{f}_n + \tfrac23 \boldsymbol{f}_{n+1} + \tfrac{5}{12} \boldsymbol{f}(t_{n+2}, \boldsymbol{y}_{n+2}^{(\ell)})\bigr], \qquad \ell = 1, 2, \dots \qquad (11.6)
+\end{aligned}}
+
+\p{Usually, one stops the iteration when #{\Vert \boldsymbol{y}_{n+2}^{(\ell+1)} - \boldsymbol{y}_{n+2}^{(\ell)}\Vert  < \epsilon} is achieved.}
