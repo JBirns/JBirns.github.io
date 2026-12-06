@@ -1,0 +1,11 @@
+\title{Alternating symbol}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The \em{alternating} or #{\varepsilon} symbol in #{\mathbb{R}^n} or #{\mathbb{C}^n} is defined by}
+
+##{\varepsilon_{ij\ldots l} = \begin{cases} +1 & \text{if } i, j, \dots, l \text{ is an even permutation of } 1, 2, \dots, n, \\ -1 & \text{if } i, j, \dots, l \text{ is an odd permutation}, \\ 0 & \text{else}, \end{cases}}
+
+\p{with #{n} indices. If #{\sigma} is any permutation of #{1, 2, \dots, n}, then #{\varepsilon_{\sigma(1)\sigma(2)\ldots\sigma(n)} = \varepsilon(\sigma)}.}

@@ -6,9 +6,9 @@
 
 \p{Let #{V} be a finite dimensional real (complex) inner product space. Then #{\alpha \in \mathcal{L}(V)} is}
 
-\ul{
-\li{\strong{(i)} self-adjoint #{\iff} in any orthonormal basis #{\mathcal{B}} of #{V}, #{[\alpha]_{\mathcal{B}}} is symmetric (Hermitian);}
-\li{\strong{(ii)} an isometry #{\iff} in any orthonormal basis #{\mathcal{B}} of #{V}, #{[\alpha]_{\mathcal{B}}} is orthogonal (unitary).}
+\ol{
+\li{self-adjoint #{\iff} in any orthonormal basis #{\mathcal{B}} of #{V}, #{[\alpha]_{\mathcal{B}}} is symmetric (Hermitian);}
+\li{an isometry #{\iff} in any orthonormal basis #{\mathcal{B}} of #{V}, #{[\alpha]_{\mathcal{B}}} is orthogonal (unitary).}
 }
 
 \proof{

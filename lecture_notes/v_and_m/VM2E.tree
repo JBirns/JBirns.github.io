@@ -1,0 +1,7 @@
+\title{Rank and nullity}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\dim\operatorname{Im}(T)} is the \em{rank} of #{T} (#{\le m}), and #{\dim\operatorname{Ker}(T)} is the \em{nullity} of #{T} (#{\le n}).}

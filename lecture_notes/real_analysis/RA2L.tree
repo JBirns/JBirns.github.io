@@ -6,10 +6,10 @@
 
 \p{A power series either}
 
-\ul{
-\li{\strong{(1)} converges absolutely for all #{z}, or}
-\li{\strong{(2)} converges absolutely for all #{z} inside a circle #{|z| = R} and diverges for all #{z} outside it, or}
-\li{\strong{(3)} converges for #{z = 0} only.}
+\ol{
+\li{converges absolutely for all #{z}, or}
+\li{converges absolutely for all #{z} inside a circle #{|z| = R} and diverges for all #{z} outside it, or}
+\li{converges for #{z = 0} only.}
 }
 
 \p{(N.B. no claim is made about #{|z| = R} itself.)}

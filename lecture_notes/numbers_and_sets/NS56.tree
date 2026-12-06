@@ -4,12 +4,12 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(1)} #{f\colon \mathbb{R} \to \mathbb{R}}, #{x \mapsto x^2} is a function.}
-\li{\strong{(2)} #{f\colon \mathbb{R} \to \mathbb{R}}, #{x \mapsto \frac1x} is \em{not} a function (#{f(0) = {?}}).}
-\li{\strong{(3)} #{f\colon \mathbb{R} \to \mathbb{R}}, #{x \mapsto \pm\sqrt{|x|}} is \em{not} a function (not sent to a unique point).}
-\li{\strong{(4)} #{f\colon \mathbb{R} \to \mathbb{R}}, #{x \mapsto \begin{cases} 1 & \text{if } x \text{ is rational} \\ 0 & \text{otherwise} \end{cases}} is a function.}
-\li{\p{\strong{(5)} #{f\colon \lbrace 1,2,3,4,5\rbrace  \to \lbrace 1,2,3,4\rbrace } given by}
+\ol{
+\li{#{f\colon \mathbb{R} \to \mathbb{R}}, #{x \mapsto x^2} is a function.}
+\li{#{f\colon \mathbb{R} \to \mathbb{R}}, #{x \mapsto \frac1x} is \em{not} a function (#{f(0) = {?}}).}
+\li{#{f\colon \mathbb{R} \to \mathbb{R}}, #{x \mapsto \pm\sqrt{|x|}} is \em{not} a function (not sent to a unique point).}
+\li{#{f\colon \mathbb{R} \to \mathbb{R}}, #{x \mapsto \begin{cases} 1 & \text{if } x \text{ is rational} \\ 0 & \text{otherwise} \end{cases}} is a function.}
+\li{\p{#{f\colon \lbrace 1,2,3,4,5\rbrace  \to \lbrace 1,2,3,4\rbrace } given by}
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
 \draw (0,-1.025) ellipse (0.45 and 1.425);
 \draw (2.5,-1.025) ellipse (0.45 and 1.425);
@@ -28,7 +28,7 @@
 \draw[->] (0.05,-1.35) -- (2.42,-0.9);
 \draw[->] (0.05,-1.8) -- (2.42,0.0);
 \end{tikzpicture}}}
-\li{\p{\strong{(6)} #{f\colon \lbrace 1,2,3\rbrace  \to \lbrace 1,2,3\rbrace } given by}
+\li{\p{#{f\colon \lbrace 1,2,3\rbrace  \to \lbrace 1,2,3\rbrace } given by}
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
 \draw (0,-0.5750000000000001) ellipse (0.45 and 0.9750000000000001);
 \draw (2.5,-0.5750000000000001) ellipse (0.45 and 0.9750000000000001);
@@ -42,7 +42,7 @@
 \draw[->] (0.05,-0.45) -- (2.42,-0.9);
 \draw[->] (0.05,-0.9) -- (2.42,-0.45);
 \end{tikzpicture}}}
-\li{\p{\strong{(7)} #{f\colon \lbrace 1,2,3\rbrace  \to \lbrace 1,2,3,4\rbrace } given by}
+\li{\p{#{f\colon \lbrace 1,2,3\rbrace  \to \lbrace 1,2,3,4\rbrace } given by}
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
 \draw (0,-0.8) ellipse (0.45 and 1.2);
 \draw (2.5,-0.8) ellipse (0.45 and 1.2);
@@ -57,7 +57,7 @@
 \draw[->] (0.05,-0.45) -- (2.42,-1.35);
 \draw[->] (0.05,-0.9) -- (2.42,-0.45);
 \end{tikzpicture}}}
-\li{\p{\strong{(8)} #{f\colon \lbrace 1,2,3,4\rbrace  \to \lbrace 1,2,3\rbrace } given by}
+\li{\p{#{f\colon \lbrace 1,2,3,4\rbrace  \to \lbrace 1,2,3\rbrace } given by}
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
 \draw (0,-0.8) ellipse (0.45 and 1.2);
 \draw (2.5,-0.8) ellipse (0.45 and 1.2);

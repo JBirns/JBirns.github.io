@@ -1,0 +1,9 @@
+\title{Eigenvalues and eigenvectors}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For a linear map #{T\colon V \to V} (#{V} a real or complex vector space), a vector #{\mathbf{v} \in V} with #{\mathbf{v} \ne \mathbf{0}} is an \em{eigenvector} of #{T} with \em{eigenvalue} #{\lambda} if}
+
+##{T(\mathbf{v}) = \lambda\mathbf{v}.}

@@ -4,8 +4,8 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(1)} Every countable set has measure zero.}
-\li{\strong{(2)} If #{B} has measure zero and #{A \subseteq B}, then #{A} has measure zero.}
-\li{\strong{(3)} If #{A_k} has measure zero for all #{k \in \mathbb{N}}, then #{\bigcup_{k \in \mathbb{N}} A_k} also has measure zero.}
+\ol{
+\li{Every countable set has measure zero.}
+\li{If #{B} has measure zero and #{A \subseteq B}, then #{A} has measure zero.}
+\li{If #{A_k} has measure zero for all #{k \in \mathbb{N}}, then #{\bigcup_{k \in \mathbb{N}} A_k} also has measure zero.}
 }

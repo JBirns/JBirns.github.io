@@ -4,15 +4,15 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(i)} #{U^0 \leq V^*}.}
-\li{\strong{(ii)} If #{U \leq V} and #{\dim V < \infty}, then #{\dim V = \dim U + \dim U^0}.}
+\ol{
+\li{#{U^0 \leq V^*}.}
+\li{If #{U \leq V} and #{\dim V < \infty}, then #{\dim V = \dim U + \dim U^0}.}
 }
 
 \proof{
-\p{(i) #{0 \in U^0}. If #{(\alpha, \alpha') \in U^0 \times U^0}, then for all #{u \in U}, #{(\alpha + \alpha')(u) = \alpha(u) + \alpha'(u) = 0 + 0 = 0}, and for all #{\lambda \in F}, #{(\lambda\alpha)(u) = \lambda\alpha(u) = 0}. Hence #{U^0 \leq V^*}.}
+\p{(1) #{0 \in U^0}. If #{(\alpha, \alpha') \in U^0 \times U^0}, then for all #{u \in U}, #{(\alpha + \alpha')(u) = \alpha(u) + \alpha'(u) = 0 + 0 = 0}, and for all #{\lambda \in F}, #{(\lambda\alpha)(u) = \lambda\alpha(u) = 0}. Hence #{U^0 \leq V^*}.}
 
-\p{(ii) Let #{U \leq V}, #{\dim V = n}. Let #{(e_1, \ldots, e_k)} be a basis of #{U}, and complete it to a basis #{\mathcal{B} = (e_1, \ldots, e_k, e_{k+1}, \ldots, e_n)} of #{V}. Let #{\mathcal{B}^* = (\varepsilon_1, \ldots, \varepsilon_n)} be the dual basis of #{\mathcal{B}}.}
+\p{(2) Let #{U \leq V}, #{\dim V = n}. Let #{(e_1, \ldots, e_k)} be a basis of #{U}, and complete it to a basis #{\mathcal{B} = (e_1, \ldots, e_k, e_{k+1}, \ldots, e_n)} of #{V}. Let #{\mathcal{B}^* = (\varepsilon_1, \ldots, \varepsilon_n)} be the dual basis of #{\mathcal{B}}.}
 
 \p{\strong{Claim:} #{U^0 = \langle \varepsilon_{k+1}, \ldots, \varepsilon_n \rangle}.}
 

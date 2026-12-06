@@ -1,0 +1,15 @@
+\title{Cofactors and minors}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\Delta_{ia} = (-1)^{i+a}M^{ia}}.}
+
+\proof{
+\p{Write #{M} in blocks #{A, B, C, D} around row #{i} and column #{a}. Replacing column #{a} by #{\mathbf{e}_i} gives a matrix whose column #{a} is zero except for a #{1} in row #{i}. Moving row #{i} to the bottom and column #{a} to the far right takes #{n - i} and #{n - a} adjacent exchanges respectively, so}
+
+##{\Delta_{ia} = (-1)^{n-a}(-1)^{n-i}\det\begin{pmatrix} A & B & 0 \\ C & D & 0 \\ \ast & \ast & 1 \end{pmatrix} = (-1)^{a+i}\det\begin{pmatrix} A & B \\ C & D \end{pmatrix} = (-1)^{i+a}M^{ia},}
+
+\p{where the last row’s other entries do not contribute (expand about the last column), and #{M^{ia}} is the minor introduced earlier.}
+}

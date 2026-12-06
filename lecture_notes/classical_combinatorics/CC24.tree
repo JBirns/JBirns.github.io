@@ -9,13 +9,13 @@
 \proof{
 \p{For #{0 \leq k \leq d + 1}, let #{\lbrace V_1, \ldots, V_k\rbrace  \cup \lbrace U_{k+1}, \ldots, U_{d+1}\rbrace } be a cover of #{S^d}, with each #{V_i} closed and each #{U_j} open. Our task is to show that one of these #{d + 1} sets contains a pair of antipodal points.}
 
-\p{\em{Case 1:} #{k = d + 1}. This is part (ii) of the LSB Theorem, \ref{CC23}.}
+\p{\em{Case 1:} #{k = d + 1}. This is part (2) of the LSB Theorem, \ref{CC23}.}
 
 \p{\em{Case 2:} #{k = 0}. In this case #{\lbrace U_1, \ldots, U_{d+1}\rbrace } is an open cover of #{S^d}. Let #{\lambda > 0} be a Lebesgue number of this cover #{S^d = \bigcup_{i=1}^{d+1} U_i}, so that every open ball of radius #{\lambda} in #{S^d} is contained in (at least) one of the sets #{U_i}. Set}
 
 ##{V_i = \lbrace x \in S^d : \operatorname{dist}(x, \overline{U}_i) \geq \lambda /2\rbrace ,}
 
-\p{where #{\overline{U}_i = S^d \setminus U_i} is the complement of #{U_i}. Then #{V_i} is a closed subset of #{U_i} and #{S^d = \bigcup_{i=1}^{d+1} V_i}. By \ref{CC23}(ii), some #{V_i} contains a pair of antipodes #{x, -x}, and so #{\lbrace x, -x\rbrace  \subset V_i \subset U_i}.}
+\p{where #{\overline{U}_i = S^d \setminus U_i} is the complement of #{U_i}. Then #{V_i} is a closed subset of #{U_i} and #{S^d = \bigcup_{i=1}^{d+1} V_i}. By \ref{CC23}(2), some #{V_i} contains a pair of antipodes #{x, -x}, and so #{\lbrace x, -x\rbrace  \subset V_i \subset U_i}.}
 
 \p{\em{Case 3:} #{1 \leq k \leq d}. Suppose for a contradiction that neither a set #{V_i} nor a set #{U_j} contains a pair of antipodes. It is easy to see that for every #{i}, #{1 \leq i \leq k}, there is an open set #{U_i} containing #{V_i} that still fails to contain a pair of antipodes. But then the open cover #{\lbrace U_1, \ldots, U_{d+1}\rbrace } contradicts Case 2.}
 

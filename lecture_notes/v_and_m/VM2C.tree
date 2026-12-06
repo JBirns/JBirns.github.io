@@ -1,0 +1,13 @@
+\title{Kernel and image are subspaces}
+\taxon{Lemma}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\operatorname{Ker}(T)} is a subspace of #{V} and #{\operatorname{Im}(T)} is a subspace of #{W}.}
+
+\proof{
+\p{If #{\mathbf{x}, \mathbf{y} \in \operatorname{Ker}(T)}, then #{T(\lambda\mathbf{x} + \mu\mathbf{y}) = \lambda T(\mathbf{x}) + \mu T(\mathbf{y}) = \mathbf{0}}, so #{\lambda\mathbf{x} + \mu\mathbf{y} \in \operatorname{Ker}(T)}, and the result follows. Also #{\mathbf{0} \in \operatorname{Im}(T)}, and if #{\mathbf{x}', \mathbf{y}' \in \operatorname{Im}(T)} then #{\mathbf{x}' = T(\mathbf{x})}, #{\mathbf{y}' = T(\mathbf{y})} for some #{\mathbf{x}, \mathbf{y} \in V}, so}
+
+##{T(\lambda\mathbf{x} + \mu\mathbf{y}) = \lambda T(\mathbf{x}) + \mu T(\mathbf{y}) = \lambda\mathbf{x}' + \mu\mathbf{y}' \in \operatorname{Im}(T).}
+}

@@ -1,0 +1,15 @@
+\title{Applying the criteria}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Refer to \ref{VM4M}.}
+
+\ol{
+\li{\p{#{A = \begin{pmatrix} -2 & 2 & -3 \\ 2 & 1 & -6 \\ -1 & -2 & 0 \end{pmatrix}}, #{\lambda = 5, -3}, #{M_5 = m_5 = 1}, #{M_{-3} = m_{-3} = 2}, so #{A} is diagonalisable. With the eigenvectors as columns,}
+##{P = \begin{pmatrix} 1 & -2 & 3 \\ 2 & 1 & 0 \\ -1 & 0 & 1 \end{pmatrix}, \quad P^{-1} = \frac{1}{8}\begin{pmatrix} 1 & 2 & -3 \\ -2 & 4 & 6 \\ 1 & 2 & 5 \end{pmatrix},}
+##{P^{-1}AP = \begin{pmatrix} 5 & 0 & 0 \\ 0 & -3 & 0 \\ 0 & 0 & -3 \end{pmatrix},}
+\p{as expected.}}
+\li{#{A = \begin{pmatrix} -3 & -1 & 1 \\ -1 & -3 & 1 \\ -2 & -2 & 0 \end{pmatrix}}, #{\lambda = -2}, #{M_{-2} = 3 > m_{-2} = 2}, so #{A} is not diagonalisable. Check: if it were, #{P^{-1}AP = -2I \implies A = P(-2I)P^{-1} = -2I} ⨳.}
+}

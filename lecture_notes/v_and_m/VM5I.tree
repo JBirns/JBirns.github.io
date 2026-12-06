@@ -1,0 +1,11 @@
+\title{Reducing a quadric to a quadratic form}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{A} is invertible (no zero eigenvalues), then by setting #{\mathbf{y} = \mathbf{x} + \frac{1}{2}A^{-1}\mathbf{b}} we have}
+
+##{\mathbf{y}^TA\mathbf{y} = (\mathbf{x} + \tfrac{1}{2}A^{-1}\mathbf{b})^TA(\mathbf{x} + \tfrac{1}{2}A^{-1}\mathbf{b}) = \mathbf{x}^TA\mathbf{x} + \mathbf{b}^T\mathbf{x} + \tfrac{1}{4}\mathbf{b}^TA^{-1}\mathbf{b}}
+
+\p{(since #{(A^{-1}\mathbf{b})^T = \mathbf{b}^T(A^{-1})^T} and #{(A^{-1})^T = (A^T)^{-1} = A^{-1}} in this case). Then #{Q(\mathbf{x}) = 0 \iff \mathcal{F}(\mathbf{y}) = k}, with #{\mathcal{F}(\mathbf{y}) = \mathbf{y}^TA\mathbf{y}} a quadratic form with respect to the new origin #{\mathbf{y} = \mathbf{0}}, and #{k = \frac{1}{4}\mathbf{b}^TA^{-1}\mathbf{b} - c}.}

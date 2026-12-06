@@ -1,0 +1,18 @@
+\title{The case #{n = 2}}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For #{n = 2} we found (\ref{VM30}) that #{(*)} holds with}
+
+##{M = \begin{pmatrix} M_{11} & M_{12} \\ M_{21} & M_{22} \end{pmatrix}, \quad \widetilde{M} = \begin{pmatrix} M_{22} & -M_{12} \\ -M_{21} & M_{11} \end{pmatrix},}
+
+\p{and}
+
+##{\begin{aligned}
+\det M = \begin{vmatrix} M_{11} & M_{12} \\ M_{21} & M_{22} \end{vmatrix} &= M_{11}M_{22} - M_{12}M_{21} = [M\mathbf{e}_1, M\mathbf{e}_2] \\
+&= [\mathbf{C}_1(M), \mathbf{C}_2(M)] = \varepsilon_{ij}M_{i1}M_{j2},
+\end{aligned}}
+
+\p{the factor by which areas are scaled under #{M}. And #{\det M \ne 0 \iff \lbrace M\mathbf{e}_1, M\mathbf{e}_2\rbrace } linearly independent #{\iff \operatorname{Im}(M) = \mathbb{R}^2}.}

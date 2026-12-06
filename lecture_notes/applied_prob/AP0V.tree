@@ -6,10 +6,10 @@
 
 \p{Let #{(T_k)_{k\ge1}} be a sequence of independent random variables with #{T_k \sim \operatorname{Exp}(q_k)} and #{0 < q = \sum_kq_k < \infty}. Set #{T = \inf_{k\ge1}T_k}. Then}
 
-\ul{
-\li{\strong{(1)} [(a)] #{T \sim \operatorname{Exp}(q)};}
-\li{\strong{(2)} [(b)] the infimum is attained at a unique point #{K} almost surely (i.e. #{K} is the index such that #{T = T_K}), and #{\mathbb{P}(K = k) = \frac{q_k}{q}}, #{k = 1, 2, \dots};}
-\li{\strong{(3)} [(c)] #{T} and #{K} are independent.}
+\ol{
+\li{#{T \sim \operatorname{Exp}(q)};}
+\li{the infimum is attained at a unique point #{K} almost surely (i.e. #{K} is the index such that #{T = T_K}), and #{\mathbb{P}(K = k) = \frac{q_k}{q}}, #{k = 1, 2, \dots};}
+\li{#{T} and #{K} are independent.}
 }
 
 \proof{

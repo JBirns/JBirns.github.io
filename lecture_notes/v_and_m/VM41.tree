@@ -1,0 +1,17 @@
+\title{Multiplicative property}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For #{n \times n} matrices #{M} and #{N}, #{\det(MN) = \det(M)\det(N)}.}
+
+\proof{
+##{\begin{aligned}
+\det(MN) &= \varepsilon_{i_1\ldots i_n}(MN)_{i_11}\cdots(MN)_{i_nn} = \varepsilon_{i_1\ldots i_n}M_{i_1k_1}N_{k_11}\cdots M_{i_nk_n}N_{k_nn} \\
+&= \varepsilon_{i_1\ldots i_n}M_{i_1k_1}\cdots M_{i_nk_n}N_{k_11}\cdots N_{k_nn} = (\det M)\varepsilon_{k_1\ldots k_n}N_{k_11}\cdots N_{k_nn} \\
+&= (\det M)(\det N),
+\end{aligned}}
+
+\p{as required.}
+}

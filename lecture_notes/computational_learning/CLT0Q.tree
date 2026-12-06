@@ -12,11 +12,11 @@
 
 \p{\em{Proof of claim.} We define #{\mathcal{A}} as follows.}
 
-\ul{
-\li{\strong{1.} Set #{h = x_1 \wedge \neg x_1 \wedge x_2 \wedge \neg x_2 \wedge \cdots \wedge \neg x_n}.}
-\li{\strong{2.} Take #{m} samples from the oracle #{\mathrm{Ex}(c, \mathcal{D})}.}
-\li{\strong{3.} For each sample #{x}, if #{c(x) = 0} ignore.}
-\li{\strong{4.} If #{x = (a_1, a_2, \ldots, a_n) \in c}, for each #{i}, if #{a_i = 1} throw away #{\neg x_i} from #{h}; otherwise if #{a_i = 0} throw away #{x_i}.}
+\ol{
+\li{Set #{h = x_1 \wedge \neg x_1 \wedge x_2 \wedge \neg x_2 \wedge \cdots \wedge \neg x_n}.}
+\li{Take #{m} samples from the oracle #{\mathrm{Ex}(c, \mathcal{D})}.}
+\li{For each sample #{x}, if #{c(x) = 0} ignore.}
+\li{If #{x = (a_1, a_2, \ldots, a_n) \in c}, for each #{i}, if #{a_i = 1} throw away #{\neg x_i} from #{h}; otherwise if #{a_i = 0} throw away #{x_i}.}
 }
 
 \p{Note #{h} starts with all possible literals and “prunes” itself using the samples. In particular, #{h} will always have at least as many literals as #{c}. Let #{z} be a literal appearing in #{h} but not in #{c} and define #{P(z)} to be the probability that a randomly selected #{x = (a_1, \ldots, a_n)} is in #{c} but the coordinate of #{x} corresponding to #{z} is #{0}.

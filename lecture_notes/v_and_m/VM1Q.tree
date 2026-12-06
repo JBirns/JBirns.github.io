@@ -1,0 +1,11 @@
+\title{Triangle inequality in #{\mathbb{R}^n}}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{|\mathbf{x} + \mathbf{y}| \le |\mathbf{x}| + |\mathbf{y}|}.}
+
+\proof{
+\p{#{\text{LHS}^2 = |\mathbf{x} + \mathbf{y}|^2 = |\mathbf{x}|^2 + 2\mathbf{x} \cdot \mathbf{y} + |\mathbf{y}|^2} and #{\text{RHS}^2 = (|\mathbf{x}| + |\mathbf{y}|)^2 = |\mathbf{x}|^2 + 2|\mathbf{x}||\mathbf{y}| + |\mathbf{y}|^2}; compare using Cauchy–Schwarz.}
+}

@@ -9,9 +9,9 @@
 \proof{
 \p{Recall computing the discrete cube root with respect to #{N = pq} amounts to}
 
-\ul{
-\li{\strong{1.} computing #{3d + km = 1};}
-\li{\strong{2.} #{f^{-1} = x^d}.}
+\ol{
+\li{computing #{3d + km = 1};}
+\li{#{f^{-1} = x^d}.}
 }
 
 \p{Thus computing the discrete cube root amounts to raising things to the #{d}th power and reducing mod #{N}.}

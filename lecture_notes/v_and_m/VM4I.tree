@@ -1,0 +1,17 @@
+\title{Computing eigenvalues and eigenvectors}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{\p{#{V = \mathbb{C}^2} and #{A = \begin{pmatrix} 2 & i \\ -i & 2 \end{pmatrix}}:}
+##{\det(A - \lambda I) = \begin{vmatrix} 2 - \lambda & i \\ -i & 2 - \lambda \end{vmatrix} = (2 - \lambda)^2 - 1 = 0 \iff \lambda = 1 \text{ or } 3.}
+\p{To find eigenvectors #{\mathbf{v} = \begin{pmatrix} v_1 \\ v_2 \end{pmatrix}}: for #{\lambda = 1}, #{(A - I)\mathbf{v} = \begin{pmatrix} 1 & i \\ -i & 1 \end{pmatrix}\begin{pmatrix} v_1 \\ v_2 \end{pmatrix} = \mathbf{0} \implies \mathbf{v} = \alpha\begin{pmatrix} 1 \\ i \end{pmatrix}} for any #{\alpha \ne 0}. For #{\lambda = 3}, #{(A - 3I)\mathbf{v} = \begin{pmatrix} -1 & i \\ -i & -1 \end{pmatrix}\begin{pmatrix} v_1 \\ v_2 \end{pmatrix} = \mathbf{0} \implies \mathbf{v} = \beta\begin{pmatrix} 1 \\ -i \end{pmatrix}}, any #{\beta \ne 0}.}}
+\li{\p{#{V = \mathbb{R}^2}, #{A = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}}:}
+##{\det(A - \lambda I) = \begin{vmatrix} 1 - \lambda & 1 \\ 0 & 1 - \lambda \end{vmatrix} = (1 - \lambda)^2 = 0 \implies \lambda = 1.}
+\p{Eigenvector: #{(A - I)\mathbf{v} = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}\begin{pmatrix} v_1 \\ v_2 \end{pmatrix} = \mathbf{0} \implies \begin{pmatrix} v_1 \\ v_2 \end{pmatrix} = \alpha\begin{pmatrix} 1 \\ 0 \end{pmatrix}}, any #{\alpha \ne 0}.}}
+\li{\p{#{V = \mathbb{R}^2} or #{\mathbb{C}^2}, #{U = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}}:}
+##{\chi_U(t) = \det(U - tI) = t^2 - 2t\cos\theta + 1.}
+\p{Eigenvalues #{\lambda = e^{\pm i\theta}} and eigenvectors #{\mathbf{v} = \alpha\begin{pmatrix} 1 \\ \mp i \end{pmatrix}}, #{\alpha \ne 0}.}}
+}

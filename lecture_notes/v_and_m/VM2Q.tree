@@ -1,0 +1,20 @@
+\title{Determinant as area scaling in #{\mathbb{R}^2}}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Under #{M}, the unit square in #{\mathbb{R}^2} is mapped to the parallelogram spanned by #{M\mathbf{e}_1} and #{M\mathbf{e}_2}, with (signed) area given by the scalar cross product}
+
+##{[M\mathbf{e}_1, M\mathbf{e}_2] = \left[\begin{pmatrix} M_{11} \\ M_{21} \end{pmatrix}, \begin{pmatrix} M_{12} \\ M_{22} \end{pmatrix}\right] = M_{11}M_{22} - M_{12}M_{21} = \det M,}
+
+\p{the \em{determinant} of the #{2 \times 2} matrix #{M = \begin{pmatrix} M_{11} & M_{12} \\ M_{21} & M_{22} \end{pmatrix}}. This is the factor (with a sign) by which areas are scaled under #{M}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-0.2,0) -- (3.5,0);
+\draw[->] (0,-0.2) -- (0,2.6);
+\draw[dotted] (0,0.7) -- (0.7,0.7) -- (0.7,0);
+\draw[->, thick] (0,0) -- (2.8,0.6) node[right] {$M\mathbf{e}_1$};
+\draw[->, thick] (0,0) -- (1.1,2.2) node[above] {$M\mathbf{e}_2$};
+\draw[dashed] (2.8,0.6) -- (3.9,2.8) -- (1.1,2.2);
+\end{tikzpicture}}

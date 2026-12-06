@@ -1,0 +1,9 @@
+\title{Nature of the quadric}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Diagonalise #{\mathcal{F}} as in \ref{VM51}: orthonormal eigenvectors give the principal axes; the eigenvalues of #{A} and the value of #{k} determine the nature of the quadric. Examples in #{\mathbb{R}^3} were given in \ref{VM53}: (1) eigenvalues #{> 0} and #{k > 0} give an ellipsoid; (2) eigenvalues of different signs and #{k \ne 0} give a hyperboloid.}
+
+\p{If #{A} has one or more zero eigenvalues, then the analysis changes, and the simplest standard form has both linear and quadratic terms.}

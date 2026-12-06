@@ -6,4 +6,4 @@
 
 \p{The factors of #{12} are #{1, 2, 3, 4, 6, 12}, and the factors of #{18} are #{1, 2, 3, 6, 9, 18}, so the common factors of #{12} and #{18} are #{1, 2, 3, 6}; hence #{\operatorname{hcf}(12,18) = 6}.}
 
-\p{But if #{a} and #{b} had common factors #{1, 2, 3, 4, 6}, then #{a} and #{b} would have no hcf (according to condition (ii)). We will need to show that #{\operatorname{hcf}(a,b)} always exists.}
+\p{But if #{a} and #{b} had common factors #{1, 2, 3, 4, 6}, then #{a} and #{b} would have no hcf (according to condition (2)). We will need to show that #{\operatorname{hcf}(a,b)} always exists.}

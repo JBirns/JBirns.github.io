@@ -1,0 +1,17 @@
+\title{Invertibility criteria}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For #{M} an #{n \times n} matrix,}
+
+##{\begin{aligned}
+\det M \ne 0 &\iff \text{columns of } M \text{ are linearly independent} \\
+&\iff \text{rows of } M \text{ are linearly independent} \\
+&\iff \operatorname{rank} M = n \iff \operatorname{Ker} M = \lbrace \mathbf{0}\rbrace  \iff M^{-1} \text{ exists}.
+\end{aligned}}
+
+\proof{
+\p{All the equivalences follow immediately from earlier results, including the discussion in the introduction to this chapter.}
+}

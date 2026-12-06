@@ -22,5 +22,5 @@ f(z) &= \frac{1}{2\pi i}\int_{\partial\mathbb{D}(a, \rho)} \frac{f(w)}{w - z}\,d
 &= \sum_{n=0}^\infty \Big[ \frac{1}{2\pi i}\int_{\partial\mathbb{D}(a, \rho)} f(w) \cdot \frac{1}{(w - a)^{n+1}}\,dw \Big] (z - a)^n.
 \end{aligned}}
 
-\p{The identification #{c_n = f^{(n)}(a)/n!} follows from \ref{CA0I}(iii).}
+\p{The identification #{c_n = f^{(n)}(a)/n!} follows from \ref{CA0I}(3).}
 }

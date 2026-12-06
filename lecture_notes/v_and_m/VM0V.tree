@@ -1,0 +1,22 @@
+\title{Properties of vector operations}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For any vectors #{\mathbf{a}}, #{\mathbf{b}}, #{\mathbf{c}}:}
+
+##{\begin{aligned}
+& \mathbf{a} + \mathbf{0} = \mathbf{0} + \mathbf{a} = \mathbf{a} && (\mathbf{0} \text{ identity for } +), \\
+& \exists\, {-\mathbf{a}} \text{ such that } \mathbf{a} + (-\mathbf{a}) = (-\mathbf{a}) + \mathbf{a} = \mathbf{0} && ({-\mathbf{a}} \text{ inverse for } \mathbf{a}), \\
+& \mathbf{a} + \mathbf{b} = \mathbf{b} + \mathbf{a} && (+ \text{ commutative}), \\
+& \mathbf{a} + (\mathbf{b} + \mathbf{c}) = (\mathbf{a} + \mathbf{b}) + \mathbf{c} && (+ \text{ associative}).
+\end{aligned}}
+
+\p{So vectors under addition form an abelian group. Also, for #{\lambda, \mu \in \mathbb{R}},}
+
+##{\lambda(\mathbf{a} + \mathbf{b}) = \lambda\mathbf{a} + \lambda\mathbf{b}, \qquad (\lambda + \mu)\mathbf{a} = \lambda\mathbf{a} + \mu\mathbf{a}, \qquad \lambda(\mu\mathbf{a}) = (\lambda\mu)\mathbf{a}.}
+
+\proof{
+\p{All are checked geometrically; e.g. associativity follows from the parallelepiped spanned by #{\mathbf{a}}, #{\mathbf{b}}, #{\mathbf{c}}: both sides are its “long diagonal”.}
+}

@@ -4,16 +4,16 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\p{\strong{(i)} Sampling property:}
+\ol{
+\li{\p{Sampling property:}
 ##{\int_a^b f(x)\delta(x - \xi)\,dx = \begin{cases} f(\xi), & a < \xi < b,\\ 0, & \text{otherwise}.\end{cases} \qquad (6.9)}}
-\li{\p{\strong{(ii)} Even property:}
+\li{\p{Even property:}
 ##{\int_{-\infty}^\infty f(x)\delta(-(x - \xi))\,dx = \int_{-\infty}^\infty f(x)\delta(x - \xi)\,dx. \qquad (6.10)}}
-\li{\p{\strong{(iii)} Scaling property:}
+\li{\p{Scaling property:}
 ##{\int_{-\infty}^\infty f(x)\delta(a(x - \xi))\,dx = \frac{1}{|a|}f(\xi). \qquad (6.11)}}
-\li{\p{\strong{(iv)} Advanced scaling property: suppose #{g(x)} has #{n} isolated zeros at #{x_1, x_2, \ldots, x_n} with #{g'(x_i) \ne 0}. Then}
+\li{\p{Advanced scaling property: suppose #{g(x)} has #{n} isolated zeros at #{x_1, x_2, \ldots, x_n} with #{g'(x_i) \ne 0}. Then}
 ##{\delta(g(x)) = \sum_{i=1}^n\frac{\delta(x - x_i)}{|g'(x_i)|}. \qquad (6.12)}}
-\li{\p{\strong{(v)} Isolation property: if #{g(x)} is continuous at #{x = 0} then}
+\li{\p{Isolation property: if #{g(x)} is continuous at #{x = 0} then}
 ##{g(x)\delta(x) = g(0)\delta(x). \qquad (6.13)}}
 }
 

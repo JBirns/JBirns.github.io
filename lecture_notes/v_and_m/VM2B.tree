@@ -1,0 +1,15 @@
+\title{Image and kernel}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\mathbf{x}' = T(\mathbf{x}) \in W} is the \em{image} of #{\mathbf{x} \in V} under #{T}.}
+
+##{\operatorname{Im}(T) = \lbrace \mathbf{x}' \in W : \mathbf{x}' = T(\mathbf{x}) \text{ for some } \mathbf{x} \in V\rbrace}
+
+\p{is the \em{image} of #{T}, and}
+
+##{\operatorname{Ker}(T) = \lbrace \mathbf{x} \in V : T(\mathbf{x}) = \mathbf{0}\rbrace}
+
+\p{is the \em{kernel} of #{T}.}

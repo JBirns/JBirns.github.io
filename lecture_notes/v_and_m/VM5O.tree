@@ -1,0 +1,18 @@
+\title{Orthogonal and special orthogonal groups}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For #{R} an #{n \times n} matrix,}
+
+##{\begin{aligned}
+R \text{ orthogonal} &\iff R^TR = RR^T = I \iff (R\mathbf{x}) \cdot (R\mathbf{y}) = \mathbf{x} \cdot \mathbf{y}\; \forall \mathbf{x}, \mathbf{y} \\
+&\iff \text{the columns or rows of } R \text{ are orthonormal vectors}.
+\end{aligned}}
+
+\p{The set of such matrices forms the \em{orthogonal group} #{O(n)}. #{R \in O(n) \implies \det R = \pm 1} (since #{\det(R^T)\det(R) = [\det(R)]^2 = 1}).}
+
+##{SO(n) = \lbrace R \in O(n) : \det R = +1\rbrace}
+
+\p{is a subgroup, the \em{special orthogonal group}.}

@@ -4,9 +4,9 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(i)} Every symmetric polynomial over #{R} can be expressed as a polynomial in the elementary symmetric functions, with coefficients in #{R}.}
-\li{\strong{(ii)} There are no nontrivial relations between the #{s_r}.}
+\ol{
+\li{Every symmetric polynomial over #{R} can be expressed as a polynomial in the elementary symmetric functions, with coefficients in #{R}.}
+\li{There are no nontrivial relations between the #{s_r}.}
 }
 
 \proof{

@@ -1,0 +1,11 @@
+\title{Determinant}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For an #{n \times n} matrix #{M} with columns #{\mathbf{C}_a = M\mathbf{e}_a}, the \em{determinant} #{\det M} or #{|M| \in \mathbb{R}} or #{\mathbb{C}} is defined by}
+
+##{\det M = [\mathbf{C}_1, \mathbf{C}_2, \dots, \mathbf{C}_n] = [M\mathbf{e}_1, M\mathbf{e}_2, \dots, M\mathbf{e}_n]}
+
+##{= \varepsilon_{ij\ldots l}M_{i1}M_{j2}\cdots M_{ln} = \sum_\sigma \varepsilon(\sigma)M_{\sigma(1)1}M_{\sigma(2)2}\cdots M_{\sigma(n)n}.}

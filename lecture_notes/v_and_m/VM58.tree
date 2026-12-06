@@ -1,0 +1,11 @@
+\title{Change of basis matrices}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{To relate #{A} and #{A'} we need to say how the bases are related. The \em{change of basis matrices} #{P} (#{n \times n}) and #{Q} (#{m \times m}) are defined by}
+
+##{\mathbf{e}_i' = \sum_j \mathbf{e}_jP_{ji}, \qquad \mathbf{f}_a' = \sum_b \mathbf{f}_bQ_{ba}.}
+
+\p{Note: #{P} and #{Q} are invertible; in the relation above we can exchange #{\lbrace \mathbf{e}_i\rbrace } and #{\lbrace \mathbf{e}_i'\rbrace } with #{P \to P^{-1}}, and similarly for #{Q}.}

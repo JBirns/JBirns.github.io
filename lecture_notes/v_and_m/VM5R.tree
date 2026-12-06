@@ -1,0 +1,15 @@
+\title{Minkowski inner product}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Define a new “inner product” on #{\mathbb{R}^2} by}
+
+##{(\mathbf{x}, \mathbf{y}) = \mathbf{x}^TJ\mathbf{y}, \quad \text{where } J = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}, \quad \text{so } (\mathbf{x}, \mathbf{y}) = x_0y_0 - x_1y_1,}
+
+\p{where we now label the components #{\mathbf{x} = \begin{pmatrix} x_0 \\ x_1 \end{pmatrix}}, #{\mathbf{y} = \begin{pmatrix} y_0 \\ y_1 \end{pmatrix}}. This is not positive definite, since #{(\mathbf{x}, \mathbf{x}) = \mathbf{x}^TJ\mathbf{x} = x_0^2 - x_1^2}, but it is still bilinear and symmetric. The standard basis vectors #{\mathbf{e}_0 = \begin{pmatrix} 1 \\ 0 \end{pmatrix}} and #{\mathbf{e}_1 = \begin{pmatrix} 0 \\ 1 \end{pmatrix}} are “orthonormal” in a generalised sense:}
+
+##{(\mathbf{e}_0, \mathbf{e}_0) = 1, \qquad (\mathbf{e}_1, \mathbf{e}_1) = -1, \qquad (\mathbf{e}_0, \mathbf{e}_1) = 0.}
+
+\p{The new inner product is called the \em{Minkowski metric}, and #{\mathbb{R}^2} equipped with it is called \em{Minkowski space}.}

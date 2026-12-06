@@ -1,0 +1,11 @@
+\title{Linear combinations and span in 3D}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A \em{linear combination} of vectors #{\mathbf{a}, \mathbf{b}, \dots, \mathbf{c}} is an expression #{\alpha\mathbf{a} + \beta\mathbf{b} + \dots + \gamma\mathbf{c}} for some #{\alpha, \beta, \dots, \gamma \in \mathbb{R}}. The \em{span} of a set of vectors is}
+
+##{\operatorname{span}\lbrace \mathbf{a}, \mathbf{b}, \dots, \mathbf{c}\rbrace  = \lbrace \alpha\mathbf{a} + \beta\mathbf{b} + \dots + \gamma\mathbf{c} : \alpha, \beta, \dots, \gamma \in \mathbb{R}\rbrace .}
+
+\p{For example, if #{\mathbf{a} \ne \mathbf{0}} then #{\operatorname{span}\lbrace \mathbf{a}\rbrace  = \lbrace \lambda\mathbf{a}\rbrace } is the line through #{O} and #{A}. If #{\mathbf{a} \not\parallel \mathbf{b}}, then #{\operatorname{span}\lbrace \mathbf{a}, \mathbf{b}\rbrace  = \lbrace \alpha\mathbf{a} + \beta\mathbf{b} : \alpha, \beta \in \mathbb{R}\rbrace } is the plane through #{O}, #{A}, #{B}.}

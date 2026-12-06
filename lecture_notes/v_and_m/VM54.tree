@@ -1,0 +1,12 @@
+\title{Functions of diagonal and similar matrices}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{If #{D = \operatorname{diag}(\lambda_1, \dots, \lambda_n)} is diagonal, then #{D^r = \operatorname{diag}(\lambda_1^r, \dots, \lambda_n^r)} and #{f(D) = \operatorname{diag}(f(\lambda_1), \dots, f(\lambda_n))}.}
+\li{If #{B = P^{-1}AP} for invertible #{P}, i.e. #{A} and #{B} are similar, then #{B^r = P^{-1}A^rP} and #{f(B) = f(P^{-1}AP) = P^{-1}f(A)P}.}
+}
+
+\p{Recall the characteristic polynomial is #{\chi_A(t) = \det(A - tI) = c_0 + c_1t + \dots + c_nt^n}, where #{c_0 = \det A} and #{c_n = (-1)^n}.}

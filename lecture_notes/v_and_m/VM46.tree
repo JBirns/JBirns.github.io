@@ -1,0 +1,15 @@
+\title{Cofactor relations}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+##{\sum_i M_{ib}\Delta_{ia} = (\det M)\delta_{ab}, \qquad \sum_a M_{ja}\Delta_{ia} = (\det M)\delta_{ij}.}
+
+\proof{
+\p{Reasoning as above, with #{\mathbf{C}_b = \sum_i M_{ib}\mathbf{e}_i},}
+
+##{[\mathbf{C}_1, \dots, \mathbf{C}_b, \dots, \mathbf{C}_n] = \sum_i M_{ib}\Delta_{ia} = \begin{cases} \det M & \text{if } a = b, \\ 0 & \text{if } a \ne b \text{ (by antisymmetry)}. \end{cases}}
+
+\p{Here #{\mathbf{C}_b} occupies position #{a}. The second relation follows similarly using rows.}
+}

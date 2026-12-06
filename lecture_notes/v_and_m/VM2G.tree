@@ -1,0 +1,7 @@
+\title{Rank–nullity in the examples}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Referring to \ref{VM2D}: (1) #{\operatorname{null}(T) + \operatorname{rank}(T) = n + 0 = n}; (2) #{\operatorname{null}(T) + \operatorname{rank}(T) = 0 + n = n}; (3) #{\operatorname{null}(T) + \operatorname{rank}(T) = 1 + 2 = 3}.}

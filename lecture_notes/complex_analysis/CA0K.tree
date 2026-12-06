@@ -4,10 +4,10 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(i)} The radius of convergence is #{\infty}, so this function is entire and #{\frac{d}{dz}e^z = e^z}.}
-\li{\strong{(ii)} For all #{z, w \in \mathbb{C}}, #{e^{z+w} = e^ze^w}, and #{e^z \neq 0}.}
-\li{\strong{(iii)} Writing #{z = x + iy} with #{x, y \in \mathbb{R}}, #{e^z = e^xe^{iy}} where #{e^{iy} = \cos y + i\sin y}; note then #{|e^{iy}| = 1}. So #{e^z = e^x(\cos y + i\sin y)} and #{|e^z| = e^x = e^{\operatorname{Re}(z)}}. Moreover #{e^z = 1 \iff x = 0} and #{y = 2\pi k}, #{k \in \mathbb{Z}}.}
+\ol{
+\li{The radius of convergence is #{\infty}, so this function is entire and #{\frac{d}{dz}e^z = e^z}.}
+\li{For all #{z, w \in \mathbb{C}}, #{e^{z+w} = e^ze^w}, and #{e^z \neq 0}.}
+\li{Writing #{z = x + iy} with #{x, y \in \mathbb{R}}, #{e^z = e^xe^{iy}} where #{e^{iy} = \cos y + i\sin y}; note then #{|e^{iy}| = 1}. So #{e^z = e^x(\cos y + i\sin y)} and #{|e^z| = e^x = e^{\operatorname{Re}(z)}}. Moreover #{e^z = 1 \iff x = 0} and #{y = 2\pi k}, #{k \in \mathbb{Z}}.}
 }
 
 \proof{

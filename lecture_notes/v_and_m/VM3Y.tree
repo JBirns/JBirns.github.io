@@ -1,0 +1,15 @@
+\title{Expanding a #{4 \times 4} determinant}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+##{M = \begin{pmatrix} i & 0 & 3 & 0 \\ 0 & 0 & 2i & 0 \\ 0 & 5i & 0 & -i \\ 2 & 0 & 0 & 1 \end{pmatrix}.}
+
+\p{Expand by row 3 to find #{\det M = \sum_a (-1)^{3+a}M_{3a}M^{3a}}, where #{M_{31} = M_{33} = 0};}
+
+##{M_{32} = 5i, \quad M^{32} = \begin{vmatrix} i & 3 & 0 \\ 0 & 2i & 0 \\ 2 & 0 & 1 \end{vmatrix} = \begin{vmatrix} i & 3 \\ 0 & 2i \end{vmatrix} = -2 \quad \text{(expanding by column 3)},}
+
+##{M_{34} = -i, \quad M^{34} = \begin{vmatrix} i & 0 & 3 \\ 0 & 0 & 2i \\ 2 & 0 & 0 \end{vmatrix} = 0 \quad \text{(column 2 is zero)}.}
+
+\p{So #{\det M = (-1)^{3+2}\,5i\,(-2) = 10i}. Or expand by column 2: #{\det M = \sum_i (-1)^{i+2}M_{i2}M^{i2} = (-1)^{3+2}M_{32}M^{32} = 10i}. We calculated this previously as an example of the alternating form in #{\mathbb{C}^4} (\ref{VM3N}).}

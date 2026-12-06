@@ -1,0 +1,15 @@
+\title{Image and kernel of a matrix}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Now regard properties of #{T} as properties of #{M}:}
+
+##{\operatorname{Im}(T) = \operatorname{Im}(M) = \operatorname{span}\lbrace \mathbf{C}_1, \dots, \mathbf{C}_n\rbrace ,}
+
+\p{i.e. the image of #{M} (or #{T}) is the span of the columns, and}
+
+##{\operatorname{Ker}(T) = \operatorname{Ker}(M) = \lbrace \mathbf{x} : \mathbf{R}_a \cdot \mathbf{x} = 0 \; \forall a\rbrace ,}
+
+\p{i.e. the kernel of #{M} is the subspace perpendicular to all rows.}

@@ -19,13 +19,13 @@
 
 \p{Check this is a group action:}
 
-\ul{
-\li{\p{\strong{(i)} if #{x_1x_2\cdots x_p = e} then}
+\ol{
+\li{\p{if #{x_1x_2\cdots x_p = e} then}
 ##{\begin{aligned}
 x_{1+i}x_{2+i}\cdots x_{p+i} &= (x_1x_2\cdots x_i)^{-1}x_1x_2\cdots x_p(x_1x_2\cdots x_i) \\ &= (x_1\cdots x_i)^{-1}e(x_1\cdots x_i) = e;
 \end{aligned}}}
-\li{\strong{(ii)} #{h^{i+j}(x_1, \ldots, x_p) = (x_{i+j+1}, \ldots, x_{i+j+p}) = h^i(h^j(x_1, \ldots, x_p))};}
-\li{\strong{(iii)} #{e(x_1, \ldots, x_p) = h^p(x_1, \ldots, x_p) = (x_1, \ldots, x_p)}.}
+\li{#{h^{i+j}(x_1, \ldots, x_p) = (x_{i+j+1}, \ldots, x_{i+j+p}) = h^i(h^j(x_1, \ldots, x_p))};}
+\li{#{e(x_1, \ldots, x_p) = h^p(x_1, \ldots, x_p) = (x_1, \ldots, x_p)}.}
 }
 
 \p{So this is a group action.}

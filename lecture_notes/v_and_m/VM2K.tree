@@ -1,0 +1,18 @@
+\title{Shears}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Given #{\mathbf{a}}, #{\mathbf{b}} orthogonal unit vectors (i.e. #{|\mathbf{a}| = |\mathbf{b}| = 1}, #{\mathbf{a} \cdot \mathbf{b} = 0}), define a \em{shear} with parameter #{\lambda} by}
+
+##{\mathbf{x} \mapsto \mathbf{x}' = \mathbf{x} + \lambda(\mathbf{x} \cdot \mathbf{b})\mathbf{a}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1.4]
+\draw[->] (0,0) -- (1.5,0.5) node[right] {$\mathbf{a} = \mathbf{a}'$};
+\draw[->] (0,0) -- (-0.5,1.5) node[left] {$\mathbf{b}$};
+\draw[->, thick] (0,0) -- (0.4,1.8) node[right] {$\mathbf{b}' = \mathbf{b} + \lambda\mathbf{a}$};
+\draw[dashed] (-0.5,1.5) -- (0.4,1.8);
+\end{tikzpicture}}
+
+\p{The definition applies in #{\mathbb{R}^n}, and #{\mathbf{u}' = \mathbf{u}} for every vector #{\mathbf{u} \perp \mathbf{b}}.}

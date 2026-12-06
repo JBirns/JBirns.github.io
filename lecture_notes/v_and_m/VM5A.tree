@@ -1,0 +1,23 @@
+\title{Changing bases}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Take #{n = 2}, #{m = 3}, with}
+
+##{T(\mathbf{e}_1) = \mathbf{f}_1 + 2\mathbf{f}_2 - \mathbf{f}_3 = \sum_a \mathbf{f}_aA_{a1}, \qquad T(\mathbf{e}_2) = -\mathbf{f}_1 + 2\mathbf{f}_2 + \mathbf{f}_3 = \sum_a \mathbf{f}_aA_{a2},}
+
+\p{so #{A = \begin{pmatrix} 1 & -1 \\ 2 & 2 \\ -1 & 1 \end{pmatrix}}. A new basis for #{V}:}
+
+##{\mathbf{e}_1' = \mathbf{e}_1 - \mathbf{e}_2 = \sum_i \mathbf{e}_iP_{i1}, \quad \mathbf{e}_2' = \mathbf{e}_1 + \mathbf{e}_2 = \sum_i \mathbf{e}_iP_{i2} \implies P = \begin{pmatrix} 1 & 1 \\ -1 & 1 \end{pmatrix}.}
+
+\p{A new basis for #{W}:}
+
+##{\mathbf{f}_1' = \mathbf{f}_1 - \mathbf{f}_3, \quad \mathbf{f}_2' = \mathbf{f}_2, \quad \mathbf{f}_3' = \mathbf{f}_1 + \mathbf{f}_3 \implies Q = \begin{pmatrix} 1 & 0 & 1 \\ 0 & 1 & 0 \\ -1 & 0 & 1 \end{pmatrix}.}
+
+\p{The change of basis formula gives}
+
+##{A' = Q^{-1}AP = \begin{pmatrix} \frac{1}{2} & 0 & -\frac{1}{2} \\ 0 & 1 & 0 \\ \frac{1}{2} & 0 & \frac{1}{2} \end{pmatrix}\begin{pmatrix} 1 & -1 \\ 2 & 2 \\ -1 & 1 \end{pmatrix}\begin{pmatrix} 1 & 1 \\ -1 & 1 \end{pmatrix} = \begin{pmatrix} 2 & 0 \\ 0 & 4 \\ 0 & 0 \end{pmatrix}.}
+
+\p{Direct check: #{T(\mathbf{e}_1') = 2\mathbf{f}_1'} and #{T(\mathbf{e}_2') = 4\mathbf{f}_2'}, which agrees.}

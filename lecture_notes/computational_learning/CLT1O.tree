@@ -35,9 +35,9 @@ f_N^{-1}(x)^3 &\equiv x^{3d} \bmod N \\
 
 \p{Some thoughts:}
 
-\ul{
-\li{\strong{1.} If there were a way to encode DCRA into a learning framework, one would expect our samples to look something like #{(x, f_N^{-1}(x))}. Is this a problem? No! The pair #{(x, f_N^{-1}(x))} can be thought of as #{(y^3, y)}.}
-\li{\strong{2.} As stated, computing discrete cube roots is a matter of inputting #{2} integers and outputting an integer. To this point PAC is about inputting labelled samples and outputting yes/no.}
+\ol{
+\li{If there were a way to encode DCRA into a learning framework, one would expect our samples to look something like #{(x, f_N^{-1}(x))}. Is this a problem? No! The pair #{(x, f_N^{-1}(x))} can be thought of as #{(y^3, y)}.}
+\li{As stated, computing discrete cube roots is a matter of inputting #{2} integers and outputting an integer. To this point PAC is about inputting labelled samples and outputting yes/no.}
 }
 
 \p{All this being said, we still haven’t encoded the DCRA into a PAC problem.}

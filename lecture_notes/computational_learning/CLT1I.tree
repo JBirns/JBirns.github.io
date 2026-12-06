@@ -27,9 +27,9 @@
 
 \p{Let #{S} be a collection of #{m + 1} samples. If #{x \in S} then #{S - x} is a collection of #{m} samples. Moreover, the vectors of #{\Pi_{\mathcal{C}'}(S)} all take one of two forms:}
 
-\ul{
-\li{\strong{(i)} vectors for which there is only one choice for #{c(x)} given the other values in the vector;}
-\li{\strong{(ii)} vectors for which #{c(x)} can be #{0} or #{1} given the other values in the vector.}
+\ol{
+\li{vectors for which there is only one choice for #{c(x)} given the other values in the vector;}
+\li{vectors for which #{c(x)} can be #{0} or #{1} given the other values in the vector.}
 }
 
 \p{Define}

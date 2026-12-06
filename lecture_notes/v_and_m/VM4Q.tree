@@ -1,0 +1,20 @@
+\title{Criteria for diagonalisability}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{A} be an #{n \times n} matrix and #{\lambda_1, \dots, \lambda_r} all its distinct eigenvalues.}
+
+\ol{
+\li{A necessary and sufficient condition for diagonalisability: #{A} is diagonalisable iff #{M_{\lambda_i} = m_{\lambda_i}} for #{i = 1, \dots, r}.}
+\li{A sufficient condition: #{A} is diagonalisable if there exist #{n} distinct eigenvalues, i.e. #{r = n}.}
+}
+
+\proof{
+\p{Use \ref{VM4N}.}
+
+\p{(2) If #{r = n}, we have #{n} distinct eigenvalues and hence #{n} linearly independent eigenvectors, which form a basis (for #{\mathbb{R}^n} or #{\mathbb{C}^n}).}
+
+\p{(1) Choosing bases #{\mathcal{B}_{\lambda_i}} for each eigenspace, #{\mathcal{B}_{\lambda_1} \cup \mathcal{B}_{\lambda_2} \cup \dots \cup \mathcal{B}_{\lambda_r}} is a linearly independent set of #{m_{\lambda_1} + m_{\lambda_2} + \dots + m_{\lambda_r}} vectors. It is a basis for #{\mathbb{R}^n} or #{\mathbb{C}^n} iff we have #{n} vectors. But #{m_{\lambda_i} \le M_{\lambda_i}} and #{M_{\lambda_1} + \dots + M_{\lambda_r} = n}. Hence we have a basis iff #{M_{\lambda_i} = m_{\lambda_i}} for each #{i}.}
+}

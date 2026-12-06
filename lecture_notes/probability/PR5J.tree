@@ -8,7 +8,7 @@
 
 \ul{
 \li{#{X} be a continuous random variable with density #{f};}
-\li{#{g\colon \mathbb{R} \to \mathbb{R}} be continuous such that (i) #{g} is either \em{strictly} increasing or strictly decreasing, and (ii) #{g^{-1}} is differentiable.}
+\li{#{g\colon \mathbb{R} \to \mathbb{R}} be continuous such that (1) #{g} is either \em{strictly} increasing or strictly decreasing, and (2) #{g^{-1}} is differentiable.}
 }
 
 \p{Then #{g(X)} is a continuous random variable with density}

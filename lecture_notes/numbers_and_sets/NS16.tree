@@ -7,9 +7,9 @@
 \p{The output of Euclid’s algorithm with input #{a, b} is #{\operatorname{hcf}(a,b)}.}
 
 \proof{
-\p{(i) and (ii) are the hcf definitions above.}
+\p{(1) and (2) are the hcf definitions above.}
 
-\p{(i) We have #{r_n \mid r_{n-1}} because #{r_{n+1} = 0} at Step #{n+1}. So #{r_n \mid r_{n-2}} (Step #{n}), so #{r_n \mid r_i} for all #{i = 1,\dots,n-1} (by induction). Hence #{r_n \mid b} (Step 2) and #{r_n \mid a} (Step 1).}
+\p{(1) We have #{r_n \mid r_{n-1}} because #{r_{n+1} = 0} at Step #{n+1}. So #{r_n \mid r_{n-2}} (Step #{n}), so #{r_n \mid r_i} for all #{i = 1,\dots,n-1} (by induction). Hence #{r_n \mid b} (Step 2) and #{r_n \mid a} (Step 1).}
 
-\p{(ii) Given #{d} such that #{d \mid a} and #{d \mid b}, we have #{d \mid r_1} (Step 1), so #{d \mid r_2} (Step 2), and #{d \mid r_i} for all #{i = 1,\dots,n} by induction.}
+\p{(2) Given #{d} such that #{d \mid a} and #{d \mid b}, we have #{d \mid r_1} (Step 1), so #{d \mid r_2} (Step 2), and #{d \mid r_i} for all #{i = 1,\dots,n} by induction.}
 }

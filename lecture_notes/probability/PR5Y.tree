@@ -6,14 +6,14 @@
 
 \p{Let #{X = (X_1,\dots,X_n)} have density #{f}.}
 
-\ul{
-\li{\p{[(a)] If #{X_1,\dots,X_n} are independent with marginals #{f_{X_1},\dots,f_{X_n}}, then}
+\ol{
+\li{\p{If #{X_1,\dots,X_n} are independent with marginals #{f_{X_1},\dots,f_{X_n}}, then}
 ##{f(x_1,\dots,x_n) = f_{X_1}(x_1)\cdots f_{X_n}(x_n).}}
-\li{[(b)] Suppose #{f} factorises as #{f(x_1,\dots,x_n) = g_1(x_1)\cdots g_n(x_n)} for non-negative functions #{(g_i)}. Then #{X_1,\dots,X_n} are independent and the marginal #{f_{X_i} \propto g_i}.}
+\li{Suppose #{f} factorises as #{f(x_1,\dots,x_n) = g_1(x_1)\cdots g_n(x_n)} for non-negative functions #{(g_i)}. Then #{X_1,\dots,X_n} are independent and the marginal #{f_{X_i} \propto g_i}.}
 }
 
 \proof{
-\p{(a)}
+\p{(1)}
 
 ##{\begin{aligned}
 \mathbb{P}(X_1 \le x_1, \dots, X_n \le x_n) &= \mathbb{P}(X_1 \le x_1)\cdots\mathbb{P}(X_n \le x_n) \\ &= \Big[\int_{-\infty}^{x_1}f_{X_1}(u_1)\,du_1\Big]\cdots\Big[\int_{-\infty}^{x_n}f_{X_n}(u_n)\,du_n\Big] \\
@@ -22,5 +22,5 @@
 
 \p{matching the definition of #{f}.}
 
-\p{(b) (Sketch.) Idea: replace #{g_i(x)} with #{h_i(x) = \frac{g_i(x)}{\int g_i(u)\,du}}, so #{h_i} is a density, and compute the integrals in #{(*)} of \ref{PR5W}.}
+\p{(2) (Sketch.) Idea: replace #{g_i(x)} with #{h_i(x) = \frac{g_i(x)}{\int g_i(u)\,du}}, so #{h_i} is a density, and compute the integrals in #{(*)} of \ref{PR5W}.}
 }

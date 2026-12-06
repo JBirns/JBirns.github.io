@@ -1,0 +1,17 @@
+\title{An alternating form in #{\mathbb{C}^4}}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In #{\mathbb{C}^4}, let}
+
+##{\mathbf{v}_1 = \begin{pmatrix} i \\ 0 \\ 0 \\ 2 \end{pmatrix}, \quad \mathbf{v}_2 = \begin{pmatrix} 0 \\ 0 \\ 5i \\ 0 \end{pmatrix}, \quad \mathbf{v}_3 = \begin{pmatrix} 3 \\ 2i \\ 0 \\ 0 \end{pmatrix}, \quad \mathbf{v}_4 = \begin{pmatrix} 0 \\ 0 \\ -i \\ 1 \end{pmatrix}.}
+
+\p{Then}
+
+##{[\mathbf{v}_1, \mathbf{v}_2, \mathbf{v}_3, \mathbf{v}_4] = 5i[\mathbf{v}_1, \mathbf{e}_3, \mathbf{v}_3, \mathbf{v}_4] = 5i[i\mathbf{e}_1 + 2\mathbf{e}_4,\; \mathbf{e}_3,\; 3\mathbf{e}_1 + 2i\mathbf{e}_2,\; -i\mathbf{e}_3 + \mathbf{e}_4].}
+
+\p{Since #{\mathbf{e}_3} already appears, the #{\mathbf{e}_3} term in the last slot contributes nothing (by (4)); then the last slot uses up #{\mathbf{e}_4}, so the #{\mathbf{e}_4} term in the first slot contributes nothing, and so on. Hence}
+
+##{[\mathbf{v}_1, \mathbf{v}_2, \mathbf{v}_3, \mathbf{v}_4] = (5i \cdot i \cdot 2i)[\mathbf{e}_1, \mathbf{e}_3, \mathbf{e}_2, \mathbf{e}_4] = -10i \cdot (-1) = 10i.}

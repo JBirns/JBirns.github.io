@@ -4,6 +4,6 @@
 \author{JB00}
 \import{macros}
 
-\p{(ii) #{\iff} #{f} does not split into linear factors over any proper subfield of #{L} containing #{K}.}
+\p{(2) #{\iff} #{f} does not split into linear factors over any proper subfield of #{L} containing #{K}.}
 
-\p{N.B. (ii) #{\implies [L:K] < \infty}.}
+\p{N.B. (2) #{\implies [L:K] < \infty}.}

@@ -16,9 +16,9 @@
 
 \p{Observation: #{m_{\sigma(i)i} = 0} if #{i \leq k}, #{\sigma(i) > k}. Therefore in (#{*}) we need only sum over}
 
-\ul{
-\li{\strong{(i)} #{\sigma \in S_n} s.t. #{\forall j \in \llbracket 1, k\rrbracket }, #{\sigma(j) \in \llbracket 1, k\rrbracket }, which forces}
-\li{\strong{(ii)} #{\forall j \in \llbracket k+1, n\rrbracket }, #{\sigma(j) \in \llbracket k+1, n\rrbracket }}
+\ol{
+\li{#{\sigma \in S_n} s.t. #{\forall j \in \llbracket 1, k\rrbracket }, #{\sigma(j) \in \llbracket 1, k\rrbracket }, which forces}
+\li{#{\forall j \in \llbracket k+1, n\rrbracket }, #{\sigma(j) \in \llbracket k+1, n\rrbracket }}
 }
 
 \p{(where #{\llbracket 1, k\rrbracket  = \lbrace 1, \ldots, k\rbrace }). So we restrict #{\sigma} to permutations}
@@ -27,9 +27,9 @@
 
 \p{Then}
 
-\ul{
-\li{\strong{(i)} for #{1 \leq j \leq k} (so #{1 \leq \sigma(j) \leq k}), #{m_{\sigma(j)j} = a_{\sigma(j)j} = a_{\sigma_1(j)j}};}
-\li{\strong{(ii)} for #{k+1 \leq j \leq n} (so #{k+1 \leq \sigma(j) \leq n}), #{m_{\sigma(j)j} = b_{\sigma(j)j} = b_{\sigma_2(j)j}}.}
+\ol{
+\li{for #{1 \leq j \leq k} (so #{1 \leq \sigma(j) \leq k}), #{m_{\sigma(j)j} = a_{\sigma(j)j} = a_{\sigma_1(j)j}};}
+\li{for #{k+1 \leq j \leq n} (so #{k+1 \leq \sigma(j) \leq n}), #{m_{\sigma(j)j} = b_{\sigma(j)j} = b_{\sigma_2(j)j}}.}
 }
 
 \p{So #{\sigma} sends #{\lbrace 1, \ldots, k\rbrace } to itself and #{\lbrace k+1, \ldots, n\rbrace } to itself, and #{\varepsilon(\sigma) = \varepsilon(\sigma_1)\varepsilon(\sigma_2)} (decompose into transpositions), where #{\sigma_1 \in S_k} acts on #{\lbrace 1, \ldots, k\rbrace } and #{\sigma_2 \in S_l} acts on #{\lbrace k+1, \ldots, n\rbrace }. Hence}

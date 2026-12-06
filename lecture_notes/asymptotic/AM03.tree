@@ -15,10 +15,10 @@
 
 \p{\strong{Exercises.} Using the definitions, show:}
 
-\ul{
-\li{\strong{(i)} #{f(x) \sim g(x) \iff f - g = o(g)} as #{x \to x_0};}
-\li{\strong{(ii)} #{\sin(x) \ll x^2} as #{x \to \infty};}
-\li{\strong{(iii)} #{12x^5 + 6x^3 + x = O(x^5)} as #{x \to \infty}.}
+\ol{
+\li{#{f(x) \sim g(x) \iff f - g = o(g)} as #{x \to x_0};}
+\li{#{\sin(x) \ll x^2} as #{x \to \infty};}
+\li{#{12x^5 + 6x^3 + x = O(x^5)} as #{x \to \infty}.}
 }
 
 \p{\strong{Asymptotic Expansions}}
@@ -43,8 +43,8 @@
 
 \p{\strong{Properties of asymptotic expansions and remarks}}
 
-\ul{
-\li{\p{\strong{(i)} \em{Mathematical operations.}}
+\ol{
+\li{\p{\em{Mathematical operations.}}
 \ul{
 \li{Suppose #{\lbrace \phi_k\rbrace } is an asymptotic sequence as #{x \to x_0} and let #{f \sim \sum_{k=0}^\infty a_k\phi_k} and #{g \sim \sum_{k=0}^\infty b_k\phi_k}. Then #{\alpha f + \beta g \sim \sum_{k=0}^\infty (\alpha a_k + \beta b_k)\phi_k}.}
 \li{Multiplication: let #{\phi_k = (x - x_0)^k}. Then #{fg \sim \sum_{k=0}^\infty c_k\phi_k} where #{c_k = \sum_{j=0}^k a_jb_{k-j}}.}
@@ -52,7 +52,7 @@
 \li{Term by term differentiation doesn’t generally work.}
 \li{Term by term integration does work.}
 }}
-\li{\strong{(ii)} \em{Different asymptotic representations.} Suppose #{\lbrace \phi_k\rbrace } and #{\lbrace \psi_k\rbrace } are different asymptotic sequences as #{x \to x_0} and #{f(x) \sim \sum_{k=0}^\infty a_k\phi_k} and #{f(x) \sim \sum_{k=0}^\infty b_k\psi_k} as #{x \to x_0}. Then in general #{a_k} and #{b_k} are not the same.}
+\li{\em{Different asymptotic representations.} Suppose #{\lbrace \phi_k\rbrace } and #{\lbrace \psi_k\rbrace } are different asymptotic sequences as #{x \to x_0} and #{f(x) \sim \sum_{k=0}^\infty a_k\phi_k} and #{f(x) \sim \sum_{k=0}^\infty b_k\psi_k} as #{x \to x_0}. Then in general #{a_k} and #{b_k} are not the same.}
 }
 
 \transclude{AM0D}

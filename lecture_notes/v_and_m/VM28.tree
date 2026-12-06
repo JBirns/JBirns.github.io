@@ -1,0 +1,11 @@
+\title{The complex inner product on #{\mathbb{C}}}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The complex inner product on #{\mathbb{C}} (#{n = 1}) is #{(z, w) = \bar{z}w}. Let #{z = a_1 + ia_2}, #{w = b_1 + ib_2}, with corresponding vectors #{\mathbf{a} = (a_1, a_2)}, #{\mathbf{b} = (b_1, b_2) \in \mathbb{R}^2}. Then}
+
+##{\bar{z}w = (a_1b_1 + a_2b_2) + i(a_1b_2 - a_2b_1) = \mathbf{a} \cdot \mathbf{b} + i[\mathbf{a}, \mathbf{b}].}
+
+\p{So we recover the scalar dot product and the scalar cross product in #{\mathbb{R}^2}.}

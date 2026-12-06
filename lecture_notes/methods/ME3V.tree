@@ -10,9 +10,9 @@
 
 \p{in 2 ways:}
 
-\ul{
-\li{\strong{(i)} integrate #{2\int_0^\infty e^{-ax}\cos kx\,dx} by parts twice;}
-\li{\strong{(ii)} integrate #{\int_0^\infty e^{-(a+ik)x}\,dx + \int_{-\infty}^0 e^{(a-ik)x}\,dx} directly.}
+\ol{
+\li{integrate #{2\int_0^\infty e^{-ax}\cos kx\,dx} by parts twice;}
+\li{integrate #{\int_0^\infty e^{-(a+ik)x}\,dx + \int_{-\infty}^0 e^{(a-ik)x}\,dx} directly.}
 }
 
 \p{Note if #{f(x) = \begin{cases} e^{-ax}, & x > 0,\\ 0, & x \le 0,\end{cases}} (#{a > 0}), then}

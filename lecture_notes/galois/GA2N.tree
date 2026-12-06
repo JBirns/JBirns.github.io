@@ -6,15 +6,15 @@
 
 \p{Let #{[L:K] < \infty} and #{G = \operatorname{Aut}(L/K)}. The following are equivalent:}
 
-\ul{
-\li{\strong{(i)} #{L/K} is Galois, i.e. #{K = L^G}.}
-\li{\strong{(ii)} #{L/K} is normal and separable.}
-\li{\strong{(iii)} #{L} is a splitting field of a separable polynomial over #{K}.}
-\li{\strong{(iv)} #{\#G = [L:K]} (i.e. equality holds in \ref{GA2J}).}
+\ol{
+\li{#{L/K} is Galois, i.e. #{K = L^G}.}
+\li{#{L/K} is normal and separable.}
+\li{#{L} is a splitting field of a separable polynomial over #{K}.}
+\li{#{\#G = [L:K]} (i.e. equality holds in \ref{GA2J}).}
 }
 
 \proof{
-\p{(i) #{\implies} (ii): Let #{\alpha \in L} and #{\lbrace \sigma(\alpha) : \sigma \in G\rbrace  = \lbrace \alpha_1, \ldots, \alpha_m\rbrace } with #{\alpha_1, \ldots, \alpha_m} distinct. Let}
+\p{(1) #{\implies} (2): Let #{\alpha \in L} and #{\lbrace \sigma(\alpha) : \sigma \in G\rbrace  = \lbrace \alpha_1, \ldots, \alpha_m\rbrace } with #{\alpha_1, \ldots, \alpha_m} distinct. Let}
 
 ##{f(X) = \prod_{i=1}^m (X - \alpha_i).}
 
@@ -26,21 +26,21 @@
 
 \p{(since all coefficients of #{g} are in #{K}), every root of #{f} is a root of #{g}. By construction #{f} is separable and monic. Therefore #{f = g}. So the minimal polynomial of #{\alpha} over #{K} splits into distinct linear factors over #{L}. Since #{\alpha \in L} was arbitrary, this shows that #{L/K} is normal and separable.}
 
-\p{(ii) #{\implies} (iii): By \ref{GA1Y}, #{L} is the splitting field of some #{f \in K[X]}. Write #{f = \prod_{i=1}^m f_i^{e_i}} where the #{f_i} are distinct irreducibles in #{K[X]} and #{e_i \geq 1}. #{L/K} separable #{\implies f_i} is separable for all #{i}. Moreover}
+\p{(2) #{\implies} (3): By \ref{GA1Y}, #{L} is the splitting field of some #{f \in K[X]}. Write #{f = \prod_{i=1}^m f_i^{e_i}} where the #{f_i} are distinct irreducibles in #{K[X]} and #{e_i \geq 1}. #{L/K} separable #{\implies f_i} is separable for all #{i}. Moreover}
 
 ##{\gcd(f_i, f_j) = 1 \text{ in } K[X] \implies \gcd(f_i, f_j) = 1 \text{ in } L[X]}
 
 \p{by \ref{GA21}. Therefore #{g = \prod_{i=1}^m f_i} is separable, and #{L} is a splitting field for #{g} over #{K}.}
 
-\p{(iii) #{\implies} (iv): Let #{L} be the splitting field of a separable polynomial #{f \in K[X]}. Then #{L = K(\alpha_1, \ldots, \alpha_n)} where #{\alpha_1, \ldots, \alpha_n} are the roots of #{f}. The minimal polynomial #{f_i} of each #{\alpha_i} divides #{f}, and so #{f} splits into distinct linear factors over #{L}. Taking #{M = L} in \ref{GA2B} gives #{\#\operatorname{Aut}(L/K) = [L:K]}.}
+\p{(3) #{\implies} (4): Let #{L} be the splitting field of a separable polynomial #{f \in K[X]}. Then #{L = K(\alpha_1, \ldots, \alpha_n)} where #{\alpha_1, \ldots, \alpha_n} are the roots of #{f}. The minimal polynomial #{f_i} of each #{\alpha_i} divides #{f}, and so #{f} splits into distinct linear factors over #{L}. Taking #{M = L} in \ref{GA2B} gives #{\#\operatorname{Aut}(L/K) = [L:K]}.}
 
-\p{(iv) #{\implies} (i):}
+\p{(4) #{\implies} (1):}
 
 ##{\begin{array}{c} L \\ \big| \\ L^G \\ \big| \\ K \end{array}}
 
 \p{#{G \subset \operatorname{Aut}(L/L^G) \subset \operatorname{Aut}(L/K) = G}. Therefore #{G = \operatorname{Aut}(L/L^G)}. Then}
 
-##{[L:K] \overset{\text{(iv)}}{=} \#G = \#\operatorname{Aut}(L/L^G) \leq [L:L^G]}
+##{[L:K] \overset{\text{(4)}}{=} \#G = \#\operatorname{Aut}(L/L^G) \leq [L:L^G]}
 
 \p{by \ref{GA2J}. Therefore #{[L:L^G][L^G:K] \leq [L:L^G]}, so #{L^G = K}.}
 }

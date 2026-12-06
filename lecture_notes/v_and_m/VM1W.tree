@@ -1,0 +1,11 @@
+\title{Linear dependence}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{#{\left\lbrace \begin{pmatrix} 1 \\ 0 \end{pmatrix}, \begin{pmatrix} 0 \\ 1 \end{pmatrix}, \begin{pmatrix} 0 \\ 2 \end{pmatrix}\right\rbrace } is linearly dependent, since #{0\begin{pmatrix} 1 \\ 0 \end{pmatrix} + 2\begin{pmatrix} 0 \\ 1 \end{pmatrix} + (-1)\begin{pmatrix} 0 \\ 2 \end{pmatrix} = \mathbf{0}}. Note we cannot express #{\begin{pmatrix} 1 \\ 0 \end{pmatrix}} in terms of the others.}
+\li{Any set containing #{\mathbf{0}} is linearly dependent; e.g. for #{\left\lbrace \begin{pmatrix} 1 \\ 0 \end{pmatrix}, \begin{pmatrix} 0 \\ 0 \end{pmatrix}\right\rbrace } we have the non-trivial linear relation #{0\begin{pmatrix} 1 \\ 0 \end{pmatrix} + 412\begin{pmatrix} 0 \\ 0 \end{pmatrix} = \mathbf{0}}.}
+\li{#{\lbrace \mathbf{a}, \mathbf{b}, \mathbf{c}\rbrace } in #{\mathbb{R}^3} is linearly independent if #{\mathbf{a} \cdot \mathbf{b} \wedge \mathbf{c} \ne 0}. Consider #{\alpha\mathbf{a} + \beta\mathbf{b} + \gamma\mathbf{c} = \mathbf{0}}, and take the dot product with #{\mathbf{b} \wedge \mathbf{c}} to get #{\alpha\,\mathbf{a} \cdot \mathbf{b} \wedge \mathbf{c} = 0}, so #{\alpha = 0}; similarly #{\beta = \gamma = 0}.}
+}

@@ -1,0 +1,11 @@
+\title{Dilations}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A dilation by scale factors #{\alpha, \beta, \gamma} (real, #{> 0}) along axes #{\mathbf{e}_1, \mathbf{e}_2, \mathbf{e}_3} in #{\mathbb{R}^3} is defined by}
+
+##{\mathbf{x} = x_1\mathbf{e}_1 + x_2\mathbf{e}_2 + x_3\mathbf{e}_3 \mapsto \mathbf{x}' = \alpha x_1\mathbf{e}_1 + \beta x_2\mathbf{e}_2 + \gamma x_3\mathbf{e}_3.}
+
+\p{It maps the unit cube to a cuboid.}

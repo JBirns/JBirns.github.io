@@ -6,7 +6,7 @@
 
 \p{Any non-identity Möbius map is conjugate to one of}
 
-\ul{
-\li{\strong{(i)} #{z \mapsto \nu z}, #{\nu \neq 0, 1};}
-\li{\strong{(ii)} #{z \mapsto z + 1}.}
+\ol{
+\li{#{z \mapsto \nu z}, #{\nu \neq 0, 1};}
+\li{#{z \mapsto z + 1}.}
 }

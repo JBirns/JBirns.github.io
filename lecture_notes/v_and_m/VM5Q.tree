@@ -1,0 +1,27 @@
+\title{Active and passive points of view}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For a rotation #{R} (a matrix), the transformation #{x_i' = R_{ij}x_j} can be viewed in two ways.}
+
+\p{\em{Active viewpoint:} the rotation transforms vectors; the #{x_i'} are the components of a new vector #{\mathbf{x}' = R\mathbf{x}} with respect to the standard basis #{\lbrace \mathbf{e}_i\rbrace }, and #{|\mathbf{x}'|^2 = |\mathbf{x}|^2}.}
+
+\p{\em{Passive viewpoint:} the rotation changes the basis; the #{x_i'} are components of the same vector but with respect to the new basis #{\lbrace \mathbf{u}_i\rbrace }, where}
+
+##{\mathbf{u}_i = \sum_j R_{ij}\mathbf{e}_j = \sum_j \mathbf{e}_j(R^{-1})_{ji}}
+
+\p{(compare with \ref{VM51}: #{P = R^{-1}}).}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1.2]
+\draw[->] (-1.5,0) -- (1.8,0) node[right] {$x_1$};
+\draw[->] (0,-1.5) -- (0,1.6) node[above] {$x_2$};
+\draw[->] (-1.2,0.7) -- (1.5,-0.87) node[right] {$x_1'$};
+\draw[->] (-0.8,-1.39) -- (0.85,1.47) node[right] {$x_2'$};
+\draw[->, thick] (0,0) -- (0.5,0) node[below] {$\mathbf{e}_1$};
+\draw[->, thick] (0,0) -- (0,0.5) node[left] {$\mathbf{e}_2$};
+\draw[->, thick] (0,0) -- (0.43,-0.25) node[below] {$\mathbf{u}_1$};
+\draw[->, thick] (0,0) -- (0.25,0.43) node[right] {$\mathbf{u}_2$};
+\draw[->] (0,0) -- (1.2,0.5) node[right] {$\mathbf{x}$};
+\end{tikzpicture}}

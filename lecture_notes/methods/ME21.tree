@@ -4,8 +4,8 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(i)} Continuity: #{c_- = c_+ \implies D = A}, #{B = 0} (no reflection).}
-\li{\strong{(ii)} Dirichlet b.c.s: #{\mu_+/\mu_- \to \infty} (fixed end, #{y = 0} at #{x = 0}). Then #{c_+/c_- \to 0 \implies D = 0}, #{B = -A}, i.e. total reflection with opposite phase (#{\phi = \pi}).}
-\li{\strong{(iii)} Neumann b.c.s: #{\mu_+/\mu_- \to 0} (free end of string: a very light string at #{x > 0}). Then #{c_+/c_- \to \infty \implies D = 2A}, #{B = A} (b.c. #{\left.\frac{dy}{dx}\right|_{x=0} = 0}). Total reflection with the same phase (#{\phi = 0}).}
+\ol{
+\li{Continuity: #{c_- = c_+ \implies D = A}, #{B = 0} (no reflection).}
+\li{Dirichlet b.c.s: #{\mu_+/\mu_- \to \infty} (fixed end, #{y = 0} at #{x = 0}). Then #{c_+/c_- \to 0 \implies D = 0}, #{B = -A}, i.e. total reflection with opposite phase (#{\phi = \pi}).}
+\li{Neumann b.c.s: #{\mu_+/\mu_- \to 0} (free end of string: a very light string at #{x > 0}). Then #{c_+/c_- \to \infty \implies D = 2A}, #{B = A} (b.c. #{\left.\frac{dy}{dx}\right|_{x=0} = 0}). Total reflection with the same phase (#{\phi = 0}).}
 }

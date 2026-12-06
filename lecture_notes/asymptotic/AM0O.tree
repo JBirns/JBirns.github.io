@@ -10,9 +10,9 @@
 
 \p{with #{\alpha > -1}, #{\beta > 0}, and either}
 
-\ul{
-\li{\strong{(i)} #{|f(t)| < Ke^{bt}} for all #{t > 0}, for some #{K, b > 0}; or}
-\li{\strong{(ii)} #{\int_0^T |f(t)|\,dt < \infty}.}
+\ol{
+\li{#{|f(t)| < Ke^{bt}} for all #{t > 0}, for some #{K, b > 0}; or}
+\li{#{\int_0^T |f(t)|\,dt < \infty}.}
 }
 
 \p{Then}
@@ -26,13 +26,13 @@
 
 \p{We show #{F_2} is exponentially small.}
 
-\p{Case (i):}
+\p{Case (1):}
 
 ##{|F_2| \leq \int_\varepsilon^T Ke^{bt}e^{-xt}\,dt \leq \int_\varepsilon^\infty Ke^{(b - x)t}\,dt = \frac{K}{x - b}e^{(b - x)\varepsilon} = O\Big( \frac{e^{-\varepsilon x}}{x} \Big) \quad \text{as } x \to \infty,}
 
 \p{assuming #{x > b}.}
 
-\p{Case (ii):}
+\p{Case (2):}
 
 ##{|F_2| \leq \int_\varepsilon^T |f|e^{-xt}\,dt \leq e^{-x\varepsilon}\underbrace{\int_0^T |f|\,dt}_{\text{constant}} = O(e^{-\varepsilon x}) \quad \text{as } x \to \infty.}
 

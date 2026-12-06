@@ -1,0 +1,11 @@
+\title{#{3 \times 3} antisymmetric matrices}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{A} is #{3 \times 3} antisymmetric, then it can be rewritten in terms of a vector #{\mathbf{a}}:}
+
+##{A = \begin{pmatrix} 0 & a_3 & -a_2 \\ -a_3 & 0 & a_1 \\ a_2 & -a_1 & 0 \end{pmatrix}, \qquad A_{ij} = \varepsilon_{ijk}a_k, \quad a_k = \tfrac{1}{2}\varepsilon_{kij}A_{ij}.}
+
+\p{Then #{(A\mathbf{x})_i = A_{ij}x_j = \varepsilon_{ijk}a_kx_j = (\mathbf{x} \wedge \mathbf{a})_i}.}

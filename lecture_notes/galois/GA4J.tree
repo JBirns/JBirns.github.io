@@ -11,5 +11,5 @@
 \p{is a Galois extension of #{K}.}
 
 \proof{
-\p{Let #{f(X) = \prod_{i=1}^m (X^n - \sigma_i(a)) \in K[X]}. Then #{M} is the composite of #{L} and the splitting field of #{f} over #{K}. Therefore #{M/K} is Galois by \ref{GA2U}(ii).}
+\p{Let #{f(X) = \prod_{i=1}^m (X^n - \sigma_i(a)) \in K[X]}. Then #{M} is the composite of #{L} and the splitting field of #{f} over #{K}. Therefore #{M/K} is Galois by \ref{GA2U}(2).}
 }

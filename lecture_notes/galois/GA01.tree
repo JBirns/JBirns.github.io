@@ -61,7 +61,7 @@
 
 ##{\underbrace{\frac{K[X]}{(f)}}_{\text{a field}} \cong K[\alpha]}
 
-\p{(the quotient is a field by \ref{GA06}(ii)).
+\p{(the quotient is a field by \ref{GA06}(2)).
 Therefore #{K(\alpha) = K[\alpha]} (we usually write #{K(\alpha)}).}
 
 \p{Moreover #{[K(\alpha):K] = \deg f}, since if #{\deg f = n} then #{1, \alpha, \alpha^2, \ldots, \alpha^{n-1}} is a #{K}-basis for #{K(\alpha)}.}

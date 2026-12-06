@@ -1,0 +1,18 @@
+\title{Solving a family of systems}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider #{A\mathbf{x} = \mathbf{b}} with #{A} as in \ref{VM4A} and #{\mathbf{b} = \begin{pmatrix} 1 \\ c \\ 1 \end{pmatrix}}, #{a, c \in \mathbb{R}}.}
+
+\ul{
+\li{\p{#{a \ne 1, -2}: then #{A^{-1}} exists and we have a solution for any #{c} (case (1)):}
+##{\mathbf{x} = A^{-1}\mathbf{b} = \frac{1}{(1 - a)(a + 2)}\begin{pmatrix} 2 - c - ca \\ c - a \\ c - a \end{pmatrix}.}}
+\li{\p{#{a = 1}: #{A = \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}}, with #{\operatorname{Im}A = \left\lbrace \lambda\begin{pmatrix} 1 \\ 1 \\ 1 \end{pmatrix}\right\rbrace } and #{\operatorname{Ker}A = \operatorname{span}\left\lbrace \begin{pmatrix} -1 \\ 1 \\ 0 \end{pmatrix}, \begin{pmatrix} -1 \\ 0 \\ 1 \end{pmatrix}\right\rbrace }. Then #{\mathbf{b} \in \operatorname{Im}A} iff #{c = 1}; a particular solution is #{\mathbf{x}_0 = (1, 0, 0)^T}, and the general solution is}
+##{\mathbf{x} = \mathbf{x}_0 + \mathbf{u} = \begin{pmatrix} 1 - \lambda - \mu \\ \lambda \\ \mu \end{pmatrix} \quad \text{(case (iii))}.}
+\p{For #{a = 1} and #{c \ne 1} we have no solution (case (2)).}}
+\li{\p{#{a = -2}: #{A = \begin{pmatrix} 1 & 1 & -2 \\ -2 & 1 & 1 \\ 1 & -2 & 1 \end{pmatrix}}, with #{\operatorname{Im}A = \operatorname{span}\left\lbrace \begin{pmatrix} 1 \\ -2 \\ 1 \end{pmatrix}, \begin{pmatrix} 1 \\ 1 \\ -2 \end{pmatrix}\right\rbrace } and #{\operatorname{Ker}A = \left\lbrace \lambda\begin{pmatrix} 1 \\ 1 \\ 1 \end{pmatrix}\right\rbrace }. Then #{\mathbf{b} \in \operatorname{Im}A} iff #{c = -2}; a particular solution is #{\mathbf{x}_0 = (1, 0, 0)^T}, and the general solution is}
+##{\mathbf{x} = \mathbf{x}_0 + \mathbf{u} = \begin{pmatrix} 1 + \lambda \\ \lambda \\ \lambda \end{pmatrix} \quad \text{(case (iii))}.}
+\p{For #{c \ne -2} there is no solution (case (2)).}}
+}

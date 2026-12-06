@@ -13,15 +13,15 @@
 \proof{
 \p{We first make two observations.}
 
-\ul{
-\li{\p{\strong{(1)} [(i)] If #{\mathcal{D}_1} is a dissection of #{[a, c]} and #{\mathcal{D}_2} is a dissection of #{[c, b]}, then #{\mathcal{D} = \mathcal{D}_1 \cup \mathcal{D}_2} is a dissection of #{[a, b]} and}
+\ol{
+\li{\p{If #{\mathcal{D}_1} is a dissection of #{[a, c]} and #{\mathcal{D}_2} is a dissection of #{[c, b]}, then #{\mathcal{D} = \mathcal{D}_1 \cup \mathcal{D}_2} is a dissection of #{[a, b]} and}
 ##{S(f, \mathcal{D}_1 \cup \mathcal{D}_2) = S(f|_{[a,c]}, \mathcal{D}_1) + S(f|_{[c,b]}, \mathcal{D}_2).}}
-\li{\p{\strong{(2)} [(ii)] If #{\mathcal{D}} is a dissection of #{[a, b]}, then}
+\li{\p{If #{\mathcal{D}} is a dissection of #{[a, b]}, then}
 ##{S(f, \mathcal{D}) \ge S(f, \mathcal{D} \cup \lbrace c\rbrace ) = S(f|_{[a,c]}, \mathcal{D}_1) + S(f|_{[c,b]}, \mathcal{D}_2),}
 \p{where #{\mathcal{D}_1} dissects #{[a, c]} and #{\mathcal{D}_2} dissects #{[c, b]}.}}
 }
 
-\p{Observation (i) gives #{I^*(f) \le I^*(f|_{[a,c]}) + I^*(f|_{[c,b]})}, and (ii) gives #{I^*(f) \ge I^*(f|_{[a,c]}) + I^*(f|_{[c,b]})}. Hence}
+\p{Observation (1) gives #{I^*(f) \le I^*(f|_{[a,c]}) + I^*(f|_{[c,b]})}, and (2) gives #{I^*(f) \ge I^*(f|_{[a,c]}) + I^*(f|_{[c,b]})}. Hence}
 
 ##{I^*(f) = I^*(f|_{[a,c]}) + I^*(f|_{[c,b]}).}
 

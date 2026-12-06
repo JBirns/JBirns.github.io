@@ -4,7 +4,7 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(1)} For #{n = 1} we get back the MVT, so this is an “#{n}-th order MVT”.}
-\li{\strong{(2)} #{R_n = \frac{h^n}{n!}f^{(n)}(a + \theta h)} is \em{Lagrange’s form of the remainder}.}
+\ol{
+\li{For #{n = 1} we get back the MVT, so this is an “#{n}-th order MVT”.}
+\li{#{R_n = \frac{h^n}{n!}f^{(n)}(a + \theta h)} is \em{Lagrange’s form of the remainder}.}
 }

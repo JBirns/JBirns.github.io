@@ -1,0 +1,15 @@
+\title{Physical application: special relativity}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Set}
+
+##{M(\theta) = \gamma(v)\begin{pmatrix} 1 & v \\ v & 1 \end{pmatrix}, \qquad v = \tanh\theta, \quad \gamma(v) = (1 - v^2)^{-1/2}, \quad |v| < 1.}
+
+\p{Rename #{x_0 \to t} (time coordinate) and #{x_1 \to x} (space coordinate). Then}
+
+##{\mathbf{x}' = M\mathbf{x} \iff t' = \gamma(t + vx), \quad x' = \gamma(x + vt),}
+
+\p{a \em{Lorentz transformation} or \em{boost}, relating observers moving with relative velocity #{v} according to Special Relativity (in units with #{c = 1}). The factor #{\gamma(v) = (1 - v^2)^{-1/2}} gives rise to effects such as time dilation and length contraction.}

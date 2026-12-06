@@ -1,0 +1,12 @@
+\title{Properties of the scalar product}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+##{\begin{aligned}
+& \mathbf{a} \cdot \mathbf{b} = \mathbf{b} \cdot \mathbf{a} && \text{(symmetric)}, \\
+& \mathbf{a} \cdot \mathbf{a} = |\mathbf{a}|^2 \ge 0, \text{ and } = 0 \iff \mathbf{a} = \mathbf{0} && \text{(positive definite)}, \\
+& (\lambda\mathbf{a}) \cdot \mathbf{b} = \lambda(\mathbf{a} \cdot \mathbf{b}) = \mathbf{a} \cdot (\lambda\mathbf{b}), \\
+& \mathbf{a} \cdot (\mathbf{b} + \mathbf{c}) = \mathbf{a} \cdot \mathbf{b} + \mathbf{a} \cdot \mathbf{c}.
+\end{aligned}}

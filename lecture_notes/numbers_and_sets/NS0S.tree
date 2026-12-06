@@ -7,5 +7,5 @@
 \p{Define ‘#{a < b}’ if #{a + c = b} for some #{c \in \mathbb{N}}. Rules (6), (8), (9) still apply, but (7) must be modified:}
 
 \ul{
-\li{[(7#{'})] #{\forall a, b, c \in \mathbb{Z}}, #{a < b} and #{c > 0 \implies ac < bc}.}
+\li{\strong{(7#{'})} #{\forall a, b, c \in \mathbb{Z}}, #{a < b} and #{c > 0 \implies ac < bc}.}
 }

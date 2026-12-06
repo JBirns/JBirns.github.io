@@ -1,0 +1,12 @@
+\title{Spanning and independent sets}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{V} be a vector space of dimension #{n}.}
+
+\ol{
+\li{If #{Y = \lbrace \mathbf{w}_1, \dots, \mathbf{w}_m\rbrace } spans #{V}, then #{m \ge n}; if #{m > n}, vectors can be removed from #{Y} to get a basis.}
+\li{If #{X = \lbrace \mathbf{u}_1, \dots, \mathbf{u}_k\rbrace } is linearly independent, then #{k \le n}; if #{k < n}, vectors can be added to #{X} to get a basis.}
+}

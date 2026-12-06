@@ -1,0 +1,31 @@
+\title{Matrices of linear maps}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{(Refer to \ref{VM2D} and the geometrical examples.)}
+
+\ol{
+\li{The zero map #{\mathbb{R}^n \to \mathbb{R}^m} corresponds to the \em{zero matrix} #{M = 0} with #{M_{ai} = 0}.}
+\li{\p{The identity map #{\mathbb{R}^n \to \mathbb{R}^n} corresponds to the \em{identity matrix}}
+##{M = I = \begin{pmatrix} 1 & & 0 \\ & \ddots & \\ 0 & & 1 \end{pmatrix}, \quad I_{ij} = \delta_{ij}.}}
+\li{\p{#{\mathbb{R}^3 \to \mathbb{R}^3}, #{\mathbf{x}' = T(\mathbf{x}) = M\mathbf{x}} with}
+##{M = \begin{pmatrix} 3 & 1 & 5 \\ -1 & 0 & -2 \\ 2 & 1 & 3 \end{pmatrix}, \quad \mathbf{C}_1 = \begin{pmatrix} 3 \\ -1 \\ 2 \end{pmatrix},\; \mathbf{C}_2 = \begin{pmatrix} 1 \\ 0 \\ 1 \end{pmatrix},\; \mathbf{C}_3 = \begin{pmatrix} 5 \\ -2 \\ 3 \end{pmatrix}.}
+\p{Then #{\operatorname{Im}(T) = \operatorname{Im}(M) = \operatorname{span}\lbrace \mathbf{C}_1, \mathbf{C}_2, \mathbf{C}_3\rbrace  = \operatorname{span}\lbrace \mathbf{C}_1, \mathbf{C}_2\rbrace } since #{\mathbf{C}_3 = 2\mathbf{C}_1 - \mathbf{C}_2}. The rows are}
+##{\mathbf{R}_1 = (3, 1, 5), \quad \mathbf{R}_2 = (-1, 0, -2), \quad \mathbf{R}_3 = (2, 1, 3),}
+\p{and #{\mathbf{R}_2 \wedge \mathbf{R}_3 = (2, -1, -1) = \mathbf{u}}, say, which is in fact perpendicular to all rows. So #{\operatorname{Ker}(T) = \operatorname{Ker}(M) = \lbrace \lambda\mathbf{u}\rbrace }.}}
+\li{\p{Rotation through #{\theta} about #{\mathbf{0}} in #{\mathbb{R}^2}: #{\mathbf{e}_1 \mapsto \begin{pmatrix} \cos\theta \\ \sin\theta \end{pmatrix} = \mathbf{C}_1} and #{\mathbf{e}_2 \mapsto \begin{pmatrix} -\sin\theta \\ \cos\theta \end{pmatrix} = \mathbf{C}_2}, so}
+##{M = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}.}}
+\li{\p{Dilation #{\mathbf{x}' = M\mathbf{x}} with scale factors #{\alpha, \beta, \gamma} along the axes in #{\mathbb{R}^3}:}
+##{M = \begin{pmatrix} \alpha & 0 & 0 \\ 0 & \beta & 0 \\ 0 & 0 & \gamma \end{pmatrix}.}}
+\li{\p{Reflection in the plane perpendicular to #{\mathbf{n}} (a unit vector), with matrix #{H}:}
+##{\mathbf{x}' = H\mathbf{x} = \mathbf{x} - 2(\mathbf{x} \cdot \mathbf{n})\mathbf{n}, \quad x_i' = x_i - 2x_jn_jn_i = (\delta_{ij} - 2n_in_j)x_j,}
+\p{so #{H_{ij} = \delta_{ij} - 2n_in_j}. For example, if #{\mathbf{n} = \frac{1}{\sqrt{3}}(1, 1, 1)^T}, then #{n_in_j = \frac{1}{3}} for all #{i, j}, and}
+##{H = \frac{1}{3}\begin{pmatrix} 1 & -2 & -2 \\ -2 & 1 & -2 \\ -2 & -2 & 1 \end{pmatrix}.}}
+\li{\p{Shear: #{\mathbf{x}' = S\mathbf{x} = \mathbf{x} + \lambda(\mathbf{b} \cdot \mathbf{x})\mathbf{a}}, i.e. #{x_i' = S_{ij}x_j} with #{S_{ij} = \delta_{ij} + \lambda a_ib_j}. For example, in #{\mathbb{R}^2} with #{\mathbf{a} = \begin{pmatrix} 1 \\ 0 \end{pmatrix}} and #{\mathbf{b} = \begin{pmatrix} 0 \\ 1 \end{pmatrix}},}
+##{S = \begin{pmatrix} 1 & \lambda \\ 0 & 1 \end{pmatrix}.}}
+\li{\p{Rotation in #{\mathbb{R}^3} with axis #{\mathbf{n}} and angle #{\theta}: #{\mathbf{x}' = R\mathbf{x}}, #{x_i' = R_{ij}x_j}, where}
+##{R_{ij} = \delta_{ij}\cos\theta + (1 - \cos\theta)n_in_j - (\sin\theta)\varepsilon_{ijk}n_k}
+\p{(see Example Sheet 2).}}
+}

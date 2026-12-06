@@ -7,9 +7,9 @@
 \p{Given a #{\sigma}-algebra #{\mathcal{F}} on #{\Omega}, a function #{\mathbb{P}\colon \mathcal{F} \to [0,1]} is a \em{probability measure} if}
 
 \ul{
-\li{[(P1)] #{\mathbb{P}(A) \ge 0} for all #{A \in \mathcal{F}};}
-\li{[(P2)] #{\mathbb{P}(\Omega) = 1};}
-\li{\p{[(P3)] for all countable collections #{(A_n)_{n\ge1}} of \em{disjoint} events in #{\mathcal{F}},}
+\li{\strong{(P1)} #{\mathbb{P}(A) \ge 0} for all #{A \in \mathcal{F}};}
+\li{\strong{(P2)} #{\mathbb{P}(\Omega) = 1};}
+\li{\p{\strong{(P3)} for all countable collections #{(A_n)_{n\ge1}} of \em{disjoint} events in #{\mathcal{F}},}
 ##{\mathbb{P}\Big(\bigcup_{n\ge1} A_n\Big) = \sum_{n\ge1} \mathbb{P}(A_n).}}
 }
 

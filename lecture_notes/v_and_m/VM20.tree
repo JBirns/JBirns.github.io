@@ -1,0 +1,17 @@
+\title{Bases}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The standard basis for #{\mathbb{R}^n}, consisting of}
+
+##{\mathbf{e}_1 = \begin{pmatrix} 1 \\ 0 \\ \vdots \\ 0 \end{pmatrix}, \; \mathbf{e}_2 = \begin{pmatrix} 0 \\ 1 \\ \vdots \\ 0 \end{pmatrix}, \; \dots, \; \mathbf{e}_n = \begin{pmatrix} 0 \\ \vdots \\ 0 \\ 1 \end{pmatrix},}
+
+\p{is a basis according to the general definition: (1) #{\mathbf{x} = (x_1, \dots, x_n)^T = x_1\mathbf{e}_1 + \dots + x_n\mathbf{e}_n}, so they span; (2) #{\mathbf{x} = \mathbf{0} \iff x_1 = x_2 = \dots = x_n = 0}, so they are linearly independent.}
+
+\p{Many other bases can be chosen. For example, in #{\mathbb{R}^2} we have bases #{\left\lbrace \begin{pmatrix} 1 \\ 0 \end{pmatrix}, \begin{pmatrix} 1 \\ 1 \end{pmatrix}\right\rbrace } and #{\left\lbrace \begin{pmatrix} 1 \\ 1 \end{pmatrix}, \begin{pmatrix} 1 \\ -1 \end{pmatrix}\right\rbrace }, or #{\lbrace \mathbf{a}, \mathbf{b}\rbrace } for any #{\mathbf{a}, \mathbf{b} \in \mathbb{R}^2} with #{\mathbf{a} \not\parallel \mathbf{b}}. In #{\mathbb{R}^3}, #{\lbrace \mathbf{a}, \mathbf{b}, \mathbf{c}\rbrace } is a basis if and only if #{\mathbf{a} \cdot \mathbf{b} \wedge \mathbf{c} \ne 0}.}
+
+\p{Consider the previous example of a plane through #{\mathbf{0}}, a subspace of #{\mathbb{R}^3}: #{\mathbf{n} \cdot \mathbf{r} = 0} with #{\mathbf{n} = (1, 1, 1)^T}. We have the basis #{\lbrace \mathbf{v}_1, \mathbf{v}_2\rbrace } with #{\mathbf{v}_1 = (1, 0, -1)^T}, #{\mathbf{v}_2 = (1, 1, -2)^T}, which is not normalised or orthogonal; but we could choose the orthonormal basis #{\lbrace \mathbf{u}_1, \mathbf{u}_2\rbrace } with}
+
+##{\mathbf{u}_1 = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ -1 \\ 0 \end{pmatrix}, \qquad \mathbf{u}_2 = \frac{1}{\sqrt{6}}\begin{pmatrix} 1 \\ 1 \\ -2 \end{pmatrix}.}

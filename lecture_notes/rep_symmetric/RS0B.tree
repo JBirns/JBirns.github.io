@@ -6,11 +6,11 @@
 
 \p{If #{V} is a complex vector space, we say #{V} is \em{Hermitian} if it has an inner product #{\langle \cdot, \cdot \rangle \colon V \times V \to \mathbb{C}} satisfying}
 
-\ul{
-\li{\strong{(i)} linear in the left input;}
-\li{\strong{(ii)} antilinear in the right input;}
-\li{\strong{(iii)} for all #{v \in V}, #{\langle v, v \rangle \in \mathbb{R}_{\geq 0}}, with #{0} iff #{v = 0};}
-\li{\strong{(iv)} #{\langle v, w \rangle = \overline{\langle w, v \rangle}}.}
+\ol{
+\li{linear in the left input;}
+\li{antilinear in the right input;}
+\li{for all #{v \in V}, #{\langle v, v \rangle \in \mathbb{R}_{\geq 0}}, with #{0} iff #{v = 0};}
+\li{#{\langle v, w \rangle = \overline{\langle w, v \rangle}}.}
 }
 
 \p{A transformation #{T \colon V \to V} is called \em{unitary} if #{\langle Tv, Tw \rangle = \langle v, w \rangle}.}

@@ -6,12 +6,12 @@
 
 \p{To solve (9.4) given (9.5):}
 
-\ul{
-\li{\strong{(i)} Find the characteristic equations (9.3), #{\frac{dx}{ds} = \alpha}, #{\frac{dy}{ds} = \beta}.}
-\li{\p{\strong{(ii)} Parameterise the i.c.s on #{B}:}
+\ol{
+\li{Find the characteristic equations (9.3), #{\frac{dx}{ds} = \alpha}, #{\frac{dy}{ds} = \beta}.}
+\li{\p{Parameterise the i.c.s on #{B}:}
 ##{(x(t), y(t)). \qquad (9.8)}}
-\li{\strong{(iii)} Solve the characteristic equations (9.3) to find #{x = x(s,t)}, #{y = y(s,t)}, subject to the i.c.s (9.8) at #{s = 0}: #{x(0,t) = x(t)}, #{y(0,t) = y(t)}.}
-\li{\strong{(iv)} Solve (9.4) with (9.1), #{\frac{d\phi}{ds} = \alpha\phi_x + \beta\phi_y = 0} (or #{f(s,t)}), i.e. (9.6) #{\phi(s,t) = f(t)} (or solve the ODE in #{s}).}
-\li{\strong{(v)} Invert the relations #{s = s(x,y)}, #{t = t(x,y)}.}
-\li{\strong{(vi)} Change coordinates to obtain (9.7) #{\phi(x,y)}.}
+\li{Solve the characteristic equations (9.3) to find #{x = x(s,t)}, #{y = y(s,t)}, subject to the i.c.s (9.8) at #{s = 0}: #{x(0,t) = x(t)}, #{y(0,t) = y(t)}.}
+\li{Solve (9.4) with (9.1), #{\frac{d\phi}{ds} = \alpha\phi_x + \beta\phi_y = 0} (or #{f(s,t)}), i.e. (9.6) #{\phi(s,t) = f(t)} (or solve the ODE in #{s}).}
+\li{Invert the relations #{s = s(x,y)}, #{t = t(x,y)}.}
+\li{Change coordinates to obtain (9.7) #{\phi(x,y)}.}
 }

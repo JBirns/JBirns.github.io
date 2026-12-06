@@ -4,24 +4,24 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(1)} There exist infinitely many primes #{p} such that #{2p+1} is also prime.}
-\li{\strong{(2)} There exist infinitely many primes #{p} such that one of #{p+2, p+4, p+6, \dots, p+246} is also prime.}
-\li{\strong{(3)} There is always a prime between #{m} and #{2m}, for all #{m \in \mathbb{N}}.}
-\li{\strong{(4)} There is no computer algorithm which will factor an #{n}-digit integer in at most #{n^3} steps.}
-\li{\strong{(5)} Every non-constant polynomial with complex coefficients has a root (in the complex numbers).}
-\li{\strong{(6)} #{m \times n = n \times m} for all #{m, n \in \mathbb{Z}}.}
-\li{\strong{(7)} #{1 + 1 = 2}.}
+\ol{
+\li{There exist infinitely many primes #{p} such that #{2p+1} is also prime.}
+\li{There exist infinitely many primes #{p} such that one of #{p+2, p+4, p+6, \dots, p+246} is also prime.}
+\li{There is always a prime between #{m} and #{2m}, for all #{m \in \mathbb{N}}.}
+\li{There is no computer algorithm which will factor an #{n}-digit integer in at most #{n^3} steps.}
+\li{Every non-constant polynomial with complex coefficients has a root (in the complex numbers).}
+\li{#{m \times n = n \times m} for all #{m, n \in \mathbb{Z}}.}
+\li{#{1 + 1 = 2}.}
 }
 
 \p{Remarks:}
 
-\ul{
-\li{\strong{(1)} No-one knows if it’s true.}
-\li{\strong{(2)} Was proved in 2014.}
-\li{\strong{(3)} True, but not obvious.}
-\li{\strong{(4)} Would be a disaster if false!}
-\li{\strong{(5)} The fundamental theorem of algebra.}
-\li{\strong{(6)} Worth thinking about…}
-\li{\strong{(7)} Does it need proving?}
+\ol{
+\li{No-one knows if it’s true.}
+\li{Was proved in 2014.}
+\li{True, but not obvious.}
+\li{Would be a disaster if false!}
+\li{The fundamental theorem of algebra.}
+\li{Worth thinking about…}
+\li{Does it need proving?}
 }

@@ -6,10 +6,10 @@
 
 \p{Let #{A \in M_n(F)}.}
 
-\ul{
-\li{\p{\strong{(i)} Expansion with respect to the #{j}th column: pick #{1 \leq j \leq n}; then}
+\ol{
+\li{\p{Expansion with respect to the #{j}th column: pick #{1 \leq j \leq n}; then}
 ##{\det A = \sum_{i=1}^n (-1)^{i+j}a_{ij}\det A_{\hat{i}\hat{j}}.}}
-\li{\p{\strong{(ii)} Expansion with respect to the #{i}th row: pick #{1 \leq i \leq n}; then}
+\li{\p{Expansion with respect to the #{i}th row: pick #{1 \leq i \leq n}; then}
 ##{\det A = \sum_{j=1}^n (-1)^{i+j}a_{ij}\det A_{\hat{i}\hat{j}}.}}
 }
 

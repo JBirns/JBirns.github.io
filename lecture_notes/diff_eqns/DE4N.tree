@@ -5,9 +5,9 @@
 
 \p{Consider a family of functions #{D(t; \varepsilon)} with}
 
-\ul{
-\li{\strong{(i)} #{\lim_{\varepsilon \to 0} D(t; \varepsilon) = 0} for all #{t \neq 0};}
-\li{\strong{(ii)} #{\int_{-\infty}^\infty D(t; \varepsilon)\,dt = 1}.}
+\ol{
+\li{#{\lim_{\varepsilon \to 0} D(t; \varepsilon) = 0} for all #{t \neq 0};}
+\li{#{\int_{-\infty}^\infty D(t; \varepsilon)\,dt = 1}.}
 }
 
 \p{The impulsive force considered earlier is #{F(t) = I\,D(t - T; \varepsilon)}.}

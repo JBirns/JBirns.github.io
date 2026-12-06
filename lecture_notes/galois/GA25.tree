@@ -6,7 +6,7 @@
 
 \p{Let #{L/K} be a field extension.}
 
-\ul{
-\li{\strong{(i)} #{\alpha \in L} is \em{separable} over #{K} if it is algebraic over #{K} and its minimal polynomial is separable.}
-\li{\strong{(ii)} #{L/K} is \em{separable} if every #{\alpha \in L} is separable over #{K}. (In particular, #{L/K} is algebraic.)}
+\ol{
+\li{#{\alpha \in L} is \em{separable} over #{K} if it is algebraic over #{K} and its minimal polynomial is separable.}
+\li{#{L/K} is \em{separable} if every #{\alpha \in L} is separable over #{K}. (In particular, #{L/K} is algebraic.)}
 }

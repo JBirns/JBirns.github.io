@@ -1,0 +1,15 @@
+\title{Eigenspace and multiplicities}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For an eigenvalue #{\lambda} of a matrix #{A}, define the \em{eigenspace}}
+
+##{E_\lambda = \lbrace \mathbf{v} : A\mathbf{v} = \lambda\mathbf{v}\rbrace  = \operatorname{Ker}(A - \lambda I);}
+
+\p{the \em{geometric multiplicity}}
+
+##{m_\lambda = \dim E_\lambda = \operatorname{null}(A - \lambda I),}
+
+\p{the number of linearly independent eigenvectors with eigenvalue #{\lambda}; and the \em{algebraic multiplicity} #{M_\lambda}, the multiplicity of #{\lambda} as a root of #{\chi_A}, i.e. #{\chi_A(t) = (t - \lambda)^{M_\lambda}f(t)} with #{f(\lambda) \ne 0}.}

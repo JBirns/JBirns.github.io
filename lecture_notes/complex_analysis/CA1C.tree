@@ -4,7 +4,7 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(i)} Holomorphic functions have derivatives of all orders, which are holomorphic.}
-\li{\strong{(ii)} “Analytic” #{=} has a power series representation on a disc in the domain. So holomorphic #{\iff} analytic.}
+\ol{
+\li{Holomorphic functions have derivatives of all orders, which are holomorphic.}
+\li{“Analytic” #{=} has a power series representation on a disc in the domain. So holomorphic #{\iff} analytic.}
 }

@@ -4,9 +4,9 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(1)} Note that for an increasing sequence to converge, we only need to know that it is bounded above.}
-\li{\strong{(2)} The sequence #{(a_n)} with #{a_n = n} is increasing but not bounded (and in fact, it diverges).}
-\li{\strong{(3)} \ref{NS3N} is in fact equivalent to the least upper bound axiom.}
-\li{\strong{(4)} We can show that every sequence has a monotonic subsequence.}
+\ol{
+\li{Note that for an increasing sequence to converge, we only need to know that it is bounded above.}
+\li{The sequence #{(a_n)} with #{a_n = n} is increasing but not bounded (and in fact, it diverges).}
+\li{\ref{NS3N} is in fact equivalent to the least upper bound axiom.}
+\li{We can show that every sequence has a monotonic subsequence.}
 }

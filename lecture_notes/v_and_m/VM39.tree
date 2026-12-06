@@ -1,0 +1,13 @@
+\title{Decomposing a square matrix}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We previously decomposed #{M = S + A} into symmetric and antisymmetric parts. Let}
+
+##{T = S - \tfrac{1}{n}\operatorname{tr}(S)I, \quad \text{or} \quad T_{ij} = S_{ij} - \tfrac{1}{n}\operatorname{tr}(S)\delta_{ij}.}
+
+\p{Then #{T_{ii} = \operatorname{tr}(T) = 0}; and note #{\operatorname{tr}(M) = \operatorname{tr}(S)} and #{\operatorname{tr}(A) = 0}. So}
+
+##{M = \underbrace{T}_{\text{symmetric, traceless}} + \underbrace{A}_{\text{antisymmetric part}} + \underbrace{\tfrac{1}{n}\operatorname{tr}(M)I}_{\text{pure trace}}.}

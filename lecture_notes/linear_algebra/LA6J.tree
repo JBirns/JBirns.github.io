@@ -12,9 +12,9 @@
 
 \p{Diagonalise: two ways.}
 
-\ul{
-\li{\strong{1.} Follow the proof of diagonalisation #{\leadsto} algorithm.}
-\li{\p{\strong{2.} Complete the square:}
+\ol{
+\li{Follow the proof of diagonalisation #{\leadsto} algorithm.}
+\li{\p{Complete the square:}
 ##{\begin{aligned}
 Q(x_1, x_2, x_3) &= x_1^2 + x_2^2 + 2x_3^2 + 2x_1x_2 + 2x_1x_3 - 2x_2x_3 \\
 &= (x_1 + x_2 + x_3)^2 + x_3^2 - 4x_2x_3 \\

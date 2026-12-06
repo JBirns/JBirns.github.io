@@ -4,11 +4,11 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(i)} The irreps of #{S_n} #{\longleftrightarrow} partitions. Write #{S^\lambda} for the irrep corresponding to #{\lambda}.}
-\li{\strong{(ii)} For any #{\lambda \vdash n}, #{\mu \vdash m} with #{m \leq n}, #{S^\mu} appears in #{\operatorname{Res}^{S_n}_{S_m}S^\lambda} iff #{\mu} can be obtained from #{\lambda} by removing #{n - m} boxes (legally). Moreover, the number of such copies is precisely the number of (legal) ways to remove these boxes.}
-\li{\strong{(iii)} #{\dim S^\lambda = \#\text{SYT on } \lambda}.}
-\li{\strong{(iv)} For any #{\lambda, \mu} as before, #{S^\lambda} appears in the induction #{\operatorname{Ind}^{S_n}_{S_m}S^\mu} #{\iff} #{\lambda} is obtained from #{\mu} by adding #{n - m} boxes (legally).}
+\ol{
+\li{The irreps of #{S_n} #{\longleftrightarrow} partitions. Write #{S^\lambda} for the irrep corresponding to #{\lambda}.}
+\li{For any #{\lambda \vdash n}, #{\mu \vdash m} with #{m \leq n}, #{S^\mu} appears in #{\operatorname{Res}^{S_n}_{S_m}S^\lambda} iff #{\mu} can be obtained from #{\lambda} by removing #{n - m} boxes (legally). Moreover, the number of such copies is precisely the number of (legal) ways to remove these boxes.}
+\li{#{\dim S^\lambda = \#\text{SYT on } \lambda}.}
+\li{For any #{\lambda, \mu} as before, #{S^\lambda} appears in the induction #{\operatorname{Ind}^{S_n}_{S_m}S^\mu} #{\iff} #{\lambda} is obtained from #{\mu} by adding #{n - m} boxes (legally).}
 }
 
 \proof{

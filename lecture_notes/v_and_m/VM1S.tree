@@ -1,0 +1,9 @@
+\title{Linear combinations and span}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For vectors #{\mathbf{v}_1, \mathbf{v}_2, \dots, \mathbf{v}_r \in V} we can form a \em{linear combination} #{\lambda_1\mathbf{v}_1 + \lambda_2\mathbf{v}_2 + \dots + \lambda_r\mathbf{v}_r \in V} for any #{\lambda_i \in \mathbb{R}}; the \em{span} is defined as}
+
+##{\operatorname{span}\lbrace \mathbf{v}_1, \mathbf{v}_2, \dots, \mathbf{v}_r\rbrace  = \Big\lbrace \sum_i \lambda_i\mathbf{v}_i : \lambda_i \in \mathbb{R}\Big\rbrace .}

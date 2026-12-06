@@ -1,0 +1,17 @@
+\title{Principal axes}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{From the spectral theorem (\ref{VM4W}), #{P^TAP = D = \operatorname{diag}(\lambda_1, \dots, \lambda_n)}, where the #{\lambda_i} are the eigenvalues of #{A} and #{P} is orthogonal with columns #{\mathbf{u}_i} orthonormal eigenvectors. Let #{\mathbf{x}' = P^T\mathbf{x}}, or #{\mathbf{x} = P\mathbf{x}'}. Then}
+
+##{\mathcal{F}(\mathbf{x}) = \mathbf{x}^TA\mathbf{x} = (P\mathbf{x}')^TA(P\mathbf{x}') = (\mathbf{x}')^TP^TAP\mathbf{x}'}
+
+##{= (\mathbf{x}')^TD\mathbf{x}' = \sum_i \lambda_ix_i'^2 = \lambda_1x_1'^2 + \dots + \lambda_nx_n'^2.}
+
+\p{#{\mathcal{F}} has been \em{diagonalised}. Now #{\mathbf{x}' = x_1'\mathbf{e}_1 + \dots + x_n'\mathbf{e}_n}, and}
+
+##{\mathbf{x} = x_1\mathbf{e}_1 + \dots + x_n\mathbf{e}_n = x_1'\mathbf{u}_1 + \dots + x_n'\mathbf{u}_n,}
+
+\p{since #{x_i' = \mathbf{u}_i \cdot \mathbf{x} \iff \mathbf{x}' = P^T\mathbf{x}}. Thus the #{x_i'} are coordinates with respect to new axes given by the orthonormal basis vectors #{\mathbf{u}_i}, and these are called the \em{principal axes} of #{\mathcal{F}}. The relation to the original axes along the standard basis vectors, with coordinates #{x_i}, is given by an orthogonal transformation: #{|\mathbf{x}|^2 = x_ix_i = x_i'x_i'}.}

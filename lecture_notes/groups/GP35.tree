@@ -39,11 +39,11 @@
 
 \p{Recall if #{A \in M_n(\mathbb{R})}, #{A^T} is defined by #{(A^T)_{ij} = A_{ji}}, i.e. the #{ij}th entry of #{A^T} is the #{ji}th entry of #{A}. E.g. #{A = \begin{pmatrix} 2 & 4 \\ 3 & 5 \end{pmatrix}}, #{A^T = \begin{pmatrix} 2 & 3 \\ 4 & 5 \end{pmatrix}}. Note:}
 
-\ul{
-\li{\strong{(i)} #{(AB)^T = B^TA^T}: #{[(AB)^T]_{ij} = (AB)_{ji} = A_{jk}B_{ki}} and #{[B^TA^T]_{ij} = B^T_{ik}A^T_{kj} = B_{ki}A_{jk}}.}
-\li{\strong{(ii)} #{AA^T = I \iff A^TA = I}: (#{\implies}) #{A^TA = A^{-1}(AA^T)A = A^{-1}A = I}.}
-\li{\strong{(iii)} #{(A^T)^{-1} = (A^{-1})^T}, since #{I_n = (AA^{-1})^T = (A^{-1})^TA^T}.}
-\li{\strong{(iv)} #{\det(A^T) = \det A}.}
+\ol{
+\li{#{(AB)^T = B^TA^T}: #{[(AB)^T]_{ij} = (AB)_{ji} = A_{jk}B_{ki}} and #{[B^TA^T]_{ij} = B^T_{ik}A^T_{kj} = B_{ki}A_{jk}}.}
+\li{#{AA^T = I \iff A^TA = I}: (#{\implies}) #{A^TA = A^{-1}(AA^T)A = A^{-1}A = I}.}
+\li{#{(A^T)^{-1} = (A^{-1})^T}, since #{I_n = (AA^{-1})^T = (A^{-1})^TA^T}.}
+\li{#{\det(A^T) = \det A}.}
 }
 
 \p{Define #{O_n(\mathbb{R}) = \lbrace A \in M_n(\mathbb{R}) : A^TA = I\rbrace }, so the columns of #{A} form an orthonormal basis for #{\mathbb{R}^n}.}
@@ -62,7 +62,7 @@
 
 \transclude{GP3E}
 
-\p{Note by (ii), if #{\lambda} is an eigenvalue of #{A}, #{A\mathbf{x} = \lambda\mathbf{x}}, then #{|\lambda\mathbf{x}| = |\mathbf{x}|}, i.e. #{|\lambda| = 1}.}
+\p{Note by (2), if #{\lambda} is an eigenvalue of #{A}, #{A\mathbf{x} = \lambda\mathbf{x}}, then #{|\lambda\mathbf{x}| = |\mathbf{x}|}, i.e. #{|\lambda| = 1}.}
 
 \p{\strong{In 2D}}
 

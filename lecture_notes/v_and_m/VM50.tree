@@ -1,0 +1,11 @@
+\title{Quadratic form}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In general, a \em{quadratic form} is a function #{\mathcal{F}\colon \mathbb{R}^n \to \mathbb{R}} given by}
+
+##{\mathcal{F}(\mathbf{x}) = \mathbf{x}^TA\mathbf{x} = x_iA_{ij}x_j,}
+
+\p{where #{A} is a real symmetric matrix.}

@@ -1,0 +1,11 @@
+\title{Scalar product}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Given #{\mathbf{a}} and #{\mathbf{b}}, let #{\theta} be the angle between them. Then}
+
+##{\mathbf{a} \cdot \mathbf{b} = |\mathbf{a}||\mathbf{b}|\cos\theta}
+
+\p{is the \em{scalar}, \em{dot} or \em{inner product}. (#{\theta} is defined unless #{|\mathbf{a}|} or #{|\mathbf{b}| = 0}, and then #{\mathbf{a} \cdot \mathbf{b} = 0}.)}

@@ -6,12 +6,12 @@
 
 \p{Let #{f, g} be bounded and integrable on #{[a, b]}.}
 
-\ul{
-\li{\strong{(1)} If #{f \le g} on #{[a, b]}, then #{\int_a^b f \le \int_a^b g}.}
-\li{\strong{(2)} #{f + g} is integrable on #{[a, b]} and #{\int_a^b (f + g) = \int_a^b f + \int_a^b g}.}
-\li{\strong{(3)} For any constant #{k}, #{kf} is integrable and #{\int_a^b kf = k\int_a^b f}.}
-\li{\strong{(4)} #{|f|} is integrable and #{\left|\int_a^b f\right| \le \int_a^b |f|}.}
-\li{\strong{(5)} The product #{fg} is integrable.}
+\ol{
+\li{If #{f \le g} on #{[a, b]}, then #{\int_a^b f \le \int_a^b g}.}
+\li{#{f + g} is integrable on #{[a, b]} and #{\int_a^b (f + g) = \int_a^b f + \int_a^b g}.}
+\li{For any constant #{k}, #{kf} is integrable and #{\int_a^b kf = k\int_a^b f}.}
+\li{#{|f|} is integrable and #{\left|\int_a^b f\right| \le \int_a^b |f|}.}
+\li{The product #{fg} is integrable.}
 }
 
 \proof{

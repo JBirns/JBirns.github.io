@@ -1,0 +1,13 @@
+\title{Component form of the vector product}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\mathbf{e}_1, \mathbf{e}_2, \mathbf{e}_3} be an orthonormal basis as before, and assume in addition}
+
+##{\mathbf{e}_1 \wedge \mathbf{e}_2 = \mathbf{e}_3 = -\mathbf{e}_2 \wedge \mathbf{e}_1, \quad \mathbf{e}_2 \wedge \mathbf{e}_3 = \mathbf{e}_1 = -\mathbf{e}_3 \wedge \mathbf{e}_2, \quad \mathbf{e}_3 \wedge \mathbf{e}_1 = \mathbf{e}_2 = -\mathbf{e}_1 \wedge \mathbf{e}_3}
+
+\p{(all these equalities follow from any one of them). This is called a \em{right-handed orthonormal basis}. Then for #{\mathbf{a} = \sum_i a_i\mathbf{e}_i} and #{\mathbf{b} = \sum_j b_j\mathbf{e}_j},}
+
+##{\mathbf{a} \wedge \mathbf{b} = (a_2b_3 - a_3b_2)\mathbf{e}_1 + (a_3b_1 - a_1b_3)\mathbf{e}_2 + (a_1b_2 - a_2b_1)\mathbf{e}_3.}

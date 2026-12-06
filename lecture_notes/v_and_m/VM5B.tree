@@ -1,0 +1,11 @@
+\title{Reading off matrices}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{The definition of the matrix #{A} for #{T\colon V \to W} with respect to bases #{\lbrace \mathbf{e}_i\rbrace } and #{\lbrace \mathbf{f}_a\rbrace } can be expressed: column #{i} of #{A} consists of the components of #{T(\mathbf{e}_i)} with respect to the basis #{\lbrace \mathbf{f}_a\rbrace }. (For #{T\colon \mathbb{R}^n \to \mathbb{R}^m} with standard bases, the columns are the images of the standard basis vectors.) Similarly, the definitions of #{P} and #{Q} say: the columns consist of the components of the new basis vectors with respect to the old. This is a good way to recall how to set this up; the alternative is to work from the definitions.}
+\li{With #{V = W} and the same bases, #{\mathbf{e}_i = \mathbf{f}_i} and #{\mathbf{e}_i' = \mathbf{f}_i'}, we have #{P = Q} and #{A' = P^{-1}AP}. Matrices representing the same linear map with respect to different bases are similar. Conversely, if #{A} and #{A'} are similar, then we can regard them as representing the same linear map, with #{P} defining a change of basis. In \ref{VM4T} we observed #{\operatorname{tr}(A') = \operatorname{tr}(A)}, #{\det(A') = \det(A)} and #{\chi_{A'}(t) = \chi_A(t)}, so these are properties of the linear map.}
+\li{#{V = W = \mathbb{R}^n} or #{\mathbb{C}^n}, with #{\mathbf{e}_i} the standard basis: a matrix #{A} is diagonalisable iff there exists a basis of eigenvectors #{\mathbf{e}_i' = \mathbf{v}_i} with #{A\mathbf{v}_i = \lambda_i\mathbf{v}_i}, and then #{A' = P^{-1}AP = D = \operatorname{diag}(\lambda_1, \dots, \lambda_n)}, with #{\mathbf{v}_i = \sum_j \mathbf{e}_jP_{ji}}: the eigenvectors are the columns of #{P}. Specialising further, #{A^\dagger = A} implies there exists a basis of orthonormal eigenvectors #{\mathbf{e}_i' = \mathbf{u}_i}, and #{P^\dagger = P^{-1}}.}
+}

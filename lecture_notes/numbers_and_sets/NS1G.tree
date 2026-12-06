@@ -4,7 +4,7 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(1)} Similarly, #{p \mid a_1a_2\cdots a_n \implies p \mid a_i} for some #{i = 1,\dots,n}. Indeed, \ref{NS1F} tells us that if #{p \mid a_1a_2\cdots a_n}, then #{p \mid a_1} or #{p \mid a_2\cdots a_n}. Proceed by induction on the number of terms in the product.}
-\li{\strong{(2)} We do need #{p} prime.}
+\ol{
+\li{Similarly, #{p \mid a_1a_2\cdots a_n \implies p \mid a_i} for some #{i = 1,\dots,n}. Indeed, \ref{NS1F} tells us that if #{p \mid a_1a_2\cdots a_n}, then #{p \mid a_1} or #{p \mid a_2\cdots a_n}. Proceed by induction on the number of terms in the product.}
+\li{We do need #{p} prime.}
 }

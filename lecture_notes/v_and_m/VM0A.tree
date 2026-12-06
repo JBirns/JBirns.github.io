@@ -1,0 +1,11 @@
+\title{Fundamental theorem of algebra}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A polynomial of degree #{n} with coefficients in #{\mathbb{C}} can be written as a product of #{n} linear factors:}
+
+##{p(z) = c_nz^n + \dots + c_1z + c_0 = c_n(z - \alpha_1)\cdots(z - \alpha_n), \quad c_i \in \mathbb{C},\; c_n \ne 0,\; \alpha_i \in \mathbb{C}.}
+
+\p{Hence #{p(z) = 0} has at least one root, and #{n} roots counted with multiplicity.}

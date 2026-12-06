@@ -6,16 +6,16 @@
 
 \p{The following are equivalent:}
 
-\ul{
-\li{\strong{(1)} [(i)] #{X} is countable;}
-\li{\strong{(2)} [(ii)] there exists an injection #{X \to \mathbb{N}};}
-\li{\strong{(3)} [(iii)] #{X = \varnothing} or there is a surjection #{\mathbb{N} \to X}.}
+\ol{
+\li{#{X} is countable;}
+\li{there exists an injection #{X \to \mathbb{N}};}
+\li{#{X = \varnothing} or there is a surjection #{\mathbb{N} \to X}.}
 }
 
 \proof{
-\p{Plainly (i) #{\implies} (ii), for if #{X} is finite, it obviously injects into #{\mathbb{N}}, and if #{X} bijects with #{\mathbb{N}} (infinite case) then it certainly injects into #{\mathbb{N}}.}
+\p{Plainly (1) #{\implies} (2), for if #{X} is finite, it obviously injects into #{\mathbb{N}}, and if #{X} bijects with #{\mathbb{N}} (infinite case) then it certainly injects into #{\mathbb{N}}.}
 
-\p{Conversely, if there is an injection #{f\colon X \to \mathbb{N}}, then #{f} is a bijection between #{X} and #{S = f(X)}. If #{S} is finite, then so is #{X}. If #{S} is infinite, then by \ref{NS65} there is a bijection #{g\colon S \to \mathbb{N}}, and thus #{X \xrightarrow{f} S = f(X) \xrightarrow{g} \mathbb{N}} is a bijection. So (ii) #{\implies} (i).}
+\p{Conversely, if there is an injection #{f\colon X \to \mathbb{N}}, then #{f} is a bijection between #{X} and #{S = f(X)}. If #{S} is finite, then so is #{X}. If #{S} is infinite, then by \ref{NS65} there is a bijection #{g\colon S \to \mathbb{N}}, and thus #{X \xrightarrow{f} S = f(X) \xrightarrow{g} \mathbb{N}} is a bijection. So (2) #{\implies} (1).}
 
-\p{Plainly (i) #{\implies} (iii). If #{X \ne \varnothing} and there is a surjection #{f\colon \mathbb{N} \to X}, define #{g\colon X \to \mathbb{N}}, #{a \mapsto \min f^{-1}(\lbrace a\rbrace )}, which exists by WOP. #{g} is injective, so by (ii) #{\implies} (i), #{X} is countable, i.e. (iii) #{\implies} (i).}
+\p{Plainly (1) #{\implies} (3). If #{X \ne \varnothing} and there is a surjection #{f\colon \mathbb{N} \to X}, define #{g\colon X \to \mathbb{N}}, #{a \mapsto \min f^{-1}(\lbrace a\rbrace )}, which exists by WOP. #{g} is injective, so by (2) #{\implies} (1), #{X} is countable, i.e. (3) #{\implies} (1).}
 }

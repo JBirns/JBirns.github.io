@@ -64,10 +64,10 @@
 
 \p{i.e. #{\Phi(A)} and #{\Phi(B)} are conjugate in #{\mathcal{M}}. Use our knowledge of conjugacy classes in #{GL_2(\mathbb{C})} (\ref{GP3C}):}
 
-\ul{
-\li{\strong{(i)} #{\begin{pmatrix} \lambda & 0 \\ 0 & \mu \end{pmatrix}}, #{\lambda \neq \mu}, #{\lambda \neq 0 \neq \mu}: #{\Phi\left(\begin{pmatrix} \lambda & 0 \\ 0 & \mu \end{pmatrix}\right) = f}, #{f(z) = \nu z} with #{\nu = \lambda /\mu \neq 0, 1}.}
-\li{\strong{(ii)} #{\begin{pmatrix} \lambda & 0 \\ 0 & \lambda \end{pmatrix}}, #{\lambda \neq 0}: #{\Phi\left(\begin{pmatrix} \lambda & 0 \\ 0 & \lambda \end{pmatrix}\right) = \mathrm{id}}.}
-\li{\p{\strong{(iii)} #{\begin{pmatrix} \lambda & 1 \\ 0 & \lambda \end{pmatrix}}, #{\lambda \neq 0}: #{\Phi\left(\begin{pmatrix} \lambda & 1 \\ 0 & \lambda \end{pmatrix}\right) = f}, #{f(z) = \frac{\lambda z + 1}{\lambda} = z + \frac{1}{\lambda}}, i.e. #{f = \Phi\left(\begin{pmatrix} 1 & \frac{1}{\lambda} \\ 0 & 1 \end{pmatrix}\right)}. And #{\begin{pmatrix} 1 & \frac{1}{\lambda} \\ 0 & 1 \end{pmatrix}} is conjugate to #{\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}} via}
+\ol{
+\li{#{\begin{pmatrix} \lambda & 0 \\ 0 & \mu \end{pmatrix}}, #{\lambda \neq \mu}, #{\lambda \neq 0 \neq \mu}: #{\Phi\left(\begin{pmatrix} \lambda & 0 \\ 0 & \mu \end{pmatrix}\right) = f}, #{f(z) = \nu z} with #{\nu = \lambda /\mu \neq 0, 1}.}
+\li{#{\begin{pmatrix} \lambda & 0 \\ 0 & \lambda \end{pmatrix}}, #{\lambda \neq 0}: #{\Phi\left(\begin{pmatrix} \lambda & 0 \\ 0 & \lambda \end{pmatrix}\right) = \mathrm{id}}.}
+\li{\p{#{\begin{pmatrix} \lambda & 1 \\ 0 & \lambda \end{pmatrix}}, #{\lambda \neq 0}: #{\Phi\left(\begin{pmatrix} \lambda & 1 \\ 0 & \lambda \end{pmatrix}\right) = f}, #{f(z) = \frac{\lambda z + 1}{\lambda} = z + \frac{1}{\lambda}}, i.e. #{f = \Phi\left(\begin{pmatrix} 1 & \frac{1}{\lambda} \\ 0 & 1 \end{pmatrix}\right)}. And #{\begin{pmatrix} 1 & \frac{1}{\lambda} \\ 0 & 1 \end{pmatrix}} is conjugate to #{\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}} via}
 ##{\begin{pmatrix} \lambda & 0 \\ 0 & 1 \end{pmatrix}\begin{pmatrix} 1 & \frac{1}{\lambda} \\ 0 & 1 \end{pmatrix}\begin{pmatrix} \frac{1}{\lambda} & 0 \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}.}
 \p{So #{f} is conjugate to #{g} where #{g(z) = z + 1}.}}
 }

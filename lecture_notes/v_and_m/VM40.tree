@@ -1,0 +1,17 @@
+\title{Using row and column operations}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{A = \begin{pmatrix} 1 & 1 & a \\ a & 1 & 1 \\ 1 & a & 1 \end{pmatrix}}, #{a \in \mathbb{C}}. Applying #{\mathbf{C}_1 \mapsto \mathbf{C}_1 - \mathbf{C}_3},}
+
+##{\det A = \begin{vmatrix} 1 - a & 1 & a \\ a - 1 & 1 & 1 \\ 0 & a & 1 \end{vmatrix} = (1 - a)\begin{vmatrix} 1 & 1 & a \\ -1 & 1 & 1 \\ 0 & a & 1 \end{vmatrix}.}
+
+\p{Then #{\mathbf{C}_2 \mapsto \mathbf{C}_2 - \mathbf{C}_3}:}
+
+##{\det A = (1 - a)\begin{vmatrix} 1 & 1 - a & a \\ -1 & 0 & 1 \\ 0 & a - 1 & 1 \end{vmatrix} = (1 - a)^2\begin{vmatrix} 1 & 1 & a \\ -1 & 0 & 1 \\ 0 & -1 & 1 \end{vmatrix}.}
+
+\p{Then #{\mathbf{R}_1 \mapsto \mathbf{R}_1 + \mathbf{R}_2 + \mathbf{R}_3}:}
+
+##{\det A = (1 - a)^2\begin{vmatrix} 0 & 0 & a + 2 \\ -1 & 0 & 1 \\ 0 & -1 & 1 \end{vmatrix} = (1 - a)^2(a + 2)\begin{vmatrix} -1 & 0 \\ 0 & -1 \end{vmatrix} = (1 - a)^2(a + 2).}

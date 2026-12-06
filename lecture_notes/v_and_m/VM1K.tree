@@ -1,0 +1,86 @@
+\title{Vectors in General; #{\mathbb{R}^n} and #{\mathbb{C}^n}}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\strong{Vectors in #{\mathbb{R}^n}}}
+
+\p{\strong{Definitions}}
+
+\p{If we regard vectors as sets of components, it is easy to generalise from #{3} to #{n} dimensions.}
+
+\transclude{VM1L}
+
+\transclude{VM1M}
+
+\transclude{VM1N}
+
+\p{\strong{Cauchy–Schwarz and Triangle Inequalities}}
+
+\transclude{VM1O}
+
+\transclude{VM1P}
+
+\transclude{VM1Q}
+
+\p{\strong{Comments}}
+
+\p{The inner product on #{\mathbb{R}^n} is #{\mathbf{a} \cdot \mathbf{b} = \delta_{ij}a_ib_j} (summation convention, with #{i, j = 1, \dots, n}). This component definition matches the geometrical definition for #{n = 3} (see the scalar product in three dimensions).}
+
+\p{In #{\mathbb{R}^3} we also have a cross product with component definition #{(\mathbf{a} \wedge \mathbf{b})_i = \varepsilon_{ijk}a_jb_k}. In #{\mathbb{R}^n} we have #{\varepsilon_{ij\ldots l}} with #{n} indices, totally antisymmetric (see the chapter on determinants). We cannot use this to define a vector-valued product except in #{n = 3}. But in #{\mathbb{R}^2} we have #{\varepsilon_{ij}} with #{\varepsilon_{12} = -\varepsilon_{21} = 1}, and can use this to define an additional scalar cross product in 2D:}
+
+##{[\mathbf{a}, \mathbf{b}] = \varepsilon_{ij}a_ib_j = a_1b_2 - a_2b_1 \quad \text{for } \mathbf{a}, \mathbf{b} \in \mathbb{R}^2.}
+
+\p{Geometrically, this gives the (signed) area of a parallelogram, #{[\mathbf{a}, \mathbf{b}] = |\mathbf{a}||\mathbf{b}|\sin\theta}. Compare with #{[\mathbf{a}, \mathbf{b}, \mathbf{c}] = \mathbf{a} \cdot \mathbf{b} \wedge \mathbf{c} = \varepsilon_{ijk}a_ib_jc_k} (the signed volume of a parallelepiped).}
+
+\p{\strong{Vector Spaces}}
+
+\p{\strong{Axioms, Span, Subspaces}}
+
+\transclude{VM1R}
+
+\transclude{VM1S}
+
+\transclude{VM1T}
+
+\transclude{VM1U}
+
+\p{\strong{Linear Dependence and Independence}}
+
+\transclude{VM1V}
+
+\transclude{VM1W}
+
+\p{\strong{Inner Product}}
+
+\transclude{VM1X}
+
+\transclude{VM1Y}
+
+\p{\strong{Bases and Dimension}}
+
+\transclude{VM1Z}
+
+\transclude{VM20}
+
+\transclude{VM21}
+
+\transclude{VM22}
+
+\transclude{VM23}
+
+\transclude{VM24}
+
+\p{\strong{Vectors in #{\mathbb{C}^n}}}
+
+\p{\strong{Definitions}}
+
+\transclude{VM25}
+
+\transclude{VM26}
+
+\p{\strong{Inner Product}}
+
+\transclude{VM27}
+
+\transclude{VM28}

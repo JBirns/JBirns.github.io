@@ -29,9 +29,9 @@
 
 \p{Note:}
 
-\ul{
-\li{\strong{1.} If #{T \subseteq T'}, then the weight of #{T} is #{\leq \varepsilon /4}.}
-\li{\strong{2.} The only way that it is possible for #{T' \subseteq T} is if none of our samples landed inside #{T'}.}
+\ol{
+\li{If #{T \subseteq T'}, then the weight of #{T} is #{\leq \varepsilon /4}.}
+\li{The only way that it is possible for #{T' \subseteq T} is if none of our samples landed inside #{T'}.}
 }
 
 \p{Thus,}

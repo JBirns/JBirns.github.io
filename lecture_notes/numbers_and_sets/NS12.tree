@@ -6,9 +6,9 @@
 
 \p{Given #{a, b \in \mathbb{N}}, a natural number #{c} is the \em{highest common factor} (hcf), or \em{greatest common divisor} (gcd), of #{a} and #{b} if:}
 
-\ul{
-\li{[(i)] #{c \mid a} and #{c \mid b} (“#{c} is a common divisor of #{a} and #{b}”);}
-\li{[(ii)] #{d \mid a} and #{d \mid b \implies d \mid c} (“every common factor of #{a} and #{b} divides #{c}”).}
+\ol{
+\li{#{c \mid a} and #{c \mid b} (“#{c} is a common divisor of #{a} and #{b}”);}
+\li{#{d \mid a} and #{d \mid b \implies d \mid c} (“every common factor of #{a} and #{b} divides #{c}”).}
 }
 
 \p{We write “#{c = \operatorname{hcf}(a,b)}” or “#{c = \gcd(a,b)}” or “#{c = (a,b)}”.}

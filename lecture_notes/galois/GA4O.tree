@@ -6,14 +6,14 @@
 
 \p{A relation #{\leq} on a set #{S} is a \em{partial order} if for all #{x, y, z \in S}:}
 
-\ul{
-\li{\strong{(i)} #{x \leq x};}
-\li{\strong{(ii)} if #{x \leq y}, #{y \leq z} then #{x \leq z};}
-\li{\strong{(iii)} if #{x \leq y}, #{y \leq x} then #{x = y}.}
+\ol{
+\li{#{x \leq x};}
+\li{if #{x \leq y}, #{y \leq z} then #{x \leq z};}
+\li{if #{x \leq y}, #{y \leq x} then #{x = y}.}
 }
 
 \p{#{(S, \leq)} is called a \em{partially ordered set} (\em{poset}). The set is \em{totally ordered} if moreover, for all #{x, y \in S}:}
 
 \ul{
-\li{\strong{(iv)} #{x \leq y} or #{y \leq x}.}
+\li{\strong{(4)} #{x \leq y} or #{y \leq x}.}
 }

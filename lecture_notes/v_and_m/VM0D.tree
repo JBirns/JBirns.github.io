@@ -1,0 +1,9 @@
+\title{Alternate form of the triangle inequality}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\em{(10/10/21.)} Replacing #{z_2} by #{z_2 - z_1} and rearranging, we get #{|z_2 - z_1| \ge |z_2| - |z_1|}, or #{|z_2 - z_1| \ge |z_1| - |z_2|}. So}
+
+##{|z_2 - z_1| \ge \big||z_2| - |z_1|\big|.}

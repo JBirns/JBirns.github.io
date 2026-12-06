@@ -11,7 +11,7 @@
 
 ##{G = \bigsqcup_{\text{distinct conjugacy classes}} \operatorname{ccl}_G(x)}
 
-\p{(\ref{GP2H}). By the Orbit–Stabiliser Theorem, #{|\operatorname{ccl}_G(x)|} divides #{|G| = p^n}. Either #{|\operatorname{ccl}_G(x)| = 1} or #{p \mid |\operatorname{ccl}_G(x)|}. So by \ref{GP2Q}(iv),}
+\p{(\ref{GP2H}). By the Orbit–Stabiliser Theorem, #{|\operatorname{ccl}_G(x)|} divides #{|G| = p^n}. Either #{|\operatorname{ccl}_G(x)| = 1} or #{p \mid |\operatorname{ccl}_G(x)|}. So by \ref{GP2Q}(4),}
 
 ##{|G| = \sum_{x \in Z(G)} |\operatorname{ccl}_G(x)| + \sum_{\substack{\text{distinct conjugacy classes} \\ \text{with } p \mid |\operatorname{ccl}_G(x)|}} |\operatorname{ccl}_G(x)|.}
 

@@ -4,4 +4,4 @@
 \author{JB00}
 \import{macros}
 
-\p{Taking #{K = \mathbb{Q}} in the proof of (i), we see that #{\overline{\mathbb{Q}} = \lbrace \text{algebraic numbers}\rbrace  \subset \mathbb{C}} is algebraically closed.}
+\p{Taking #{K = \mathbb{Q}} in the proof of (1), we see that #{\overline{\mathbb{Q}} = \lbrace \text{algebraic numbers}\rbrace  \subset \mathbb{C}} is algebraically closed.}

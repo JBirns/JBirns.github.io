@@ -1,0 +1,15 @@
+\title{Deductions from the characteristic polynomial}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{There exists at least one eigenvalue (a root of #{\chi_A}); in fact there exist #{n} roots counted with multiplicity (by the fundamental theorem of algebra).}
+\li{#{\operatorname{tr}(A) = A_{ii} = \sum_i \lambda_i}, the sum of the eigenvalues, by comparing terms of order #{n - 1} in #{t}.}
+\li{#{\det(A) = \chi_A(0) = \prod_i \lambda_i}, the product of the eigenvalues.}
+\li{\p{If #{A} is diagonal,}
+##{A = \begin{pmatrix} \lambda_1 & & 0 \\ & \ddots & \\ 0 & & \lambda_n \end{pmatrix},}
+\p{with diagonal entries the eigenvalues, then (2) and (3) are immediate.}}
+\li{If #{A} is real, the coefficients #{c_i} are real and #{\chi_A(\lambda) = 0 \iff \chi_A(\bar{\lambda}) = 0}: non-real roots occur in conjugate pairs.}
+}

@@ -1,0 +1,7 @@
+\title{Orthogonality}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\em{(14/10/21.)} In general, vectors #{\mathbf{a}} and #{\mathbf{b}} are \em{orthogonal} or \em{perpendicular}, written #{\mathbf{a} \perp \mathbf{b}}, if and only if #{\mathbf{a} \cdot \mathbf{b} = 0}. Note #{\mathbf{0} \perp} any vector.}

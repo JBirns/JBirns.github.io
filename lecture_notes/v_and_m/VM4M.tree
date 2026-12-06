@@ -1,0 +1,18 @@
+\title{Multiplicities}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{\p{#{A = \begin{pmatrix} -2 & 2 & -3 \\ 2 & 1 & -6 \\ -1 & -2 & 0 \end{pmatrix}}: #{\chi_A(t) = \det(A - tI) = (5 - t)(t + 3)^2}, with roots #{\lambda = 5}, #{M_5 = 1}, and #{\lambda = -3}, #{M_{-3} = 2}.}
+\p{For #{\lambda = 5}: #{(A - 5I)\mathbf{x} = \begin{pmatrix} -7 & 2 & -3 \\ 2 & -4 & -6 \\ -1 & -2 & -5 \end{pmatrix}\begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix} = \mathbf{0} \implies E_5 = \left\lbrace \alpha\begin{pmatrix} 1 \\ 2 \\ -1 \end{pmatrix}\right\rbrace }.}
+\p{For #{\lambda = -3}: #{(A + 3I)\mathbf{x} = \begin{pmatrix} 1 & 2 & -3 \\ 2 & 4 & -6 \\ -1 & -2 & 3 \end{pmatrix}\begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix} = \mathbf{0}}. Solve to find #{\mathbf{x} = \begin{pmatrix} -2x_2 + 3x_3 \\ x_2 \\ x_3 \end{pmatrix}}, or}
+##{E_{-3} = \left\lbrace \alpha\begin{pmatrix} -2 \\ 1 \\ 0 \end{pmatrix} + \beta\begin{pmatrix} 3 \\ 0 \\ 1 \end{pmatrix}\right\rbrace .}
+\p{So #{\dim E_5 = m_5 = 1 = M_5} and #{\dim E_{-3} = m_{-3} = 2 = M_{-3}}.}}
+\li{\p{#{A = \begin{pmatrix} -3 & -1 & 1 \\ -1 & -3 & 1 \\ -2 & -2 & 0 \end{pmatrix}}: #{\chi_A(t) = \det(A - tI) = -(t + 2)^3}, with root #{\lambda = -2}, #{M_{-2} = 3}. To find eigenvectors:}
+##{(A + 2I)\mathbf{x} = \begin{pmatrix} -1 & -1 & 1 \\ -1 & -1 & 1 \\ -2 & -2 & 2 \end{pmatrix}\begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix} = \mathbf{0} \implies \mathbf{x} = \begin{pmatrix} -x_2 + x_3 \\ x_2 \\ x_3 \end{pmatrix},}
+\p{so}
+##{E_{-2} = \left\lbrace \alpha\begin{pmatrix} -1 \\ 1 \\ 0 \end{pmatrix} + \beta\begin{pmatrix} 1 \\ 0 \\ 1 \end{pmatrix}\right\rbrace ,}
+\p{#{\dim E_{-2} = m_{-2} = 2}, but #{M_{-2} = 3}.}}
+}

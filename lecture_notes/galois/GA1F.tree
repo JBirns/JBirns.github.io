@@ -21,5 +21,5 @@
 
 ##{L = K_1(\alpha_2, \ldots, \alpha_n) = K(\alpha_1, \alpha_2, \ldots, \alpha_n)}
 
-\p{and #{\alpha_1, \ldots, \alpha_n} are roots of #{f}. Therefore #{L} satisfies (i) and (ii).}
+\p{and #{\alpha_1, \ldots, \alpha_n} are roots of #{f}. Therefore #{L} satisfies (1) and (2).}
 }

@@ -13,11 +13,11 @@
 
 \p{\em{Proof of claim.} Let #{\tau = (k\, l)}. There are #{2} cases.}
 
-\ul{
-\li{\p{\strong{(i)} #{k, l} in different cycles of #{\sigma}:}
+\ol{
+\li{\p{#{k, l} in different cycles of #{\sigma}:}
 ##{(k, a_1, \ldots, a_r)(l, b_1, \ldots, b_s)(k\, l) = (k, b_1, \ldots, b_s, l, a_1, \ldots, a_r),}
 \p{so #{c(\sigma\tau) = c(\sigma) - 1}.}}
-\li{\p{\strong{(ii)} #{k, l} in the same cycle of #{\sigma}:}
+\li{\p{#{k, l} in the same cycle of #{\sigma}:}
 ##{(k, a_1, \ldots, a_r, l, b_1, \ldots, b_s)(k\, l) = (k, b_1, b_2, \ldots, b_s)(l, a_1, a_2, \ldots, a_r),}
 \p{so #{c(\sigma\tau) = c(\sigma) + 1}.}}
 }

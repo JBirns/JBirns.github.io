@@ -1,0 +1,34 @@
+\title{Properties of the alternating form}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{\p{\em{Multilinear}:}
+##{\begin{aligned}
+[\mathbf{v}_1, \dots, \mathbf{v}_{p-1}, \alpha\mathbf{u} + \beta\mathbf{w}, \mathbf{v}_{p+1}, \dots, \mathbf{v}_n] &= \alpha[\mathbf{v}_1, \dots, \mathbf{u}, \dots, \mathbf{v}_n] \\
+&\quad + \beta[\mathbf{v}_1, \dots, \mathbf{w}, \dots, \mathbf{v}_n].
+\end{aligned}}}
+\li{\em{Totally antisymmetric}: #{[\mathbf{v}_{\sigma(1)}, \dots, \mathbf{v}_{\sigma(n)}] = \varepsilon(\sigma)[\mathbf{v}_1, \dots, \mathbf{v}_n]}.}
+\li{#{[\mathbf{e}_1, \mathbf{e}_2, \dots, \mathbf{e}_n] = 1} for #{\mathbf{e}_i} the standard basis vectors.}
+}
+
+\p{Properties (1), (2), (3) fix the alternating form, and they also imply:}
+
+\ul{
+\li{\strong{(4)} If #{\mathbf{v}_p = \mathbf{v}_q} for some #{p \ne q}, then #{[\mathbf{v}_1, \dots, \mathbf{v}_p, \dots, \mathbf{v}_q, \dots, \mathbf{v}_n] = 0} (from (2), exchanging #{\mathbf{v}_p \leftrightarrow \mathbf{v}_q} changes the sign of the alternating form).}
+\li{\strong{(5)} If #{\mathbf{v}_p = \sum_{i \ne p}\lambda_i\mathbf{v}_i}, then #{[\mathbf{v}_1, \dots, \mathbf{v}_p, \dots, \mathbf{v}_n] = 0} (substitute in and use (1) and (4)).}
+}
+
+\proof{
+\p{Properties (1) and (3) are immediate from the definition. For (2), with #{\sigma} fixed,}
+
+##{[\mathbf{v}_{\sigma(1)}, \dots, \mathbf{v}_{\sigma(n)}] = \sum_\rho \varepsilon(\rho)[\mathbf{v}_{\sigma(1)}]_{\rho(1)}\cdots[\mathbf{v}_{\sigma(n)}]_{\rho(n)}.}
+
+\p{Each term can be rewritten (reordering the factors) as #{[\mathbf{v}_1]_{\rho\sigma^{-1}(1)}\cdots[\mathbf{v}_n]_{\rho\sigma^{-1}(n)}}, so with #{\rho' = \rho\sigma^{-1}} (and #{\varepsilon(\rho) = \varepsilon(\rho')\varepsilon(\sigma)}),}
+
+##{[\mathbf{v}_{\sigma(1)}, \dots, \mathbf{v}_{\sigma(n)}] = \sum_{\rho'} \varepsilon(\sigma)\varepsilon(\rho')[\mathbf{v}_1]_{\rho'(1)}\cdots[\mathbf{v}_n]_{\rho'(n)},}
+
+\p{since #{\sum_\rho} is equivalent to #{\sum_{\rho'}}. So #{[\mathbf{v}_{\sigma(1)}, \dots, \mathbf{v}_{\sigma(n)}] = \varepsilon(\sigma)[\mathbf{v}_1, \dots, \mathbf{v}_n]}, as claimed.}
+}

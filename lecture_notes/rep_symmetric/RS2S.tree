@@ -4,15 +4,15 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\p{\strong{(i)} #{\mu = (2, 2)}, #{\lambda = (4, 3)}: then #{\lambda /\mu} is}
+\ol{
+\li{\p{#{\mu = (2, 2)}, #{\lambda = (4, 3)}: then #{\lambda /\mu} is}
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.35]
 \draw (2,0) rectangle (3,-1);
 \draw (3,0) rectangle (4,-1);
 \draw (2,-1) rectangle (3,-2);
 \end{tikzpicture}}
 \p{which is connected.}}
-\li{\p{\strong{(ii)} If #{\lambda = (8, 3, 3)}, #{\mu = (3, 2)}, then #{\lambda /\mu} is}
+\li{\p{If #{\lambda = (8, 3, 3)}, #{\mu = (3, 2)}, then #{\lambda /\mu} is}
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.35]
 \draw (3,0) rectangle (4,-1);
 \draw (4,0) rectangle (5,-1);

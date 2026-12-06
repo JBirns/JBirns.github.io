@@ -1,0 +1,19 @@
+\title{Characteristic polynomial}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{V = \mathbb{R}^n} or #{\mathbb{C}^n} and #{T} is given by an #{n \times n} matrix #{A}, then}
+
+##{A\mathbf{v} = \lambda\mathbf{v} \iff (A - \lambda I)\mathbf{v} = \mathbf{0},}
+
+\p{and for given #{\lambda} this holds for some #{\mathbf{v} \ne \mathbf{0}} iff}
+
+##{\det(A - \lambda I) = 0,}
+
+\p{the \em{characteristic equation}; i.e. #{\lambda} is an eigenvalue iff it is a root of the \em{characteristic polynomial}}
+
+##{\chi_A(t) = \det(A - tI),}
+
+\p{a polynomial of degree #{n} for #{A} #{n \times n}. We find eigenvalues as roots of the characteristic equation and then find the corresponding eigenvectors.}

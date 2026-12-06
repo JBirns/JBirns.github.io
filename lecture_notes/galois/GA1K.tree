@@ -6,17 +6,17 @@
 
 \p{Let #{K} be a field. The following are equivalent:}
 
-\ul{
-\li{\strong{(i)} #{K} is algebraically closed.}
-\li{\strong{(ii)} If #{L/K} is a field extension and #{\alpha \in L} is algebraic over #{K}, then #{\alpha \in K}.}
-\li{\strong{(iii)} If #{L/K} is algebraic, then #{L = K}.}
-\li{\strong{(iv)} If #{L/K} is finite then #{L = K}.}
+\ol{
+\li{#{K} is algebraically closed.}
+\li{If #{L/K} is a field extension and #{\alpha \in L} is algebraic over #{K}, then #{\alpha \in K}.}
+\li{If #{L/K} is algebraic, then #{L = K}.}
+\li{If #{L/K} is finite then #{L = K}.}
 }
 
 \proof{
-\p{(i) #{\implies} (ii): The minimal polynomial of #{\alpha} over #{K} is irreducible, hence linear by (i). Therefore #{\alpha \in K}.}
+\p{(1) #{\implies} (2): The minimal polynomial of #{\alpha} over #{K} is irreducible, hence linear by (1). Therefore #{\alpha \in K}.}
 
-\p{(ii) #{\implies} (iii) #{\implies} (iv): Clear.}
+\p{(2) #{\implies} (3) #{\implies} (4): Clear.}
 
-\p{(iv) #{\implies} (i): Let #{f \in K[X]} be an irreducible polynomial. Then #{L = K[X]/(f)} is a finite extension of #{K} with #{[L:K] = \deg f}. By (iv), #{L = K}, so #{\deg f = 1}. Therefore #{f} is linear.}
+\p{(4) #{\implies} (1): Let #{f \in K[X]} be an irreducible polynomial. Then #{L = K[X]/(f)} is a finite extension of #{K} with #{[L:K] = \deg f}. By (4), #{L = K}, so #{\deg f = 1}. Therefore #{f} is linear.}
 }

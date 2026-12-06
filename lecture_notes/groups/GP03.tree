@@ -4,7 +4,7 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(i)} #{e} is called \em{the} identity of #{G} — see \ref{GP05}.}
-\li{\strong{(ii)} We will show (\ref{GP05}) that inverses are unique and we will write #{x^{-1}} for the inverse of #{x}.}
+\ol{
+\li{#{e} is called \em{the} identity of #{G} — see \ref{GP05}.}
+\li{We will show (\ref{GP05}) that inverses are unique and we will write #{x^{-1}} for the inverse of #{x}.}
 }

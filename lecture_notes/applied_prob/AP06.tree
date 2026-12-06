@@ -6,9 +6,9 @@
 
 \p{#{X = (X(t) : t \ge 0)} (or #{X_t}) is a \em{(right-continuous) continuous-time random process} with values in #{I} if:}
 
-\ul{
-\li{\strong{(1)} [(a)] for all #{t \ge 0}, #{X(t)} is a random variable with values in #{I} (#{X(t)\colon \Omega \to I} in a measurable way, i.e. #{X(t,\omega) \in I});}
-\li{\strong{(2)} [(b)] for all #{\omega \in \Omega}, #{t \mapsto X(t,\omega)} is right-continuous (right-continuous sample path).}
+\ol{
+\li{for all #{t \ge 0}, #{X(t)} is a random variable with values in #{I} (#{X(t)\colon \Omega \to I} in a measurable way, i.e. #{X(t,\omega) \in I});}
+\li{for all #{\omega \in \Omega}, #{t \mapsto X(t,\omega)} is right-continuous (right-continuous sample path).}
 }
 
 \p{In our case this means: for all #{\omega, t} there exists #{\varepsilon(t,\omega) > 0} such that #{X_t(\omega) = X_s(\omega)} for all #{s \in [t, t+\varepsilon]}.}

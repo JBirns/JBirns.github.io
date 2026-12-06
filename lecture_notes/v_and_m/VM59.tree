@@ -1,0 +1,21 @@
+\title{Change of basis formula}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{With the definitions above, #{A' = Q^{-1}AP}: the change of basis formula for the matrix of a linear map.}
+
+\proof{
+##{\begin{aligned}
+T(\mathbf{e}_i') &= T\Big(\sum_j \mathbf{e}_jP_{ji}\Big) && \text{by definition of } P \\
+&= \sum_j T(\mathbf{e}_j)P_{ji} && (T \text{ linear}) \\
+&= \sum_j\sum_a \mathbf{f}_aA_{aj}P_{ji} && \text{by definition of } A.
+\end{aligned}}
+
+\p{Also}
+
+##{T(\mathbf{e}_i') = \sum_b \mathbf{f}_b'A_{bi}' = \sum_b\sum_a \mathbf{f}_aQ_{ab}A_{bi}' \quad \text{by definitions of } A' \text{ and } Q.}
+
+\p{Comparing coefficients of #{\mathbf{f}_a} (a basis), #{\sum_j A_{aj}P_{ji} = \sum_b Q_{ab}A_{bi}'}, or #{AP = QA'}, as required.}
+}

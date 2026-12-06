@@ -1,0 +1,18 @@
+\title{Cofactor}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider the column #{\mathbf{C}_a} of a matrix #{M} (#{a} fixed) and write #{\mathbf{C}_a = \sum_i M_{ia}\mathbf{e}_i}. In the definition of the determinant,}
+
+##{\begin{aligned}
+\det M &= [\mathbf{C}_1, \dots, \mathbf{C}_{a-1}, \mathbf{C}_a, \mathbf{C}_{a+1}, \dots, \mathbf{C}_n] \\
+&= \Big[\mathbf{C}_1, \dots, \mathbf{C}_{a-1}, \sum_i M_{ia}\mathbf{e}_i, \mathbf{C}_{a+1}, \dots, \mathbf{C}_n\Big] = \sum_i M_{ia}\Delta_{ia}
+\end{aligned}}
+
+\p{(no sum over #{a}), where the \em{cofactor} #{\Delta_{ia}} is defined by}
+
+##{\Delta_{ia} = [\mathbf{C}_1, \dots, \mathbf{C}_{a-1}, \mathbf{e}_i, \mathbf{C}_{a+1}, \dots, \mathbf{C}_n],}
+
+\p{the determinant of #{M} with column #{a} replaced by #{\mathbf{e}_i}.}

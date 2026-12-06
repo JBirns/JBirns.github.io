@@ -1,0 +1,7 @@
+\title{Unitary matrix}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A complex #{n \times n} matrix #{U} is \em{unitary} #{\iff U^\dagger U = UU^\dagger = I}, i.e. #{U^\dagger = U^{-1}}.}

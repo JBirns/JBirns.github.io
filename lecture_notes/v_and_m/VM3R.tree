@@ -1,0 +1,17 @@
+\title{Transpose property}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\det M = \det M^T}, so}
+
+##{\det M = [\mathbf{R}_1, \mathbf{R}_2, \dots, \mathbf{R}_n] = \varepsilon_{ij\ldots l}M_{1i}M_{2j}\cdots M_{nl} = \sum_\sigma \varepsilon(\sigma)M_{1\sigma(1)}M_{2\sigma(2)}\cdots M_{n\sigma(n)}.}
+
+\proof{
+\p{It suffices to show}
+
+##{\sum_\sigma \varepsilon(\sigma)M_{\sigma(1)1}\cdots M_{\sigma(n)n} = \sum_\sigma \varepsilon(\sigma)M_{1\sigma(1)}\cdots M_{n\sigma(n)}.}
+
+\p{But in a given term on the LHS, #{M_{\sigma(1)1}\cdots M_{\sigma(n)n} = M_{1\rho(1)}\cdots M_{n\rho(n)}} after reordering (since the factors commute), where #{\rho = \sigma^{-1}}. Then #{\varepsilon(\sigma) = \varepsilon(\rho)}, and #{\sum_\sigma} is equivalent to #{\sum_\rho}, so the result follows.}
+}

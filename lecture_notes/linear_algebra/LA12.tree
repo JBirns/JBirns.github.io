@@ -13,14 +13,14 @@
 
 \p{\strong{Claim:} #{S = (w_{l+1} + U, \ldots, w_n + U)} is a basis of #{V/U}. We must show}
 
-\ul{
-\li{\strong{(i)} #{\langle w_{l+1} + U, \ldots, w_n + U \rangle = V/U};}
-\li{\strong{(ii)} #{S} is a linearly independent set.}
+\ol{
+\li{#{\langle w_{l+1} + U, \ldots, w_n + U \rangle = V/U};}
+\li{#{S} is a linearly independent set.}
 }
 
-\p{(ii): if #{\sum_{i > l} \lambda_i(w_i + U) = 0 + U} then #{\sum_{i > l} \lambda_iw_i \in U}, so #{\sum_{i > l} \lambda_iw_i = \sum_{i \leq l} \mu_iu_i}; since #{\mathcal{B}} is a basis, all #{\lambda_i = 0}.}
+\p{(2): if #{\sum_{i > l} \lambda_i(w_i + U) = 0 + U} then #{\sum_{i > l} \lambda_iw_i \in U}, so #{\sum_{i > l} \lambda_iw_i = \sum_{i \leq l} \mu_iu_i}; since #{\mathcal{B}} is a basis, all #{\lambda_i = 0}.}
 
-\p{(i): suppose #{v + U \in V/U}. Since #{v \in V}, it can be written as #{\sum \lambda_iv_i}, #{\lambda_i \in F}, #{v_i \in \mathcal{B}}. Therefore}
+\p{(1): suppose #{v + U \in V/U}. Since #{v \in V}, it can be written as #{\sum \lambda_iv_i}, #{\lambda_i \in F}, #{v_i \in \mathcal{B}}. Therefore}
 
 ##{v + U = \sum_{i=1}^l \lambda_iu_i + \sum_{i=l+1}^n \lambda_iw_i + U = \sum_{i=l+1}^n \lambda_iw_i + U}
 

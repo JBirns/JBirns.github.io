@@ -1,0 +1,11 @@
+\title{Determinant and #{\varepsilon}}
+\taxon{Lemma}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\varepsilon_{i_1\ldots i_n}M_{i_1a_1}\cdots M_{i_na_n} = (\det M)\varepsilon_{a_1\ldots a_n}}.}
+
+\proof{
+\p{(Exercise.) Use the total antisymmetry of the LHS and RHS, and then check by taking #{a_1 = 1, \dots, a_n = n}.}
+}

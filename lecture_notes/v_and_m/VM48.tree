@@ -1,0 +1,20 @@
+\title{Inverse via the adjugate}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\widetilde{M}M = M\widetilde{M} = (\det M)I}. Hence if #{\det M \ne 0}, then #{M} is invertible and}
+
+##{M^{-1} = \frac{1}{\det M}\widetilde{M}.}
+
+\proof{
+\p{The relations of \ref{VM46} become}
+
+##{\begin{gathered}
+\Delta_{ia}M_{ib} = (\Delta^T)_{ai}M_{ib} = (\Delta^TM)_{ab} = (\widetilde{M}M)_{ab} = (\det M)\delta_{ab}, \\
+M_{ja}\Delta_{ia} = (M\widetilde{M})_{ji} = (\det M)\delta_{ij}.
+\end{gathered}}
+
+\p{This justifies #{(*)} in the introduction to this chapter, with #{\widetilde{M} = \Delta^T} and #{\Delta_{ia} = (-1)^{i+a}M^{ia}}.}
+}

@@ -6,15 +6,15 @@
 
 \p{Let #{L/K} be a finite Galois extension, #{G = \operatorname{Gal}(L/K)}.}
 
-\ul{
-\li{\strong{(a)} Let #{F} be an intermediate field, i.e. #{K \subset F \subset L}. Then #{L/F} is Galois and #{\operatorname{Gal}(L/F) \leq G = \operatorname{Gal}(L/K)}.}
-\li{\p{\strong{(b)} There is an inclusion-reversing bijection}
+\ol{
+\li{Let #{F} be an intermediate field, i.e. #{K \subset F \subset L}. Then #{L/F} is Galois and #{\operatorname{Gal}(L/F) \leq G = \operatorname{Gal}(L/K)}.}
+\li{\p{There is an inclusion-reversing bijection}
 ##{\begin{aligned}
 \left\lbrace  \begin{array}{c} \text{intermediate fields} \\ K \subset F \subset L \end{array} \right\rbrace  &\longleftrightarrow \left\lbrace  \begin{array}{c} \text{subgroups} \\ H \leq G \end{array} \right\rbrace  \\
 F &\longmapsto \operatorname{Gal}(L/F) \\
 L^H &\longleftarrow H.
 \end{aligned}}}
-\li{\p{\strong{(c)} Let #{F} be an intermediate field, i.e. #{K \subset F \subset L}. Then}
+\li{\p{Let #{F} be an intermediate field, i.e. #{K \subset F \subset L}. Then}
 ##{\begin{aligned}
 F/K \text{ Galois} &\iff \sigma F = F \; \forall \sigma \in G \\
 &\iff H = \operatorname{Gal}(L/F) \text{ is a \emph{normal} subgroup of } G.
@@ -28,15 +28,15 @@ G &\to \operatorname{Gal}(F/K) \\
 }
 
 \proof{
-\p{(a) \ref{GA2N} #{\implies L} is the splitting field over #{K} of some separable polynomial #{f \in K[X]}. Then #{L} is the splitting field of #{f} over #{F}. So #{L/F} is Galois.}
+\p{(1) \ref{GA2N} #{\implies L} is the splitting field over #{K} of some separable polynomial #{f \in K[X]}. Then #{L} is the splitting field of #{f} over #{F}. So #{L/F} is Galois.}
 
 \p{#{\operatorname{Gal}(L/F)} is a subgroup of #{\operatorname{Gal}(L/K)} since any automorphism of #{L} acting as the identity on #{F} also acts as the identity on #{K}.}
 
-\p{(b) To show we have a bijection we need to check that both compositions are the identity.}
+\p{(2) To show we have a bijection we need to check that both compositions are the identity.}
 
-\ul{
-\li{\strong{(i)} #{F = L^{\operatorname{Gal}(L/F)}}: holds since #{L/F} is Galois.}
-\li{\p{\strong{(ii)} #{\operatorname{Gal}(L/L^H) = H}: we certainly have #{H \leq \operatorname{Gal}(L/L^H)}. It suffices to show #{\#\operatorname{Gal}(L/L^H) \leq \#H}.}
+\ol{
+\li{#{F = L^{\operatorname{Gal}(L/F)}}: holds since #{L/F} is Galois.}
+\li{\p{#{\operatorname{Gal}(L/L^H) = H}: we certainly have #{H \leq \operatorname{Gal}(L/L^H)}. It suffices to show #{\#\operatorname{Gal}(L/L^H) \leq \#H}.}
 \p{Let #{F = L^H}. As #{L/F} is finite and separable, the Theorem of the Primitive Element tells us that #{L = F(\alpha)} for some #{\alpha \in L}. Then #{\alpha} is a root of}
 ##{g(X) = \prod_{\sigma \in H} (X - \sigma(\alpha)),}
 \p{which has coefficients in #{L^H = F}. Therefore}
@@ -46,7 +46,7 @@ G &\to \operatorname{Gal}(F/K) \\
 
 \p{If #{F_1 \subset F_2} then clearly #{\operatorname{Gal}(L/F_2) \subset \operatorname{Gal}(L/F_1)}, so the bijection reverses inclusions.}
 
-\p{(c) We first show #{F/K} Galois #{\iff \sigma F = F} for all #{\sigma \in G}.}
+\p{(3) We first show #{F/K} Galois #{\iff \sigma F = F} for all #{\sigma \in G}.}
 
 \p{(#{\implies}) Let #{\alpha \in F} have minimal polynomial #{f} over #{K}. For any #{\sigma \in G}, #{\sigma(\alpha)} is a root of #{f}. Since #{F/K} is normal we have #{\sigma(\alpha) \in F}. Therefore #{\sigma F \subset F}. As #{[\sigma F:K] = [F:K]} it follows that #{\sigma F = F}.}
 

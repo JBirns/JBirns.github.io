@@ -6,15 +6,15 @@
 
 \p{Let #{f} be a monic quartic polynomial with resolvent cubic #{g}. Then}
 
-\ul{
-\li{\strong{(i)} #{\operatorname{Disc}(f) = \operatorname{Disc}(g)};}
-\li{\strong{(ii)} if #{f(X) = X^4 + pX^2 + qX + r}, then #{g(X) = X^3 - 2pX^2 + (p^2 - 4r)X + q^2}.}
+\ol{
+\li{#{\operatorname{Disc}(f) = \operatorname{Disc}(g)};}
+\li{if #{f(X) = X^4 + pX^2 + qX + r}, then #{g(X) = X^3 - 2pX^2 + (p^2 - 4r)X + q^2}.}
 }
 
 \proof{
-\p{(i) [Example Sheet 3](https://www.dpmms.cam.ac.uk/study/II/Galois/2023-2024/) (hint: differences of roots in the proof of \ref{GA3N}(ii) above).}
+\p{(1) [Example Sheet 3](https://www.dpmms.cam.ac.uk/study/II/Galois/2023-2024/) (hint: differences of roots in the proof of \ref{GA3N}(2) above).}
 
-\p{(ii) We need to show}
+\p{(2) We need to show}
 
 ##{\begin{aligned}
 \beta_1 + \beta_2 + \beta_3 &= 2p, \qquad (1) \\

@@ -1,0 +1,15 @@
+\title{Exponential, cosine and sine}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Define #{\exp}, #{\cos}, #{\sin} as functions on #{\mathbb{C}} by}
+
+##{\begin{aligned}
+\exp(z) = e^z &= \sum_{n=0}^\infty \frac{1}{n!}z^n, \\
+\cos(z) &= \frac{1}{2}\left(e^{iz} + e^{-iz}\right) = 1 - \frac{1}{2!}z^2 + \frac{1}{4!}z^4 - \dots, \\
+\sin(z) &= \frac{1}{2i}\left(e^{iz} - e^{-iz}\right) = z - \frac{1}{3!}z^3 + \frac{1}{5!}z^5 - \dots
+\end{aligned}}
+
+\p{These series do indeed converge for all #{z \in \mathbb{C}}, and such series can be multiplied, rearranged and differentiated. Furthermore, #{e^ze^w = e^{z+w}}. From this, #{e^0 = 1} and #{(e^z)^n = e^{nz}} for #{n \in \mathbb{Z}} (note #{e^ze^{-z} = 1}, so #{e^{-z} = (e^z)^{-1}}).}

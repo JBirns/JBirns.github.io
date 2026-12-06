@@ -1,0 +1,11 @@
+\title{Inverses}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider #{A} an #{m \times n} matrix and #{B}, #{C} #{n \times m} matrices. #{B} is a \em{left inverse} for #{A} if #{BA = I} (#{n \times n}); #{C} is a \em{right inverse} for #{A} if #{AC = I} (#{m \times m}). If #{m = n}, #{A} is \em{square}, and one of these implies the other, and #{B = C = A^{-1}}, \em{the inverse}:}
+
+##{AA^{-1} = A^{-1}A = I.}
+
+\p{Not every matrix has an inverse; if it does, it is called \em{invertible} or \em{non-singular}.}

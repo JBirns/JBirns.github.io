@@ -1,0 +1,12 @@
+\title{Properties of the trace}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{#{\operatorname{tr}(\alpha M + \beta N) = \alpha\operatorname{tr}(M) + \beta\operatorname{tr}(N)};}
+\li{#{\operatorname{tr}(MN) = \operatorname{tr}(NM)} (check: #{(MN)_{ii} = M_{ia}N_{ai} = N_{ai}M_{ia} = (NM)_{aa}});}
+\li{#{\operatorname{tr}(M) = \operatorname{tr}(M^T)};}
+\li{#{\operatorname{tr}(I) = n} for #{I} #{n \times n} (since #{I_{ij} = \delta_{ij}} and #{I_{ii} = \delta_{ii} = n}).}
+}

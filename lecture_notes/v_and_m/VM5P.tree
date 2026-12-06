@@ -1,0 +1,7 @@
+\title{Interpretation of #{O(n)} and #{SO(n)}}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{R \in O(n) \implies R} preserves lengths and (#{n}-dimensional) volume. #{R \in SO(n) \implies R} also preserves orientation; #{SO(n)} consists of all rotations in #{\mathbb{R}^n}. Reflections belong to #{O(n)} but not #{SO(n)}. For a specific #{H \in O(n) \setminus SO(n)}, any element of #{O(n)} is of the form #{R} or #{RH} with #{R \in SO(n)}; e.g. if #{n} is odd, we can choose #{H = -I}.}

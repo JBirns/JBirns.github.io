@@ -1,0 +1,9 @@
+\title{Matrix products}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+##{A = \begin{pmatrix} 1 & 3 \\ -5 & 0 \\ 2 & 1 \end{pmatrix} \; (3 \times 2), \qquad B = \begin{pmatrix} 1 & 0 & -1 \\ 2 & -1 & 3 \end{pmatrix} \; (2 \times 3),}
+
+##{AB = \begin{pmatrix} 7 & -3 & 8 \\ -5 & 0 & 5 \\ 4 & -1 & 1 \end{pmatrix}, \qquad BA = \begin{pmatrix} -1 & 2 \\ 13 & 9 \end{pmatrix}.}

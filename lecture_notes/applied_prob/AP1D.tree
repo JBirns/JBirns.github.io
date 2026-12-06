@@ -13,4 +13,4 @@
 \draw[->] (2.8,0.1) to[bend left=50] node[above] {\small $2^{|i|}$} (3.6,0.1);
 \end{tikzpicture}}
 
-\p{Then the jump chain #{Y} is a simple symmetric random walk on #{\mathbb{Z}}, which is recurrent and irreducible, so #{x} is recurrent for #{Y} for all #{x \in \mathbb{Z}}. Hence by \ref{AP1C}(c), #{X} is non-explosive.}
+\p{Then the jump chain #{Y} is a simple symmetric random walk on #{\mathbb{Z}}, which is recurrent and irreducible, so #{x} is recurrent for #{Y} for all #{x \in \mathbb{Z}}. Hence by \ref{AP1C}(3), #{X} is non-explosive.}

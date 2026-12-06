@@ -1,0 +1,23 @@
+\title{A linear vector equation}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider}
+
+##{\mathbf{r} + \mathbf{a} \wedge (\mathbf{b} \wedge \mathbf{r}) = \mathbf{c}, \quad \text{i.e.} \quad \mathbf{r} + (\mathbf{a} \cdot \mathbf{r})\mathbf{b} - (\mathbf{a} \cdot \mathbf{b})\mathbf{r} = \mathbf{c}. \qquad (1)}
+
+\p{Dot with #{\mathbf{a}} to get}
+
+##{\mathbf{a} \cdot \mathbf{r} = \mathbf{a} \cdot \mathbf{c}, \qquad (2)}
+
+\p{the equation of a plane if #{\mathbf{a} \ne \mathbf{0}}; but we cannot deduce from this that #{(2) \Rightarrow (1)}, since information is lost in dotting. Substitute into (1) to get}
+
+##{(1 - \mathbf{a} \cdot \mathbf{b})\mathbf{r} = \mathbf{c} - (\mathbf{a} \cdot \mathbf{c})\mathbf{b}. \qquad (3)}
+
+\ol{
+\li{#{\mathbf{a} \cdot \mathbf{b} \ne 1} implies the unique solution #{\mathbf{r} = \frac{1}{1 - \mathbf{a} \cdot \mathbf{b}}\left(\mathbf{c} - (\mathbf{a} \cdot \mathbf{c})\mathbf{b}\right)}, a point.}
+\li{#{\mathbf{a} \cdot \mathbf{b} = 1} and #{\mathbf{c} - (\mathbf{a} \cdot \mathbf{c})\mathbf{b} \ne \mathbf{0}}: then (3) is inconsistent, so there is no solution.}
+\li{#{\mathbf{a} \cdot \mathbf{b} = 1} and #{\mathbf{c} - (\mathbf{a} \cdot \mathbf{c})\mathbf{b} = \mathbf{0}}: then (1) becomes #{(\mathbf{a} \cdot \mathbf{r})\mathbf{b} = (\mathbf{a} \cdot \mathbf{c})\mathbf{b}}, and the solution is the plane (2) (now #{(2) \Rightarrow (1)}).}
+}

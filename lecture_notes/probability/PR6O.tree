@@ -4,17 +4,17 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(i)} The distribution of #{S_n} is concentrated on #{n\mu} (WLLN).}
-\li{\strong{(ii)} Fluctuations around #{n\mu} have order #{\sqrt n} (new and important).}
-\li{\strong{(iii)} The shape is normal (detail).}
+\ol{
+\li{The distribution of #{S_n} is concentrated on #{n\mu} (WLLN).}
+\li{Fluctuations around #{n\mu} have order #{\sqrt n} (new and important).}
+\li{The shape is normal (detail).}
 }
 
 \p{Usage:}
 
-\ul{
-\li{[(i)] #{S_n \overset{d}{\approx} N(n\mu, n\sigma^2)}.}
-\li{\p{[(ii)]}
+\ol{
+\li{#{S_n \overset{d}{\approx} N(n\mu, n\sigma^2)}.}
+\li{\p{}
 ##{\begin{aligned}
 \mathbb{P}(a \le S_n \le b) &= \mathbb{P}\Big(\frac{a - n\mu}{\sqrt{n\sigma^2}} \le \frac{S_n - n\mu}{\sqrt{n\sigma^2}} \le \frac{b - n\mu}{\sqrt{n\sigma^2}}\Big) \\ &\approx \mathbb{P}\Big(\frac{a - n\mu}{\sqrt{n\sigma^2}} \le Z \le \frac{b - n\mu}{\sqrt{n\sigma^2}}\Big).
 \end{aligned}}

@@ -1,0 +1,7 @@
+\title{Vectors as matrices}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\mathbf{x} = \begin{pmatrix} x_1 \\ \vdots \\ x_n \end{pmatrix}} is a column vector, an #{n \times 1} matrix, so #{\mathbf{x}^T = (x_1, \dots, x_n)} is a row vector, a #{1 \times n} matrix. The inner product in #{\mathbb{R}^n} is #{\mathbf{x} \cdot \mathbf{y} = \mathbf{x}^T\mathbf{y}}, a scalar (#{1 \times 1} matrix), but #{\mathbf{y}\mathbf{x}^T = M} is an #{n \times n} matrix with #{M_{ij} = y_ix_j}.}

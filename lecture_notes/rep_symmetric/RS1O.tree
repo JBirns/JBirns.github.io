@@ -4,9 +4,9 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(i)} #{\sigma = (12) = (12)(34)(56)(34)(56)}, but #{\ell(\sigma) = 1}.}
-\li{\p{\strong{(ii)} #{\sigma = (124)(35) \leadsto \begin{pmatrix} 1 & 2 & 3 & 4 & 5 \\ 2 & 4 & 5 & 1 & 3 \end{pmatrix}}. Starting from #{12345}, apply in turn #{(12), (23), (34), (23), (34), (45), (34)}:}
+\ol{
+\li{#{\sigma = (12) = (12)(34)(56)(34)(56)}, but #{\ell(\sigma) = 1}.}
+\li{\p{#{\sigma = (124)(35) \leadsto \begin{pmatrix} 1 & 2 & 3 & 4 & 5 \\ 2 & 4 & 5 & 1 & 3 \end{pmatrix}}. Starting from #{12345}, apply in turn #{(12), (23), (34), (23), (34), (45), (34)}:}
 ##{12345 \to 21345 \to 23145 \to 23415 \to 24315 \to 24135 \to 24153 \to 24513.}
 \p{Or #{\sigma = (34)(12)(23)(34)(34)(45)(34)}, and cancelling the repeated #{(34)(34)} shows #{\ell(\sigma) \leq 5}. #{\ell(\sigma) \geq 3} trivially, and #{\sigma} is odd, so we need to show #{\ell(\sigma) \neq 3} to conclude #{\ell(\sigma) = 5}.}}
 }

@@ -1,0 +1,43 @@
+\title{Rotations}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In #{\mathbb{R}^2}, rotation about #{\mathbf{0}} through an angle #{\theta} is defined by}
+
+##{\mathbf{e}_1 \mapsto \mathbf{e}_1' = \cos\theta\,\mathbf{e}_1 + \sin\theta\,\mathbf{e}_2, \qquad \mathbf{e}_2 \mapsto \mathbf{e}_2' = -\sin\theta\,\mathbf{e}_1 + \cos\theta\,\mathbf{e}_2.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1.5]
+\draw[->] (-0.3,0) -- (1.5,0);
+\draw[->] (0,-0.3) -- (0,1.3);
+\draw[->] (0,0) -- (1,0) node[below] {$\mathbf{e}_1$};
+\draw[->] (0,0) -- (0,1) node[left] {$\mathbf{e}_2$};
+\draw[->, thick] (0,0) -- (0.87,0.5) node[right] {$\mathbf{e}_1'$};
+\draw[->, thick] (0,0) -- (-0.5,0.87) node[left] {$\mathbf{e}_2'$};
+\draw (0.35,0) arc (0:30:0.35); \node at (0.5,0.13) {$\theta$};
+\draw (0,0.35) arc (90:120:0.35); \node at (-0.13,0.5) {$\theta$};
+\end{tikzpicture}}
+
+\p{In #{\mathbb{R}^3}, rotation about an axis given by #{\mathbf{e}_3} is defined as above, with #{\mathbf{e}_3 \mapsto \mathbf{e}_3' = \mathbf{e}_3}.}
+
+\p{Now consider rotation about an axis #{\mathbf{n}} (a unit vector). Given #{\mathbf{x}}, resolve parallel and perpendicular to #{\mathbf{n}}:}
+
+##{\mathbf{x} = \mathbf{x}_\parallel + \mathbf{x}_\perp \quad \text{with } \mathbf{x}_\parallel = (\mathbf{x} \cdot \mathbf{n})\mathbf{n} \quad (\text{so } \mathbf{n} \cdot \mathbf{x}_\perp = 0).}
+
+\p{Under the rotation,}
+
+##{\mathbf{x}_\parallel \mapsto \mathbf{x}_\parallel' = \mathbf{x}_\parallel, \qquad \mathbf{x}_\perp \mapsto \mathbf{x}_\perp' = \cos\theta\,\mathbf{x}_\perp + \sin\theta\,\mathbf{n} \wedge \mathbf{x},}
+
+\p{by considering the plane perpendicular to #{\mathbf{n}} and comparing to rotation in #{\mathbb{R}^2} (note #{|\mathbf{x}_\perp| = |\mathbf{n} \wedge \mathbf{x}|}; #{\mathbf{n}} points out of the page below).}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1.5]
+\draw[->] (0,0) -- (1.5,0) node[below] {$\mathbf{x}_\perp$};
+\draw[->] (0,0) -- (0,1.3) node[left] {$\mathbf{n} \wedge \mathbf{x}$};
+\draw[->, thick] (0,0) -- (1.13,0.65) node[right] {$\mathbf{x}_\perp'$};
+\draw (0.4,0) arc (0:30:0.4); \node at (0.55,0.15) {$\theta$};
+\end{tikzpicture}}
+
+\p{So}
+
+##{\mathbf{x} \mapsto \mathbf{x}' = \mathbf{x}_\parallel' + \mathbf{x}_\perp' = (\cos\theta)\mathbf{x} + (1 - \cos\theta)(\mathbf{n} \cdot \mathbf{x})\mathbf{n} + (\sin\theta)\mathbf{n} \wedge \mathbf{x}.}

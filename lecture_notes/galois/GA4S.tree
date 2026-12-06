@@ -6,13 +6,13 @@
 
 \p{Let #{K} be a field.}
 
-\ul{
-\li{\strong{(i)} There is an algebraic extension #{L/K} such that every non-constant #{f \in K[X]} has a root in #{L}.}
-\li{\strong{(ii)} #{K} has an algebraic closure #{\overline{K}}.}
+\ol{
+\li{There is an algebraic extension #{L/K} such that every non-constant #{f \in K[X]} has a root in #{L}.}
+\li{#{K} has an algebraic closure #{\overline{K}}.}
 }
 
 \proof{
-\p{(i) Let #{S = \lbrace \text{monic, nonconstant polynomials in } K[X]\rbrace }.}
+\p{(1) Let #{S = \lbrace \text{monic, nonconstant polynomials in } K[X]\rbrace }.}
 
 \p{\em{Rough idea:} #{L = K(\alpha_f : f \in S)}, where #{\alpha_f} is a root of #{f}.}
 
@@ -48,7 +48,7 @@ X_f &\mapsto \begin{cases} \alpha_f & f \in T \\ X_f & f \notin T \end{cases}
 
 \p{it follows that #{L/K} is an algebraic extension.}
 
-\p{(ii) Repeating the construction in (i) gives #{K \subset K_1 \subset K_2 \subset \cdots}, so that each nonconstant polynomial in #{K_n[X]} has a root in #{K_{n+1}}.}
+\p{(2) Repeating the construction in (1) gives #{K \subset K_1 \subset K_2 \subset \cdots}, so that each nonconstant polynomial in #{K_n[X]} has a root in #{K_{n+1}}.}
 
 \p{If #{f \in K[X]} has degree #{n \geq 1} then it has a root #{\alpha_1 \in K_1}. Then #{f(X)/(X - \alpha_1)} has a root #{\alpha_2 \in K_2}, and so on, so that #{f} splits into linear factors in #{K_n}.}
 

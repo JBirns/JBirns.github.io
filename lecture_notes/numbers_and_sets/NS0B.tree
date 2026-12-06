@@ -6,14 +6,14 @@
 
 \p{Assertion: the solutions to #{x^2 - 5x + 6 = 0} are #{x = 2} or #{x = 3}. This is in fact two assertions:}
 
-\ul{
-\li{[(i)] #{x = 2} and #{x = 3} are solutions to this quadratic;}
-\li{[(ii)] there are no other solutions.}
+\ol{
+\li{#{x = 2} and #{x = 3} are solutions to this quadratic;}
+\li{there are no other solutions.}
 }
 
-\p{Proof: (i) If #{x = 2} or #{x = 3}, then of course #{x - 2 = 0} or #{x - 3 = 0}, so #{(x-2)(x-3) = 0}, i.e. #{x^2 - 5x + 6 = 0}.}
+\p{Proof: (1) If #{x = 2} or #{x = 3}, then of course #{x - 2 = 0} or #{x - 3 = 0}, so #{(x-2)(x-3) = 0}, i.e. #{x^2 - 5x + 6 = 0}.}
 
-\p{(ii) If #{x^2 - 5x + 6 = 0} then #{(x-2)(x-3) = 0}, so #{x - 2 = 0} or #{x - 3 = 0}, so #{x = 2} or #{x = 3}.}
+\p{(2) If #{x^2 - 5x + 6 = 0} then #{(x-2)(x-3) = 0}, so #{x - 2 = 0} or #{x - 3 = 0}, so #{x = 2} or #{x = 3}.}
 
 \p{Alternative proof:}
 

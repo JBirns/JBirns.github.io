@@ -1,0 +1,7 @@
+\title{Combining linear maps}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{There are natural ways to combine linear maps. If #{S\colon V \to W} is also linear, then so is #{\alpha T + \beta S\colon V \to W}, defined by #{(\alpha T + \beta S)(\mathbf{x}) = \alpha T(\mathbf{x}) + \beta S(\mathbf{x})}. Or if #{S\colon U \to V} is also linear, then so is #{T \circ S\colon U \to W}, the composition of maps.}

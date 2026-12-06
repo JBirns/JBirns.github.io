@@ -6,8 +6,8 @@
 
 \p{Note that (3) and (4) do \em{not} hold for infinite sets:}
 
-\ul{
-\li{\p{\strong{(1)} [(a)] #{f\colon \mathbb{N} \to \mathbb{N}}, #{x \mapsto x+1} is injective but not surjective.}
+\ol{
+\li{\p{#{f\colon \mathbb{N} \to \mathbb{N}}, #{x \mapsto x+1} is injective but not surjective.}
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
 \draw (0,-0.8) ellipse (0.45 and 1.2);
 \draw (2.5,-0.8) ellipse (0.45 and 1.2);
@@ -25,7 +25,7 @@
 \node at (0,-1.8) {$\vdots$}; \node at (2.5,-1.8) {$\vdots$};
 \node at (0,-2.5) {$\mathbb{N}$}; \node at (2.5,-2.5) {$\mathbb{N}$};
 \end{tikzpicture}}}
-\li{\p{\strong{(2)} [(b)] #{g\colon \mathbb{N} \to \mathbb{N}}, #{x \mapsto \begin{cases} x - 1 & \text{if } x \ne 1 \\ 1 & \text{if } x = 1 \end{cases}} is surjective but not injective.}
+\li{\p{#{g\colon \mathbb{N} \to \mathbb{N}}, #{x \mapsto \begin{cases} x - 1 & \text{if } x \ne 1 \\ 1 & \text{if } x = 1 \end{cases}} is surjective but not injective.}
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
 \draw (0,-1.025) ellipse (0.45 and 1.425);
 \draw (2.5,-1.025) ellipse (0.45 and 1.425);
@@ -47,7 +47,7 @@
 \node at (0,-2.25) {$\vdots$}; \node at (2.5,-2.25) {$\vdots$};
 \node at (0,-2.95) {$\mathbb{N}$}; \node at (2.5,-2.95) {$\mathbb{N}$};
 \end{tikzpicture}}}
-\li{\p{\strong{(3)} [(c)] #{h\colon \mathbb{N} \to \mathbb{N} \setminus \lbrace 1\rbrace }, #{x \mapsto x + 1} is a bijection from #{\mathbb{N}} to a proper subset of #{\mathbb{N}}.}
+\li{\p{#{h\colon \mathbb{N} \to \mathbb{N} \setminus \lbrace 1\rbrace }, #{x \mapsto x + 1} is a bijection from #{\mathbb{N}} to a proper subset of #{\mathbb{N}}.}
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
 \draw (0,-1.025) ellipse (0.45 and 1.425);
 \draw (2.5,-1.025) ellipse (0.45 and 1.425);

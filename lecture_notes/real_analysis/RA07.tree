@@ -4,28 +4,28 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(1)} [(i)] The limit is unique: if #{a_n \to a} and #{a_n \to b} then #{a = b}.}
-\li{\strong{(2)} [(ii)] If #{a_n \to a} as #{n \to \infty} and #{n_1 < n_2 < n_3 < \dots}, then #{a_{n_j} \to a} as #{j \to \infty} (subsequences converge to the same limit).}
-\li{\strong{(3)} [(iii)] If #{a_n = c} for all #{n}, then #{a_n \to c} as #{n \to \infty}.}
-\li{\strong{(4)} [(iv)] If #{a_n \to a} and #{b_n \to b}, then #{a_n + b_n \to a + b}.}
-\li{\strong{(5)} [(v)] If #{a_n \to a} and #{b_n \to b}, then #{a_n b_n \to ab}.}
-\li{\strong{(6)} [(vi)] If #{a_n \to a}, #{a_n \ne 0} for all #{n} and #{a \ne 0}, then #{1/a_n \to 1/a}.}
-\li{\strong{(7)} [(vii)] If #{a_n \le A} for all #{n} and #{a_n \to a}, then #{a \le A}.}
+\ol{
+\li{The limit is unique: if #{a_n \to a} and #{a_n \to b} then #{a = b}.}
+\li{If #{a_n \to a} as #{n \to \infty} and #{n_1 < n_2 < n_3 < \dots}, then #{a_{n_j} \to a} as #{j \to \infty} (subsequences converge to the same limit).}
+\li{If #{a_n = c} for all #{n}, then #{a_n \to c} as #{n \to \infty}.}
+\li{If #{a_n \to a} and #{b_n \to b}, then #{a_n + b_n \to a + b}.}
+\li{If #{a_n \to a} and #{b_n \to b}, then #{a_n b_n \to ab}.}
+\li{If #{a_n \to a}, #{a_n \ne 0} for all #{n} and #{a \ne 0}, then #{1/a_n \to 1/a}.}
+\li{If #{a_n \le A} for all #{n} and #{a_n \to a}, then #{a \le A}.}
 }
 
 \proof{
-\p{We only do (i), (ii) and (v); the rest are left as exercises ((vi) is Sheet 1, Q1).}
+\p{We only do (1), (2) and (5); the rest are left as exercises ((6) is Sheet 1, Q1).}
 
-\p{(i) Suppose #{a_n \to a} and #{a_n \to b}. Given #{\varepsilon > 0}, there exists #{n_1} such that #{|a_n - a| < \varepsilon} for all #{n \ge n_1}, and there exists #{n_2} such that #{|a_n - b| < \varepsilon} for all #{n \ge n_2}. Take #{N = \max\lbrace n_1, n_2\rbrace }. Then for #{n \ge N}, by the triangle inequality,}
+\p{(1) Suppose #{a_n \to a} and #{a_n \to b}. Given #{\varepsilon > 0}, there exists #{n_1} such that #{|a_n - a| < \varepsilon} for all #{n \ge n_1}, and there exists #{n_2} such that #{|a_n - b| < \varepsilon} for all #{n \ge n_2}. Take #{N = \max\lbrace n_1, n_2\rbrace }. Then for #{n \ge N}, by the triangle inequality,}
 
 ##{|a - b| \le |a_n - a| + |a_n - b| < 2\varepsilon.}
 
 \p{If #{a \ne b}, take #{\varepsilon = |a - b|/3} to get #{|a - b| < \tfrac{2}{3}|a - b|}, which is absurd. Hence #{a = b}.}
 
-\p{(ii) Given #{\varepsilon > 0}, there exists #{N} such that #{|a_n - a| < \varepsilon} for all #{n \ge N}. Since #{n_j \ge j} (by induction), we have #{|a_{n_j} - a| < \varepsilon} for all #{j \ge N}.}
+\p{(2) Given #{\varepsilon > 0}, there exists #{N} such that #{|a_n - a| < \varepsilon} for all #{n \ge N}. Since #{n_j \ge j} (by induction), we have #{|a_{n_j} - a| < \varepsilon} for all #{j \ge N}.}
 
-\p{(v) By the triangle inequality,}
+\p{(5) By the triangle inequality,}
 
 ##{|a_n b_n - ab| \le |a_n b_n - a_n b| + |a_n b - ab| = |a_n||b_n - b| + |b||a_n - a|.}
 

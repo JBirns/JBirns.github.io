@@ -1,0 +1,15 @@
+\title{General Lorentz transformation}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Elements of the 2D Lorentz group have the form}
+
+##{M(\theta) = \begin{pmatrix} \cosh\theta & \sinh\theta \\ \sinh\theta & \cosh\theta \end{pmatrix},}
+
+\p{and #{M(\theta_1)M(\theta_2) = M(\theta_1 + \theta_2)}.}
+
+\proof{
+\p{We require the columns #{M\mathbf{e}_0}, #{M\mathbf{e}_1} to be “orthonormal” like #{\mathbf{e}_0}, #{\mathbf{e}_1} (with respect to the new inner product). The first column is fixed by requiring #{(M\mathbf{e}_0, M\mathbf{e}_0) = 1}, or #{M_{00}^2 - M_{10}^2 = 1}, and #{M_{00} \ge 1}. The second column is fixed by #{(M\mathbf{e}_0, M\mathbf{e}_1) = 0} and #{(M\mathbf{e}_1, M\mathbf{e}_1) = -1}, and #{\det M = 1} fixes the overall sign.}
+}

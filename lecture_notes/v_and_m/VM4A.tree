@@ -1,0 +1,15 @@
+\title{Computing an inverse via the adjugate}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider #{A = \begin{pmatrix} 1 & 1 & a \\ a & 1 & 1 \\ 1 & a & 1 \end{pmatrix}}. We previously found #{\det A = (a - 1)^2(a + 2)} (\ref{VM40}), hence #{A^{-1}} exists if #{a \ne 1} and #{a \ne -2}. The matrix of cofactors is}
+
+##{\Delta = \begin{pmatrix} 1 - a & 1 - a & a^2 - 1 \\ a^2 - 1 & 1 - a & 1 - a \\ 1 - a & a^2 - 1 & 1 - a \end{pmatrix};}
+
+\p{e.g. #{A^{12} = \begin{vmatrix} a & 1 \\ 1 & 1 \end{vmatrix} = a - 1}, so #{\Delta_{12} = (-1)^{1+2}A^{12} = 1 - a}. The adjugate is #{\widetilde{A} = \Delta^T}, and}
+
+##{A^{-1} = \frac{1}{\det A}\widetilde{A} = \frac{1}{(1 - a)(a + 2)}\begin{pmatrix} 1 & -(1 + a) & 1 \\ 1 & 1 & -(1 + a) \\ -(1 + a) & 1 & 1 \end{pmatrix},}
+
+\p{provided #{a \ne 1} and #{a \ne -2}.}

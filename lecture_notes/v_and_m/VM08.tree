@@ -1,0 +1,19 @@
+\title{Modulus and argument}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For #{z = -1 + i\sqrt{3} = 2\left(-\tfrac{1}{2} + i\tfrac{\sqrt{3}}{2}\right)} we have #{|z| = 2} and #{\arg(z) = \frac{2\pi}{3} + 2n\pi}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-1.8,0) -- (2,0) node[right] {$\operatorname{Re}$};
+\draw[->] (0,-1.8) -- (0,1.9) node[above] {$\operatorname{Im}$};
+\draw[->] (0,0) -- (-0.8,1.39) node[above left] {$z$};
+\draw[->] (0,0) -- (0.8,-1.39) node[below right] {$-z$};
+\node[left] at (-0.4,0.6) {$2$};
+\draw (0.4,0) arc (0:120:0.4);
+\node at (0.55,0.45) {$\tfrac{2\pi}{3}$};
+\end{tikzpicture}}
+
+\p{Note #{\tan\theta = -\sqrt{3}} gives #{\theta = \frac{2\pi}{3} + 2n\pi = \arg(z)} or #{\theta = -\frac{\pi}{3} + 2n\pi = \arg(-z)}, so #{\tan\theta} alone does not determine the argument.}

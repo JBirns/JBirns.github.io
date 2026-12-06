@@ -1,0 +1,23 @@
+\title{Interpretation of the scalar product}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For #{\mathbf{a} \ne \mathbf{0}}, consider #{\mathbf{u} = \frac{\mathbf{a}}{|\mathbf{a}|}}. Then}
+
+##{\mathbf{u} \cdot \mathbf{b} = \frac{1}{|\mathbf{a}|}\mathbf{a} \cdot \mathbf{b} = |\mathbf{b}|\cos\theta}
+
+\p{is the \em{component} of #{\mathbf{b}} along #{\mathbf{a}}. We can write #{\mathbf{b} = \mathbf{b}_\parallel + \mathbf{b}_\perp} with #{\mathbf{b}_\parallel \parallel \mathbf{a}} and #{\mathbf{b}_\perp \perp \mathbf{a}}, where}
+
+##{\mathbf{b}_\parallel = (\mathbf{b} \cdot \mathbf{u})\mathbf{u}, \qquad \mathbf{b}_\perp = \mathbf{b} - (\mathbf{b} \cdot \mathbf{u})\mathbf{u}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (0,0) -- (0,1.2) node[left] {$\mathbf{a}$};
+\draw[->, thick] (0,0) -- (3,2.2) node[right] {$\mathbf{b}$};
+\draw[->] (0,0) -- (0,2.2) node[left] {$\mathbf{b}_\parallel$};
+\draw[->] (0,0) -- (3,0) node[below] {$\mathbf{b}_\perp$};
+\draw[dashed] (0,2.2) -- (3,2.2) -- (3,0);
+\end{tikzpicture}}
+
+\p{Note #{\mathbf{a} \cdot \mathbf{b} = \mathbf{a} \cdot \mathbf{b}_\parallel}.}

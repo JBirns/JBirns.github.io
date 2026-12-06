@@ -6,16 +6,16 @@
 
 \p{Let #{X}, #{Y} be random variables (both integrable) on the same probability space.}
 
-\ul{
-\li{[(i)] #{\mathbb{E}[X + Y] = \mathbb{E}[X] + \mathbb{E}[Y]}.}
-\li{\p{[(ii)] In fact, for #{\lambda, \mu \in \mathbb{R}},}
+\ol{
+\li{#{\mathbb{E}[X + Y] = \mathbb{E}[X] + \mathbb{E}[Y]}.}
+\li{\p{In fact, for #{\lambda, \mu \in \mathbb{R}},}
 ##{\mathbb{E}[\lambda X + \mu Y] = \lambda\,\mathbb{E}[X] + \mu\,\mathbb{E}[Y].}}
 }
 
 \p{Similarly, #{\mathbb{E}[\lambda_1X_1 + \dots + \lambda_nX_n] = \lambda_1\mathbb{E}[X_1] + \dots + \lambda_n\mathbb{E}[X_n]}.}
 
 \proof{
-\p{Of (ii): #{\mathbb{E}[\lambda X + \mu Y] = \sum_{z\in\operatorname{Im}(\lambda X + \mu Y)} z\,\mathbb{P}(\lambda X + \mu Y = z)} is ugly and awkward, so use the other definition:}
+\p{Of (2): #{\mathbb{E}[\lambda X + \mu Y] = \sum_{z\in\operatorname{Im}(\lambda X + \mu Y)} z\,\mathbb{P}(\lambda X + \mu Y = z)} is ugly and awkward, so use the other definition:}
 
 ##{\begin{aligned}
 \mathbb{E}[\lambda X + \mu Y] &= \sum_{\omega\in\Omega} \big(\lambda X(\omega) + \mu Y(\omega)\big)\mathbb{P}(\lbrace \omega\rbrace ) \\

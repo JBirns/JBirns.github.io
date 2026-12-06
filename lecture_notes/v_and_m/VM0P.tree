@@ -1,0 +1,11 @@
+\title{A logarithm}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{z = -3i = 3(-i) = e^{\log 3}e^{-i\pi /2 + 2n\pi i} = e^{\log 3 - i\pi /2 + 2n\pi i}}. Then}
+
+##{\log z = \log 3 - \frac{i\pi}{2} + 2n\pi i,}
+
+\p{and #{\arg z = \frac{3\pi}{2}} or #{-\frac{\pi}{2}} with the restrictions above.}

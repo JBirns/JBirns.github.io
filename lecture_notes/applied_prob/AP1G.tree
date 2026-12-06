@@ -6,21 +6,21 @@
 
 \p{Let #{X} be a minimal right-continuous process with values in a countable set #{I} (for all #{t \ge \zeta}, the process is at a state #{\lbrace \infty\rbrace }). Let #{Q} be a #{Q}-matrix with jump matrix #{\tilde P}. Then the following are equivalent:}
 
-\ul{
-\li{\strong{(1)} [(a)] #{X} is a continuous-time Markov chain with generator #{Q}.}
-\li{\p{\strong{(2)} [(b)] For all #{n \ge 0}, #{0 \le t_0 < t_1 < \dots < t_{n+1}} and all states #{x_0, x_1, \dots, x_{n+1} \in I},}
+\ol{
+\li{#{X} is a continuous-time Markov chain with generator #{Q}.}
+\li{\p{For all #{n \ge 0}, #{0 \le t_0 < t_1 < \dots < t_{n+1}} and all states #{x_0, x_1, \dots, x_{n+1} \in I},}
 ##{\mathbb{P}(X_{t_{n+1}} = x_{n+1} \mid X_{t_n} = x_n, \dots, X_{t_0} = x_0) = p_{x_nx_{n+1}}(t_{n+1} - t_n),}
 \p{where #{(P(t)) = (p_{xy}(t))_{t\ge0}} is the \em{minimal non-negative solution} to the \em{backward equations}}
 ##{P'(t) = QP(t), \qquad P(0) = I. \qquad (*)}
 \p{(Minimality means that if #{\bar P} is another non-negative solution to #{(*)}, then #{\bar p_{xy}(t) \ge p_{xy}(t)} for all #{t \ge 0}, #{x, y \in I}.)}}
-\li{\p{\strong{(3)} [(c)] #{P(t)} is also the minimal non-negative solution to the \em{forward equations}}
+\li{\p{#{P(t)} is also the minimal non-negative solution to the \em{forward equations}}
 ##{P'(t) = P(t)Q, \qquad P(0) = I.}}
 }
 
-\p{(We shall skip (c); for a proof see Norris Theorem 2.8.6.)}
+\p{(We shall skip (3); for a proof see Norris Theorem 2.8.6.)}
 
 \proof{
-\p{(a) #{\implies} (b): if #{(J_n)} denotes the jump times, we have (recall #{J_1 \sim \operatorname{Exp}(q_x)})}
+\p{(1) #{\implies} (2): if #{(J_n)} denotes the jump times, we have (recall #{J_1 \sim \operatorname{Exp}(q_x)})}
 
 ##{\mathbb{P}_x(X_t = y, J_1 > t) = \mathbf{1}(x = y)e^{-q_xt}.}
 
@@ -72,5 +72,5 @@ p_{xy}(t) = \mathbb{P}_x(X_t = y) &= \mathbf{1}(x = y)e^{-q_xt} + \sum_{z\ne x}\
 
 \p{by #{(\oplus)}.}
 
-\p{(b) #{\implies} (a): since (b) determines the f.d.d.s and hence the right-continuous process #{X}, and (a) #{\implies} (b), hence (b) #{\implies} (a).}
+\p{(2) #{\implies} (1): since (2) determines the f.d.d.s and hence the right-continuous process #{X}, and (1) #{\implies} (2), hence (2) #{\implies} (1).}
 }

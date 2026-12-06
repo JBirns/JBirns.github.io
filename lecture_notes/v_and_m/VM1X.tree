@@ -1,0 +1,7 @@
+\title{Inner product on a real vector space}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{An inner product is an additional structure on a real vector space #{V}, also characterised by axioms. For #{\mathbf{v}, \mathbf{w} \in V} write the inner product as #{\mathbf{v} \cdot \mathbf{w}} or #{(\mathbf{v}, \mathbf{w}) \in \mathbb{R}}. This satisfies axioms corresponding to the properties of the inner product on #{\mathbb{R}^n} (\ref{VM1M}): it is (1) symmetric, (2) bilinear and (3) positive definite.}

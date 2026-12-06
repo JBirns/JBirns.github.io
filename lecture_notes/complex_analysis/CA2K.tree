@@ -6,9 +6,9 @@
 
 \p{Evaluate #{\int_0^\infty \frac{1}{1 + x^4}\,dx}.}
 
-\ul{
-\li{\strong{(i)} #{\frac{1}{1 + x^4} = \frac{1}{1 + (-x)^4}}, so #{\int_0^\infty = \frac{1}{2}\int_{-\infty}^\infty}.}
-\li{\strong{(ii)} #{|x| \gg 1 \implies \big| \frac{1}{1 + x^4} \big| \ll 1}.}
+\ol{
+\li{#{\frac{1}{1 + x^4} = \frac{1}{1 + (-x)^4}}, so #{\int_0^\infty = \frac{1}{2}\int_{-\infty}^\infty}.}
+\li{#{|x| \gg 1 \implies \big| \frac{1}{1 + x^4} \big| \ll 1}.}
 }
 
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]
@@ -25,7 +25,7 @@
 \node[blue] at (-1.2,-0.5) {$\gamma_R$};
 \end{tikzpicture}}
 
-\p{#{1 + z^4} has #{4} simple zeros: #{e^{\pi i/4}, e^{3\pi i/4}, e^{5\pi i/4}, e^{7\pi i/4}}. #{\gamma_R} (the semicircular contour) has winding number #{1} around #{e^{\pi i/4}, e^{3\pi i/4}} and #{0} around the others. Using (ii) with #{g = 1}, #{h = 1 + z^4}:}
+\p{#{1 + z^4} has #{4} simple zeros: #{e^{\pi i/4}, e^{3\pi i/4}, e^{5\pi i/4}, e^{7\pi i/4}}. #{\gamma_R} (the semicircular contour) has winding number #{1} around #{e^{\pi i/4}, e^{3\pi i/4}} and #{0} around the others. Using (2) with #{g = 1}, #{h = 1 + z^4}:}
 
 ##{\operatorname{Res}_{z=e^{\pi i/4}} \frac{1}{z^4 + 1} = \frac{1}{4e^{3\pi i/4}}, \quad \operatorname{Res}_{z=e^{3\pi i/4}} \frac{1}{z^4 + 1} = \frac{1}{4e^{9\pi i/4}} = \frac{1}{4e^{\pi i/4}}.}
 

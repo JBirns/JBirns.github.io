@@ -15,10 +15,10 @@
 
 \p{Given an algorithm #{\mathcal{A}} and a word #{w}, we define the \em{successor} of #{w} according to #{\mathcal{A}} as follows:}
 
-\ul{
-\li{\strong{(i)} Among all of the #{u_1, \ldots, u_n} find the one with the \em{smallest} index which appears as a subword of #{w}.}
-\li{\strong{(ii)} Say #{u_i} is the result of the previous step. Find the first occurrence of #{u_i} in #{w}: #{w = t u_i v} for some words #{t, v}.}
-\li{\strong{(iii)} The successor of #{w} is the word #{t u_i' v}.}
+\ol{
+\li{Among all of the #{u_1, \ldots, u_n} find the one with the \em{smallest} index which appears as a subword of #{w}.}
+\li{Say #{u_i} is the result of the previous step. Find the first occurrence of #{u_i} in #{w}: #{w = t u_i v} for some words #{t, v}.}
+\li{The successor of #{w} is the word #{t u_i' v}.}
 }
 
 \transclude{CLT06}

@@ -6,7 +6,7 @@
 
 \p{Let #{U, V, W} be #{F}-vector spaces.}
 
-\ul{
-\li{\strong{(i)} #{\mathrm{Id}_V \colon V \to V}, #{x \mapsto x} is a linear map.}
-\li{\strong{(ii)} If #{\beta \colon U \to V} and #{\alpha \colon V \to W} are linear, then #{\alpha \circ \beta \colon U \to W} is linear. Linearity is \em{stable} under composition.}
+\ol{
+\li{#{\mathrm{Id}_V \colon V \to V}, #{x \mapsto x} is a linear map.}
+\li{If #{\beta \colon U \to V} and #{\alpha \colon V \to W} are linear, then #{\alpha \circ \beta \colon U \to W} is linear. Linearity is \em{stable} under composition.}
 }

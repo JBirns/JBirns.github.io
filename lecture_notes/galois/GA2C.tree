@@ -6,17 +6,17 @@
 
 \p{Let #{[L:K] < \infty}. Write #{L = K(\alpha_1, \ldots, \alpha_n)} and #{f_i = } minimal polynomial of #{\alpha_i} over #{K}. Let #{M/K} be any field extension in which #{\prod f_i} splits as a product of linear factors (e.g. #{M = \overline{K}}). The following are equivalent:}
 
-\ul{
-\li{\strong{(i)} #{L/K} is separable.}
-\li{\strong{(ii)} Each #{\alpha_i} is separable over #{K}.}
-\li{\strong{(iii)} Each #{f_i} splits into distinct linear factors over #{M}.}
-\li{\strong{(iv)} #{\#\operatorname{Hom}_K(L, M) = [L:K]}.}
+\ol{
+\li{#{L/K} is separable.}
+\li{Each #{\alpha_i} is separable over #{K}.}
+\li{Each #{f_i} splits into distinct linear factors over #{M}.}
+\li{#{\#\operatorname{Hom}_K(L, M) = [L:K]}.}
 }
 
 \proof{
-\p{(i) #{\implies} (ii) #{\implies} (iii) by definition.}
+\p{(1) #{\implies} (2) #{\implies} (3) by definition.}
 
-\p{(iii) #{\implies} (iv): done by \ref{GA2B}.}
+\p{(3) #{\implies} (4): done by \ref{GA2B}.}
 
-\p{(iv) #{\implies} (i): Let #{\beta \in L}. Applying \ref{GA2B} to #{L = K(\alpha_1, \ldots, \alpha_n, \beta)} shows #{\beta} is separable over #{K}.}
+\p{(4) #{\implies} (1): Let #{\beta \in L}. Applying \ref{GA2B} to #{L = K(\alpha_1, \ldots, \alpha_n, \beta)} shows #{\beta} is separable over #{K}.}
 }

@@ -31,7 +31,7 @@
 &= |h|\sum_{n=2}^\infty |a_n|\,n(n-1)(|z| + |h|)^{n-2},
 \end{aligned}}
 
-\p{where the second inequality is \ref{RA2S}(ii).
+\p{where the second inequality is \ref{RA2S}(2).
 By \ref{RA2R}, for #{|h|} small enough, #{\sum_{n=2}^\infty |a_n|\,n(n-1)(|z| + |h|)^{n-2}} converges to #{A(h)}, say. But #{A(h) \le A(r)} for #{|h| < r} with #{|z| + r < R}. So}
 
 ##{|I| \le |h|A(h) \le |h|A(r) \to 0 \quad \text{as } h \to 0.}

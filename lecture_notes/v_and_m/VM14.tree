@@ -1,0 +1,11 @@
+\title{Properties of the vector product}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+##{\begin{gathered}
+\mathbf{a} \wedge \mathbf{b} = -\mathbf{b} \wedge \mathbf{a}, \qquad (\lambda\mathbf{a}) \wedge \mathbf{b} = \lambda(\mathbf{a} \wedge \mathbf{b}) = \mathbf{a} \wedge (\lambda\mathbf{b}), \\
+\mathbf{a} \wedge (\mathbf{b} + \mathbf{c}) = \mathbf{a} \wedge \mathbf{b} + \mathbf{a} \wedge \mathbf{c}, \qquad \mathbf{a} \wedge \mathbf{b} = \mathbf{0} \iff \mathbf{a} \parallel \mathbf{b}, \\
+\mathbf{a} \wedge \mathbf{b} \perp \mathbf{a}, \mathbf{b}: \quad \mathbf{a} \cdot (\mathbf{a} \wedge \mathbf{b}) = \mathbf{b} \cdot (\mathbf{a} \wedge \mathbf{b}) = 0.
+\end{gathered}}

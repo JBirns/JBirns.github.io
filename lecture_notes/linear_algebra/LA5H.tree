@@ -57,9 +57,9 @@
 
 \p{As a conclusion, for #{v \in V_{\lambda_j} \cap \big( \sum_{i \neq j} V_{\lambda_i} \big)}:}
 
-\ul{
-\li{\strong{1.} #{v \in V_{\lambda_j} \implies \pi_j(v) = v};}
-\li{\strong{2.} #{v \in \sum_{i \neq j} V_{\lambda_i} \implies \pi_j(v) = 0};}
+\ol{
+\li{#{v \in V_{\lambda_j} \implies \pi_j(v) = v};}
+\li{#{v \in \sum_{i \neq j} V_{\lambda_i} \implies \pi_j(v) = 0};}
 }
 
 \p{so #{v = 0}. We have proved}

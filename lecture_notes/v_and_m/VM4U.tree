@@ -1,0 +1,7 @@
+\title{Hermitian matrices are self-adjoint}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{A} is hermitian then #{(A\mathbf{v})^\dagger\mathbf{w} = \mathbf{v}^\dagger(A\mathbf{w})} for all #{\mathbf{v}, \mathbf{w} \in \mathbb{C}^n}, since the LHS is #{(\mathbf{v}^\dagger A^\dagger)\mathbf{w} = \mathbf{v}^\dagger(A^\dagger\mathbf{w}) = \mathbf{v}^\dagger A\mathbf{w} = } RHS.}

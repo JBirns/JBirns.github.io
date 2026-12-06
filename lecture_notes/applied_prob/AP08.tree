@@ -6,8 +6,8 @@
 
 \p{For every #{\omega \in \Omega}, the path #{t \mapsto X_t(\omega)} of a right-continuous process stays constant for a while. So there are three possibilities:}
 
-\ul{
-\li{\p{\strong{(1)} [(i)] The path makes many jumps, but only finitely many in any interval #{[0,t]}.}
+\ol{
+\li{\p{The path makes many jumps, but only finitely many in any interval #{[0,t]}.}
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.7]
 \draw[->] (0,-0.3) -- (0,2.4) node[left] {$X_t(\omega)$};
 \draw[->] (-0.2,0) -- (8,0);
@@ -18,7 +18,7 @@
 \foreach \x /\l in {0/J_0,1.5/J_1,3/J_2,5/J_3,6.8/J_4} {\draw[dashed] (\x,0) -- (\x,2.2); \node[below] at (\x,0) {$\l$};}
 \node[below] at (0.75,-0.4) {$S_1$}; \node[below] at (2.25,-0.4) {$S_2$}; \node[below] at (4,-0.4) {$S_3$};
 \end{tikzpicture}}}
-\li{\p{\strong{(2)} [(ii)] The path makes finitely many jumps and is absorbed in some state.}
+\li{\p{The path makes finitely many jumps and is absorbed in some state.}
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.7]
 \draw[->] (0,-0.3) -- (0,2.4) node[left] {$X_t(\omega)$};
 \draw[->] (-0.2,0) -- (8,0) node[right] {$t$};
@@ -27,7 +27,7 @@
 \draw[thick,->] (3.2,1.1) -- (7.5,1.1);
 \foreach \x in {1.6,3.2} \draw[dashed] (\x,0) -- (\x,2.2);
 \end{tikzpicture}}}
-\li{\p{\strong{(3)} [(iii)] The path makes infinitely many jumps in a finite time interval. After the \em{explosion time} #{\zeta}, the process starts afresh.}
+\li{\p{The path makes infinitely many jumps in a finite time interval. After the \em{explosion time} #{\zeta}, the process starts afresh.}
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.7]
 \draw[->] (0,-0.3) -- (0,2.4) node[left] {$X_t(\omega)$};
 \draw[->] (-0.2,0) -- (8,0) node[right] {$t$};

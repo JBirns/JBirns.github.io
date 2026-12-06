@@ -1,0 +1,20 @@
+\title{Geometry of Lorentz transformations}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The curves with #{(\mathbf{x}, \mathbf{x}) = k}, constant, are hyperbolae (or, for #{k = 0}, the lines #{x_1 = \pm x_0}), and Lorentz transformations move points #{\mathbf{x} \mapsto \mathbf{x}' = M\mathbf{x}} along these curves.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1.1]
+\draw[->] (-2.3,0) -- (2.5,0) node[right] {$x_1$};
+\draw[->] (0,-0.5) -- (0,2.4) node[above] {$x_0$};
+\draw (-2,-0.4) -- (0,0) -- (2.2,2.2); \draw (2,-0.4) -- (0,0) -- (-2.2,2.2);
+\node[right] at (2.2,2.2) {$k = 0$};
+\draw[thick, domain=-1.2:1.2, samples=40, smooth] plot ({0.8*sinh(\x)}, {0.8*cosh(\x)});
+\node[above] at (-1.3,1.5) {$k > 0$};
+\draw[thick, domain=-0.2:1.3, samples=40, smooth] plot ({0.8*cosh(\x)}, {0.8*sinh(\x)});
+\node[right] at (1.6,1.2) {$k < 0$};
+\draw[->] (0,0) -- (0,0.8) node[left] {$\mathbf{x}$};
+\draw[->] (0,0) -- (0.6,1.0) node[right] {$\mathbf{x}' = M\mathbf{x}$};
+\end{tikzpicture}}

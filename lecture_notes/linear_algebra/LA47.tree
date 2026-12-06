@@ -7,9 +7,9 @@
 \p{#{F^n \times \cdots \times F^n \to F}, #{(A^{(1)}, \ldots, A^{(n)}) \mapsto \det A} is a volume form.}
 
 \proof{
-\p{(i) Multilinear: for #{\sigma \in S_n}, #{\prod_{i=1}^n a_{\sigma(i)i}} is multilinear, as there is only one term from each column appearing in the expression. The sum of multilinear maps is multilinear.}
+\p{(1) Multilinear: for #{\sigma \in S_n}, #{\prod_{i=1}^n a_{\sigma(i)i}} is multilinear, as there is only one term from each column appearing in the expression. The sum of multilinear maps is multilinear.}
 
-\p{(ii) Alternate: assume #{k \neq l} and #{A^{(k)} = A^{(l)}}. We want to show #{\det A = 0}. Let #{\tau} be the transposition #{\tau_{kl}}; then #{A^{(k)} = A^{(l)} \iff a_{ij} = a_{i\tau(j)}} for all #{i, j}. We can decompose}
+\p{(2) Alternate: assume #{k \neq l} and #{A^{(k)} = A^{(l)}}. We want to show #{\det A = 0}. Let #{\tau} be the transposition #{\tau_{kl}}; then #{A^{(k)} = A^{(l)} \iff a_{ij} = a_{i\tau(j)}} for all #{i, j}. We can decompose}
 
 ##{S_n = A_n \sqcup \tau A_n \quad \text{(disjoint union)},}
 

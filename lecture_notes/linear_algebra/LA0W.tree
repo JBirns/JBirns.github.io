@@ -6,16 +6,16 @@
 
 \p{Let #{V} be a finite dimensional vector space over #{F}. Take}
 
-\ul{
-\li{\strong{(i)} #{(v_1, \ldots, v_m)} free;}
-\li{\strong{(ii)} #{(w_1, \ldots, w_n)} generating, i.e. #{\langle w_1, \ldots, w_n \rangle = V}.}
+\ol{
+\li{#{(v_1, \ldots, v_m)} free;}
+\li{#{(w_1, \ldots, w_n)} generating, i.e. #{\langle w_1, \ldots, w_n \rangle = V}.}
 }
 
 \p{Then}
 
-\ul{
-\li{\strong{(I)} #{m \leq n};}
-\li{\strong{(II)} up to reordering, #{(v_1, \ldots, v_m, w_{m+1}, \ldots, w_n)} spans #{V}.}
+\ol{
+\li{#{m \leq n};}
+\li{up to reordering, #{(v_1, \ldots, v_m, w_{m+1}, \ldots, w_n)} spans #{V}.}
 }
 
 \proof{

@@ -1,0 +1,7 @@
+\title{Dimension}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The number of vectors in any basis is called the \em{dimension} of #{V}, #{\dim V}. Note #{\mathbb{R}^n} has dimension #{n}. By convention, the vector space #{\lbrace \mathbf{0}\rbrace } has dimension #{0}. Not every vector space is finite dimensional.}

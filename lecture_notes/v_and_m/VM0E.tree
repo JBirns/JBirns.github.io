@@ -1,0 +1,26 @@
+\title{Multiplication in polar form}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{z_1 = r_1\operatorname{cis}\theta_1} and #{z_2 = r_2\operatorname{cis}\theta_2} (where #{\operatorname{cis}\theta = \cos\theta + i\sin\theta}), then}
+
+##{z_1z_2 = r_1r_2\operatorname{cis}(\theta_1 + \theta_2),}
+
+\p{i.e. moduli multiply and arguments add.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-0.3,0) -- (3.5,0) node[right] {$\operatorname{Re}$};
+\draw[->] (0,-0.3) -- (0,3) node[above] {$\operatorname{Im}$};
+\draw[->] (0,0) -- (1.8,0.6) node[right] {$z_1$};
+\draw[->] (0,0) -- (1.3,1.1) node[above right] {$z_2$};
+\draw[->] (0,0) -- (0.6,2.6) node[right] {$z_1z_2$};
+\draw (1.0,0) arc (0:18.4:1.0); \node at (1.25,0.15) {$\theta_1$};
+\draw (0.7,0) arc (0:40:0.7); \node at (0.6,0.6) {$\theta_2$};
+\draw (0.4,0) arc (0:77:0.4); \node[left] at (0.15,0.45) {$\theta_1 + \theta_2$};
+\end{tikzpicture}}
+
+\proof{
+\p{Direct check: calculate #{z_1z_2} and use the standard trigonometric formulae.}
+}

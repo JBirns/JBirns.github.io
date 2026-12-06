@@ -6,8 +6,8 @@
 
 \p{Differences with \ref{CLT13}:}
 
-\ul{
-\li{\strong{(i)} No #{\alpha, \beta} assumptions.}
-\li{\strong{(ii)} Need #{|\mathcal{H}_{n,m}|} finite instead (with this the proof is now identical).}
-\li{\strong{(iii)} We do not get efficiently PAC, as we have dropped the polynomial bound on the number of samples.}
+\ol{
+\li{No #{\alpha, \beta} assumptions.}
+\li{Need #{|\mathcal{H}_{n,m}|} finite instead (with this the proof is now identical).}
+\li{We do not get efficiently PAC, as we have dropped the polynomial bound on the number of samples.}
 }

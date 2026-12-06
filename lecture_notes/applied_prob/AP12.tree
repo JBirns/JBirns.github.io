@@ -4,6 +4,6 @@
 \author{JB00}
 \import{macros}
 
-\p{Let #{P'(t) = (p_{ij}'(t))_{i,j}}. Then in (iii) we can write the equations as #{P'(t) = P(t)Q}, where}
+\p{Let #{P'(t) = (p_{ij}'(t))_{i,j}}. Then in (3) we can write the equations as #{P'(t) = P(t)Q}, where}
 
 ##{Q = \begin{pmatrix} -q_1 & q_1 & 0 & \cdots \\ 0 & -q_2 & q_2 & 0 & \cdots \\ \vdots & & -q_3 & q_3 & 0 & \cdots \\ 0 & & & \ddots & \ddots \end{pmatrix}.}

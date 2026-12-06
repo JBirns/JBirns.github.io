@@ -1,0 +1,15 @@
+\title{Orthogonal vectors are independent}
+\taxon{Lemma}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In a real vector space #{V} with inner product, if #{\mathbf{v}_1, \dots, \mathbf{v}_r} are non-zero and orthogonal, i.e. #{(\mathbf{v}_i, \mathbf{v}_i) \ne 0} and #{(\mathbf{v}_i, \mathbf{v}_j) = 0} for #{i \ne j}, then #{\mathbf{v}_1, \dots, \mathbf{v}_r} are linearly independent.}
+
+\proof{
+\p{Suppose #{\sum_i \alpha_i\mathbf{v}_i = \mathbf{0}}. Then for each fixed #{j},}
+
+##{\Big(\mathbf{v}_j, \sum_i \alpha_i\mathbf{v}_i\Big) = \sum_i \alpha_i(\mathbf{v}_j, \mathbf{v}_i) = \alpha_j(\mathbf{v}_j, \mathbf{v}_j) = 0,}
+
+\p{so #{\alpha_j = 0}, as claimed.}
+}

@@ -8,10 +8,10 @@
 
 \p{\em{For PAC+MQ} (we don’t even need the MQ):}
 
-\ul{
-\li{\strong{1.} Take #{\approx \frac{1}{\varepsilon^2}} samples.}
-\li{\strong{2.} If any sample has value #{1}, then output the function that only takes the value #{1} at that sample.}
-\li{\strong{3.} If all samples are negative, return #{h \equiv 0}.}
+\ol{
+\li{Take #{\approx \frac{1}{\varepsilon^2}} samples.}
+\li{If any sample has value #{1}, then output the function that only takes the value #{1} at that sample.}
+\li{If all samples are negative, return #{h \equiv 0}.}
 }
 
 \p{Notice if #{h \equiv 0},}

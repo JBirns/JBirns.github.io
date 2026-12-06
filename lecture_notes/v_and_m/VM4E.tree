@@ -1,0 +1,13 @@
+\title{Echelon form}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In the general case we aim to carry out steps as in the example until we obtain an equivalent system #{M\mathbf{x} = \mathbf{d}}, with #{M} (#{m \times n}) in block form}
+
+##{M = \begin{pmatrix} \widehat{M} & \ast \\ 0 & 0 \end{pmatrix}, \qquad \widehat{M} = \begin{pmatrix} M_{11} & & \ast \\ & \ddots & \\ 0 & & M_{rr} \end{pmatrix} \quad (r \times r \text{ upper triangular}),}
+
+\p{with #{M_{jj} \ne 0} for each #{j}. #{M} is obtained from #{A} by row operations, including row exchanges, and column exchanges (which relabel the variables #{x_i}). Such an #{M} is an example of \em{echelon form}.}
+
+\p{Note: #{x_{r+1}, \dots, x_n} are undetermined; we need #{d_{r+1} = \dots = d_m = 0}, else there is no solution; and if this is satisfied, then #{x_1, \dots, x_r} are determined successively. Here #{r = \operatorname{rank}M = \operatorname{rank}A}. If #{n = m} then #{\det A = \pm\det M}, and if #{r = n = m} then #{\det M = M_{11}M_{22}\cdots M_{rr} \ne 0}, so #{A} and #{M} are invertible.}

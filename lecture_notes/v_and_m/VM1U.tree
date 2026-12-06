@@ -1,0 +1,11 @@
+\title{Subspaces of #{\mathbb{R}^3}}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In 3D or #{\mathbb{R}^3}, a line or plane through #{\mathbf{0}} is a subspace, but a line or plane that does not contain #{\mathbf{0}} is not a subspace. For example, with}
+
+##{\mathbf{v}_1 = \begin{pmatrix} 1 \\ 0 \\ -1 \end{pmatrix}, \quad \mathbf{v}_2 = \begin{pmatrix} 1 \\ 1 \\ -2 \end{pmatrix}, \quad \mathbf{n} = \begin{pmatrix} 1 \\ 1 \\ 1 \end{pmatrix},}
+
+\p{#{\operatorname{span}\lbrace \mathbf{v}_1, \mathbf{v}_2\rbrace  = \lbrace \mathbf{r} : \mathbf{n} \cdot \mathbf{r} = 0\rbrace } is a plane and a subspace. But #{\lbrace \mathbf{r} : \mathbf{n} \cdot \mathbf{r} = 1\rbrace } is a plane but not a subspace: if #{\mathbf{r}}, #{\mathbf{r}'} are on the plane, then #{(\mathbf{r} + \mathbf{r}') \cdot \mathbf{n} = 2}.}

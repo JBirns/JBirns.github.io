@@ -58,7 +58,7 @@
 
 \p{\strong{Sidebar.} \em{Claim:} if #{G_1 \leq \cdots \leq G_n} is multiplicity-free with GT-basis #{\lbrace v_T\rbrace } and GT-algebra #{\mathcal{A}}, then the vector #{v_T} can be uniquely recovered provided you give me the eigenvalue of #{f * v_T} for all #{f \in \mathcal{A}}. \em{Proof of claim:} recall there exists #{F_T \in \mathcal{A}} given by #{F_T * v_{T'} = v_T} if #{T = T'}, #{0} if #{T \neq T'}. So if you know the eigenvalues, you have #{F_T} as a linear combination, and so you recover #{v_T}.}
 
-\p{In the case of (iii), in the basis #{\lbrace v_\alpha, v_{s_i\alpha}\rbrace },}
+\p{In the case of (3), in the basis #{\lbrace v_\alpha, v_{s_i\alpha}\rbrace },}
 
 ##{X_i = \begin{pmatrix} a_i & 0 \\ 0 & a_{i+1} \end{pmatrix}, \qquad X_{i+1} = \begin{pmatrix} a_{i+1} & 0 \\ 0 & a_i \end{pmatrix}.}
 

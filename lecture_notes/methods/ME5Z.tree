@@ -5,12 +5,12 @@
 
 \p{There are three possibilities for #{\lambda} (#{-}ve, #{0}, #{+}ve) in the spatial ODE (3.6), but restricted by (3.1).}
 
-\ul{
-\li{\p{\strong{(i)} #{\lambda < 0}: take #{\chi^2 = -\lambda}; then}
+\ol{
+\li{\p{#{\lambda < 0}: take #{\chi^2 = -\lambda}; then}
 ##{X(x) = Ae^{\chi x} + Be^{-\chi x} = \tilde A\cosh(\chi x) + \tilde B\sinh(\chi x),}
 \p{but #{X(0) = X(L) = 0 \implies \tilde A = \tilde B = 0} (only the trivial solution).}}
-\li{\strong{(ii)} #{\lambda = 0}: then #{X(x) = Ax + B \implies A = B = 0} by (3.1).}
-\li{\p{\strong{(iii)} #{\lambda > 0}: then #{X(x) = A\cos\sqrt\lambda\,x + B\sin\sqrt\lambda\,x}. Hence the b.c.s (3.1) imply #{A = 0}, #{B\sin\sqrt\lambda L = 0}, with #{\sqrt\lambda L = n\pi}, so}
+\li{#{\lambda = 0}: then #{X(x) = Ax + B \implies A = B = 0} by (3.1).}
+\li{\p{#{\lambda > 0}: then #{X(x) = A\cos\sqrt\lambda\,x + B\sin\sqrt\lambda\,x}. Hence the b.c.s (3.1) imply #{A = 0}, #{B\sin\sqrt\lambda L = 0}, with #{\sqrt\lambda L = n\pi}, so}
 ##{X_n(x) = B_n\sin\frac{n\pi x}{L}, \qquad \lambda_n = \left(\frac{n\pi}{L}\right)^2, \quad n > 0, \qquad (3.8)}
 \p{i.e. the eigenfunctions and eigenvalues of the system.}}
 }

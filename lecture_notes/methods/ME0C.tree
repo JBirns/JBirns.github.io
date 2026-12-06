@@ -4,9 +4,9 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\p{\strong{(i)} These are weak conditions (contrast with Taylor series) but eliminate pathological functions such as #{1/x}, #{\sin(1/x)} or}
+\ol{
+\li{\p{These are weak conditions (contrast with Taylor series) but eliminate pathological functions such as #{1/x}, #{\sin(1/x)} or}
 ##{f(x) = \begin{cases} 0, & x \in \mathbb{R}\setminus\mathbb{Q},\\ 1, & x \in \mathbb{Q}.\end{cases}}}
-\li{\strong{(ii)} The converse is false (e.g. #{\sin(1/x)} has a Fourier series).}
-\li{\strong{(iii)} The proof is difficult (not given).}
+\li{The converse is false (e.g. #{\sin(1/x)} has a Fourier series).}
+\li{The proof is difficult (not given).}
 }

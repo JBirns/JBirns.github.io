@@ -1,0 +1,11 @@
+\title{Quadric}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A \em{quadric} in #{\mathbb{R}^n} is a hypersurface defined by}
+
+##{Q(\mathbf{x}) = \mathbf{x}^TA\mathbf{x} + \mathbf{b}^T\mathbf{x} + c = 0}
+
+\p{for some #{n \times n} real symmetric non-zero matrix #{A}, #{\mathbf{b} \in \mathbb{R}^n} and #{c \in \mathbb{R}}. So #{Q(\mathbf{x}) = A_{ij}x_ix_j + b_ix_i + c = 0}.}

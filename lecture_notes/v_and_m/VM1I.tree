@@ -1,0 +1,11 @@
+\title{Summation convention rules}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{An index occurring exactly \em{once} in any term must appear once in \em{every} term, and it can take any value: a \em{free index}.}
+\li{An index occurring exactly \em{twice} in a given term is summed over: a \em{repeated}, \em{contracted} or \em{dummy} index.}
+\li{No index can occur more than twice.}
+}

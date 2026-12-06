@@ -1,0 +1,15 @@
+\title{Roots of unity}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{z} is an \em{#{N}-th root of unity} if #{z^N = 1}. There are exactly #{N} of these:}
+
+##{z = e^{2\pi in/N} = \cos\frac{2\pi n}{N} + i\sin\frac{2\pi n}{N} = \omega^n, \quad n = 0, 1, \dots, N - 1, \quad \text{where } \omega = e^{2\pi i/N}.}
+
+\p{These solutions lie at the vertices of a regular #{N}-gon.}
+
+\proof{
+\p{#{z = re^{i\theta}} satisfies #{z^N = 1 \iff r^Ne^{iN\theta} = 1 \iff r^N = 1} and #{N\theta = 2n\pi}, #{n \in \mathbb{Z}} (from \ref{VM0H}). This gives #{N} distinct solutions as stated.}
+}

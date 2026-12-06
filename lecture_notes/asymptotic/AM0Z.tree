@@ -5,9 +5,9 @@
 
 \p{We look at 2 problems:}
 
-\ul{
-\li{\strong{(i)} How to construct ‘local’ asymptotic solutions near an ODE’s irregular singular points.}
-\li{\strong{(ii)} How to construct ‘global’ solutions to ODEs with a small/large parameter.}
+\ol{
+\li{How to construct ‘local’ asymptotic solutions near an ODE’s irregular singular points.}
+\li{How to construct ‘global’ solutions to ODEs with a small/large parameter.}
 }
 
 \p{\strong{Review of 2nd order ODEs}}
@@ -78,8 +78,8 @@
 
 \p{We consider #{y'' + a(\varepsilon, x)y' + b(\varepsilon, x)y = 0}, or equivalently #{y'' = Q(\varepsilon, x)y}, where #{0 < \varepsilon \ll 1} and we have boundary conditions (or initial conditions). Often solutions exhibit variations on 2 different scales: a short/fast scale and a long/slow scale, sometimes at different regions of the domain.}
 
-\ul{
-\li{\p{\strong{(a)} \em{Regular vs. singular asymptotics.}}
+\ol{
+\li{\p{\em{Regular vs. singular asymptotics.}}
 \ul{
 \li{\p{Consider #{y'' + 2\varepsilon y' + y = 0} as #{\varepsilon \to 0}.}
 \ul{
@@ -95,7 +95,7 @@
 \p{This doesn’t match smoothly to the #{\varepsilon = 0} solution. This is a \em{singular perturbation problem}.}}
 }
 \p{Generally when #{\varepsilon} multiplies the highest derivative in the ODE, you have a singular perturbation problem. Usually, asymptotic approaches are the only way forward.}}
-\li{\p{\strong{(b)} \em{Asymptotic matching.} The principle of asymptotic matching:}
+\li{\p{\em{Asymptotic matching.} The principle of asymptotic matching:}
 \ul{
 \li{Suppose the domain is broken into two \em{overlapping} regions.}
 \li{Suppose we have an asymptotic approximation on each region/interval.}
@@ -116,20 +116,20 @@
 
 \p{(#{q} can be thought of as a potential, and thus this parallels the motion of a particle.)}
 
-\ul{
-\li{\p{\strong{(a)} A point #{x = a} is a \em{turning point} if #{q(a) = 0}.}
+\ol{
+\li{\p{A point #{x = a} is a \em{turning point} if #{q(a) = 0}.}
 \ul{
 \li{Usually a solution undergoes a qualitative shift in its behaviour as it goes through #{x = a}.}
 \li{‘Wavelike’ behaviour for #{q < 0}.}
 \li{Exponentially growing/decaying behaviour for #{q > 0}.}
 }
-\p{E.g. consider (i) #{y'' = \operatorname{sgn}(x)y} with #{y \to 0} as #{x \to \infty} (\strong{exercise:} solve this explicitly); (ii) #{y'' = xy}.}
+\p{E.g. consider (1) #{y'' = \operatorname{sgn}(x)y} with #{y \to 0} as #{x \to \infty} (\strong{exercise:} solve this explicitly); (2) #{y'' = xy}.}
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]
 \draw[->] (-5,0) -- (3,0);
 \draw[->] (0,-1.3) -- (0,1.5);
 \draw[thick] plot[smooth] coordinates {(-4.875,0.708) (-4.828,0.745) (-4.781,0.752) (-4.734,0.731) (-4.687,0.682) (-4.640,0.608) (-4.593,0.511) (-4.546,0.395) (-4.499,0.264) (-4.452,0.124) (-4.405,-0.020) (-4.358,-0.164) (-4.311,-0.302) (-4.264,-0.429) (-4.217,-0.542) (-4.170,-0.637) (-4.123,-0.710) (-4.076,-0.760) (-4.029,-0.784) (-3.982,-0.784) (-3.935,-0.758) (-3.888,-0.709) (-3.841,-0.637) (-3.794,-0.546) (-3.747,-0.438) (-3.700,-0.317) (-3.653,-0.187) (-3.606,-0.051) (-3.559,0.087) (-3.512,0.222) (-3.465,0.351) (-3.418,0.470) (-3.371,0.576) (-3.324,0.666) (-3.277,0.739) (-3.230,0.792) (-3.183,0.825) (-3.136,0.837) (-3.089,0.827) (-3.042,0.798) (-2.994,0.748) (-2.947,0.681) (-2.900,0.597) (-2.853,0.500) (-2.806,0.391) (-2.759,0.273) (-2.712,0.149) (-2.665,0.022) (-2.618,-0.105) (-2.571,-0.230) (-2.524,-0.351) (-2.477,-0.465) (-2.430,-0.569) (-2.383,-0.662) (-2.336,-0.742) (-2.289,-0.809) (-2.242,-0.860) (-2.195,-0.897) (-2.148,-0.917) (-2.101,-0.921) (-2.054,-0.910) (-2.007,-0.884) (-1.960,-0.844) (-1.913,-0.790) (-1.866,-0.724) (-1.819,-0.648) (-1.772,-0.562) (-1.725,-0.467) (-1.678,-0.367) (-1.631,-0.261) (-1.584,-0.152) (-1.537,-0.041) (-1.490,0.070) (-1.443,0.181) (-1.396,0.290) (-1.349,0.395) (-1.302,0.496) (-1.255,0.592) (-1.208,0.682) (-1.161,0.765) (-1.114,0.841) (-1.067,0.910) (-1.020,0.971) (-0.973,1.023) (-0.926,1.068) (-0.879,1.105) (-0.832,1.134) (-0.785,1.156) (-0.738,1.170) (-0.691,1.177) (-0.644,1.178) (-0.597,1.173) (-0.550,1.162) (-0.503,1.145) (-0.456,1.125) (-0.409,1.100) (-0.362,1.071) (-0.315,1.039) (-0.268,1.005) (-0.221,0.969) (-0.174,0.931) (-0.127,0.891) (-0.080,0.851) (-0.033,0.810) (0.014,0.769) (0.061,0.727) (0.108,0.687) (0.155,0.647) (0.202,0.607) (0.249,0.569) (0.296,0.532) (0.343,0.496) (0.390,0.461) (0.437,0.428) (0.484,0.397) (0.531,0.366) (0.578,0.338) (0.625,0.311) (0.672,0.286) (0.719,0.262) (0.767,0.240) (0.814,0.219) (0.861,0.199) (0.908,0.181) (0.955,0.165) (1.002,0.149) (1.049,0.135) (1.096,0.122) (1.143,0.110) (1.190,0.099) (1.237,0.089) (1.284,0.080) (1.331,0.071) (1.378,0.064) (1.425,0.057) (1.472,0.051) (1.519,0.045) (1.566,0.040) (1.613,0.036) (1.660,0.032) (1.707,0.028) (1.754,0.025) (1.801,0.022) (1.848,0.019) (1.895,0.017) (1.942,0.015) (1.989,0.013) (2.036,0.011) (2.083,0.010) (2.130,0.009) (2.177,0.008) (2.224,0.007) (2.271,0.006) (2.318,0.005) (2.365,0.004) (2.412,0.004) (2.459,0.003) (2.506,0.003) (2.553,0.002) (2.600,0.002)};
 \end{tikzpicture}}}
-\li{\p{\strong{(b)} \em{WKBJ solution with one simple turning point.} Suppose (#{\oplus}) has 1 turning point at #{x = a} (i.e. #{q(a) = 0}, #{q'(a) \neq 0}; WLOG #{q'(a) > 0}). (#{\oplus}) can be written as #{y'' = \frac{q}{\varepsilon^2}y = Qy}, and #{Q} is very large as #{\varepsilon \to 0}. This motivates a solution like #{y = e^{S(x)/\varepsilon}}. Put into (#{\oplus}):}
+\li{\p{\em{WKBJ solution with one simple turning point.} Suppose (#{\oplus}) has 1 turning point at #{x = a} (i.e. #{q(a) = 0}, #{q'(a) \neq 0}; WLOG #{q'(a) > 0}). (#{\oplus}) can be written as #{y'' = \frac{q}{\varepsilon^2}y = Qy}, and #{Q} is very large as #{\varepsilon \to 0}. This motivates a solution like #{y = e^{S(x)/\varepsilon}}. Put into (#{\oplus}):}
 ##{\varepsilon S'' + (S')^2 = q. \qquad (\dagger)}
 \p{We assume #{S = \sum_{n=0}^\infty \varepsilon^nS_n}, so}
 ##{(\cdots) + \varepsilon(\cdots) + \varepsilon^2(\cdots) + \cdots = 0,}
@@ -186,7 +186,7 @@ y_1 &= A|q|^{-1/4}e^{\frac{i}{\varepsilon}\int \sqrt{|q|}\,dx} + B|q|^{-1/4}e^{-
 ##{y \sim \begin{cases} Dq^{-1/4}\exp\big[ -\frac{1}{\varepsilon}\int_a^x \sqrt{q}\,dx' \big], & x - a \gg \varepsilon, \\ 2\sqrt{\pi}(\mu\varepsilon)^{-1/6}D\operatorname{Ai}\big[ \varepsilon^{-2/3}\mu^{1/3}(x - a) \big], & |x - a| \ll 1, \\ 2D|q|^{-1/4}\cos\big[ \frac{1}{\varepsilon}\int_x^a \sqrt{|q|}\,dx' - \frac{\pi}{4} \big], & a - x \gg \varepsilon. \end{cases}}
 \p{#{D} remains undetermined because we have not imposed a boundary condition at #{x \to -\infty}.}
 \p{If #{q'(a) < 0}, transform #{x \mapsto -x}, apply the same process and then transform back.}}
-\li{\p{\strong{(c)} \em{WKBJ method with two turning points.} Suppose #{a < b} with #{q(a) = q(b) = 0} and #{q'(a) < 0 < q'(b)}, and #{q} does not diverge in #{[a, b]}.}
+\li{\p{\em{WKBJ method with two turning points.} Suppose #{a < b} with #{q(a) = q(b) = 0} and #{q'(a) < 0 < q'(b)}, and #{q} does not diverge in #{[a, b]}.}
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]
 \draw[->] (-3.2,0) -- (3.4,0);
 \draw[->] (0,-1.3) -- (0,1.6) node[above] {$q$};
@@ -211,7 +211,7 @@ y_1 &= A|q|^{-1/4}e^{\frac{i}{\varepsilon}\int \sqrt{|q|}\,dx} + B|q|^{-1/4}e^{-
 \p{In region B, we require #{y_{AB} = y_{BC}}, so #{A = \pm C} and #{\cos\theta \mp \cos(\phi - \theta) = 0}. Both cases (#{\pm}) are covered by #{\cos^2(\phi - \theta) - \cos^2\theta = 0}, i.e. #{\sin(2\theta - \phi)\sin\phi = 0}. If #{\sin\phi = 0}, this holds for all #{x}. So #{\phi = n\pi}, #{n = 0, 1, 2, \ldots}:}
 ##{\boxed{\frac{1}{\varepsilon}\int_a^b \sqrt{|q|}\,dx = \Big( n + \frac{1}{2} \Big)\pi.}}
 \p{This quantisation condition must be met if there exist bound solutions to (#{\oplus}) with the specified boundary conditions. If #{q = q(x, \lambda)}, the condition specifies what values #{\lambda} can take. #{A = (-1)^nC}: #{A = C} gives “even solutions”, #{A = -C} “odd solutions”.}}
-\li{\p{\strong{(d)} \em{1D bound states in QM.}}
+\li{\p{\em{1D bound states in QM.}}
 ##{-\frac{\hbar^2}{2m}\frac{d^2\psi}{dx^2} + V(x)\psi = E\psi}
 \p{is the time-independent Schrödinger equation.}
 \ul{
@@ -229,7 +229,7 @@ y_1 &= A|q|^{-1/4}e^{\frac{i}{\varepsilon}\int \sqrt{|q|}\,dx} + B|q|^{-1/4}e^{-
 \p{integrating over 1 period of oscillation.}}
 \li{Local wavenumber #{k = \sqrt{|q|}/\varepsilon = \sqrt{2m(E - V)}/\hbar = p/\hbar}; wavelength #{= \frac{2\pi}{k} = \frac{2\pi\hbar}{p}} = de Broglie wavelength.}
 }}
-\li{\p{\strong{(e)} \em{The QM harmonic oscillator.} #{V = \frac{m\omega^2}{2}x^2}, #{\omega} constant (Newton II #{\implies} #{\ddot{x} + \omega^2x = 0}). #{E = p^2/2m + V = p^2/2m + m\omega^2x^2/2}: for fixed energy, a particle follows an elliptical orbit in phase space #{(x, p)}.}
+\li{\p{\em{The QM harmonic oscillator.} #{V = \frac{m\omega^2}{2}x^2}, #{\omega} constant (Newton II #{\implies} #{\ddot{x} + \omega^2x = 0}). #{E = p^2/2m + V = p^2/2m + m\omega^2x^2/2}: for fixed energy, a particle follows an elliptical orbit in phase space #{(x, p)}.}
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.7]
 \draw[->] (-3,0) -- (3,0) node[right] {$x$};
 \draw[->] (0,-1.8) -- (0,2) node[above] {$p$};

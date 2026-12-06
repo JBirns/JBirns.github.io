@@ -4,23 +4,23 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(1)} [(i)] #{e\colon \mathbb{R} \to \mathbb{R}} is everywhere differentiable and #{e'(x) = e(x)}.}
-\li{\strong{(2)} [(ii)] #{e(x + y) = e(x)e(y)}.}
-\li{\strong{(3)} [(iii)] #{e(x) > 0} for all #{x \in \mathbb{R}}.}
-\li{\strong{(4)} [(iv)] #{e} is strictly increasing.}
-\li{\strong{(5)} [(v)] #{e(x) \to \infty} as #{x \to \infty}, and #{e(x) \to 0} as #{x \to -\infty}.}
-\li{\strong{(6)} [(vi)] #{e\colon \mathbb{R} \to (0, \infty)} is a bijection.}
+\ol{
+\li{#{e\colon \mathbb{R} \to \mathbb{R}} is everywhere differentiable and #{e'(x) = e(x)}.}
+\li{#{e(x + y) = e(x)e(y)}.}
+\li{#{e(x) > 0} for all #{x \in \mathbb{R}}.}
+\li{#{e} is strictly increasing.}
+\li{#{e(x) \to \infty} as #{x \to \infty}, and #{e(x) \to 0} as #{x \to -\infty}.}
+\li{#{e\colon \mathbb{R} \to (0, \infty)} is a bijection.}
 }
 
 \proof{
-\p{(i) and (ii) were shown above.}
+\p{(1) and (2) were shown above.}
 
-\p{(iii) Clearly #{e(x) > 0} for all #{x \ge 0} from the power series, and #{e(0) = 1}. Also #{e(0) = e(x - x) = e(x)e(-x) = 1}, so #{e(-x) > 0} for all #{x > 0}.}
+\p{(3) Clearly #{e(x) > 0} for all #{x \ge 0} from the power series, and #{e(0) = 1}. Also #{e(0) = e(x - x) = e(x)e(-x) = 1}, so #{e(-x) > 0} for all #{x > 0}.}
 
-\p{(iv) #{e'(x) = e(x) > 0}, so #{e} is strictly increasing.}
+\p{(4) #{e'(x) = e(x) > 0}, so #{e} is strictly increasing.}
 
-\p{(v) #{e(x) > 1 + x} for #{x > 0}, so if #{x \to \infty}, #{e(x) \to \infty}. For #{x > 0}, since #{e(-x) = 1/e(x)}, we get #{e(x) \to 0} as #{x \to -\infty}.}
+\p{(5) #{e(x) > 1 + x} for #{x > 0}, so if #{x \to \infty}, #{e(x) \to \infty}. For #{x > 0}, since #{e(-x) = 1/e(x)}, we get #{e(x) \to 0} as #{x \to -\infty}.}
 
-\p{(vi) Injectivity follows from being strictly increasing. For surjectivity, take #{y \in (0, \infty)}. Since #{e(x) \to \infty} as #{x \to \infty} and #{e(x) \to 0} as #{x \to -\infty}, there exist #{a, b \in \mathbb{R}} such that #{e(a) < y < e(b)}. By the IVT, there exists #{x \in \mathbb{R}} such that #{e(x) = y}.}
+\p{(6) Injectivity follows from being strictly increasing. For surjectivity, take #{y \in (0, \infty)}. Since #{e(x) \to \infty} as #{x \to \infty} and #{e(x) \to 0} as #{x \to -\infty}, there exist #{a, b \in \mathbb{R}} such that #{e(a) < y < e(b)}. By the IVT, there exists #{x \in \mathbb{R}} such that #{e(x) = y}.}
 }

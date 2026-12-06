@@ -6,18 +6,18 @@
 
 \p{There are alternative equivalent definitions of internal direct product. #{G} is the internal direct product of subgroups #{H} and #{K} if:}
 
-\ul{
-\li{\strong{(i)} #{H \trianglelefteq G}, #{K \trianglelefteq G};}
-\li{\strong{(ii)} #{H \cap K = \lbrace e\rbrace };}
-\li{\strong{(iii)} #{HK = G}.}
+\ol{
+\li{#{H \trianglelefteq G}, #{K \trianglelefteq G};}
+\li{#{H \cap K = \lbrace e\rbrace };}
+\li{#{HK = G}.}
 }
 
-\p{We need to show (i), (ii), (iii) #{\iff} (i)#{'}, (ii)#{'}, (iii)#{'}.}
+\p{We need to show (1), (2), (3) #{\iff} (1)#{'}, (2)#{'}, (3)#{'}.}
 
-\p{(#{\implies}) We show #{K \trianglelefteq G}. Let #{k \in K}, #{g = h_1k_1 \in G} by (i). Then}
+\p{(#{\implies}) We show #{K \trianglelefteq G}. Let #{k \in K}, #{g = h_1k_1 \in G} by (1). Then}
 
 ##{gkg^{-1} = h_1\underbrace{k_1kk_1^{-1}}_{\bar{k} \in K}h_1^{-1} = \bar{k}h_1h_1^{-1} = \bar{k} \in K}
 
-\p{by (iii). Similarly #{H \trianglelefteq G}. And (i) #{\implies} (iii)#{'}.}
+\p{by (3). Similarly #{H \trianglelefteq G}. And (1) #{\implies} (3)#{'}.}
 
-\p{(#{\impliedby}) Need to show (iii). For #{h \in H}, #{k \in K} consider #{h^{-1}k^{-1}hk}. Then #{h^{-1}(k^{-1}hk) \in H} since #{H \trianglelefteq G}, and #{(h^{-1}k^{-1}h)k \in K} since #{K \trianglelefteq G}. So #{h^{-1}k^{-1}hk \in H \cap K = \lbrace e\rbrace }, so #{hk = kh}.}
+\p{(#{\impliedby}) Need to show (3). For #{h \in H}, #{k \in K} consider #{h^{-1}k^{-1}hk}. Then #{h^{-1}(k^{-1}hk) \in H} since #{H \trianglelefteq G}, and #{(h^{-1}k^{-1}h)k \in K} since #{K \trianglelefteq G}. So #{h^{-1}k^{-1}hk \in H \cap K = \lbrace e\rbrace }, so #{hk = kh}.}

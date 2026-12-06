@@ -1,0 +1,21 @@
+\title{Lines in #{\mathbb{C}}}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider a general point on a \em{line} in #{\mathbb{C}} through #{z_0} and parallel to #{w \ne 0} (fixed #{z_0, w \in \mathbb{C}}):}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-0.5,0) -- (4,0) node[right] {$\operatorname{Re}$};
+\draw[->] (0,-0.3) -- (0,2.5) node[above] {$\operatorname{Im}$};
+\draw[->] (0,0) -- (-0.3,1.2) node[left] {$z_0$};
+\draw (-1,0.95) -- (3.5,2.3);
+\draw[->] (0,0) -- (2.5,0.75) node[right] {$w$};
+\end{tikzpicture}}
+
+##{z = z_0 + \lambda w \quad \text{for any real parameter } \lambda.}
+
+\p{To eliminate #{\lambda}, take the conjugate, #{\bar{z} = \bar{z}_0 + \lambda\bar{w}}, and combine to get}
+
+##{\bar{w}z - w\bar{z} = \bar{w}z_0 - w\bar{z}_0.}

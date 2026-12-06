@@ -1,0 +1,20 @@
+\title{Real vector space}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{V} be a set of objects called vectors with operations}
+
+\ol{
+\li{#{\mathbf{v} + \mathbf{w} \in V},}
+\li{#{\lambda\mathbf{v} \in V},}
+}
+
+\p{defined for all #{\mathbf{v}, \mathbf{w} \in V} and all #{\lambda \in \mathbb{R}}. Then #{V} is called a \em{real vector space} if #{V} is an abelian group under addition and}
+
+##{\lambda(\mathbf{v} + \mathbf{w}) = \lambda\mathbf{v} + \lambda\mathbf{w}, \qquad (\lambda + \mu)\mathbf{v} = \lambda\mathbf{v} + \mu\mathbf{v}, \qquad \lambda(\mu\mathbf{v}) = (\lambda\mu)\mathbf{v}}
+
+\p{(as seen for vectors in three dimensions), but now we add #{1\mathbf{v} = \mathbf{v}}.}
+
+\p{These axioms or key properties apply to geometrical vectors with #{V} 3D space, or to vectors in #{V = \mathbb{R}^n} as above, as well as other examples. For example, #{V = \lbrace f\colon [0, 1] \to \mathbb{R} : f \text{ smooth},\; f(0) = f(1) = 0\rbrace } is a real vector space with (pointwise) addition and scalar multiplication.}

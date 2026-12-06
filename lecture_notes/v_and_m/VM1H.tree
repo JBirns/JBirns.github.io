@@ -1,0 +1,14 @@
+\title{Summation convention}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{a_i\delta_{ij} = a_1\delta_{1j} + a_2\delta_{2j} + a_3\delta_{3j} = a_j} for #{j = 1, 2, 3} (#{\sum_i} understood).}
+\li{#{\mathbf{a} \cdot \mathbf{b} = \delta_{ij}a_ib_j = a_ib_i}.}
+\li{#{(\mathbf{a} \wedge \mathbf{b})_i = \varepsilon_{ijk}a_jb_k} (#{\sum_{j,k}} understood).}
+\li{#{\mathbf{a} \cdot \mathbf{b} \wedge \mathbf{c} = \varepsilon_{ijk}a_ib_jc_k} (#{\sum_{i,j,k}} understood).}
+\li{#{\delta_{ii} = \delta_{11} + \delta_{22} + \delta_{33} = 3}.}
+\li{#{[(\mathbf{a} \cdot \mathbf{c})\mathbf{b} - (\mathbf{a} \cdot \mathbf{b})\mathbf{c}]_i = (\mathbf{a} \cdot \mathbf{c})b_i - (\mathbf{a} \cdot \mathbf{b})c_i = a_jc_jb_i - a_jb_jc_i} (#{\sum_j} understood).}
+}

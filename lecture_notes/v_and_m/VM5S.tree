@@ -1,0 +1,14 @@
+\title{Matrices preserving the Minkowski metric}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A matrix #{M = \begin{pmatrix} M_{00} & M_{01} \\ M_{10} & M_{11} \end{pmatrix}}, giving a linear map #{\mathbb{R}^2 \to \mathbb{R}^2}, preserves the Minkowski metric iff}
+
+##{\begin{aligned}
+(M\mathbf{x}, M\mathbf{y}) = (\mathbf{x}, \mathbf{y}) \; \forall \mathbf{x}, \mathbf{y} \in \mathbb{R}^2 &\iff (M\mathbf{x})^TJ(M\mathbf{y}) = \mathbf{x}^T(M^TJM)\mathbf{y} = \mathbf{x}^TJ\mathbf{y} \; \forall \mathbf{x}, \mathbf{y} \\
+&\iff M^TJM = J.
+\end{aligned}}
+
+\p{The set of such matrices forms a group. Now #{\det(M^TJM) = \det M^T\det J\det M = \det J}, so #{\det M^T\det M = (\det M)^2 = 1} and #{\det M = \pm 1}. Furthermore #{|M_{00}| \ge 1}, so #{M_{00} \ge 1} or #{M_{00} \le -1}. The subgroup with #{\det M = +1} and #{M_{00} \ge 1} is the \em{Lorentz group} in 2D.}

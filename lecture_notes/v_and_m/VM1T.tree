@@ -1,0 +1,11 @@
+\title{Subspace}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A \em{subspace} of #{V} is a subset that is itself a vector space. Note #{V} and #{\lbrace \mathbf{0}\rbrace } are both subspaces, and #{\operatorname{span}\lbrace \mathbf{v}_1, \mathbf{v}_2, \dots, \mathbf{v}_r\rbrace } is a subspace for any vectors #{\mathbf{v}_1, \dots, \mathbf{v}_r}.}
+
+\p{Note: a non-empty subset #{U \subseteq V} is a subspace if and only if}
+
+##{\mathbf{v}, \mathbf{w} \in U \implies \lambda\mathbf{v} + \mu\mathbf{w} \in U \quad \forall \lambda, \mu \in \mathbb{R}.}

@@ -1,0 +1,9 @@
+\title{Symmetric and antisymmetric matrices}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{M} is square, #{n \times n}, then #{M} is \em{symmetric} #{\iff M^T = M}, or #{M_{ij} = M_{ji}}; and \em{antisymmetric} #{\iff M^T = -M}, or #{M_{ij} = -M_{ji}}.}
+
+\p{Any square matrix can be written as a sum of symmetric and antisymmetric parts: #{M = S + A}, where #{S = \frac{1}{2}(M + M^T)} and #{A = \frac{1}{2}(M - M^T)}.}

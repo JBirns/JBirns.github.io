@@ -1,0 +1,7 @@
+\title{The #{\mathbb{C}^4} example}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In \ref{VM3N}, #{\mathbf{v}_1, \mathbf{v}_2, \mathbf{v}_3, \mathbf{v}_4} are therefore linearly independent.}

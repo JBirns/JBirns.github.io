@@ -1,0 +1,11 @@
+\title{Transpose}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{M} is an #{m \times n} matrix, the \em{transpose} #{M^T} is an #{n \times m} matrix defined by}
+
+##{(M^T)_{ia} = M_{ai} \quad (a = 1, \dots, m;\; i = 1, \dots, n),}
+
+\p{i.e. “exchange rows and columns”.}

@@ -6,10 +6,10 @@
 
 \p{#{(P(t))_{t\ge0}} satisfies:}
 
-\ul{
-\li{\strong{(1)} #{P(0) = \mathrm{Id}} (identity matrix);}
-\li{\strong{(2)} #{P(t)} is a stochastic matrix for all #{t \ge 0};}
-\li{\strong{(3)} #{P(t+s) = P(t)P(s)} for all #{s, t \ge 0} (Chapman–Kolmogorov equation).}
+\ol{
+\li{#{P(0) = \mathrm{Id}} (identity matrix);}
+\li{#{P(t)} is a stochastic matrix for all #{t \ge 0};}
+\li{#{P(t+s) = P(t)P(s)} for all #{s, t \ge 0} (Chapman–Kolmogorov equation).}
 }
 
 \proof{

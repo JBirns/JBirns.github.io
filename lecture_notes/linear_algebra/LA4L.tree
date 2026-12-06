@@ -6,10 +6,10 @@
 
 \p{#{\det \colon \mathcal{L}(V, V) \to F} satisfies:}
 
-\ul{
-\li{\strong{(i)} #{\det(\mathrm{Id}) = 1};}
-\li{\strong{(ii)} #{\det(\alpha \circ \beta) = \det\alpha\det\beta};}
-\li{\strong{(iii)} #{\det(\alpha) \neq 0 \iff \alpha} is invertible, and then #{\det(\alpha^{-1}) = (\det\alpha)^{-1}}.}
+\ol{
+\li{#{\det(\mathrm{Id}) = 1};}
+\li{#{\det(\alpha \circ \beta) = \det\alpha\det\beta};}
+\li{#{\det(\alpha) \neq 0 \iff \alpha} is invertible, and then #{\det(\alpha^{-1}) = (\det\alpha)^{-1}}.}
 }
 
 \proof{

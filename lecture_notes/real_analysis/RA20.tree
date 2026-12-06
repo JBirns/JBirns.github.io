@@ -4,9 +4,9 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(1)} Let #{f(x) = \sin(x^2)}. Using #{(\sin x)' = \cos x}, we get #{f'(x) = 2x\cos(x^2)}.}
-\li{\p{\strong{(2)} Let}
+\ol{
+\li{Let #{f(x) = \sin(x^2)}. Using #{(\sin x)' = \cos x}, we get #{f'(x) = 2x\cos(x^2)}.}
+\li{\p{Let}
 ##{f(x) = \begin{cases} x\sin(1/x) & x \ne 0, \\ 0 & x = 0. \end{cases}}
 \p{From previous lectures, #{f} is continuous, and it is differentiable at #{x \ne 0} by the previous theorems. At #{x = 0} we look at}
 ##{\frac{f(t) - f(0)}{t - 0} = \frac{t\sin(1/t) - 0}{t} = \sin(1/t),}

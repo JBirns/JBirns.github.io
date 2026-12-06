@@ -1,0 +1,36 @@
+\title{The case #{n = 3}}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For #{n = 3} consider similarly the scalar triple product}
+
+##{[M\mathbf{e}_1, M\mathbf{e}_2, M\mathbf{e}_3] = [\mathbf{C}_1(M), \mathbf{C}_2(M), \mathbf{C}_3(M)] = \varepsilon_{ijk}M_{i1}M_{j2}M_{k3} = \det M,}
+
+\p{the definition for #{n = 3}. This is the factor by which volumes are scaled under #{M}, and #{\det M \ne 0 \iff \lbrace M\mathbf{e}_1, M\mathbf{e}_2, M\mathbf{e}_3\rbrace } linearly independent #{\iff \operatorname{Im}(M) = \mathbb{R}^3}.}
+
+\p{Now define #{\widetilde{M}} from #{M} using row and column notation:}
+
+##{\begin{gathered}
+\mathbf{R}_1(\widetilde{M}) = \mathbf{C}_2(M) \times \mathbf{C}_3(M), \qquad \mathbf{R}_2(\widetilde{M}) = \mathbf{C}_3(M) \times \mathbf{C}_1(M), \\
+\mathbf{R}_3(\widetilde{M}) = \mathbf{C}_1(M) \times \mathbf{C}_2(M),
+\end{gathered}}
+
+\p{and note that}
+
+##{(\widetilde{M}M)_{ij} = \mathbf{R}_i(\widetilde{M}) \cdot \mathbf{C}_j(M) = \underbrace{\big(\mathbf{C}_1(M) \cdot \mathbf{C}_2(M) \times \mathbf{C}_3(M)\big)}_{\det M}\delta_{ij},}
+
+\p{as required.}
+
+\p{For example, with}
+
+##{M = \begin{pmatrix} 1 & 3 & 0 \\ 0 & -1 & 2 \\ 4 & 1 & -1 \end{pmatrix}, \qquad \mathbf{C}_2 \wedge \mathbf{C}_3 = \begin{pmatrix} 3 \\ -1 \\ 1 \end{pmatrix} \wedge \begin{pmatrix} 0 \\ 2 \\ -1 \end{pmatrix} = \begin{pmatrix} -1 \\ 3 \\ 6 \end{pmatrix},}
+
+##{\mathbf{C}_3 \wedge \mathbf{C}_1 = \begin{pmatrix} 0 \\ 2 \\ -1 \end{pmatrix} \wedge \begin{pmatrix} 1 \\ 0 \\ 4 \end{pmatrix} = \begin{pmatrix} 8 \\ -1 \\ -2 \end{pmatrix}, \qquad \mathbf{C}_1 \wedge \mathbf{C}_2 = \begin{pmatrix} 1 \\ 0 \\ 4 \end{pmatrix} \wedge \begin{pmatrix} 3 \\ -1 \\ 1 \end{pmatrix} = \begin{pmatrix} 4 \\ 11 \\ -1 \end{pmatrix},}
+
+\p{so}
+
+##{\widetilde{M} = \begin{pmatrix} -1 & 3 & 6 \\ 8 & -1 & -2 \\ 4 & 11 & -1 \end{pmatrix},}
+
+\p{and #{\widetilde{M}M = (\det M)I}, where #{\det M = \mathbf{C}_1 \cdot \mathbf{C}_2 \wedge \mathbf{C}_3 = 23}.}

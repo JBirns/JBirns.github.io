@@ -4,8 +4,8 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(i)} If #{\mathcal{L}} is in SL form (2.7), i.e. #{\beta = \alpha'}, then the denominator #{\alpha(\xi)W(\xi)} is a constant and #{G} is \em{symmetric}, #{G(x,\xi) = G(\xi,x)}.}
-\li{\strong{(ii)} Often take #{\alpha = 1} (but in SL form #{\alpha < 0}).}
-\li{\strong{(iii)} The indefinite integrals #{\int_x} in (7.21) are particular integrals in the general solution (2.5).}
+\ol{
+\li{If #{\mathcal{L}} is in SL form (2.7), i.e. #{\beta = \alpha'}, then the denominator #{\alpha(\xi)W(\xi)} is a constant and #{G} is \em{symmetric}, #{G(x,\xi) = G(\xi,x)}.}
+\li{Often take #{\alpha = 1} (but in SL form #{\alpha < 0}).}
+\li{The indefinite integrals #{\int_x} in (7.21) are particular integrals in the general solution (2.5).}
 }

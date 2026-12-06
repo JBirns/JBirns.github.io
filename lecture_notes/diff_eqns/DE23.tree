@@ -13,9 +13,9 @@
 
 \p{Exploit linearity to solve the ODE in 2 steps:}
 
-\ul{
-\li{\strong{(i)} Find CFs that satisfy the homogeneous equation #{a\frac{d^2y_c}{dx^2} + b\frac{dy_c}{dx} + cy_c = 0}.}
-\li{\strong{(ii)} Find any PI that satisfies the full equation.}
+\ol{
+\li{Find CFs that satisfy the homogeneous equation #{a\frac{d^2y_c}{dx^2} + b\frac{dy_c}{dx} + cy_c = 0}.}
+\li{Find any PI that satisfies the full equation.}
 }
 
 \p{The solution to the full equation is #{y_c + y_p}: #{\mathcal{D}(y_c + y_p) = \mathcal{D}(y_c) + \mathcal{D}(y_p) = 0 + f(x)}. If #{y_{c1}} and #{y_{c2}} are linearly independent CFs, #{y_{c1} + y_p} and #{y_{c2} + y_p} are linearly independent solutions to the full equation.}

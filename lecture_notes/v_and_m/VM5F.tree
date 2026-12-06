@@ -1,0 +1,15 @@
+\title{Jordan normal form}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Any #{n \times n} complex matrix #{A} is similar to a matrix #{A'} with block form}
+
+##{A' = \begin{pmatrix} J_{n_1}(\lambda_1) & & 0 \\ & \ddots & \\ 0 & & J_{n_r}(\lambda_r) \end{pmatrix},}
+
+\p{where each diagonal block is a \em{Jordan block} with the form}
+
+##{J_p(\lambda) = \begin{pmatrix} \lambda & 1 & & 0 \\ & \lambda & \ddots & \\ & & \ddots & 1 \\ 0 & & & \lambda \end{pmatrix} \quad (p \times p),}
+
+\p{with #{n_1 + \dots + n_r = n}, and #{\lambda_1, \dots, \lambda_r} are eigenvalues of #{A} and #{A'} (the same eigenvalue may appear in more than one block). #{A} is diagonalisable iff #{A'} consists of #{1 \times 1} Jordan blocks only.}

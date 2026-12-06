@@ -1,0 +1,17 @@
+\title{Nature of solutions}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{There are three possibilities:}
+
+\ol{
+\li{#{\det A \ne 0 \implies A^{-1}} exists #{\implies} unique solution #{\mathbf{x} = A^{-1}\mathbf{b}};}
+\li{#{\det A = 0} and #{\mathbf{b} \notin \operatorname{Im}A \implies} no solution;}
+\li{#{\det A = 0} and #{\mathbf{b} \in \operatorname{Im}A \implies} infinitely many solutions.}
+}
+
+\proof{
+\p{A solution exists #{\iff A\mathbf{x}_0 = \mathbf{b}} for some #{\mathbf{x}_0 \iff \mathbf{b} \in \operatorname{Im}A}. Then #{\mathbf{x}} is also a solution iff #{\mathbf{u} = \mathbf{x} - \mathbf{x}_0} satisfies #{A\mathbf{u} = \mathbf{0}}, the \em{homogeneous problem}. Now #{\det A \ne 0 \iff \operatorname{Im}A = \mathbb{R}^n \iff \operatorname{Ker}A = \lbrace \mathbf{0}\rbrace }. So in (1) there is a unique solution, and it can be found using #{A^{-1}}. But #{\det A = 0 \iff \operatorname{rank}(A) < n \iff \operatorname{null}(A) > 0}, and then either #{\mathbf{b} \notin \operatorname{Im}A}, as in case (2), or #{\mathbf{b} \in \operatorname{Im}A}, as in case (3). If #{\mathbf{u}_1, \dots, \mathbf{u}_k} is a basis for #{\operatorname{Ker}A}, then the general solution of the homogeneous problem is #{\mathbf{u} = \sum_{i=1}^k \lambda_i\mathbf{u}_i}.}
+}

@@ -6,17 +6,17 @@
 
 \p{Let #{Q} be a #{Q}-matrix on a finite set #{I}, and let #{P(t) = e^{tQ}}. Then}
 
-\ul{
-\li{\strong{(1)} [(i)] #{P(t+s) = P(t)P(s)} for all #{s, t};}
-\li{\strong{(2)} [(ii)] #{(P(t))} is the unique solution to the forward equation #{P'(t) = P(t)Q}, #{P(0) = I};}
-\li{\strong{(3)} [(iii)] #{(P(t))} is the unique solution to the backward equation #{P'(t) = QP(t)}, #{P(0) = I};}
-\li{\strong{(4)} [(iv)] for #{k = 0, 1, \dots}, #{\big(\frac{d}{dt}\big)^k\big|_{t=0}P(t) = Q^k}.}
+\ol{
+\li{#{P(t+s) = P(t)P(s)} for all #{s, t};}
+\li{#{(P(t))} is the unique solution to the forward equation #{P'(t) = P(t)Q}, #{P(0) = I};}
+\li{#{(P(t))} is the unique solution to the backward equation #{P'(t) = QP(t)}, #{P(0) = I};}
+\li{for #{k = 0, 1, \dots}, #{\big(\frac{d}{dt}\big)^k\big|_{t=0}P(t) = Q^k}.}
 }
 
 \proof{
-\p{(i): since #{tQ} and #{sQ} commute, by \ref{AP1J}.}
+\p{(1): since #{tQ} and #{sQ} commute, by \ref{AP1J}.}
 
-\p{(ii), (iii): the sum in #{e^{tQ}} has infinite radius of convergence, so we can differentiate term by term to get}
+\p{(2), (3): the sum in #{e^{tQ}} has infinite radius of convergence, so we can differentiate term by term to get}
 
 ##{\frac{d}{dt}P(t) = \frac{d}{dt}e^{tQ} = \frac{d}{dt}\sum_{k=0}^\infty\frac{(tQ)^k}{k!} = \sum_{k=1}^\infty\frac{d}{dt}\frac{t^kQ^k}{k!} = \sum_{k=1}^\infty\frac{t^{k-1}Q^{k-1}}{(k-1)!}Q = e^{tQ}Q = P(t)Q,}
 
@@ -26,5 +26,5 @@
 
 \p{Also #{\bar P(0) = I}, so #{\bar P(t)e^{-tQ} = I} for all #{t}, i.e. #{\bar P(t) = e^{tQ}}.}
 
-\p{(iv): differentiate #{e^{tQ}} term by term.}
+\p{(4): differentiate #{e^{tQ}} term by term.}
 }

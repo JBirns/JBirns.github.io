@@ -6,7 +6,7 @@
 
 \p{Throughout, we will only consider countable state space #{I}. From now on:}
 
-\ul{
-\li{\strong{(1)} #{I} is countable (or finite);}
-\li{\strong{(2)} #{(\Omega, \mathcal{F}, \mathbb{P})} is the probability space on which all relevant random variables are defined.}
+\ol{
+\li{#{I} is countable (or finite);}
+\li{#{(\Omega, \mathcal{F}, \mathbb{P})} is the probability space on which all relevant random variables are defined.}
 }

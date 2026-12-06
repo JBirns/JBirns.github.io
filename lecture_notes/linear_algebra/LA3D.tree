@@ -6,13 +6,13 @@
 
 \p{Let #{V} be a finite dimensional vector space over #{F} and #{U_1, U_2 \leq V}. Then}
 
-\ul{
-\li{\strong{(i)} #{(U_1 + U_2)^0 = U_1^0 \cap U_2^0};}
-\li{\strong{(ii)} #{(U_1 \cap U_2)^0 = U_1^0 + U_2^0}.}
+\ol{
+\li{#{(U_1 + U_2)^0 = U_1^0 \cap U_2^0};}
+\li{#{(U_1 \cap U_2)^0 = U_1^0 + U_2^0}.}
 }
 
 \proof{
-\p{(i) Let #{\theta \in V^*}. Then}
+\p{(1) Let #{\theta \in V^*}. Then}
 
 ##{\begin{aligned}
 \theta \in (U_1 + U_2)^0 &\iff \forall (u_1, u_2) \in U_1 \times U_2,\; \theta(u_1 + u_2) = 0 \\
@@ -22,5 +22,5 @@
 
 \p{Thus we have proved #{(U_1 + U_2)^0 = U_1^0 \cap U_2^0}.}
 
-\p{(ii) Apply (i) to #{U_1^0, U_2^0 \leq V^*}, take #{{}^0} of the result, and use #{U^{00} = U} (\ref{LA3B}).}
+\p{(2) Apply (1) to #{U_1^0, U_2^0 \leq V^*}, take #{{}^0} of the result, and use #{U^{00} = U} (\ref{LA3B}).}
 }

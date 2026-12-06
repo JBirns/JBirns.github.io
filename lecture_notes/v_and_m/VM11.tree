@@ -1,0 +1,26 @@
+\title{Orthonormal basis}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Choose vectors #{\mathbf{e}_1}, #{\mathbf{e}_2}, #{\mathbf{e}_3} that are \em{orthonormal}, i.e. each of unit length and mutually perpendicular:}
+
+##{\mathbf{e}_i \cdot \mathbf{e}_j = \begin{cases} 1 & i = j, \\ 0 & i \ne j. \end{cases}}
+
+\p{This is equivalent to choosing Cartesian axes along these directions. #{\lbrace \mathbf{e}_i\rbrace } is a \em{basis}: any vector can be expressed as a linear combination of these basis vectors,}
+
+##{\mathbf{a} = \sum_{i=1}^3 a_i\mathbf{e}_i = a_1\mathbf{e}_1 + a_2\mathbf{e}_2 + a_3\mathbf{e}_3,}
+
+\p{and each component #{a_i} is uniquely determined: #{a_i = \mathbf{e}_i \cdot \mathbf{a}}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (0,0) -- (2,-0.3) node[right] {$\mathbf{e}_2$};
+\draw[->] (0,0) -- (0,1.2) node[left] {$\mathbf{e}_3$};
+\draw[->] (0,0) -- (1,-1.2) node[below] {$\mathbf{e}_1$};
+\draw[->, thick] (0,0) -- (2.2,1.4) node[right] {$\mathbf{a}$};
+\draw[dashed] (0,1.4) -- (2.2,1.4);
+\node[left] at (0,1.4) {$a_3$};
+\end{tikzpicture}}
+
+\p{Each #{\mathbf{a}} can now be identified with its set of components, as a row vector #{(a_1, a_2, a_3)} or a column vector #{\begin{pmatrix} a_1 \\ a_2 \\ a_3 \end{pmatrix}}.}

@@ -1,0 +1,11 @@
+\title{Trace}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For any square #{n \times n} matrix #{M}, the \em{trace} is defined by}
+
+##{\operatorname{tr}(M) = M_{ii} = M_{11} + \dots + M_{nn},}
+
+\p{the sum of the diagonal entries.}

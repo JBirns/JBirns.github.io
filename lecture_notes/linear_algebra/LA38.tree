@@ -6,13 +6,13 @@
 
 \p{Let #{V, W} be vector spaces over #{F}. Let #{\alpha \in \mathcal{L}(V, W)} and let #{\alpha^* \in \mathcal{L}(W^*, V^*)} be the dual map. Then:}
 
-\ul{
-\li{\strong{(i)} #{N(\alpha^*) = (\operatorname{Im}\alpha)^0}, the annihilator of #{\operatorname{Im}\alpha} (so #{\alpha^*} injective #{\iff \alpha} surjective);}
-\li{\strong{(ii)} #{\operatorname{Im}(\alpha^*) \leq (N(\alpha))^0}, with equality if #{V, W} are finite dimensional (hence in this case, #{\alpha^*} surjective #{\iff \alpha} injective).}
+\ol{
+\li{#{N(\alpha^*) = (\operatorname{Im}\alpha)^0}, the annihilator of #{\operatorname{Im}\alpha} (so #{\alpha^*} injective #{\iff \alpha} surjective);}
+\li{#{\operatorname{Im}(\alpha^*) \leq (N(\alpha))^0}, with equality if #{V, W} are finite dimensional (hence in this case, #{\alpha^*} surjective #{\iff \alpha} injective).}
 }
 
 \proof{
-\p{(i) Let #{\varepsilon \in W^*}. Then}
+\p{(1) Let #{\varepsilon \in W^*}. Then}
 
 ##{\begin{aligned}
 \varepsilon \in N(\alpha^*) &\iff \alpha^*(\varepsilon) = 0 \iff \varepsilon \circ \alpha = 0 \\
@@ -20,7 +20,7 @@
 &\iff \varepsilon \in (\operatorname{Im}\alpha)^0.
 \end{aligned}}
 
-\p{(ii) Let us first show that #{\operatorname{Im}(\alpha^*) \leq (N(\alpha))^0}. Indeed, let #{\varepsilon \in \operatorname{Im}(\alpha^*)}, so #{\varepsilon = \alpha^*(\phi)}, #{\phi \in W^*}. Then for all #{u \in N(\alpha)},}
+\p{(2) Let us first show that #{\operatorname{Im}(\alpha^*) \leq (N(\alpha))^0}. Indeed, let #{\varepsilon \in \operatorname{Im}(\alpha^*)}, so #{\varepsilon = \alpha^*(\phi)}, #{\phi \in W^*}. Then for all #{u \in N(\alpha)},}
 
 ##{\varepsilon(u) = \alpha^*(\phi)(u) = \phi \circ \alpha(u) = \phi(\alpha(u)) = 0}
 

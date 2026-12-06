@@ -6,10 +6,10 @@
 
 \p{(2.1.10) The following are equivalent:}
 
-\ul{
-\li{\strong{(i)} #{(G_i, G_{i-1})} is multiplicity-free;}
-\li{\strong{(ii)} #{(G_i \times G_{i-1}, \Delta_{G_{i-1}})} is a Gelfand pair, where #{\Delta_{G_{i-1}} = \lbrace (g, g) : g \in G_{i-1}\rbrace };}
-\li{\strong{(iii)} #{\mathcal{C}(G_i, G_{i-1}) = \lbrace f \colon G_i \to \mathbb{C} \mid f(g) = f(kgk^{-1})\; \forall k \in G_{i-1}\rbrace } is a commutative algebra, where for #{f, h \in \mathcal{C}(G_i, G_{i-1})}, #{(f * h)(g) = \sum_{a \cdot b = g}f(a)h(b)}.}
+\ol{
+\li{#{(G_i, G_{i-1})} is multiplicity-free;}
+\li{#{(G_i \times G_{i-1}, \Delta_{G_{i-1}})} is a Gelfand pair, where #{\Delta_{G_{i-1}} = \lbrace (g, g) : g \in G_{i-1}\rbrace };}
+\li{#{\mathcal{C}(G_i, G_{i-1}) = \lbrace f \colon G_i \to \mathbb{C} \mid f(g) = f(kgk^{-1})\; \forall k \in G_{i-1}\rbrace } is a commutative algebra, where for #{f, h \in \mathcal{C}(G_i, G_{i-1})}, #{(f * h)(g) = \sum_{a \cdot b = g}f(a)h(b)}.}
 }
 
 \p{(2.1.12) Moreover, any pair #{(G_i \times G_{i-1}, \Delta_{G_{i-1}})} is a \em{symmetric} Gelfand pair iff every #{g \in G_i} is #{G_{i-1}}-conjugate to #{g^{-1}}.}

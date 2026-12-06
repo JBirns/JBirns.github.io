@@ -6,9 +6,9 @@
 
 \p{If #{\lambda, c \in \mathbb{R}} then}
 
-\ul{
-\li{[(i)] #{\mathbb{E}[X + c] = \mathbb{E}[X] + c};}
-\li{[(ii)] #{\mathbb{E}[\lambda X] = \lambda\,\mathbb{E}[X]}.}
+\ol{
+\li{#{\mathbb{E}[X + c] = \mathbb{E}[X] + c};}
+\li{#{\mathbb{E}[\lambda X] = \lambda\,\mathbb{E}[X]}.}
 }
 
 \p{These are special cases of linearity of expectation.}

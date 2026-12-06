@@ -1,0 +1,11 @@
+\title{Linear independence}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For vectors #{\mathbf{v}_1, \mathbf{v}_2, \dots, \mathbf{v}_r \in V}, a real vector space, consider the linear relation}
+
+##{\lambda_1\mathbf{v}_1 + \lambda_2\mathbf{v}_2 + \dots + \lambda_r\mathbf{v}_r = \mathbf{0}. \qquad (*)}
+
+\p{If #{(*)} implies #{\lambda_i = 0} for every #{i}, then the vectors form a \em{linearly independent} set (they obey only the trivial linear relation #{\lambda_i = 0}). If #{(*)} holds with some #{\lambda_i \ne 0}, then the vectors form a \em{linearly dependent} set (they obey a non-trivial linear relation).}

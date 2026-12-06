@@ -1,0 +1,11 @@
+\title{Orthogonal matrix}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A real #{n \times n} matrix #{U} is \em{orthogonal} #{\iff U^TU = UU^T = I}, i.e. #{U^T = U^{-1}}. These conditions can be written}
+
+##{U_{ki}U_{kj} = U_{ik}U_{jk} = \delta_{ij},}
+
+\p{i.e. the columns of #{U} are orthonormal vectors, and the rows of #{U} are orthonormal vectors (recall #{[\mathbf{C}_i(U)]_k = U_{ki} = [\mathbf{R}_k(U)]_i}). In terms of #{U^TU = I}, with the rows of #{U^T} being the columns #{\mathbf{C}_i} of #{U}, this says #{\mathbf{C}_i \cdot \mathbf{C}_j = \delta_{ij}}.}

@@ -3,8 +3,8 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\p{\strong{(a)} \em{Stokes & anti-Stokes lines.}}
+\ol{
+\li{\p{\em{Stokes & anti-Stokes lines.}}
 \ul{
 \li{Recall #{f(z) \sim g(z)} for #{z \in \mathbb{C}} and #{z \to z_0} is generally valid in a limited sector centred on #{z_0}, or if #{z_0 = \infty}, in a sector of #{\mathbb{C}}.}
 \li{\p{E.g. (1) #{\cosh z = \frac{1}{2}(e^z + e^{-z})} and #{|z| \to \infty}:}
@@ -38,7 +38,7 @@
 \transclude{AM13}
 
 \ul{
-\li{\p{\strong{(b)} \em{Super-asymptotics.}}
+\li{\p{\strong{(2)} \em{Super-asymptotics.}}
 \ul{
 \li{An \em{optimally truncated} series is one in which you retain the smallest term and discard all terms of higher degree.}
 \li{This is called a \em{super-asymptotic approximation} and the error is typically #{O(e^{-a/\varepsilon})}, where #{a} is a constant and #{\varepsilon} is a small parameter.}
@@ -48,7 +48,7 @@
 \transclude{AM14}
 
 \ul{
-\li{\strong{(c)} \em{Hyperasymptotics.} A \em{hyperasymptotic approximation} achieves higher accuracy than a super-asymptotic one by adding terms from a 2nd (or 3rd or 4th …) series generated from the error terms #{E_N}, but with different scaling assumptions.}
+\li{\strong{(3)} \em{Hyperasymptotics.} A \em{hyperasymptotic approximation} achieves higher accuracy than a super-asymptotic one by adding terms from a 2nd (or 3rd or 4th …) series generated from the error terms #{E_N}, but with different scaling assumptions.}
 }
 
 \transclude{AM15}

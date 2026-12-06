@@ -6,16 +6,16 @@
 
 \p{Let #{f\colon [a, b] \to \mathbb{R}} be continuous and differentiable on #{(a, b)}.}
 
-\ul{
-\li{\strong{(1)} [(i)] If #{f'(x) > 0} for all #{x \in (a, b)}, then #{f} is strictly increasing.}
-\li{\strong{(2)} [(ii)] If #{f'(x) \ge 0} for all #{x \in (a, b)}, then #{f} is increasing.}
-\li{\strong{(3)} [(iii)] If #{f'(x) = 0} for all #{x \in (a, b)}, then #{f} is constant.}
+\ol{
+\li{If #{f'(x) > 0} for all #{x \in (a, b)}, then #{f} is strictly increasing.}
+\li{If #{f'(x) \ge 0} for all #{x \in (a, b)}, then #{f} is increasing.}
+\li{If #{f'(x) = 0} for all #{x \in (a, b)}, then #{f} is constant.}
 }
 
 \proof{
-\p{(i) For #{a \le x < y \le b}, the MVT (\ref{RA22}) gives #{f(y) - f(x) = f'(c)(y - x)} for some #{c \in (x, y)}, and #{f'(c) > 0} implies #{f(y) > f(x)}.}
+\p{(1) For #{a \le x < y \le b}, the MVT (\ref{RA22}) gives #{f(y) - f(x) = f'(c)(y - x)} for some #{c \in (x, y)}, and #{f'(c) > 0} implies #{f(y) > f(x)}.}
 
-\p{(ii) Same as (i), but #{f'(c) \ge 0} gives #{f(y) \ge f(x)}.}
+\p{(2) Same as (1), but #{f'(c) \ge 0} gives #{f(y) \ge f(x)}.}
 
-\p{(iii) Take #{x \in \lparen a, b\rbrack }. Then use the MVT on #{[a, x]} to get #{c \in (a, x)} such that #{f(x) - f(a) = f'(c)(x - a) = 0}. So #{f(x) = f(a)}, and #{f} is constant.}
+\p{(3) Take #{x \in \lparen a, b\rbrack }. Then use the MVT on #{[a, x]} to get #{c \in (a, x)} such that #{f(x) - f(a) = f'(c)(x - a) = 0}. So #{f(x) = f(a)}, and #{f} is constant.}
 }

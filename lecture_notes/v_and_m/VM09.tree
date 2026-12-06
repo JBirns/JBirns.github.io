@@ -1,0 +1,7 @@
+\title{#{\mathbb{C}} is a field}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\mathbb{C}} with operations #{+}, #{\times} is a \em{field}, i.e. #{\mathbb{C}} with #{+} is an abelian group, #{\mathbb{C} \setminus \lbrace 0\rbrace } with #{\times} is an abelian group, and the distributive laws hold, e.g. #{z_1(z_2 + z_3) = z_1z_2 + z_1z_3}.}

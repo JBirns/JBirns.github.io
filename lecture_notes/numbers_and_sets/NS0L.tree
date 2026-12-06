@@ -6,9 +6,9 @@
 
 \p{Recall the induction axiom: if #{P(1)} holds and #{\forall n \in \mathbb{N}}, #{P(n) \implies P(n+1)}, then #{P(n)} holds #{\forall n \in \mathbb{N}}. This is known as the \em{(weak) principle of induction} (WPI). A more useful form is the \em{strong principle of induction} (SPI): if}
 
-\ul{
-\li{[(i)] #{P(1)} holds, and}
-\li{[(ii)] #{\forall n \in \mathbb{N}}, we have #{P(m)\; \forall m \le n \implies P(n+1)},}
+\ol{
+\li{#{P(1)} holds, and}
+\li{#{\forall n \in \mathbb{N}}, we have #{P(m)\; \forall m \le n \implies P(n+1)},}
 }
 
 \p{then #{P(n)} holds #{\forall n \in \mathbb{N}}.}

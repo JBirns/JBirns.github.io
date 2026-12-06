@@ -4,21 +4,21 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(i)} For all #{n \geq 1}, #{\operatorname{Spec}(n) \subseteq \operatorname{Cont}(n)}.}
-\li{\strong{(ii)} If #{\alpha \in \operatorname{Spec}(n)}, #{\beta \in \operatorname{Cont}(n)} and #{\alpha \approx \beta}, then #{\beta \in \operatorname{Spec}(n)} and #{\alpha \sim \beta}.}
+\ol{
+\li{For all #{n \geq 1}, #{\operatorname{Spec}(n) \subseteq \operatorname{Cont}(n)}.}
+\li{If #{\alpha \in \operatorname{Spec}(n)}, #{\beta \in \operatorname{Cont}(n)} and #{\alpha \approx \beta}, then #{\beta \in \operatorname{Spec}(n)} and #{\alpha \sim \beta}.}
 }
 
 \proof{
-\p{By induction on #{n}. Base case: #{\operatorname{Spec}(2) = \lbrace (0, 1), (0, -1)\rbrace  = \operatorname{Cont}(2)}. Induction: assume #{\operatorname{Cont}(n - 1) \supseteq \operatorname{Spec}(n - 1)}. We must show every vector of #{\operatorname{Spec}(n)} satisfies the 3 properties of a content. By the previous lemma, #{a_1 = 0}. So it remains to prove the other two, and only for the index #{a_n} (by (ii) of the previous lemma).}
+\p{By induction on #{n}. Base case: #{\operatorname{Spec}(2) = \lbrace (0, 1), (0, -1)\rbrace  = \operatorname{Cont}(2)}. Induction: assume #{\operatorname{Cont}(n - 1) \supseteq \operatorname{Spec}(n - 1)}. We must show every vector of #{\operatorname{Spec}(n)} satisfies the 3 properties of a content. By the previous lemma, #{a_1 = 0}. So it remains to prove the other two, and only for the index #{a_n} (by (2) of the previous lemma).}
 
-\p{First, assume for contradiction that #{\lbrace a_1, \ldots, a_{n-1}\rbrace } does not contain #{a_n \pm 1}. Then #{a_{n-1} \neq a_n \pm 1}. Thus swapping #{n - 1, n} still gives a member of the spectrum by (iii) of the lemma on spectra, so #{(a_1, \ldots, a_{n-2}, a_n) \in \operatorname{Spec}(n - 1) \subseteq \operatorname{Cont}(n - 1)}. So #{a_n \pm 1} appears: contradiction.}
+\p{First, assume for contradiction that #{\lbrace a_1, \ldots, a_{n-1}\rbrace } does not contain #{a_n \pm 1}. Then #{a_{n-1} \neq a_n \pm 1}. Thus swapping #{n - 1, n} still gives a member of the spectrum by (3) of the lemma on spectra, so #{(a_1, \ldots, a_{n-2}, a_n) \in \operatorname{Spec}(n - 1) \subseteq \operatorname{Cont}(n - 1)}. So #{a_n \pm 1} appears: contradiction.}
 
-\p{Second, assume for contradiction there is some index #{q} such that #{a_q = a_n} but one (or both) of #{a_q \pm 1} do not appear between indices #{q + 1} and #{n - 1}. Further assume that #{q} is as large as possible. Since #{(a_1, \ldots, a_{n-1}) \in \operatorname{Cont}(n - 1)} and #{q} is maximal, if #{a_n + 1} appears between #{a_{q+1}} and #{a_{n-1}} it can only appear once (by applying content condition (iii) to the values of #{a_n + 1}). Similarly for #{a_n - 1}.}
+\p{Second, assume for contradiction there is some index #{q} such that #{a_q = a_n} but one (or both) of #{a_q \pm 1} do not appear between indices #{q + 1} and #{n - 1}. Further assume that #{q} is as large as possible. Since #{(a_1, \ldots, a_{n-1}) \in \operatorname{Cont}(n - 1)} and #{q} is maximal, if #{a_n + 1} appears between #{a_{q+1}} and #{a_{n-1}} it can only appear once (by applying content condition (3) to the values of #{a_n + 1}). Similarly for #{a_n - 1}.}
 
-\p{If neither appears, then #{(a_q, \ldots, a_n) = (a, \ldots, a)} where #{a \pm 1, a} do not appear in the middle. Then by swapping we get #{(\ldots, a, a, \ldots) \in \operatorname{Spec}(n)}, a contradiction by (i) of the lemma on spectra. If one does appear, do swaps again to get #{(\ldots, a, a \pm 1, a, \ldots) \in \operatorname{Spec}(n)}, a contradiction by the forbidden pattern lemma.}
+\p{If neither appears, then #{(a_q, \ldots, a_n) = (a, \ldots, a)} where #{a \pm 1, a} do not appear in the middle. Then by swapping we get #{(\ldots, a, a, \ldots) \in \operatorname{Spec}(n)}, a contradiction by (1) of the lemma on spectra. If one does appear, do swaps again to get #{(\ldots, a, a \pm 1, a, \ldots) \in \operatorname{Spec}(n)}, a contradiction by the forbidden pattern lemma.}
 
-\p{For (ii): #{C(T) \approx C(T')} #{\iff} there is an admissible permutation from #{T} to #{T'}. We also know #{\alpha(T) \sim \alpha(T')} #{\iff} the paths #{T, T'} start at the same place. Moreover, #{s_i \cdot \alpha \in \operatorname{Spec}(n)} iff #{a_i \neq a_{i+1} \pm 1}. …}
+\p{For (2): #{C(T) \approx C(T')} #{\iff} there is an admissible permutation from #{T} to #{T'}. We also know #{\alpha(T) \sim \alpha(T')} #{\iff} the paths #{T, T'} start at the same place. Moreover, #{s_i \cdot \alpha \in \operatorname{Spec}(n)} iff #{a_i \neq a_{i+1} \pm 1}. …}
 }
 
 \proof{

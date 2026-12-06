@@ -1,0 +1,11 @@
+\title{Orthogonal matrices}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In #{\mathbb{R}^2} we found all orthogonal matrices (\ref{VM2O}): rotations #{R(\theta)} and reflections #{H(\theta)}. Clearly}
+
+##{R(\theta)^T = R(-\theta) = R(\theta)^{-1}, \qquad H(\theta)^T = H(\theta) = H(\theta)^{-1}.}
+
+\p{In #{\mathbb{R}^3} we found the matrix #{R(\theta)} for a rotation through #{\theta} about an axis #{\mathbf{n}} (\ref{VM2N}(8)). Then #{R(\theta)^T = R(-\theta)}, since #{R(\theta)_{ij} = R(-\theta)_{ji}} (by the symmetries/antisymmetries in the formula), and one can check explicitly (exercise) that #{R(\theta)^TR(\theta) = R(-\theta)R(\theta) = I}, or #{R(\theta)_{ki}R(\theta)_{kj} = \delta_{ij}}.}

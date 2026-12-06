@@ -23,9 +23,9 @@
 
 \p{\strong{Idea #2.} Our data will be sampled from a distribution #{\mu} on #{X_n \times \mathbb{R}} with the following assumptions:}
 
-\ul{
-\li{\strong{1.} #{\mathbb{E}_y[Y \mid \bar{x}]} exists for any #{\bar{x} \in X_n};}
-\li{\strong{2.} #{\mathbb{E}[Y \mid \bar{x}] = f^*(\bar{x})} for all #{\bar{x} \in X_n}.}
+\ol{
+\li{#{\mathbb{E}_y[Y \mid \bar{x}]} exists for any #{\bar{x} \in X_n};}
+\li{#{\mathbb{E}[Y \mid \bar{x}] = f^*(\bar{x})} for all #{\bar{x} \in X_n}.}
 }
 
 \p{In other words rather than only allowing #{\mu} to sample from #{(\bar{x}, f^*(\bar{x}))}, we allow #{\mu} to sample from all pairs #{(\bar{x}, y)} provided it is equal to #{(\bar{x}, f^*(\bar{x}))} on average. This is called the \em{realisable setting}.}
@@ -41,10 +41,10 @@
 
 \p{In particular you can think of the sample oracle as proceeding in steps:}
 
-\ul{
-\li{\strong{1.} Sample #{x \in X_n} using the marginal #{\mathcal{D}}.}
-\li{\strong{2.} Sample #{\xi \in \mathbb{R}} using some distribution such that #{\mathbb{E}[\xi] = 0}.}
-\li{\strong{3.} Return #{(x, f^*(x) + \xi)}.}
+\ol{
+\li{Sample #{x \in X_n} using the marginal #{\mathcal{D}}.}
+\li{Sample #{\xi \in \mathbb{R}} using some distribution such that #{\mathbb{E}[\xi] = 0}.}
+\li{Return #{(x, f^*(x) + \xi)}.}
 }
 
 \p{Next let’s define some notion of \em{error} in the realisable case that we aim to optimise.}
@@ -78,19 +78,19 @@
 
 \p{\strong{New idea for learning:}}
 
-\ul{
-\li{\strong{1.} Formalise the statistical connection between #{\mathcal{R}(h)} and #{\widehat{\mathcal{R}}_S(h)} so that we can use large samples to confidently say #{\mathcal{R}(h)} is small because #{\widehat{\mathcal{R}}_S(h)} is small.}
-\li{\strong{2.} Develop an algorithm to construct #{h \in \mathcal{F}} that makes #{\widehat{\mathcal{R}}_S(h)} as small as possible.}
+\ol{
+\li{Formalise the statistical connection between #{\mathcal{R}(h)} and #{\widehat{\mathcal{R}}_S(h)} so that we can use large samples to confidently say #{\mathcal{R}(h)} is small because #{\widehat{\mathcal{R}}_S(h)} is small.}
+\li{Develop an algorithm to construct #{h \in \mathcal{F}} that makes #{\widehat{\mathcal{R}}_S(h)} as small as possible.}
 }
 
 \p{(1) is considerably harder than (2).}
 
 \p{\strong{Formalising the above:}}
 
-\ul{
-\li{\strong{1.} By expanding #{\mathcal{F}} to some larger class #{\mathcal{G}}, draw a sufficiently large collection of samples #{S} such that #{|\widehat{\mathcal{R}}_S(g) - \mathcal{R}(g)| < \varepsilon /3} with high probability for all #{g \in \mathcal{G}}.}
-\li{\strong{2.} Compute a function #{\hat{g} \in \mathcal{G}} such that #{\widehat{\mathcal{R}}_S(\hat{g}) \leq \inf_{h \in \mathcal{G}} \widehat{\mathcal{R}}_S(h) + \varepsilon /3}.}
-\li{\strong{3.} Return #{\hat{g}}.}
+\ol{
+\li{By expanding #{\mathcal{F}} to some larger class #{\mathcal{G}}, draw a sufficiently large collection of samples #{S} such that #{|\widehat{\mathcal{R}}_S(g) - \mathcal{R}(g)| < \varepsilon /3} with high probability for all #{g \in \mathcal{G}}.}
+\li{Compute a function #{\hat{g} \in \mathcal{G}} such that #{\widehat{\mathcal{R}}_S(\hat{g}) \leq \inf_{h \in \mathcal{G}} \widehat{\mathcal{R}}_S(h) + \varepsilon /3}.}
+\li{Return #{\hat{g}}.}
 }
 
 \p{Note for all #{f \in \mathcal{F}},}
@@ -106,11 +106,11 @@
 
 \p{We first deal with (2). To do this we impose the following assumptions on #{\mathcal{G}}:}
 
-\ul{
-\li{\strong{(i)} all functions in #{\mathcal{G}} have range #{[a, b]};}
-\li{\p{\strong{(ii)} the functions in #{\mathcal{G}} are within a single family parametrised by some closed and bounded convex set #{K \subseteq \mathbb{R}^N}. E.g.}
+\ol{
+\li{all functions in #{\mathcal{G}} have range #{[a, b]};}
+\li{\p{the functions in #{\mathcal{G}} are within a single family parametrised by some closed and bounded convex set #{K \subseteq \mathbb{R}^N}. E.g.}
 ##{\mathcal{G} = \lbrace g_w \colon \mathbb{R}^n \to [-B, B] \mid g_w(x) = \mathbf{1}(\Vert x\Vert  < B)(w \cdot x),\; \Vert w\Vert  \leq W\rbrace ;}}
-\li{\p{\strong{(iii)} under the previous assumptions, for any fixed #{S}, the empirical risk #{\widehat{\mathcal{R}}_S(g) = \frac{1}{m}\sum (g(x_i) - y_i)^2} becomes a function #{\widehat{\mathcal{R}}_S \colon K \to [A, B]}. We assume this function is convex in that}
+\li{\p{under the previous assumptions, for any fixed #{S}, the empirical risk #{\widehat{\mathcal{R}}_S(g) = \frac{1}{m}\sum (g(x_i) - y_i)^2} becomes a function #{\widehat{\mathcal{R}}_S \colon K \to [A, B]}. We assume this function is convex in that}
 ##{\widehat{\mathcal{R}}_S(\lambda w + (1-\lambda)w') \leq \lambda\widehat{\mathcal{R}}_S(w) + (1-\lambda)\widehat{\mathcal{R}}_S(w') \quad \forall \lambda \in [0, 1].}
 \p{Also assume #{\widehat{\mathcal{R}}_S} is differentiable.}}
 }

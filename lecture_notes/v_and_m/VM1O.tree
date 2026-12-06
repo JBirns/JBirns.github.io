@@ -1,0 +1,15 @@
+\title{Cauchy–Schwarz inequality}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{|\mathbf{x} \cdot \mathbf{y}| \le |\mathbf{x}||\mathbf{y}|} for #{\mathbf{x}, \mathbf{y} \in \mathbb{R}^n}, and equality holds if and only if #{\mathbf{x} = \lambda\mathbf{y}} or #{\mathbf{y} = \lambda\mathbf{x}} (#{\mathbf{x} \parallel \mathbf{y}}) for some #{\lambda \in \mathbb{R}}.}
+
+\proof{
+\p{If #{\mathbf{y} = \mathbf{0}} then the result is immediate. If #{\mathbf{y} \ne \mathbf{0}}, consider}
+
+##{|\mathbf{x} - \lambda\mathbf{y}|^2 = (\mathbf{x} - \lambda\mathbf{y}) \cdot (\mathbf{x} - \lambda\mathbf{y}) = |\mathbf{x}|^2 - 2\lambda\mathbf{x} \cdot \mathbf{y} + \lambda^2|\mathbf{y}|^2 \ge 0.}
+
+\p{This is a quadratic in real #{\lambda} with at most one real root (from the inequality). So the discriminant satisfies #{(-2\mathbf{x} \cdot \mathbf{y})^2 - 4|\mathbf{x}|^2|\mathbf{y}|^2 \le 0}, as required. Equality holds iff the discriminant is #{0} iff #{\lambda\mathbf{y} = \mathbf{x}} for some #{\lambda \in \mathbb{R}}.}
+}

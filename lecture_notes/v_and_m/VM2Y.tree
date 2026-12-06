@@ -1,0 +1,10 @@
+\title{Properties of matrix products}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+##{\begin{gathered}
+(\lambda M + \mu N)P = \lambda(MP) + \mu(NP), \qquad P(\lambda M + \mu N) = \lambda(PM) + \mu(PN), \\
+(MN)P = M(NP).
+\end{gathered}}

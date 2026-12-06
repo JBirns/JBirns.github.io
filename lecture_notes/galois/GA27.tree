@@ -4,4 +4,4 @@
 \author{JB00}
 \import{macros}
 
-\p{We saw in \ref{GA0R}(iii) that #{\mathbb{Q}(\sqrt{2}, \sqrt{3}) = \mathbb{Q}(\sqrt{2} + \sqrt{3})}.}
+\p{We saw in \ref{GA0R}(3) that #{\mathbb{Q}(\sqrt{2}, \sqrt{3}) = \mathbb{Q}(\sqrt{2} + \sqrt{3})}.}

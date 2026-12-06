@@ -6,9 +6,9 @@
 
 \p{A random countable subset #{\Pi \subseteq \mathbb{R}^d} is a \em{Poisson process with constant intensity #{\lambda > 0}} if for all #{A \in \mathcal{B}(\mathbb{R}^d)}:}
 
-\ul{
-\li{\strong{(1)} [(a)] #{N(A) := \#(A \cap \Pi) \sim \operatorname{Poi}(\lambda|A|)};}
-\li{\strong{(2)} [(b)] for any disjoint #{A_1, A_2, \dots, A_n \in \mathcal{B}(\mathbb{R}^d)}, #{N(A_1), \dots, N(A_n)} are independent.}
+\ol{
+\li{#{N(A) := \#(A \cap \Pi) \sim \operatorname{Poi}(\lambda|A|)};}
+\li{for any disjoint #{A_1, A_2, \dots, A_n \in \mathcal{B}(\mathbb{R}^d)}, #{N(A_1), \dots, N(A_n)} are independent.}
 }
 
-\p{If #{|A| = \infty}, we interpret (a) as #{N(A) = \infty} a.s.}
+\p{If #{|A| = \infty}, we interpret (1) as #{N(A) = \infty} a.s.}

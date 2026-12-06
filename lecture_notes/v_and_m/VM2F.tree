@@ -1,0 +1,24 @@
+\title{Rank–nullity}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For a linear map #{T\colon V \to W} (as in \ref{VM2A}),}
+
+##{\operatorname{rank}(T) + \operatorname{null}(T) = n = \dim V.}
+
+\proof{
+\p{(Non-examinable.) Let #{\mathbf{e}_1, \dots, \mathbf{e}_k} be a basis for #{\operatorname{Ker}(T)}, so #{T(\mathbf{e}_i) = \mathbf{0}} for #{i = 1, \dots, k}. Extend by #{\mathbf{e}_{k+1}, \dots, \mathbf{e}_n} to get a basis for #{V}.}
+
+\p{\em{Claim:} #{\mathcal{B} = \lbrace T(\mathbf{e}_{k+1}), \dots, T(\mathbf{e}_n)\rbrace } is a basis for #{\operatorname{Im}(T)}. The result then follows, since #{\operatorname{null}(T) = k} and #{\operatorname{rank}(T) = n - k}, so #{\operatorname{null}(T) + \operatorname{rank}(T) = n}.}
+
+\p{To check the claim: #{\mathcal{B}} spans #{\operatorname{Im}(T)}, since #{\mathbf{x} = \sum_{i=1}^n x_i\mathbf{e}_i} gives #{T(\mathbf{x}) = \sum_{i=k+1}^n x_iT(\mathbf{e}_i)}. #{\mathcal{B}} is linearly independent since}
+
+##{\begin{aligned}
+\sum_{i=k+1}^n \lambda_iT(\mathbf{e}_i) = \mathbf{0} &\implies T\Big(\sum_{i=k+1}^n \lambda_i\mathbf{e}_i\Big) = \mathbf{0} \implies \sum_{i=k+1}^n \lambda_i\mathbf{e}_i \in \operatorname{Ker}(T) \\
+&\implies \sum_{i=k+1}^n \lambda_i\mathbf{e}_i = \sum_{i=1}^k \mu_i\mathbf{e}_i.
+\end{aligned}}
+
+\p{But #{\mathbf{e}_1, \dots, \mathbf{e}_n} are linearly independent in #{V}, so #{\lambda_i = 0} (#{i = k + 1, \dots, n}) and #{\mu_i = 0} (#{i = 1, \dots, k}), and the claim is proved.}
+}

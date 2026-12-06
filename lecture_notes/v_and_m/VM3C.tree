@@ -1,0 +1,15 @@
+\title{Orthogonal matrices preserve the inner product}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{U} is orthogonal if and only if it preserves the inner product on #{\mathbb{R}^n}:}
+
+##{(U\mathbf{x}) \cdot (U\mathbf{y}) = \mathbf{x} \cdot \mathbf{y} \quad \forall \mathbf{x}, \mathbf{y} \in \mathbb{R}^n.}
+
+\proof{
+\p{Write this as #{(U\mathbf{x})^T(U\mathbf{y}) = \mathbf{x}^T\mathbf{y}}. The LHS is #{(\mathbf{x}^TU^T)(U\mathbf{y}) = \mathbf{x}^T(U^TU)\mathbf{y}}, which equals the RHS for all #{\mathbf{x}, \mathbf{y}} iff #{U^TU = I}.}
+
+\p{Note, since #{\mathbf{C}_i = U\mathbf{e}_i}, the columns are orthonormal #{\iff (U\mathbf{e}_i) \cdot (U\mathbf{e}_j) = \mathbf{e}_i \cdot \mathbf{e}_j = \delta_{ij}}.}
+}

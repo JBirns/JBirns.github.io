@@ -1,0 +1,13 @@
+\title{Vector product}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Given #{\mathbf{a}} and #{\mathbf{b}}, let #{\theta} be the angle between them, measured in the “right-handed sense” relative to a unit normal #{\mathbf{n}} to the plane they span (a unit vector perpendicular to the plane). Then}
+
+##{\mathbf{a} \times \mathbf{b} = \mathbf{a} \wedge \mathbf{b} = |\mathbf{a}||\mathbf{b}|\sin\theta\,\mathbf{n}}
+
+\p{is the \em{vector} or \em{cross product}.}
+
+\p{Note: #{\mathbf{n}} is defined up to a choice of sign if #{\mathbf{a} \not\parallel \mathbf{b}}, but changing the sign of #{\mathbf{n}} means changing #{\theta} to #{2\pi - \theta}, so the definition is unchanged. #{\mathbf{n}} is not defined if #{\mathbf{a} \parallel \mathbf{b}}, and #{\theta} is not defined if #{|\mathbf{a}|} or #{|\mathbf{b}| = 0}, but #{\mathbf{a} \wedge \mathbf{b} = \mathbf{0}} in these cases.}

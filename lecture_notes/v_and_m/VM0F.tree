@@ -1,0 +1,11 @@
+\title{De Moivre’s theorem}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{(\cos\theta + i\sin\theta)^n = \cos n\theta + i\sin n\theta} for #{n \in \mathbb{Z}}. (For #{z \ne 0} we set #{z^0 = 1} and #{z^{-n} = (z^{-1})^n} for #{n > 0}.)}
+
+\proof{
+\p{Use \ref{VM0E} and induction (exercise: #{n < 0}?).}
+}

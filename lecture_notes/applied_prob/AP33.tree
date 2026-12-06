@@ -4,7 +4,7 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(1)} #{X_0 \sim \pi} is essential. Suppose #{X_0 = 5}; then for an #{M/M/1} queue, the first departure happens at an #{\operatorname{Exp}(\mu)} and not #{\operatorname{Exp}(\lambda)} time.}
-\li{\strong{(2)} The processes #{(X_s : s \le t)} and #{(D_s : s \le t)} are NOT independent.}
+\ol{
+\li{#{X_0 \sim \pi} is essential. Suppose #{X_0 = 5}; then for an #{M/M/1} queue, the first departure happens at an #{\operatorname{Exp}(\mu)} and not #{\operatorname{Exp}(\lambda)} time.}
+\li{The processes #{(X_s : s \le t)} and #{(D_s : s \le t)} are NOT independent.}
 }

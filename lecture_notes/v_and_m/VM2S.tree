@@ -1,0 +1,15 @@
+\title{Matrix of a linear map with respect to bases}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider a linear map #{T\colon V \to W} between real or complex vector spaces of dimension #{n}, #{m} respectively, and choose bases #{\lbrace \mathbf{e}_i\rbrace } with #{i = 1, \dots, n} for #{V} and #{\lbrace \mathbf{f}_a\rbrace } with #{a = 1, \dots, m} for #{W}. The \em{matrix} #{M} for #{T} with respect to these bases is an #{m \times n} array with entries #{M_{ai} \in \mathbb{R}} or #{\mathbb{C}}, defined by}
+
+##{T(\mathbf{e}_i) = \sum_a \mathbf{f}_aM_{ai} \quad \text{(note the index positions)}.}
+
+\p{This is chosen to ensure that #{T(\mathbf{x}) = \mathbf{x}'}, where #{\mathbf{x} = \sum_i x_i\mathbf{e}_i} and #{\mathbf{x}' = \sum_a x_a'\mathbf{f}_a}, if and only if #{x_a' = \sum_i M_{ai}x_i}, i.e.}
+
+##{\begin{pmatrix} x_1' \\ \vdots \\ x_m' \end{pmatrix} = \begin{pmatrix} M_{11} & \cdots & M_{1n} \\ \vdots & & \vdots \\ M_{m1} & \cdots & M_{mn} \end{pmatrix}\begin{pmatrix} x_1 \\ \vdots \\ x_n \end{pmatrix}.}
+
+\p{\em{Moral:} given a choice of bases #{\lbrace \mathbf{e}_i\rbrace } and #{\lbrace \mathbf{f}_a\rbrace }, #{V} is identified with #{\mathbb{R}^n} (or #{\mathbb{C}^n}), #{W} is identified with #{\mathbb{R}^m} (or #{\mathbb{C}^m}), and #{T} is identified with the #{m \times n} matrix #{M}.}

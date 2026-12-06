@@ -6,9 +6,9 @@
 
 \p{Let #{V} be a vector space over #{F} with dimension #{n \in \mathbb{N}_{>0}}.}
 
-\ul{
-\li{\strong{(i)} Any set of independent vectors has at \em{most} #{n} elements, with equality iff it is a basis.}
-\li{\strong{(ii)} Any spanning (generating) set of vectors has at \em{least} #{n} elements, with equality iff it is a basis.}
+\ol{
+\li{Any set of independent vectors has at \em{most} #{n} elements, with equality iff it is a basis.}
+\li{Any spanning (generating) set of vectors has at \em{least} #{n} elements, with equality iff it is a basis.}
 }
 
 \proof{

@@ -16,9 +16,9 @@
 
 \p{This is a finite set, #{0 = t_1 < t_2 < \dots < t_R = 1}. Consider a dissection #{\mathcal{D}} of #{[0, 1]} such that}
 
-\ul{
-\li{\strong{(1)} each #{t_k} with #{1 < k < R} lies in some #{(x_{j-1}, x_j)};}
-\li{\strong{(2)} for all #{k}, the unique interval containing #{t_k} has length at most #{\frac{\varepsilon}{2R}}.}
+\ol{
+\li{each #{t_k} with #{1 < k < R} lies in some #{(x_{j-1}, x_j)};}
+\li{for all #{k}, the unique interval containing #{t_k} has length at most #{\frac{\varepsilon}{2R}}.}
 }
 
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}

@@ -1,0 +1,35 @@
+\title{Quadratic forms in #{\mathbb{R}^2}}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In #{\mathbb{R}^2}, let #{\mathcal{F}(\mathbf{x}) = \mathbf{x}^TA\mathbf{x}} with #{A = \begin{pmatrix} \alpha & \beta \\ \beta & \alpha \end{pmatrix}}. The eigenvalues are #{\lambda_1 = \alpha + \beta}, #{\lambda_2 = \alpha - \beta}, with eigenvectors #{\mathbf{u}_1 = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ 1 \end{pmatrix}}, #{\mathbf{u}_2 = \frac{1}{\sqrt{2}}\begin{pmatrix} -1 \\ 1 \end{pmatrix}}. So}
+
+##{\mathcal{F}(\mathbf{x}) = \alpha x_1^2 + 2\beta x_1x_2 + \alpha x_2^2 = (\alpha + \beta)x_1'^2 + (\alpha - \beta)x_2'^2,}
+
+\p{with #{x_1' = \tfrac{1}{\sqrt{2}}(x_1 + x_2)} and #{x_2' = \tfrac{1}{\sqrt{2}}(-x_1 + x_2)}.}
+
+\ol{
+\li{\p{#{\alpha = \frac{3}{2}}, #{\beta = -\frac{1}{2} \implies \lambda_1 = 1}, #{\lambda_2 = 2}: #{\mathcal{F}(\mathbf{x}) = x_1'^2 + 2x_2'^2 = 1} defines an ellipse.}
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1.3]
+\draw[->] (-2,0) -- (2,0) node[right] {$x_1$};
+\draw[->] (0,-1.5) -- (0,1.5) node[above] {$x_2$};
+\draw[->] (-1.4,-1.4) -- (1.4,1.4) node[above right] {$x_1'$};
+\draw[->] (1.2,-1.2) -- (-1.2,1.2) node[above left] {$x_2'$};
+\draw[thick, rotate=45] (0,0) ellipse (1 and 0.707);
+\end{tikzpicture}}}
+\li{\p{#{\alpha = -\frac{1}{2}}, #{\beta = \frac{3}{2} \implies \lambda_1 = 1}, #{\lambda_2 = -2}: #{\mathcal{F}(\mathbf{x}) = x_1'^2 - 2x_2'^2 = 1} defines a hyperbola, with asymptotes at angle #{\tan^{-1}\frac{1}{\sqrt{2}}} to the #{x_1'} axis.}
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1.1]
+\draw[->] (-2.3,0) -- (2.3,0) node[right] {$x_1$};
+\draw[->] (0,-2) -- (0,2) node[above] {$x_2$};
+\begin{scope}[rotate=45]
+\draw[->] (-2.3,0) -- (2.3,0) node[right] {$x_1'$};
+\draw[->] (0,-1.6) -- (0,1.6) node[above] {$x_2'$};
+\draw[dashed] (-2.2,-1.556) -- (2.2,1.556);
+\draw[dashed] (-2.2,1.556) -- (2.2,-1.556);
+\draw[thick, domain=-1.15:1.15, samples=40, smooth] plot ({cosh(\x)}, {sinh(\x)/sqrt(2)});
+\draw[thick, domain=-1.15:1.15, samples=40, smooth] plot ({-cosh(\x)}, {sinh(\x)/sqrt(2)});
+\end{scope}
+\end{tikzpicture}}}
+}

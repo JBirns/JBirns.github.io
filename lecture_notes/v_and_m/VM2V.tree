@@ -1,0 +1,16 @@
+\title{Matrix multiplication}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{A} is an #{m \times n} matrix with entries #{A_{ai} \in \mathbb{R}} or #{\mathbb{C}}, and #{B} is an #{n \times p} matrix with entries #{B_{ir}}, then #{AB} is an #{m \times p} matrix defined by}
+
+##{(AB)_{ar} = A_{ai}B_{ir} \quad \text{(summation convention!)},}
+
+\p{where #{a = 1, \dots, m}, #{i = 1, \dots, n} and #{r = 1, \dots, p}.
+The product #{AB} is not defined unless the number of columns of #{A} equals the number of rows of #{B}.}
+
+\p{Matrix multiplication corresponds to composition of linear maps: #{[(AB)\mathbf{x}]_a = (AB)_{ar}x_r}, and compare}
+
+##{[A(B\mathbf{x})]_a = A_{ai}(B\mathbf{x})_i = A_{ai}(B_{ir}x_r) = (A_{ai}B_{ir})x_r.}

@@ -1,0 +1,9 @@
+\title{Jordan normal form by a slightly different approach}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{A = \begin{pmatrix} 1 & 4 \\ -1 & 5 \end{pmatrix} \implies \chi_A(t) = (t - 3)^2}, and #{A - 3I = \begin{pmatrix} -2 & 4 \\ -1 & 2 \end{pmatrix}}. Choose #{\mathbf{w} = \begin{pmatrix} 1 \\ 0 \end{pmatrix}}, \em{not} an eigenvector, and then #{\mathbf{u} = (A - 3I)\mathbf{w} = \begin{pmatrix} -2 \\ -1 \end{pmatrix}}. But #{(A - 3I)^2 = 0}, so #{A\mathbf{u} = 3\mathbf{u}} and #{A\mathbf{w} = \mathbf{u} + 3\mathbf{w}}. So the basis #{\lbrace \mathbf{u}, \mathbf{w}\rbrace } gives the Jordan canonical form. Check:}
+
+##{P = \begin{pmatrix} -2 & 1 \\ -1 & 0 \end{pmatrix} \implies P^{-1} = \begin{pmatrix} 0 & -1 \\ 1 & -2 \end{pmatrix}, \qquad P^{-1}AP = \begin{pmatrix} 3 & 1 \\ 0 & 3 \end{pmatrix}.}

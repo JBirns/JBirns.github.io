@@ -1,0 +1,9 @@
+\title{Inverse from Cayley–Hamilton}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Cayley–Hamilton implies #{c_0I = -A(c_1I + \dots + c_nA^{n-1})}, and if #{c_0 = \det A \ne 0} then}
+
+##{A^{-1} = -\frac{1}{c_0}(c_1I + \dots + c_nA^{n-1}).}

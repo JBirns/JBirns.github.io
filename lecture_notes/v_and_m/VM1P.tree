@@ -1,0 +1,12 @@
+\title{Geometry from Cauchy–Schwarz}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Deductions reveal geometrical aspects of the inner product:}
+
+\ol{
+\li{set #{\mathbf{x} \cdot \mathbf{y} = |\mathbf{x}||\mathbf{y}|\cos\theta} to define the angle #{\theta} between #{\mathbf{x}} and #{\mathbf{y}};}
+\li{the triangle inequality holds: #{|\mathbf{x} + \mathbf{y}| \le |\mathbf{x}| + |\mathbf{y}|}.}
+}

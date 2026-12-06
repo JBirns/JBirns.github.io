@@ -1,0 +1,11 @@
+\title{Alternating form}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Given #{\mathbf{v}_1, \mathbf{v}_2, \dots, \mathbf{v}_n \in \mathbb{R}^n} or #{\mathbb{C}^n}, the \em{alternating form} combines them to produce a scalar, defined by}
+
+##{[\mathbf{v}_1, \mathbf{v}_2, \dots, \mathbf{v}_n] = \varepsilon_{ij\ldots l}(\mathbf{v}_1)_i(\mathbf{v}_2)_j\cdots(\mathbf{v}_n)_l = \sum_\sigma \varepsilon(\sigma)(\mathbf{v}_1)_{\sigma(1)}(\mathbf{v}_2)_{\sigma(2)}\cdots(\mathbf{v}_n)_{\sigma(n)},}
+
+\p{where #{\sum_\sigma} means the sum over all #{\sigma \in S_n}.}

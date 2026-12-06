@@ -1,0 +1,28 @@
+\title{Quadric surfaces in #{\mathbb{R}^3}}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In #{\mathbb{R}^3}, #{\mathcal{F}(\mathbf{x}) = \mathbf{x}^TA\mathbf{x} = \lambda_1x_1'^2 + \lambda_2x_2'^2 + \lambda_3x_3'^2} after diagonalisation.}
+
+\ol{
+\li{If #{A} has eigenvalues #{\lambda_1, \lambda_2, \lambda_3 > 0}, then #{\mathcal{F} = 1} defines an ellipsoid.}
+\li{\p{#{A = \begin{pmatrix} 0 & 1 & 1 \\ 1 & 0 & 1 \\ 1 & 1 & 0 \end{pmatrix}} was found in \ref{VM4Y}(2) to have eigenvalues #{\lambda_1 = \lambda_2 = -1}, #{\lambda_3 = 2}. Here}
+##{\mathcal{F} = 2x_1x_2 + 2x_2x_3 + 2x_3x_1 = -x_1'^2 - x_2'^2 + 2x_3'^2.}
+\p{#{\mathcal{F} = 1 \iff 2x_3'^2 = 1 + x_1'^2 + x_2'^2}, a hyperboloid of two sheets; #{\mathcal{F} = -1 \iff x_1'^2 + x_2'^2 = 1 + 2x_3'^2}, a hyperboloid of one sheet. Both are surfaces of revolution about the #{x_3'} axis; their cross-sections in the #{(x_2', x_3')} plane are shown.}
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9]
+\draw[->] (-2,0) -- (2,0) node[right] {$x_2'$};
+\draw[->] (0,-2) -- (0,2) node[above] {$x_3'$};
+\draw[thick, domain=-1.2:1.2, samples=40, smooth] plot ({sinh(\x)}, {cosh(\x)/sqrt(2)});
+\draw[thick, domain=-1.2:1.2, samples=40, smooth] plot ({sinh(\x)}, {-cosh(\x)/sqrt(2)});
+\node at (0,-2.4) {$\mathcal{F} = 1$: two sheets};
+\begin{scope}[xshift=5.5cm]
+\draw[->] (-2.2,0) -- (2.2,0) node[right] {$x_2'$};
+\draw[->] (0,-2) -- (0,2) node[above] {$x_3'$};
+\draw[thick, domain=-1.4:1.4, samples=40, smooth] plot ({cosh(\x)}, {sinh(\x)/sqrt(2)});
+\draw[thick, domain=-1.4:1.4, samples=40, smooth] plot ({-cosh(\x)}, {sinh(\x)/sqrt(2)});
+\node at (0,-2.4) {$\mathcal{F} = -1$: one sheet};
+\end{scope}
+\end{tikzpicture}}}
+}

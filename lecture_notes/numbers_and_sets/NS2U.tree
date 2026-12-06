@@ -4,12 +4,12 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\p{\strong{(1)} [(i)] From (1)–(5), we can check, for example, that #{0 < 1}. Indeed, if not, then #{1 < 0} (#{0 \ne 1}, by (4)), so}
+\ol{
+\li{\p{From (1)–(5), we can check, for example, that #{0 < 1}. Indeed, if not, then #{1 < 0} (#{0 \ne 1}, by (4)), so}
 ##{0 = 1 - 1 < 0 - 1 = -1}
 \p{(using the additive inverse, and since #{0} is the identity), so #{0 = 0 \cdot (-1) < (-1)(-1) = 1}, a contradiction.}}
-\li{\strong{(2)} [(ii)] We may consider #{\mathbb{Q}} as contained in #{\mathbb{R}}, by identifying #{\frac ab \in \mathbb{Q}} with #{a \cdot b^{-1} \in \mathbb{R}}, where #{b^{-1}} is the multiplicative inverse of #{b}.}
-\li{\strong{(3)} [(iii)] #{\mathbb{Q}} does not satisfy (6), as e.g. the set of #{x} such that #{x^2 < 2} does not have a supremum.}
-\li{\strong{(4)} [(iv)] In (6), the words “non-empty” and “bounded above” are crucial: if #{S = \varnothing} then every #{x \in \mathbb{R}} is an upper bound for #{S}, so there is no least upper bound. If #{S} is not bounded above, then there is no upper bound, and therefore no LUB.}
-\li{\strong{(5)} [(v)] It is possible to construct the reals “out of” #{\mathbb{Q}} and check that (1)–(6) hold, but it takes a lot of effort.}
+\li{We may consider #{\mathbb{Q}} as contained in #{\mathbb{R}}, by identifying #{\frac ab \in \mathbb{Q}} with #{a \cdot b^{-1} \in \mathbb{R}}, where #{b^{-1}} is the multiplicative inverse of #{b}.}
+\li{#{\mathbb{Q}} does not satisfy (6), as e.g. the set of #{x} such that #{x^2 < 2} does not have a supremum.}
+\li{In (6), the words “non-empty” and “bounded above” are crucial: if #{S = \varnothing} then every #{x \in \mathbb{R}} is an upper bound for #{S}, so there is no least upper bound. If #{S} is not bounded above, then there is no upper bound, and therefore no LUB.}
+\li{It is possible to construct the reals “out of” #{\mathbb{Q}} and check that (1)–(6) hold, but it takes a lot of effort.}
 }

@@ -7,11 +7,11 @@
 \p{The strong principle of induction is equivalent to the well-ordering principle.}
 
 \proof{
-\p{To show that WOP #{\implies} SPI, we assume (i) and (ii) and show that #{P(n)} holds #{\forall n \in \mathbb{N}} using the WOP. Suppose, on the contrary, that #{P(n)} is not true #{\forall n \in \mathbb{N}}. Then}
+\p{To show that WOP #{\implies} SPI, we assume (1) and (2) and show that #{P(n)} holds #{\forall n \in \mathbb{N}} using the WOP. Suppose, on the contrary, that #{P(n)} is not true #{\forall n \in \mathbb{N}}. Then}
 
 ##{C = \lbrace n \in \mathbb{N} : P(n) \text{ is false}\rbrace  \ne \varnothing.}
 
-\p{By WOP, #{C} has a minimal element, #{m}. Now #{\forall k < m}, #{k \notin C} (by minimality of #{m}), so #{P(k)} holds #{\forall k < m}. But by (ii) of SPI, #{P(m)} holds, contradicting #{m \in C}. Hence SPI holds.}
+\p{By WOP, #{C} has a minimal element, #{m}. Now #{\forall k < m}, #{k \notin C} (by minimality of #{m}), so #{P(k)} holds #{\forall k < m}. But by (2) of SPI, #{P(m)} holds, contradicting #{m \in C}. Hence SPI holds.}
 
-\p{To show that SPI #{\implies} WOP, suppose there is no least #{n \in \mathbb{N}} such that #{P(n)} holds. We want to show that #{P(n)} does not hold for any #{n \in \mathbb{N}}, using SPI. Consider #{Q(n)} = “#{\neg P(n)}”. Certainly #{P(1)} is false (else #{1} would be the minimal element), so #{Q(1)} holds. Given #{n \in \mathbb{N}}, suppose that #{Q(k)} is true #{\forall k < n}. Then #{P(k)} is false #{\forall k < n}, so #{P(n)} is false, as otherwise #{n} would be the minimal element for which #{P} holds. Hence #{Q(n)} is true, and (ii) of SPI holds, so #{Q(n)} is true #{\forall n \in \mathbb{N}}. Thus #{P(n)} is false #{\forall n \in \mathbb{N}}.}
+\p{To show that SPI #{\implies} WOP, suppose there is no least #{n \in \mathbb{N}} such that #{P(n)} holds. We want to show that #{P(n)} does not hold for any #{n \in \mathbb{N}}, using SPI. Consider #{Q(n)} = “#{\neg P(n)}”. Certainly #{P(1)} is false (else #{1} would be the minimal element), so #{Q(1)} holds. Given #{n \in \mathbb{N}}, suppose that #{Q(k)} is true #{\forall k < n}. Then #{P(k)} is false #{\forall k < n}, so #{P(n)} is false, as otherwise #{n} would be the minimal element for which #{P} holds. Hence #{Q(n)} is true, and (2) of SPI holds, so #{Q(n)} is true #{\forall n \in \mathbb{N}}. Thus #{P(n)} is false #{\forall n \in \mathbb{N}}.}
 }

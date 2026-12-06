@@ -15,5 +15,5 @@
 
 ##{f_i(x) = \mu_i(H(x)).}
 
-\p{Note that if #{x_0 = 1} then #{H(x) = \mathbb{R}^d}, so #{f_i(x) = 1} for every #{i}, and if #{x_0 = -1} then #{H(x) = \emptyset}, so #{f_i(x) = 0} for every #{i}; in every other case, #{H(x)} is a closed half-space, and #{f_i(x) + f_i(-x) = 1}. It is easy to show (see Exercise 3) that #{f} is a continuous map. Consequently, by \ref{CC23}(i), #{f(x) = f(-x)} for some #{x \in S^d}, so #{f_i(x) = 1/2} for every #{i}. Hence the half-space #{H(x)} has the desired properties.}
+\p{Note that if #{x_0 = 1} then #{H(x) = \mathbb{R}^d}, so #{f_i(x) = 1} for every #{i}, and if #{x_0 = -1} then #{H(x) = \emptyset}, so #{f_i(x) = 0} for every #{i}; in every other case, #{H(x)} is a closed half-space, and #{f_i(x) + f_i(-x) = 1}. It is easy to show (see Exercise 3) that #{f} is a continuous map. Consequently, by \ref{CC23}(1), #{f(x) = f(-x)} for some #{x \in S^d}, so #{f_i(x) = 1/2} for every #{i}. Hence the half-space #{H(x)} has the desired properties.}
 }

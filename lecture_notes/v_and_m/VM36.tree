@@ -1,0 +1,15 @@
+\title{Hermitian conjugate}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{M} is an #{m \times n} matrix, the \em{hermitian conjugate} #{M^\dagger} is defined by}
+
+##{(M^\dagger)_{ia} = \overline{M_{ai}}, \quad \text{or} \quad M^\dagger = \overline{M}^T = \overline{(M^T)}.}
+
+\p{Properties: #{(\alpha A + \beta B)^\dagger = \bar{\alpha}A^\dagger + \bar{\beta}B^\dagger} and #{(AB)^\dagger = B^\dagger A^\dagger}.}
+
+\p{Note: #{\mathbf{z} = \begin{pmatrix} z_1 \\ \vdots \\ z_n \end{pmatrix}} is a column vector (#{n \times 1} matrix), so #{\mathbf{z}^\dagger = (\bar{z}_1, \dots, \bar{z}_n)} is a row vector (#{1 \times n} matrix), and the inner product on #{\mathbb{C}^n} is #{(\mathbf{z}, \mathbf{w}) = \mathbf{z}^\dagger\mathbf{w}}, a scalar (#{1 \times 1} matrix).}
+
+\p{If #{M} is square, #{n \times n}, then #{M} is \em{hermitian} if #{M^\dagger = M}, or #{M_{ij} = \overline{M_{ji}}}; and \em{anti-hermitian} if #{M^\dagger = -M}, or #{M_{ij} = -\overline{M_{ji}}}.}

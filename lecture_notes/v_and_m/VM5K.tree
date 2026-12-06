@@ -1,0 +1,20 @@
+\title{Classification of conics}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\p{#{\det A \ne 0}: by completing the square and diagonalising we get a standard form #{\lambda_1x_1'^2 + \lambda_2x_2'^2 = k}.}
+\ul{
+\li{#{\lambda_1, \lambda_2 > 0 \implies} an ellipse for #{k > 0}, a point for #{k = 0}, and no solution for #{k < 0} (for both #{< 0}, the reverse case);}
+\li{#{\lambda_1 > 0}, #{\lambda_2 < 0 \implies} a hyperbola for #{k > 0} or #{k < 0}, and a pair of lines for #{k = 0}, e.g. #{x_1'^2 - x_2'^2 = (x_1' - x_2')(x_1' + x_2') = 0}.}
+}}
+\li{\p{#{\det A = 0}: suppose #{\lambda_1 > 0} and #{\lambda_2 = 0}. Diagonalise #{A} in the original formula to get}
+##{\lambda_1x_1'^2 + b_1'x_1' + b_2'x_2' + c = 0 \iff \lambda_1x_1''^2 + b_2'x_2' + c' = 0,}
+\p{where #{x_1'' = x_1' + \frac{1}{2\lambda_1}b_1'} and #{c' = c - \frac{b_1'^2}{4\lambda_1}}.}
+\ul{
+\li{If #{b_2' = 0}: a pair of lines for #{c' < 0}, a single line for #{c' = 0}, and no solution for #{c' > 0}.}
+\li{If #{b_2' \ne 0}: the equation becomes #{\lambda_1x_1''^2 + b_2'x_2'' = 0}, a parabola, where #{x_2'' = x_2' + \frac{1}{b_2'}c'}.}
+}}
+}

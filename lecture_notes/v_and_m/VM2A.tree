@@ -1,0 +1,13 @@
+\title{Linear map}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A \em{linear map} or \em{linear transformation} is a function #{T\colon V \to W} between vector spaces #{V} (of dimension #{n}) and #{W} (of dimension #{m}) such that}
+
+##{T(\lambda\mathbf{x} + \mu\mathbf{y}) = \lambda T(\mathbf{x}) + \mu T(\mathbf{y}) \quad \forall \mathbf{x}, \mathbf{y} \in V,\; \forall \lambda, \mu \in \mathbb{R} \text{ or } \mathbb{C},}
+
+\p{for #{V}, #{W} both real or complex vector spaces. (We are mostly concerned with #{V = \mathbb{R}^n} or #{\mathbb{C}^n} and #{W = \mathbb{R}^m} or #{\mathbb{C}^m}.)}
+
+\p{Note: a linear map is completely determined by its action on a basis #{\lbrace \mathbf{e}_1, \dots, \mathbf{e}_n\rbrace } for #{V}, since #{T\big(\sum_i x_i\mathbf{e}_i\big) = \sum_i x_iT(\mathbf{e}_i)}.}

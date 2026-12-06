@@ -1,0 +1,24 @@
+\title{Conic sections}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The equation for a cone in #{\mathbb{R}^3} with apex at #{\mathbf{c}}, axis #{\mathbf{n}} (a unit vector) and half-angle #{\alpha} (#{< \frac{\pi}{2}}) is}
+
+##{(\mathbf{x} - \mathbf{c}) \cdot \mathbf{n} = |\mathbf{x} - \mathbf{c}|\cos\alpha.}
+
+\p{Squaring gives the double cone #{\big((\mathbf{x} - \mathbf{c}) \cdot \mathbf{n}\big)^2 = |\mathbf{x} - \mathbf{c}|^2\cos^2\alpha}. The intersection of a cone and a plane is a conic.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\fill (0,0) circle (1.5pt) node[below] {$\mathbf{c}$};
+\draw (0,0) -- (2.5,1.6);
+\draw (0,0) -- (2.5,0.4);
+\draw[dashed] (0,0) -- (-1.5,-0.96);
+\draw[dashed] (0,0) -- (-1.5,-0.24);
+\draw (2.5,1.0) ellipse (0.15 and 0.6);
+\draw[->, thick] (0,0) -- (1.3,0.52) node[below right] {$\mathbf{n}$};
+\draw[->] (0,0) -- (1.6,1.02) node[above left] {$\mathbf{x} - \mathbf{c}$};
+\draw (0.5,0.2) arc (21.8:32.6:0.54);
+\node at (0.8,0.42) {$\alpha$};
+\end{tikzpicture}}

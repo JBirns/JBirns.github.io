@@ -1,0 +1,20 @@
+\title{Alternating form detects independence}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{[\mathbf{v}_1, \dots, \mathbf{v}_n] \ne 0 \iff \mathbf{v}_1, \dots, \mathbf{v}_n} are linearly independent.}
+
+\proof{
+\p{To show “#{\Rightarrow}” we use property (5). If #{\mathbf{v}_1, \dots, \mathbf{v}_n} are linearly dependent, then #{\sum_i \alpha_i\mathbf{v}_i = \mathbf{0}} where not all coefficients are zero. Suppose without loss of generality that #{\alpha_p \ne 0}; then express #{\mathbf{v}_p} as a linear combination of the #{\mathbf{v}_i} (#{i \ne p}), and #{[\mathbf{v}_1, \dots, \mathbf{v}_n] = 0}.}
+
+\p{To show “#{\Leftarrow}”, note that #{\mathbf{v}_1, \dots, \mathbf{v}_n} linearly independent means they also span (#{\mathbb{R}^n} or #{\mathbb{C}^n}), so we can write the standard basis vectors as #{\mathbf{e}_i = A_{ai}\mathbf{v}_a} for some #{A_{ai} \in \mathbb{R}} or #{\mathbb{C}} (summation convention applies). But then}
+
+##{\begin{aligned}
+[\mathbf{e}_1, \dots, \mathbf{e}_n] &= [A_{a1}\mathbf{v}_a, A_{b2}\mathbf{v}_b, \dots, A_{cn}\mathbf{v}_c] = A_{a1}A_{b2}\cdots A_{cn}[\mathbf{v}_a, \mathbf{v}_b, \dots, \mathbf{v}_c] \\
+&= A_{a1}A_{b2}\cdots A_{cn}\varepsilon_{ab\ldots c}[\mathbf{v}_1, \mathbf{v}_2, \dots, \mathbf{v}_n].
+\end{aligned}}
+
+\p{The LHS is #{1}, so #{[\mathbf{v}_1, \mathbf{v}_2, \dots, \mathbf{v}_n] \ne 0}.}
+}

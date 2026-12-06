@@ -4,9 +4,9 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(1)} The same proof shows that any #{x \in \mathbb{R}} such that for all #{n \in \mathbb{N}} there exists a rational #{\frac pq} with #{0 < |x - \frac pq| < \frac1{q^n}} is transcendental: “#{x} has a very good rational approximation #{\implies} transcendental”.}
-\li{\strong{(2)} Such #{x} are known as \em{Liouville numbers}.}
-\li{\strong{(3)} This proof does not show that #{e} is transcendental, but in fact it is.}
-\li{\strong{(4)} We will give another proof of the existence of transcendental numbers in Part IV (\ref{NS6J}).}
+\ol{
+\li{The same proof shows that any #{x \in \mathbb{R}} such that for all #{n \in \mathbb{N}} there exists a rational #{\frac pq} with #{0 < |x - \frac pq| < \frac1{q^n}} is transcendental: “#{x} has a very good rational approximation #{\implies} transcendental”.}
+\li{Such #{x} are known as \em{Liouville numbers}.}
+\li{This proof does not show that #{e} is transcendental, but in fact it is.}
+\li{We will give another proof of the existence of transcendental numbers in Part IV (\ref{NS6J}).}
 }

@@ -1,0 +1,30 @@
+\title{Eigenvectors for distinct eigenvalues are independent}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{Let #{\mathbf{v}_1, \dots, \mathbf{v}_r} be eigenvectors of a matrix #{A} (#{n \times n}) with eigenvalues #{\lambda_1, \dots, \lambda_r}. If the eigenvalues are distinct, #{\lambda_i \ne \lambda_j} for #{i \ne j}, then the eigenvectors are linearly independent.}
+\li{With conditions as in (1), let #{\mathcal{B}_{\lambda_i}} be a basis for #{E_{\lambda_i}}. Then #{\mathcal{B}_{\lambda_1} \cup \mathcal{B}_{\lambda_2} \cup \dots \cup \mathcal{B}_{\lambda_r}} is linearly independent.}
+}
+
+\proof{
+\p{(1) Note}
+
+##{\mathbf{w} = \sum_{j=1}^r \alpha_j\mathbf{v}_j \implies (A - \lambda I)\mathbf{w} = \sum_{j=1}^r \alpha_j(\lambda_j - \lambda)\mathbf{v}_j.}
+
+\p{\em{First argument:} suppose the eigenvectors are linearly dependent, so there exist linear relations #{\mathbf{w} = \mathbf{0}} with a number of non-zero coefficients #{p \ge 2}. Pick a #{\mathbf{w}} for which #{p} is least, and assume (without loss of generality) #{\alpha_1 \ne 0}. Then}
+
+##{(A - \lambda_1I)\mathbf{w} = \sum_{j>1}\alpha_j(\lambda_j - \lambda_1)\mathbf{v}_j = \mathbf{0},}
+
+\p{a linear relation with #{p - 1} non-zero coefficients ⨳.}
+
+\p{\em{Alternative argument:} for some chosen #{k},}
+
+##{\mathbf{w} = \mathbf{0} \implies \prod_{j \ne k}(A - \lambda_jI)\mathbf{w} = \alpha_k\Big(\prod_{j \ne k}(\lambda_k - \lambda_j)\Big)\mathbf{v}_k = \mathbf{0} \implies \alpha_k = 0,}
+
+\p{hence the eigenvectors are linearly independent.}
+
+\p{(2) It suffices to show that if #{\mathbf{w} = \mathbf{w}_1 + \mathbf{w}_2 + \dots + \mathbf{w}_r = \mathbf{0}} with #{\mathbf{w}_i \in E_{\lambda_i}}, then #{\mathbf{w}_i = \mathbf{0}}. This follows by the same argument as in (1).}
+}

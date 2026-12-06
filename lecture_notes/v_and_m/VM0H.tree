@@ -1,0 +1,21 @@
+\title{Properties of the exponential}
+\taxon{Lemma}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For #{z = x + iy}:}
+
+\ol{
+\li{#{e^z = e^x(\cos y + i\sin y)};}
+\li{#{\exp} on #{\mathbb{C}} takes all complex values except #{0};}
+\li{#{e^z = 1 \iff z = 2n\pi i}, #{n \in \mathbb{Z}}.}
+}
+
+\proof{
+\p{(1) #{e^{x+iy} = e^xe^{iy}}, but #{e^{iy} = \cos y + i\sin y}.}
+
+\p{(2) #{|e^z| = e^x} takes all real values #{> 0}, and #{\arg(e^z) = y} takes all possible values.}
+
+\p{(3) #{e^z = 1 \iff e^x = 1,\; \cos y = 1,\; \sin y = 0 \iff x = 0,\; y = 2\pi n}, as required.}
+}

@@ -1,0 +1,15 @@
+\title{Properties of the transpose}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{(\alpha A + \beta B)^T = \alpha A^T + \beta B^T} and #{(AB)^T = B^TA^T}.}
+
+\proof{
+\p{For the second,}
+
+##{[(AB)^T]_{ra} = (AB)_{ar} = A_{ai}B_{ir} = (A^T)_{ia}(B^T)_{ri} = (B^T)_{ri}(A^T)_{ia} = (B^TA^T)_{ra},}
+
+\p{as required.}
+}

@@ -1,0 +1,7 @@
+\title{Adjugate}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\Delta} be the matrix of cofactors with entries #{\Delta_{ia}}, and define the \em{adjugate} #{\widetilde{M} = \operatorname{adj}(M) = \Delta^T}.}

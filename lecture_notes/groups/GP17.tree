@@ -6,9 +6,9 @@
 
 \p{The left cosets of #{H} in #{G} form a partition of #{G}, i.e.}
 
-\ul{
-\li{\strong{(i)} each #{g \in G} lies in some left coset of #{H} in #{G};}
-\li{\strong{(ii)} if #{aH \cap bH \neq \emptyset} (some #{a, b \in G}) then #{aH = bH}.}
+\ol{
+\li{each #{g \in G} lies in some left coset of #{H} in #{G};}
+\li{if #{aH \cap bH \neq \emptyset} (some #{a, b \in G}) then #{aH = bH}.}
 }
 
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns}}{\begin{tikzpicture}
@@ -20,9 +20,9 @@
 \end{tikzpicture}}
 
 \proof{
-\p{(i) #{g \in gH} since #{e \in H}.}
+\p{(1) #{g \in gH} since #{e \in H}.}
 
-\p{(ii) Suppose #{c \in aH \cap bH}.}
+\p{(2) Suppose #{c \in aH \cap bH}.}
 
 \p{\strong{Claim.} #{aH = cH = bH}.}
 

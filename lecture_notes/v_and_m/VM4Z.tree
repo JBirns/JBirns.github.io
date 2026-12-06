@@ -1,0 +1,19 @@
+\title{Simplifying a quadratic form}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider #{\mathcal{F}\colon \mathbb{R}^2 \to \mathbb{R}} defined by}
+
+##{\mathcal{F}(\mathbf{x}) = 2x_1^2 - 4x_1x_2 + 5x_2^2.}
+
+\p{This can be expressed as #{\mathcal{F}(\mathbf{x}) = x_1'^2 + 6x_2'^2}, where}
+
+##{x_1' = \tfrac{1}{\sqrt{5}}(2x_1 + x_2), \qquad x_2' = \tfrac{1}{\sqrt{5}}(-x_1 + 2x_2),}
+
+\p{with #{x_1'^2 + x_2'^2 = x_1^2 + x_2^2}. To understand this better, note #{\mathcal{F}(\mathbf{x}) = \mathbf{x}^TA\mathbf{x}} where #{A = \begin{pmatrix} 2 & -2 \\ -2 & 5 \end{pmatrix}}, and we can diagonalise #{A}: #{\lambda_1 = 1}, #{\lambda_2 = 6}, with orthonormal eigenvectors}
+
+##{\mathbf{u}_1 = \tfrac{1}{\sqrt{5}}\begin{pmatrix} 2 \\ 1 \end{pmatrix}, \qquad \mathbf{u}_2 = \tfrac{1}{\sqrt{5}}\begin{pmatrix} -1 \\ 2 \end{pmatrix}.}
+
+\p{Then #{x_1' = \mathbf{u}_1 \cdot \mathbf{x}} and #{x_2' = \mathbf{u}_2 \cdot \mathbf{x}} give the simplified form for #{\mathcal{F}}.}

@@ -1,0 +1,18 @@
+\title{Argand diagram}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In the \em{Argand diagram} (complex plane) we plot #{\operatorname{Re}(z)} and #{\operatorname{Im}(z)} on orthogonal axes; then #{r = |z|} and #{\theta = \arg(z)} are the length and angle shown.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-0.5,0) -- (4,0) node[right] {$\operatorname{Re}(z)$};
+\draw[->] (0,-0.5) -- (0,2.5) node[above] {$\operatorname{Im}(z)$};
+\draw[->] (0,0) -- (3,1.8) node[above right] {$z$};
+\node[above] at (1.5,0.9) {$r$};
+\draw[dotted] (3,1.8) -- (3,0) node[below] {$x$};
+\draw[dotted] (3,1.8) -- (0,1.8) node[left] {$y$};
+\draw (0.7,0) arc (0:31:0.7);
+\node at (1,0.25) {$\theta$};
+\end{tikzpicture}}

@@ -1,0 +1,21 @@
+\title{Diagonalisability}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For an #{n \times n} matrix #{A} acting on #{V = \mathbb{R}^n} or #{\mathbb{C}^n}, the following conditions are equivalent:}
+
+\ol{
+\li{there exists a basis of eigenvectors for #{V}, #{\mathbf{v}_1, \mathbf{v}_2, \dots, \mathbf{v}_n}, with #{A\mathbf{v}_i = \lambda_i\mathbf{v}_i} (no sum);}
+\li{\p{there exists an #{n \times n} invertible matrix #{P} with}
+##{P^{-1}AP = D = \begin{pmatrix} \lambda_1 & & 0 \\ & \ddots & \\ 0 & & \lambda_n \end{pmatrix}.}}
+}
+
+\p{If either of these conditions holds, #{A} is \em{diagonalisable}.}
+
+\proof{
+\p{Note that for any matrix #{P}, #{AP} has columns #{A\mathbf{C}_i(P)} and #{PD} has columns #{\lambda_i\mathbf{C}_i(P)}, for each #{i}. Then (1) and (2) are related by #{\mathbf{v}_i = \mathbf{C}_i(P)}:}
+
+##{P^{-1}AP = D \iff AP = PD \iff A\mathbf{v}_i = \lambda_i\mathbf{v}_i.}
+}

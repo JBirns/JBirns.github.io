@@ -6,7 +6,7 @@
 
 \p{Let #{U \subseteq V \subseteq \mathbb{C}} be domains, and #{f \colon U \to \mathbb{C}} holomorphic. #{g \colon V \to \mathbb{C}} is an \em{analytic continuation} of #{f} if}
 
-\ul{
-\li{\strong{(i)} #{g} is holomorphic on #{V};}
-\li{\strong{(ii)} #{g|_U = f}.}
+\ol{
+\li{#{g} is holomorphic on #{V};}
+\li{#{g|_U = f}.}
 }

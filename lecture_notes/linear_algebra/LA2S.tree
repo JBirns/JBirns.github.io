@@ -18,7 +18,7 @@
 \ul{
 \li{Swap columns #{k + 1} and #{j}.}
 \li{Divide column #{k + 1} by #{\lambda = a_{k+1,j} \neq 0}.}
-\li{Use this #{1} to clear the rest of row #{k + 1} using elementary column operations of type (iii).}
+\li{Use this #{1} to clear the rest of row #{k + 1} using elementary column operations of type (3).}
 }
 
 \p{This gives the structure of the induction hypothesis for #{k + 1}; the process ends when #{k = n}.}

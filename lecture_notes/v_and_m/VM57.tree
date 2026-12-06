@@ -1,0 +1,116 @@
+\title{Changing Bases, Canonical Forms and Symmetries}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\em{Contents: changing bases in general; Jordan canonical/normal form; quadrics and conics; symmetries and transformation groups.}}
+
+\p{\strong{Changing Bases in General}}
+
+\p{\strong{Definitions and Proposition}}
+
+\p{Recall (\ref{VM2S}): given a linear map #{T\colon V \to W} (real or complex vector spaces) and a choice of bases #{\lbrace \mathbf{e}_i\rbrace }, #{i = 1, \dots, n}, for #{V} and #{\lbrace \mathbf{f}_a\rbrace }, #{a = 1, \dots, m}, for #{W}, the matrix #{A} (#{m \times n}) with respect to these bases is defined by}
+
+##{T(\mathbf{e}_i) = \sum_a \mathbf{f}_aA_{ai}.}
+
+\p{This definition is chosen to ensure}
+
+##{\mathbf{y} = T(\mathbf{x}) \iff y_a = \sum_i A_{ai}x_i = A_{ai}x_i \quad \text{(summation convention)},}
+
+\p{where #{\mathbf{x} = \sum_i x_i\mathbf{e}_i} and #{\mathbf{y} = \sum_a y_a\mathbf{f}_a}, which holds since}
+
+##{T\Big(\sum_i x_i\mathbf{e}_i\Big) = \sum_i x_iT(\mathbf{e}_i) = \sum_i x_i\Big(\sum_a \mathbf{f}_aA_{ai}\Big) = \sum_a\underbrace{\Big(\sum_i A_{ai}x_i\Big)}_{y_a}\mathbf{f}_a.}
+
+\p{The same linear map #{T} has matrix #{A'} with respect to bases #{\lbrace \mathbf{e}_i'\rbrace } (#{i = 1, \dots, n}) for #{V} and #{\lbrace \mathbf{f}_a'\rbrace } (#{a = 1, \dots, m}) for #{W}, defined by}
+
+##{T(\mathbf{e}_i') = \sum_a \mathbf{f}_a'A_{ai}'.}
+
+\transclude{VM58}
+
+\transclude{VM59}
+
+\transclude{VM5A}
+
+\p{\strong{Approach Using Vector Components}}
+
+\p{Consider}
+
+##{\mathbf{x} = \sum_j x_j\mathbf{e}_j = \sum_i x_i'\mathbf{e}_i' = \sum_j\Big(\sum_i P_{ji}x_i'\Big)\mathbf{e}_j \implies x_j = P_{ji}x_i'.}
+
+\p{Write #{X = \begin{pmatrix} x_1 \\ \vdots \\ x_n \end{pmatrix}} and #{X' = \begin{pmatrix} x_1' \\ \vdots \\ x_n' \end{pmatrix}}. Then #{X = PX'}, or #{X' = P^{-1}X}.}
+
+\p{Note: some care is needed if #{V = \mathbb{R}^n}. For example, with #{n = 2}, #{\mathbf{e}_1 = \begin{pmatrix} 1 \\ 1 \end{pmatrix}} and #{\mathbf{e}_2 = \begin{pmatrix} 1 \\ -1 \end{pmatrix}}, the vector #{\mathbf{x} = \begin{pmatrix} 5 \\ 1 \end{pmatrix} \in \mathbb{R}^2} has #{\mathbf{x} = 3\mathbf{e}_1 + 2\mathbf{e}_2}, so #{X = \begin{pmatrix} 3 \\ 2 \end{pmatrix}}.}
+
+\p{Similarly, #{\mathbf{y} = \sum_b y_b\mathbf{f}_b = \sum_a y_a'\mathbf{f}_a' \implies y_b = Q_{ba}y_a'}. Then #{Y = QY'}, or #{Y' = Q^{-1}Y}, where #{Y = (y_1, \dots, y_m)^T} and #{Y' = (y_1', \dots, y_m')^T}.}
+
+\p{Now the matrices #{A}, #{A'} are defined to ensure #{Y = AX} and #{Y' = A'X'}. But}
+
+##{Y' = Q^{-1}Y = Q^{-1}AX = (Q^{-1}AP)X',}
+
+\p{and this is true for all #{\mathbf{x}}, so #{A' = Q^{-1}AP}. This gives an alternative proof of \ref{VM59}.}
+
+\p{\strong{Comments}}
+
+\transclude{VM5B}
+
+\p{\strong{Jordan Canonical/Normal Form}}
+
+\p{This result classifies #{n \times n} complex matrices up to similarity.}
+
+\transclude{VM5C}
+
+\transclude{VM5D}
+
+\transclude{VM5E}
+
+\transclude{VM5F}
+
+\transclude{VM5G}
+
+\p{\strong{Conics and Quadrics}}
+
+\p{\strong{Quadrics in General}}
+
+\transclude{VM5H}
+
+\p{Consider classifying solutions up to geometrical equivalence: no distinction between solutions related by isometries in #{\mathbb{R}^n}, i.e. related by (1) translation (a change of origin), or (2) an orthogonal transformation about the origin (a change of axes).}
+
+\transclude{VM5I}
+
+\transclude{VM5J}
+
+\p{\strong{Conics}}
+
+\p{Quadrics in #{\mathbb{R}^2} are curves, \em{conics}.}
+
+\transclude{VM5K}
+
+\p{\strong{Standard Forms for Conics}}
+
+\transclude{VM5L}
+
+\transclude{VM5M}
+
+\transclude{VM5N}
+
+\p{\strong{Symmetries and Transformation Groups}}
+
+\p{\strong{Orthogonal Transformations and Rotations in #{\mathbb{R}^n}}}
+
+\transclude{VM5O}
+
+\transclude{VM5P}
+
+\transclude{VM5Q}
+
+\p{\strong{2D Minkowski Space and Lorentz Transformations}}
+
+\transclude{VM5R}
+
+\transclude{VM5S}
+
+\transclude{VM5T}
+
+\transclude{VM5U}
+
+\transclude{VM5V}

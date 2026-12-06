@@ -1,0 +1,21 @@
+\title{Circles in #{\mathbb{C}}}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider a general point on a \em{circle} with centre #{c \in \mathbb{C}} and radius #{\rho} (real and #{> 0}):}
+
+##{z = c + \rho e^{i\alpha} \quad \text{for any real } \alpha.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-0.3,0) -- (4,0);
+\draw[->] (0,-0.3) -- (0,2.8);
+\draw (2.2,1.4) circle (1);
+\draw[->] (0,0) -- (2.2,1.4) node[below right] {$c$};
+\draw[->] (2.2,1.4) -- (2.9,2.11) node[midway, left] {$\rho$};
+\end{tikzpicture}}
+
+\p{Equivalently, #{|z - c| = \rho}, or (by squaring both sides)}
+
+##{|z|^2 - c\bar{z} - \bar{c}z = \rho^2 - |c|^2.}

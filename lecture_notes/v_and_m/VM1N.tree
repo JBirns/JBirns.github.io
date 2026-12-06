@@ -1,0 +1,11 @@
+\title{Standard basis}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For #{\mathbf{x} \in \mathbb{R}^n} we can write #{\mathbf{x} = \sum_i x_i\mathbf{e}_i}, where}
+
+##{\mathbf{e}_1 = (1, 0, \dots, 0),\; \mathbf{e}_2 = (0, 1, \dots, 0),\; \dots,\; \mathbf{e}_n = (0, 0, \dots, 0, 1).}
+
+\p{We call #{\lbrace \mathbf{e}_i\rbrace } the \em{standard basis} for #{\mathbb{R}^n}. Note it is orthonormal: #{\mathbf{e}_i \cdot \mathbf{e}_j = \delta_{ij}}.}

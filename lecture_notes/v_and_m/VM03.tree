@@ -1,0 +1,16 @@
+\title{Addition and multiplication}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{\em{Addition (and subtraction):} #{z_1 \pm z_2 = (x_1 \pm x_2) + i(y_1 \pm y_2)}.}
+\li{\em{Multiplication:} #{z_1z_2 = (x_1x_2 - y_1y_2) + i(x_1y_2 + x_2y_1)}.}
+}
+
+\p{If #{z \ne 0}, note that}
+
+##{z^{-1} = \frac{x}{x^2 + y^2} - i\frac{y}{x^2 + y^2}}
+
+\p{satisfies #{zz^{-1} = 1}.}

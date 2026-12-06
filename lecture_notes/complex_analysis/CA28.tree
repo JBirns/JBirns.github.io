@@ -6,10 +6,10 @@
 
 \p{An isolated singularity at #{z = a} for #{f} is a pole #{\iff} #{|f(z)| \to \infty} as #{z \to a}. Moreover, the following are equivalent:}
 
-\ul{
-\li{\strong{(i)} #{f} has a pole of order #{k} at #{z = a};}
-\li{\strong{(ii)} #{f(z) = (z - a)^{-k}g(z)}, #{g} holomorphic and non-zero at #{a};}
-\li{\strong{(iii)} #{f(z) = \frac{1}{h(z)}}, where #{h} is holomorphic at #{a} with a zero of order #{k} at #{a}.}
+\ol{
+\li{#{f} has a pole of order #{k} at #{z = a};}
+\li{#{f(z) = (z - a)^{-k}g(z)}, #{g} holomorphic and non-zero at #{a};}
+\li{#{f(z) = \frac{1}{h(z)}}, where #{h} is holomorphic at #{a} with a zero of order #{k} at #{a}.}
 }
 
 \proof{

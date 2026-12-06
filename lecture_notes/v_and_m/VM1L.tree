@@ -1,0 +1,14 @@
+\title{The space #{\mathbb{R}^n}}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\mathbb{R}^n = \lbrace \mathbf{x} = (x_1, \dots, x_n) : x_i \in \mathbb{R}\rbrace } and define}
+
+\ol{
+\li{\em{addition}: #{\mathbf{x} + \mathbf{y} = (x_1 + y_1, \dots, x_n + y_n)};}
+\li{\em{scalar multiplication}: #{\lambda\mathbf{x} = (\lambda x_1, \dots, \lambda x_n)},}
+}
+
+\p{for any #{\mathbf{x}, \mathbf{y} \in \mathbb{R}^n} and #{\lambda \in \mathbb{R}}.}

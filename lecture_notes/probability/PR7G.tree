@@ -6,9 +6,9 @@
 
 \p{Goal: choose a uniform chord of a circle. Two methods:}
 
-\ul{
-\li{[(i)] #{A}, #{B} uniform on the circumference;}
-\li{[(ii)] the midpoint #{M} uniform on the disc.}
+\ol{
+\li{#{A}, #{B} uniform on the circumference;}
+\li{the midpoint #{M} uniform on the disc.}
 }
 
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1]
@@ -24,10 +24,10 @@
 
 \p{Conclusion: these give different distributions (unsurprising?).}
 
-\p{Method (i): with #{\Theta \sim \operatorname{Unif}\lbrack 0,\frac\pi2\rparen } the angle #{\angle AOM}, we have #{|AB| = 2r\sin\Theta} and #{|OM| = r\cos\Theta}. So}
+\p{Method (1): with #{\Theta \sim \operatorname{Unif}\lbrack 0,\frac\pi2\rparen } the angle #{\angle AOM}, we have #{|AB| = 2r\sin\Theta} and #{|OM| = r\cos\Theta}. So}
 
 ##{\mathbb{P}(|OM| \le \varepsilon r) \approx r\varepsilon \quad\text{when } \varepsilon \to 0.}
 
-\p{Method (ii):}
+\p{Method (2):}
 
 ##{\mathbb{P}(|OM| \le \varepsilon r) = \frac{\pi(\varepsilon r)^2}{\pi r^2} = \varepsilon^2.}

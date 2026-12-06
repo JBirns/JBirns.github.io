@@ -46,7 +46,7 @@ uv &= -3b.
 
 \p{We can write any #{f \in R[X_1, \ldots, X_n]} as #{f = \sum_d f_d} where #{f_d} is homogeneous of degree #{d} (i.e. each monomial has total degree #{d}). Clearly #{f} symmetric #{\implies} all #{f_d} symmetric.}
 
-\p{So for the proof of \ref{GA1S}(i) it suffices to consider #{f \in R[X_1, \ldots, X_n]} which is symmetric and homogeneous of degree #{d}.}
+\p{So for the proof of \ref{GA1S}(1) it suffices to consider #{f \in R[X_1, \ldots, X_n]} which is symmetric and homogeneous of degree #{d}.}
 
 \p{Define the \em{lexicographic order} on monomials such that}
 

@@ -54,8 +54,8 @@ b_n &= \frac1L\int_{-L}^{L} x\sin\frac{n\pi x}{L}\,dx = \frac2L\int_0^L x\sin\fr
 
 \p{Comments, as #{n} increases (#{n \to \infty}):}
 
-\ul{
-\li{\strong{(i)} the Fourier series approximation improves (convergent where #{f} is continuous);}
-\li{\strong{(ii)} the Fourier series #{\to 0} at #{x = L}, i.e. the midpoint of the discontinuity;}
-\li{\strong{(iii)} the Fourier series has a persistent overshoot at #{x = L} (approximately #{9\%}, known as the \em{Gibbs phenomenon}; see example sheet 1, question 5).}
+\ol{
+\li{the Fourier series approximation improves (convergent where #{f} is continuous);}
+\li{the Fourier series #{\to 0} at #{x = L}, i.e. the midpoint of the discontinuity;}
+\li{the Fourier series has a persistent overshoot at #{x = L} (approximately #{9\%}, known as the \em{Gibbs phenomenon}; see example sheet 1, question 5).}
 }

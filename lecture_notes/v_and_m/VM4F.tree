@@ -1,0 +1,108 @@
+\title{Eigenvalues and Eigenvectors}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\strong{Introduction}}
+
+\p{\strong{Definitions}}
+
+\transclude{VM4G}
+
+\transclude{VM4H}
+
+\p{\strong{Examples}}
+
+\transclude{VM4I}
+
+\p{\strong{Deductions Involving #{\chi_A(t)}}}
+
+\p{For #{A} #{n \times n}, the characteristic polynomial has degree #{n}:}
+
+##{\chi_A(t) = \det\begin{pmatrix} A_{11} - t & A_{12} & \cdots & A_{1n} \\ A_{21} & A_{22} - t & \cdots & A_{2n} \\ \vdots & & \ddots & \vdots \\ A_{n1} & A_{n2} & \cdots & A_{nn} - t \end{pmatrix},}
+
+##{\chi_A(t) = \sum_{j=0}^n c_jt^j = (-1)^n(t - \lambda_1)\cdots(t - \lambda_n).}
+
+\transclude{VM4J}
+
+\p{\strong{Eigenspaces and Multiplicities}}
+
+\p{\strong{Definitions}}
+
+\transclude{VM4K}
+
+\transclude{VM4L}
+
+\p{\strong{Examples}}
+
+\transclude{VM4M}
+
+\p{\strong{Linear Independence of Eigenvectors}}
+
+\transclude{VM4N}
+
+\p{\strong{Diagonalisability and Similarity}}
+
+\p{\strong{Introduction}}
+
+\transclude{VM4O}
+
+\transclude{VM4P}
+
+\p{\strong{Criteria for Diagonalisability}}
+
+\transclude{VM4Q}
+
+\transclude{VM4R}
+
+\p{\strong{Similarity}}
+
+\transclude{VM4S}
+
+\transclude{VM4T}
+
+\p{\strong{Hermitian and Symmetric Matrices}}
+
+\p{\strong{Real Eigenvalues and Orthogonal Eigenvectors}}
+
+\p{Recall: a matrix #{A} (#{n \times n}) is hermitian if #{A^\dagger = \overline{A}^T = A}, or #{A_{ij} = \overline{A_{ji}}}. A special case: #{A} is real and symmetric, #{\overline{A} = A} and #{A^T = A}, or #{A_{ij} = \overline{A_{ij}}} and #{A_{ij} = A_{ji}}. Recall also: the complex inner product for #{\mathbf{v}, \mathbf{w} \in \mathbb{C}^n} is #{\mathbf{v}^\dagger\mathbf{w} = \sum_i \bar{v}_iw_i}, and for #{\mathbf{v}, \mathbf{w} \in \mathbb{R}^n} this reduces to #{\mathbf{v}^T\mathbf{w} = \mathbf{v} \cdot \mathbf{w} = \sum_i v_iw_i}.}
+
+\transclude{VM4U}
+
+\transclude{VM4V}
+
+\p{\strong{Unitary and Orthogonal Diagonalisation}}
+
+\transclude{VM4W}
+
+\transclude{VM4X}
+
+\transclude{VM4Y}
+
+\p{\strong{Quadratic Forms}}
+
+\transclude{VM4Z}
+
+\transclude{VM50}
+
+\transclude{VM51}
+
+\p{\strong{Examples in #{\mathbb{R}^2} and #{\mathbb{R}^3}}}
+
+\transclude{VM52}
+
+\transclude{VM53}
+
+\p{\strong{The Cayley–Hamilton Theorem}}
+
+\p{If #{A} is an #{n \times n} complex matrix and #{f(t) = c_0 + c_1t + \dots + c_kt^k} is a polynomial of degree #{k}, then}
+
+##{f(A) = c_0I + c_1A + \dots + c_kA^k.}
+
+\p{We can also define power series of matrices, subject to convergence; e.g. #{\exp A = I + A + \dots + \frac{1}{r!}A^r + \dots} converges for any #{A}.}
+
+\transclude{VM54}
+
+\transclude{VM55}
+
+\transclude{VM56}

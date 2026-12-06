@@ -37,11 +37,11 @@
 
 \p{where each specification is one of the following:}
 
-\ul{
-\li{\strong{1.} an atom (e.g. number, name, string, …);}
-\li{\strong{2.} a variable;}
-\li{\strong{3.} an expression, denoted with #{[\; \; ]};}
-\li{\strong{4.} a test, denoted with #{\lbrace \; \; \rbrace }.}
+\ol{
+\li{an atom (e.g. number, name, string, …);}
+\li{a variable;}
+\li{an expression, denoted with #{[\; \; ]};}
+\li{a test, denoted with #{\lbrace \; \; \rbrace }.}
 }
 
 \transclude{CLT30}
@@ -50,10 +50,10 @@
 
 \p{Production rule consequents are actions of one of the following three forms:}
 
-\ul{
-\li{\strong{1.} #{\text{Add}\; e}: this adds the element #{e} to working memory.}
-\li{\strong{2.} #{\text{Remove}\; i}: this removes members of working memory that satisfy the #{i}th antecedent condition. Note this cannot be used if the #{i}th condition is a negative condition.}
-\li{\strong{3.} #{\text{Modify}\; i\; (\text{attribute} : \text{specification})}: this modifies members of working memory satisfying condition #{i} by applying the specification to the attribute.}
+\ol{
+\li{#{\text{Add}\; e}: this adds the element #{e} to working memory.}
+\li{#{\text{Remove}\; i}: this removes members of working memory that satisfy the #{i}th antecedent condition. Note this cannot be used if the #{i}th condition is a negative condition.}
+\li{#{\text{Modify}\; i\; (\text{attribute} : \text{specification})}: this modifies members of working memory satisfying condition #{i} by applying the specification to the attribute.}
 }
 
 \transclude{CLT36}

@@ -1,0 +1,11 @@
+\title{Polar form revisited}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Returning to the polar or mod/arg form (\ref{VM06}), this can be written}
+
+##{z = r(\cos\theta + i\sin\theta) = re^{i\theta}, \quad r = |z|,\; \theta = \arg(z).}
+
+\p{De Moivre’s theorem now follows from #{(e^{i\theta})^n = e^{in\theta}}.}

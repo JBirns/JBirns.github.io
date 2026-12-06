@@ -6,9 +6,9 @@
 
 \p{Let #{X} be a birth process with rates #{q_i}, #{X_0 = 1}.}
 
-\ul{
-\li{\strong{(1)} If #{\sum_{i=1}^\infty\frac1{q_i} < \infty}, then #{\mathbb{P}(\zeta < \infty) = 1}: almost surely explosive.}
-\li{\strong{(2)} If #{\sum_{i=1}^\infty\frac1{q_i} = \infty}, then #{\mathbb{P}(\zeta = \infty) = 1}: almost surely non-explosive.}
+\ol{
+\li{If #{\sum_{i=1}^\infty\frac1{q_i} < \infty}, then #{\mathbb{P}(\zeta < \infty) = 1}: almost surely explosive.}
+\li{If #{\sum_{i=1}^\infty\frac1{q_i} = \infty}, then #{\mathbb{P}(\zeta = \infty) = 1}: almost surely non-explosive.}
 }
 
 \proof{

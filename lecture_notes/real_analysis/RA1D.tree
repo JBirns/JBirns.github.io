@@ -4,8 +4,8 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\p{\strong{(1)} [(i)] Let #{f\colon \mathbb{R} \to \mathbb{R}},}
+\ol{
+\li{\p{Let #{f\colon \mathbb{R} \to \mathbb{R}},}
 ##{f(x) = \begin{cases} \sin(1/x) & x \ne 0, \\ 0 & x = 0. \end{cases}}
 \p{#{\sin x} is continuous (to be proved later!). If #{x \ne 0}, then \ref{RA1A} and \ref{RA1C} imply that #{f} is continuous at every #{x \ne 0}.}
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[xscale=3]
@@ -16,7 +16,7 @@
 \draw[domain=0.03:1, samples=400, smooth] plot (\x, {sin(1/\x r)});
 \end{tikzpicture}}
 \p{#{f} is discontinuous at #{0}: take the sequence of maxima #{x_n} given by #{\frac{1}{x_n} = \left(2n + \frac{1}{2}\right)\pi}. Then #{f(x_n) = 1} and #{x_n \to 0}, but #{f(0) = 0}.}}
-\li{\p{\strong{(2)} [(ii)] Let}
+\li{\p{Let}
 ##{f(x) = \begin{cases} x\sin(1/x) & x \ne 0, \\ 0 & x = 0. \end{cases}}
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=3]
 \draw[->] (-0.6,0) -- (0.6,0);
@@ -27,7 +27,7 @@
 \draw[domain=-0.5:-0.01, samples=400, smooth] plot (\x, {\x * sin(1/\x r)});
 \end{tikzpicture}}
 \p{#{f} is continuous at #{0}: take #{x_n \to 0}. Then #{|f(x_n)| \le |x_n|} because #{|\sin(1/x)| \le 1}, so #{f(x_n) \to 0 = f(0)}.}}
-\li{\p{\strong{(3)} [(iii)] Let}
+\li{\p{Let}
 ##{f(x) = \begin{cases} 1 & x \in \mathbb{Q}, \\ 0 & x \notin \mathbb{Q}. \end{cases}}
 \p{This is discontinuous at every point. If #{x \in \mathbb{Q}}, take a sequence #{x_n \to x} with #{x_n \notin \mathbb{Q}}; then #{f(x_n) = 0 \not\to f(x) = 1}. Similarly, if #{x \notin \mathbb{Q}}, take #{x_n \to x} with #{x_n \in \mathbb{Q}}; then #{1 = f(x_n) \not\to f(x) = 0}.}}
 }

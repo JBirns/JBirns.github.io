@@ -9,11 +9,11 @@
 \proof{
 \p{Let #{L'} be an EQMQ learner for #{\mathcal{C}}, #{\mathcal{D}} a distribution, #{c \in \mathcal{C}} a target. We define a PAC+MQ algorithm #{L} as follows:}
 
-\ul{
-\li{\strong{1.} Run #{L'} until an EQ is needed.}
-\li{\strong{2.} Draw #{m} (TBD) samples from #{\mathrm{Ex}(\mathcal{D}, c)}.}
-\li{\strong{3.} Compare #{L'}’s current hypothesis to the sample set. If they disagree, return a sample they disagree on.}
-\li{\strong{4.} Continue until #{L'} finishes. The output hypothesis is the output.}
+\ol{
+\li{Run #{L'} until an EQ is needed.}
+\li{Draw #{m} (TBD) samples from #{\mathrm{Ex}(\mathcal{D}, c)}.}
+\li{Compare #{L'}’s current hypothesis to the sample set. If they disagree, return a sample they disagree on.}
+\li{Continue until #{L'} finishes. The output hypothesis is the output.}
 }
 
 \p{To show #{L} is efficient, we need to show that #{m} can be selected to not be too bad, because #{L} is a consistent learner. This can be done because the VC dimension is finite.}

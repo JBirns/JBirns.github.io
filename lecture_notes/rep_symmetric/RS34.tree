@@ -35,5 +35,5 @@
 \node at (2.5,-1.5) {\tiny $\ell{+}1$};
 \end{tikzpicture}}
 
-\p{\em{Claim:} #{s_\ell\Phi_R = -\Phi_R}. Indeed #{s_\ell \cdot \Phi_R(w_T) = s_\ell w_{T \sqcup R} = -w_{T \sqcup R}} by (ii) of the lemma on spectra. Thus there are no trivial reps, since #{S^{\lambda /\mu} = \langle \Phi_R \rangle}.}
+\p{\em{Claim:} #{s_\ell\Phi_R = -\Phi_R}. Indeed #{s_\ell \cdot \Phi_R(w_T) = s_\ell w_{T \sqcup R} = -w_{T \sqcup R}} by (2) of the lemma on spectra. Thus there are no trivial reps, since #{S^{\lambda /\mu} = \langle \Phi_R \rangle}.}
 }

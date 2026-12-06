@@ -1,0 +1,13 @@
+\title{Helpful points of view}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{Regarding #{\mathbf{x} \in \mathbb{R}^n} as a column vector or #{n \times 1} matrix, the definitions of matrix multiplying a matrix or a vector agree.}
+\li{For the product #{AB} (#{A} is #{m \times n}, #{B} is #{n \times p}), the columns #{\mathbf{C}_r(B) \in \mathbb{R}^n} and #{\mathbf{C}_r(AB) \in \mathbb{R}^m} are related by #{\mathbf{C}_r(AB) = A\mathbf{C}_r(B)}.}
+\li{\p{Writing #{A} in terms of its rows #{\mathbf{R}_a(A)} and #{B} in terms of its columns #{\mathbf{C}_r(B)},}
+##{(AB)_{ar} = [\mathbf{R}_a(A)]_i[\mathbf{C}_r(B)]_i = \mathbf{R}_a(A) \cdot \mathbf{C}_r(B),}
+\p{the dot product in #{\mathbb{R}^n} for real matrices.}}
+}

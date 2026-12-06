@@ -1,0 +1,17 @@
+\title{Isometries of #{\mathbb{R}^2}}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{M} is an \em{isometry}, preserving lengths #{|\mathbf{x}'| = |\mathbf{x}|}, if and only if}
+
+##{M = R = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix} \; \text{(rotation)} \quad \text{or} \quad M = H = \begin{pmatrix} \cos\theta & \sin\theta \\ \sin\theta & -\cos\theta \end{pmatrix} \; \text{(reflection)}.}
+
+\proof{
+\p{Preserving lengths is equivalent to preserving inner products, #{\mathbf{x}' \cdot \mathbf{y}' = \mathbf{x} \cdot \mathbf{y}} (since #{\mathbf{x} \cdot \mathbf{y} = \frac{1}{2}(|\mathbf{x} + \mathbf{y}|^2 - |\mathbf{x}|^2 - |\mathbf{y}|^2)}). Necessary conditions are}
+
+##{M\begin{pmatrix} 1 \\ 0 \end{pmatrix} = \begin{pmatrix} \cos\theta \\ \sin\theta \end{pmatrix}, \qquad M\begin{pmatrix} 0 \\ 1 \end{pmatrix} = \pm\begin{pmatrix} -\sin\theta \\ \cos\theta \end{pmatrix},}
+
+\p{for some #{\theta}: the first is the most general unit vector in #{\mathbb{R}^2}, and the second the general unit vector perpendicular to it. It is simple to check that these conditions are also sufficient, and we have the two cases above.}
+}

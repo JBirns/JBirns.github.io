@@ -7,10 +7,10 @@
 \p{Solve #{y'' - y = f(x)} with #{y(0) = y(1) = 0}. Construct #{G(x,\xi)}.}
 
 \ul{
-\li{\p{\strong{(i)} [1 & 2.] Homogeneous solutions are #{y_1 = e^x} and #{y_2 = e^{-x}}. So with homogeneous b.c.s (by inspection),}
+\li{\p{\strong{1 & 2.} Homogeneous solutions are #{y_1 = e^x} and #{y_2 = e^{-x}}. So with homogeneous b.c.s (by inspection),}
 ##{G = \begin{cases} C\sinh x, & 0 \le x < \xi,\\ D\sinh(1-x), & \xi < x \le 1.\end{cases}}}
-\li{\strong{(ii)} [3.] Continuity at #{\xi} #{\implies C\sinh\xi = D\sinh(1-\xi)}, so #{C = D\frac{\sinh(1-\xi)}{\sinh\xi}}.}
-\li{\p{\strong{(iii)} [4.] #{[G'] = 1 \implies -D\cosh(1-\xi) - C\cosh\xi = 1}}
+\li{\strong{3.} Continuity at #{\xi} #{\implies C\sinh\xi = D\sinh(1-\xi)}, so #{C = D\frac{\sinh(1-\xi)}{\sinh\xi}}.}
+\li{\p{\strong{4.} #{[G'] = 1 \implies -D\cosh(1-\xi) - C\cosh\xi = 1}}
 ##{\implies -D\underbrace{\big(\cosh(1-\xi)\sinh\xi + \sinh(1-\xi)\cosh\xi\big)}_{\sinh 1 \text{ by } \sinh(A+B)} = \sinh\xi,}
 \p{so}
 ##{D = -\frac{\sinh\xi}{\sinh1}, \qquad C = -\frac{\sinh(1-\xi)}{\sinh 1}.}}

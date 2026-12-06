@@ -1,0 +1,7 @@
+\title{Similar matrices}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Matrices #{A} and #{B} (#{n \times n}) are \em{similar} if #{B = P^{-1}AP} for some invertible #{P} (#{n \times n}). This is an equivalence relation.}

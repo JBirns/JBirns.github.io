@@ -6,21 +6,21 @@
 
 \p{Let #{X} be a right-continuous process with values in a finite set #{I} and #{Q} be a #{Q}-matrix. Then the following are equivalent:}
 
-\ul{
-\li{\strong{(1)} [(a)] #{X} is Markov with generator #{Q}.}
-\li{\p{\strong{(2)} [(b)] (Infinitesimal definition.) Conditional on #{X_s = x}, the process #{(X_{s+t})_{t\ge0}} is independent of #{(X_r)_{r\le s}} and uniformly in #{t}, as #{h \downarrow 0}, for all #{x, y},}
+\ol{
+\li{#{X} is Markov with generator #{Q}.}
+\li{\p{(Infinitesimal definition.) Conditional on #{X_s = x}, the process #{(X_{s+t})_{t\ge0}} is independent of #{(X_r)_{r\le s}} and uniformly in #{t}, as #{h \downarrow 0}, for all #{x, y},}
 ##{\mathbb{P}(X_{t+h} = y \mid X_t = x) = \mathbf{1}(x = y) + q_{xy}h + o(h).}}
-\li{\p{\strong{(3)} [(c)] For all #{n \ge 0}, #{0 \le t_0 \le \dots \le t_n} and all states #{x_0, x_1, \dots, x_n \in I},}
+\li{\p{For all #{n \ge 0}, #{0 \le t_0 \le \dots \le t_n} and all states #{x_0, x_1, \dots, x_n \in I},}
 ##{\mathbb{P}(X_{t_n} = x_n \mid X_{t_{n-1}} = x_{n-1}, \dots, X_{t_0} = x_0) = p_{x_{n-1}x_n}(t_n - t_{n-1}),}
 \p{where #{(p_{xy}(t))_{t\ge0}} is the unique solution to the forward equation #{P'(t) = P(t)Q}, #{P(0) = I}.}}
 }
 
 \proof{
-\p{(a) #{\implies} (c) by \ref{AP1K} and \ref{AP1G} about countable state spaces. (c) #{\implies} (a) similarly.}
+\p{(1) #{\implies} (3) by \ref{AP1K} and \ref{AP1G} about countable state spaces. (3) #{\implies} (1) similarly.}
 
-\p{(c) #{\implies} (b): #{\mathbb{P}(X_{t+h} = y \mid X_t = x) = p_{xy}(h)}, and #{P(t) = e^{tQ}} is the solution to the forward equation, hence #{P(t) = I + tQ + O(t^2)} as #{t \downarrow 0}, giving #{p_{xy}(h) = \mathbf{1}(x = y) + hq_{xy} + o(h)}.}
+\p{(3) #{\implies} (2): #{\mathbb{P}(X_{t+h} = y \mid X_t = x) = p_{xy}(h)}, and #{P(t) = e^{tQ}} is the solution to the forward equation, hence #{P(t) = I + tQ + O(t^2)} as #{t \downarrow 0}, giving #{p_{xy}(h) = \mathbf{1}(x = y) + hq_{xy} + o(h)}.}
 
-\p{(b) #{\implies} (c): as before,}
+\p{(2) #{\implies} (3): as before,}
 
 ##{p_{xy}(t+h) = \sum_zp_{xz}(t)\big(\mathbf{1}(z = y) + q_{zy}h + o(h)\big) = p_{xy}(t) + \sum_zp_{xz}(t)q_{zy}h + o(h).}
 

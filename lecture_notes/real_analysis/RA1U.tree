@@ -4,17 +4,17 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(1)} Other common notations: #{\dfrac{dy}{dx}}, #{\dfrac{df}{dx}}.}
-\li{\strong{(2)} #{f'(x) = \lim_{h \to 0} \dfrac{f(x + h) - f(x)}{h}} (put #{y = x + h}).}
-\li{\p{\strong{(3)} Another look at the definition: let #{\varepsilon(h) := f(x + h) - f(x) - hf'(x)}. Then #{\lim_{h \to 0} \frac{\varepsilon(h)}{h} = 0}, i.e. #{\varepsilon(h)} decreases faster than #{h} (it is of higher order), and}
+\ol{
+\li{Other common notations: #{\dfrac{dy}{dx}}, #{\dfrac{df}{dx}}.}
+\li{#{f'(x) = \lim_{h \to 0} \dfrac{f(x + h) - f(x)}{h}} (put #{y = x + h}).}
+\li{\p{Another look at the definition: let #{\varepsilon(h) := f(x + h) - f(x) - hf'(x)}. Then #{\lim_{h \to 0} \frac{\varepsilon(h)}{h} = 0}, i.e. #{\varepsilon(h)} decreases faster than #{h} (it is of higher order), and}
 ##{f(x + h) = f(x) + \underbrace{hf'(x)}_{\text{linear in } h} + \varepsilon(h).}
 \p{So the derivative is the linear map #{h \mapsto hf'(x)}.}
 \p{\em{Alternative definition of differentiability:} #{f} is differentiable at #{x} if there exist #{A} and #{\varepsilon} such that}
 ##{f(x + h) = f(x) + hA + \varepsilon(h), \quad \text{where } \lim_{h \to 0} \frac{\varepsilon(h)}{h} = 0.}
 \p{If such an #{A} exists then it is unique, since #{A = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h}}.}}
-\li{\strong{(4)} If #{f} is differentiable at #{x} then #{f} is continuous at #{x}: since #{\varepsilon(h) \to 0} and #{hf'(x) \to 0}, we get #{f(x + h) \to f(x)} as #{h \to 0}.}
-\li{\p{\strong{(5)} Alternative ways of writing things:}
+\li{If #{f} is differentiable at #{x} then #{f} is continuous at #{x}: since #{\varepsilon(h) \to 0} and #{hf'(x) \to 0}, we get #{f(x + h) \to f(x)} as #{h \to 0}.}
+\li{\p{Alternative ways of writing things:}
 ##{f(x + h) = f(x) + hf'(x) + h\varepsilon_f(h), \quad \text{with } \varepsilon_f(h) \to 0 \text{ as } h \to 0,}
 \p{or}
 ##{f(x) = f(a) + (x - a)f'(a) + (x - a)\varepsilon_f(x), \quad \text{with } \lim_{x \to a} \varepsilon_f(x) = 0.}}

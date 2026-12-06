@@ -6,11 +6,11 @@
 
 \p{Solve #{e^x\phi_x + \phi_y = 0} with #{\phi(x,0) = \cosh x}.}
 
-\ul{
-\li{\strong{(i)} #{\frac{dx}{ds} = e^x}, #{\frac{dy}{ds} = 1}.  (#{*})}
-\li{\strong{(ii)} I.c.s: #{x(t) = t}, #{y(t) = 0}, the #{x}-axis.  (#{\dagger})}
-\li{\strong{(iii)} From (#{*}), #{-e^{-x} = s + c}, #{y = s + d}. At #{s = 0} (#{x = t}): #{-e^{-t} = c}, #{y = 0 = d} #{\implies e^{-x} = e^{-t} - s}, #{y = s}.}
-\li{\strong{(iv)} #{\frac{d\phi}{ds} = 0 \implies \phi(s,t) = \cosh t}.}
-\li{\strong{(v)} #{s = y}, #{e^{-t} = y + e^{-x} \implies t = -\log(y + e^{-x})}.}
-\li{\strong{(vi)} #{\phi(x,y) = \cosh\left[-\log(y + e^{-x})\right]}.}
+\ol{
+\li{#{\frac{dx}{ds} = e^x}, #{\frac{dy}{ds} = 1}.  (#{*})}
+\li{I.c.s: #{x(t) = t}, #{y(t) = 0}, the #{x}-axis.  (#{\dagger})}
+\li{From (#{*}), #{-e^{-x} = s + c}, #{y = s + d}. At #{s = 0} (#{x = t}): #{-e^{-t} = c}, #{y = 0 = d} #{\implies e^{-x} = e^{-t} - s}, #{y = s}.}
+\li{#{\frac{d\phi}{ds} = 0 \implies \phi(s,t) = \cosh t}.}
+\li{#{s = y}, #{e^{-t} = y + e^{-x} \implies t = -\log(y + e^{-x})}.}
+\li{#{\phi(x,y) = \cosh\left[-\log(y + e^{-x})\right]}.}
 }

@@ -1,0 +1,27 @@
+\title{Invariants of similarity}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{A} and #{B} are similar, then}
+
+\ol{
+\li{#{B^r = P^{-1}A^rP} for #{r \ge 0} (#{r \in \mathbb{Z}});}
+\li{#{B^{-1} = P^{-1}A^{-1}P} (if either #{A} or #{B} is invertible, so is the other);}
+\li{#{\operatorname{tr}(B) = \operatorname{tr}(A)};}
+\li{#{\det(B) = \det(A)};}
+\li{#{\chi_B(t) = \chi_A(t)}.}
+}
+
+\p{Note that #{\operatorname{tr}} is (up to sign) the subleading coefficient and #{\det} is the constant term in the polynomial, so (5) includes (3) and (4).}
+
+\proof{
+\p{(1) and (2) are immediate.}
+
+\p{(3) #{\operatorname{tr}(B) = \operatorname{tr}(P^{-1}AP) = \operatorname{tr}(APP^{-1}) = \operatorname{tr}(A)}.}
+
+\p{(4) #{\det(B) = \det(P^{-1}AP) = \det(P^{-1})\det(A)\det(P) = \det(A)}.}
+
+\p{(5) #{\det(B - tI) = \det(P^{-1}AP - tI) = \det(P^{-1}AP - tP^{-1}P) = \det(P^{-1}(A - tI)P) = \det(A - tI)}, as in (4).}
+}

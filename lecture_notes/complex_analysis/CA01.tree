@@ -5,10 +5,10 @@
 
 \p{\em{Goal:} study the theory of complex-valued differentiable functions in (one) complex variable.}
 
-\ul{
-\li{\strong{(i)} #{p(z) = a_dz^d + \cdots + a_1z + a_0}, polynomials with coefficients in #{\mathbb{R}}, #{\mathbb{Q}}, #{\mathbb{Z}}, #{\mathbb{C}}.}
-\li{\strong{(ii)} Recall from IA Numbers & Sets computing the convergence of #{\sum_{n=1}^\infty \frac{1}{n^2}}, #{\sum_{n=1}^\infty \frac{1}{n^s}}, #{s > 1}. Consider these as complex functions in complex variables.}
-\li{\strong{(iii)} These functions are related to harmonic functions #{u(x, y) \colon \mathbb{R}^2 \to \mathbb{R}}, #{u_{xx} + u_{yy} = 0}.}
+\ol{
+\li{#{p(z) = a_dz^d + \cdots + a_1z + a_0}, polynomials with coefficients in #{\mathbb{R}}, #{\mathbb{Q}}, #{\mathbb{Z}}, #{\mathbb{C}}.}
+\li{Recall from IA Numbers & Sets computing the convergence of #{\sum_{n=1}^\infty \frac{1}{n^2}}, #{\sum_{n=1}^\infty \frac{1}{n^s}}, #{s > 1}. Consider these as complex functions in complex variables.}
+\li{These functions are related to harmonic functions #{u(x, y) \colon \mathbb{R}^2 \to \mathbb{R}}, #{u_{xx} + u_{yy} = 0}.}
 }
 
 \p{\strong{Notation}}

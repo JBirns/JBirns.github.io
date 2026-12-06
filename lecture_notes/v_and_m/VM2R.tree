@@ -1,0 +1,7 @@
+\title{Isometries and determinants}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Comparing with \ref{VM2O}: #{\det R = +1} and #{\det H = -1}, so in either case #{|\det M| = 1}. But consider the shear #{S = \begin{pmatrix} 1 & \lambda \\ 0 & 1 \end{pmatrix}}: this has #{\det S = +1}, but it does not preserve lengths.}

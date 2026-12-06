@@ -1,0 +1,11 @@
+\title{Complex numbers}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Construct #{\mathbb{C}} by adding an element #{i} to the real numbers #{\mathbb{R}}, with the key property #{i^2 = -1}. Any complex number #{z \in \mathbb{C}} has the form}
+
+##{z = x + iy \quad \text{with } x, y \in \mathbb{R},}
+
+\p{where #{x = \operatorname{Re}(z)} is the \em{real part} and #{y = \operatorname{Im}(z)} is the \em{imaginary part}. We regard #{\mathbb{R} \subset \mathbb{C}} as consisting of the elements #{x + i0 = x}.}

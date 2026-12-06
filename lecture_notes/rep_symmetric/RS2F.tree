@@ -6,20 +6,20 @@
 
 \p{Let #{\alpha = (a_1, \ldots, a_n) \in \operatorname{Spec}(n)}. Then}
 
-\ul{
-\li{\strong{(i)} #{a_i \neq a_{i+1}} for all #{1 \leq i \leq n - 1};}
-\li{\strong{(ii)} #{a_{i+1} = a_i \pm 1} #{\iff} #{s_iv_\alpha = \pm v_\alpha} (writing #{v_\alpha} for #{v_T} such that #{\alpha = \alpha(T)});}
-\li{\p{\strong{(iii)} #{a_{i+1} \neq a_i \pm 1} iff permuting the #{i}th, #{(i{+}1)}th coordinates of #{\alpha} still produces an element of #{\operatorname{Spec}(n)}, and moreover}
+\ol{
+\li{#{a_i \neq a_{i+1}} for all #{1 \leq i \leq n - 1};}
+\li{#{a_{i+1} = a_i \pm 1} #{\iff} #{s_iv_\alpha = \pm v_\alpha} (writing #{v_\alpha} for #{v_T} such that #{\alpha = \alpha(T)});}
+\li{\p{#{a_{i+1} \neq a_i \pm 1} iff permuting the #{i}th, #{(i{+}1)}th coordinates of #{\alpha} still produces an element of #{\operatorname{Spec}(n)}, and moreover}
 ##{v_{\alpha'} = v_{s_i \cdot \alpha} = s_i \cdot v_\alpha - \frac{1}{a_{i+1} - a_i}v_\alpha;}}
-\li{\strong{(iv)} in the case of (iii), the vector space spanned by #{v_\alpha} and #{v_{s_i \cdot \alpha}} is invariant with respect to #{X_i} and #{X_{i+1}} and #{s_i}.}
+\li{in the case of (3), the vector space spanned by #{v_\alpha} and #{v_{s_i \cdot \alpha}} is invariant with respect to #{X_i} and #{X_{i+1}} and #{s_i}.}
 }
 
 \proof{
-\p{(iv) follows from the expression in (iii). We use, by the commutation relations,}
+\p{(4) follows from the expression in (3). We use, by the commutation relations,}
 
 ##{(\ast)\; s_iX_j = X_js_i \text{ if } j \neq i, i+1, \qquad (\ast\ast)\; s_iX_i + 1 = X_{i+1}s_i.}
 
-\p{(ii) First note #{s_i^2 = \mathrm{id}}, so any eigenvalue of #{s_i} is #{\pm 1}. Moreover, from (#{\ast\ast}),}
+\p{(2) First note #{s_i^2 = \mathrm{id}}, so any eigenvalue of #{s_i} is #{\pm 1}. Moreover, from (#{\ast\ast}),}
 
 ##{(s_iX_is_i + s_i)v_\alpha = X_{i+1}v_\alpha = a_{i+1}v_\alpha, \quad \text{and} \quad (s_iX_is_i + s_i)v_\alpha = s_iX_is_iv_\alpha + s_iv_\alpha.}
 
@@ -37,5 +37,5 @@ v_\alpha &= (X_{i+1} - a_i\,\mathrm{Id})(s_iv_\alpha) = (X_{i+1} - a_{i+1}\mathr
 
 \p{Now by the lemma on local paths, #{s_iv_\alpha} differs from #{v_\alpha} only in the #{i}th component. So #{s_iv_\alpha} is an eigenvector of #{X_{i+1}} by the side lemma, with the same eigenvalue. Following through, #{v_\alpha = (X_{i+1} - a_{i+1}\mathrm{Id})(s_iv_\alpha) \mp s_iv_\alpha} gives the result.}
 
-\p{(iii), (i): in the book.}
+\p{(3), (1): in the book.}
 }

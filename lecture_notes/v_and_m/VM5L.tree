@@ -1,0 +1,35 @@
+\title{Standard forms in Cartesian coordinates}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{#{\dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} = 1}: an \em{ellipse}, eccentricity #{e < 1}, #{b^2 = a^2(1 - e^2)}, foci #{x = \pm ae}.}
+\li{#{y^2 = 4ax}: a \em{parabola}, #{e = 1}, focus #{x = a}.}
+\li{#{\dfrac{x^2}{a^2} - \dfrac{y^2}{b^2} = 1}: a \em{hyperbola}, #{e > 1}, #{b^2 = a^2(e^2 - 1)}, foci #{x = \pm ae}.}
+}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.75]
+\draw[->] (-2.3,0) -- (2.5,0) node[right] {$x$};
+\draw[->] (0,-1.5) -- (0,1.7) node[above] {$y$};
+\draw[thick] (0,0) ellipse (2 and 1.2);
+\node at (-1.6,0) {$\times$}; \node at (1.6,0) {$\times$};
+\node at (0,-2) {ellipse};
+\begin{scope}[xshift=5cm]
+\draw[->] (-0.5,0) -- (3,0) node[right] {$x$};
+\draw[->] (0,-1.7) -- (0,1.7) node[above] {$y$};
+\draw[thick] (1.28,-1.6) parabola bend (0,0) (1.28,1.6);
+\node at (0.5,0) {$\times$};
+\node at (1,-2) {parabola};
+\end{scope}
+\begin{scope}[xshift=10.5cm]
+\draw[->] (-2.5,0) -- (2.7,0) node[right] {$x$};
+\draw[->] (0,-1.7) -- (0,1.7) node[above] {$y$};
+\draw[dashed] (-2.2,-1.5) -- (2.2,1.5); \draw[dashed] (-2.2,1.5) -- (2.2,-1.5);
+\draw[thick, domain=-1.1:1.1, samples=40, smooth] plot ({cosh(\x)}, {0.8*sinh(\x)});
+\draw[thick, domain=-1.1:1.1, samples=40, smooth] plot ({-cosh(\x)}, {0.8*sinh(\x)});
+\node at (1.4,0) {$\times$}; \node at (-1.4,0) {$\times$};
+\node at (0,-2) {hyperbola};
+\end{scope}
+\end{tikzpicture}}

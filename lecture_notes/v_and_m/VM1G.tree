@@ -1,0 +1,16 @@
+\title{Cross product in index notation}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{(\mathbf{a} \wedge \mathbf{b})_k = \sum_{i,j}\varepsilon_{ijk}a_ib_j}, and #{\mathbf{a} \cdot \mathbf{b} \wedge \mathbf{c} = \sum_{i,j,k}\varepsilon_{ijk}a_ib_jc_k}.}
+
+\proof{
+##{\begin{aligned}
+\mathbf{a} \wedge \mathbf{b} &= \Big(\sum_i a_i\mathbf{e}_i\Big) \wedge \Big(\sum_j b_j\mathbf{e}_j\Big) = \sum_{i,j} a_ib_j\,\mathbf{e}_i \wedge \mathbf{e}_j \\
+&= \sum_{i,j} a_ib_j\sum_k \varepsilon_{ijk}\mathbf{e}_k = \sum_k\Big(\sum_{i,j}\varepsilon_{ijk}a_ib_j\Big)\mathbf{e}_k.
+\end{aligned}}
+
+\p{For example, #{(\mathbf{a} \wedge \mathbf{b})_3 = \sum_{i,j}\varepsilon_{ij3}a_ib_j = \varepsilon_{123}a_1b_2 + \varepsilon_{213}a_2b_1 = a_1b_2 - a_2b_1}.}
+}

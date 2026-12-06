@@ -6,8 +6,8 @@
 
 \p{The \em{Dirichlet Green’s function} satisfies:}
 
-\ul{
-\li{\strong{(i)} #{\nabla^2G(\mathbf{r};\mathbf{r}') = 0} #{\forall\mathbf{r} \ne \mathbf{r}'};}
-\li{\strong{(ii)} #{G(\mathbf{r};\mathbf{r}') = 0} on the boundary #{\partial D};}
-\li{\strong{(iii)} #{G(\mathbf{r};\mathbf{r}') = G_{FS}(\mathbf{r};\mathbf{r}') + H(\mathbf{r};\mathbf{r}')} with #{\nabla^2H(\mathbf{r};\mathbf{r}') = 0} #{\forall\mathbf{r} \in D}.}
+\ol{
+\li{#{\nabla^2G(\mathbf{r};\mathbf{r}') = 0} #{\forall\mathbf{r} \ne \mathbf{r}'};}
+\li{#{G(\mathbf{r};\mathbf{r}') = 0} on the boundary #{\partial D};}
+\li{#{G(\mathbf{r};\mathbf{r}') = G_{FS}(\mathbf{r};\mathbf{r}') + H(\mathbf{r};\mathbf{r}')} with #{\nabla^2H(\mathbf{r};\mathbf{r}') = 0} #{\forall\mathbf{r} \in D}.}
 }

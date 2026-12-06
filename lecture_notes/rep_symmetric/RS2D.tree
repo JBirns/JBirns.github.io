@@ -6,9 +6,9 @@
 
 \p{In #{L(S_n)}:}
 
-\ul{
-\li{\strong{(i)} #{s_iX_j = X_j \cdot s_i} for #{j \neq i, i+1};}
-\li{\strong{(ii)} #{s_iX_{i+1} - 1 = X_i \cdot s_i}.}
+\ol{
+\li{#{s_iX_j = X_j \cdot s_i} for #{j \neq i, i+1};}
+\li{#{s_iX_{i+1} - 1 = X_i \cdot s_i}.}
 }
 
 \proof{

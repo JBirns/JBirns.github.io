@@ -4,9 +4,9 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(1)} #{f} is surjective iff #{f(A) = B}. In particular, if #{|B| > |A|}, then there can be no surjection from #{A} to #{B}.}
-\li{\strong{(2)} There can be no injection from #{A} to #{B} if #{|A| > |B|}.}
-\li{\strong{(3)} If #{f\colon A \to A} (with #{A} finite) then #{f} injective #{\iff f} surjective.}
-\li{\strong{(4)} There is no bijection from a finite set #{A} to any proper subset of #{A}.}
+\ol{
+\li{#{f} is surjective iff #{f(A) = B}. In particular, if #{|B| > |A|}, then there can be no surjection from #{A} to #{B}.}
+\li{There can be no injection from #{A} to #{B} if #{|A| > |B|}.}
+\li{If #{f\colon A \to A} (with #{A} finite) then #{f} injective #{\iff f} surjective.}
+\li{There is no bijection from a finite set #{A} to any proper subset of #{A}.}
 }

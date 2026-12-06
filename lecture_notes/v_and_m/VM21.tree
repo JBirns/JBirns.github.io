@@ -1,0 +1,23 @@
+\title{Invariance of dimension}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{\lbrace \mathbf{e}_1, \dots, \mathbf{e}_n\rbrace } and #{\lbrace \mathbf{f}_1, \dots, \mathbf{f}_m\rbrace } are bases for a real vector space #{V}, then #{n = m}.}
+
+\proof{
+\p{Since #{\lbrace \mathbf{e}_i\rbrace } and #{\lbrace \mathbf{f}_a\rbrace } are bases, we can write}
+
+##{\mathbf{f}_a = \sum_i A_{ai}\mathbf{e}_i \quad \text{and} \quad \mathbf{e}_i = \sum_a B_{ia}\mathbf{f}_a}
+
+\p{for constants #{A_{ai}} and #{B_{ia}}, where we use ranges of indices #{i, j = 1, \dots, n} and #{a, b = 1, \dots, m}. Then}
+
+##{\mathbf{f}_a = \sum_i A_{ai}\Big(\sum_b B_{ib}\mathbf{f}_b\Big) = \sum_b\Big(\sum_i A_{ai}B_{ib}\Big)\mathbf{f}_b.}
+
+\p{But coefficients with respect to a basis are unique, so #{\sum_i A_{ai}B_{ib} = \delta_{ab}}. Similarly #{\mathbf{e}_i = \sum_j\big(\sum_a B_{ia}A_{aj}\big)\mathbf{e}_j}, and hence #{\sum_a B_{ia}A_{aj} = \delta_{ij}}. Now}
+
+##{\sum_{i,a} A_{ai}B_{ia} = \sum_a \delta_{aa} = m, \quad \text{and also} \quad \sum_{i,a} B_{ia}A_{ai} = \sum_i \delta_{ii} = n,}
+
+\p{so #{m = n}, as required.}
+}

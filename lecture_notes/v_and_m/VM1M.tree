@@ -1,0 +1,20 @@
+\title{Inner product on #{\mathbb{R}^n}}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The \em{inner product} or \em{scalar product} on #{\mathbb{R}^n} is defined by}
+
+##{\mathbf{x} \cdot \mathbf{y} = \sum_i x_iy_i = x_1y_1 + \dots + x_ny_n.}
+
+\p{It has the properties:}
+
+\ol{
+\li{\em{symmetric}: #{\mathbf{x} \cdot \mathbf{y} = \mathbf{y} \cdot \mathbf{x}};}
+\li{\p{\em{bilinear} (linear in each vector):}
+##{(\lambda\mathbf{x} + \lambda'\mathbf{x}') \cdot \mathbf{y} = \lambda(\mathbf{x} \cdot \mathbf{y}) + \lambda'(\mathbf{x}' \cdot \mathbf{y}), \qquad \mathbf{x} \cdot (\mu\mathbf{y} + \mu'\mathbf{y}') = \mu(\mathbf{x} \cdot \mathbf{y}) + \mu'(\mathbf{x} \cdot \mathbf{y}');}}
+\li{\em{positive definite}: #{\mathbf{x} \cdot \mathbf{x} = \sum_i x_i^2 \ge 0}, and #{= 0 \iff \mathbf{x} = \mathbf{0}}.}
+}
+
+\p{The \em{length} or \em{norm} of the vector #{\mathbf{x}} is #{|\mathbf{x}|} (#{\ge 0}), defined by #{|\mathbf{x}|^2 = \mathbf{x} \cdot \mathbf{x}}.}

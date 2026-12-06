@@ -9,12 +9,12 @@
 \proof{
 \p{Assume we have an efficient algorithm #{L}. Consider the following:}
 
-\ul{
-\li{\strong{1.} Input #{N}, #{f_N(x)}.}
-\li{\strong{2.} Generate some number (TBD) of samples of the form #{(y, f_N(y))} by selecting #{y} at random.}
-\li{\strong{3.} Using these samples, call #{L} #{n} times, each time to learn #{f_{N,i}^{-1}}. Assume we have enough samples so the error of each hypothesis is #{\leq 1/n^2}.}
-\li{\strong{4.} Given the resulting hypotheses #{h_1, \ldots, h_n} define #{h(x) = (h_1(x), \ldots, h_n(x))}.}
-\li{\strong{5.} Output the integer with bit string #{h(x)}.}
+\ol{
+\li{Input #{N}, #{f_N(x)}.}
+\li{Generate some number (TBD) of samples of the form #{(y, f_N(y))} by selecting #{y} at random.}
+\li{Using these samples, call #{L} #{n} times, each time to learn #{f_{N,i}^{-1}}. Assume we have enough samples so the error of each hypothesis is #{\leq 1/n^2}.}
+\li{Given the resulting hypotheses #{h_1, \ldots, h_n} define #{h(x) = (h_1(x), \ldots, h_n(x))}.}
+\li{Output the integer with bit string #{h(x)}.}
 }
 
 \p{This algorithm is #{\operatorname{poly}(\log N) = \operatorname{poly}(n)}. Moreover,}

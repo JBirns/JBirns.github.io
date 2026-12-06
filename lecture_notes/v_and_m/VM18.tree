@@ -1,0 +1,11 @@
+\title{Testing coplanarity}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\mathbf{a} = (2, 0, -1)} and #{\mathbf{b} = (7, -3, 5)}, so #{\mathbf{a} \wedge \mathbf{b} = (-3, -17, -6)}. To test whether #{\mathbf{a}, \mathbf{b}, \mathbf{c}} are coplanar with #{\mathbf{c} = (3, -3, 7)}:}
+
+##{\mathbf{c} \cdot \mathbf{a} \wedge \mathbf{b} = 3(-3) + (-3)(-17) + 7(-6) = 0,}
+
+\p{consistent with #{\mathbf{c} = \mathbf{b} - 2\mathbf{a}}.}

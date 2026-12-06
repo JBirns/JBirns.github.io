@@ -1,0 +1,11 @@
+\title{Block determinant}
+\taxon{Lemma}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{M = \begin{pmatrix} A & 0 \\ 0 & I \end{pmatrix}} in block form, with #{A} an #{r \times r} matrix and #{I} the #{(n-r) \times (n-r)} identity, then #{\det M = \det A}.}
+
+\proof{
+\p{For #{r = n - 1} the result follows by expanding about column #{n} or row #{n}, and for #{r < n - 1} continue the process.}
+}

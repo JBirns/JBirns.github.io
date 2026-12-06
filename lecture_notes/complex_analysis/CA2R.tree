@@ -38,7 +38,7 @@
 
 ##{(1 - e^{2\pi i/3})\int_0^\infty \frac{t^{1/3}}{(t + 2)^2}\,dt = 2\pi i\operatorname{Res}_{z=-2} \frac{z^{1/3}}{(z + 2)^2}.}
 
-\p{Using residue computation trick (iii), this residue is}
+\p{Using residue computation trick (3), this residue is}
 
 ##{\frac{d}{dz}\Big|_{z=-2} z^{1/3} = \frac{d}{dz}\Big|_{z=-2} \exp\big( \tfrac{1}{3}\log z \big) = \frac{1}{3z}\exp\big( \tfrac{1}{3}\log z \big) \Big|_{z=-2}.}
 

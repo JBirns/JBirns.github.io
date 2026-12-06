@@ -1,0 +1,17 @@
+\title{Complex powers}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Define \em{complex powers} by}
+
+##{z^\alpha = e^{\alpha\log z}, \quad z \in \mathbb{C},\; \alpha \in \mathbb{C},\; z \ne 0.}
+
+\p{This is multi-valued in general: under the change #{\arg(z) \to \arg(z) + 2\pi}, we get #{z^\alpha \to z^\alpha e^{2\pi i\alpha}}.}
+
+\ol{
+\li{If #{\alpha = p \in \mathbb{Z}}, then #{z^\alpha = z^p} is unique.}
+\li{If #{\alpha = \frac{p}{q} \in \mathbb{Q}}, then #{z^\alpha = z^{p/q}} takes finitely many values (roots of unity are used).}
+\li{In general, #{z^\alpha} has infinitely many values.}
+}

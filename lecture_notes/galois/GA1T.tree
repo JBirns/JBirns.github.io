@@ -11,5 +11,5 @@
 Y_i &\mapsto s_i.
 \end{aligned}}
 
-\p{(i) says #{\operatorname{Im}\theta = \lbrace \text{symmetric polynomials in } R[X_1, \ldots, X_n]\rbrace }.
-(ii) says #{\theta} is injective.}
+\p{(1) says #{\operatorname{Im}\theta = \lbrace \text{symmetric polynomials in } R[X_1, \ldots, X_n]\rbrace }.
+(2) says #{\theta} is injective.}

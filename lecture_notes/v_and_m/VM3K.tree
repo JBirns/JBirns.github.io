@@ -1,0 +1,11 @@
+\title{#{\varepsilon} is totally antisymmetric}
+\taxon{Lemma}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\varepsilon_{\sigma(i)\sigma(j)\ldots\sigma(l)} = \varepsilon(\sigma)\varepsilon_{ij\ldots l}}.}
+
+\proof{
+\p{If #{i, j, \dots, l} is \em{not} a permutation of #{1, 2, \dots, n}, then RHS #{=} LHS #{= 0}. If #{i = \rho(1), j = \rho(2), \dots, l = \rho(n)} for some permutation #{\rho}, then RHS #{= \varepsilon(\sigma)\varepsilon(\rho) = \varepsilon(\sigma\rho) = } LHS, as required.}
+}

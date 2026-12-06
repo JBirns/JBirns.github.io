@@ -13,9 +13,9 @@
 
 \p{An LCS is a production system which}
 
-\ul{
-\li{\strong{1.} learns its rule base from data;}
-\li{\strong{2.} can well approximate any given production system.}
+\ol{
+\li{learns its rule base from data;}
+\li{can well approximate any given production system.}
 }
 
 \p{The LCS has #{4} fundamental parts.}
@@ -36,10 +36,10 @@
 
 \p{Such algorithms proceed in #{3} steps:}
 
-\ul{
-\li{\strong{(i)} A representation is chosen which stores the general shape of possible rules.}
-\li{\strong{(ii)} A process is performed by which rules are given the right to “reproduce” based on a chosen fitness measure. The least fit rules are also removed from the “gene pool”.}
-\li{\strong{(iii)} Given two sufficiently fit rules, they reproduce to create a new rule which shares features from its parents along with random mutations to distinguish it from its parents.}
+\ol{
+\li{A representation is chosen which stores the general shape of possible rules.}
+\li{A process is performed by which rules are given the right to “reproduce” based on a chosen fitness measure. The least fit rules are also removed from the “gene pool”.}
+\li{Given two sufficiently fit rules, they reproduce to create a new rule which shares features from its parents along with random mutations to distinguish it from its parents.}
 }
 
 \transclude{CLT34}

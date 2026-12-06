@@ -10,7 +10,7 @@
 
 ##{f'(x) = 1 \cdot x^n + x \cdot (nx^{n-1}) = (n+1)x^n.}
 
-\p{For #{f(x) = x^{-n} = 1/x^n} with #{n \in \mathbb{N}} and #{x \ne 0}, use \ref{RA1W}(iv) to derive}
+\p{For #{f(x) = x^{-n} = 1/x^n} with #{n \in \mathbb{N}} and #{x \ne 0}, use \ref{RA1W}(4) to derive}
 
 ##{f'(x) = \frac{-(x^n)'}{x^{2n}} = \frac{-nx^{n-1}}{x^{2n}} = -nx^{-n-1}.}
 

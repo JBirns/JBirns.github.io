@@ -9,6 +9,7 @@
     \transclude{NS00}
     \transclude{GP00}
     \transclude{DE00}
+    \transclude{VM00}
     }
 }
 

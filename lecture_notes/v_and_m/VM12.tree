@@ -1,0 +1,9 @@
+\title{Components of the scalar product}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+##{\mathbf{a} \cdot \mathbf{b} = \Big(\sum_i a_i\mathbf{e}_i\Big) \cdot \Big(\sum_j b_j\mathbf{e}_j\Big) = a_1b_1 + a_2b_2 + a_3b_3,}
+
+\p{and #{|\mathbf{a}|^2 = a_1^2 + a_2^2 + a_3^2} (Pythagoras). #{\mathbf{e}_1, \mathbf{e}_2, \mathbf{e}_3} are often also written #{\mathbf{i}, \mathbf{j}, \mathbf{k}}.}

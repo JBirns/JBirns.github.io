@@ -1,0 +1,11 @@
+\title{Standard forms in polar coordinates}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{With polar coordinates #{r, \theta} with origin at a focus,}
+
+##{r = \frac{\ell}{1 + e\cos\theta},}
+
+\p{where #{\ell = a(1 - e^2)} for an ellipse (#{e < 1}), #{\ell = 2a} for a parabola (#{e = 1}), and #{\ell = a(e^2 - 1)} for a hyperbola (#{e > 1}).}

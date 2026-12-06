@@ -1,0 +1,16 @@
+\title{Unitary and orthogonal diagonalisation}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{\p{#{A = \begin{pmatrix} 2 & i \\ -i & 2 \end{pmatrix}}, #{A^\dagger = A} hermitian (as in \ref{VM4I}(1)). #{\lambda_1 = 1}, #{\lambda_2 = 3}, and choose}
+##{\mathbf{u}_1 = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ i \end{pmatrix}, \qquad \mathbf{u}_2 = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ -i \end{pmatrix}}
+\p{to ensure #{\mathbf{u}_1^\dagger\mathbf{u}_1 = \mathbf{u}_2^\dagger\mathbf{u}_2 = 1}, and note #{\mathbf{u}_1^\dagger\mathbf{u}_2 = \frac{1}{2}(1, -i)\begin{pmatrix} 1 \\ -i \end{pmatrix} = 0}. Let #{P = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 & 1 \\ i & -i \end{pmatrix}}; then #{P^\dagger = P^{-1}} (unitary) and #{P^\dagger AP = \begin{pmatrix} 1 & 0 \\ 0 & 3 \end{pmatrix}}.}}
+\li{\p{#{A = \begin{pmatrix} 0 & 1 & 1 \\ 1 & 0 & 1 \\ 1 & 1 & 0 \end{pmatrix}}, #{A^T = A} real and symmetric. #{\lambda_1 = \lambda_2 = -1}, #{\lambda_3 = 2}, and we can choose}
+##{\mathbf{u}_1 = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ -1 \\ 0 \end{pmatrix}, \quad \mathbf{u}_2 = \frac{1}{\sqrt{6}}\begin{pmatrix} 1 \\ 1 \\ -2 \end{pmatrix}, \quad \mathbf{u}_3 = \frac{1}{\sqrt{3}}\begin{pmatrix} 1 \\ 1 \\ 1 \end{pmatrix}.}
+\p{Let #{P} be the matrix with columns #{\mathbf{u}_1, \mathbf{u}_2, \mathbf{u}_3}; then #{P^T = P^{-1}} (orthogonal) and}
+##{P^TAP = \begin{pmatrix} -1 & 0 & 0 \\ 0 & -1 & 0 \\ 0 & 0 & 2 \end{pmatrix}.}
+\p{Note: if a matrix has a lot of symmetry, #{(1, 1, 1)^T} is often an eigenvector.}}
+}

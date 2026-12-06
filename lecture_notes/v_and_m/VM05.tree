@@ -1,0 +1,9 @@
+\title{Modulus}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The \em{modulus} is #{r = |z|}, real and #{\ge 0}, with}
+
+##{r^2 = |z|^2 = z\bar{z} = x^2 + y^2.}

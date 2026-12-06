@@ -6,9 +6,9 @@
 
 \p{Let #{f(x)} be a positive, decreasing function for #{x \ge 1}. Then:}
 
-\ul{
-\li{\strong{(1)} the integral #{\int_1^\infty f(x)\,dx} and the series #{\sum_{n=1}^\infty f(n)} both converge or both diverge;}
-\li{\strong{(2)} as #{n \to \infty}, #{\sum_{r=1}^n f(r) - \int_1^n f(x)\,dx} tends to a limit #{\ell} such that #{0 \le \ell \le f(1)}.}
+\ol{
+\li{the integral #{\int_1^\infty f(x)\,dx} and the series #{\sum_{n=1}^\infty f(n)} both converge or both diverge;}
+\li{as #{n \to \infty}, #{\sum_{r=1}^n f(r) - \int_1^n f(x)\,dx} tends to a limit #{\ell} such that #{0 \le \ell \le f(1)}.}
 }
 
 \proof{

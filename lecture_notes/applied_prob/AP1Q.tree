@@ -6,25 +6,25 @@
 
 \p{Let #{X} be #{\operatorname{Markov}(Q)} and have transition semigroup #{(P(t))}. For any two states #{x, y \in I}, the following are equivalent:}
 
-\ul{
-\li{\strong{(1)} [(a)] #{x \to y};}
-\li{\strong{(2)} [(b)] #{x \to y} for the jump chain;}
-\li{\strong{(3)} [(c)] #{q_{x_0x_1}q_{x_1x_2}\cdots q_{x_{n-1}x_n} > 0} for some #{x = x_0, x_1, \dots, x_n = y \in I};}
-\li{\strong{(4)} [(d)] #{p_{xy}(t) > 0} for all #{t > 0};}
-\li{\strong{(5)} [(e)] #{p_{xy}(t) > 0} for some #{t > 0}.}
+\ol{
+\li{#{x \to y};}
+\li{#{x \to y} for the jump chain;}
+\li{#{q_{x_0x_1}q_{x_1x_2}\cdots q_{x_{n-1}x_n} > 0} for some #{x = x_0, x_1, \dots, x_n = y \in I};}
+\li{#{p_{xy}(t) > 0} for all #{t > 0};}
+\li{#{p_{xy}(t) > 0} for some #{t > 0}.}
 }
 
 \proof{
-\p{(d) #{\implies} (e) #{\implies} (a) #{\implies} (b): trivial.}
+\p{(4) #{\implies} (5) #{\implies} (1) #{\implies} (2): trivial.}
 
-\p{(b) #{\implies} (c): since #{x \to y} for the jump chain (with transition matrix #{\tilde P}), there exist states #{x = x_0, x_1, \dots, x_n = y \in I} such that #{\tilde p_{x_0x_1}\tilde p_{x_1x_2}\cdots\tilde p_{x_{n-1}x_n} > 0}, i.e. #{q_{xx_1}q_{x_1x_2}\cdots q_{x_{n-1}y} > 0} (as #{\tilde p_{xy} = \frac{q_{xy}}{q_x}} for all #{x \ne y} with #{q_x \ne 0}).}
+\p{(2) #{\implies} (3): since #{x \to y} for the jump chain (with transition matrix #{\tilde P}), there exist states #{x = x_0, x_1, \dots, x_n = y \in I} such that #{\tilde p_{x_0x_1}\tilde p_{x_1x_2}\cdots\tilde p_{x_{n-1}x_n} > 0}, i.e. #{q_{xx_1}q_{x_1x_2}\cdots q_{x_{n-1}y} > 0} (as #{\tilde p_{xy} = \frac{q_{xy}}{q_x}} for all #{x \ne y} with #{q_x \ne 0}).}
 
-\p{(c) #{\implies} (d): for any two states #{w, z} with #{q_{wz} > 0}, for any #{t > 0}, since #{J_2 = J_1 + S_2} with #{S_1 \sim \operatorname{Exp}(q_w)} and #{S_2 \sim \operatorname{Exp}(q_z)} independent,}
+\p{(3) #{\implies} (4): for any two states #{w, z} with #{q_{wz} > 0}, for any #{t > 0}, since #{J_2 = J_1 + S_2} with #{S_1 \sim \operatorname{Exp}(q_w)} and #{S_2 \sim \operatorname{Exp}(q_z)} independent,}
 
 ##{\begin{aligned}
 p_{wz}(t) = \mathbb{P}_w(X_t = z) &\ge \mathbb{P}_w(J_1 \le t, J_2 > t, Y_1 = z) \ge \mathbb{P}_w(J_1 \le t, S_2 > t, Y_1 = z) \\
 &= (1 - e^{-q_wt})\frac{q_{wz}}{q_w}e^{-q_zt} > 0.
 \end{aligned}}
 
-\p{Hence, if (c) holds, #{p_{xy}(t) \ge p_{x_0x_1}(\frac tn)p_{x_1x_2}(\frac tn)\cdots p_{x_{n-1}x_n}(\frac tn) > 0} for all #{t > 0}.}
+\p{Hence, if (3) holds, #{p_{xy}(t) \ge p_{x_0x_1}(\frac tn)p_{x_1x_2}(\frac tn)\cdots p_{x_{n-1}x_n}(\frac tn) > 0} for all #{t > 0}.}
 }

@@ -4,10 +4,10 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(1)} Any finite set is countable.}
-\li{\strong{(2)} #{\mathbb{N}} is countable.}
-\li{\p{\strong{(3)} #{\mathbb{Z}} is countable, as we may list it as #{0, 1, -1, 2, -2, 3, \dots}, i.e.}
+\ol{
+\li{Any finite set is countable.}
+\li{#{\mathbb{N}} is countable.}
+\li{\p{#{\mathbb{Z}} is countable, as we may list it as #{0, 1, -1, 2, -2, 3, \dots}, i.e.}
 ##{x_n = \begin{cases} \frac n2 & \text{if } n \text{ even}, \\ -\frac{n-1}{2} & \text{if } n \text{ odd}. \end{cases}}
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
 \draw[->] (-2.6,0) -- (3.6,0) node[right] {$\mathbb{Z}$};

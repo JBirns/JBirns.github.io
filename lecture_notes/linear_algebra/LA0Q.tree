@@ -6,7 +6,7 @@
 
 \p{A subset #{S} of #{V} is a \em{basis} of #{V} if}
 
-\ul{
-\li{\strong{(i)} #{\langle S \rangle = V} (generating family);}
-\li{\strong{(ii)} #{S} is linearly independent (free).}
+\ol{
+\li{#{\langle S \rangle = V} (generating family);}
+\li{#{S} is linearly independent (free).}
 }

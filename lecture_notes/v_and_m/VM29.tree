@@ -1,0 +1,132 @@
+\title{Matrices and Linear Maps}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\em{(26/10/21.)}}
+
+\p{\strong{Introduction}}
+
+\p{\strong{Definitions}}
+
+\transclude{VM2A}
+
+\transclude{VM2B}
+
+\transclude{VM2C}
+
+\transclude{VM2D}
+
+\p{\strong{Rank and Nullity}}
+
+\transclude{VM2E}
+
+\transclude{VM2F}
+
+\transclude{VM2G}
+
+\p{\strong{Geometrical Examples}}
+
+\transclude{VM2H}
+
+\transclude{VM2I}
+
+\transclude{VM2J}
+
+\transclude{VM2K}
+
+\p{\strong{Matrices as Linear Maps #{\mathbb{R}^n \to \mathbb{R}^m}}}
+
+\p{\strong{Definitions}}
+
+\p{Consider a linear map #{T\colon \mathbb{R}^n \to \mathbb{R}^m} and standard bases #{\lbrace \mathbf{e}_i\rbrace }, #{\lbrace \mathbf{f}_a\rbrace }. Let #{\mathbf{x}' = T(\mathbf{x})} with}
+
+##{\mathbf{x} = \sum_i x_i\mathbf{e}_i = \begin{pmatrix} x_1 \\ \vdots \\ x_n \end{pmatrix}, \qquad \mathbf{x}' = \sum_a x_a'\mathbf{f}_a = \begin{pmatrix} x_1' \\ \vdots \\ x_m' \end{pmatrix}.}
+
+\p{Linearity implies #{T} is determined by #{T(\mathbf{e}_i) = \mathbf{e}_i' = \mathbf{C}_i \in \mathbb{R}^m} (#{i = 1, \dots, n}); take these as the \em{columns} of an #{m \times n} array or \em{matrix} #{M} with \em{rows} #{\mathbf{R}_a \in \mathbb{R}^n} (#{a = 1, \dots, m}). #{M} has entries #{M_{ai} \in \mathbb{R}}, where #{a} labels rows and #{i} labels columns:}
+
+##{\begin{pmatrix} \uparrow & & \uparrow \\ \mathbf{C}_1 & \cdots & \mathbf{C}_n \\ \downarrow & & \downarrow \end{pmatrix} = M = \begin{pmatrix} \leftarrow & \mathbf{R}_1 & \rightarrow \\ & \vdots & \\ \leftarrow & \mathbf{R}_m & \rightarrow \end{pmatrix}, \qquad (\mathbf{C}_i)_a = M_{ai} = (\mathbf{R}_a)_i.}
+
+\transclude{VM2L}
+
+\transclude{VM2M}
+
+\p{\strong{Examples}}
+
+\transclude{VM2N}
+
+\p{\strong{Isometries, Area and Determinants in #{\mathbb{R}^2}}}
+
+\p{Consider a linear map #{\mathbb{R}^2 \to \mathbb{R}^2} given by a #{2 \times 2} matrix #{M}: #{\mathbf{x} \mapsto \mathbf{x}' = M\mathbf{x}}.}
+
+\transclude{VM2O}
+
+\transclude{VM2P}
+
+\transclude{VM2Q}
+
+\transclude{VM2R}
+
+\p{\strong{Matrices for Linear Maps in General}}
+
+\transclude{VM2S}
+
+\transclude{VM2T}
+
+\p{\strong{Matrix Algebra}}
+
+\p{\strong{Linear Combinations}}
+
+\transclude{VM2U}
+
+\p{\strong{Matrix Multiplication}}
+
+\transclude{VM2V}
+
+\transclude{VM2W}
+
+\transclude{VM2X}
+
+\transclude{VM2Y}
+
+\p{\strong{Matrix Inverses}}
+
+\transclude{VM2Z}
+
+\transclude{VM30}
+
+\p{\strong{Transpose and Hermitian Conjugate}}
+
+\transclude{VM31}
+
+\transclude{VM32}
+
+\transclude{VM33}
+
+\transclude{VM34}
+
+\transclude{VM35}
+
+\transclude{VM36}
+
+\p{\strong{Trace}}
+
+\transclude{VM37}
+
+\transclude{VM38}
+
+\transclude{VM39}
+
+\transclude{VM3A}
+
+\p{\strong{Orthogonal and Unitary Matrices}}
+
+\transclude{VM3B}
+
+\transclude{VM3C}
+
+\transclude{VM3D}
+
+\transclude{VM3E}
+
+\transclude{VM3F}

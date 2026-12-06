@@ -1,0 +1,11 @@
+\title{Spectral theorem}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Any #{n \times n} hermitian matrix #{A} is diagonalisable (as in \ref{VM4O}): (1) there exists a basis of eigenvectors #{\mathbf{u}_1, \dots, \mathbf{u}_n \in \mathbb{C}^n} with #{A\mathbf{u}_i = \lambda_i\mathbf{u}_i}; equivalently (2) there exists an #{n \times n} invertible matrix #{P} with #{P^{-1}AP = D = \operatorname{diag}(\lambda_1, \dots, \lambda_n)}; the columns of #{P} are the eigenvectors #{\mathbf{u}_i}.}
+
+\p{In addition, the eigenvectors #{\mathbf{u}_i} can be chosen to be orthonormal, #{\mathbf{u}_i^\dagger\mathbf{u}_j = \delta_{ij}}; equivalently, the matrix #{P} can be chosen to be unitary, #{P^\dagger = P^{-1}}, so #{P^\dagger AP = D}.}
+
+\p{Special case: for #{A} an #{n \times n} real symmetric matrix, we can choose eigenvectors #{\mathbf{u}_1, \dots, \mathbf{u}_n \in \mathbb{R}^n} with #{\mathbf{u}_i^T\mathbf{u}_j = \mathbf{u}_i \cdot \mathbf{u}_j = \delta_{ij}}; equivalently, the matrix #{P} can be chosen to be orthogonal, #{P^T = P^{-1}}, so #{P^TAP = D}.}

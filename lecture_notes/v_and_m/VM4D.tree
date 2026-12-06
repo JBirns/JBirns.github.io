@@ -1,0 +1,26 @@
+\title{Gaussian elimination}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider}
+
+##{\begin{aligned}
+3x_1 + 2x_2 + x_3 &= b_1, \qquad (1) \\
+6x_1 + 3x_2 + 3x_3 &= b_2, \qquad (2) \\
+6x_1 + 2x_2 + 4x_3 &= b_3. \qquad (3)
+\end{aligned}}
+
+\p{Step 1: subtract multiples of (1) from (2) and (3) to eliminate #{x_1}:}
+
+##{\begin{aligned}
+0 - x_2 + x_3 &= b_2 - 2b_1, \qquad (2') \\
+0 - 2x_2 + 2x_3 &= b_3 - 2b_1. \qquad (3')
+\end{aligned}}
+
+\p{Step 2: repeat using (2#{'}) to eliminate #{x_2}:}
+
+##{0 + 0 + 0 = b_3 - 2b_2 + 2b_1. \qquad (3'')}
+
+\p{Now consider the new system (1), (2#{'}), (3#{''}). If #{b_3 - 2b_2 + 2b_1 \ne 0}, there are no solutions. If #{b_3 - 2b_2 + 2b_1 = 0}, there are infinitely many solutions: #{x_3} is arbitrary, and then #{x_2} and #{x_1} are determined from (2#{'}) and (1).}

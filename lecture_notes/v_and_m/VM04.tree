@@ -1,0 +1,11 @@
+\title{Complex conjugate}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Define #{\bar{z} = z^* = x - iy}. Then}
+
+##{\operatorname{Re}(z) = \tfrac{1}{2}(z + \bar{z}), \qquad \operatorname{Im}(z) = \tfrac{1}{2i}(z - \bar{z}),}
+
+\p{and #{\bar{\bar{z}} = z}; further, #{\overline{z_1 + z_2} = \bar{z}_1 + \bar{z}_2} and #{\overline{z_1z_2} = \bar{z}_1\bar{z}_2}.}

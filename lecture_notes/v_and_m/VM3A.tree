@@ -1,0 +1,13 @@
+\title{Decomposition of a #{3 \times 3} matrix}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+##{M = \begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 1 & 2 & 3 \end{pmatrix}, \quad S = \begin{pmatrix} 1 & 3 & 2 \\ 3 & 5 & 4 \\ 2 & 4 & 3 \end{pmatrix}, \quad A = \begin{pmatrix} 0 & -1 & 1 \\ 1 & 0 & 2 \\ -1 & -2 & 0 \end{pmatrix}.}
+
+\p{#{\operatorname{tr}(S) = \operatorname{tr}(M) = 9}, and}
+
+##{T = \begin{pmatrix} -2 & 3 & 2 \\ 3 & 2 & 4 \\ 2 & 4 & 0 \end{pmatrix}, \qquad M = T + A + 3I.}
+
+\p{Furthermore, #{A\mathbf{x} = \mathbf{x} \wedge \mathbf{a}} where #{\mathbf{a} = (2, -1, -1)}.}

@@ -6,15 +6,15 @@
 
 \p{Let #{q = p^n} for some #{n \geq 1}.}
 
-\ul{
-\li{\strong{(i)} There exists a field with #{q} elements.}
-\li{\strong{(ii)} Any field with #{q} elements is a splitting field of #{X^q - X} over #{\mathbb{F}_p}.}
+\ol{
+\li{There exists a field with #{q} elements.}
+\li{Any field with #{q} elements is a splitting field of #{X^q - X} over #{\mathbb{F}_p}.}
 }
 
 \p{In particular, any two finite fields with the same order are isomorphic.}
 
 \proof{
-\p{(i) Let #{L} be a splitting field of #{f(X) = X^q - X} over #{\mathbb{F}_p}. Let #{K \subset L} be the fixed field of}
+\p{(1) Let #{L} be a splitting field of #{f(X) = X^q - X} over #{\mathbb{F}_p}. Let #{K \subset L} be the fixed field of}
 
 ##{\begin{aligned}
 \phi^n \colon L &\to L \\
@@ -27,7 +27,7 @@ x &\mapsto x^q.
 
 \p{Therefore #{\#K \leq \deg f = q}. But #{f'(X) = qX^{q-1} - 1 = -1 \implies \gcd(f, f') = 1 \implies f} separable. Therefore #{\#K = q}. (By the way, #{L = K}.)}
 
-\p{(ii) Suppose #{K} is a field with #{\#K = q}. Lagrange’s Theorem #{\implies \alpha^{q-1} = 1} for all #{\alpha \in K^\times} since #{\#K^\times = q - 1}, so #{\alpha^q = \alpha} for all #{\alpha \in K}. So}
+\p{(2) Suppose #{K} is a field with #{\#K = q}. Lagrange’s Theorem #{\implies \alpha^{q-1} = 1} for all #{\alpha \in K^\times} since #{\#K^\times = q - 1}, so #{\alpha^q = \alpha} for all #{\alpha \in K}. So}
 
 ##{f(X) = X^q - X = \prod_{\alpha \in K} (X - \alpha)}
 

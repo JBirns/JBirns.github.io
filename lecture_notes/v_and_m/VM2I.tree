@@ -1,0 +1,21 @@
+\title{Reflections}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider a reflection in a plane in #{\mathbb{R}^3} (or a line in #{\mathbb{R}^2}) through the origin with unit normal #{\mathbf{n}}. Given #{\mathbf{x}}, resolve parallel and perpendicular to #{\mathbf{n}}:}
+
+##{\mathbf{x}_\parallel \mapsto \mathbf{x}_\parallel' = -\mathbf{x}_\parallel, \qquad \mathbf{x}_\perp \mapsto \mathbf{x}_\perp' = \mathbf{x}_\perp.}
+
+\p{So}
+
+##{\mathbf{x} \mapsto \mathbf{x}' = \mathbf{x} - 2(\mathbf{x} \cdot \mathbf{n})\mathbf{n}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (-1,0) -- (3,0) -- (4,1.2) -- (0,1.2) -- cycle;
+\draw[->] (1.5,0.6) -- (1.5,1.4) node[left] {$\mathbf{n}$};
+\draw[->, thick] (1.5,0.6) -- (2.8,1.9) node[right] {$\mathbf{x}$};
+\draw[->, thick] (1.5,0.6) -- (2.8,-0.7) node[right] {$\mathbf{x}'$};
+\draw[dotted] (2.8,1.9) -- (2.8,-0.7);
+\end{tikzpicture}}

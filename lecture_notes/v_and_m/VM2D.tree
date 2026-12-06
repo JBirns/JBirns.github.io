@@ -1,0 +1,14 @@
+\title{Kernels and images}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{The zero linear map #{T\colon V \to W} is given by #{T(\mathbf{x}) = \mathbf{0}} for all #{\mathbf{x} \in V}; #{\operatorname{Im}(T) = \lbrace \mathbf{0}\rbrace } and #{\operatorname{Ker}(T) = V}.}
+\li{For #{V = W}, the identity linear map #{T\colon V \to V} is given by #{T(\mathbf{x}) = \mathbf{x}} for all #{\mathbf{x} \in V}; #{\operatorname{Im}(T) = V} and #{\operatorname{Ker}(T) = \lbrace \mathbf{0}\rbrace }.}
+\li{\p{#{V = W = \mathbb{R}^3}, #{\mathbf{x}' = T(\mathbf{x})} given by}
+##{x_1' = 3x_1 + x_2 + 5x_3, \qquad x_2' = -x_1 - 2x_3, \qquad x_3' = 2x_1 + x_2 + 3x_3.}
+\p{Then}
+##{\operatorname{Ker}(T) = \left\lbrace \lambda\begin{pmatrix} 2 \\ -1 \\ -1 \end{pmatrix}\right\rbrace  \; (\dim 1), \qquad \operatorname{Im}(T) = \left\lbrace \lambda\begin{pmatrix} 3 \\ -1 \\ 2 \end{pmatrix} + \mu\begin{pmatrix} 1 \\ 0 \\ 1 \end{pmatrix}\right\rbrace  \; (\dim 2).}}
+}

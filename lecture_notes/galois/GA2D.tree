@@ -4,6 +4,6 @@
 \author{JB00}
 \import{macros}
 
-\p{(ii) #{\implies} (i) is the result promised at the start of the lecture.}
+\p{(2) #{\implies} (1) is the result promised at the start of the lecture.}
 
-\p{(i) #{\iff} (iv) is a useful characterisation of separable extensions.}
+\p{(1) #{\iff} (4) is a useful characterisation of separable extensions.}

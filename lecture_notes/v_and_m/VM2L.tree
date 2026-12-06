@@ -1,0 +1,15 @@
+\title{Action of a matrix}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The action of #{T} is given by the matrix #{M} multiplying the vector #{\mathbf{x}}:}
+
+##{\mathbf{x}' = M\mathbf{x} \quad \text{defined by} \quad x_a' = M_{ai}x_i \quad \text{(summation convention applies)}.}
+
+\proof{
+\p{This follows from the definitions above, since #{\mathbf{x}' = T\big(\sum_i x_i\mathbf{e}_i\big) = \sum_i x_i\mathbf{C}_i}, so}
+
+##{x_a' = \sum_i x_i(\mathbf{C}_i)_a = \sum_i M_{ai}x_i = \sum_i (\mathbf{R}_a)_ix_i = \mathbf{R}_a \cdot \mathbf{x}.}
+}

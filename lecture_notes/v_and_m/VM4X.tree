@@ -1,0 +1,7 @@
+\title{Examinability of the spectral theorem}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The proof of diagonalisability is non-examinable, and the remaining statements follow by combining the results on eigenspaces and diagonalisability above and choosing an \em{orthonormal} basis for each eigenspace.}

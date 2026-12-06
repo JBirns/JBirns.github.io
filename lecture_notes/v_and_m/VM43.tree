@@ -1,0 +1,14 @@
+\title{Consequences of the multiplicative property}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{\p{If #{M = \begin{pmatrix} A & 0 \\ 0 & B \end{pmatrix}} in block form, with #{A} #{r \times r} and #{B} #{(n-r) \times (n-r)}, then #{\det M = \det A \cdot \det B}, since}
+##{\begin{pmatrix} A & 0 \\ 0 & B \end{pmatrix} = \begin{pmatrix} A & 0 \\ 0 & I \end{pmatrix}\begin{pmatrix} I & 0 \\ 0 & B \end{pmatrix},}
+\p{and we can use \ref{VM3Z}.}}
+\li{#{M^{-1}M = I \implies \det(M^{-1})\det M = \det(I) = 1}, so #{\det(M^{-1}) = (\det M)^{-1}}.}
+\li{For #{R} real and orthogonal, #{R^TR = I \implies \det(R^T)\det(R) = (\det R)^2 = 1}, so #{\det R = \pm 1}.}
+\li{For #{U} complex and unitary, #{U^\dagger U = I \implies \det(U^\dagger)\det(U) = \overline{\det(U)}\det(U) = |\det U|^2 = 1}, so #{|\det U| = 1}.}
+}

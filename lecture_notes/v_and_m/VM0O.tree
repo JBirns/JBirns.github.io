@@ -1,0 +1,19 @@
+\title{Complex logarithm}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Define #{w = \log z}, for #{z \in \mathbb{C}}, #{z \ne 0}, by}
+
+##{e^w = \exp(w) = z,}
+
+\p{i.e. #{\log} is the inverse of #{\exp}. But #{\exp} is many-to-one (#{e^z = e^{z + 2\pi in}}), so #{\log} is \em{multi-valued}. Writing}
+
+##{z = re^{i\theta} = e^{\log r}e^{i\theta} = e^{\log r + i\theta},}
+
+\p{we get}
+
+##{\log z = \log r + i\theta = \log|z| + i\arg(z).}
+
+\p{The multiple values of #{\arg} and #{\log} are related: #{\theta \to \theta + 2n\pi} corresponds to #{\log z \to \log z + 2n\pi i}, #{n \in \mathbb{Z}}. To make them single valued we can restrict, e.g., to #{0 \le \theta < 2\pi}, or #{-\pi < \theta \le \pi} (the principal value).}

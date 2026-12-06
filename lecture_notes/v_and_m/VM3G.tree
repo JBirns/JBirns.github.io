@@ -1,0 +1,185 @@
+\title{Determinants and Inverses}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\strong{Introduction}}
+
+\p{Consider a linear map #{T\colon \mathbb{R}^n \to \mathbb{R}^n}. If #{T} is invertible then #{\operatorname{Ker}T = \lbrace \mathbf{0}\rbrace } (because #{T} is one-to-one) and #{\operatorname{Im}T = \mathbb{R}^n} (because #{T} is onto). These conditions are equivalent by rank–nullity. Conversely, if the conditions hold, then #{\mathbf{e}_1' = T(\mathbf{e}_1), \dots, \mathbf{e}_n' = T(\mathbf{e}_n)} is a basis (where #{\lbrace \mathbf{e}_i\rbrace } is the standard basis), and we can define a linear map #{T^{-1}} by #{T^{-1}(\mathbf{e}_1') = \mathbf{e}_1, \dots, T^{-1}(\mathbf{e}_n') = \mathbf{e}_n}.}
+
+\p{How can we test whether the conditions hold from the matrix #{M} representing #{T}, #{T(\mathbf{x}) = M\mathbf{x}}, and how can we find #{M^{-1}} when they do hold? For any #{M} (#{n \times n}) we will define a related matrix #{\widetilde{M}} (#{n \times n}) and a scalar, the \em{determinant} #{\det(M)} or #{|M|}, such that}
+
+##{\widetilde{M}M = (\det M)I. \qquad (*)}
+
+\p{Then if #{|M| \ne 0}, #{M} is invertible with #{M^{-1} = \frac{1}{\det M}\widetilde{M}}.}
+
+\transclude{VM3H}
+
+\transclude{VM3I}
+
+\p{\strong{#{\varepsilon} and Alternating Forms}}
+
+\p{\strong{#{\varepsilon} and Permutations}}
+
+\p{Recall: a permutation #{\sigma} on the set #{\lbrace 1, 2, \dots, n\rbrace } is a bijection from this set to itself, specified by the list #{\sigma(1), \sigma(2), \dots, \sigma(n)}. Permutations form a group, the \em{symmetric group} #{S_n}, of order #{n!}. The \em{sign} or \em{signature} is #{\varepsilon(\sigma) = (-1)^k}, where #{k} is the number of transpositions in any expression of #{\sigma} as a product of transpositions (this is well defined); #{\varepsilon(\sigma) = +1} if #{\sigma} is even and #{-1} if odd.}
+
+\transclude{VM3J}
+
+\transclude{VM3K}
+
+\p{\strong{Alternating Forms and Linear (In)dependence}}
+
+\transclude{VM3L}
+
+\transclude{VM3M}
+
+\transclude{VM3N}
+
+\transclude{VM3O}
+
+\transclude{VM3P}
+
+\p{\strong{Determinants in #{\mathbb{R}^n} and #{\mathbb{C}^n}}}
+
+\p{\strong{Definition}}
+
+\transclude{VM3Q}
+
+\transclude{VM3R}
+
+\transclude{VM3S}
+
+\transclude{VM3T}
+
+\transclude{VM3U}
+
+\p{\strong{Evaluating Determinants: Expanding by Rows or Columns}}
+
+\transclude{VM3V}
+
+\transclude{VM3W}
+
+\transclude{VM3X}
+
+\transclude{VM3Y}
+
+\transclude{VM3Z}
+
+\p{\strong{Simplifying Determinants: Row and Column Operations}}
+
+\p{From the definition of #{\det M} in terms of columns (#{a}) or rows (#{i}) and the properties above (including those of the alternating form), we note the following.}
+
+\ul{
+\li{\em{Row or column scalings.} If #{\mathbf{R}_i \mapsto \lambda\mathbf{R}_i} for some (fixed) #{i}, or #{\mathbf{C}_a \mapsto \lambda\mathbf{C}_a} for some (fixed) #{a}, then #{\det M \mapsto \lambda\det M}. If all rows or columns are scaled, #{M \mapsto \lambda M}, then #{\det M \mapsto \lambda^n\det M}.}
+\li{\em{Row or column operations.} If #{\mathbf{R}_i \mapsto \mathbf{R}_i + \lambda\mathbf{R}_j} for #{i \ne j}, or #{\mathbf{C}_a \mapsto \mathbf{C}_a + \lambda\mathbf{C}_b} for #{a \ne b}, then #{\det M \mapsto \det M}.}
+\li{\em{Row or column exchanges.} If #{\mathbf{R}_i \leftrightarrow \mathbf{R}_j} (#{i \ne j}) or #{\mathbf{C}_a \leftrightarrow \mathbf{C}_b} (#{a \ne b}), then #{\det M \mapsto -\det M}.}
+}
+
+\transclude{VM40}
+
+\p{\strong{Multiplicative Property}}
+
+\transclude{VM41}
+
+\p{This is based on the following.}
+
+\transclude{VM42}
+
+\transclude{VM43}
+
+\p{\strong{Minors, Cofactors and Inverses}}
+
+\p{\strong{Cofactors and Determinants}}
+
+\transclude{VM44}
+
+\transclude{VM45}
+
+\p{\strong{Adjugates and Inverses}}
+
+\transclude{VM46}
+
+\transclude{VM47}
+
+\transclude{VM48}
+
+\transclude{VM49}
+
+\transclude{VM4A}
+
+\p{\strong{Systems of Linear Equations}}
+
+\p{\strong{Introduction and Nature of Solutions}}
+
+\p{Consider a system of #{n} linear equations in #{n} unknowns #{x_i}, written in vector/matrix form:}
+
+##{A\mathbf{x} = \mathbf{b}, \quad \mathbf{x}, \mathbf{b} \in \mathbb{R}^n,\; A \text{ an } n \times n \text{ matrix},}
+
+\p{i.e.}
+
+##{\begin{aligned}
+A_{11}x_1 + \dots + A_{1n}x_n &= b_1, \\
+&\; \,\vdots \\
+A_{n1}x_1 + \dots + A_{nn}x_n &= b_n.
+\end{aligned}}
+
+\transclude{VM4B}
+
+\transclude{VM4C}
+
+\p{\strong{Geometrical Interpretation in #{\mathbb{R}^3}}}
+
+\p{Let #{\mathbf{R}_1, \mathbf{R}_2, \mathbf{R}_3} be the rows of #{A} (#{3 \times 3}). Then}
+
+##{A\mathbf{u} = \mathbf{0} \iff \mathbf{R}_1 \cdot \mathbf{u} = 0,\; \mathbf{R}_2 \cdot \mathbf{u} = 0,\; \mathbf{R}_3 \cdot \mathbf{u} = 0,}
+
+\p{planes through #{\mathbf{0}} with normals #{\mathbf{R}_i} (#{\ne \mathbf{0}}). So solutions of the homogeneous problem (finding #{\operatorname{Ker}A}) are given by the intersection of these planes.}
+
+\ul{
+\li{#{\operatorname{rank}(A) = 3 \implies} the normals are linearly independent and the planes intersect in #{\mathbf{0}}.}
+\li{\p{#{\operatorname{rank}(A) = 2 \implies} the normals span a plane and the planes intersect in a line; #{\dim\operatorname{Ker}A = 1}. For example (looking along the line of intersection of the planes):}
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,-0.8) -- (0,0.8); \draw (-0.9,-0.5) -- (0.9,0.5); \draw (-0.9,0.5) -- (0.9,-0.5);
+\node at (2,0) {or};
+\begin{scope}[xshift=4cm]
+\draw (0,-0.8) -- (0,0.8); \draw (-0.9,-0.5) -- (0.9,0.5); \draw (-0.9,-0.58) -- (0.9,0.42);
+\end{scope}
+\end{tikzpicture}}}
+\li{#{\operatorname{rank}(A) = 1 \implies} the normals are parallel and the planes coincide; #{\dim\operatorname{Ker}A = 2}.}
+}
+
+\p{Now consider instead #{A\mathbf{x} = \mathbf{b} \iff \mathbf{R}_1 \cdot \mathbf{x} = b_1,\; \mathbf{R}_2 \cdot \mathbf{x} = b_2,\; \mathbf{R}_3 \cdot \mathbf{x} = b_3}: planes with normals #{\mathbf{R}_i}, but not passing through #{\mathbf{0}} unless #{b_i = 0}.}
+
+\ul{
+\li{#{\operatorname{rank}(A) = 3 \iff \det A \ne 0}: the normals are linearly independent, the planes intersect in a point, and we get a unique solution for any #{\mathbf{b}}.}
+\li{\p{#{\operatorname{rank}(A) = 2 \implies} the planes may intersect in a line (as in the homogeneous case), but they may not, e.g.:}
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,-0.8) -- (0.3,0.8); \draw (-0.9,0.3) -- (0.9,0.7); \draw (-0.5,-0.7) -- (0.9,0.0);
+\node at (2,0) {or};
+\begin{scope}[xshift=4cm]
+\draw (-0.9,-0.5) -- (0.9,0.5); \draw (-0.9,0.5) -- (0.9,-0.5); \draw (-0.9,-0.75) -- (0.9,0.25);
+\end{scope}
+\end{tikzpicture}}}
+\li{\p{#{\operatorname{rank}(A) = 1 \implies} the planes may coincide (as in the homogeneous case), but they may not, e.g.:}
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (-0.9,-0.3) -- (0.9,0.3); \draw (-0.9,0) -- (0.9,0.6); \draw (-0.9,-0.6) -- (0.9,0);
+\node at (2,0) {or};
+\begin{scope}[xshift=4cm]
+\draw (-0.9,-0.3) -- (0.9,0.3); \draw (-0.9,-0.24) -- (0.9,0.36); \draw (-0.9,-0.65) -- (0.9,-0.05);
+\end{scope}
+\end{tikzpicture}}}
+}
+
+\p{\strong{Gaussian Elimination and Echelon Form}}
+
+\p{Consider #{A\mathbf{x} = \mathbf{b}} with #{\mathbf{x} \in \mathbb{R}^n}, #{\mathbf{b} \in \mathbb{R}^m} and #{A} an #{m \times n} matrix. \em{Gaussian elimination} is a direct approach to solving the system of equations}
+
+##{\begin{aligned}
+A_{11}x_1 + \dots + A_{1n}x_n &= b_1, \\
+&\; \,\vdots \\
+A_{m1}x_1 + \dots + A_{mn}x_n &= b_m.
+\end{aligned}}
+
+\transclude{VM4D}
+
+\transclude{VM4E}

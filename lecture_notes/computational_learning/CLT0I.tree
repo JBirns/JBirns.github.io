@@ -68,11 +68,11 @@
 
 \p{Consider the following algorithm:}
 
-\ul{
-\li{\strong{1.} Input word #{\alpha}.}
-\li{\strong{2.} Produce #{S_\alpha}.}
-\li{\strong{3.} Using #{S_\alpha} produce #{h} by our algorithm with error #{< 1/2|S_\alpha|}.}
-\li{\strong{4.} If (3) fails then #{\alpha \notin \Pi}, otherwise #{\alpha \in \Pi}.}
+\ol{
+\li{Input word #{\alpha}.}
+\li{Produce #{S_\alpha}.}
+\li{Using #{S_\alpha} produce #{h} by our algorithm with error #{< 1/2|S_\alpha|}.}
+\li{If (3) fails then #{\alpha \notin \Pi}, otherwise #{\alpha \in \Pi}.}
 }
 
 \p{This is because if #{h(y_i) \neq b_i} for any #{i}, then we have #{E(h) \geq 1/|S_\alpha| > \varepsilon}, a contradiction. Therefore #{\Pi} is solvable in random polynomial time. But #{\Pi \in \mathcal{NP} \neq \mathcal{RP}}, a contradiction.}

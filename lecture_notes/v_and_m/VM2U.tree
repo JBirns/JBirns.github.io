@@ -1,0 +1,11 @@
+\title{Linear combinations of matrices}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{M} and #{N} are #{m \times n} matrices, then #{\alpha M + \beta N} is an #{m \times n} matrix defined by}
+
+##{(\alpha M + \beta N)_{ai} = \alpha M_{ai} + \beta N_{ai} \quad (a = 1, \dots, m;\; i = 1, \dots, n).}
+
+\p{(If #{M}, #{N} represent linear maps #{T, S\colon V \to W}, then #{\alpha M + \beta N} represents #{\alpha T + \beta S}, all with respect to the same choice of bases.)}

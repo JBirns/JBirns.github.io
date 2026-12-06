@@ -4,7 +4,7 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(1)} This is reminiscent of Russell’s paradox.}
-\li{\strong{(2)} In fact, it gives another proof that there is no universal set. For suppose we had such a universal set #{V}; then we would have #{\mathcal{P}(V) \subseteq V}, in which case there would certainly be a surjection from #{V} to #{\mathcal{P}(V)}.}
+\ol{
+\li{This is reminiscent of Russell’s paradox.}
+\li{In fact, it gives another proof that there is no universal set. For suppose we had such a universal set #{V}; then we would have #{\mathcal{P}(V) \subseteq V}, in which case there would certainly be a surjection from #{V} to #{\mathcal{P}(V)}.}
 }

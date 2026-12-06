@@ -1,0 +1,12 @@
+\title{Levi-Civita epsilon}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+##{\varepsilon_{ijk} = \begin{cases} +1 & \text{if } (i, j, k) \text{ is an even permutation of } (1, 2, 3), \\ -1 & \text{if } (i, j, k) \text{ is an odd permutation of } (1, 2, 3), \\ 0 & \text{else}. \end{cases}}
+
+\p{So #{\varepsilon_{123} = \varepsilon_{231} = \varepsilon_{312} = +1}, #{\varepsilon_{321} = \varepsilon_{213} = \varepsilon_{132} = -1}, and #{\varepsilon_{ijk} = 0} if any two index values match. #{\varepsilon_{ijk}} is \em{totally antisymmetric}:
+exchanging any pair of indices produces a change in sign. Then}
+
+##{\mathbf{e}_i \wedge \mathbf{e}_j = \sum_k \varepsilon_{ijk}\mathbf{e}_k, \quad \text{e.g.} \quad \mathbf{e}_2 \wedge \mathbf{e}_1 = \sum_k \varepsilon_{21k}\mathbf{e}_k = \varepsilon_{213}\mathbf{e}_3 = -\mathbf{e}_3.}

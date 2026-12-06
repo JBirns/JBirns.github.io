@@ -1,0 +1,14 @@
+\title{Scalar triple product}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+##{\begin{aligned}
+[\mathbf{a}, \mathbf{b}, \mathbf{c}] &= \mathbf{a} \cdot (\mathbf{b} \wedge \mathbf{c}) = \mathbf{b} \cdot (\mathbf{c} \wedge \mathbf{a}) = \mathbf{c} \cdot (\mathbf{a} \wedge \mathbf{b}) \\
+&= -\mathbf{a} \cdot (\mathbf{c} \wedge \mathbf{b}) = -\mathbf{b} \cdot (\mathbf{a} \wedge \mathbf{c}) = -\mathbf{c} \cdot (\mathbf{b} \wedge \mathbf{a}).
+\end{aligned}}
+
+\p{Interpretation: #{|\mathbf{c} \cdot \mathbf{a} \wedge \mathbf{b}|} is the volume of the parallelepiped spanned by #{\mathbf{a}}, #{\mathbf{b}}, #{\mathbf{c}}: the area of the parallelogram base times the perpendicular height, #{|\mathbf{a} \wedge \mathbf{b}||\mathbf{c}||\cos\phi|}, where #{\phi} is the angle between #{\mathbf{c}} and #{\mathbf{a} \wedge \mathbf{b}}. #{\mathbf{c} \cdot \mathbf{a} \wedge \mathbf{b}} is a “signed” volume; if #{\mathbf{c} \cdot \mathbf{a} \wedge \mathbf{b} > 0} we say #{\mathbf{a}, \mathbf{b}, \mathbf{c}} is a \em{right-handed set}.}
+
+\p{Note: #{\mathbf{a} \cdot \mathbf{b} \wedge \mathbf{c} = 0 \iff \mathbf{a}, \mathbf{b}, \mathbf{c}} are \em{coplanar}, meaning one of them lies in the plane spanned by the other two, e.g. #{\mathbf{c} = \alpha\mathbf{a} + \beta\mathbf{b}} belonging to #{\operatorname{span}\lbrace \mathbf{a}, \mathbf{b}\rbrace }.}

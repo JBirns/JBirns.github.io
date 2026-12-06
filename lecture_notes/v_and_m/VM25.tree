@@ -1,0 +1,9 @@
+\title{The space #{\mathbb{C}^n}}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\mathbb{C}^n = \lbrace \mathbf{z} = (z_1, \dots, z_n) : z_j \in \mathbb{C}\rbrace } and define addition #{\mathbf{z} + \mathbf{w} = (z_1 + w_1, \dots, z_n + w_n)} and scalar multiplication #{\lambda\mathbf{z} = (\lambda z_1, \dots, \lambda z_n)} for all #{\mathbf{z}, \mathbf{w} \in \mathbb{C}^n}.}
+
+\p{Taking \em{real} scalars #{\lambda, \mu \in \mathbb{R}}, #{\mathbb{C}^n} is a real vector space obeying the axioms of \ref{VM1R}. Taking \em{complex} scalars #{\lambda, \mu \in \mathbb{C}}, #{\mathbb{C}^n} is a \em{complex vector space}: the same axioms hold, and the definitions of linear combinations, linear dependence, linear independence, span, bases and dimension all generalise to complex scalars.}

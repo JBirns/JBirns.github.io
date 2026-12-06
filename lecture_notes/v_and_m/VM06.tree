@@ -1,0 +1,15 @@
+\title{Argument}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The \em{argument} #{\theta = \arg(z)}, real, is defined for #{z \ne 0} by writing}
+
+##{z = r(\cos\theta + i\sin\theta) \quad \text{(polar form)}}
+
+\p{for some real #{\theta}, so that}
+
+##{\cos\theta = \frac{x}{(x^2 + y^2)^{1/2}}, \quad \sin\theta = \frac{y}{(x^2 + y^2)^{1/2}}, \quad \text{hence } \tan\theta = \frac{y}{x}.}
+
+\p{#{\arg(z)} is determined only mod #{2\pi}, i.e. we can change #{\theta \to \theta + 2n\pi}, #{n \in \mathbb{Z}}. To make it unique, we can restrict the range, e.g. the \em{principal value} defined by #{-\pi < \theta \le \pi}.}

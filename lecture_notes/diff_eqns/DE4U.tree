@@ -16,15 +16,15 @@
 
 \p{Two ways to solve:}
 
-\ul{
-\li{\p{\strong{(i)} Convert to a higher-order ODE in 1 variable:}
+\ol{
+\li{\p{Convert to a higher-order ODE in 1 variable:}
 ##{\begin{aligned}
 \ddot{y}_1 &= a\dot{y}_1 + b\dot{y}_2 + \dot{f}_1 = a\dot{y}_1 + b(cy_1 + dy_2 + f_2) + \dot{f}_1 \\
 &= a\dot{y}_1 + bcy_1 + d(\dot{y}_1 - ay_1 - f_1) + bf_2 + \dot{f}_1 \\
 \implies \ddot{y}_1 &- (a + d)\dot{y}_1 + (ad - bc)y_1 = bf_2 - df_1 + \dot{f}_1:
 \end{aligned}}
 \p{a linear second-order ODE with constant coefficients.}}
-\li{\strong{(ii)} Solve the first-order ODEs directly with matrix methods.}
+\li{Solve the first-order ODEs directly with matrix methods.}
 }
 
 \p{\em{Aside:} it is sometimes convenient to deal with higher-order ODEs as systems of first-order ODEs, e.g. #{\ddot{y} + \alpha\dot{y} + \beta y = f}. Define #{y_1 \equiv y} and #{y_2 \equiv \dot{y}}. So #{\dot{y}_1 = y_2} and #{\dot{y}_2 = \ddot{y} = -\alpha y_2 - \beta y_1 + f}:}

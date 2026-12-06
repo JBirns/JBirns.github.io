@@ -21,7 +21,7 @@
 
 ##{K = K_0 \subset K_0(\zeta_n) \subset K_1(\zeta_n) \subset \cdots \subset K_m(\zeta_n).}
 
-\p{By \ref{GA2U}(i), #{K_i(\zeta_n)/K_{i-1}(\zeta_n)} is Galois and}
+\p{By \ref{GA2U}(1), #{K_i(\zeta_n)/K_{i-1}(\zeta_n)} is Galois and}
 
 ##{\operatorname{Gal}(K_i(\zeta_n)/K_{i-1}(\zeta_n)) \hookrightarrow \operatorname{Gal}(K_i/K_{i-1}).}
 

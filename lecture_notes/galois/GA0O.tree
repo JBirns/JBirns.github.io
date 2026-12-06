@@ -4,9 +4,9 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(i)} We have #{[K(\alpha):K] < \infty \iff \alpha} algebraic over #{K}.}
-\li{\strong{(ii)} If #{[L:K] < \infty} then for any #{\alpha \in L} we certainly have #{[K(\alpha):K] < \infty}.}
+\ol{
+\li{We have #{[K(\alpha):K] < \infty \iff \alpha} algebraic over #{K}.}
+\li{If #{[L:K] < \infty} then for any #{\alpha \in L} we certainly have #{[K(\alpha):K] < \infty}.}
 }
 
 \p{So any finite extension is algebraic, but the converse is false.}

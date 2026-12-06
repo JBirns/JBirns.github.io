@@ -1,0 +1,19 @@
+\title{Vectors and Matrices | Jonathan Evans}
+\taxon{Lecture notes}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{These notes are based on lectures given by Dr [Jonathan Evans](https://www.damtp.cam.ac.uk/user/jme23/) and are not endorsed by him. This course is self-contained including the [examples sheets](https://www.damtp.cam.ac.uk/user/examples/).}
+
+\p{The course covers “linear algebra”: topics in algebra and geometry, involving concrete and abstract approaches, computational and conceptual.}
+
+\ol{
+    \li{[[VM01]]}
+    \li{[[VM0S]]}
+    \li{[[VM1K]]}
+    \li{[[VM29]]}
+    \li{[[VM3G]]}
+    \li{[[VM4F]]}
+    \li{[[VM57]]}
+}

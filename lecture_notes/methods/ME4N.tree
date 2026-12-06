@@ -6,10 +6,10 @@
 
 \p{Solve #{\frac{\partial\phi(x,y)}{\partial x} = 0} with #{\phi(0,y) = h(y)} given on the #{y}-axis. (The solution is clearly #{\phi(x,y) = h(y)}.)}
 
-\ul{
-\li{\strong{(i)} #{\frac{dx}{ds} = \alpha = 1}, #{\frac{dy}{ds} = \beta = 0}.  (#{*})}
-\li{\strong{(ii)} The #{y}-axis: #{(x(t), y(t)) = (0, t)}.  (#{\dagger})}
-\li{\p{\strong{(iii)} From (#{*}), #{x = s + c}, #{y = d} (#{c}, #{d} can depend on #{t}). But #{s = 0} for #{x = 0 \implies c = 0}, and #{y = t \implies d = t} #{\implies x = s}, #{y = t}.}
+\ol{
+\li{#{\frac{dx}{ds} = \alpha = 1}, #{\frac{dy}{ds} = \beta = 0}.  (#{*})}
+\li{The #{y}-axis: #{(x(t), y(t)) = (0, t)}.  (#{\dagger})}
+\li{\p{From (#{*}), #{x = s + c}, #{y = d} (#{c}, #{d} can depend on #{t}). But #{s = 0} for #{x = 0 \implies c = 0}, and #{y = t \implies d = t} #{\implies x = s}, #{y = t}.}
 \tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]
 \draw[->] (-0.5,0) -- (3.4,0) node[right] {$x$};
 \draw[->] (0,-0.3) -- (0,2.4) node[above] {$y$};
@@ -18,7 +18,7 @@
 \draw[->,thick] (0,1.8) -- (2.6,1.8);
 \draw[->] (-0.3,0.8) -- (-0.3,1.6) node[left] {$t$};
 \end{tikzpicture}}}
-\li{\strong{(iv)} #{\frac{d\phi}{ds} = 0 \implies \phi = } const #{\implies \phi(s,t) = h(t)}.}
-\li{\strong{(v)} Invert: #{s = x}, #{t = y}.}
-\li{\strong{(vi)} Solution: #{\phi(x,y) = h(y)}.}
+\li{#{\frac{d\phi}{ds} = 0 \implies \phi = } const #{\implies \phi(s,t) = h(t)}.}
+\li{Invert: #{s = x}, #{t = y}.}
+\li{Solution: #{\phi(x,y) = h(y)}.}
 }

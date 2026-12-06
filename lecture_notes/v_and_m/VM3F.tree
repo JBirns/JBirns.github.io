@@ -1,0 +1,11 @@
+\title{Unitary matrices preserve the inner product}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{U} is unitary if and only if it preserves the inner product on #{\mathbb{C}^n}: #{(U\mathbf{z}, U\mathbf{w}) = (\mathbf{z}, \mathbf{w})} for all #{\mathbf{z}, \mathbf{w} \in \mathbb{C}^n}.}
+
+\proof{
+\p{Write this as #{(U\mathbf{z})^\dagger(U\mathbf{w}) = \mathbf{z}^\dagger\mathbf{w}}. The LHS is #{(\mathbf{z}^\dagger U^\dagger)(U\mathbf{w}) = \mathbf{z}^\dagger(U^\dagger U)\mathbf{w}}, which equals the RHS for all #{\mathbf{z}, \mathbf{w}} iff #{U^\dagger U = I}.}
+}

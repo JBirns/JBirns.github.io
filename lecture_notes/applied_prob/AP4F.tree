@@ -6,10 +6,10 @@
 
 \p{Let #{X} be a queue starting from #{0} that is regenerative with regeneration times #{\tau_n}. Let #{N} be the arrival process of #{X} and let #{W_i} be the waiting time of the #{i}th customer (including service time). Assume #{\mathbb{E}\tau_1 < \infty} and #{\mathbb{E}N_{\tau_1} < \infty}. Then a.s. the following limits exist and are deterministic:}
 
-\ul{
-\li{\strong{(1)} [(a)] long-run mean queue size: #{L = \lim_{t\to\infty}\frac1t\int_0^tX_s\,ds};}
-\li{\strong{(2)} [(b)] long-run average waiting time: #{W = \lim_{n\to\infty}\frac1n\sum_{i=1}^nW_i};}
-\li{\strong{(3)} [(c)] long-run average arrival rate: #{\lambda = \lim_{t\to\infty}\frac{N_t}t};}
+\ol{
+\li{long-run mean queue size: #{L = \lim_{t\to\infty}\frac1t\int_0^tX_s\,ds};}
+\li{long-run average waiting time: #{W = \lim_{n\to\infty}\frac1n\sum_{i=1}^nW_i};}
+\li{long-run average arrival rate: #{\lambda = \lim_{t\to\infty}\frac{N_t}t};}
 }
 
 \p{and #{L = \lambda W}.}

@@ -1,0 +1,17 @@
+\title{Laplace expansion}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+##{\det M = \sum_i (-1)^{i+a}M_{ia}M^{ia} \; (a \text{ fixed}) = \sum_a (-1)^{i+a}M_{ia}M^{ia} \; (i \text{ fixed}),}
+
+\p{called “expanding by (or about) column #{a} or row #{i}” respectively.}
+
+\proof{
+\p{We have deduced}
+
+##{\det M = \sum_i M_{ia}\Delta_{ia} = \sum_i M_{ia}(-1)^{i+a}M^{ia},}
+
+\p{proving the expansion by column #{a}. Similarly, considering row #{i} gives the other expression.}
+}

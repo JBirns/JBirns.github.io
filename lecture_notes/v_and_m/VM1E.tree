@@ -1,0 +1,15 @@
+\title{Kronecker delta}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+##{\delta_{ij} = \begin{cases} 1 & \text{if } i = j, \\ 0 & \text{if } i \ne j, \end{cases}}
+
+\p{which is symmetric: #{\delta_{ij} = \delta_{ji}}. As an array or matrix,}
+
+##{\begin{pmatrix} \delta_{11} & \delta_{12} & \delta_{13} \\ \delta_{21} & \delta_{22} & \delta_{23} \\ \delta_{31} & \delta_{32} & \delta_{33} \end{pmatrix} = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix}.}
+
+\p{Then #{\mathbf{e}_i \cdot \mathbf{e}_j = \delta_{ij}} and}
+
+##{\mathbf{a} \cdot \mathbf{b} = \Big(\sum_i a_i\mathbf{e}_i\Big) \cdot \Big(\sum_j b_j\mathbf{e}_j\Big) = \sum_{i,j} a_ib_j\,\mathbf{e}_i \cdot \mathbf{e}_j = \sum_{i,j} a_ib_j\delta_{ij} = \sum_i a_ib_i.}

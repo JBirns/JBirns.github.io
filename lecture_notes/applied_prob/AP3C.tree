@@ -4,7 +4,7 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(1)} At equilibrium, the queue lengths #{X_t^i} are independent for a fixed #{t}.}
-\li{\strong{(2)} The equilibrium is not reversible, but there is “partial reversibility”.}
+\ol{
+\li{At equilibrium, the queue lengths #{X_t^i} are independent for a fixed #{t}.}
+\li{The equilibrium is not reversible, but there is “partial reversibility”.}
 }

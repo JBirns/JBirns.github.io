@@ -10,14 +10,14 @@
 
 \p{such that:}
 
-\ul{
-\li{\p{\strong{(i)} Homogeneous solutions: #{G} solves the homogeneous equation #{\forall x \ne \xi}, so}
+\ol{
+\li{\p{Homogeneous solutions: #{G} solves the homogeneous equation #{\forall x \ne \xi}, so}
 ##{\mathcal{L}G_1 = 0, \qquad \mathcal{L}G_2 = 0. \qquad (7.10)}}
-\li{\p{\strong{(ii)} Homogeneous b.c.s: #{G} satisfies the homogeneous b.c.s, so}
+\li{\p{Homogeneous b.c.s: #{G} satisfies the homogeneous b.c.s, so}
 ##{G_1(a,\xi) = G_2(b,\xi) = 0. \qquad (7.11)}}
-\li{\p{\strong{(iii)} Continuity condition: #{G} is continuous at #{x = \xi}, so}
+\li{\p{Continuity condition: #{G} is continuous at #{x = \xi}, so}
 ##{G_1(\xi,\xi) = G_2(\xi,\xi). \qquad (7.12)}}
-\li{\p{\strong{(iv)} Jump condition: the derivative is discontinuous at #{x = \xi} with}
+\li{\p{Jump condition: the derivative is discontinuous at #{x = \xi} with}
 ##{\big[G'\big]_{\xi_-}^{\xi_+} = \left.\frac{dG_2}{dx}\right|_{x=\xi_+} - \left.\frac{dG_1}{dx}\right|_{x=\xi_-} = \frac{1}{\alpha(\xi)}, \qquad (7.13)}
 \p{where #{\alpha(x)} is defined in (7.6).}}
 }

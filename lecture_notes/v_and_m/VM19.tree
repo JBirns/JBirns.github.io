@@ -1,0 +1,28 @@
+\title{Vector triple product}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+##{\mathbf{a} \wedge (\mathbf{b} \wedge \mathbf{c}) = (\mathbf{a} \cdot \mathbf{c})\mathbf{b} - (\mathbf{a} \cdot \mathbf{b})\mathbf{c}, \qquad (\mathbf{a} \wedge \mathbf{b}) \wedge \mathbf{c} = (\mathbf{a} \cdot \mathbf{c})\mathbf{b} - (\mathbf{b} \cdot \mathbf{c})\mathbf{a}.}
+
+\proof{
+\p{The form of the right-hand side is constrained by the definitions above, or we could check explicitly. We return to these formulae using index notation and the summation convention.}
+}
+
+\proof{
+\p{\em{using index notation.} Consider}
+
+##{[\mathbf{a} \wedge (\mathbf{b} \wedge \mathbf{c})]_i = \varepsilon_{ijk}a_j(\mathbf{b} \wedge \mathbf{c})_k = \varepsilon_{ijk}a_j\varepsilon_{kpq}b_pc_q = \varepsilon_{ijk}\varepsilon_{pqk}a_jb_pc_q.}
+
+\p{By \ref{VM1J}, #{\varepsilon_{ijk}\varepsilon_{pqk} = \delta_{ip}\delta_{jq} - \delta_{iq}\delta_{jp}}, so}
+
+##{\begin{aligned}
+[\mathbf{a} \wedge (\mathbf{b} \wedge \mathbf{c})]_i &= (\delta_{ip}\delta_{jq} - \delta_{iq}\delta_{jp})a_jb_pc_q \\
+&= a_j\delta_{ip}b_p\delta_{jq}c_q - a_j\delta_{jp}b_p\delta_{iq}c_q \\
+&= a_jb_ic_j - a_jb_jc_i = (\mathbf{a} \cdot \mathbf{c})b_i - (\mathbf{a} \cdot \mathbf{b})c_i \\
+&= [(\mathbf{a} \cdot \mathbf{c})\mathbf{b} - (\mathbf{a} \cdot \mathbf{b})\mathbf{c}]_i.
+\end{aligned}}
+
+\p{This is true for #{i = 1, 2, 3}, hence #{\mathbf{a} \wedge (\mathbf{b} \wedge \mathbf{c}) = (\mathbf{a} \cdot \mathbf{c})\mathbf{b} - (\mathbf{a} \cdot \mathbf{b})\mathbf{c}}.}
+}

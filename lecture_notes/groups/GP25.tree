@@ -10,8 +10,8 @@
 
 \p{such that}
 
-\ul{
-\li{\strong{(i)} if #{g \in G}, #{x \in X} then #{\rho(g, x) = g(x) \in X} (implied by the notation);}
-\li{\strong{(ii)} #{\rho(gh, x) = \rho(g, h(x))}; shorthand #{gh(x) = g(h(x))};}
-\li{\strong{(iii)} #{\rho(e, x) = x}; shorthand #{e(x) = x}.}
+\ol{
+\li{if #{g \in G}, #{x \in X} then #{\rho(g, x) = g(x) \in X} (implied by the notation);}
+\li{#{\rho(gh, x) = \rho(g, h(x))}; shorthand #{gh(x) = g(h(x))};}
+\li{#{\rho(e, x) = x}; shorthand #{e(x) = x}.}
 }

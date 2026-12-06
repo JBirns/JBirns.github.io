@@ -6,7 +6,7 @@
 
 \p{A function #{f\colon [a, b] \to \mathbb{R}} is said to be \em{piecewise continuous} if there is a dissection #{\mathcal{D} = \lbrace a = x_0, x_1, \dots, x_n = b\rbrace } such that}
 
-\ul{
-\li{\strong{(1)} [(i)] #{f} is continuous on #{(x_{j-1}, x_j)} for all #{j};}
-\li{\strong{(2)} [(ii)] the one-sided limits #{\lim_{x \to x_{j-1}^+} f(x)} and #{\lim_{x \to x_j^-} f(x)} exist.}
+\ol{
+\li{#{f} is continuous on #{(x_{j-1}, x_j)} for all #{j};}
+\li{the one-sided limits #{\lim_{x \to x_{j-1}^+} f(x)} and #{\lim_{x \to x_j^-} f(x)} exist.}
 }

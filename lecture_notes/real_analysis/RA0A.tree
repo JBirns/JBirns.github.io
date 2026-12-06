@@ -20,9 +20,9 @@
 
 \p{Consider the following alternatives:}
 
-\ul{
-\li{\strong{(1)} [(1)] #{x_n \in [a_1, c]} for infinitely many values of #{n};}
-\li{\strong{(2)} [(2)] #{x_n \in [c, b_1]} for infinitely many values of #{n}.}
+\ol{
+\li{#{x_n \in [a_1, c]} for infinitely many values of #{n};}
+\li{#{x_n \in [c, b_1]} for infinitely many values of #{n}.}
 }
 
 \p{(1) and (2) could both hold at the same time. But if (1) holds, we set #{a_2 = a_1} and #{b_2 = c}. If (1) fails, then (2) must hold, and we set #{a_2 = c}, #{b_2 = b_1}.}

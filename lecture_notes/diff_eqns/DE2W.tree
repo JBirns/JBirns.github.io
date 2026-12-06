@@ -17,7 +17,7 @@
 
 \transclude{DE30}
 
-\p{There is no guarantee that we obtain two linearly independent solutions in case (ii). The method may fail completely for irregular singular points.}
+\p{There is no guarantee that we obtain two linearly independent solutions in case (2). The method may fail completely for irregular singular points.}
 
 \transclude{DE31}
 

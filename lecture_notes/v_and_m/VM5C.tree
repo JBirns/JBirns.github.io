@@ -1,0 +1,25 @@
+\title{Jordan normal form for #{2 \times 2} matrices}
+\taxon{Proposition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Any #{2 \times 2} complex matrix #{A} is similar to one of the following:}
+
+\ol{
+\li{#{A' = \begin{pmatrix} \lambda_1 & 0 \\ 0 & \lambda_2 \end{pmatrix}} with #{\lambda_1 \ne \lambda_2}, so #{\chi_A(t) = (t - \lambda_1)(t - \lambda_2)};}
+\li{#{A' = \begin{pmatrix} \lambda & 0 \\ 0 & \lambda \end{pmatrix}}, with #{\chi_A(t) = (t - \lambda)^2};}
+\li{#{A' = \begin{pmatrix} \lambda & 1 \\ 0 & \lambda \end{pmatrix}}, with #{\chi_A(t) = (t - \lambda)^2}.}
+}
+
+\proof{
+\p{#{\chi_A(t)} has 2 roots over #{\mathbb{C}}.}
+
+\p{(1) For distinct roots/eigenvalues #{\lambda_1, \lambda_2}, we have #{M_1 = m_1 = M_2 = m_2 = 1}, and the eigenvectors #{\mathbf{v}_1, \mathbf{v}_2} provide a basis. Hence #{A' = P^{-1}AP} where the eigenvectors are the columns of #{P}.}
+
+\p{(2) For a repeated root/eigenvalue #{\lambda}, if #{M_\lambda = m_\lambda = 2}, then the same argument applies.}
+
+\p{(3) For a repeated root/eigenvalue #{\lambda} with #{M_\lambda = 2}, #{m_\lambda = 1}, let #{\mathbf{v}} be an eigenvector for #{\lambda} and #{\mathbf{w}} any linearly independent vector. Then #{A\mathbf{v} = \lambda\mathbf{v}} and #{A\mathbf{w} = \alpha\mathbf{v} + \beta\mathbf{w}}, say. The matrix of the map with respect to the basis #{\lbrace \mathbf{v}, \mathbf{w}\rbrace } is #{\begin{pmatrix} \lambda & \alpha \\ 0 & \beta \end{pmatrix}}. But #{\beta = \lambda} (otherwise case (1)) and #{\alpha \ne 0} (otherwise case (2)). Now set #{\mathbf{u} = \alpha\mathbf{v}} and note #{A\mathbf{u} = \lambda\mathbf{u}} and #{A\mathbf{w} = \mathbf{u} + \lambda\mathbf{w}}, so with respect to the basis #{\lbrace \mathbf{u}, \mathbf{w}\rbrace } the matrix is}
+
+##{A' = \begin{pmatrix} \lambda & 1 \\ 0 & \lambda \end{pmatrix}.}
+}

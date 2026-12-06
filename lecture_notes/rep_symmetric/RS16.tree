@@ -6,7 +6,7 @@
 
 \p{#{L(G)}, the regular representation:}
 
-\ul{
-\li{\strong{(i)} every irrep of #{G} appears as a summand, #{\dim(V)} many times;}
-\li{\strong{(ii)} #{\sum d_\rho^2 = |G|}, #{d_\rho = \dim((V, \rho))}. In the case #{G = S_n} this actually becomes the RSK correspondence.}
+\ol{
+\li{every irrep of #{G} appears as a summand, #{\dim(V)} many times;}
+\li{#{\sum d_\rho^2 = |G|}, #{d_\rho = \dim((V, \rho))}. In the case #{G = S_n} this actually becomes the RSK correspondence.}
 }

@@ -13,11 +13,11 @@
 \proof{
 \p{Let #{\lbrace \varepsilon_1, \ldots, \varepsilon_n\rbrace } be defined by (#{*}).}
 
-\ul{
-\li{\p{\strong{1.} #{(\varepsilon_1, \ldots, \varepsilon_n)} is free. Indeed, if #{\sum_{j=1}^n \lambda_j\varepsilon_j = 0} then for each #{i},}
+\ol{
+\li{\p{#{(\varepsilon_1, \ldots, \varepsilon_n)} is free. Indeed, if #{\sum_{j=1}^n \lambda_j\varepsilon_j = 0} then for each #{i},}
 ##{\sum_{j=1}^n \lambda_j\underbrace{\varepsilon_j(e_i)}_{\delta_{ij}} = 0 \implies \lambda_i = 0,}
 \p{so the family is free.}}
-\li{\p{\strong{2.} #{(\varepsilon_1, \ldots, \varepsilon_n)} generates #{V^*}. Pick #{\alpha \in V^*}; then for #{x = \sum_{j=1}^n \lambda_je_j \in V},}
+\li{\p{#{(\varepsilon_1, \ldots, \varepsilon_n)} generates #{V^*}. Pick #{\alpha \in V^*}; then for #{x = \sum_{j=1}^n \lambda_je_j \in V},}
 ##{\alpha(x) = \alpha\Big( \sum_{j=1}^n \lambda_je_j \Big) = \sum_{j=1}^n \lambda_j\alpha(e_j).
  \qquad (\dagger)}
 \p{On the other hand, consider the linear form #{\sum_{j=1}^n \underbrace{\alpha(e_j)}_{\in F}\varepsilon_j \in V^*}. Then}

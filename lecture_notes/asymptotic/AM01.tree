@@ -14,10 +14,10 @@
 
 \p{These are the 3 main applications:}
 
-\ul{
-\li{\strong{(i)} approximating tricky integrals;}
-\li{\strong{(ii)} regular singular points in ODEs;}
-\li{\strong{(iii)} the WKBJ method.}
+\ol{
+\li{approximating tricky integrals;}
+\li{regular singular points in ODEs;}
+\li{the WKBJ method.}
 }
 
 \ul{

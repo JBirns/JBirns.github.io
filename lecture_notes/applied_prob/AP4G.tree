@@ -4,7 +4,7 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(1)} In fact, #{L = \lambda W} holds only assuming that the limits in (b) and (c) exist and #{X_t/t \to 0} a.s. (then (a) holds, the limit is deterministic and #{L = \lambda W}).}
-\li{\strong{(2)} This theorem is surprisingly general: no assumption on the inter-arrival distribution, the service distribution, the number of servers, or the order in which they are served.}
+\ol{
+\li{In fact, #{L = \lambda W} holds only assuming that the limits in (b) and (c) exist and #{X_t/t \to 0} a.s. (then (a) holds, the limit is deterministic and #{L = \lambda W}).}
+\li{This theorem is surprisingly general: no assumption on the inter-arrival distribution, the service distribution, the number of servers, or the order in which they are served.}
 }

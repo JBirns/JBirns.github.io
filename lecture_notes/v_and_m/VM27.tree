@@ -1,0 +1,22 @@
+\title{Inner product on #{\mathbb{C}^n}}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The inner product or scalar product on #{\mathbb{C}^n} is defined by}
+
+##{(\mathbf{z}, \mathbf{w}) = \sum_j \bar{z}_jw_j = \bar{z}_1w_1 + \dots + \bar{z}_nw_n.}
+
+\p{It has the properties:}
+
+\ol{
+\li{\em{hermitian}: #{(\mathbf{w}, \mathbf{z}) = \overline{(\mathbf{z}, \mathbf{w})}};}
+\li{\p{\em{linear/anti-linear}:}
+##{(\mathbf{z}, \lambda\mathbf{w} + \lambda'\mathbf{w}') = \lambda(\mathbf{z}, \mathbf{w}) + \lambda'(\mathbf{z}, \mathbf{w}'), \qquad (\mu\mathbf{z} + \mu'\mathbf{z}', \mathbf{w}) = \bar{\mu}(\mathbf{z}, \mathbf{w}) + \bar{\mu}'(\mathbf{z}', \mathbf{w});}}
+\li{\em{positive definite}: #{(\mathbf{z}, \mathbf{z}) = \sum_j |z_j|^2} is real and #{\ge 0}, and #{= 0 \iff \mathbf{z} = \mathbf{0}}.}
+}
+
+\p{This defines the \em{length} or \em{norm} of #{\mathbf{z}} to be #{|\mathbf{z}| \ge 0} with #{|\mathbf{z}|^2 = (\mathbf{z}, \mathbf{z})}.}
+
+\p{We define #{\mathbf{z}, \mathbf{w} \in \mathbb{C}^n} to be \em{orthogonal} if #{(\mathbf{z}, \mathbf{w}) = 0}. Note the standard basis #{\lbrace \mathbf{e}_j\rbrace } for #{\mathbb{C}^n} (\ref{VM26}) is orthonormal: #{(\mathbf{e}_i, \mathbf{e}_j) = \delta_{ij}}. Also, if #{\mathbf{z}_1, \mathbf{z}_2, \dots, \mathbf{z}_k} are non-zero and orthogonal in the sense above, then they are linearly independent over #{\mathbb{C}} (same argument as in the real case, \ref{VM1Y}).}

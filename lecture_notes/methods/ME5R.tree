@@ -21,8 +21,8 @@
 
 \p{Two boundary or initial data are required to determine #{A}, #{B}.}
 
-\ul{
-\li{\p{\strong{(i)} [(a)] \em{Boundary conditions} (b.c.s): solve (2.4) on #{a < x < b} given #{y} at #{x = a, b} (\em{Dirichlet}), or specify #{y'} at #{x = a, b} (\em{Neumann}), or mixed #{y + ky'} etc. Homogeneous b.c.s are often assumed, #{y(a) = y(b) = 0}, which admit the trivial solution #{y \equiv 0}. This can be achieved by adding the complementary function (2.3):}
+\ol{
+\li{\p{\em{Boundary conditions} (b.c.s): solve (2.4) on #{a < x < b} given #{y} at #{x = a, b} (\em{Dirichlet}), or specify #{y'} at #{x = a, b} (\em{Neumann}), or mixed #{y + ky'} etc. Homogeneous b.c.s are often assumed, #{y(a) = y(b) = 0}, which admit the trivial solution #{y \equiv 0}. This can be achieved by adding the complementary function (2.3):}
 ##{\tilde y = y + Ay_1 + By_2 \quad\text{s.t.}\quad \tilde y(a) = \tilde y(b) = 0.}}
-\li{\strong{(ii)} [(b)] \em{Initial conditions}: solve (2.4) for #{x \ge a} given #{y}, #{y'} at #{x = a}.}
+\li{\em{Initial conditions}: solve (2.4) for #{x \ge a} given #{y}, #{y'} at #{x = a}.}
 }

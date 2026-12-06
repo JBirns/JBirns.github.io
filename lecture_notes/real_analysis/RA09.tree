@@ -13,4 +13,4 @@
 \fill (-0.4,-0.5) circle (1.5pt) node[right] {$a_n$};
 \end{tikzpicture}}
 
-\p{The first six parts of \ref{RA07} hold in the same way over #{\mathbb{C}}. Part (vii) does not make sense over #{\mathbb{C}}, since it uses the order of #{\mathbb{R}}.}
+\p{The first six parts of \ref{RA07} hold in the same way over #{\mathbb{C}}. Part (7) does not make sense over #{\mathbb{C}}, since it uses the order of #{\mathbb{R}}.}

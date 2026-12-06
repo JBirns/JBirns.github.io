@@ -4,11 +4,11 @@
 \author{JB00}
 \import{macros}
 
-\ul{
-\li{\strong{(i)} Obtain a linear PDE for the system (with b.c.s and i.c.s).}
-\li{\strong{(ii)} Separate variables to yield uncoupled ODEs.}
-\li{\strong{(iii)} Impose homogeneous b.c.s to find eigenvalues and eigenfunctions.}
-\li{\strong{(iv)} Use these eigenvalues (constants of separation) to find eigenfunctions in the other variables.}
-\li{\strong{(v)} Sum over the products of separable variables to find the general series solution.}
-\li{\strong{(vi)} Determine coefficients for the series using the initial conditions.}
+\ol{
+\li{Obtain a linear PDE for the system (with b.c.s and i.c.s).}
+\li{Separate variables to yield uncoupled ODEs.}
+\li{Impose homogeneous b.c.s to find eigenvalues and eigenfunctions.}
+\li{Use these eigenvalues (constants of separation) to find eigenfunctions in the other variables.}
+\li{Sum over the products of separable variables to find the general series solution.}
+\li{Determine coefficients for the series using the initial conditions.}
 }

@@ -1,0 +1,18 @@
+\title{Basis}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For a vector space #{V}, a \em{basis} is a set #{\mathcal{B} = \lbrace \mathbf{e}_1, \dots, \mathbf{e}_n\rbrace } such that}
+
+\ol{
+\li{#{\mathcal{B}} spans #{V}, i.e. any #{\mathbf{v} \in V} can be written #{\mathbf{v} = \sum_{i=1}^n v_i\mathbf{e}_i};}
+\li{#{\mathcal{B}} is linearly independent.}
+}
+
+\p{Given (2), the coefficients #{v_i} in (1) are unique, since}
+
+##{\sum_i v_i\mathbf{e}_i = \sum_i v_i'\mathbf{e}_i \implies \sum_i (v_i - v_i')\mathbf{e}_i = \mathbf{0} \implies v_i = v_i'.}
+
+\p{The #{v_i} are the \em{components} of #{\mathbf{v}} with respect to #{\mathcal{B}}.}

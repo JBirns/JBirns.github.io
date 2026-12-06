@@ -1,0 +1,23 @@
+\title{Scalar multiplication}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Given #{\mathbf{a}}, the position vector of #{A}, and a scalar #{\lambda \in \mathbb{R}}, #{\lambda\mathbf{a}} is the position vector of the point #{A'} on the line #{OA} with}
+
+##{|\lambda\mathbf{a}| = |\overrightarrow{OA'}| = |\lambda||\mathbf{a}|,}
+
+\p{on the same side of #{O} as #{A} if #{\lambda > 0} and on the opposite side if #{\lambda < 0}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[dashed] (-2.4,-0.9) -- (3.2,1.2);
+\fill (0,0) circle (1.2pt) node[below] {$O$};
+\draw[->, thick] (0,0) -- (1.2,0.45) node[above] {$A$};
+\node[below] at (0.7,0.2) {$\mathbf{a}$};
+\draw[->] (0,0) -- (2.8,1.05) node[above] {$A'$};
+\node[below right] at (2.2,0.8) {$\lambda\mathbf{a},\ \lambda > 0$};
+\draw[->] (0,0) -- (-2.1,-0.79) node[below] {$\lambda\mathbf{a},\ \lambda < 0$};
+\end{tikzpicture}}
+
+\p{We say #{\mathbf{a}} and #{\mathbf{b}} are \em{parallel}, #{\mathbf{a} \parallel \mathbf{b}}, if #{\mathbf{a} = \lambda\mathbf{b}} or #{\mathbf{b} = \lambda\mathbf{a}}. The definition allows #{\lambda < 0}, and #{\lambda = 0}, so #{\mathbf{a} \parallel \mathbf{0}} for any #{\mathbf{a}}.}

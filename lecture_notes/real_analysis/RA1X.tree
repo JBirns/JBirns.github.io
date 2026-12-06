@@ -4,6 +4,6 @@
 \author{JB00}
 \import{macros}
 
-\p{From (iii) and (iv) we get}
+\p{From (3) and (4) we get}
 
 ##{\left(\frac{f(x)}{g(x)}\right)' = \frac{f'(x)g(x) - f(x)g'(x)}{[g(x)]^2}.}

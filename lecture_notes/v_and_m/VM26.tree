@@ -1,0 +1,11 @@
+\title{Real versus complex dimension}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The distinction matters. For example, take #{\mathbf{z} = (z_1, \dots, z_n) \in \mathbb{C}^n} with #{z_j = x_j + iy_j}, #{x_j, y_j \in \mathbb{R}}. Then}
+
+##{\mathbf{z} = \sum_j x_j\mathbf{e}_j + \sum_j y_j\mathbf{f}_j,}
+
+\p{a real linear combination, where #{\mathbf{e}_j = (0, \dots, 1, \dots, 0)} and #{\mathbf{f}_j = (0, \dots, i, \dots, 0)} (in the #{j}-th position). So #{\lbrace \mathbf{e}_1, \dots, \mathbf{e}_n, \mathbf{f}_1, \dots, \mathbf{f}_n\rbrace } is a basis for #{\mathbb{C}^n} as a \em{real} vector space, and the real dimension is #{2n}. But #{\mathbf{z} = \sum_j z_j\mathbf{e}_j}, and #{\lbrace \mathbf{e}_1, \dots, \mathbf{e}_n\rbrace } is a basis for #{\mathbb{C}^n} as a \em{complex} vector space: dimension #{n} (over #{\mathbb{C}}).}

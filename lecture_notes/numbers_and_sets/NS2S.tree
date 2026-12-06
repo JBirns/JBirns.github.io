@@ -6,13 +6,13 @@
 
 \p{The \em{real numbers}, written #{\mathbb{R}}, are a set with elements #{0} and #{1} (#{0 \ne 1}), equipped with two operations #{+} and #{\cdot}, and an ordering #{<}, such that}
 
-\ul{
-\li{\strong{(1)} #{+} is commutative and associative with identity #{0}, and every #{x} has an inverse under addition;}
-\li{\strong{(2)} #{\cdot} is commutative and associative with identity #{1}, and every #{x \ne 0} has an inverse under #{\cdot};}
-\li{\strong{(3)} #{\cdot} is distributive over #{+}, that is, #{\forall a, b, c \in \mathbb{R}}, #{a \cdot (b + c) = a \cdot b + a \cdot c};}
-\li{\strong{(4)} #{\forall a, b}, exactly one of the following holds: #{a < b} or #{a = b} or #{b < a}; and #{\forall a, b, c}, #{a < b} and #{b < c \implies a < c};}
-\li{\strong{(5)} #{\forall a, b, c}: #{a < b \implies a + c < b + c}, and #{a < b \implies ac < bc} if #{c > 0};}
-\li{\strong{(6)} given any set #{S} of reals that is non-empty and bounded above, #{S} has a least upper bound.}
+\ol{
+\li{#{+} is commutative and associative with identity #{0}, and every #{x} has an inverse under addition;}
+\li{#{\cdot} is commutative and associative with identity #{1}, and every #{x \ne 0} has an inverse under #{\cdot};}
+\li{#{\cdot} is distributive over #{+}, that is, #{\forall a, b, c \in \mathbb{R}}, #{a \cdot (b + c) = a \cdot b + a \cdot c};}
+\li{#{\forall a, b}, exactly one of the following holds: #{a < b} or #{a = b} or #{b < a}; and #{\forall a, b, c}, #{a < b} and #{b < c \implies a < c};}
+\li{#{\forall a, b, c}: #{a < b \implies a + c < b + c}, and #{a < b \implies ac < bc} if #{c > 0};}
+\li{given any set #{S} of reals that is non-empty and bounded above, #{S} has a least upper bound.}
 }
 
 \p{(1)–(5) hold for #{\mathbb{Q}} and make #{\mathbb{R}} an \em{ordered field}. (6) is known as the \em{least upper bound axiom}.}

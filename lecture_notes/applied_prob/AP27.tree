@@ -6,24 +6,24 @@
 
 \p{Let #{X \sim \operatorname{Markov}(Q)} be irreducible. Then the following are equivalent:}
 
-\ul{
-\li{\strong{(1)} [(a)] every state is positive recurrent;}
-\li{\strong{(2)} [(b)] some state is positive recurrent;}
-\li{\strong{(3)} [(c)] #{X} is non-explosive (i.e. #{\mathbb{P}(\zeta = \infty) = 1}) and has an invariant distribution.}
+\ol{
+\li{every state is positive recurrent;}
+\li{some state is positive recurrent;}
+\li{#{X} is non-explosive (i.e. #{\mathbb{P}(\zeta = \infty) = 1}) and has an invariant distribution.}
 }
 
-\p{When (c) holds, the invariant distribution is given by #{\lambda(x) = \frac{1}{q_xm_x}} for all #{x}.}
+\p{When (3) holds, the invariant distribution is given by #{\lambda(x) = \frac{1}{q_xm_x}} for all #{x}.}
 
 \proof{
-\p{(a) #{\implies} (b): trivial.}
+\p{(1) #{\implies} (2): trivial.}
 
-\p{(b) #{\implies} (c): Let #{x} be positive recurrent. By irreducibility, all states are recurrent, so #{Y} is recurrent, so #{X} is non-explosive, i.e. #{\mathbb{P}(\zeta = \infty) = 1}. As #{Y} is recurrent, #{\nu^x} is invariant for #{Y}, and hence #{\mu^x} is invariant for #{X} (\ref{AP23} and \ref{AP28}). We have to show it is normalisable. Now}
+\p{(2) #{\implies} (3): Let #{x} be positive recurrent. By irreducibility, all states are recurrent, so #{Y} is recurrent, so #{X} is non-explosive, i.e. #{\mathbb{P}(\zeta = \infty) = 1}. As #{Y} is recurrent, #{\nu^x} is invariant for #{Y}, and hence #{\mu^x} is invariant for #{X} (\ref{AP23} and \ref{AP28}). We have to show it is normalisable. Now}
 
 ##{\sum_y\mu^x(y) = \sum_y\mathbb{E}_x\Big[\int_0^{T_x}\mathbf{1}(X_s = y)\,ds\Big] = \mathbb{E}_x\Big[\int_0^{T_x}\underbrace{\sum_y\mathbf{1}(X_s = y)}_{=1}\,ds\Big] = \mathbb{E}_xT_x < \infty,}
 
 \p{as #{X} is non-explosive so #{X_s \in I} for all #{s}, and as #{x} is positive recurrent.}
 
-\p{(c) #{\implies} (a): by “#{\mu_x = \lambda_xq_x} is invariant for the jump chain”, #{\beta(y) = \lambda(y)q_y} for all #{y} is an invariant measure for #{Y}. Since #{\sum\lambda(y) = 1}, we have #{\lambda(x) > 0} for some #{x}. By irreducibility of #{X} (and hence #{Y}), for any #{y \in I} we have #{x \to y}, i.e. there exists #{n > 0} such that #{\tilde p_{xy}(n) > 0}. But #{\beta\tilde P^n = \beta}, so}
+\p{(3) #{\implies} (1): by “#{\mu_x = \lambda_xq_x} is invariant for the jump chain”, #{\beta(y) = \lambda(y)q_y} for all #{y} is an invariant measure for #{Y}. Since #{\sum\lambda(y) = 1}, we have #{\lambda(x) > 0} for some #{x}. By irreducibility of #{X} (and hence #{Y}), for any #{y \in I} we have #{x \to y}, i.e. there exists #{n > 0} such that #{\tilde p_{xy}(n) > 0}. But #{\beta\tilde P^n = \beta}, so}
 
 ##{\beta_y = \sum_z\beta_z\tilde p_{zy}(n) \ge \beta_x\tilde p_{xy}(n) = \underbrace{\lambda(x)}_{>0}\underbrace{q_x}_{>0}\underbrace{\tilde p_{xy}(n)}_{>0} > 0,}
 

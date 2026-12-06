@@ -1,0 +1,7 @@
+\title{Properties of the determinant}
+\taxon{Remark}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\det M} is a function of the rows or columns of #{M} that is (1) multilinear, (2) totally antisymmetric (or alternating), and (3) has #{\det I = 1}.}

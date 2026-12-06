@@ -1,0 +1,20 @@
+\title{Lines}
+\taxon{Definition}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\em{(16/10/21.)} A general point on a line through #{\mathbf{a}} with direction #{\mathbf{u} \ne \mathbf{0}} has position vector}
+
+##{\mathbf{r} = \mathbf{a} + \lambda\mathbf{u}, \quad \lambda \in \mathbb{R} \quad \text{(parametric form)}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (-0.5,0.3) -- (4,1.8);
+\fill (1,0.8) circle (1.2pt);
+\fill (2,-1) circle (1.2pt) node[below] {$O$};
+\draw[->] (2,-1) -- (1,0.8) node[midway, left] {$\mathbf{a}$};
+\draw[->] (2,-1) -- (3.2,1.53) node[midway, right] {$\mathbf{r}$};
+\draw[->, thick] (1,0.8) -- (3.2,1.53) node[midway, above] {$\lambda\mathbf{u}$};
+\end{tikzpicture}}
+
+\p{An alternative form without the parameter #{\lambda} is obtained by crossing with #{\mathbf{u}}: #{\mathbf{u} \wedge \mathbf{r} = \mathbf{u} \wedge \mathbf{a}}. Conversely, #{\mathbf{u} \wedge (\mathbf{r} - \mathbf{a}) = \mathbf{0}} holds if and only if #{\mathbf{r} - \mathbf{a} = \lambda\mathbf{u}} for some #{\lambda}.}

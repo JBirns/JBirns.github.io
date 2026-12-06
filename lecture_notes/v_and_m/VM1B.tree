@@ -1,0 +1,11 @@
+\title{Solving #{\mathbf{u} \wedge \mathbf{r} = \mathbf{c}}}
+\taxon{Example}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Now consider #{\mathbf{u} \wedge \mathbf{r} = \mathbf{c}}, where #{\mathbf{u}}, #{\mathbf{c}} are given vectors with #{\mathbf{u} \ne \mathbf{0}}. Note #{\mathbf{u} \cdot (\mathbf{u} \wedge \mathbf{r}) = 0 = \mathbf{u} \cdot \mathbf{c}}. If #{\mathbf{u} \cdot \mathbf{c} \ne 0} then we have a contradiction, i.e. there are no solutions. If #{\mathbf{u} \cdot \mathbf{c} = 0}, try a particular solution by considering}
+
+##{\mathbf{u} \wedge (\mathbf{u} \wedge \mathbf{c}) = (\mathbf{u} \cdot \mathbf{c})\mathbf{u} - (\mathbf{u} \cdot \mathbf{u})\mathbf{c} = -|\mathbf{u}|^2\mathbf{c}.}
+
+\p{Hence #{\mathbf{a} = -\frac{1}{|\mathbf{u}|^2}(\mathbf{u} \wedge \mathbf{c})} is a solution. The general solution (arguing as before) is #{\mathbf{r} = \mathbf{a} + \lambda\mathbf{u}}.}

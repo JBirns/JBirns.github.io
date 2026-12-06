@@ -10,7 +10,7 @@
 
 \p{where}
 
-\ul{
-\li{\strong{(i)} #{\bar{A} = [\alpha|_Y]_{\mathcal{B}',\mathcal{C}'}}, with #{\alpha|_Y} the restriction of #{\alpha} to #{Y};}
-\li{\strong{(ii)} #{\alpha} induces the well-defined map #{\bar{\alpha} \colon V/Y \to W/Z}, #{v + Y \mapsto \alpha(v) + Z}, and #{[\bar{\alpha}]_{\mathcal{B}'',\mathcal{C}''} = \bar{C}}.}
+\ol{
+\li{#{\bar{A} = [\alpha|_Y]_{\mathcal{B}',\mathcal{C}'}}, with #{\alpha|_Y} the restriction of #{\alpha} to #{Y};}
+\li{#{\alpha} induces the well-defined map #{\bar{\alpha} \colon V/Y \to W/Z}, #{v + Y \mapsto \alpha(v) + Z}, and #{[\bar{\alpha}]_{\mathcal{B}'',\mathcal{C}''} = \bar{C}}.}
 }

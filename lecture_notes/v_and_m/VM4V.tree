@@ -1,0 +1,29 @@
+\title{Eigenvalues and eigenvectors of hermitian matrices}
+\taxon{Theorem}
+\date{2021-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For a matrix #{A} (#{n \times n}) that is hermitian:}
+
+\ol{
+\li{every eigenvalue #{\lambda} is real;}
+\li{eigenvectors #{\mathbf{v}}, #{\mathbf{w}} with distinct eigenvalues #{\lambda}, #{\mu} respectively (#{\lambda \ne \mu}) are orthogonal: #{\mathbf{v}^\dagger\mathbf{w} = 0};}
+\li{if #{A} is real and symmetric, then for each #{\lambda} in (1) we can choose a real eigenvector #{\mathbf{v}}, and (2) becomes #{\mathbf{v}^T\mathbf{w} = \mathbf{v} \cdot \mathbf{w} = 0}.}
+}
+
+\proof{
+\p{(1) For #{\mathbf{v}} an eigenvector with eigenvalue #{\lambda},}
+
+##{\mathbf{v}^\dagger(A\mathbf{v}) = (A\mathbf{v})^\dagger\mathbf{v} \implies \mathbf{v}^\dagger\lambda\mathbf{v} = (\lambda\mathbf{v})^\dagger\mathbf{v} \implies \lambda\mathbf{v}^\dagger\mathbf{v} = \bar{\lambda}\mathbf{v}^\dagger\mathbf{v}.}
+
+\p{But #{\mathbf{v} \ne \mathbf{0}}, so #{\mathbf{v}^\dagger\mathbf{v} \ne 0} and #{\lambda = \bar{\lambda}}.}
+
+\p{(2)}
+
+##{\mathbf{v}^\dagger(A\mathbf{w}) = (A\mathbf{v})^\dagger\mathbf{w} \implies \mathbf{v}^\dagger(\mu\mathbf{w}) = (\lambda\mathbf{v})^\dagger\mathbf{w} \implies \mu\mathbf{v}^\dagger\mathbf{w} = \bar{\lambda}\mathbf{v}^\dagger\mathbf{w} = \lambda\mathbf{v}^\dagger\mathbf{w}}
+
+\p{(from (1)). But #{\mu \ne \lambda}, so #{\mathbf{v}^\dagger\mathbf{w} = 0}.}
+
+\p{(3) Given #{A\mathbf{v} = \lambda\mathbf{v}} with #{\mathbf{v} \in \mathbb{C}^n} and #{A}, #{\lambda} real, let #{\mathbf{v} = \mathbf{u} + i\mathbf{u}'} with #{\mathbf{u}, \mathbf{u}' \in \mathbb{R}^n}. Then #{A\mathbf{u} = \lambda\mathbf{u}} and #{A\mathbf{u}' = \lambda\mathbf{u}'}. But #{\mathbf{v} \ne \mathbf{0}} implies one of #{\mathbf{u}}, #{\mathbf{u}'} is non-zero, so there is at least one real eigenvector.}
+}
