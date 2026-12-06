@@ -1,0 +1,21 @@
+\title{Mean value theorem for integrals}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f, g\colon [a, b] \to \mathbb{R}} be continuous with #{g(x) \ne 0} for all #{x \in (a, b)}. Then there exists #{c \in (a, b)} such that}
+
+##{\int_a^b f(x)g(x)\,dx = f(c)\int_a^b g(x)\,dx.}
+
+\proof{
+\p{We use Cauchy’s MVT (\ref{RA29}) with}
+
+##{F(x) = \int_a^x fg, \qquad G(x) = \int_a^x g.}
+
+\p{There exists #{c \in (a, b)} such that #{(F(b) - F(a))G'(c) = F'(c)(G(b) - G(a))}, i.e. by the FTC}
+
+##{\left(\int_a^b fg\right)g(c) = f(c)g(c)\int_a^b g,}
+
+\p{so #{\int_a^b fg = f(c)\int_a^b g} since #{g(c) \ne 0}.}
+}

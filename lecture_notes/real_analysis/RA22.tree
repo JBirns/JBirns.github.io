@@ -1,0 +1,17 @@
+\title{Mean value theorem}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f\colon [a, b] \to \mathbb{R}} be a continuous function which is differentiable on #{(a, b)}. Then there exists #{c \in (a, b)} such that}
+
+##{f(b) - f(a) = f'(c)(b - a).}
+
+\proof{
+\p{Write #{\phi(x) = f(x) - kx}, and choose #{k} such that #{\phi(a) = \phi(b)}, i.e. #{f(b) - bk = f(a) - ak}, i.e.}
+
+##{k = \frac{f(b) - f(a)}{b - a}.}
+
+\p{By Rolle’s theorem applied to #{\phi}, there exists #{c \in (a, b)} such that #{\phi'(c) = 0}, i.e. #{f'(c) = k}.}
+}

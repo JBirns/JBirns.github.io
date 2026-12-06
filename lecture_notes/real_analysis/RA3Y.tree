@@ -1,0 +1,9 @@
+\title{Orientation convention}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{a > b}, then #{\int_a^b f = -\int_b^a f}. If #{a = b}, we agree that its value is #{0}. With this convention, if #{|f| \le K}, then}
+
+##{\left|\int_a^b f\right| \le K|b - a|.}

@@ -1,0 +1,9 @@
+\title{Real powers}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For #{\alpha \in \mathbb{R}} and #{x > 0}, define}
+
+##{r_\alpha(x) := e(\alpha\,\ell(x)).}

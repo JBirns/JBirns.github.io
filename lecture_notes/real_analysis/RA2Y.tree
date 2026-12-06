@@ -1,0 +1,21 @@
+\title{Properties of the logarithm}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\strong{(1)} [(i)] #{\ell\colon (0, \infty) \to \mathbb{R}} is a bijection, with #{\ell(e(x)) = x} for all #{x \in \mathbb{R}} and #{e(\ell(t)) = t} for all #{t \in (0, \infty)}.}
+\li{\strong{(2)} [(ii)] #{\ell} is differentiable and #{\ell'(t) = \frac{1}{t}}.}
+\li{\strong{(3)} [(iii)] #{\ell(xy) = \ell(x) + \ell(y)} for all #{x, y \in (0, \infty)}.}
+}
+
+\proof{
+\p{(i) Obvious from the definition of #{\ell}.}
+
+\p{(ii) By the inverse rule (\ref{RA26}), #{\ell} is differentiable and}
+
+##{\ell'(t) = \frac{1}{e(\ell(t))} = \frac{1}{t}.}
+
+\p{(iii) From IA Groups: if #{e} is an isomorphism, so is its inverse.}
+}

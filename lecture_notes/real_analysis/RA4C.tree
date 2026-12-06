@@ -1,0 +1,11 @@
+\title{#{\int_1^\infty x^{-k}\,dx}}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\int_1^\infty \frac{dx}{x^k}} converges if and only if #{k > 1}. Indeed, if #{k \ne 1},}
+
+##{\int_1^R \frac{dx}{x^k} = \left[\frac{x^{1-k}}{1-k}\right]_1^R = \frac{R^{1-k} - 1}{1 - k},}
+
+\p{and as #{R \to \infty} this limit is finite if and only if #{k > 1}. If #{k = 1}, #{\int_1^R \frac{dx}{x} = \log R \to \infty}.}

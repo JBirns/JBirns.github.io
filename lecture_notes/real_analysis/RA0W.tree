@@ -1,0 +1,23 @@
+\title{Alternating series test}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{a_n} decreases and tends to #{0} as #{n \to \infty}, then the series #{\sum_{n=1}^\infty (-1)^{n+1} a_n} converges.}
+
+\proof{
+\p{Let #{S_n = a_1 - a_2 + \dots + (-1)^{n+1} a_n}. Then}
+
+##{S_{2n} = (a_1 - a_2) + (a_3 - a_4) + \dots + \underbrace{(a_{2n-1} - a_{2n})}_{\ge 0} \ge S_{2n-2},}
+
+\p{and}
+
+##{S_{2n} = a_1 - (a_2 - a_3) - (a_4 - a_5) - \dots - (a_{2n-2} - a_{2n-1}) - a_{2n} \le a_1.}
+
+\p{So #{S_{2n}} is increasing and bounded above, hence #{S_{2n} \to S}. Also}
+
+##{S_{2n+1} = S_{2n} + a_{2n+1} \to S + 0 = S.}
+
+\p{This implies that #{S_n} converges to #{S}: given #{\varepsilon > 0}, there exists #{N_1} such that #{|S_{2n} - S| < \varepsilon} for all #{n \ge N_1}, and there exists #{N_2} such that #{|S_{2n+1} - S| < \varepsilon} for all #{n \ge N_2}. Take #{N = 2\max\lbrace N_1, N_2\rbrace  + 1}. Then if #{k \ge N}, #{|S_k - S| < \varepsilon}, so #{S_k \to S}.}
+}

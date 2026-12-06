@@ -1,0 +1,17 @@
+\title{#{1/n \to 0}}
+\taxon{Lemma}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\dfrac{1}{n} \to 0} as #{n \to \infty}.}
+
+\proof{
+\p{The sequence #{1/n} is decreasing and bounded below (by #{0}), so by the fundamental axiom it has a limit #{a}.}
+
+\p{\em{Claim:} #{a = 0}. By \ref{RA07}(v),}
+
+##{\frac{1}{2n} = \frac{1}{2} \times \frac{1}{n} \to \frac{a}{2}.}
+
+\p{But #{\frac{1}{2n}} is also a subsequence of #{\frac{1}{n}}, so by \ref{RA07}(ii), #{\frac{1}{2n} \to a}. By uniqueness of the limit, \ref{RA07}(i), we have #{a = \frac{a}{2}}, so #{a = 0}.}
+}

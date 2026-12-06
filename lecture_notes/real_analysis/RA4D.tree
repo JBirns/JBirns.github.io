@@ -1,0 +1,26 @@
+\title{Unbounded integrands}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\frac{1}{\sqrt{x}}} is continuous on #{[\delta, 1]} for any #{\delta > 0}, and}
+
+##{\int_\delta^1 \frac{dx}{\sqrt{x}} = \left[2\sqrt{x}\right]_\delta^1 = 2 - 2\sqrt{\delta} \to 2 \quad \text{as } \delta \to 0.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-0.2,0) -- (3,0);
+\draw[->] (0,-0.2) -- (0,3.2);
+\draw[thick, domain=0.11:2, samples=60, smooth] plot (\x, {1/sqrt(\x)});
+\draw[dashed] (0,1) node[left] {$1$} -- (1,1) -- (1,0) node[below] {$1$};
+\end{tikzpicture}}
+
+\p{#{\frac{1}{\sqrt{x}}} is unbounded on #{\lparen 0, 1\rbrack }, but}
+
+##{\int_0^1 \frac{dx}{\sqrt{x}} = \lim_{\delta \to 0}\int_\delta^1 \frac{dx}{\sqrt{x}} = 2.}
+
+\p{Exercise: give a general definition for cases like this. On the other hand,}
+
+##{\int_0^1 \frac{dx}{x} = \lim_{\delta \to 0}\int_\delta^1 \frac{dx}{x} = \lim_{\delta \to 0}[\log x]_\delta^1 = \lim_{\delta \to 0}(\log 1 - \log\delta)}
+
+\p{does not exist.}

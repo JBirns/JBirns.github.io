@@ -1,0 +1,51 @@
+\title{Lebesgue’s criterion for Riemann integrability}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f\colon [a, b] \to \mathbb{R}} be bounded. Then #{f} is Riemann integrable if and only if the set of discontinuity points of #{f} has \em{measure zero}.}
+
+\proof{
+\p{\em{Sketch proof.} Let}
+
+##{D = \lbrace x \in [a, b] : f \text{ discontinuous at } x\rbrace  = \lbrace x : \omega_f(x) > 0\rbrace ,}
+
+##{N(\alpha) = \lbrace x : \omega_f(x) \ge \alpha\rbrace .}
+
+\p{Then #{D = \bigcup_{k=1}^\infty N(1/k)}.}
+
+\p{(#{\Rightarrow}) Required to prove: #{D} has measure zero. By \ref{RA4Q}(3) it suffices to show each #{N(\alpha)} has measure zero. Let #{\varepsilon > 0} be given. There exists #{\mathcal{D}} such that #{S(f, \mathcal{D}) - s(f, \mathcal{D}) < \frac{\varepsilon\alpha}{2}}, i.e.}
+
+##{\sum_{j=1}^n \omega_f([x_{j-1}, x_j])(x_j - x_{j-1}) < \frac{\varepsilon\alpha}{2}.}
+
+\p{Let #{F = \lbrace j : (x_{j-1}, x_j) \cap N(\alpha) \ne \varnothing\rbrace }. Then for each #{j \in F}, #{\omega_f([x_{j-1}, x_j]) \ge \alpha}, so}
+
+##{\alpha\sum_{j \in F}(x_j - x_{j-1}) \le \sum_{j \in F}\omega_f([x_{j-1}, x_j])(x_j - x_{j-1}) < \frac{\varepsilon\alpha}{2}, \quad \text{so} \quad \sum_{j \in F}(x_j - x_{j-1}) < \frac{\varepsilon}{2}.}
+
+\p{These intervals cover #{N(\alpha)} except for #{\lbrace x_0, x_1, \dots, x_n\rbrace }, but these can be covered by intervals of total length #{\frac{\varepsilon}{2}}. So #{N(\alpha)} can be covered by intervals of total length #{< \varepsilon}.}
+
+\p{(#{\Leftarrow}) Let #{\varepsilon > 0} be given. #{N(\varepsilon) \subseteq D}, so #{N(\varepsilon)} has measure zero. #{N(\varepsilon)} is closed and bounded, so (this requires a topological proof) it can be covered by finitely many open intervals #{U_1, \dots, U_m} of total length #{< \varepsilon}:}
+
+##{N(\varepsilon) \subseteq \bigcup_{i=1}^m U_i.}
+
+\p{Then #{K = [a, b] \setminus \bigcup_{i=1}^m U_i} is compact, so (again this requires proof) it can be covered by finitely many intervals #{J_j} such that #{\omega_f(J_j) < \varepsilon}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) -- (6,0);
+\draw (0.1,-0.2) -- (0,-0.2) -- (0,0.2) -- (0.1,0.2); \node[below] at (0,-0.25) {$a$};
+\draw (5.9,-0.2) -- (6,-0.2) -- (6,0.2) -- (5.9,0.2); \node[below] at (6,-0.25) {$b$};
+\draw (1.6,0.2) arc (120:240:0.23); \draw (2.4,-0.2) arc (-60:60:0.23); \node[above] at (2,0.2) {$U_1$};
+\draw (2.6,-0.2) -- (2.5,-0.2) -- (2.5,0.2) -- (2.6,0.2); \draw (3.5,-0.2) -- (3.6,-0.2) -- (3.6,0.2) -- (3.5,0.2); \node[above] at (3.05,0.2) {$J_1$};
+\draw (3.5,0.2) arc (120:240:0.23); \draw (4.3,-0.2) arc (-60:60:0.23);
+\end{tikzpicture}}
+
+\p{Now the intervals #{I_i} (coming from the #{U_i}) and #{J_j} give a dissection of #{[a, b]} such that, with #{|f| \le K},}
+
+##{\begin{aligned}
+\sum_{j=1}^n \omega_f([x_{j-1}, x_j])(x_j - x_{j-1}) &= \sum_{i=1}^m \underbrace{\omega_f(I_i)}_{\le 2K}\ell(I_i) + \sum_{j} \underbrace{\omega_f(J_j)}_{< \varepsilon}\ell(J_j) \\
+&\le 2K\sum_{i=1}^m \ell(I_i) + \varepsilon(b - a) \le 2K\varepsilon + \varepsilon(b - a).
+\end{aligned}}
+
+\p{Since #{\varepsilon} is arbitrary, #{f} is integrable by \ref{RA3P}.}
+}

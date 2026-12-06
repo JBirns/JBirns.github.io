@@ -1,0 +1,11 @@
+\title{L’Hôpital’s rule}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An application, “L’Hôpital’s rule”: by \ref{RA29},}
+
+##{\lim_{x \to 0} \frac{e^x - 1}{\sin x} = \lim_{x \to 0} \frac{e^x - e^0}{\sin x - \sin 0} = \lim_{x \to 0} \frac{e^t}{\cos t}, \quad t \in (0, x),}
+
+\p{and this equals #{1}, since #{x \to 0} implies #{t \to 0}.}

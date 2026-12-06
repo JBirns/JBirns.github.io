@@ -1,0 +1,23 @@
+\title{Rearranging absolutely convergent series}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{\sum_{n=1}^\infty a_n} is absolutely convergent, every series consisting of the same terms in any order (i.e. a rearrangement) has the same sum.}
+
+\proof{
+\p{We do the proof first for #{a_n \in \mathbb{R}}. Let #{\sum a_n'} be a rearrangement of #{\sum a_n}. Let}
+
+##{s_n = \sum_{j=1}^n a_j, \qquad t_n = \sum_{j=1}^n a_j', \qquad s = \sum_{j=1}^\infty a_j.}
+
+\p{Suppose first that #{a_n \ge 0}. Given #{n}, we can find #{q} such that #{s_q} contains every term of #{t_n}. Since #{a_n \ge 0}, we then have #{t_n \le s_q \le s}. So #{t_n} is an increasing sequence bounded above, hence #{t_n \to t} with #{t \le s}. By symmetry (#{\sum a_n} is also a rearrangement of #{\sum a_n'}), #{s \le t}, so #{t = s}.}
+
+\p{If #{a_n} has any sign, consider #{v_n} and #{w_n} from \ref{RA10}:}
+
+##{v_n = \frac{|a_n| + a_n}{2}, \qquad w_n = \frac{|a_n| - a_n}{2},}
+
+\p{and the rearrangements #{\sum a_n'}, #{\sum v_n'}, #{\sum w_n'}. Since #{\sum |a_n|} converges, both #{\sum v_n} and #{\sum w_n} converge. Using that #{v_n, w_n \ge 0}, the previous case gives #{\sum v_n' = \sum v_n} and #{\sum w_n' = \sum w_n}. But #{a_n = v_n - w_n} (and likewise #{a_n' = v_n' - w_n'}), so #{\sum a_n = \sum a_n'}.}
+
+\p{For the case #{a_n \in \mathbb{C}}, write #{a_n = x_n + i y_n}. Since #{|x_n|, |y_n| \le |a_n|}, the series #{\sum x_n} and #{\sum y_n} are absolutely convergent. By the previous case, #{\sum x_n' = \sum x_n} and #{\sum y_n' = \sum y_n}. Since #{a_n' = x_n' + i y_n'}, we get #{\sum a_n = \sum a_n'}.}
+}

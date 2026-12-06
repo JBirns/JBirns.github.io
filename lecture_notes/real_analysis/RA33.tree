@@ -1,0 +1,13 @@
+\title{Derivatives of powers}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Finally we compute}
+
+##{(x^\alpha)' = \left(e^{\alpha\log x}\right)' = e^{\alpha\log x} \cdot \frac{\alpha}{x} = \alpha x^{\alpha - 1}.}
+
+\p{If #{f(x) = a^x} with #{a > 0}, then #{f(x) = e^{x\log a}}, so}
+
+##{f'(x) = e^{x\log a} \cdot \log a = a^x\log a.}

@@ -1,0 +1,15 @@
+\title{Names for the standard functions}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We give these functions their usual names:}
+
+##{\exp(x) = e(x),\; x \in \mathbb{R}; \qquad \log x = \ell(x),\; x \in (0, \infty); \qquad x^\alpha = r_\alpha(x),\; \alpha \in \mathbb{R},\; x \in (0, \infty).}
+
+\p{Note that}
+
+##{e(x) = e(x\log e) = r_x(e) = e^x, \quad \text{where } e := \sum_{n=0}^\infty \frac{1}{n!}.}
+
+\p{So #{\exp(x)} is also a power, which we may as well write as #{e^x}.}

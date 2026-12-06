@@ -1,0 +1,11 @@
+\title{Convergent series}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{a_n \in \mathbb{R}} or #{\mathbb{C}}. We say that #{\sum_{j=1}^\infty a_j} \em{converges to} #{S} if the sequence of partial sums}
+
+##{S_N = \sum_{j=1}^N a_j \to S \quad \text{as } N \to \infty,}
+
+\p{and we write #{\sum_{j=1}^\infty a_j = S}. If #{S_N} does not converge, we say that #{\sum_{j=1}^\infty a_j} \em{diverges}.}

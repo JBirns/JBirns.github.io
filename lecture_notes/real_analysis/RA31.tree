@@ -1,0 +1,11 @@
+\title{Agreement with rational powers}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For #{n \ge 1}, #{n \in \mathbb{Z}},}
+
+##{r_n(x) = r_{1 + 1 + \dots + 1}(x) = \underbrace{x \cdots x}_{n} = x^n.}
+
+\p{Also #{r_1(x)r_{-1}(x) = r_0(x) = 1}, so #{r_{-1}(x) = 1/x} and #{r_{-n}(x) = 1/x^n}. For #{q \in \mathbb{N}}, #{(r_{1/q}(x))^q = r_1(x) = x}, so #{r_{1/q}(x) = x^{1/q}}, and #{r_{p/q}(x) = (r_{1/q}(x))^p = x^{p/q}}.}

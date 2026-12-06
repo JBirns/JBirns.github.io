@@ -1,0 +1,22 @@
+\title{Properties of limits of functions}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The limit of functions has very similar properties to the limit of sequences. Suppose #{f(z) \to A} and #{g(z) \to B} as #{z \to a}. Then:}
+
+\ul{
+\li{\strong{(1)} the limit is unique;}
+\li{\strong{(2)} #{f(z) + g(z) \to A + B};}
+\li{\strong{(3)} #{f(z)g(z) \to AB};}
+\li{\strong{(4)} if #{B \ne 0}, #{\dfrac{f(z)}{g(z)} \to \dfrac{A}{B}}.}
+}
+
+\proof{
+\p{For (1), suppose #{f(z) \to A} and #{f(z) \to B} as #{z \to a}. Then}
+
+##{|A - B| \le |A - f(z)| + |f(z) - B|,}
+
+\p{so if #{z \in E} is such that #{0 < |z - a| < \min\lbrace \delta_1, \delta_2\rbrace }, then #{|A - B| < 2\varepsilon}, giving #{A = B}. (The existence of such #{z} is a consequence of the condition that #{a} is a limit point of #{E}.) The rest are all proved in the same way as before.}
+}

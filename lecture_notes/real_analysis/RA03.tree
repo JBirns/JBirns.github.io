@@ -1,0 +1,7 @@
+\title{Monotonic sequences}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A sequence #{a_n} is \em{increasing} if #{a_n \le a_{n+1}} for all #{n}, and \em{decreasing} if #{a_n \ge a_{n+1}} for all #{n}. A sequence that is increasing or decreasing is \em{monotonic}. It is \em{strictly increasing} if #{a_n < a_{n+1}} for all #{n}, and \em{strictly decreasing} if #{a_n > a_{n+1}} for all #{n}.}

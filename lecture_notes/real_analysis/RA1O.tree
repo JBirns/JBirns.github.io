@@ -1,0 +1,7 @@
+\title{Closed and bounded is needed}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{\ref{RA1M} and \ref{RA1N} are \em{false} if the interval is not closed and bounded, e.g. #{\lparen 0, 1\rbrack } with #{f(x) = \frac{1}{x}}.}

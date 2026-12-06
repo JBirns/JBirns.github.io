@@ -1,0 +1,21 @@
+\title{Refining a dissection}
+\taxon{Lemma}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{\mathcal{D}} and #{\mathcal{D}'} are dissections with #{\mathcal{D} \subseteq \mathcal{D}'}, then}
+
+##{S(f, \mathcal{D}) \ge S(f, \mathcal{D}') \ge s(f, \mathcal{D}') \ge s(f, \mathcal{D}).}
+
+\proof{
+\p{#{S(f, \mathcal{D}') \ge s(f, \mathcal{D}')} is obvious. Suppose #{\mathcal{D}'} contains one extra point compared with #{\mathcal{D}}, say #{y \in (x_{r-1}, x_r)}. Clearly}
+
+##{\sup_{x \in [x_{r-1}, y]} f(x),\; \sup_{x \in [y, x_r]} f(x) \le \sup_{x \in [x_{r-1}, x_r]} f(x),}
+
+\p{so}
+
+##{(x_r - x_{r-1})\sup_{x \in [x_{r-1}, x_r]} f(x) \ge (y - x_{r-1})\sup_{x \in [x_{r-1}, y]} f(x) + (x_r - y)\sup_{x \in [y, x_r]} f(x),}
+
+\p{and therefore #{S(f, \mathcal{D}) \ge S(f, \mathcal{D}')}. The same holds for #{s}, and the same holds if #{\mathcal{D}'} has more extra points than #{\mathcal{D}} (add them one at a time).}
+}

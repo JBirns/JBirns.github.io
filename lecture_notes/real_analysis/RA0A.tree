@@ -1,0 +1,37 @@
+\title{Bolzano–Weierstrass}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{x_n \in \mathbb{R}} and there exists #{K} such that #{|x_n| \le K} for all #{n}, then we can find #{n_1 < n_2 < n_3 < \dots} and #{x \in \mathbb{R}} such that #{x_{n_j} \to x} as #{j \to \infty}.}
+
+\p{In other words: every bounded sequence has a convergent subsequence.}
+
+\proof{
+\p{Set #{[a_1, b_1] = [-K, K]} and let #{c = \frac{a_1 + b_1}{2}} be the midpoint.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) -- (4,0);
+\draw (0,-0.1) -- (0,0.1) node[below=6pt] {$a_1$};
+\draw (2,-0.1) -- (2,0.1) node[below=6pt] {$c$};
+\draw (4,-0.1) -- (4,0.1) node[below=6pt] {$b_1$};
+\end{tikzpicture}}
+
+\p{Consider the following alternatives:}
+
+\ul{
+\li{\strong{(1)} [(1)] #{x_n \in [a_1, c]} for infinitely many values of #{n};}
+\li{\strong{(2)} [(2)] #{x_n \in [c, b_1]} for infinitely many values of #{n}.}
+}
+
+\p{(1) and (2) could both hold at the same time. But if (1) holds, we set #{a_2 = a_1} and #{b_2 = c}. If (1) fails, then (2) must hold, and we set #{a_2 = c}, #{b_2 = b_1}.}
+
+\p{Proceed inductively (the \em{bisection method}) to construct sequences #{a_n}, #{b_n} such that #{x_m \in [a_n, b_n]} for infinitely many values of #{m}, and}
+
+##{a_{n-1} \le a_n \le b_n \le b_{n-1}, \qquad b_n - a_n = \frac{b_{n-1} - a_{n-1}}{2}. \qquad (*)}
+
+\p{Then #{a_n} is an increasing sequence and bounded, and #{b_n} is a decreasing sequence and bounded. By the fundamental axiom, #{a_n \to a \in [a_1, b_1]} and #{b_n \to b \in [a_1, b_1]}. Using #{(*)} and \ref{RA07}, #{b - a = \frac{b - a}{2}}, so #{a = b}.}
+
+\p{Since #{x_m \in [a_n, b_n]} for infinitely many values of #{m}, having chosen #{n_j} such that #{x_{n_j} \in [a_j, b_j]}, there is #{n_{j+1} > n_j} such that #{x_{n_{j+1}} \in [a_{j+1}, b_{j+1}]} (we have an “unlimited supply”). Hence #{a_j \le x_{n_j} \le b_j}, and since #{a_j \to a} and #{b_j \to a}, we get #{x_{n_j} \to a}.}
+}

@@ -1,0 +1,9 @@
+\title{Hyperbolic identities}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Left as an exercise: #{(\cosh z)' = \sinh z}, #{(\sinh z)' = \cosh z}, and #{\cosh^2 z - \sinh^2 z = 1}.}
+
+\p{The rest of the trigonometric functions (#{\tan}, #{\cot}, #{\sec}, #{\csc}) are defined in the usual way.}

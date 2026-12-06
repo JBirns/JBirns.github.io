@@ -1,0 +1,11 @@
+\title{Existence of #{N}-th roots}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We show existence of the #{N}-th root of a positive real number. Let #{f(x) = x^N} for #{x \ge 0}, and let #{y} be a positive real number. #{f} is continuous on #{[0, 1 + y]}, and}
+
+##{0 = f(0) < y < (1 + y)^N = f(1 + y).}
+
+\p{By the IVT, there exists #{c \in (0, 1 + y)} such that #{f(c) = y}, i.e. #{c^N = y}. So #{c} is a positive #{N}-th root of #{y}. We also have uniqueness, since #{x^N} is a strictly increasing function.}

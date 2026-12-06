@@ -1,0 +1,13 @@
+\title{Convergent implies Cauchy}
+\taxon{Lemma}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A convergent sequence is a Cauchy sequence.}
+
+\proof{
+\p{If #{a_n \to a}, then given #{\varepsilon > 0} there exists #{N} such that #{|a_n - a| < \varepsilon} for all #{n \ge N}. Take #{m, n \ge N}. By the triangle inequality,}
+
+##{|a_n - a_m| \le |a_m - a| + |a_n - a| < 2\varepsilon.}
+}

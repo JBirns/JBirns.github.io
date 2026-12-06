@@ -1,0 +1,52 @@
+\title{Binomial series}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f(x) = (1 + x)^r} with #{r \in \mathbb{Q}}.}
+
+\p{\em{Claim:} if #{|x| < 1}, then}
+
+##{(1 + x)^r = 1 + \binom{r}{1}x + \dots + \binom{r}{n}x^n + \dots, \quad \text{where } \binom{r}{n} = \frac{r(r-1)\cdots(r-n+1)}{n!}.}
+
+\p{\em{Proof.} Clearly}
+
+##{f^{(n)}(x) = r(r-1)(r-2)\cdots(r-n+1)(1+x)^{r-n}.}
+
+\p{If #{r \in \mathbb{Z}}, #{r \ge 0}, then #{f^{(r+1)} \equiv 0} and we have a polynomial of degree #{r}. In general, by Lagrange (working on #{[0, x]}),}
+
+##{R_n = \frac{x^n}{n!}f^{(n)}(\theta x) = \binom{r}{n}\frac{x^n}{(1 + \theta x)^{n-r}}, \quad \theta \in (0, 1).}
+
+\p{Note: in principle #{\theta} depends on both #{x} and #{n}.}
+
+\p{For #{0 < x < 1}, #{(1 + \theta x)^{n-r} > 1} for #{n > r}. Now observe that the series #{\sum \binom{r}{n}x^n} is absolutely convergent for #{|x| < 1}. Indeed by the ratio test, with #{a_n = \binom{r}{n}x^n},}
+
+##{\begin{aligned}
+\left|\frac{a_{n+1}}{a_n}\right| &= \left|\frac{r(r-1)\cdots(r-n+1)(r-n)x^{n+1}}{(n+1)!}\right| \cdot \left|\frac{n!}{r(r-1)\cdots(r-n+1)x^n}\right| \\
+&= \left|\frac{(r-n)x}{n+1}\right| \to |x| < 1.
+\end{aligned}}
+
+\p{In particular #{a_n \to 0}, so #{\binom{r}{n}x^n \to 0}. Hence for #{n > r} and #{0 < x < 1},}
+
+##{|R_n| \le \left|\binom{r}{n}x^n\right| = |a_n| \to 0 \quad \text{as } n \to \infty.}
+
+\p{So the claim is proved in the range #{0 \le x < 1}.}
+
+\p{If #{-1 < x < 0}, the argument above breaks down, but Cauchy’s form of #{R_n} works:}
+
+##{\begin{aligned}
+R_n &= \frac{(1-\theta)^{n-1}r(r-1)\cdots(r-n+1)(1+\theta x)^{r-n}x^n}{(n-1)!} \\
+&= \underbrace{\frac{r(r-1)\cdots(r-n+1)}{(n-1)!}}_{r\binom{r-1}{n-1}}\frac{(1-\theta)^{n-1}}{(1+\theta x)^{n-r}}x^n \\
+&= r\binom{r-1}{n-1}x^n(1 + \theta x)^{r-1}\underbrace{\left(\frac{1-\theta}{1+\theta x}\right)^{n-1}}_{< 1 \text{ for all } x \in (-1, 1)}.
+\end{aligned}}
+
+\p{So}
+
+##{|R_n| \le \left|r\binom{r-1}{n-1}x^n\right|(1 + \theta x)^{r-1}.}
+
+\p{Check (exercise): #{(1 + \theta x)^{r-1} \le \max\lbrace 1, (1+x)^{r-1}\rbrace }; one just needs to discuss whether #{r - 1} is positive or negative. Let #{K_r = |r|\max\lbrace 1, (1+x)^{r-1}\rbrace }, independent of #{n}. Then}
+
+##{|R_n| \le K_r\left|\binom{r-1}{n-1}x^n\right| \to 0,}
+
+\p{because the corresponding #{a_n} (with #{r - 1} in place of #{r}) tends to #{0}. Thus #{R_n \to 0}.}

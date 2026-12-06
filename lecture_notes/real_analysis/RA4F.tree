@@ -1,0 +1,11 @@
+\title{#{\int_0^\infty e^{-x^2/2}\,dx} converges}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We know #{0 \le e^{-x^2/2} \le e^{-x/2}} for #{x \ge 1}, and}
+
+##{\int_1^R e^{-x/2}\,dx = 2\left[e^{-1/2} - e^{-R/2}\right] \to 2e^{-1/2} \quad \text{as } R \to \infty.}
+
+\p{So by \ref{RA4E}, #{\int_0^\infty e^{-x^2/2}\,dx} converges.}

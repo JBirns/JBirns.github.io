@@ -1,0 +1,13 @@
+\title{Root test / Cauchy’s test for convergence}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Assume #{a_n \ge 0} and #{a_n^{1/n} \to a} as #{n \to \infty}. Then if #{a < 1}, #{\sum a_n} converges; if #{a > 1}, #{\sum a_n} diverges.}
+
+\proof{
+\p{If #{a < 1}, choose #{r} with #{a < r < 1}. By the definition of the limit and the hypothesis, there exists #{N} such that for all #{n \ge N}, #{a_n^{1/n} < r}, i.e. #{a_n < r^n}. But since #{r < 1}, the geometric series #{\sum r^n} converges, so by \ref{RA0N}, #{\sum a_n} converges.}
+
+\p{If #{a > 1}, then for #{n \ge N} we have #{a_n^{1/n} > 1}, so #{a_n > 1}. Thus #{\sum a_n} diverges, since #{a_n} does not tend to #{0} (\ref{RA0L}).}
+}

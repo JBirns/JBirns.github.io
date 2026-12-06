@@ -1,0 +1,74 @@
+\title{Elementary properties of the integral}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f, g} be bounded and integrable on #{[a, b]}.}
+
+\ul{
+\li{\strong{(1)} If #{f \le g} on #{[a, b]}, then #{\int_a^b f \le \int_a^b g}.}
+\li{\strong{(2)} #{f + g} is integrable on #{[a, b]} and #{\int_a^b (f + g) = \int_a^b f + \int_a^b g}.}
+\li{\strong{(3)} For any constant #{k}, #{kf} is integrable and #{\int_a^b kf = k\int_a^b f}.}
+\li{\strong{(4)} #{|f|} is integrable and #{\left|\int_a^b f\right| \le \int_a^b |f|}.}
+\li{\strong{(5)} The product #{fg} is integrable.}
+}
+
+\proof{
+\p{(1) If #{f \le g}, then for every #{\mathcal{D}},}
+
+##{\int_a^b f = I^*(f) \le S(f, \mathcal{D}) \le S(g, \mathcal{D}),}
+
+\p{so #{\int_a^b f = I^*(f) \le I^*(g) = \int_a^b g}.}
+
+\p{(2) We have #{\sup_{[x_{j-1}, x_j]}(f + g) \le \sup_{[x_{j-1}, x_j]} f + \sup_{[x_{j-1}, x_j]} g}, so #{S(f + g, \mathcal{D}) \le S(f, \mathcal{D}) + S(g, \mathcal{D})}. Now take dissections #{\mathcal{D}_1} and #{\mathcal{D}_2}:}
+
+##{\begin{aligned}
+I^*(f + g) &\le S(f + g, \mathcal{D}_1 \cup \mathcal{D}_2) \le S(f, \mathcal{D}_1 \cup \mathcal{D}_2) + S(g, \mathcal{D}_1 \cup \mathcal{D}_2) \\
+&\le S(f, \mathcal{D}_1) + S(g, \mathcal{D}_2) \quad \text{(1)}.
+\end{aligned}}
+
+\p{Here (1) by \ref{RA3K}.}
+
+\p{Fix #{\mathcal{D}_1} and take the infimum over #{\mathcal{D}_2} to get #{I^*(f + g) \le S(f, \mathcal{D}_1) + I^*(g)}. Now take the infimum over all #{\mathcal{D}_1} to get}
+
+##{I^*(f + g) \le I^*(f) + I^*(g) = \int_a^b f + \int_a^b g.}
+
+\p{Similarly #{\int_a^b f + \int_a^b g \le I_*(f + g)}. So #{f + g} is integrable, with integral equal to the sum of the integrals.}
+
+\p{(3) Assume #{\lambda \ge 0}. Then}
+
+##{S(\lambda f, \mathcal{D}) = \sum_{j=1}^n (x_j - x_{j-1})\sup_{[x_{j-1}, x_j]}(\lambda f(x)) = \lambda S(f, \mathcal{D}),}
+
+\p{and similarly #{s(\lambda f, \mathcal{D}) = \lambda s(f, \mathcal{D})}. So #{I^*(\lambda f) = \lambda I^*(f)} and #{I_*(\lambda f) = \lambda I_*(f)}. Since #{f} is integrable, #{\int_a^b \lambda f(x)\,dx = \lambda\int_a^b f(x)\,dx}. If #{\lambda < 0}, consider #{-|\lambda|f}; it suffices to integrate the negation of a function. Indeed,}
+
+##{S(-f, \mathcal{D}) = \sum_{j=1}^n (x_j - x_{j-1})\sup_{[x_{j-1}, x_j]}(-f(x)) = -s(f, \mathcal{D}),}
+
+\p{and similarly #{s(-f, \mathcal{D}) = -S(f, \mathcal{D})}. So #{I^*(-f) = -I_*(f)} and #{-I^*(f) = I_*(-f)}. Since #{f} is integrable, #{I^*(-f) = I_*(-f) = -I_*(f)}, i.e. #{\int_a^b (-f) = -\int_a^b f}.}
+
+\p{(4) Consider #{f_+(x) = \max(f(x), 0)}. Then}
+
+##{\sup_{[x_{j-1}, x_j]} f_+ - \inf_{[x_{j-1}, x_j]} f_+ \le \sup_{[x_{j-1}, x_j]} f - \inf_{[x_{j-1}, x_j]} f.}
+
+\p{We know that given #{\varepsilon > 0} there exists #{\mathcal{D}} such that #{S(f, \mathcal{D}) - s(f, \mathcal{D}) < \varepsilon} (\ref{RA3P}), i.e.}
+
+##{\sum_{j=1}^n \Big(\sup_{[x_{j-1}, x_j]} f - \inf_{[x_{j-1}, x_j]} f\Big)(x_j - x_{j-1}) < \varepsilon.}
+
+\p{So #{S(f_+, \mathcal{D}) - s(f_+, \mathcal{D}) \le S(f, \mathcal{D}) - s(f, \mathcal{D}) < \varepsilon}, and #{f_+} is integrable. But #{|f| = 2f_+ - f}, so by (2) and (3), #{|f|} is integrable. Since #{-|f| \le f \le |f|}, property (1) gives #{\left|\int_a^b f\right| \le \int_a^b |f|}.}
+
+\p{(5) Take #{f} integrable with #{f \ge 0}. Then, writing #{M_j = \sup_{[x_{j-1}, x_j]} f} and #{m_j = \inf_{[x_{j-1}, x_j]} f},}
+
+##{\sup_{[x_{j-1}, x_j]} f^2 = M_j^2, \qquad \inf_{[x_{j-1}, x_j]} f^2 = m_j^2.}
+
+\p{Thus}
+
+##{\begin{aligned}
+S(f^2, \mathcal{D}) - s(f^2, \mathcal{D}) &= \sum_{j=1}^n (x_j - x_{j-1})(M_j^2 - m_j^2) \\
+&= \sum_{j=1}^n (x_j - x_{j-1})(M_j + m_j)(M_j - m_j) \\
+&\le 2K\big(S(f, \mathcal{D}) - s(f, \mathcal{D})\big),
+\end{aligned}}
+
+\p{since #{|f(x)| \le K} for all #{x \in [a, b]} (#{f} is bounded). Using the criterion in \ref{RA3P}, we deduce that #{f^2} is integrable. Now take any #{f}; then #{|f| \ge 0} is integrable by (4) and #{f^2 = |f|^2}, so #{f^2} is integrable for any integrable #{f}.}
+
+\p{Finally, for #{fg} note that #{4fg = (f + g)^2 - (f - g)^2}, so #{fg} is integrable given what we proved before.}
+}

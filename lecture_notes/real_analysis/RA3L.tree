@@ -1,0 +1,15 @@
+\title{Upper sums dominate lower sums}
+\taxon{Lemma}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\mathcal{D}_1, \mathcal{D}_2} be two arbitrary dissections. Then}
+
+##{S(f, \mathcal{D}_1) \ge S(f, \mathcal{D}_1 \cup \mathcal{D}_2) \ge s(f, \mathcal{D}_1 \cup \mathcal{D}_2) \ge s(f, \mathcal{D}_2).}
+
+\p{So #{S(f, \mathcal{D}_1) \ge s(f, \mathcal{D}_2)}.}
+
+\proof{
+\p{Take #{\mathcal{D}' = \mathcal{D}_1 \cup \mathcal{D}_2} and apply \ref{RA3K}.}
+}

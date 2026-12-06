@@ -1,0 +1,7 @@
+\title{Root test with limit one}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Nothing can be said if #{a = 1} (see \ref{RA0T}).}

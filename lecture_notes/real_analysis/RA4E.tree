@@ -1,0 +1,20 @@
+\title{Comparison for improper integrals}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{f \ge 0} and #{g \ge 0} for #{x \ge a}, and #{f(x) \le Kg(x)} for #{x \ge a}, with #{K} constant. Then if #{\int_a^\infty g} converges, so does #{\int_a^\infty f}, and}
+
+##{\int_a^\infty f \le K\int_a^\infty g.}
+
+\proof{
+\p{Just note that #{\int_a^R f \le K\int_a^R g}, and that the function #{R \mapsto \int_a^R f} is increasing since #{f \ge 0}.
+It is also bounded above, since #{\int_a^R f \le K\int_a^\infty g} (#{\int_a^\infty g} converges, and #{g \ge 0}). Take}
+
+##{\ell = \sup_{R \ge a}\int_a^R f < \infty.}
+
+\p{Now check that #{\lim_{R \to \infty}\int_a^R f = \ell}: given #{\varepsilon > 0}, there exists #{R_0} such that #{\int_a^{R_0} f \ge \ell - \varepsilon}. Thus if #{R \ge R_0},}
+
+##{\int_a^R f \ge \int_a^{R_0} f \ge \ell - \varepsilon, \quad \text{so} \quad 0 \le \ell - \int_a^R f \le \varepsilon.}
+}

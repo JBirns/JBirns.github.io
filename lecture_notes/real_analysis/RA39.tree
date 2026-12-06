@@ -1,0 +1,31 @@
+\title{Definition of #{\omega}}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{There is a smallest positive number #{\omega} (where #{\sqrt{2} < \frac{\omega}{2} < \sqrt{3}}) such that #{\cos\frac{\omega}{2} = 0}.}
+
+\proof{
+\p{If #{0 < x < 2},}
+
+##{\sin x = \underbrace{\left(x - \frac{x^3}{3!}\right)}_{> 0} + \underbrace{\left(\frac{x^5}{5!} - \frac{x^7}{7!}\right)}_{> 0} + \dots,}
+
+\p{since if #{0 < x < 2} then #{\frac{x^{2n-1}}{(2n-1)!} > \frac{x^{2n+1}}{(2n+1)!}}. So #{\sin x > 0}, hence #{(\cos x)' = -\sin x < 0} for #{0 < x < 2}, and #{\cos x} is strictly decreasing there.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1.2]
+\draw[->] (-0.3,0) -- (2.6,0);
+\draw[->] (0,-0.6) -- (0,1.4);
+\node[left] at (0,1) {$1$};
+\draw (2,0.05) -- (2,-0.05) node[below] {$2$};
+\draw[thick, domain=0:2, samples=50, smooth] plot (\x, {cos(\x r)});
+\end{tikzpicture}}
+
+\p{We show that #{\cos\sqrt{2} > 0} and #{\cos\sqrt{3} < 0}; then by the IVT the existence of #{\omega} follows, and since #{\cos} is strictly decreasing on #{(0, 2)} and #{\cos 0 = 1 > 0}, the zero #{\frac{\omega}{2}} is the smallest positive one. Now}
+
+##{\cos\sqrt{2} = \underbrace{1 - \frac{(\sqrt{2})^2}{2!}}_{= 0} + \left(\frac{(\sqrt{2})^4}{4!} - \frac{(\sqrt{2})^6}{6!}\right) + \left(\frac{(\sqrt{2})^8}{8!} - \frac{(\sqrt{2})^{10}}{10!}\right) + \dots > 0,}
+
+\p{since each bracket is positive. Similarly}
+
+##{\cos\sqrt{3} = \underbrace{1 - \frac{3}{2} + \frac{9}{24}}_{= -\frac{1}{8}} - \left(\frac{(\sqrt{3})^6}{6!} - \frac{(\sqrt{3})^8}{8!}\right) - \dots < 0.}
+}

@@ -1,0 +1,15 @@
+\title{Upper and lower integrals}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{upper integral} of #{f} is}
+
+##{I^*(f) = \inf_{\mathcal{D}} S(f, \mathcal{D})}
+
+\p{(this always exists!), and the \em{lower integral} of #{f} is}
+
+##{I_*(f) = \sup_{\mathcal{D}} s(f, \mathcal{D}).}
+
+\p{By \ref{RA3L}, #{I^*(f) \ge I_*(f)}: since #{S(f, \mathcal{D}_1) \ge s(f, \mathcal{D}_2)}, we get #{I^*(f) = \inf_{\mathcal{D}_1} S(f, \mathcal{D}_1) \ge s(f, \mathcal{D}_2)}, and hence #{I^*(f) \ge \sup_{\mathcal{D}_2} s(f, \mathcal{D}_2) = I_*(f)}.}

@@ -1,0 +1,15 @@
+\title{Periodicity}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\strong{(1)} #{\sin\left(z + \frac{\pi}{2}\right) = \cos z}, #{\cos\left(z + \frac{\pi}{2}\right) = -\sin z};}
+\li{\strong{(2)} #{\sin(z + \pi) = -\sin z}, #{\cos(z + \pi) = -\cos z};}
+\li{\strong{(3)} #{\sin(z + 2\pi) = \sin z}, #{\cos(z + 2\pi) = \cos z}.}
+}
+
+\proof{
+\p{Immediate from the addition formulae and #{\cos\frac{\pi}{2} = 0}, #{\sin\frac{\pi}{2} = 1}.}
+}

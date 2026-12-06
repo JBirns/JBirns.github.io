@@ -1,0 +1,9 @@
+\title{Hyperbolic sine and cosine}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+##{\cosh z = \frac{1}{2}\left(e^z + e^{-z}\right), \qquad \sinh z = \frac{1}{2}\left(e^z - e^{-z}\right).}
+
+\p{Hence #{\cosh z = \cos(iz)} and #{\sinh z = -i\sin(iz)}.}

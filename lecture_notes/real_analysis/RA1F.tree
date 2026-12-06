@@ -1,0 +1,7 @@
+\title{Limit points via sequences}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{a} is a limit point of #{E} if and only if there exists a sequence #{z_n \in E} such that #{z_n \to a} and #{z_n \ne a} for all #{n} (check the equivalence).}

@@ -1,0 +1,33 @@
+\title{Additivity over intervals}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f} be integrable on #{[a, b]}. If #{a < c < b}, then #{f} is integrable over #{[a, c]} and #{[c, b]}, and}
+
+##{\int_a^b f = \int_a^c f + \int_c^b f.}
+
+\p{Conversely, if #{f} is integrable over #{[a, c]} and #{[c, b]}, then #{f} is integrable over #{[a, b]} and #{\int_a^b f = \int_a^c f + \int_c^b f}.}
+
+\proof{
+\p{We first make two observations.}
+
+\ul{
+\li{\p{\strong{(1)} [(i)] If #{\mathcal{D}_1} is a dissection of #{[a, c]} and #{\mathcal{D}_2} is a dissection of #{[c, b]}, then #{\mathcal{D} = \mathcal{D}_1 \cup \mathcal{D}_2} is a dissection of #{[a, b]} and}
+##{S(f, \mathcal{D}_1 \cup \mathcal{D}_2) = S(f|_{[a,c]}, \mathcal{D}_1) + S(f|_{[c,b]}, \mathcal{D}_2).}}
+\li{\p{\strong{(2)} [(ii)] If #{\mathcal{D}} is a dissection of #{[a, b]}, then}
+##{S(f, \mathcal{D}) \ge S(f, \mathcal{D} \cup \lbrace c\rbrace ) = S(f|_{[a,c]}, \mathcal{D}_1) + S(f|_{[c,b]}, \mathcal{D}_2),}
+\p{where #{\mathcal{D}_1} dissects #{[a, c]} and #{\mathcal{D}_2} dissects #{[c, b]}.}}
+}
+
+\p{Observation (i) gives #{I^*(f) \le I^*(f|_{[a,c]}) + I^*(f|_{[c,b]})}, and (ii) gives #{I^*(f) \ge I^*(f|_{[a,c]}) + I^*(f|_{[c,b]})}. Hence}
+
+##{I^*(f) = I^*(f|_{[a,c]}) + I^*(f|_{[c,b]}).}
+
+\p{Similarly, #{I_*(f) = I_*(f|_{[a,c]}) + I_*(f|_{[c,b]})}. Thus}
+
+##{0 \le I^*(f) - I_*(f) = \left(I^*(f|_{[a,c]}) - I_*(f|_{[a,c]})\right) + \left(I^*(f|_{[c,b]}) - I_*(f|_{[c,b]})\right),}
+
+\p{where both brackets are #{\ge 0}. From this the proposition follows right away.}
+}

@@ -1,0 +1,15 @@
+\title{Radius via the ratio test}
+\taxon{Lemma}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{\left|\dfrac{a_{n+1}}{a_n}\right| \to \ell} as #{n \to \infty}, then #{R = \dfrac{1}{\ell}}.}
+
+\proof{
+\p{By the ratio test, we have absolute convergence if}
+
+##{\lim_{n \to \infty}\left|\frac{a_{n+1}}{a_n}\frac{z^{n+1}}{z^n}\right| = \ell|z| < 1.}
+
+\p{So if #{|z| < 1/\ell} we have absolute convergence. If #{|z| > 1/\ell}, the series diverges by the ratio test.}
+}

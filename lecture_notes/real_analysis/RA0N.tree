@@ -1,0 +1,11 @@
+\title{Comparison test}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{0 \le b_n \le a_n} for all #{n}. Then if #{\sum_{n=1}^\infty a_n} converges, so does #{\sum_{n=1}^\infty b_n}.}
+
+\proof{
+\p{Let #{S_N = \sum_{n=1}^N a_n} and #{d_N = \sum_{n=1}^N b_n}. Since #{b_n \le a_n}, we have #{d_N \le S_N}. But #{S_N \to S}, and #{S_N} is increasing, so #{d_N \le S_N \le S} for all #{N}. Thus #{d_N} is an increasing sequence bounded above, so #{d_N} converges.}
+}

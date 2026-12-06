@@ -1,0 +1,29 @@
+\title{Cauchy and Lagrange remainders from the integral form}
+\taxon{Corollary}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{In \ref{RA46}, there exist #{\theta \in (0, 1)} with}
+
+##{R_n = \frac{h^n}{(n-1)!}(1 - \theta)^{n-1}f^{(n)}(\theta h) \quad \text{(Cauchy's form)},}
+
+\p{and (possibly another) #{\theta \in (0, 1)} with}
+
+##{R_n = \frac{h^n}{n!}f^{(n)}(\theta h) \quad \text{(Lagrange's form)}.}
+
+\proof{
+\p{We apply \ref{RA47} to}
+
+##{R_n = \frac{h^n}{(n-1)!}\int_0^1 (1 - t)^{n-1}f^{(n)}(th)\,dt.}
+
+\p{First, use it with #{g \equiv 1} to get Cauchy’s form. To get Lagrange’s form, use it with #{g(t) = (1 - t)^{n-1}}, which is positive for #{t \in (0, 1)}: there exists #{\theta \in (0, 1)} such that}
+
+##{R_n = \frac{h^n}{(n-1)!}f^{(n)}(\theta h)\left[\int_0^1 (1 - t)^{n-1}\,dt\right],}
+
+\p{and}
+
+##{\int_0^1 (1 - t)^{n-1}\,dt = \left[-\frac{(1 - t)^n}{n}\right]_0^1 = \frac{1}{n}.}
+
+\p{So #{R_n = \frac{h^n}{n!}f^{(n)}(\theta h)}.}
+}

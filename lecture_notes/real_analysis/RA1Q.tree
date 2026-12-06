@@ -1,0 +1,39 @@
+\title{Continuous inverse}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f\colon [a, b] \to \mathbb{R}} be continuous and strictly increasing for #{x \in [a, b]}. Let #{c = f(a)} and #{d = f(b)}. Then #{f\colon [a, b] \to [c, d]} is bijective and the inverse #{g := f^{-1}\colon [c, d] \to [a, b]} is continuous and strictly increasing.}
+
+\proof{
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-0.3,0) -- (4.5,0);
+\draw[->] (0,-0.3) -- (0,3.2);
+\draw (1,0.1) -- (1,-0.1) node[below] {$a$};
+\draw (4,0.1) -- (4,-0.1) node[below] {$b$};
+\draw (0.1,0.8) -- (-0.1,0.8) node[left] {$c$};
+\draw (0.1,2.8) -- (-0.1,2.8) node[left] {$d$};
+\draw[dashed] (0,0.8) -- (1,0.8) -- (1,0);
+\draw[dashed] (0,2.8) -- (4,2.8) -- (4,0);
+\draw[thick] (1,0.8) .. controls (2,1.2) and (2.5,1.8) .. (4,2.8);
+\draw[dotted] (0,1.55) node[left] {$k$} -- (2.45,1.55) -- (2.45,0) node[below] {$h$};
+\end{tikzpicture}}
+
+\p{Take #{c < k < d}. From the IVT, there exists #{h} such that #{f(h) = k}. Since #{f} is strictly increasing, #{h} is unique. Define #{g(k) := h}; this gives an inverse #{g\colon [c, d] \to [a, b]} for #{f}.}
+
+\p{\em{#{g} is strictly increasing:} let #{y_1 < y_2} with #{y_1 = f(x_1)}, #{y_2 = f(x_2)}. If #{x_2 \le x_1}, then since #{f} is increasing, #{f(x_2) \le f(x_1)}, i.e. #{y_2 \le y_1} ⨳. So #{g(y_1) = x_1 < x_2 = g(y_2)}.}
+
+\p{\em{#{g} is continuous:} let #{\varepsilon > 0} be given, and let #{k_1 = f(h - \varepsilon)}, #{k_2 = f(h + \varepsilon)}. Since #{f} is strictly increasing, #{k_1 < k < k_2}. If #{k_1 < y < k_2}, then #{h - \varepsilon < g(y) < h + \varepsilon}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) -- (5,0);
+\draw (0,-0.1) -- (0,0.1) node[below=6pt] {$c$};
+\draw (1.8,-0.1) -- (1.8,0.1) node[below=6pt] {$k_1$};
+\draw (2.5,-0.1) -- (2.5,0.1) node[below=6pt] {$k$};
+\draw (3.4,-0.1) -- (3.4,0.1) node[below=6pt] {$k_2$};
+\draw (5,-0.1) -- (5,0.1) node[below=6pt] {$d$};
+\end{tikzpicture}}
+
+\p{So with #{\delta = \min\lbrace k_2 - k, k - k_1\rbrace }, #{|y - k| < \delta} implies #{|g(y) - g(k)| < \varepsilon}, i.e. #{g} is continuous at #{k}. Here we took #{k \in (c, d)} (and #{\varepsilon} small enough that #{h \pm \varepsilon \in [a, b]}). A very similar argument establishes continuity at the end points (check!).}
+}

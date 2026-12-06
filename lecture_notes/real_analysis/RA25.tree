@@ -1,0 +1,11 @@
+\title{Continuity is essential}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{But say #{f\colon \mathbb{Q} \to \mathbb{Q}},}
+
+##{f(x) = \begin{cases} 1 & x > \sqrt{2}, \\ 0 & x < \sqrt{2}. \end{cases}}
+
+\p{Then #{f'(x) = 0} everywhere, but #{f} is not constant; here the domain is not an interval of #{\mathbb{R}}, and the results above do not apply.}

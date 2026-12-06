@@ -1,0 +1,7 @@
+\title{Continuity, #{\varepsilon}–#{\delta} form}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{f} is \em{continuous} at #{a \in E} if given #{\varepsilon > 0}, there exists #{\delta > 0} such that if #{|z - a| < \delta} and #{z \in E}, then #{|f(z) - f(a)| < \varepsilon}.}

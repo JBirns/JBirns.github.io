@@ -1,0 +1,26 @@
+\title{Geometric series}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An important example. Let #{x \in \mathbb{R}} and set #{a_n = x^{n-1}} for #{n \ge 1}. Then}
+
+##{S_n = \sum_{j=1}^n a_j = 1 + x + x^2 + \dots + x^{n-1} = \begin{cases} \dfrac{1 - x^n}{1 - x} & x \ne 1, \\ n & x = 1, \end{cases}}
+
+\p{by computing #{xS_n - S_n = x^n - 1}.}
+
+\ul{
+\li{If #{|x| < 1}, then #{x^n \to 0} and #{S_n \to \dfrac{1}{1 - x}}.}
+\li{If #{x > 1}, then #{x^n \to \infty} and #{S_n \to \infty}.}
+\li{If #{x < -1}, then #{S_n} does not converge (it oscillates).}
+\li{If #{x = -1}, then #{S_n = 1} for #{n} odd and #{S_n = 0} for #{n} even, so #{S_n} does not converge.}
+}
+
+\p{Thus the geometric series converges if and only if #{|x| < 1}.}
+
+\p{To see, for example, that #{x^n \to 0} if #{|x| < 1}, consider first the case #{0 < x < 1}. Write #{\frac{1}{x} = 1 + \delta} with #{\delta > 0}. Then}
+
+##{x^n = \frac{1}{(1 + \delta)^n} \le \frac{1}{1 + n\delta} \to 0,}
+
+\p{because #{(1 + \delta)^n \ge 1 + n\delta} by the binomial expansion.}

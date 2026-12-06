@@ -1,0 +1,7 @@
+\title{Continuity via oscillation}
+\taxon{Lemma}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{f} is continuous at #{x} if and only if #{\omega_f(x) = 0}.}

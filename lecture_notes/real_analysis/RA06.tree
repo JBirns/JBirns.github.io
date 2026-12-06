@@ -1,0 +1,14 @@
+\title{Supremum}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{S \subset \mathbb{R}} with #{S \ne \varnothing}. We say #{\sup S = K} if}
+
+\ul{
+\li{\strong{(1)} [(i)] #{x \le K} for all #{x \in S};}
+\li{\strong{(2)} [(ii)] given #{\varepsilon > 0}, there exists #{x \in S} such that #{x > K - \varepsilon}.}
+}
+
+\p{The supremum is unique, and there is a similar notion of \em{infimum}.}

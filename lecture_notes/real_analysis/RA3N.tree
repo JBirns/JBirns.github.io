@@ -1,0 +1,9 @@
+\title{Riemann integrable}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A bounded function #{f\colon [a, b] \to \mathbb{R}} is said to be \em{Riemann integrable} if #{I^*(f) = I_*(f)}, and we set}
+
+##{\int_a^b f(x)\,dx = I^*(f) = I_*(f) = \int_a^b f.}

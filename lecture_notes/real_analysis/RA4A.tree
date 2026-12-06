@@ -1,0 +1,9 @@
+\title{Improper integral}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{f\colon \lbrack a, \infty\rparen  \to \mathbb{R}} is integrable (and bounded) on every interval #{[a, R]}, and that as #{R \to \infty}, #{\int_a^R f(x)\,dx \to \ell}. Then we say that #{\int_a^\infty f(x)\,dx} \em{exists} or \em{converges}, and that its value is #{\ell}. If #{\int_a^R f(x)\,dx} does not tend to a limit, we say that #{\int_a^\infty f(x)\,dx} \em{diverges}.}
+
+\p{A similar definition applies to #{\int_{-\infty}^a f(x)\,dx}. If #{\int_a^\infty f = \ell_1} and #{\int_{-\infty}^a f = \ell_2}, we write #{\int_{-\infty}^\infty f = \ell_1 + \ell_2} (this is independent of the particular value of #{a}).}

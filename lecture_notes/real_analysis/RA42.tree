@@ -1,0 +1,13 @@
+\title{Integration is the inverse of differentiation}
+\taxon{Corollary}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{f = g'} is continuous on #{[a, b]}, then}
+
+##{\int_a^x f(t)\,dt = g(x) - g(a) \quad \text{for all } x \in [a, b].}
+
+\proof{
+\p{By the FTC, #{F - g} has zero derivative in #{[a, b]}, so #{F - g} is constant (\ref{RA24}), and since #{F(a) = 0}, #{F(x) = g(x) - g(a)}.}
+}

@@ -1,0 +1,12 @@
+\title{Applying the integral test}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\strong{(1)} #{\sum_{n=1}^\infty \frac{1}{n^k}} converges if and only if #{k > 1}. We saw (\ref{RA4C}) that #{\int_1^\infty \frac{dx}{x^k}} converges if and only if #{k > 1}, so this follows from the integral test.}
+\li{\p{\strong{(2)} #{\sum_{n=2}^\infty \frac{1}{n\log n}}: here #{f(x) = \frac{1}{x\log x}}, #{x \ge 2}, is decreasing and positive, and}
+##{\int_2^R \frac{dx}{x\log x} = [\log(\log x)]_2^R = \log(\log R) - \log(\log 2) \to \infty \quad \text{as } R \to \infty.}
+\p{So by the integral test, #{\sum_{n=2}^\infty \frac{1}{n\log n}} diverges.}}
+}

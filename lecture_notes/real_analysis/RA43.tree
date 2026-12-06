@@ -1,0 +1,11 @@
+\title{Antiderivatives}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Every continuous function has an \em{indefinite integral} or \em{anti-derivative}, written #{\int f(x)\,dx}, which is determined up to a constant.}
+
+\p{One last remark: we have solved the ODE}
+
+##{y'(x) = f(x), \qquad y(a) = y_0.}

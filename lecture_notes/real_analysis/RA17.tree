@@ -1,0 +1,7 @@
+\title{Continuity, sequential form}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{f} is \em{continuous} at a point #{a \in E} if for every sequence #{z_n \in E} with #{z_n \to a}, we have #{f(z_n) \to f(a)}.}

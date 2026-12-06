@@ -1,0 +1,7 @@
+\title{Divergence to infinity}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We say #{s_n \to \infty} if given #{A}, there exists #{N} such that #{s_n > A} for all #{n \ge N}. Similarly #{s_n \to -\infty} if given #{A}, there exists #{N} such that #{s_n < -A} for all #{n \ge N}.}

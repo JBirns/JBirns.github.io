@@ -1,0 +1,23 @@
+\title{Inverse function theorem}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f\colon [a, b] \to \mathbb{R}} be continuous and differentiable on #{(a, b)} with #{f'(x) > 0} for all #{x \in (a, b)}. Let #{f(a) = c} and #{f(b) = d}. Then the function #{f\colon [a, b] \to [c, d]} is bijective and #{f^{-1}} is differentiable on #{(c, d)} with}
+
+##{(f^{-1})'(y) = \frac{1}{f'(f^{-1}(y))}.}
+
+\proof{
+\p{By \ref{RA24}, #{f} is strictly increasing on #{[a, b]}. By \ref{RA1Q}, there exists #{g\colon [c, d] \to [a, b]} which is a continuous strictly increasing inverse of #{f}.}
+
+\p{Required to prove: #{g} is differentiable and #{g'(y) = \frac{1}{f'(x)}}, where #{y = f(x)}, #{x \in (a, b)}.}
+
+\p{If #{k \ne 0} is given, let #{h} be given by #{y + k = f(x + h)}, that is, #{g(y + k) = x + h}, with #{h \ne 0}. Then}
+
+##{\frac{g(y + k) - g(y)}{k} = \frac{x + h - x}{f(x + h) - f(x)}.}
+
+\p{Let #{k \to 0}; then #{h \to 0} since #{g} is continuous, so}
+
+##{g'(y) = \lim_{k \to 0} \frac{g(y + k) - g(y)}{k} = \frac{1}{f'(x)}.}
+}

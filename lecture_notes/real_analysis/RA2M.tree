@@ -1,0 +1,7 @@
+\title{Circle and radius of convergence}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The circle #{|z| = R} is called the \em{circle of convergence} and #{R} the \em{radius of convergence}. In case (1) we say #{R = \infty}; in case (3), #{R = 0}. Therefore #{R \in [0, \infty]}.}

@@ -1,0 +1,35 @@
+\title{Intermediate value theorem}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f\colon [a, b] \to \mathbb{R}} be continuous with #{f(a) \ne f(b)}. Then #{f} takes every value which lies between #{f(a)} and #{f(b)}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (0,0) -- (5,0);
+\draw[->] (0,0) -- (0,3);
+\draw (1,0.1) -- (1,-0.1) node[below] {$a$};
+\draw (4,0.1) -- (4,-0.1) node[below] {$b$};
+\draw (0.1,1) -- (-0.1,1) node[left] {$f(a)$};
+\draw (0.1,2.5) -- (-0.1,2.5) node[left] {$f(b)$};
+\draw[dotted] (0,1) -- (1,1) -- (1,0);
+\draw[dotted] (0,2.5) -- (4,2.5) -- (4,0);
+\draw[thick] (1,1) .. controls (1.5,2.3) and (1.8,1.4) .. (2,1.8) .. controls (2.3,0.6) and (2.8,1.2) .. (3.2,2) .. controls (3.5,2.5) and (3.8,2.2) .. (4,2.5);
+\draw[dashed, gray] (0,1.8) node[left, black] {$\eta$} -- (2,1.8);
+\draw[dashed, gray] (2,1.8) -- (2,0) node[below, black] {$c$};
+\end{tikzpicture}}
+
+\p{That is, if #{f(a) < \eta < f(b)}, is there #{c \in [a, b]} with #{f(c) = \eta}? Yes.}
+
+\proof{
+\p{Without loss of generality suppose #{f(a) < f(b)}, and take #{f(a) < \eta < f(b)}. Let}
+
+##{S = \lbrace x \in [a, b] : f(x) < \eta\rbrace .}
+
+\p{Then #{a \in S}, so #{S \ne \varnothing}, and #{S} is clearly bounded above by #{b}. So there exists a supremum #{c} of #{S}, where #{c \le b}.}
+
+\p{By the definition of the supremum, given #{n}, there exists #{x_n \in S} such that #{c - \frac{1}{n} < x_n \le c}. So #{x_n \to c}. Since #{x_n \in S}, #{f(x_n) < \eta}, and by continuity of #{f}, #{f(x_n) \to f(c)}. Thus #{f(c) \le \eta}.}
+
+\p{Now observe that #{c \ne b}, since #{f(b) > \eta}. Then for #{n} large, #{c + \frac{1}{n} \in [a, b]} and #{c + \frac{1}{n} \to c}, so again by continuity #{f(c + \frac{1}{n}) \to f(c)}. But since #{c + \frac{1}{n} > c}, #{f(c + \frac{1}{n}) \ge \eta} by the definition of the supremum, so #{f(c) \ge \eta}. Hence #{f(c) = \eta}.}
+}

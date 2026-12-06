@@ -1,0 +1,15 @@
+\title{Euler’s formula}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For all #{z \in \mathbb{C}}, #{e^{iz} = \cos z + i\sin z} and #{e^{-iz} = \cos z - i\sin z}. Therefore}
+
+##{\cos z = \frac{1}{2}\left(e^{iz} + e^{-iz}\right), \qquad \sin z = \frac{1}{2i}\left(e^{iz} - e^{-iz}\right). \qquad (*)}
+
+\proof{
+##{e^{iz} = \sum_{n=0}^\infty \frac{(iz)^n}{n!} = \sum_{k=0}^\infty \frac{(iz)^{2k}}{(2k)!} + \sum_{k=0}^\infty \frac{(iz)^{2k+1}}{(2k+1)!},}
+
+\p{and #{(iz)^{2k} = (-1)^k z^{2k}}, #{(iz)^{2k+1} = i(-1)^k z^{2k+1}}, so #{e^{iz} = \cos z + i\sin z}. Similarly #{e^{-iz} = \cos z - i\sin z}.}
+}

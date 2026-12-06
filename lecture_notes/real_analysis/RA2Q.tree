@@ -1,0 +1,38 @@
+\title{Termwise differentiation}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f(z) = \sum_{n=0}^\infty a_n z^n} have radius of convergence #{R}. Then #{f} is differentiable at all points with #{|z| < R}, with}
+
+##{f'(z) = \sum_{n=1}^\infty n a_n z^{n-1}.}
+
+\proof{
+\p{(We prove the lemmas afterwards.) By \ref{RA2R} we may define}
+
+##{f'(z) := \sum_{n=1}^\infty n a_n z^{n-1}, \quad |z| < R.}
+
+\p{Required to prove:}
+
+##{\lim_{h \to 0} \frac{f(z + h) - f(z) - hf'(z)}{h} = 0.}
+
+\p{Let}
+
+##{I := \frac{f(z + h) - f(z) - hf'(z)}{h} = \frac{1}{h}\sum_{n=0}^\infty a_n\left((z + h)^n - z^n - nhz^{n-1}\right).}
+
+\p{Then}
+
+##{\begin{aligned}
+|I| &= \frac{1}{|h|}\left|\lim_{N \to \infty}\sum_{n=0}^N a_n\left((z + h)^n - z^n - nhz^{n-1}\right)\right| \\
+&= \frac{1}{|h|}\lim_{N \to \infty}\left|\sum_{n=0}^N a_n\left((z + h)^n - z^n - nhz^{n-1}\right)\right| \quad \text{by continuity of the modulus} \\
+&\le \frac{1}{|h|}\sum_{n=0}^\infty |a_n|\left|(z + h)^n - z^n - nhz^{n-1}\right| \\
+&\le \frac{1}{|h|}\sum_{n=2}^\infty |a_n|\,n(n-1)(|z| + |h|)^{n-2}|h|^2 \\
+&= |h|\sum_{n=2}^\infty |a_n|\,n(n-1)(|z| + |h|)^{n-2},
+\end{aligned}}
+
+\p{where the second inequality is \ref{RA2S}(ii).
+By \ref{RA2R}, for #{|h|} small enough, #{\sum_{n=2}^\infty |a_n|\,n(n-1)(|z| + |h|)^{n-2}} converges to #{A(h)}, say. But #{A(h) \le A(r)} for #{|h| < r} with #{|z| + r < R}. So}
+
+##{|I| \le |h|A(h) \le |h|A(r) \to 0 \quad \text{as } h \to 0.}
+}

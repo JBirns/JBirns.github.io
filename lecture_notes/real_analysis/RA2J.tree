@@ -1,0 +1,100 @@
+\title{Power Series}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{\em{Lectures from 21/2/22.}}
+
+\p{We want to look at}
+
+##{\sum_{n=0}^\infty a_n z^n, \quad z \in \mathbb{C},\; a_n \in \mathbb{C}. \qquad (*)}
+
+\p{(The case #{\sum_{n=0}^\infty a_n(z - z_0)^n}, #{z_0} fixed, can be reduced to #{(*)} by a translation.)}
+
+\transclude{RA2K}
+
+\p{Using this lemma, we will prove that every power series has a \em{radius of convergence}.}
+
+\transclude{RA2L}
+
+\transclude{RA2M}
+
+\p{The following lemma is useful for computing #{R}.}
+
+\transclude{RA2N}
+
+\transclude{RA2O}
+
+\transclude{RA2P}
+
+\p{Power series behave as if “they were polynomials”.}
+
+\transclude{RA2Q}
+
+\p{The proof (non-examinable) needs two auxiliary lemmas.}
+
+\transclude{RA2R}
+
+\transclude{RA2S}
+
+\p{\strong{The Standard Functions}}
+
+\p{We now look at exponentials, logarithms, trigonometric functions, etc. We have already seen that #{\sum_{n=0}^\infty \frac{z^n}{n!}} has #{R = \infty}.}
+
+\transclude{RA2T}
+
+\transclude{RA2U}
+
+\transclude{RA2V}
+
+\p{Now we restrict to #{\mathbb{R}}, #{e\colon \mathbb{R} \to \mathbb{R}}.}
+
+\transclude{RA2W}
+
+\transclude{RA2X}
+
+\transclude{RA2Y}
+
+\transclude{RA2Z}
+
+\transclude{RA30}
+
+\transclude{RA31}
+
+\p{Thus #{r_\alpha(x)} agrees with #{x^\alpha} when #{\alpha \in \mathbb{Q}}, as previously defined.}
+
+\transclude{RA32}
+
+\transclude{RA33}
+
+\transclude{RA34}
+
+\p{\strong{Trigonometric Functions}}
+
+\transclude{RA35}
+
+\transclude{RA36}
+
+\transclude{RA37}
+
+\transclude{RA38}
+
+\p{\strong{Periodicity of the Trigonometric Functions}}
+
+\transclude{RA39}
+
+\transclude{RA3A}
+
+\transclude{RA3B}
+
+\transclude{RA3C}
+
+\transclude{RA3D}
+
+\transclude{RA3E}
+
+\p{\strong{Hyperbolic Functions}}
+
+\transclude{RA3F}
+
+\transclude{RA3G}

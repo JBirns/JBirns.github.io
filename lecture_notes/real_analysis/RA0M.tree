@@ -1,0 +1,11 @@
+\title{The harmonic series diverges}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The converse of \ref{RA0L} is false! For example, #{\sum_{n=1}^\infty \frac{1}{n}} diverges (the \em{harmonic series}). Let #{S_n = \sum_{j=1}^n \frac{1}{j}}. Then}
+
+##{S_{2n} = S_n + \frac{1}{n+1} + \frac{1}{n+2} + \dots + \frac{1}{n+n} > S_n + \frac{1}{2},}
+
+\p{since #{\frac{1}{n+k} \ge \frac{1}{2n}} for #{k = 1, 2, \dots, n}. So if #{S_n \to a}, then #{S_{2n} \to a} also, and thus #{a \ge a + \frac{1}{2}}, a contradiction ⨳.}

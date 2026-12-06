@@ -1,0 +1,19 @@
+\title{Dissection}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A \em{dissection} (or \em{partition}) #{\mathcal{D}} of #{[a, b]} is a finite subset of #{[a, b]} containing the end points #{a} and #{b}. We write #{\mathcal{D} = \lbrace x_0, x_1, \dots, x_n\rbrace } with}
+
+##{a = x_0 < x_1 < \dots < x_{n-1} < x_n = b.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-0.3,0) -- (5.5,0);
+\draw[->] (0,-0.3) -- (0,3.2);
+\draw[thick, domain=0.6:5, samples=50, smooth] plot (\x, {0.8 + 1.4/\x});
+\draw[dashed] (1,0) node[below] {$a$} -- (1,2.2);
+\draw[dashed] (2.4,0) node[below] {$x_{j-1}$} -- (2.4,1.383);
+\draw[dashed] (3.2,0) node[below] {$x_j$} -- (3.2,1.2375);
+\draw[dashed] (4.5,0) node[below] {$b$} -- (4.5,1.111);
+\end{tikzpicture}}

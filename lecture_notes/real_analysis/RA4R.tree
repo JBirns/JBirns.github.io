@@ -1,0 +1,13 @@
+\title{Oscillation}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For an interval #{I}, the \em{oscillation} of #{f} on #{I} is}
+
+##{\omega_f(I) = \sup_I f - \inf_I f.}
+
+\p{The \em{oscillation of #{f} at a point} #{x} is}
+
+##{\omega_f(x) = \lim_{\varepsilon \to 0}\omega_f\big((x - \varepsilon, x + \varepsilon)\big).}

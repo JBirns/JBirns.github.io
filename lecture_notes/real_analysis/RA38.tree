@@ -1,0 +1,9 @@
+\title{Real versus complex trigonometric functions}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{x \in \mathbb{R}}, then #{\sin x, \cos x \in \mathbb{R}}, and #{\sin^2 x + \cos^2 x = 1} gives #{|\sin x|, |\cos x| \le 1}.}
+
+\p{Careful: for #{y \in \mathbb{R}}, #{\cos(iy) = \frac{1}{2}(e^{-y} + e^y)}, so as #{y \to \infty}, #{\cos(iy) \to \infty}!}

@@ -1,0 +1,11 @@
+\title{Sine at #{\omega /2}}
+\taxon{Corollary}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\sin\frac{\omega}{2} = 1}.}
+
+\proof{
+\p{#{\sin^2\frac{\omega}{2} + \cos^2\frac{\omega}{2} = 1} with #{\cos\frac{\omega}{2} = 0}, and #{\sin\frac{\omega}{2} > 0} (as #{0 < \frac{\omega}{2} < 2}).}
+}

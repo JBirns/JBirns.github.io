@@ -1,0 +1,11 @@
+\title{A non-integrable function}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let}
+
+##{f(x) = \begin{cases} 1 & x \in \mathbb{Q} \cap [0, 1], \\ 0 & x \notin \mathbb{Q} \cap [0, 1]. \end{cases}}
+
+\p{Then #{f\colon [0, 1] \to \mathbb{R}} is \em{not} Riemann integrable. Indeed #{\sup_{[x_{j-1}, x_j]} f(x) = 1} and #{\inf_{[x_{j-1}, x_j]} f(x) = 0}, so #{S(f, \mathcal{D}) = 1} and #{s(f, \mathcal{D}) = 0} for all #{\mathcal{D}}. Hence #{I^*(f) = 1} but #{I_*(f) = 0}.}

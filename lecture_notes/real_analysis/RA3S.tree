@@ -1,0 +1,17 @@
+\title{Uniform continuity}
+\taxon{Lemma}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f\colon [a, b] \to \mathbb{R}} be continuous. Then given #{\varepsilon > 0}, there exists #{\delta > 0} such that if #{|x - y| < \delta} then #{|f(x) - f(y)| < \varepsilon}.}
+
+\proof{
+\p{Suppose the claim is false. Then there exists #{\varepsilon > 0} such that for all #{\delta > 0} we can find #{x, y \in [a, b]} with #{|x - y| < \delta} but #{|f(x) - f(y)| \ge \varepsilon}. Take #{\delta = \frac{1}{n}} to get #{x_n, y_n \in [a, b]} with #{|x_n - y_n| < \frac{1}{n}} but #{|f(x_n) - f(y_n)| \ge \varepsilon}.}
+
+\p{By the Bolzano–Weierstrass theorem we have a convergent subsequence #{x_{n_k} \to c \in [a, b]}. Then}
+
+##{|y_{n_k} - c| \le \underbrace{|y_{n_k} - x_{n_k}|}_{\to 0} + \underbrace{|x_{n_k} - c|}_{\to 0} \to 0,}
+
+\p{so #{y_{n_k} \to c}. But #{|f(x_{n_k}) - f(y_{n_k})| \ge \varepsilon}; letting #{k \to \infty}, by continuity of #{f}, #{|f(c) - f(c)| \ge \varepsilon}, i.e. #{0 \ge \varepsilon} ⨳.}
+}

@@ -1,0 +1,13 @@
+\title{Exponentials beat polynomials}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{“Exponentials beat polynomials”:}
+
+##{\lim_{x \to \infty} \frac{e^x}{x^k} = \infty \quad (k > 0).}
+
+\p{Indeed, for #{x > 0}, #{e^x = \sum_{j=0}^\infty \frac{x^j}{j!} > \frac{x^n}{n!}}; now pick #{n > k}, so that}
+
+##{\frac{e^x}{x^k} > \frac{x^{n-k}}{n!} \to \infty \quad \text{as } x \to \infty.}

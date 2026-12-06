@@ -1,0 +1,11 @@
+\title{Differentiable function}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{x \in E} be such that there exist #{x_n \in E} with #{x_n \ne x} for all #{n} and #{x_n \to x} (i.e. #{x} is a limit point of #{E}). #{f} is \em{differentiable} at #{x} with derivative #{f'(x)} if}
+
+##{\lim_{y \to x} \frac{f(y) - f(x)}{y - x} = f'(x).}
+
+\p{If #{f} is differentiable at each #{x \in E}, we say #{f} is \em{differentiable on #{E}}. (Think of #{E} as an interval, or a disc in the case of #{\mathbb{C}}.)}

@@ -1,0 +1,23 @@
+\title{Riemann’s criterion}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A bounded function #{f\colon [a, b] \to \mathbb{R}} is Riemann integrable if and only if given #{\varepsilon > 0}, there exists #{\mathcal{D}} such that #{S(f, \mathcal{D}) - s(f, \mathcal{D}) < \varepsilon}.}
+
+\proof{
+\p{For every dissection #{\mathcal{D}} we have}
+
+##{0 \le I^*(f) - I_*(f) \le S(f, \mathcal{D}) - s(f, \mathcal{D}).}
+
+\p{(#{\Leftarrow}) If the given condition holds, then #{0 \le I^*(f) - I_*(f) \le S(f, \mathcal{D}) - s(f, \mathcal{D}) < \varepsilon} for all #{\varepsilon > 0}, so #{I^*(f) = I_*(f)}.}
+
+\p{(#{\Rightarrow}) Conversely, if #{f} is integrable, by the definition of sup and inf there are partitions #{\mathcal{D}_1} and #{\mathcal{D}_2} such that}
+
+##{\int_a^b f - \frac{\varepsilon}{2} = I_*(f) - \frac{\varepsilon}{2} < s(f, \mathcal{D}_1), \qquad S(f, \mathcal{D}_2) < I^*(f) + \frac{\varepsilon}{2} = \int_a^b f + \frac{\varepsilon}{2}.}
+
+\p{By \ref{RA3K} (since #{\mathcal{D}_1 \cup \mathcal{D}_2 \supseteq \mathcal{D}_1, \mathcal{D}_2}),}
+
+##{S(f, \mathcal{D}_1 \cup \mathcal{D}_2) - s(f, \mathcal{D}_1 \cup \mathcal{D}_2) \le S(f, \mathcal{D}_2) - s(f, \mathcal{D}_1) < \int_a^b f + \frac{\varepsilon}{2} - \int_a^b f + \frac{\varepsilon}{2} = \varepsilon.}
+}

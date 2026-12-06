@@ -1,0 +1,14 @@
+\title{Upper and lower sums}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We define the \em{upper sum} and \em{lower sum} associated with #{\mathcal{D}} by}
+
+##{\begin{aligned}
+S(f, \mathcal{D}) &= \sum_{j=1}^n (x_j - x_{j-1})\sup_{x \in [x_{j-1}, x_j]} f(x) && \text{(upper)}, \\
+s(f, \mathcal{D}) &= \sum_{j=1}^n (x_j - x_{j-1})\inf_{x \in [x_{j-1}, x_j]} f(x) && \text{(lower)}.
+\end{aligned}}
+
+\p{Clearly #{s(f, \mathcal{D}) \le S(f, \mathcal{D})} for all #{\mathcal{D}}.}

@@ -1,0 +1,7 @@
+\title{Alternating harmonic series}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\sum_{n=1}^\infty \frac{(-1)^{n+1}}{n}} converges, by \ref{RA0W}.}

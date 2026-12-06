@@ -1,0 +1,7 @@
+\title{Radius via the root test}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{(Exercise.) One can also use the root test to get that if #{|a_n|^{1/n} \to \ell} then #{R = 1/\ell}.}

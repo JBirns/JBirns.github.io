@@ -1,0 +1,22 @@
+\title{Fundamental theorem of calculus}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If, in addition, #{f} is continuous at #{x}, then #{F} is differentiable at #{x} and #{F'(x) = f(x)}.}
+
+\proof{
+\p{We need to consider, for #{x + h \in [a, b]} and #{h \ne 0},}
+
+##{\begin{aligned}
+\left|\frac{F(x + h) - F(x)}{h} - f(x)\right| &= \frac{1}{|h|}\left|\int_x^{x+h} f(t)\,dt - hf(x)\right| \\
+&= \frac{1}{|h|}\left|\int_x^{x+h} (f(t) - f(x))\,dt\right|.
+\end{aligned}}
+
+\p{That #{f} is continuous at #{x} means that given #{\varepsilon > 0}, there exists #{\delta > 0} such that if #{|t - x| < \delta} then #{|f(t) - f(x)| < \varepsilon}. If #{|h| < \delta}, we can write}
+
+##{\left|\frac{F(x + h) - F(x)}{h} - f(x)\right| \le \frac{1}{|h|}\varepsilon|h| = \varepsilon.}
+
+\p{This means #{\lim_{h \to 0} \frac{F(x + h) - F(x)}{h} = f(x)}.}
+}

@@ -1,0 +1,9 @@
+\title{Fundamental axiom of the real numbers}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{a_n \in \mathbb{R}}, #{A \in \mathbb{R}}, #{a_1 \le a_2 \le a_3 \le \dots} and #{a_n \le A} for all #{n}, then there exists #{a \in \mathbb{R}} such that #{a_n \to a} as #{n \to \infty}.}
+
+\p{In words: an increasing sequence of real numbers bounded above converges.}

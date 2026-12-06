@@ -1,0 +1,11 @@
+\title{Sine and cosine}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+##{\cos z = 1 - \frac{z^2}{2!} + \frac{z^4}{4!} - \dots = \sum_{k=0}^\infty \frac{(-1)^k z^{2k}}{(2k)!}, \qquad \sin z = z - \frac{z^3}{3!} + \frac{z^5}{5!} - \dots = \sum_{k=0}^\infty \frac{(-1)^k z^{2k+1}}{(2k+1)!}.}
+
+\p{Both power series have infinite radius of convergence, and by \ref{RA2Q} we get}
+
+##{(\sin z)' = \cos z, \qquad (\cos z)' = -\sin z.}

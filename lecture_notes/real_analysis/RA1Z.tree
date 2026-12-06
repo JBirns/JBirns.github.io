@@ -1,0 +1,48 @@
+\title{Chain rule}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f\colon U \to \mathbb{C}} be such that #{f(x) \in V} for all #{x \in U}. If #{f} is differentiable at #{a \in U} and #{g\colon V \to \mathbb{C}} is differentiable at #{f(a)}, then #{g \circ f} is differentiable at #{a} with}
+
+##{(g \circ f)'(a) = f'(a)\,g'(f(a)).}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) ellipse (0.9 and 0.7);
+\node at (-0.6,-0.9) {$U$};
+\fill (0,0) circle (1.5pt) node[right] {$a$};
+\draw[->] (1.1,0) -- (2.1,0) node[midway, above] {$f$};
+\draw (3.2,0) ellipse (0.9 and 0.8);
+\fill (3.2,0.2) circle (1.5pt) node[right] {$f(a)$};
+\node at (4.3,0) {$V$};
+\draw[->] (4.6,0) -- (5.6,0) node[midway, above] {$g$};
+\draw (6,-0.5) -- (6,0.5);
+\draw (5.7,0) -- (6.6,0);
+\node at (6.8,0.4) {$\mathbb{C}$};
+\draw[->] (0,-1.2) -- (0,-1.5) -- (6.2,-1.5) -- (6.2,-0.7);
+\node at (3.1,-1.8) {$g \circ f$};
+\end{tikzpicture}}
+
+\proof{
+\p{We know:}
+
+##{\begin{aligned}
+f(x) &= f(a) + (x - a)f'(a) + \varepsilon_f(x)(x - a), && \lim_{x \to a} \varepsilon_f(x) = 0, \\
+g(y) &= g(b) + (y - b)g'(b) + \varepsilon_g(y)(y - b), && \lim_{y \to b} \varepsilon_g(y) = 0,
+\end{aligned}}
+
+\p{where #{b = f(a)}. Set #{\varepsilon_f(a) = 0} and #{\varepsilon_g(b) = 0} to make them continuous at #{x = a} and #{y = b}. Now let #{y = f(x)}, giving}
+
+##{\begin{aligned}
+g(f(x)) &= g(b) + (f(x) - b)g'(b) + \varepsilon_g(f(x))(f(x) - b) \\
+&= g(f(a)) + \left[(x - a)f'(a) + \varepsilon_f(x)(x - a)\right]\left[g'(b) + \varepsilon_g(f(x))\right] \\
+&= g(f(a)) + (x - a)f'(a)g'(b) + (x - a)\sigma(x),
+\end{aligned}}
+
+\p{where}
+
+##{\sigma(x) = \underbrace{\varepsilon_f(x)g'(b)}_{\to 0} + \underbrace{\varepsilon_g(f(x))}_{\to 0}\underbrace{\left(f'(a) + \varepsilon_f(x)\right)}_{\to f'(a)} \to 0 \quad \text{as } x \to a.}
+
+\p{Here #{\varepsilon_g(f(x)) \to 0} because it is the composition of two continuous functions. This is exactly the statement that #{g \circ f} is differentiable at #{a} with derivative #{f'(a)g'(f(a))}.}
+}

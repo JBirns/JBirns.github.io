@@ -1,0 +1,7 @@
+\title{Symmetric limits are weaker}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Careful: this last bit is \em{not} the same as saying that #{\lim_{R \to \infty}\int_{-R}^R f} exists; it is stronger. For example, #{\int_{-R}^R x\,dx = 0} for all #{R}, but #{\int_{-\infty}^\infty x\,dx} does not exist.}

@@ -1,0 +1,9 @@
+\title{Quotient rule}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{From (iii) and (iv) we get}
+
+##{\left(\frac{f(x)}{g(x)}\right)' = \frac{f'(x)g(x) - f(x)g'(x)}{[g(x)]^2}.}

@@ -1,0 +1,7 @@
+\title{Rational powers}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{g(x) = x^r} with #{r \in \mathbb{Q}}, then #{g'(x) = rx^{r-1}}.}

@@ -1,0 +1,7 @@
+\title{Exponential as a group isomorphism}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{e\colon (\mathbb{R}, +) \to ((0, \infty), \times)} is a group isomorphism. Since #{e} is a bijection, we have an inverse #{\ell\colon (0, \infty) \to \mathbb{R}}.}

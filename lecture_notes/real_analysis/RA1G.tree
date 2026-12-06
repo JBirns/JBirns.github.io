@@ -1,0 +1,9 @@
+\title{Limit of a function}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f\colon E \subseteq \mathbb{C} \to \mathbb{C}} and let #{a \in \mathbb{C}} be a limit point of #{E}. We say that #{\lim_{z \to a} f(z) = \ell} (“#{f} tends to #{\ell} as #{z} tends to #{a}”) if given #{\varepsilon > 0}, there exists #{\delta > 0} such that whenever #{0 < |z - a| < \delta} and #{z \in E}, then #{|f(z) - \ell| < \varepsilon}.}
+
+\p{Equivalently, #{f(z_n) \to \ell} for every sequence #{z_n \in E} with #{z_n \ne a} and #{z_n \to a} (proved exactly as in \ref{RA19}).}

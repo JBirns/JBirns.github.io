@@ -1,0 +1,29 @@
+\title{Composition of continuous functions}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f\colon A \to \mathbb{C}} and #{g\colon B \to \mathbb{C}} be two functions such that #{f(A) \subseteq B}. Suppose #{f} is continuous at #{a \in A} and #{g} is continuous at #{f(a)}. Then #{g \circ f\colon A \to \mathbb{C}} is continuous at #{a}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) ellipse (0.8 and 0.6);
+\node at (-0.9,0.5) {$A$};
+\fill (0,0) circle (1.5pt) node[right] {$a$};
+\draw[->] (1,0) -- (2,0) node[midway, above] {$f$};
+\draw (3.6,0) ellipse (1.4 and 1);
+\node at (4.6,-1.1) {$B$};
+\draw (3.4,0) ellipse (0.7 and 0.5);
+\node[font=\small] at (3.3,-0.3) {$f(A)$};
+\fill (3.4,0) circle (1.5pt) node[right] {$f(a)$};
+\draw[->] (5.2,0) -- (6.2,0) node[midway, above] {$g$};
+\draw (6.6,-0.6) -- (6.6,0.6);
+\draw (6.2,0) -- (7.4,0);
+\node at (7.6,0.5) {$\mathbb{C}$};
+\draw[->] (0,-1.4) -- (0,-1.7) -- (6.8,-1.7) -- (6.8,-0.8);
+\node at (3.4,-2) {$g \circ f$};
+\end{tikzpicture}}
+
+\proof{
+\p{Take any sequence #{z_n \to a}. By assumption #{f(z_n) \to f(a)}. Set #{w_n = f(z_n) \in B}. Then #{w_n \to f(a)}, so #{g(w_n) \to g(f(a))}, i.e. #{g(f(z_n)) \to g(f(a))}.}
+}

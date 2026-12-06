@@ -1,0 +1,14 @@
+\title{A rearrangement changes the sum}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{(Sheet 1, Q7.) Consider}
+
+##{\begin{aligned}
+&\text{(I)} && 1 - \tfrac{1}{2} + \tfrac{1}{3} - \tfrac{1}{4} + \dots \\
+&\text{(II)} && 1 + \tfrac{1}{3} - \tfrac{1}{2} + \tfrac{1}{5} + \tfrac{1}{7} - \tfrac{1}{4} + \tfrac{1}{9} + \tfrac{1}{11} - \tfrac{1}{6} + \dots
+\end{aligned}}
+
+\p{Let #{s_n} be the partial sums of (I) and #{t_n} the partial sums of (II). Then #{s_n \to s > 0}, but #{t_n \to \frac{3s}{2}}.}

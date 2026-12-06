@@ -1,0 +1,24 @@
+\title{Cauchy’s mean value theorem}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f, g\colon [a, b] \to \mathbb{R}} be continuous and differentiable on #{(a, b)}. Then there exists #{t \in (a, b)} such that}
+
+##{(f(b) - f(a))g'(t) = f'(t)(g(b) - g(a)).}
+
+\proof{
+\p{Let}
+
+##{\phi(x) = \begin{vmatrix} 1 & 1 & 1 \\ f(a) & f(x) & f(b) \\ g(a) & g(x) & g(b) \end{vmatrix}.}
+
+\p{Then #{\phi} is continuous on #{[a, b]} and differentiable on #{(a, b)}; also #{\phi(a) = \phi(b) = 0} (two equal columns). By Rolle’s theorem, there exists #{t \in (a, b)} such that #{\phi'(t) = 0}. Now}
+
+##{\begin{aligned}
+\phi'(x) &= f'(x)g(b) - g'(x)f(b) + f(a)g'(x) - g(a)f'(x) \\
+&= f'(x)[g(b) - g(a)] + g'(x)[f(a) - f(b)],
+\end{aligned}}
+
+\p{so #{\phi'(t) = 0} gives the result.}
+}

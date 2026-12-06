@@ -1,0 +1,27 @@
+\title{Continuous functions are integrable}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f\colon [a, b] \to \mathbb{R}} be continuous. Then #{f} is Riemann integrable.}
+
+\proof{
+\p{By \ref{RA3S}, given #{\varepsilon > 0} there exists #{\delta > 0} such that #{|x - y| < \delta} implies #{|f(x) - f(y)| < \varepsilon}. Let}
+
+##{\mathcal{D} = \left\lbrace a + \frac{(b-a)j}{n} : 0 \le j \le n\right\rbrace ,}
+
+\p{and choose #{n} large enough that #{\frac{b-a}{n} < \delta}. Then for #{x, y \in [x_{j-1}, x_j]},}
+
+##{|f(x) - f(y)| < \varepsilon, \quad \text{since } |x - y| \le |x_j - x_{j-1}| = \frac{b-a}{n} < \delta. \qquad (*)}
+
+\p{Observe that}
+
+##{\max_{x \in [x_{j-1}, x_j]} f(x) - \min_{x \in [x_{j-1}, x_j]} f(x) = f(p_j) - f(q_j), \quad p_j, q_j \in [x_{j-1}, x_j],}
+
+\p{the max and min being achieved by continuity. Hence}
+
+##{S(f, \mathcal{D}) - s(f, \mathcal{D}) = \sum_{j=1}^n \underbrace{(x_j - x_{j-1})}_{= \frac{b-a}{n}}\underbrace{[f(p_j) - f(q_j)]}_{< \varepsilon \text{ by } (*)} < \varepsilon(b - a).}
+
+\p{Now use \ref{RA3P}.}
+}

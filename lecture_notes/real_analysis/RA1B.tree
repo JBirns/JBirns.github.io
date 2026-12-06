@@ -1,0 +1,11 @@
+\title{Polynomials are continuous}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The function #{f(z) = z} is continuous, so by using \ref{RA1A} we get that every polynomial is continuous at every point in #{\mathbb{C}}.}
+
+\p{We say that #{f} is \em{continuous on #{E}} if it is continuous at every #{a \in E}.}
+
+\p{Still, it is instructive to prove \ref{RA1A} directly from the #{\varepsilon}–#{\delta} definition.}

@@ -1,0 +1,34 @@
+\title{A jump in #{f} gives a corner in #{F}}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let}
+
+##{f\lparen x\rparen  = \begin{cases} -1 & x \in \lbrack -1, 0\rbrack , \\ 1 & x \in \lparen 0, 1\rbrack . \end{cases}}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-1.8,0) -- (1.8,0) node[right] {$x$};
+\draw[->] (0,-1.5) -- (0,1.5) node[above] {$f$};
+\draw[thick] (-1,-1) -- (0,-1);
+\fill (0,-1) circle (1.5pt);
+\draw[thick] (0,1) -- (1,1);
+\draw (0,1) circle (1.5pt);
+\node[below] at (-1,0) {$-1$};
+\node[below] at (1,0) {$1$};
+\begin{scope}[xshift=5cm]
+\draw[->] (-1.8,0) -- (1.8,0) node[right] {$x$};
+\draw[->] (0,-1.5) -- (0,1) node[above] {$F$};
+\draw[thick] (-1,0) -- (0,-1) -- (1,0);
+\node[above] at (-1,0) {$-1$};
+\node[above] at (1,0) {$1$};
+\node[right] at (0,-1) {$-1$};
+\end{scope}
+\end{tikzpicture}}
+
+\p{#{f} is monotone, hence integrable, and (with #{a = -1})}
+
+##{F(x) = \begin{cases} -x - 1 & x \le 0, \\ x - 1 & x \ge 0, \end{cases} \qquad \text{i.e.\; } F(x) = -1 + |x|.}
+
+\p{So #{F} is not differentiable at #{0}, where #{f} is not continuous.}

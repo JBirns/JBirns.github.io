@@ -1,0 +1,9 @@
+\title{Conditional convergence}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{\sum a_n} converges but #{\sum |a_n|} does not, it is sometimes said that #{\sum a_n} is \em{conditionally convergent}.}
+
+\p{“Conditionally” because the sum to which the series converges is conditional on the order in which the elements of the sequence are taken, i.e. it can change if the series is rearranged.}

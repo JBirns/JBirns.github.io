@@ -1,0 +1,12 @@
+\title{Equivalent forms of the fundamental axiom}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The fundamental axiom is equivalent to each of:}
+
+\ul{
+\li{\strong{(1)} a decreasing sequence of reals bounded below converges;}
+\li{\strong{(2)} every non-empty set of real numbers that is bounded above has a supremum (the \em{least upper bound axiom}).}
+}

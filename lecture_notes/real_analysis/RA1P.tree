@@ -1,0 +1,7 @@
+\title{Increasing functions}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{f} is \em{increasing} for #{x \in [a, b]} if #{f(x_1) \le f(x_2)} for all #{x_1, x_2} such that #{a \le x_1 < x_2 \le b}. If #{f(x_1) < f(x_2)} we say #{f} is \em{strictly increasing}. Similarly for \em{decreasing} and \em{strictly decreasing}.}

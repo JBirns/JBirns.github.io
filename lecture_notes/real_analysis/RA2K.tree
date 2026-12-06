@@ -1,0 +1,15 @@
+\title{Convergence at a point gives absolute convergence inside}
+\taxon{Lemma}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{\sum_{n=0}^\infty a_n z_1^n} converges and #{|z| < |z_1|}, then #{\sum_{n=0}^\infty a_n z^n} converges absolutely.}
+
+\proof{
+\p{Since #{\sum_{n=0}^\infty a_n z_1^n} converges, #{a_n z_1^n \to 0}. Thus there exists #{K > 0} such that #{|a_n z_1^n| \le K} for all #{n}. Then}
+
+##{|a_n z^n| = \frac{|a_n z_1^n|\,|z^n|}{|z_1|^n} \le K\underbrace{\left|\frac{z}{z_1}\right|^n}_{\left|\frac{z}{z_1}\right| < 1}.}
+
+\p{Since the geometric series #{\sum_{n=0}^\infty \left|\frac{z}{z_1}\right|^n} converges, the lemma follows by comparison.}
+}

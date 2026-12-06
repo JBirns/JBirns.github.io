@@ -1,0 +1,27 @@
+\title{Complex conjugation is nowhere differentiable}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f\colon \mathbb{C} \to \mathbb{C}}, #{f(z) = \bar{z}}. Sequences need to converge from all directions, so we take sequences approaching #{z} from two directions.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-0.3,0) -- (4,0);
+\draw[->] (0,-0.3) -- (0,2.5);
+\fill (2,1.3) circle (1.5pt) node[below left] {$z$};
+\foreach \i in {1,...,5} { \fill (2+0.8/\i,1.3) circle (0.8pt); }
+\foreach \i in {1,...,5} { \fill (2,1.3+0.8/\i) circle (0.8pt); }
+\end{tikzpicture}}
+
+\p{Take #{z_n = z + \frac{1}{n} \to z}. Then}
+
+##{\frac{f(z_n) - f(z)}{z_n - z} = \frac{\bar{z} + \frac{1}{n} - \bar{z}}{z + \frac{1}{n} - z} = 1.}
+
+\p{Now take #{z_n = z + \frac{i}{n} \to z}. Then}
+
+##{\frac{f(z_n) - f(z)}{z_n - z} = \frac{\bar{z} - \frac{i}{n} - \bar{z}}{z + \frac{i}{n} - z} = -1.}
+
+\p{So #{\lim_{w \to z} \frac{f(w) - f(z)}{w - z}} does not exist: #{f} is nowhere #{\mathbb{C}}-differentiable! Yet writing #{z = x + iy}, #{f(x, y) = (x, -y)} is a very nice map of the plane.}
+
+\p{IB [Complex Analysis](CA00) explores the consequences of #{\mathbb{C}}-differentiability.}

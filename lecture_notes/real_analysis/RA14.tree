@@ -1,0 +1,7 @@
+\title{Rearrangement}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\sigma} be a bijection of #{\mathbb{N}}. Then #{a_n' = a_{\sigma(n)}} is a \em{rearrangement} of #{a_n}.}

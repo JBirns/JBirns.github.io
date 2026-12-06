@@ -1,0 +1,17 @@
+\title{The two definitions agree}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{\ref{RA17} and \ref{RA18} are equivalent.}
+
+\proof{
+\p{(\ref{RA18} #{\Rightarrow} \ref{RA17}.) We know that given #{\varepsilon > 0}, there exists #{\delta > 0} such that if #{|z - a| < \delta} and #{z \in E} then #{|f(z) - f(a)| < \varepsilon}. Let #{z_n \to a}. Then there exists #{n_0} such that for all #{n \ge n_0} we have #{|z_n - a| < \delta}, hence #{|f(z_n) - f(a)| < \varepsilon}, i.e. #{f(z_n) \to f(a)}.}
+
+\p{(\ref{RA17} #{\Rightarrow} \ref{RA18}.) Assume #{f(z_n) \to f(a)} whenever #{z_n \to a} with #{z_n \in E}. Suppose #{f} is \em{not} continuous at #{a} according to \ref{RA18}:}
+
+##{\exists\, \varepsilon > 0 \text{ such that } \forall \delta > 0 \text{ there exists } z \in E \text{ with } |z - a| < \delta \text{ and } |f(z) - f(a)| \ge \varepsilon. \qquad (*)}
+
+\p{Let #{\delta = \frac{1}{n}}; from #{(*)} we get #{z_n} such that #{|z_n - a| < \frac{1}{n}} and #{|f(z_n) - f(a)| \ge \varepsilon}. Clearly #{z_n \to a}, but #{f(z_n)} does not tend to #{f(a)} because #{|f(z_n) - f(a)| \ge \varepsilon} ⨳.}
+}

@@ -1,0 +1,24 @@
+\title{Two inequalities}
+\taxon{Lemma}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\strong{(1)} [(i)] #{\dbinom{n}{r} \le n(n-1)\dbinom{n-2}{r-2}} for all #{2 \le r \le n}.}
+\li{\strong{(2)} [(ii)] #{\left|(z + h)^n - z^n - nhz^{n-1}\right| \le n(n-1)(|z| + |h|)^{n-2}|h|^2} for all #{z, h \in \mathbb{C}}.}
+}
+
+\proof{
+\p{(i) We have}
+
+##{\binom{n}{r}\Big /\binom{n-2}{r-2} = \frac{n!}{r!\,(n-r)!} \cdot \frac{(r-2)!\,(n-r)!}{(n-2)!} = \frac{n(n-1)}{r(r-1)} \le n(n-1).}
+
+\p{(ii) By the binomial theorem, #{(z + h)^n - z^n - nhz^{n-1} = \sum_{r=2}^n \binom{n}{r}z^{n-r}h^r}. Thus}
+
+##{\begin{aligned}
+\left|(z + h)^n - z^n - nhz^{n-1}\right| &\le \sum_{r=2}^n \binom{n}{r}|z|^{n-r}|h|^r \\
+&\le n(n-1)\left[\sum_{r=2}^n \binom{n-2}{r-2}|z|^{n-r}|h|^{r-2}\right]|h|^2 \quad \text{by (i)} \\
+&= n(n-1)(|z| + |h|)^{n-2}|h|^2.
+\end{aligned}}
+}

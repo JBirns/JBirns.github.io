@@ -1,0 +1,11 @@
+\title{Continuous functions on closed intervals are bounded}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f\colon [a, b] \to \mathbb{R}} be continuous. Then there exists #{K} such that #{|f(x)| \le K} for all #{x \in [a, b]}.}
+
+\proof{
+\p{We argue by contradiction. Suppose the statement is false. Then given any integer #{n \ge 1}, there exists #{x_n \in [a, b]} such that #{|f(x_n)| > n}. By Bolzano–Weierstrass, #{x_n} has a convergent subsequence #{x_{n_j} \to x}. Since #{a \le x_{n_j} \le b}, we must have #{x \in [a, b]}. By the continuity of #{f}, #{f(x_{n_j}) \to f(x)}. But #{|f(x_{n_j})| > n_j \to \infty} as #{j \to \infty} ⨳.}
+}

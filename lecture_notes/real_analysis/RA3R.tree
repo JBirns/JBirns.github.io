@@ -1,0 +1,27 @@
+\title{Monotone functions are integrable}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f\colon [a, b] \to \mathbb{R}} be monotone. Then #{f} is integrable.}
+
+\proof{
+\p{Suppose #{f} is increasing (the same proof works for decreasing). Then}
+
+##{\sup_{x \in [x_{j-1}, x_j]} f(x) = f(x_j), \qquad \inf_{x \in [x_{j-1}, x_j]} f(x) = f(x_{j-1}).}
+
+\p{Thus}
+
+##{S(f, \mathcal{D}) - s(f, \mathcal{D}) = \sum_{j=1}^n (x_j - x_{j-1})[f(x_j) - f(x_{j-1})].}
+
+\p{Now choose}
+
+##{\mathcal{D} = \left\lbrace a, a + \frac{b-a}{n}, a + \frac{2(b-a)}{n}, \dots, b\right\rbrace , \quad x_j = a + \frac{(b-a)j}{n},\; 0 \le j \le n.}
+
+\p{Then the sum telescopes:}
+
+##{S(f, \mathcal{D}) - s(f, \mathcal{D}) = \frac{b-a}{n}(f(b) - f(a)).}
+
+\p{Take #{n} large enough that #{\frac{b-a}{n}(f(b) - f(a)) < \varepsilon}, and use \ref{RA3P}.}
+}

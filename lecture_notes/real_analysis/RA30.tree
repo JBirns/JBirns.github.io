@@ -1,0 +1,24 @@
+\title{Properties of real powers}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{x, y > 0} and #{\alpha, \beta \in \mathbb{R}}. Then:}
+
+\ul{
+\li{\strong{(1)} [(i)] #{r_\alpha(xy) = r_\alpha(x)r_\alpha(y)};}
+\li{\strong{(2)} [(ii)] #{r_{\alpha + \beta}(x) = r_\alpha(x)r_\beta(x)};}
+\li{\strong{(3)} [(iii)] #{r_\alpha(r_\beta(x)) = r_{\alpha\beta}(x)};}
+\li{\strong{(4)} [(iv)] #{r_1(x) = x} and #{r_0(x) = 1}.}
+}
+
+\proof{
+\p{(i) #{r_\alpha(xy) = e(\alpha\,\ell(xy)) = e(\alpha\,\ell(x) + \alpha\,\ell(y)) = e(\alpha\,\ell(x))e(\alpha\,\ell(y)) = r_\alpha(x)r_\alpha(y)}.}
+
+\p{(ii) #{r_{\alpha + \beta}(x) = e((\alpha + \beta)\ell(x)) = e(\alpha\,\ell(x) + \beta\,\ell(x)) = e(\alpha\,\ell(x))e(\beta\,\ell(x)) = r_\alpha(x)r_\beta(x)}.}
+
+\p{(iii) #{r_\alpha(r_\beta(x)) = r_\alpha(e(\beta\,\ell(x))) = e(\alpha\,\underbrace{\ell(e(\beta\,\ell(x)))}_{=\beta\ell(x)}) = e(\alpha\beta\,\ell(x)) = r_{\alpha\beta}(x)}.}
+
+\p{(iv) #{r_1(x) = e(\ell(x)) = x} and #{r_0(x) = e(0) = 1}.}
+}

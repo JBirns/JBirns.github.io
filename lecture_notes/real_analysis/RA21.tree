@@ -1,0 +1,30 @@
+\title{Rolle’s theorem}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f\colon [a, b] \to \mathbb{R}} be continuous on #{[a, b]} and differentiable on #{(a, b)}. If #{f(a) = f(b)} then there exists #{c \in (a, b)} such that #{f'(c) = 0}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-0.3,0) -- (4.5,0) node[right] {$x$};
+\draw[->] (0,-0.3) -- (0,2.5);
+\draw[dashed] (0,1) node[left] {$k$} -- (4.2,1);
+\draw[dashed] (0,2) node[left] {$M$} -- (2,2);
+\draw[thick] (1,1) .. controls (1.4,2.4) and (2.6,2.4) .. (3,1);
+\fill (1,1) circle (1.5pt);
+\fill (3,1) circle (1.5pt);
+\draw[dotted] (2,2) -- (2,0) node[below] {$c$};
+\draw (1,0.1) -- (1,-0.1) node[below] {$a$};
+\draw (3,0.1) -- (3,-0.1) node[below] {$b$};
+\end{tikzpicture}}
+
+\proof{
+\p{Let #{M = \max_{x \in [a, b]} f(x)} and #{m = \min_{x \in [a, b]} f(x)}. Recall (\ref{RA1N}) that these values are achieved. Let #{k = f(a) = f(b)}. If #{M = m = k}, then #{f} is constant and #{f'(c) = 0} for all #{c \in (a, b)}.}
+
+\p{If #{f} is not constant, then #{M > k} or #{m < k}. Suppose #{M > k}. By \ref{RA1N}, there exists #{c \in (a, b)} such that #{f(c) = M}. If #{f'(c) > 0}, then there are values to the right of #{c} for which #{f(x) > f(c)}. Why? We have}
+
+##{f(c + h) - f(c) = h\left(f'(c) + \varepsilon_f(h)\right),}
+
+\p{and since #{\varepsilon_f(h) \to 0} as #{h \to 0}, #{f'(c) + \varepsilon_f(h) > 0} for #{h} small. This contradicts that #{M} is the maximum. Similarly, if #{f'(c) < 0}, there exists #{x} to the left of #{c} for which #{f(x) > f(c)}. Hence #{f'(c) = 0}. (The case #{m < k} is similar.)}
+}

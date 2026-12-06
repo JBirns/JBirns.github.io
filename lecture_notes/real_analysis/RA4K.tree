@@ -1,0 +1,13 @@
+\title{Euler’s constant}
+\taxon{Corollary}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{As #{n \to \infty},}
+
+##{1 + \frac{1}{2} + \dots + \frac{1}{n} - \log n \to \gamma, \quad \text{with } 0 \le \gamma \le 1.}
+
+\proof{
+\p{Set #{f(x) = \frac{1}{x}} and use \ref{RA4H}.}
+}

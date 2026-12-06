@@ -1,0 +1,39 @@
+\title{Relation with geometry}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Given two vectors #{\mathbf{x}, \mathbf{y} \in \mathbb{R}^2}, define #{\mathbf{x} \cdot \mathbf{y}} as in Vectors and Matrices:}
+
+##{\mathbf{x} \cdot \mathbf{y} = x_1y_1 + x_2y_2, \quad \mathbf{x} = (x_1, x_2),\; \mathbf{y} = (y_1, y_2).}
+
+\p{By Cauchy–Schwarz, #{|\mathbf{x} \cdot \mathbf{y}| \le |\mathbf{x}||\mathbf{y}|}, where #{|\mathbf{x}|^2 = x_1^2 + x_2^2}. So for #{\mathbf{x} \ne 0}, #{\mathbf{y} \ne 0},}
+
+##{-1 \le \frac{\mathbf{x} \cdot \mathbf{y}}{|\mathbf{x}||\mathbf{y}|} \le 1.}
+
+\p{Define the \em{angle} between #{\mathbf{x}} and #{\mathbf{y}} as the unique #{\theta \in [0, \pi]} with}
+
+##{\cos\theta = \frac{\mathbf{x} \cdot \mathbf{y}}{|\mathbf{x}||\mathbf{y}|}.}
+
+\p{(This is well defined since #{\cos} is a strictly decreasing bijection #{[0, \pi] \to [-1, 1]}.)}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (0,0) -- (2,0.3) node[right] {$\mathbf{x}$};
+\draw[->] (0,0) -- (0.9,1.3) node[above] {$\mathbf{y}$};
+\draw (0.5,0.075) arc (8.5:55:0.5);
+\node at (0.55,0.35) {$\theta$};
+\begin{scope}[xshift=5cm, yshift=0.3cm]
+\draw[->] (-1.5,0) -- (1.8,0) node[right] {$\mathbf{e}_1$};
+\draw[->] (0,-1.4) -- (0,1.6) node[above] {$\mathbf{e}_2$};
+\draw (0,0) circle (1.2);
+\draw[->] (0,0) -- (0.92,0.77) node[above right] {$\mathbf{x}$};
+\draw[dashed] (0.92,0.77) -- (0.92,0);
+\node[right] at (0.92,0.35) {$v$};
+\node[below] at (0.46,0) {$h$};
+\draw (0.4,0) arc (0:40:0.4);
+\node at (0.6,0.2) {$\theta$};
+\end{scope}
+\end{tikzpicture}}
+
+\p{For a unit vector #{\mathbf{x} = (h, v)}, #{\cos\theta = \mathbf{x} \cdot \mathbf{e}_1 = h}.}

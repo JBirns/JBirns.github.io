@@ -1,0 +1,16 @@
+\title{MVT with #{\theta}}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We will often write #{f(a + h) = f(a) + hf'(a + \theta h)} with #{\theta \in (0, 1)} (taking “#{b}” #{= a + h}).}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) -- (4,0);
+\draw (0,-0.15) -- (0,0.15) node[below=8pt] {$a$};
+\draw (1.6,-0.1) -- (1.6,0.1) node[above] {$a + \theta h$};
+\draw (4,-0.15) -- (4,0.15) node[below=8pt] {$a + h$};
+\end{tikzpicture}}
+
+\p{Caution: #{\theta = \theta(h)} depends on #{h}!}

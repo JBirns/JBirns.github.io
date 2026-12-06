@@ -1,0 +1,9 @@
+\title{Measure zero}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\ell(I)} be the length of an interval #{I}. A subset #{A \subseteq \mathbb{R}} is said to have \em{measure zero} if for each #{\varepsilon > 0}, there exists a countable collection of intervals #{I_j} such that}
+
+##{A \subseteq \bigcup_{j=1}^\infty I_j \quad \text{and} \quad \sum_j \ell(I_j) < \varepsilon.}

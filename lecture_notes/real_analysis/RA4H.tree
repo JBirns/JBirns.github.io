@@ -1,0 +1,28 @@
+\title{Integral test}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f(x)} be a positive, decreasing function for #{x \ge 1}. Then:}
+
+\ul{
+\li{\strong{(1)} the integral #{\int_1^\infty f(x)\,dx} and the series #{\sum_{n=1}^\infty f(n)} both converge or both diverge;}
+\li{\strong{(2)} as #{n \to \infty}, #{\sum_{r=1}^n f(r) - \int_1^n f(x)\,dx} tends to a limit #{\ell} such that #{0 \le \ell \le f(1)}.}
+}
+
+\proof{
+\p{If #{n - 1 \le x \le n}, then #{f(n - 1) \ge f(x) \ge f(n)}, so}
+
+##{f(n - 1) \ge \int_{n-1}^n f(x)\,dx \ge f(n). \qquad (*)}
+
+\p{Adding,}
+
+##{\sum_{r=1}^{n-1} f(r) \ge \int_1^n f(x)\,dx \ge \sum_{r=2}^n f(r). \qquad (**)}
+
+\p{From this, claim (1) is clear. For the proof of (2), set}
+
+##{\phi(n) = \sum_{r=1}^n f(r) - \int_1^n f(x)\,dx.}
+
+\p{Then #{\phi(n) - \phi(n - 1) = f(n) - \int_{n-1}^n f(x)\,dx \le 0} by #{(*)}, and #{0 \le \phi(n) \le f(1)} from #{(**)}. Thus #{\phi(n)} is decreasing and bounded below, so it tends to a limit #{\ell} with #{0 \le \ell \le f(1)}.}
+}

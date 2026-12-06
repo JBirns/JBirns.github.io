@@ -1,0 +1,15 @@
+\title{#{\sum 1/n^k}}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{k > 0} and consider #{\sum_{n=1}^\infty \frac{1}{n^k}}, with #{a_n = \frac{1}{n^k}}.}
+
+\p{\em{Claim:} the series converges if and only if #{k > 1}.}
+
+\p{\em{Proof.} The #{a_n} form a decreasing sequence of positive terms: #{\frac{1}{(n+1)^k} < \frac{1}{n^k}} since #{\left(\frac{n}{n+1}\right)^k < 1 \iff \frac{n}{n+1} < 1}. Now}
+
+##{2^n a_{2^n} = 2^n \left(\frac{1}{2^n}\right)^k = 2^{n - nk} = \left(2^{1-k}\right)^n = r^n, \quad r = 2^{1-k}.}
+
+\p{Since #{\sum r^n} converges if and only if #{r < 1}, by \ref{RA0U} #{\sum \frac{1}{n^k}} converges if and only if #{2^{1-k} < 1}, i.e. #{(1-k)\log_2 2 < \log_2 1}, i.e. #{1 - k < 0}, i.e. #{k > 1}.}

@@ -1,0 +1,16 @@
+\title{Limits in #{\mathbb{C}}}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The definition of the limit of a sequence makes perfect sense for #{a_n \in \mathbb{C}}: #{a_n \to a} if given #{\varepsilon > 0}, there exists #{N} such that #{|a_n - a| < \varepsilon} for all #{n \ge N}, i.e. eventually every #{a_n} lies in the disc of radius #{\varepsilon} about #{a}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) circle (1);
+\fill (0,0) circle (1.5pt) node[right] {$a$};
+\draw[dashed] (0,0) -- (0.7,0.7) node[midway, above left] {$\varepsilon$};
+\fill (-0.4,-0.5) circle (1.5pt) node[right] {$a_n$};
+\end{tikzpicture}}
+
+\p{The first six parts of \ref{RA07} hold in the same way over #{\mathbb{C}}. Part (vii) does not make sense over #{\mathbb{C}}, since it uses the order of #{\mathbb{R}}.}

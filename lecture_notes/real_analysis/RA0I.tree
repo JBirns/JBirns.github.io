@@ -1,0 +1,24 @@
+\title{Linearity and tails of series}
+\taxon{Lemma}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\strong{(1)} [(i)] If #{\sum_{j=1}^\infty a_j} and #{\sum_{j=1}^\infty b_j} converge, then so does #{\sum_{j=1}^\infty (\lambda a_j + \mu b_j)}, where #{\lambda, \mu \in \mathbb{C}}.}
+\li{\strong{(2)} [(ii)] Suppose there exists #{N} such that #{a_j = b_j} for all #{j \ge N}. Then either #{\sum_{j=1}^\infty a_j} and #{\sum_{j=1}^\infty b_j} both converge, or both diverge (initial terms do not matter).}
+}
+
+\proof{
+\p{(i) This follows from \ref{RA07}(iii)–(v) applied to the partial sums, since #{\sum_{j=1}^n (\lambda a_j + \mu b_j) = \lambda \sum_{j=1}^n a_j + \mu \sum_{j=1}^n b_j}.}
+
+\p{(ii) For #{n \ge N},}
+
+##{S_n = \sum_{j=1}^n a_j = \sum_{j=1}^{N-1} a_j + \sum_{j=N}^n a_j, \qquad A_n = \sum_{j=1}^n b_j = \sum_{j=1}^{N-1} b_j + \sum_{j=N}^n b_j,}
+
+\p{so}
+
+##{S_n - A_n = \underbrace{\sum_{j=1}^{N-1} a_j - \sum_{j=1}^{N-1} b_j}_{\text{constant}}.}
+
+\p{So #{S_n} converges if and only if #{A_n} does.}
+}

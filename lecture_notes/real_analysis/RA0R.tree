@@ -1,0 +1,21 @@
+\title{Ratio test / D’Alembert’s test}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{a_n > 0} and #{\dfrac{a_{n+1}}{a_n} \to \ell}. If #{\ell < 1}, #{\sum a_n} converges. If #{\ell > 1}, #{\sum a_n} diverges.}
+
+\proof{
+\p{Suppose #{\ell < 1} and choose #{r} with #{\ell < r < 1}. Then there exists #{N} such that for all #{n \ge N}, #{\frac{a_{n+1}}{a_n} < r}. Therefore, for #{n > N},}
+
+##{a_n = \frac{a_n}{a_{n-1}} \cdot \frac{a_{n-1}}{a_{n-2}} \cdots \frac{a_{N+1}}{a_N} \cdot a_N < a_N r^{n-N},}
+
+\p{so #{a_n < K r^n} with #{K = a_N r^{-N}} independent of #{n}. Since #{\sum r^n} converges, so does #{\sum a_n} by \ref{RA0N}.}
+
+\p{If #{\ell > 1}, choose #{1 < r < \ell}. Then #{\frac{a_{n+1}}{a_n} > r} for all #{n \ge N}, and as before}
+
+##{a_n = \frac{a_n}{a_{n-1}} \cdot \frac{a_{n-1}}{a_{n-2}} \cdots \frac{a_{N+1}}{a_N} \cdot a_N > a_N r^{n-N} \to \infty \quad \text{as } n \to \infty.}
+
+\p{So #{\sum a_n} diverges.}
+}

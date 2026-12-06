@@ -1,0 +1,7 @@
+\title{Monotone and continuous functions are bounded}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Monotone and continuous functions on #{[a, b]} are bounded (see \ref{RA1M} for the case of continuous functions; a monotone function lies between #{f(a)} and #{f(b)}).}

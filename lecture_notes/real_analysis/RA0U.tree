@@ -1,0 +1,46 @@
+\title{Cauchy’s condensation test}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{a_n} be a decreasing sequence of positive terms. Then}
+
+##{\sum_{n=1}^\infty a_n \text{ converges} \iff \sum_{n=1}^\infty 2^n a_{2^n} \text{ converges}.}
+
+\proof{
+\p{First we observe that, since #{a_n} is decreasing,}
+
+##{\underbrace{a_{2^k} \le a_{2^{k-1}+i}}_{(*_1)} \quad\text{and}\quad \underbrace{a_{2^{k-1}+i} \le a_{2^{k-1}}}_{(*_2)} \qquad \text{for } 1 \le i \le 2^{k-1} \text{ and } k \ge 1.}
+
+\p{(#{\Rightarrow}) Assume #{\sum_{n=1}^\infty a_n} converges with sum #{A}, say. Then}
+
+##{\begin{aligned}
+2^{n-1} a_{2^n} &= \underbrace{a_{2^n} + \dots + a_{2^n}}_{2^{n-1}\text{ times}} \\
+&\le a_{2^{n-1}+1} + a_{2^{n-1}+2} + \dots + a_{2^n} \quad \text{by } (*_1) \\
+&= \sum_{m=2^{n-1}+1}^{2^n} a_m.
+\end{aligned}}
+
+\p{Therefore}
+
+##{\sum_{n=1}^N 2^{n-1} a_{2^n} \le \sum_{n=1}^N \sum_{m=2^{n-1}+1}^{2^n} a_m = \sum_{m=2}^{2^N} a_m,}
+
+\p{so}
+
+##{\sum_{n=1}^N 2^n a_{2^n} \le 2\sum_{m=2}^{2^N} a_m \le 2(A - a_1).}
+
+\p{Thus #{\sum_{n=1}^N 2^n a_{2^n}}, being increasing and bounded above, converges.}
+
+\p{(#{\Leftarrow}) Conversely, assume #{\sum 2^n a_{2^n}} converges to #{B}. Then}
+
+##{\begin{aligned}
+\sum_{m=2^{n-1}+1}^{2^n} a_m &= a_{2^{n-1}+1} + a_{2^{n-1}+2} + \dots + a_{2^n} \\
+&\le a_{2^{n-1}} + a_{2^{n-1}} + \dots + a_{2^{n-1}} = 2^{n-1} a_{2^{n-1}} \quad \text{by } (*_2).
+\end{aligned}}
+
+\p{Hence}
+
+##{\sum_{m=2}^{2^N} a_m = \sum_{n=1}^N \sum_{m=2^{n-1}+1}^{2^n} a_m \le \sum_{n=1}^N 2^{n-1} a_{2^{n-1}} \le a_1 + B.}
+
+\p{So #{\sum_{m=1}^N a_m} is a bounded increasing sequence, and thus it converges.}
+}

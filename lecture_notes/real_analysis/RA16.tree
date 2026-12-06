@@ -1,0 +1,60 @@
+\title{Continuity}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Throughout, #{E \subseteq \mathbb{C}} is non-empty, #{f\colon E \to \mathbb{C}} is any function and #{a \in E}. (This includes the case in which #{f} is real-valued and #{E \subseteq \mathbb{R}}.)}
+
+\transclude{RA17}
+
+\transclude{RA18}
+
+\transclude{RA19}
+
+\transclude{RA1A}
+
+\transclude{RA1B}
+
+\p{Next we look at compositions.}
+
+\transclude{RA1C}
+
+\transclude{RA1D}
+
+\p{\strong{Limit of a Function}}
+
+\p{Let #{f\colon E \subseteq \mathbb{C} \to \mathbb{C}}. We wish to define #{\lim_{z \to a} f(z)}, even when #{a} might \em{not} be in #{E}. For example, what is the limit of #{\frac{\sin z}{z}} as #{z \to 0}? Here #{E = \mathbb{C} \setminus \lbrace 0\rbrace } and #{a = 0}. Also, if #{E = \lbrace 0\rbrace  \cup [1, 2]}, it does not make sense to speak about #{z \in E}, #{z \ne 0}, #{z \to 0}.}
+
+\transclude{RA1E}
+
+\transclude{RA1F}
+
+\transclude{RA1G}
+
+\transclude{RA1H}
+
+\transclude{RA1I}
+
+\p{\strong{The Intermediate Value Theorem}}
+
+\transclude{RA1J}
+
+\transclude{RA1K}
+
+\transclude{RA1L}
+
+\p{\strong{Bounds of a Continuous Function}}
+
+\transclude{RA1M}
+
+\transclude{RA1N}
+
+\transclude{RA1O}
+
+\p{\strong{Inverse Functions}}
+
+\transclude{RA1P}
+
+\transclude{RA1Q}
+
+\transclude{RA1R}

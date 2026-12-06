@@ -1,0 +1,22 @@
+\title{Convergent integrals need not have #{f \to 0}}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We know that if #{\sum a_n} converges then #{a_n \to 0}. But #{\int_a^\infty f} converging does \em{not} imply that #{f \to 0}. For example, take #{f} to be a sequence of triangular spikes of height #{1}, centred at the integers #{n}, with base width #{\frac{4}{(n+1)^2}}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-0.2,0) -- (7,0);
+\draw[->] (0,-0.2) -- (0,1.5);
+\node[left] at (0,1) {$1$};
+\fill[pattern=north east lines] (0.5,0) -- (1,1) -- (1.5,0) -- cycle;
+\draw (0.5,0) -- (1,1) -- (1.5,0);
+\node[below] at (1,0) {$1$};
+\node at (3,0.4) {$\cdots$};
+\fill[pattern=north east lines] (4.8,0) -- (5,1) -- (5.2,0) -- cycle;
+\draw (4.8,0) -- (5,1) -- (5.2,0);
+\node[below] at (5,0) {$n$};
+\end{tikzpicture}}
+
+\p{The area of the #{n}-th triangle is #{\frac{2}{(n+1)^2}}. Since #{\sum\frac{2}{(n+1)^2}} converges, #{\int_0^\infty f} converges, but #{f(n) = 1}, so #{f \not\to 0}.}

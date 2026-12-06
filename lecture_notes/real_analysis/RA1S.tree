@@ -1,0 +1,80 @@
+\title{Differentiability}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f\colon E \subseteq \mathbb{C} \to \mathbb{C}}; most of the time #{E} is an interval in #{\mathbb{R}}.}
+
+\transclude{RA1T}
+
+\transclude{RA1U}
+
+\transclude{RA1V}
+
+\p{\strong{Differentiation of Sums, Products, etc.}}
+
+\transclude{RA1W}
+
+\transclude{RA1X}
+
+\transclude{RA1Y}
+
+\transclude{RA1Z}
+
+\transclude{RA20}
+
+\p{\strong{The Mean Value Theorem}}
+
+\transclude{RA21}
+
+\transclude{RA22}
+
+\transclude{RA23}
+
+\transclude{RA24}
+
+\transclude{RA25}
+
+\p{\strong{The Inverse Rule}}
+
+\transclude{RA26}
+
+\transclude{RA27}
+
+\transclude{RA28}
+
+\p{\strong{Cauchy’s Mean Value Theorem}}
+
+\p{Suppose #{f, g\colon [a, b] \to \mathbb{R}} are continuous and differentiable on #{(a, b)}, and #{g(a) \ne g(b)}. Then the MVT gives us #{s, t \in (a, b)} such that}
+
+##{\frac{f(b) - f(a)}{g(b) - g(a)} = \frac{(b - a)f'(s)}{(b - a)g'(t)} = \frac{f'(s)}{g'(t)}.}
+
+\p{Cauchy showed that one can take #{s = t}.}
+
+\transclude{RA29}
+
+\transclude{RA2A}
+
+\transclude{RA2B}
+
+\transclude{RA2C}
+
+\p{\strong{Taylor’s Theorem}}
+
+\p{Goal: we want to extend the MVT to include higher order derivatives.}
+
+\transclude{RA2D}
+
+\transclude{RA2E}
+
+\transclude{RA2F}
+
+\transclude{RA2G}
+
+\transclude{RA2H}
+
+\p{\strong{Remarks on Complex Differentiation}}
+
+\p{Formally, for functions #{f\colon E \subseteq \mathbb{C} \to \mathbb{C}} we have the same properties for sums, products, the chain rule, etc. But complex differentiability is \em{much more restrictive} than differentiability on the real line.}
+
+\transclude{RA2I}

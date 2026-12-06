@@ -1,0 +1,11 @@
+\title{Zero derivative implies constant}
+\taxon{Lemma}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{F\colon \mathbb{C} \to \mathbb{C}} has #{F'(z) = 0} for all #{z \in \mathbb{C}}, then #{F} is constant.}
+
+\proof{
+\p{Fix #{z} and consider #{g(t) = F(tz)} for #{t \in \mathbb{R}}. By the chain rule, #{g'(t) = F'(tz)z = 0}. If #{g(t) = u(t) + iv(t)}, then #{g'(t) = u'(t) + iv'(t)} (check!), so #{u' = v' = 0}. Apply \ref{RA24} to #{u} and #{v} to get that #{g} is constant, so #{F(z) = g(1) = g(0) = F(0)}.}
+}

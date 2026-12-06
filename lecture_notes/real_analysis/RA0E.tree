@@ -1,0 +1,21 @@
+\title{Cauchy implies convergent}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Every Cauchy sequence is convergent.}
+
+\proof{
+\p{First note that if #{a_n} is Cauchy, then it is bounded. Take #{\varepsilon = 1} and #{N = N(1)} in the Cauchy property. Then #{|a_n - a_m| < 1} for all #{n, m \ge N(1)}, so by the triangle inequality}
+
+##{|a_m| \le |a_m - a_N| + |a_N| < 1 + |a_N| \quad \text{for all } m \ge N.}
+
+\p{Let #{K = \max\lbrace 1 + |a_N|, |a_n| : n = 1, 2, \dots, N - 1\rbrace }. Then #{|a_n| \le K} for all #{n}.}
+
+\p{By the Bolzano–Weierstrass theorem, there is a subsequence #{a_{n_j} \to a}.}
+
+\p{\em{Claim:} #{a_n \to a}. Given #{\varepsilon > 0}, there exists #{j_0} such that #{|a_{n_j} - a| < \varepsilon} for all #{j \ge j_0}. Also there exists #{N(\varepsilon)} such that #{|a_n - a_m| < \varepsilon} for all #{m, n \ge N(\varepsilon)}. Take #{j} such that #{n_j \ge \max\lbrace N(\varepsilon), n_{j_0}\rbrace }. Then if #{n \ge N(\varepsilon)},}
+
+##{|a_n - a| \le \underbrace{|a_n - a_{n_j}|}_{<\varepsilon} + \underbrace{|a_{n_j} - a|}_{<\varepsilon} < 2\varepsilon.}
+}

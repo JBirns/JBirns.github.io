@@ -1,0 +1,25 @@
+\title{Taylor’s theorem with Lagrange’s remainder}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{f} and its derivatives up to order #{n - 1} are continuous in #{[a, a + h]} and #{f^{(n)}} exists for #{x \in (a, a + h)}. Then}
+
+##{f(a + h) = \underbrace{f(a) + hf'(a) + \frac{h^2}{2!}f''(a) + \dots + \frac{h^{n-1}}{(n-1)!}f^{(n-1)}(a)}_{\text{polynomial in } h} + \underbrace{\frac{h^n}{n!}f^{(n)}(a + \theta h)}_{\text{error term}},}
+
+\p{where #{\theta \in (0, 1)}.}
+
+\proof{
+\p{Define, for #{0 \le t \le h},}
+
+##{\phi(t) = f(a + t) - f(a) - tf'(a) - \dots - \frac{t^{n-1}}{(n-1)!}f^{(n-1)}(a) - \frac{t^n}{n!}B,}
+
+\p{where we choose #{B} such that #{\phi(h) = 0}. Note #{\phi(0) = 0}. (Recall that in the MVT proof we used #{f(x) - kx} and picked #{k} so we could use Rolle.)}
+
+\p{We see that #{\phi(0) = \phi'(0) = \dots = \phi^{(n-1)}(0) = 0}. We use Rolle’s theorem #{n} times. Since #{\phi(0) = \phi(h) = 0}, there is #{h_1} with #{0 < h_1 < h} and #{\phi'(h_1) = 0}. Since #{\phi'(0) = 0 = \phi'(h_1)}, Rolle gives #{\phi''(h_2) = 0} with #{0 < h_2 < h_1}. Finally, #{\phi^{(n-1)}(0) = \phi^{(n-1)}(h_{n-1}) = 0}, and Rolle gives #{\phi^{(n)}(h_n) = 0}, where}
+
+##{0 < h_n < h_{n-1} < \dots < h.}
+
+\p{So #{h_n = \theta h} for some #{\theta \in (0, 1)}. Now #{\phi^{(n)}(t) = f^{(n)}(a + t) - B}, so #{B = f^{(n)}(a + \theta h)}. Set #{t = h}, #{\phi(h) = 0} and put this value of #{B} into the definition of #{\phi}.}
+}

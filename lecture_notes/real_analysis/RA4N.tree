@@ -1,0 +1,13 @@
+\title{Piecewise continuous functions are integrable}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{It is now an exercise to check that #{f} is Riemann integrable: first check that #{f|_{[x_{j-1}, x_j]}} is integrable for each #{j} (the values of #{f} at the end points do not really matter), and use additivity of the domain (\ref{RA3X}).}
+
+\p{Q: How large can the discontinuity set of #{f} be while #{f} is still Riemann integrable? Recall \ref{RA3V} on #{[0, 1]}:}
+
+##{f(x) = \begin{cases} \frac{1}{q} & x = \frac{p}{q} \in \mathbb{Q}, \\ 0 & \text{otherwise}. \end{cases}}
+
+\p{What follows is non-examinable.}

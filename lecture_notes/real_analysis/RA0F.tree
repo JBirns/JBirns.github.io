@@ -1,0 +1,7 @@
+\title{General principle of convergence}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Thus on #{\mathbb{R}}, a sequence is convergent if and only if it is Cauchy. The “old-fashioned name” for this is the \em{general principle of convergence}. A useful property is that we do not need to know what the limit is in order to show that a sequence converges.}

@@ -1,0 +1,7 @@
+\title{Limits and continuity}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Straight from the definitions, if #{a \in E} is a limit point of #{E}, then #{\lim_{z \to a} f(z) = f(a)} if and only if #{f} is continuous at #{a}. If #{a \in E} is \em{isolated} (i.e. #{a \in E} and #{a} is not a limit point), continuity of #{f} at #{a} always holds.}

@@ -1,0 +1,11 @@
+\title{Algebra of continuous functions}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{a \in E} and #{g, f\colon E \to \mathbb{C}} be continuous at #{a}. Then so are the functions #{f(z) + g(z)}, #{f(z)g(z)} and #{\lambda f(z)} for any constant #{\lambda}. In addition, if #{f(z) \ne 0} for all #{z \in E}, then #{1/f} is continuous at #{a}.}
+
+\proof{
+\p{Using \ref{RA17}, this is obvious using the analogous results for sequences (\ref{RA07}). For example, if #{z_n \to a} then #{f(z_n) \to f(a)} and #{g(z_n) \to g(a)}, so #{f(z_n) + g(z_n) \to f(a) + g(a)}, etc.}
+}

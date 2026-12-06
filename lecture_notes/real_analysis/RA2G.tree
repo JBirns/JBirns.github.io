@@ -1,0 +1,9 @@
+\title{Taylor series}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{To get a Taylor series for #{f}, one needs to show that #{R_n \to 0} as #{n \to \infty}. This requires “estimates” and “effort”.}
+
+\p{\ref{RA2D} and \ref{RA2F} work equally well in an interval #{[a + h, a]} with #{h < 0}.}

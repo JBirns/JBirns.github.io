@@ -1,0 +1,141 @@
+\title{Integration}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Throughout, #{f\colon [a, b] \to \mathbb{R}} is \em{bounded}: there exists #{K} such that #{|f(x)| \le K} for all #{x \in [a, b]}.}
+
+\transclude{RA3I}
+
+\transclude{RA3J}
+
+\transclude{RA3K}
+
+\transclude{RA3L}
+
+\transclude{RA3M}
+
+\transclude{RA3N}
+
+\transclude{RA3O}
+
+\p{A useful criterion for integrability:}
+
+\transclude{RA3P}
+
+\p{We now use this criterion to show that monotone and continuous functions are \em{integrable}.}
+
+\transclude{RA3Q}
+
+\transclude{RA3R}
+
+\p{\strong{Continuous Functions}}
+
+\p{First we need an auxiliary lemma.}
+
+\transclude{RA3S}
+
+\transclude{RA3T}
+
+\transclude{RA3U}
+
+\transclude{RA3V}
+
+\p{\strong{Elementary Properties of the Integral}}
+
+\transclude{RA3W}
+
+\transclude{RA3X}
+
+\transclude{RA3Y}
+
+\p{\strong{The Fundamental Theorem of Calculus}}
+
+\p{Let #{f\colon [a, b] \to \mathbb{R}} be bounded and integrable, and write}
+
+##{F(x) = \int_a^x f(t)\,dt, \quad x \in [a, b].}
+
+\transclude{RA3Z}
+
+\transclude{RA40}
+
+\transclude{RA41}
+
+\transclude{RA42}
+
+\transclude{RA43}
+
+\transclude{RA44}
+
+\transclude{RA45}
+
+\transclude{RA46}
+
+\p{Now we can get the Cauchy and Lagrange forms of the remainder. However, note that the proof above uses \em{continuity} of #{f^{(n)}}, not just mere existence as in \ref{RA1S}. But first we need to prove the following.}
+
+\transclude{RA47}
+
+\transclude{RA48}
+
+\transclude{RA49}
+
+\p{\strong{Improper Integrals}}
+
+\transclude{RA4A}
+
+\transclude{RA4B}
+
+\transclude{RA4C}
+
+\transclude{RA4D}
+
+\transclude{RA4E}
+
+\transclude{RA4F}
+
+\transclude{RA4G}
+
+\p{\strong{The Integral Test}}
+
+\transclude{RA4H}
+
+\transclude{RA4I}
+
+\transclude{RA4J}
+
+\transclude{RA4K}
+
+\transclude{RA4L}
+
+\p{\strong{Piecewise Continuous Functions}}
+
+\p{We have seen that monotone functions and continuous functions are Riemann integrable. We can generalise this a bit and say that piecewise continuous functions are integrable.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-0.2,0) -- (5,0);
+\draw[->] (0,-0.2) -- (0,2.5);
+\draw[thick] (0.8,1.5) .. controls (1.2,1.9) and (1.5,1.4) .. (2,1.7);
+\draw[thick] (2,1.0) .. controls (2.5,1.3) and (3,0.9) .. (3.5,1.2);
+\draw[thick] (3.5,1.6) .. controls (3.8,2.1) and (4.1,1.4) .. (4.3,1.3);
+\foreach \x in {0.8,2,3.5,4.3} { \draw[dashed] (\x,0) -- (\x,1.9); }
+\node[below] at (0.8,0) {$a$};
+\node[below] at (4.3,0) {$b$};
+\end{tikzpicture}}
+
+\transclude{RA4M}
+
+\transclude{RA4N}
+
+\p{\strong{Lebesgue’s Criterion (Non-Examinable)}}
+
+\p{The answer is due to Henri Lebesgue.}
+
+\transclude{RA4O}
+
+\transclude{RA4P}
+
+\transclude{RA4Q}
+
+\transclude{RA4R}
+
+\transclude{RA4S}

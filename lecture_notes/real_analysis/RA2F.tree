@@ -1,0 +1,48 @@
+\title{Taylor’s theorem with Cauchy’s remainder}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{With the same hypotheses as in \ref{RA2D} and #{a = 0} (to simplify), we have}
+
+##{f(h) = f(0) + hf'(0) + \dots + \frac{h^{n-1}}{(n-1)!}f^{(n-1)}(0) + R_n,}
+
+\p{where}
+
+##{R_n = \frac{(1 - \theta)^{n-1}f^{(n)}(\theta h)h^n}{(n-1)!}, \quad \theta \in (0, 1).}
+
+\proof{
+\p{Define, for #{t \in [0, h]},}
+
+##{F(t) = f(h) - f(t) - (h - t)f'(t) - \dots - \frac{(h-t)^{n-1}}{(n-1)!}f^{(n-1)}(t).}
+
+\p{Then}
+
+##{\begin{aligned}
+F'(t) &= -f'(t) + f'(t) - (h-t)f''(t) + (h-t)f''(t) - \frac{(h-t)^2}{2}f'''(t) + \dots \\
+&\qquad - \frac{(h-t)^{n-1}}{(n-1)!}f^{(n)}(t) \\
+&= -\frac{(h-t)^{n-1}}{(n-1)!}f^{(n)}(t).
+\end{aligned}}
+
+\p{Set}
+
+##{\phi(t) = F(t) - \left[\frac{h - t}{h}\right]^p F(0), \quad p \in \mathbb{Z},\; 1 \le p \le n.}
+
+\p{Then #{\phi(0) = \phi(h) = 0}. By Rolle’s theorem, there exists #{\theta \in (0, 1)} such that #{\phi'(\theta h) = 0}. But}
+
+##{\phi'(\theta h) = F'(\theta h) + \frac{p(1 - \theta)^{p-1}}{h}F(0) = 0,}
+
+\p{so}
+
+##{\begin{aligned}
+0 = &-\frac{h^{n-1}(1-\theta)^{n-1}}{(n-1)!}f^{(n)}(\theta h) \\
+&+ \frac{p(1-\theta)^{p-1}}{h}\left[f(h) - f(0) - hf'(0) - \dots - \frac{h^{n-1}}{(n-1)!}f^{(n-1)}(0)\right],
+\end{aligned}}
+
+\p{and therefore}
+
+##{f(h) = f(0) + hf'(0) + \dots + \frac{h^{n-1}}{(n-1)!}f^{(n-1)}(0) + \frac{h^n(1-\theta)^{n-1}f^{(n)}(\theta h)}{(n-1)!\,p(1-\theta)^{p-1}}.}
+
+\p{If #{p = n} we get Lagrange’s remainder; if #{p = 1}, Cauchy’s remainder.}
+}

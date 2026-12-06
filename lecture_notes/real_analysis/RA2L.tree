@@ -1,0 +1,27 @@
+\title{Radius of convergence}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A power series either}
+
+\ul{
+\li{\strong{(1)} converges absolutely for all #{z}, or}
+\li{\strong{(2)} converges absolutely for all #{z} inside a circle #{|z| = R} and diverges for all #{z} outside it, or}
+\li{\strong{(3)} converges for #{z = 0} only.}
+}
+
+\p{(N.B. no claim is made about #{|z| = R} itself.)}
+
+\proof{
+\p{Let}
+
+##{S = \Big\lbrace x \in \mathbb{R} : x \ge 0 \text{ and } \sum a_n x^n \text{ converges}\Big\rbrace .}
+
+\p{Clearly #{0 \in S}. By \ref{RA2K}, if #{x_1 \in S} then #{[0, x_1] \subseteq S}. If #{S = \lbrack 0, \infty\rparen } then we have case (1). If not, there exists a finite supremum for #{S}, #{R = \sup S < \infty}, #{R \ge 0}.}
+
+\p{If #{R > 0}, we prove first that if #{|z_1| < R}, then #{\sum a_n z_1^n} converges absolutely. Pick #{R_0} such that #{|z_1| < R_0 < R}. Then #{R_0 \in S} and the series converges for #{z = R_0}. By \ref{RA2K}, #{\sum |a_n z_1^n|} converges.}
+
+\p{Finally we show that if #{|z_2| > R}, then the series does not converge for #{z_2}. Pick #{R < R_0 < |z_2|}. If #{\sum a_n z_2^n} converges, by \ref{RA2K} #{\sum a_n R_0^n} would be convergent, which contradicts that #{R = \sup S}.}
+}

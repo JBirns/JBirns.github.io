@@ -1,0 +1,23 @@
+\title{Taylor’s theorem with integral remainder}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f^{(n)}(x)} be continuous for #{x \in [0, h]}. Then}
+
+##{f(h) = f(0) + \dots + \frac{h^{n-1}f^{(n-1)}(0)}{(n-1)!} + R_n, \quad \text{where } R_n = \frac{h^n}{(n-1)!}\int_0^1 (1 - t)^{n-1}f^{(n)}(th)\,dt.}
+
+\proof{
+\p{Substituting #{u = th},}
+
+##{R_n = \frac{1}{(n-1)!}\int_0^h (h - u)^{n-1}f^{(n)}(u)\,du.}
+
+\p{Integrating by parts now, we get}
+
+##{R_n = -\frac{h^{n-1}f^{(n-1)}(0)}{(n-1)!} + \underbrace{\frac{1}{(n-2)!}\int_0^h (h - u)^{n-2}f^{(n-1)}(u)\,du}_{R_{n-1}}.}
+
+\p{If we integrate by parts #{n - 1} times, we arrive at}
+
+##{R_n = -\frac{h^{n-1}f^{(n-1)}(0)}{(n-1)!} - \dots - hf'(0) + \underbrace{\int_0^h f'(u)\,du}_{f(h) - f(0)}.}
+}

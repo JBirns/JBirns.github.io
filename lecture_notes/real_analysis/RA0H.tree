@@ -1,0 +1,7 @@
+\title{Series are sequences}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Any problem on series is really a problem about the sequence of partial sums.}

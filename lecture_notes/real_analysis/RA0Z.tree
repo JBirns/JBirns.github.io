@@ -1,0 +1,7 @@
+\title{Testing absolute convergence}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Since #{|a_n| \ge 0}, we can use the previous tests to check absolute convergence; this is particularly useful for #{a_n \in \mathbb{C}}.}

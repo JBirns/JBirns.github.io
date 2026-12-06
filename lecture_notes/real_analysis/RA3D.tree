@@ -1,0 +1,11 @@
+\title{Periodicity of the exponential}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{This implies}
+
+##{e^{iz + 2\pi i} = \cos(z + 2\pi) + i\sin(z + 2\pi) = \cos z + i\sin z = e^{iz}}
+
+\p{by \ref{RA3C}, so #{e^z} is periodic with period #{2\pi i}.}

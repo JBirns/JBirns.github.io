@@ -1,0 +1,22 @@
+\title{Integration by substitution}
+\taxon{Corollary}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{g\colon [\alpha, \beta] \to [a, b]} with #{g(\alpha) = a}, #{g(\beta) = b}, and suppose #{g'} exists and is continuous on #{[\alpha, \beta]}. Let #{f\colon [a, b] \to \mathbb{R}} be continuous. Then}
+
+##{\int_a^b f(x)\,dx = \int_\alpha^\beta f(g(t))g'(t)\,dt.}
+
+\proof{
+\p{Set #{F(x) = \int_a^x f(t)\,dt} as before, and let #{h(t) = F(g(t))} (defined since #{g} takes values in #{[a, b]}). Then}
+
+##{\begin{aligned}
+\int_\alpha^\beta f(g(t))g'(t)\,dt &= \int_\alpha^\beta F'(g(t))g'(t)\,dt && \text{by the FTC} \\
+&= \int_\alpha^\beta h'(t)\,dt && \text{by the chain rule} \\
+&= h(\beta) - h(\alpha) && \text{(1)} \\
+&= F(b) - F(a) = \int_a^b f(x)\,dx. &&
+\end{aligned}}
+
+\p{Here (1) by \ref{RA42}.}
+}

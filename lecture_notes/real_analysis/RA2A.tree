@@ -1,0 +1,7 @@
+\title{Recovering the MVT}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We recover the MVT if we take #{g(x) = x}.}

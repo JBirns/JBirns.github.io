@@ -1,0 +1,15 @@
+\title{Exponential of a sum}
+\taxon{Proposition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For all #{a, b \in \mathbb{C}}, #{e(a)e(b) = e(a + b)}.}
+
+\proof{
+\p{Consider #{F(z) = e(a + b - z)e(z)}. Then}
+
+##{F'(z) = -e(a + b - z)e(z) + e(a + b - z)e(z) = 0,}
+
+\p{so #{F} is constant by \ref{RA2U}: #{e(a + b - z)e(z) = F(0) = e(a + b)}. Set #{z = b} to get #{e(a)e(b) = e(a + b)}.}
+}

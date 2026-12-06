@@ -1,0 +1,7 @@
+\title{Uniform versus pointwise continuity}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{N.B. this #{\delta} works for every #{x, y} in the interval, and so this differs from the definition of continuity, since #{\delta} there is allowed to depend on #{x} (in the definition of continuity of #{f}, #{\delta = \delta(x)}). The property here is known as \em{uniform continuity}: the point is that #{\delta} works for all #{x, y} as long as #{|x - y| < \delta}.}

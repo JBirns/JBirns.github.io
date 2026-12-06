@@ -1,0 +1,15 @@
+\title{The indefinite integral is continuous}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{F} is continuous.}
+
+\proof{
+\p{We have #{F(x + h) - F(x) = \int_x^{x+h} f(t)\,dt}, so}
+
+##{|F(x + h) - F(x)| = \left|\int_x^{x+h} f(t)\,dt\right| \le K|h| \quad \text{if } |f(t)| \le K \text{ for all } t \in [a, b].}
+
+\p{Now let #{h \to 0}.}
+}

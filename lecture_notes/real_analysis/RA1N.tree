@@ -1,0 +1,27 @@
+\title{Continuous functions attain their bounds}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f\colon [a, b] \to \mathbb{R}} be continuous. Then there exist #{x_1, x_2 \in [a, b]} such that}
+
+##{f(x_1) \le f(x) \le f(x_2) \quad \text{for all } x \in [a, b].}
+
+\p{“A continuous function on a closed, bounded interval is bounded and attains its bounds.”}
+
+\proof{
+\p{\em{Proof 1.} Let #{A = \lbrace f(x) : x \in [a, b]\rbrace  = f([a, b])}. By \ref{RA1M}, #{A} is bounded, and since it is clearly non-empty, it has a supremum #{M}. By definition of the supremum, given an integer #{n \ge 1}, there exists #{x_n \in [a, b]} such that}
+
+##{M - \frac{1}{n} < f(x_n) \le M. \qquad (*)}
+
+\p{By Bolzano–Weierstrass, there is a subsequence #{x_{n_j} \to x \in [a, b]}. Since #{f(x_{n_j}) \to M} by #{(*)} and #{f} is continuous, we deduce that #{f(x) = M}. So take #{x_2 = x}. Similarly for the minimum.}
+}
+
+\proof{
+\p{\em{Proof 2.} Let #{A = f([a, b])} and #{M = \sup A} as before. Suppose there is no #{x_2} such that #{f(x_2) = M}. Let}
+
+##{g(x) = \frac{1}{M - f(x)}, \quad x \in [a, b].}
+
+\p{Then #{g} is defined and continuous on #{[a, b]}. By \ref{RA1M} applied to #{g}, there exists #{K > 0} such that #{g(x) \le K} for all #{x \in [a, b]}. This means that #{f(x) \le M - \frac{1}{K}} for all #{x \in [a, b]}, contradicting that #{M} is the supremum (least upper bound) ⨳.}
+}

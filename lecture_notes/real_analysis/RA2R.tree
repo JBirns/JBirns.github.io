@@ -1,0 +1,19 @@
+\title{Derived series have the same radius}
+\taxon{Lemma}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{\sum_{n=0}^\infty a_n z^n} has radius of convergence #{R}, so do #{\sum_{n=1}^\infty n a_n z^{n-1}} and #{\sum_{n=2}^\infty n(n-1)a_n z^{n-2}}.}
+
+\proof{
+\p{Take #{z} and #{R_0} such that #{0 < |z| < R_0 < R}. Since #{a_n R_0^n \to 0}, there exists #{K} such that #{|a_n R_0^n| \le K} for all #{n \ge 0}. Thus}
+
+##{|na_n z^{n-1}| = \frac{n}{|z|}\underbrace{|a_n R_0^n|}_{\text{bounded}}\left|\frac{z}{R_0}\right|^n \le \frac{Kn}{|z|}\left|\frac{z}{R_0}\right|^n.}
+
+\p{But #{\sum n\left|\frac{z}{R_0}\right|^n} converges by the ratio test:}
+
+##{\frac{n+1}{n}\left|\frac{z}{R_0}\right|^{n+1}\left|\frac{R_0}{z}\right|^n = \frac{n+1}{n}\left|\frac{z}{R_0}\right| \to \left|\frac{z}{R_0}\right| < 1.}
+
+\p{If #{|z| > R}, the series #{\sum a_n z^n} diverges since #{|a_n z^n|} is unbounded (otherwise \ref{RA2K} would give convergence beyond #{R}); hence so is #{n|a_n z^n|}, and the derived series diverges. The same proof applies to #{\sum_{n=2}^\infty n(n-1)a_n z^{n-2}}.}
+}

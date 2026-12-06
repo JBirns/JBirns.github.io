@@ -1,0 +1,7 @@
+\title{Absolute convergence}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Take #{a_n \in \mathbb{C}}. If #{\sum_{n=1}^\infty |a_n|} is convergent, then the series is called \em{absolutely convergent}.}

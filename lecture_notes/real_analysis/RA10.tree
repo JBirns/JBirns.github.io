@@ -1,0 +1,21 @@
+\title{Absolute convergence implies convergence}
+\taxon{Theorem}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{\sum a_n} is absolutely convergent, then it is convergent.}
+
+\proof{
+\p{Suppose first #{a_n \in \mathbb{R}}. Let}
+
+##{v_n = \begin{cases} a_n & \text{if } a_n \ge 0, \\ 0 & \text{if } a_n < 0, \end{cases} \qquad w_n = \begin{cases} 0 & \text{if } a_n \ge 0, \\ -a_n & \text{if } a_n < 0, \end{cases}}
+
+\p{i.e. #{v_n = \frac{|a_n| + a_n}{2}} and #{w_n = \frac{|a_n| - a_n}{2}}. Clearly #{v_n, w_n \ge 0}, and}
+
+##{a_n = v_n - w_n, \qquad |a_n| = v_n + w_n \ge v_n, w_n.}
+
+\p{If #{\sum |a_n|} converges, then by comparison #{\sum v_n} and #{\sum w_n} converge, so #{\sum a_n} converges. #{(*)}}
+
+\p{If #{a_n \in \mathbb{C}}, write #{a_n = x_n + i y_n}. Then #{|x_n|, |y_n| \le |a_n|}, so #{\sum x_n} and #{\sum y_n} are absolutely convergent, hence #{\sum x_n} and #{\sum y_n} converge by #{(*)}. Since #{a_n = x_n + i y_n}, #{\sum a_n} converges as well.}
+}

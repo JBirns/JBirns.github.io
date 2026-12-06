@@ -1,0 +1,11 @@
+\title{Terms of a convergent series tend to zero}
+\taxon{Lemma}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{\sum_{j=1}^\infty a_j} converges, then #{\lim_{j\to\infty} a_j = 0}.}
+
+\proof{
+\p{Let #{S_n = \sum_{j=1}^n a_j}, so that #{a_n = S_n - S_{n-1}}. If #{S_n \to a}, then #{S_{n-1} \to a} also, so #{a_n \to a - a = 0}.}
+}

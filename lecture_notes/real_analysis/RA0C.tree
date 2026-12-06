@@ -1,0 +1,9 @@
+\title{Cauchy sequence}
+\taxon{Definition}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A sequence #{a_n \in \mathbb{R}} is called a \em{Cauchy sequence} if given #{\varepsilon > 0}, there exists #{N > 0} such that #{|a_n - a_m| < \varepsilon} for all #{n, m \ge N}.}
+
+\p{(Note: #{N = N(\varepsilon)}, i.e. #{N} can depend on #{\varepsilon}.)}

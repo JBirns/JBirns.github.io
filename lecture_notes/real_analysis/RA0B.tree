@@ -1,0 +1,7 @@
+\title{Non-uniqueness of the limit point}
+\taxon{Remark}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The theorem says nothing about the uniqueness of #{x}. For example, if #{x_n = (-1)^n} then #{x_{2n+1} \to -1} and #{x_{2n} \to 1}.}

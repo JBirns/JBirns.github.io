@@ -1,0 +1,10 @@
+\title{Examples of absolute convergence}
+\taxon{Example}
+\date{2022-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\strong{(1)} #{\sum \frac{(-1)^{n+1}}{n}} converges, but is not absolutely convergent.}
+\li{\strong{(2)} #{\sum_{n=1}^\infty \frac{z^n}{2^n}} with #{z \in \mathbb{C}}. The series #{\sum_{n=1}^\infty \left(\frac{|z|}{2}\right)^n} is a geometric series and converges if #{|z| < 2}, so the series is absolutely convergent for #{|z| < 2}. If #{|z| \ge 2}, then #{\left|\frac{z}{2}\right|^n \ge 1}, so #{a_n \not\to 0}, and the series does not converge.}
+}
