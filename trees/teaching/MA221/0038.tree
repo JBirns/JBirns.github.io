@@ -1,0 +1,315 @@
+\title{Review Problems}
+\date{2026-12-08}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\subtree{\title{Question 1}
+\p{
+  Derive the integration by parts formula from the product rule.
+}
+
+\answer{
+  \p{
+    Let #{u(x)} and #{v(x)} be differentiable functions. The product rule says
+    ##{\frac{d}{dx}\big(u(x)v(x)\big)=u'(x)v(x)+u(x)v'(x)}
+    Integrating both sides with respect to #{x}, the left hand side is the integral of a derivative, so by the fundamental theorem of calculus we get
+    ##{u(x)v(x)=\int u'(x)v(x)\,dx+\int u(x)v'(x)\,dx}
+    (the constants of integration can be absorbed into the indefinite integrals). Rearranging,
+    ##{\int u(x)v'(x)\,dx=u(x)v(x)-\int u'(x)v(x)\,dx}
+  }
+
+  \p{
+    Writing #{du=u'(x)\,dx} and #{dv=v'(x)\,dx}, this is the familiar form
+    ##{\int u\,dv=uv-\int v\,du}
+    If instead we integrate the product rule from #{a} to #{b}, the same argument gives the definite version
+    ##{\int_a^b u(x)v'(x)\,dx=\Big[u(x)v(x)\Big]_a^b-\int_a^b u'(x)v(x)\,dx}
+  }
+}
+}
+
+\subtree{\title{Question 2}
+\p{
+  Find
+  ##{\int\frac{x}{\sqrt{1-x^2}}\,dx}
+}
+
+\answer{
+  \p{
+    The integrand is only defined for #{-1<x<1}, and the #{\sqrt{1-x^2}} suggests the trigonometric substitution #{x=\sin\theta} with #{-\frac\pi2<\theta<\frac\pi2}. On this interval #{\sin\theta} takes every value in #{(-1,1)} exactly once, and #{\cos\theta>0}. Then #{dx=\cos\theta\,d\theta} and
+    ##{\sqrt{1-x^2}=\sqrt{1-\sin^2\theta}=\sqrt{\cos^2\theta}=|\cos\theta|=\cos\theta}
+    where we used #{\cos\theta>0} to drop the absolute value. Therefore
+    ##{\begin{align*}
+      \int\frac{x}{\sqrt{1-x^2}}\,dx&=\int\frac{\sin\theta}{\cos\theta}\cos\theta\,d\theta\\
+      &=\int\sin\theta\,d\theta\\
+      &=-\cos\theta+C
+    \end{align*}}
+  }
+
+  \p{
+    Finally we convert back to #{x}. We showed above that #{\cos\theta=\sqrt{1-x^2}}, so
+    ##{\int\frac{x}{\sqrt{1-x^2}}\,dx=-\sqrt{1-x^2}+C}
+    for #{-1<x<1}. (Alternatively, the substitution #{u=1-x^2}, #{du=-2x\,dx} gives the same answer, since #{-\frac12\int u^{-1/2}\,du=-u^{1/2}+C}.)
+  }
+
+  \p{
+    \em{Check.} By the chain rule,
+    ##{\frac{d}{dx}\left(-\sqrt{1-x^2}\right)=-\frac{1}{2\sqrt{1-x^2}}\cdot(-2x)=\frac{x}{\sqrt{1-x^2}}}
+    as required.
+  }
+}
+}
+
+\subtree{\title{Question 3}
+\p{
+  Solve
+  ##{\frac{y^2y'}{\log x}-2=0}
+}
+
+\answer{
+  \p{
+    Here #{\log} is the natural logarithm, and we need #{x>0} and #{x\neq 1} so that the equation makes sense (otherwise #{\log x} is undefined or we divide by zero). Rearranging gives
+    ##{y^2\frac{dy}{dx}=2\log x}
+    which is separable. Separating the variables and integrating,
+    ##{\int y^2\,dy=2\int\log x\,dx}
+  }
+
+  \p{
+    The left hand side is #{\frac{y^3}{3}}. For the right hand side we integrate by parts with #{u=\log x} and #{dv=dx}, so #{du=\frac1x\,dx} and #{v=x}:
+    ##{\int\log x\,dx=x\log x-\int x\cdot\frac1x\,dx=x\log x-x+C}
+    Therefore
+    ##{\frac{y^3}{3}=2x\log x-2x+C}
+    and solving for #{y},
+    ##{y(x)=\sqrt[3]{6x\log x-6x+C}}
+    where #{C} is an arbitrary constant (we have relabelled #{3C} as #{C}). Since the cube root is defined for all real numbers, there is no further restriction on #{C}.
+  }
+
+  \p{
+    \em{Check.} From #{y^3=6x\log x-6x+C}, differentiating implicitly gives #{3y^2y'=6\log x+6-6=6\log x}, so #{y^2y'=2\log x}, i.e. #{\frac{y^2y'}{\log x}=2}.
+  }
+}
+}
+
+\subtree{\title{Question 4}
+\p{
+  Solve
+  ##{y''-y'=\cos x}
+  using
+}
+
+\p{\strong{(a)} the method of undetermined coefficients}
+\p{\strong{(b)} variation of parameters}
+\p{\strong{(c)} the Laplace transform}
+\p{\strong{(d)} integrating factor method}
+
+\answer{
+  \p{
+    In all four methods we need the complementary function, i.e. the general solution of the homogeneous equation #{y''-y'=0}. The auxiliary equation is
+    ##{r^2-r=r(r-1)=0}
+    with roots #{r=0} and #{r=1}, so
+    ##{y_c(x)=c_1+c_2e^x}
+    and the general solution will be #{y=y_c+y_p} for any particular solution #{y_p}.
+  }
+
+  \p{
+    \strong{(a)} The forcing term is #{\cos x}, and neither #{\cos x} nor #{\sin x} solves the homogeneous equation (#{\pm i} are not roots of the auxiliary equation), so we guess
+    ##{y_p=A\cos x+B\sin x}
+    Then
+    ##{y_p'=-A\sin x+B\cos x,\qquad y_p''=-A\cos x-B\sin x}
+    and substituting into the equation,
+    ##{\begin{align*}
+      y_p''-y_p'&=(-A\cos x-B\sin x)-(-A\sin x+B\cos x)\\
+      &=(-A-B)\cos x+(A-B)\sin x
+    \end{align*}}
+    For this to equal #{\cos x} we compare coefficients:
+    ##{-A-B=1,\qquad A-B=0}
+    The second equation gives #{A=B}, and then the first gives #{A=B=-\frac12}. So #{y_p=-\frac12\cos x-\frac12\sin x} and the general solution is
+    ##{y(x)=c_1+c_2e^x-\frac12\cos x-\frac12\sin x}
+  }
+
+  \p{
+    \strong{(b)} The equation is already in standard form #{y''+P(x)y'+Q(x)y=f(x)} with #{f(x)=\cos x}. From the complementary function, take #{y_1=1} and #{y_2=e^x}. Their Wronskian is
+    ##{W=\det\begin{pmatrix}y_1&y_2\\y_1'&y_2'\end{pmatrix}=\det\begin{pmatrix}1&e^x\\0&e^x\end{pmatrix}=e^x\neq 0}
+    We look for #{y_p=u_1y_1+u_2y_2}, where
+    ##{u_1'=-\frac{y_2f}{W}=-\frac{e^x\cos x}{e^x}=-\cos x,\qquad u_2'=\frac{y_1f}{W}=e^{-x}\cos x}
+    The first integrates to #{u_1=-\sin x}.
+  }
+
+  \p{
+    For #{u_2} let #{I=\int e^{-x}\cos x\,dx}. Integrating by parts with #{u=\cos x}, #{dv=e^{-x}\,dx} (so #{du=-\sin x\,dx}, #{v=-e^{-x}}):
+    ##{I=-e^{-x}\cos x-\int e^{-x}\sin x\,dx}
+    Integrating by parts again with #{u=\sin x}, #{dv=e^{-x}\,dx}:
+    ##{\int e^{-x}\sin x\,dx=-e^{-x}\sin x+\int e^{-x}\cos x\,dx=-e^{-x}\sin x+I}
+    Putting these together, #{I=-e^{-x}\cos x+e^{-x}\sin x-I}, and so
+    ##{u_2=I=\frac{e^{-x}}{2}(\sin x-\cos x)}
+    (we can ignore constants of integration, since they only add multiples of #{y_1,y_2}). Therefore
+    ##{y_p=u_1y_1+u_2y_2=-\sin x+\frac{e^{-x}}{2}(\sin x-\cos x)e^x=-\frac12\sin x-\frac12\cos x}
+    which agrees with (a), giving the same general solution
+    ##{y(x)=c_1+c_2e^x-\frac12\cos x-\frac12\sin x}
+  }
+
+  \p{
+    \strong{(c)} No initial conditions are given, so write #{y(0)=y_0} and #{y'(0)=y_1} for arbitrary constants, and let #{Y(s)=\mathcal L\{y(x)\}}. Recall
+    ##{\mathcal L\{y''\}=s^2Y-sy_0-y_1,\qquad \mathcal L\{y'\}=sY-y_0,\qquad \mathcal L\{\cos x\}=\frac{s}{s^2+1}}
+    Taking the Laplace transform of both sides,
+    ##{\begin{align*}
+      (s^2Y-sy_0-y_1)-(sY-y_0)&=\frac{s}{s^2+1}\\
+      s(s-1)Y&=sy_0+y_1-y_0+\frac{s}{s^2+1}\\
+      Y&=\frac{sy_0+(y_1-y_0)}{s(s-1)}+\frac{1}{(s-1)(s^2+1)}
+    \end{align*}}
+  }
+
+  \p{
+    We invert each term using partial fractions. For the first, write
+    ##{\frac{sy_0+(y_1-y_0)}{s(s-1)}=\frac{A}{s}+\frac{B}{s-1}}
+    so #{sy_0+(y_1-y_0)=A(s-1)+Bs}. Setting #{s=0} gives #{A=y_0-y_1}, and setting #{s=1} gives #{B=y_1}. For the second, write
+    ##{\frac{1}{(s-1)(s^2+1)}=\frac{A}{s-1}+\frac{Bs+C}{s^2+1}}
+    so #{1=A(s^2+1)+(Bs+C)(s-1)}. Setting #{s=1} gives #{A=\frac12}. Comparing the #{s^2} coefficients gives #{0=A+B}, so #{B=-\frac12}, and comparing constant terms gives #{1=A-C}, so #{C=-\frac12}. Therefore
+    ##{Y(s)=\frac{y_0-y_1}{s}+\frac{y_1}{s-1}+\frac12\cdot\frac{1}{s-1}-\frac12\cdot\frac{s}{s^2+1}-\frac12\cdot\frac{1}{s^2+1}}
+  }
+
+  \p{
+    Using #{\mathcal L^{-1}\{\frac1s\}=1}, #{\mathcal L^{-1}\{\frac{1}{s-1}\}=e^x}, #{\mathcal L^{-1}\{\frac{s}{s^2+1}\}=\cos x} and #{\mathcal L^{-1}\{\frac{1}{s^2+1}\}=\sin x},
+    ##{y(x)=(y_0-y_1)+\left(y_1+\frac12\right)e^x-\frac12\cos x-\frac12\sin x}
+    Since #{y_0,y_1} are arbitrary, so are #{c_1=y_0-y_1} and #{c_2=y_1+\frac12}, and this is the same general solution as before:
+    ##{y(x)=c_1+c_2e^x-\frac12\cos x-\frac12\sin x}
+  }
+
+  \p{
+    \strong{(d)} The equation has no #{y} term, only #{y'} and #{y''}, so we can reduce its order by substituting #{v=y'}. This gives the first order linear equation
+    ##{v'-v=\cos x}
+    The integrating factor is #{\mu(x)=e^{\int -1\,dx}=e^{-x}}. Multiplying through by it, the left hand side becomes an exact derivative:
+    ##{e^{-x}v'-e^{-x}v=\frac{d}{dx}\left(e^{-x}v\right)=e^{-x}\cos x}
+    Integrating, and using the integral #{I} computed in (b),
+    ##{e^{-x}v=\frac{e^{-x}}{2}(\sin x-\cos x)+C}
+    so
+    ##{y'=v=\frac12\sin x-\frac12\cos x+Ce^x}
+    Integrating once more,
+    ##{y(x)=-\frac12\cos x-\frac12\sin x+Ce^x+D}
+    which, with #{c_1=D} and #{c_2=C}, is again
+    ##{y(x)=c_1+c_2e^x-\frac12\cos x-\frac12\sin x}
+  }
+}
+}
+
+\subtree{\title{Question 5}
+\p{
+  Given that #{y_1(x)=\sin(3x)} is a solution, use reduction of order to solve
+  ##{y''+9y=0}
+}
+
+\answer{
+  \p{
+    We look for a second solution of the form #{y=u(x)y_1(x)=u\sin(3x)}. Differentiating,
+    ##{\begin{align*}
+      y'&=u'\sin(3x)+3u\cos(3x)\\
+      y''&=u''\sin(3x)+6u'\cos(3x)-9u\sin(3x)
+    \end{align*}}
+    Substituting into the equation, the terms involving #{u} itself cancel (as they must, since #{y_1} is a solution):
+    ##{y''+9y=u''\sin(3x)+6u'\cos(3x)=0}
+  }
+
+  \p{
+    This is a first order equation in #{w=u'}:
+    ##{w'\sin(3x)+6w\cos(3x)=0}
+    which is separable. On an interval where #{\sin(3x)\neq 0},
+    ##{\frac{w'}{w}=-6\frac{\cos(3x)}{\sin(3x)}\implies \log|w|=-2\log|\sin(3x)|+c}
+    so
+    ##{u'=w=\frac{C}{\sin^2(3x)}=C\csc^2(3x)}
+    Integrating, since #{\frac{d}{dx}\cot(3x)=-3\csc^2(3x)},
+    ##{u=-\frac{C}{3}\cot(3x)+D}
+  }
+
+  \p{
+    Therefore
+    ##{y=u\sin(3x)=-\frac C3\cos(3x)+D\sin(3x)}
+    The #{D\sin(3x)} part is just a multiple of #{y_1}, and the new solution is #{y_2(x)=\cos(3x)} (taking #{C=-3}, #{D=0}). The Wronskian of #{y_1,y_2} is
+    ##{W=\det\begin{pmatrix}\sin(3x)&\cos(3x)\\3\cos(3x)&-3\sin(3x)\end{pmatrix}=-3\neq 0}
+    so they are linearly independent, and the general solution is
+    ##{y(x)=c_1\sin(3x)+c_2\cos(3x)}
+    Although we divided by #{\sin(3x)} along the way, this solves the equation on all of #{\R}, as can be checked directly.
+  }
+
+  \p{
+    \em{Remark.} Equivalently, we could use the reduction of order formula for #{y''+P(x)y'+Q(x)y=0}:
+    ##{y_2=y_1\int\frac{e^{-\int P(x)\,dx}}{y_1^2}\,dx}
+    Here #{P=0}, so #{y_2=\sin(3x)\int\csc^2(3x)\,dx=\sin(3x)\cdot\left(-\frac13\cot(3x)\right)=-\frac13\cos(3x)}, giving the same answer.
+  }
+}
+}
+
+\subtree{\title{Question 6}
+\p{
+  Solve
+  ##{xy'+y=x^2y^2}
+}
+
+\answer{
+  \p{
+    Dividing by #{x} (for #{x\neq 0}) gives
+    ##{y'+\frac1xy=xy^2}
+    which is a Bernoulli equation #{y'+P(x)y=f(x)y^n} with #{n=2}. Note first that #{y\equiv 0} is a solution. For #{y\neq 0} we substitute #{w=y^{1-n}=y^{-1}}, so that #{w'=-y^{-2}y'}. Multiplying the equation by #{-y^{-2}},
+    ##{-y^{-2}y'-\frac1xy^{-1}=-x\implies w'-\frac1xw=-x}
+    which is first order linear in #{w}.
+  }
+
+  \p{
+    The integrating factor is #{\mu=e^{-\int\frac1x\,dx}=e^{-\log x}=\frac1x}. Multiplying through,
+    ##{\frac{d}{dx}\left(\frac wx\right)=\frac1xw'-\frac{1}{x^2}w=-1}
+    so #{\frac wx=-x+C}, i.e. #{w=Cx-x^2}. Since #{y=\frac1w},
+    ##{y(x)=\frac{1}{Cx-x^2}=\frac{1}{x(C-x)}}
+    together with the solution #{y\equiv 0} (which is not of this form for any #{C}, and was lost when we divided by #{y^2}).
+  }
+
+  \p{
+    \em{Remark.} There is a shortcut here: by the product rule, #{xy'+y=\frac{d}{dx}(xy)}, so with #{v=xy} the equation becomes #{v'=v^2}. This is separable: #{-\frac1v=x-C}, so #{v=\frac{1}{C-x}}, and #{y=\frac vx=\frac{1}{x(C-x)}} as before.
+  }
+}
+}
+
+\subtree{\title{Question 7}
+\p{
+  Use power series to find the general solution of
+  ##{y''+x^2y=0}
+}
+
+\answer{
+  \p{
+    The coefficients are polynomials, so every point is an ordinary point, and we look for a solution about #{x=0} of the form
+    ##{y=\sum_{n=0}^\infty a_nx^n}
+    Differentiating term by term,
+    ##{y''=\sum_{n=2}^\infty n(n-1)a_nx^{n-2}=\sum_{k=0}^\infty(k+2)(k+1)a_{k+2}x^k}
+    where we have shifted the index by setting #{k=n-2}. Similarly,
+    ##{x^2y=\sum_{n=0}^\infty a_nx^{n+2}=\sum_{k=2}^\infty a_{k-2}x^k}
+    with #{k=n+2}.
+  }
+
+  \p{
+    Substituting into the equation,
+    ##{2a_2+6a_3x+\sum_{k=2}^\infty\Big[(k+2)(k+1)a_{k+2}+a_{k-2}\Big]x^k=0}
+    For this to hold for all #{x}, every coefficient must vanish. The #{x^0} and #{x^1} terms give #{a_2=0} and #{a_3=0}, and for #{k\geq 2} we get the recurrence relation
+    ##{a_{k+2}=-\frac{a_{k-2}}{(k+2)(k+1)},\qquad k\geq 2}
+    i.e. #{a_n=-\frac{a_{n-4}}{n(n-1)}} for #{n\geq 4}.
+  }
+
+  \p{
+    The recurrence links coefficients whose indices differ by #{4}, and #{a_0,a_1} are arbitrary. Since #{a_2=a_3=0}, we get #{a_6=a_{10}=\dots=0} and #{a_7=a_{11}=\dots=0}. The remaining coefficients are
+    ##{\begin{align*}
+      a_4&=-\frac{a_0}{4\cdot 3}=-\frac{a_0}{12}, & a_5&=-\frac{a_1}{5\cdot 4}=-\frac{a_1}{20},\\
+      a_8&=-\frac{a_4}{8\cdot 7}=\frac{a_0}{672}, & a_9&=-\frac{a_5}{9\cdot 8}=\frac{a_1}{1440},\\
+      a_{12}&=-\frac{a_8}{12\cdot 11}=-\frac{a_0}{88704}, & a_{13}&=-\frac{a_9}{13\cdot 12}=-\frac{a_1}{224640}
+    \end{align*}}
+    and in general, for #{m\geq 1},
+    ##{a_{4m}=\frac{(-1)^ma_0}{\prod_{j=1}^m 4j(4j-1)},\qquad a_{4m+1}=\frac{(-1)^ma_1}{\prod_{j=1}^m (4j+1)4j}}
+  }
+
+  \p{
+    Therefore the general solution is #{y=a_0y_1+a_1y_2}, where
+    ##{\begin{align*}
+      y_1(x)&=1-\frac{x^4}{12}+\frac{x^8}{672}-\frac{x^{12}}{88704}+\dots=1+\sum_{m=1}^\infty\frac{(-1)^mx^{4m}}{\prod_{j=1}^m 4j(4j-1)}\\
+      y_2(x)&=x-\frac{x^5}{20}+\frac{x^9}{1440}-\frac{x^{13}}{224640}+\dots=x+\sum_{m=1}^\infty\frac{(-1)^mx^{4m+1}}{\prod_{j=1}^m (4j+1)4j}
+    \end{align*}}
+    These are linearly independent (#{y_1(0)=1, y_1'(0)=0} and #{y_2(0)=0, y_2'(0)=1}, so their Wronskian at #{0} is #{1}), and since there are no singular points both series converge for all #{x\in\R}.
+  }
+}
+}
