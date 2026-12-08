@@ -1,0 +1,7 @@
+\title{Fermat factorisation of 200819}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider #{N = 200819}. Then #{\lfloor \sqrt{200819} \rfloor = 448}. We have #{449^2 - N = 782} — not a square, but #{450^2 - N = 1681 = 41^2}. Therefore we have #{N = (450 - 41)(450 + 41) = 409 \times 491}.}

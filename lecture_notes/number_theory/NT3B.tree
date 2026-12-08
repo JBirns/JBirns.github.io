@@ -1,0 +1,20 @@
+\title{Convergents converge}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\theta \in \mathbb{R}} be irrational, with continued fraction expansion #{[a_0, a_1, a_2, \dots]}, and let #{(p_n/q_n)_{n \ge 0}} be the associated sequence of convergents. Then:}
+
+\ol{
+\li{#{|\theta - p_n/q_n| \le 1/(q_n q_{n+1})}.}
+\li{#{p_n/q_n \to \theta} as #{n \to \infty}.}
+}
+
+\proof{
+\p{According to the continued fraction algorithm, we have}
+
+##{\theta = [a_0, a_1, \dots, a_{n+1}, \theta_{n+2}],}
+
+\p{where #{\theta_{n+2}} is a positive real number. By \ref{NT3A}, #{\theta} lies between #{p_n/q_n} and #{p_{n+1}/q_{n+1}}, in an interval of length #{1/(q_n q_{n+1})}. Therefore #{|\theta - p_n/q_n| \le 1/(q_n q_{n+1})}. We have already observed that #{q_n \to \infty} as #{n \to \infty}, so this implies that #{p_n/q_n \to \theta} as #{n \to \infty}.}
+}

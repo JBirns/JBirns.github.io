@@ -1,0 +1,11 @@
+\title{Euclid’s lemma}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p} be a prime number, and let #{a, b} be integers. If #{p \mid ab} then #{p \mid a} or #{p \mid b}.}
+
+\proof{
+\p{Suppose that #{p \nmid a}. Then #{(a, p)} is a positive integer which divides #{p}, so equals #{1} or #{p}. It also divides #{a}, so we must have #{(a, p) = 1} and can write #{xa + yp = 1} for some #{x, y \in \mathbb{Z}}. Then #{b = xab + ypb} is divisible by #{p}.}
+}

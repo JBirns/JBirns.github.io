@@ -1,0 +1,9 @@
+\title{Greatest common divisor}
+\taxon{Notation}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The number #{d} satisfies #{d \mid a_i} for all #{i = 1, \dots, n} (as #{a_i \in I}). If #{e} is another positive integer with this property then #{e \mid d}. We call #{d} the \em{greatest common divisor} (or \em{highest common factor}) of #{a_1, \dots, a_n} and write}
+
+##{d = (a_1, \dots, a_n) = \gcd(a_1, \dots, a_n).}

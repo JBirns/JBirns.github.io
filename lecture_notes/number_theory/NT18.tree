@@ -1,0 +1,11 @@
+\title{Multiplicativity of the Legendre symbol}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{a, b \in \mathbb{Z}} then #{\left(\frac{ab}{p}\right) = \left(\frac{a}{p}\right) \left(\frac{b}{p}\right)}.}
+
+\proof{
+\p{We have #{(ab)^{(p-1)/2} = a^{(p-1)/2} b^{(p-1)/2}}.}
+}

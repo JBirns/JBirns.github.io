@@ -1,0 +1,7 @@
+\title{Two forms}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{f(x, y) = x^2 + y^2} corresponds to #{(1, 0, 1)} or #{\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}}. #{g(x, y) = 4x^2 + 12xy + 10y^2} corresponds to #{(4, 12, 10)} or #{\begin{pmatrix} 4 & 6 \\ 6 & 10 \end{pmatrix}}.}

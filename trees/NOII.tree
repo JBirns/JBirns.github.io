@@ -9,6 +9,7 @@
 \scope{\put\transclude/expanded{false}
     \transclude{GA00}
     \transclude{AM00}
+    \transclude{NT00}
     }
 }
 

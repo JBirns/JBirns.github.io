@@ -1,0 +1,14 @@
+\title{The factor base method}
+\taxon{Method}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Here is the factor base method to find a factor of the odd integer #{N > 1}:}
+
+\ol{
+\li{Choose a factor base #{B}.}
+\li{Generate some #{B}-numbers #{x_1, \dots, x_k}.}
+\li{Find a subset #{I \subset \lbrace 1, \dots, k\rbrace } such that #{\prod_{i \in I} \langle x_i^2 \rangle = y^2} is a square.}
+\li{Let #{x = \prod_{i \in I} x_i}. Then #{x^2 \equiv y^2 \bmod N}. If #{x \not\equiv \pm y \bmod N} then we have found a factor of #{N}. Otherwise, generate more #{B}-numbers and try again.}
+}

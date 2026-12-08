@@ -1,0 +1,7 @@
+\title{Factor base}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A \em{factor base} is a set #{B = \lbrace -1, p_1, \dots, p_r\rbrace } where #{p_1, \dots, p_r} are prime numbers. If #{B} is a factor base and #{N > 1} is an odd integer, then a \em{#{B}-number} is a positive integer #{x} such that #{\langle x^2 \rangle} is divisible only by primes in #{B} (where #{\langle x^2 \rangle} is the unique integer such that #{\langle x^2 \rangle \equiv x^2 \bmod N} and #{-N/2 < \langle x^2 \rangle < N/2}).}

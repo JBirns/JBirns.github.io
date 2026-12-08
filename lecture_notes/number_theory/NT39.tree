@@ -1,0 +1,15 @@
+\title{Properties of the recursion}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{It is convenient to also take #{p_{-1} = 1}, #{q_{-1} = 0}, so the recursive definition holds also for #{n = 1}.}
+\li{Note that as #{a_n \ge 1} for all #{n \ge 1}, the sequence #{q_1 < q_2 < q_3 < \cdots} is strictly increasing.}
+\li{\p{We can write the recursive definition in matrix form as}
+##{\begin{pmatrix} p_n & p_{n-1} \\ q_n & q_{n-1} \end{pmatrix} = \begin{pmatrix} p_{n-1} & p_{n-2} \\ q_{n-1} & q_{n-2} \end{pmatrix} \begin{pmatrix} a_n & 1 \\ 1 & 0 \end{pmatrix},}
+\p{valid whenever #{n \ge 1}. In particular, we have}
+##{\begin{pmatrix} p_n & p_{n-1} \\ q_n & q_{n-1} \end{pmatrix} = \begin{pmatrix} a_0 & 1 \\ 1 & 0 \end{pmatrix} \begin{pmatrix} a_1 & 1 \\ 1 & 0 \end{pmatrix} \cdots \begin{pmatrix} a_n & 1 \\ 1 & 0 \end{pmatrix}.}}
+\li{The ratios #{(p_n/q_n)_{n \ge 0}} are called the \em{convergents} of the continued fraction #{[a_0, a_1, a_2, \dots]}.}
+}

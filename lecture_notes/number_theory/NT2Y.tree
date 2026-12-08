@@ -1,0 +1,19 @@
+\title{Legendre’s formula}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X > 1}, and let #{P = \prod_{p \le \sqrt{X} \text{ prime}} p}. Then}
+
+##{\pi(X) - \pi(\sqrt{X}) + 1 = \#\lbrace 1 \le n \le X \mid (n, P) = 1\rbrace  = \sum_{d \mid P} \mu(d) \lfloor X/d \rfloor.}
+
+\proof{
+\p{If #{n > 1} is composite then its smallest prime factor #{q} satisfies #{q \le \sqrt{n}}. Therefore}
+
+##{\lbrace 1 \le n \le X \mid (n, P) = 1\rbrace  = \lbrace 1\rbrace  \cup \lbrace \sqrt{X} < p \le X \mid p \text{ prime}\rbrace .}
+
+\p{This gives the first equality. For the second, recall that #{\sum_{d \mid n} \mu(d) = 1} if #{n = 1} and #{0} otherwise. Therefore}
+
+##{\#\lbrace 1 \le n \le X \mid (n, P) = 1\rbrace  = \sum_{n \le X} \sum_{d \mid (n, P)} \mu(d) = \sum_{d \mid P} \sum_{m \le X/d} \mu(d) = \sum_{d \mid P} \mu(d) \lfloor X/d \rfloor.}
+}

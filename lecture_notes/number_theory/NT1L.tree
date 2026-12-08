@@ -1,0 +1,107 @@
+\title{Quadratic forms}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The motivating problem for this section is: which integers #{N} can be written in the form #{N = x^2 + y^2}? What about #{x^2 + 2y^2} or #{x^2 + 3y^2}?}
+
+\transclude{NT1M}
+
+\p{In particular, any prime #{p \equiv 1 \bmod 4} is a sum of two squares. We will develop a general theory that implies results such as this one.}
+
+\p{\strong{Binary quadratic forms and equivalence}}
+
+\transclude{NT1N}
+
+\p{In this course, we will only consider binary quadratic forms with integer coefficients.}
+
+\transclude{NT1O}
+
+\transclude{NT1P}
+
+\p{We will be interested in which binary quadratic forms are related to each other by change of variables. However, not all changes of variables are admissible. For example, we have}
+
+##{g(x, y) = (2x + 3y)^2 + y^2 = f(2x + 3y, y)}
+
+\p{but #{f, g} do not represent the same integers (as e.g. #{g} only represents even integers).}
+
+\transclude{NT1Q}
+
+\transclude{NT1R}
+
+\transclude{NT1S}
+
+\transclude{NT1T}
+
+\transclude{NT1U}
+
+\transclude{NT1V}
+
+\transclude{NT1W}
+
+\p{There are other possibilities but we won’t need them here. We consider the case #{n = 2}, #{a_{ij} \in \mathbb{Z}}.}
+
+\transclude{NT1X}
+
+\transclude{NT1Y}
+
+\p{\strong{Reduced forms}}
+
+\p{From now on, we will restrict attention to positive definite binary quadratic forms, i.e. those #{(a, b, c)} with #{a > 0} and #{b^2 - 4ac < 0} (hence #{c > 0} also). Our first goal is to find, within each equivalence class (i.e. #{\mathrm{SL}_2(\mathbb{Z})}-orbit) a ‘simplest’ form for which #{a}, #{b}, and #{c} are all ‘small’.}
+
+\transclude{NT1Z}
+
+\transclude{NT20}
+
+\transclude{NT21}
+
+\transclude{NT22}
+
+\transclude{NT23}
+
+\transclude{NT24}
+
+\transclude{NT25}
+
+\transclude{NT26}
+
+\p{\strong{Uniqueness of reduced forms}}
+
+\transclude{NT27}
+
+\p{Note that if #{A = \begin{pmatrix} \alpha & \beta \\ \gamma & \delta \end{pmatrix} \in \mathrm{SL}_2(\mathbb{Z})} and #{(m, n) \in \mathbb{Z}^2}, then #{m, n} are coprime if and only if #{\alpha m + \gamma n}, #{\beta m + \delta n} are coprime. Therefore, equivalent forms properly represent the same integers.}
+
+\transclude{NT28}
+
+\transclude{NT29}
+
+\transclude{NT2A}
+
+\transclude{NT2B}
+
+\p{\strong{Representation of integers}}
+
+\transclude{NT2C}
+
+\p{We really proved that #{\mathrm{SL}_2(\mathbb{Z})} acts transitively on the set of row vectors #{(m, n) \in \mathbb{Z}^2} with #{\gcd(m, n) = 1}.}
+
+\transclude{NT2D}
+
+\transclude{NT2E}
+
+\p{To treat the case of representation of general #{N \in \mathbb{N}}, we use the following lemma.}
+
+\transclude{NT2F}
+
+\transclude{NT2G}
+
+\p{If #{h(d) = 1}, this procedure lets us completely characterise which integers #{N} are represented by the unique reduced form of discriminant #{d} in terms of congruence conditions on the prime divisors of #{N}. If #{h(d) > 1}, we can say which integers are represented by some form of discriminant #{d}, but we can’t do better than this, and in fact in general one can show that the set of primes #{p} which are represented by a given form (such as #{p = x^2 + 23y^2}) is not described by congruence conditions.}
+
+\p{The behaviour of #{h(d)} as #{d \to -\infty} is well-studied. In particular, we have:}
+
+\ul{
+\li{#{h(d) \to \infty} as #{d \to -\infty} (Siegel, Heilbronn 1934).}
+\li{#{h(d) = 1 \Leftrightarrow d = -3, -4, -7, -8, -11, -19, -43, -67, -163} (Baker, Stark 1967).}
+}
+
+\p{In the Number Fields course, we define the ideal class group #{\mathrm{Cl}(K)} of a number field #{K}. When #{K} is an imaginary quadratic field, it is possible to construct a bijection between the ideal class group #{\mathrm{Cl}(K)} and the set of equivalence classes of positive definite binary quadratic forms of discriminant #{d = \operatorname{disc} K}.}

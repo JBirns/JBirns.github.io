@@ -1,0 +1,7 @@
+\title{Strong pseudoprime}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{N > 1} be an odd integer, and let #{b \in \mathbb{Z}}, #{(b, N) = 1}. Factor #{N - 1 = 2^s t}, where #{t} is odd and #{s \ge 1}. We say that #{N} \em{passes the strong test to the base #{b}} if either #{b^t \equiv 1 \bmod N} or #{b^{2^r t} \equiv -1 \bmod N} for some #{0 \le r < s}. If #{N} is composite and passes the strong test to the base #{b}, then we say that #{N} is a \em{strong pseudoprime to the base #{b}}.}

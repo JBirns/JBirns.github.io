@@ -1,0 +1,31 @@
+\title{Bertrand’s Postulate}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For every integer #{n > 1}, there exists a prime number #{p} such that #{n \le p < 2n}.}
+
+\proof{
+\p{Suppose for contradiction that there is no prime #{p} with #{n \le p < 2n}, and let #{N = \binom{2n}{n}}. Then for any prime #{p \mid N}, we must have #{p < n}. \ref{NT30}(3) shows that if #{p \mid N} and #{p < n} then in fact #{p \le 2n/3}. Let us write #{N = N_1 N_2} with #{N_1 = \prod_{p \mid N,\, v_p(N) = 1} p} and #{N_2 = \prod_{p \mid N,\, v_p(N) \ge 2} p^{v_p(N)}}. Then #{N = N_1 N_2} and #{(N_1, N_2) = 1}. #{N_1} is the product of its distinct prime factors, each of which is at most #{2n/3}, so we find}
+
+##{N_1 \le \prod_{p \le 2n/3 \text{ prime}} p = P(2n/3) \le 4^{2n/3}.}
+
+\p{If #{p^{v_p(N)}} appears in #{N_2} then #{p^2 \le p^{v_p(N)} \le 2n} (by \ref{NT30}(4)), so #{p \le \sqrt{2n}}, so we find}
+
+##{N_2 \le \prod_{p \le \sqrt{2n}} p^{v_p(N)} \le \prod_{p \le \sqrt{2n}} 2n \le (2n)^{\sqrt{2n}}.}
+
+\p{We get}
+
+##{\frac{2^{2n}}{2n} \le N = N_1 N_2 \le 4^{2n/3} (2n)^{\sqrt{2n}},}
+
+\p{hence}
+
+##{\frac{\log 2}{3} 2n \le (1 + \sqrt{2n}) \log 2n.}
+
+\p{One can show that this leads to a contradiction when #{n \ge 500}.}
+
+\p{It remains to show that the Theorem holds when #{1 < n < 500}. One can either check each case in this range individually or note that it suffices to construct a sequence #{2 = p_1, p_2, \dots, p_r} of primes such that #{p_{i+1} \le 2p_i + 1} for each #{i = 1, \dots, r - 1} and such that #{p_r > 500}. Indeed, the prime #{p_i} satisfies the conclusion of the theorem for #{n \in \lparen p_i/2, p_i\rbrack }, and the condition #{p_{i+1} \le 2p_i + 1} ensures that these intervals contain all integers in the range #{1 < n < 500}. One such sequence is}
+
+##{2, 5, 11, 23, 47, 89, 179, 359, 719.}
+}

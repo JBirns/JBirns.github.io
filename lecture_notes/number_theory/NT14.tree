@@ -1,0 +1,14 @@
+\title{Quadratic residues modulo 7}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p = 7}. Then we have}
+
+##{\begin{array}{c|cccccc}
+x & 1 & 2 & 3 & 4 & 5 & 6 \\ \hline
+x^2 & 1 & 4 & 2 & 2 & 4 & 1
+\end{array}}
+
+\p{Thus the quadratic residues modulo #{7} are exactly #{1, 2, 4}.}

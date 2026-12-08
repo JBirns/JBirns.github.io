@@ -1,0 +1,23 @@
+\title{Lifting square roots}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{Let #{p} be an odd prime and #{a \in \mathbb{Z}}. If #{\left(\frac{a}{p}\right) = 1} then the polynomial congruence #{X^2 \equiv a \bmod p^k} has a solution for all #{k \ge 1}.}
+\li{Let #{a \in \mathbb{Z}}. If #{a \equiv 1 \bmod 8} then #{X^2 \equiv a \bmod 2^k} has a solution for all #{k \ge 1}.}
+}
+
+\proof{
+\ol{
+\li{\p{We show by induction on #{k \ge 1} that #{x^2 \equiv a \bmod p^k} has a solution. We are assuming this is true for #{k = 1}. Assuming it is true for a given value of #{k}, we compute #{x^2 = a + rp^k}, hence}
+##{\begin{aligned}
+(x + sp^k)^2 &= x^2 + 2xsp^k + s^2 p^{2k} = a + (r + 2xs)p^k + s^2 p^{2k} \\ &\equiv a + (r + 2xs)p^k \bmod p^{k+1}.
+\end{aligned}}
+\p{If we choose #{s} so that #{2xs \equiv -r \bmod p} (possible since #{(2x, p) = 1}), then we’re done.}}
+\li{\p{We show by induction on #{k \ge 3} that #{x^2 \equiv a \bmod 2^k} has a solution (the case #{k = 3} being given by #{x = 1}). Assume it is true for a given value of #{k}, so we have #{x^2 = a + r2^k} with #{k \ge 3}. If #{r} is even then #{x^2 \equiv a \bmod 2^{k+1}}, so suppose #{r} is odd. Then we compute}
+##{(x + 2^{k-1})^2 = x^2 + 2^k x + 2^{2(k-1)} = a + (x + r)2^k + 2^{2(k-1)}.}
+\p{Since #{k \ge 3}, we have #{2(k - 1) = k + (k - 2) \ge k + 1}. Also, #{r + x} is even, since #{r} and #{x} are both odd. Therefore #{(x + 2^{k-1})^2 \equiv a \bmod 2^{k+1}} and we’re done in this case also.}}
+}
+}

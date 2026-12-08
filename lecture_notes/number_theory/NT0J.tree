@@ -1,0 +1,18 @@
+\title{Chinese Remainder Theorem}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{m_1, \dots, m_k} be positive integers which are pairwise coprime (i.e. #{(m_i, m_j) = 1} if #{i \ne j}). Let #{M = m_1 \cdots m_k}. Let #{a_1, \dots, a_k \in \mathbb{Z}}. Then there exists a solution #{x \in \mathbb{Z}} to the system of simultaneous congruences}
+
+##{x \equiv a_1 \bmod m_1, \quad \dots, \quad x \equiv a_k \bmod m_k.
+ \qquad (\ast)}
+
+\p{Moreover, this solution is unique modulo #{M}.}
+
+\proof{
+\p{We first establish uniqueness. If #{x, y} satisfy #{(\ast)} then #{m_i \mid (x - y)} for all #{i}. As no #{m_i, m_j} have any common prime factors, this implies that #{M \mid (x - y)} and #{x \equiv y \bmod M}.}
+
+\p{We next establish existence. Let #{M_i = M/m_i = \prod_{j \ne i} m_j}. Then #{(m_i, M_i) = 1}, so we can find #{c_i \in \mathbb{Z}} such that #{c_i M_i \equiv 1 \bmod m_i}. We then automatically have #{c_i M_i \equiv 0 \bmod m_j} for all #{j \ne i} as #{m_j \mid M_i} in this case. Then #{x = \sum_{i=1}^k a_i c_i M_i} is a solution.}
+}

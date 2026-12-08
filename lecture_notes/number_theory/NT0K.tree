@@ -1,0 +1,18 @@
+\title{Chinese Remainder Theorem, ring version}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{m_1, \dots, m_k} be positive integers that are pairwise coprime, and let #{M = m_1 \cdots m_k}. Then the map}
+
+##{\begin{aligned}
+\theta : \mathbb{Z}/M\mathbb{Z} &\to (\mathbb{Z}/m_1\mathbb{Z}) \times (\mathbb{Z}/m_2\mathbb{Z}) \times \cdots \times (\mathbb{Z}/m_k\mathbb{Z}) \\
+a + M\mathbb{Z} &\mapsto (a + m_1\mathbb{Z}, a + m_2\mathbb{Z}, \dots, a + m_k\mathbb{Z})
+\end{aligned}}
+
+\p{is a ring isomorphism, i.e. a bijective map that preserves multiplication and addition.}
+
+\proof{
+\p{Addition and multiplication are defined componentwise, so are preserved by definition. We just need to check that #{\theta} is bijective. This is exactly the content of the Chinese Remainder Theorem.}
+}

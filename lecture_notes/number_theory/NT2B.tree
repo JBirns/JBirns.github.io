@@ -1,0 +1,7 @@
+\title{The class number #{h(-24)}}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We have already seen that #{h(-4) = 1}. What about #{h(-24)}? The forms #{x^2 + 6y^2} and #{2x^2 + 3y^2} are both reduced. Are there any others? We know that if #{(a, b, c)} has discriminant #{-24} and is reduced then #{b} is even and #{a \le \sqrt{8}}, hence #{a \le 2}. If #{b = 0} then the solutions to #{4ac = 24} give the two listed forms. If #{|b| = 2} then #{4ac = 28}, hence #{ac = 7}, hence #{a = 1}, #{c = 7} (since #{a \le c}). However, such forms cannot be reduced because we need #{|b| \le a}. So #{h(-24) = 2}.}

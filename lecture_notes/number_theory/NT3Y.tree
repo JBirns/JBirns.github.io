@@ -1,0 +1,14 @@
+\title{Miller–Rabin test}
+\taxon{Algorithm}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{This leads to the Miller–Rabin probabilistic primality test, with steps as follows:}
+
+\ol{
+\li{Given an odd integer #{N > 1}, choose #{1 < b < N} at random. Check #{(b, N) = 1} using Euclid’s algorithm (if not, #{N} is composite and we have found a non-trivial factor). Factor #{N - 1 = 2^s t} with #{s \ge 1}, #{t} odd.}
+\li{Check whether #{N} passes the strong test to the base #{b}. If not, then #{N} is composite. Otherwise, #{N} is composite with probability at most #{\frac14}.}
+}
+
+\p{If we repeat this test #{k \ge 1} times and have not proved #{N} is composite, then #{N} is prime with probability at least #{1 - \frac{1}{4^k}}.}

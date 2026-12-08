@@ -1,0 +1,11 @@
+\title{Euler–Fermat Theorem}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{a, N \in \mathbb{Z}} with #{N > 1} and #{(a, N) = 1} then #{a^{\phi(N)} \equiv 1 \bmod N}.}
+
+\proof{
+\p{Let #{G = (\mathbb{Z}/N\mathbb{Z})^\times}. Lagrange’s Theorem implies that each element of #{G} has order dividing #{\#G = \phi(N)}. Since the group operation is multiplication, this says exactly that for each #{a \in (\mathbb{Z}/N\mathbb{Z})^\times}, we have #{a^{\phi(N)} \equiv 1 \bmod N}.}
+}

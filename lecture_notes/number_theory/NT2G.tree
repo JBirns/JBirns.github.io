@@ -1,0 +1,15 @@
+\title{Integers represented by #{x^2 + xy + 2y^2}}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Continuing the example, let #{N \in \mathbb{N}} and factor #{N = \prod_p p^{e_p}} with #{e_p \ge 1}. We know that #{N} is properly represented by #{f(x, y) = x^2 + xy + 2y^2} if and only if the polynomial congruence #{X^2 \equiv -7 \bmod 4N} has a solution. By the Chinese Remainder Theorem, this is equivalent to asking that the congruences}
+
+##{X^2 \equiv -7 \bmod 2^{e_2 + 2}, \qquad X^2 \equiv -7 \bmod p^{e_p} \quad (p \text{ odd})}
+
+\p{are solvable. Since #{-7 \equiv 1 \bmod 8}, \ref{NT2F} says that the first congruence is always solvable. If #{p \notin \lbrace 2, 7\rbrace } then the Lemma says that the congruence modulo #{p^{e_p}} is solvable if and only if it’s solvable modulo #{p}, which happens when #{p \equiv 1, 2, 4 \bmod 7}. Finally the congruence modulo #{7^{e_7}} is solvable if #{e_7 = 1} but not if #{e_7 \ge 2}.}
+
+\p{We conclude that #{N} is properly represented by #{f(x, y) = x^2 + xy + 2y^2} if and only if #{N} has the form #{2^{e_2} 7^{e_7} \prod p^{e_p}}, the product being over odd primes #{p \equiv 1, 2}, or #{4 \bmod 7}, where #{e_7 \in \lbrace 0, 1\rbrace }.}
+
+\p{The numbers that are represented by #{f} have the form #{k^2 n}, where #{n} is properly represented by #{f}. Therefore an integer #{N \in \mathbb{N}} is represented by #{f} if and only if every odd prime divisor #{p \mid N} such that #{p \equiv 3, 5}, or #{6 \bmod 7} divides #{N} to an even power.}

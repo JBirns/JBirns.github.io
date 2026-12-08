@@ -1,0 +1,19 @@
+\title{Small values of a reduced form}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f = (a, b, c)} be a reduced positive definite binary quadratic form. Then we have #{a \le c \le a - |b| + c}, and #{f(\pm 1, 0) = a}, #{f(0, \pm 1) = c}. There is a sign #{\epsilon \in \lbrace \pm 1\rbrace } such that #{f(1, \epsilon) = f(-1, -\epsilon) = a - |b| + c}. Moreover, for any other pair #{m, n} of non-zero integers with #{(m, n) = 1}, we have #{f(m, n) \ge a - |b| + c}.}
+
+\proof{
+\p{We first remark that if #{f = (a, b, c)} is reduced then #{c \ge a \ge |b| \ge 0}, so #{a \le c \le a - |b| + c}. We now consider the numbers properly represented by #{f}.}
+
+\p{If #{f(m, 0) = N} properly then #{m = \pm 1} and #{f(\pm 1, 0) = a}. If #{f(0, n) = N} properly then #{n = \pm 1} and #{f(0, \pm 1) = c}.}
+
+\p{Suppose that #{f(m, n) = N} properly with #{m, n} both non-zero. Assume first that #{|m| \ge |n| > 0}. Then}
+
+##{f(m, n) = am^2 + bmn + cn^2 \ge am^2 - |b||m||n| + cn^2 \ge (a - |b|)m^2 + cn^2 \ge a - |b| + c.}
+
+\p{Now assume that #{|n| \ge |m| > 0}. Then the same argument gives #{f(m, n) \ge a + (c - |b|)n^2 \ge a - |b| + c}. On the other hand, we have #{f(1, \pm 1) = a - |b| + c} for the correct choice of sign.}
+}

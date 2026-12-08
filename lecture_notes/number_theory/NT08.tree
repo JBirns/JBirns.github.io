@@ -1,0 +1,19 @@
+\title{Extended Euclidean algorithm}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{a = 34}, #{b = 25}. Then #{34 = 25 + 9}, #{25 = 2 \times 9 + 7}, #{9 = 7 + 2}, #{7 = 3 \times 2 + 1}, #{2 = 2 \times 1}, so #{(34, 25) = 1}. Then:}
+
+##{\begin{array}{r|rr}
+r_i & x & y \\ \hline
+34 & 1 & 0 \\
+25 & 0 & 1 \\
+9 & 1 & -1 \\
+7 & -2 & 3 \\
+2 & 3 & -4 \\
+1 & -11 & 15
+\end{array}}
+
+\p{Therefore #{1 = -11 \times 34 + 15 \times 25}.}

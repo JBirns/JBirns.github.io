@@ -1,0 +1,19 @@
+\title{Units modulo #{N}}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{a \in \mathbb{Z}}. Then the following are equivalent:}
+
+\ol{
+\li{#{(a, N) = 1}.}
+\li{There exists #{b \in \mathbb{Z}} such that #{ab \equiv 1 \bmod N}.}
+\li{#{a + N\mathbb{Z}} generates the additive group #{(\mathbb{Z}/N\mathbb{Z}, +)}.}
+}
+
+\proof{
+\p{(1) #{\Leftrightarrow} (2): If #{(a, N) = 1} then we can write #{xa + yN = 1}. Take #{b = x}. Conversely if #{ab \equiv 1 \bmod N} then #{ab = 1 + kN}, hence #{(a, N) = 1}.}
+
+\p{(2) #{\Leftrightarrow} (3): We know that #{1 + N\mathbb{Z}} generates #{\mathbb{Z}/N\mathbb{Z}}, so #{a + N\mathbb{Z}} generates if and only if we can find #{b \ge 1} such that #{(a + N\mathbb{Z}) + (a + N\mathbb{Z}) + \cdots + (a + N\mathbb{Z})} (#{b} times) equals #{1 + N\mathbb{Z}}, or equivalently such that #{ab \equiv 1 \bmod N}.}
+}

@@ -1,0 +1,13 @@
+\title{Euler’s criterion}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p} be an odd prime, #{a \in \mathbb{Z}}. Then}
+
+##{\left(\frac{a}{p}\right) \equiv a^{(p-1)/2} \bmod p.}
+
+\proof{
+\p{The case #{p \mid a} is obvious, so assume #{(a, p) = 1}. Then #{a^{p-1} \equiv 1 \bmod p} (Euler–Fermat), so #{a^{(p-1)/2} \equiv \pm 1 \bmod p}. If #{a \equiv x^2 \bmod p} then #{a^{(p-1)/2} \equiv x^{p-1} \equiv 1 \bmod p}. This gives #{(p - 1)/2} solutions to the polynomial congruence #{X^{(p-1)/2} \equiv 1 \bmod p}. By Lagrange’s \ref{NT0S}, there are no others. So if #{a} is a quadratic non-residue then it must be a solution of #{X^{(p-1)/2} \equiv -1 \bmod p}.}
+}

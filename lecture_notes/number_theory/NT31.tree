@@ -1,0 +1,49 @@
+\title{Chebyshev’s Theorem}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{There exist constants #{c_2 > c_1 > 0} such that for all #{X > 4}, we have}
+
+##{c_1 \frac{X}{\log X} \le \pi(X) \le c_2 \frac{X}{\log X}.}
+
+\proof{
+\p{The strategy of the proof will be to get bounds on #{\pi(X)} for certain integer values of #{X}, and treat the general case by interpolation. To show the upper bound, we first show by induction that #{\pi(2^k) \le 3 \times \frac{2^k}{k}} for all #{k \ge 1}. If #{n \in \mathbb{N}} is even, then #{\pi(n) \le n/2} (as if #{p > 2} is prime then #{p} is odd). Therefore #{\pi(2^k) \le 2^{k-1}}, which is less than #{3 \times 2^k/k} provided that #{k \le 6}. For the induction step, we use that if #{n \in \mathbb{N}}, then setting #{N = \binom{2n}{n}}, we can apply \ref{NT30}(1), (2) to show}
+
+##{2^{2n} \ge N \ge \prod_{n < p \le 2n} p \ge n^{\pi(2n) - \pi(n)},}
+
+\p{hence}
+
+##{\pi(2n) - \pi(n) \le 2 \log 2 \cdot \frac{n}{\log n}.}
+
+\p{By induction (taking #{n = 2^k}), we have}
+
+##{\pi(2^{k+1}) \le \pi(2^k) + 2\frac{2^k}{k} \le 3\frac{2^k}{k} + 2\frac{2^k}{k} = \frac{5 \cdot 2^{k+1}}{2k}.}
+
+\p{When #{k \ge 5}, this is at most #{3 \cdot \frac{2^{k+1}}{k+1}}.}
+
+\p{To prove the general upper bound, we note that #{X / \log X} is strictly increasing when #{X > e} (compute derivatives). If #{4 \le 2^k < X \le 2^{k+1}}, then we have}
+
+##{\pi(X) \le \pi(2^{k+1}) \le 6 \frac{2^k}{k + 1} < 6 \cdot \frac{2^k}{k} = 6 \log 2 \frac{2^k}{\log 2^k} \le 6 \log 2 \frac{X}{\log X}.}
+
+\p{We next establish the lower bound. Let #{n \in \mathbb{N}}, #{N = \binom{2n}{n}}. \ref{NT30}(4) implies that for any prime #{p}, we have #{p^{v_p(N)} \le 2n}, i.e. #{v_p(N) \le \frac{\log 2n}{\log p}}. Moreover, this valuation is #{0} if #{p > 2n}. Since #{2^{2n}/2n \le N}, we have}
+
+##{2n \log 2 - \log 2n \le \log N = \sum_{p \le 2n} v_p(N) \log p \le \sum_{p \le 2n} \log 2n = \pi(2n) \log 2n.}
+
+\p{If #{2n \le X < 2n + 2}, then we get}
+
+##{\pi(X) \ge \pi(2n) \ge \frac{2n}{\log 2n} \log 2 - 1 \ge \frac{X - 2}{\log X} \log 2 - 1.}
+
+\p{We claim that when #{X \ge 16}, we have}
+
+##{\frac{X - 2}{\log X} \log 2 - 1 \ge \frac{\log 2}{2} \frac{X}{\log X}.}
+
+\p{Combining this with the previous line shows that #{\pi(X) \ge \frac{\log 2}{2} \frac{X}{\log X}} when #{X \ge 16}. To prove the claim, we note that re-arranging gives the inequality}
+
+##{\frac{\log 2}{2} \frac{X}{\log X} - 2 \log 2 \frac{1}{\log X} - 1 \ge 0.}
+
+\p{This is indeed satisfied when #{X = 16}: if we plug in #{X = 16} then we get #{\frac12 \ge 0}, and the left-hand side is increasing when #{X \ge 16} (compute derivatives).}
+
+\p{To complete the proof of the theorem, it remains to show that #{\pi(X) \ge \frac{\log 2}{2} \frac{X}{\log X}} when #{4 < X \le 16}. This is true: we have #{\pi(X) \ge 2} when #{X > 4}, while the largest value of #{\frac{\log 2}{2} \frac{X}{\log X}} in this range is achieved when #{X = 16}, in which case it equals #{2}.}
+}

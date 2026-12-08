@@ -1,0 +1,11 @@
+\title{Fast modular exponentiation}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{a, x, N \in \mathbb{N}}, then we can compute #{a^x \bmod N} in polynomial time. We first take the binary expansion #{x = \sum_{i=0}^k b_i 2^i} of #{x} (with digits #{b_i \in \lbrace 0, 1\rbrace }). We then compute #{a \bmod N, a^2 \bmod N, \dots, a^{2^k} \bmod N} by squaring #{k} times. Finally, we compute}
+
+##{a^x = \prod_{i=0}^k (a^{2^i})^{b_i} \bmod N.}
+
+\p{This observation is important if we wish to use exponentiation modulo #{N} as the basis for a polynomial-time primality test!}

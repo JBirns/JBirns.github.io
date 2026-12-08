@@ -1,0 +1,7 @@
+\title{Miller–Rabin under GRH}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Assume the Generalised Riemann Hypothesis (GRH --- 2026 edit: Now proven!). If #{N > 1} is an odd composite integer, then it fails the strong test for some base #{b < 2(\log N)^2}.}

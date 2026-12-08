@@ -1,0 +1,7 @@
+\title{Dirichlet series}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A \em{Dirichlet series} is a formal series #{\sum_{n=1}^\infty a_n n^{-s}}, where #{a_n \in \mathbb{C}} for all #{n \ge 1}.}

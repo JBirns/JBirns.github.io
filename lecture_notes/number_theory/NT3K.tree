@@ -1,0 +1,9 @@
+\title{Pell’s equation for #{d = 6} and #{d = 17}}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We know #{\sqrt6 = [2, \overline{2, 4}]}. Here #{n = 2}. We compute #{p_1/q_1 = [2, 2] = 2 + \frac12 = \frac52}, and indeed #{5^2 - 6 \times 2^2 = 1}.}
+
+\p{We have #{\sqrt{17} = 4 + 1/\theta_1}, where #{\theta_1 = (\sqrt{17} - 4)^{-1} = \sqrt{17} + 4 = 8 + \sqrt{17} - 4 = 8 + 1/\theta_1}. Therefore #{\theta = [4, \overline{8}]} and #{n = 1}. We compute #{p_0/q_0 = 4/1}, and indeed #{4^2 - 17 \times 1^2 = -1}, while #{p_1/q_1 = 4 + \frac18 = 33/8}, and #{33^2 - 17 \times 8^2 = 1}.}

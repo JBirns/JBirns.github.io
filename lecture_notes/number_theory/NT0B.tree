@@ -1,0 +1,13 @@
+\title{Fundamental Theorem of Arithmetic}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Every integer #{n > 1} can be written as a product of primes, in a unique way (up to re-ordering of factors).}
+
+\proof{
+\p{The existence is by induction on #{n > 1}, noting that #{2} is prime. In general, if #{n} is prime then we’re done. Otherwise, we can write #{n = ab} with #{a, b > 1} and we proceed by induction.}
+
+\p{For uniqueness, we again argue by induction on #{n > 1}. Suppose given two expressions #{n = \prod_{i=1}^k p_i^{a_i} = \prod_{j=1}^l q_j^{b_j}} with #{a_i, b_j > 0}. Then #{p_1 \mid n}, so #{p_1 \mid q_j} for some #{j = 1, \dots, l}. After relabelling, we can assume that #{p_1 = q_1}. The uniqueness then follows by the uniqueness for #{n / p_1}.}
+}

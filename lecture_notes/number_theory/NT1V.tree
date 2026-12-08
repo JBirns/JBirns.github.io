@@ -1,0 +1,11 @@
+\title{Possible discriminants}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{d \in \mathbb{Z}}. Then there exist binary quadratic forms of discriminant #{d} if and only if #{d \equiv 0} or #{1 \bmod 4}.}
+
+\proof{
+\p{#{\operatorname{disc} f \equiv b^2 \bmod 4}, so one direction is easy. If #{d \equiv 0 \bmod 4} then #{x^2 - dy^2/4} has discriminant #{d}. If #{d \equiv 1 \bmod 4} then #{x^2 + xy + (1 - d)y^2/4} has discriminant #{d}.}
+}

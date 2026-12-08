@@ -1,0 +1,7 @@
+\title{Riemann zeta function}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The \em{Riemann zeta function} is #{\zeta(s) = \sum_{n=1}^\infty n^{-s}}.}

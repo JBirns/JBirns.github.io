@@ -1,0 +1,27 @@
+\title{Factoring 1829}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{N = 1829}. Let #{B = \lbrace -1, 2, 3, 5, 7, 11, 13\rbrace }. We have #{\lfloor \sqrt{1829k} \rfloor = 42, 60, 74, 85} for #{k = 1, 2, 3, 4}, leading to the following table:}
+
+##{\begin{array}{c|ccccccc}
+x_i & 42 & 43 & 60 & 61 & 74 & 75 & 85 \\ \hline
+\langle x_i^2 \rangle & -65 & 20 & -58 & 63 & -11 & 138 & -91 \\
+\text{factorisation} & -5 \times 13 & 2^2 \times 5 & -2 \times 29 & 3^2 \times 7 & -11 & 2 \times 3 \times 23 & -7 \times 13 \\
+B\text{-number?} & \text{Y} & \text{Y} & \text{N} & \text{Y} & \text{Y} & \text{N} & \text{Y}
+\end{array}}
+
+\p{By inspection, we see that}
+
+##{(42 \times 43 \times 61 \times 85)^2 \equiv \langle 42^2 \rangle \times \langle 43^2 \rangle \times \langle 61^2 \rangle \times \langle 85^2 \rangle \bmod 1829,}
+
+\p{while}
+
+##{\begin{aligned}
+\langle 42^2 \rangle \times \langle 43^2 \rangle \times \langle 61^2 \rangle \times \langle 85^2 \rangle &= (-5 \times 13)(2^2 \times 5)(3^2 \times 7)(-7 \times 13) \\
+&= (2 \times 3 \times 5 \times 7 \times 13)^2.
+\end{aligned}}
+
+\p{We have #{42 \times 43 \times 61 \times 85 \equiv 1459 \bmod 1829} and #{2 \times 3 \times 5 \times 7 \times 13 \equiv 901 \bmod 1829}, hence #{1459^2 \equiv 901^2 \bmod 1829}. We have #{1459 \not\equiv \pm 901 \bmod 1829}, giving the non-trivial factors #{(1829, 558) = 31} and #{(1829, 2360) = 59}.}

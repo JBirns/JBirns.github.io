@@ -1,0 +1,9 @@
+\title{Forms as matrices}
+\taxon{Notation}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We sometimes identify #{f(x, y)} with its tuple #{(a, b, c)} of coefficients or with the symmetric matrix #{\begin{pmatrix} a & b/2 \\ b/2 & c \end{pmatrix}}. Then we have}
+
+##{f(x, y) = (x, y) \begin{pmatrix} a & b/2 \\ b/2 & c \end{pmatrix} \begin{pmatrix} x \\ y \end{pmatrix}.}

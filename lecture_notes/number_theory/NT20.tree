@@ -1,0 +1,7 @@
+\title{Reduced form}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A positive definite binary quadratic form #{(a, b, c)} is said to be \em{reduced} if #{-a < b \le a \le c} and if #{a = c} then #{b \ge 0}.}

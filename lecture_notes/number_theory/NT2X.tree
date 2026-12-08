@@ -1,0 +1,18 @@
+\title{Logarithmic derivative of #{\zeta}}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We have #{-\zeta'(s)/\zeta(s) = \sum_{n \ge 1} \Lambda(n) n^{-s}}.}
+
+\proof{
+\p{It suffices to prove the identity in the case that #{s > 1} is real (the case of a general complex #{s} then follows by analytic continuation). Using the Euler product for #{\zeta(s)}, we compute}
+
+##{\begin{aligned}
+-\zeta'(s)/\zeta(s) &= -\frac{d}{ds} \log \zeta(s) = -\frac{d}{ds} \sum_p -\log(1 - p^{-s}) \\
+&= -\frac{d}{ds} \sum_p \sum_{k \ge 1} p^{-ks}/k = -\sum_p \sum_{k \ge 1} -k(\log p) p^{-ks}/k = \sum_{n \ge 1} \Lambda(n) n^{-s},
+\end{aligned}}
+
+\p{where the interchange of summation and differentiation may be justified using uniform convergence.}
+}

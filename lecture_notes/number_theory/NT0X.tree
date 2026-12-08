@@ -1,0 +1,17 @@
+\title{#{(\mathbb{Z}/p^k\mathbb{Z})^\times} is cyclic}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p} be an odd prime number. Then #{(\mathbb{Z}/p^k\mathbb{Z})^\times} is cyclic for all #{k \ge 1}.}
+
+\proof{
+\p{Let #{a} be a primitive root modulo #{p}. If #{a^{p-1} \not\equiv 1 \bmod p^2} then we’re done, by \ref{NT0Z}, so we can assume that #{a^{p-1} \equiv 1 \bmod p^2}. Multiplying by #{a}, we have #{a^p \equiv a \bmod p^2}.}
+
+\p{Let #{b = (1 + p)a}. We compute}
+
+##{b^p = (1 + p)^p a^p \equiv a^p \equiv a \bmod p^2.}
+
+\p{As #{a \not\equiv b \bmod p^2}, we find that #{b^{p-1} \not\equiv 1 \bmod p^2}, so #{b} generates #{(\mathbb{Z}/p^k\mathbb{Z})^\times} for all #{k \ge 1}.}
+}

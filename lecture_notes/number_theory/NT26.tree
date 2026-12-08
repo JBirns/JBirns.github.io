@@ -1,0 +1,11 @@
+\title{Finiteness of the class number}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{d < 0} be an integer with #{d \equiv 0} or #{1 \bmod 4}. Then the set of equivalence classes of positive definite binary quadratic forms of discriminant #{d} is finite.}
+
+\proof{
+\p{Since every class contains a reduced form, it suffices to show that there are finitely many reduced forms of discriminant #{d}. Since #{d = b^2 - 4ac}, a reduced form of discriminant #{d} is determined by its coefficients #{a, b}. Since #{|b| \le a \le \sqrt{|d|/3}}, there are only finitely many possibilities for these.}
+}

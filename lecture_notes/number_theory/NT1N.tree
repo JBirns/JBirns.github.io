@@ -1,0 +1,9 @@
+\title{Binary quadratic form}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A \em{binary quadratic form} is a polynomial #{f(x, y) = ax^2 + bxy + cy^2} with #{a, b, c \in \mathbb{Z}}.}
+
+\p{We say that it \em{represents} an integer #{N} if there exist #{m, n \in \mathbb{Z}} with #{f(m, n) = N}.}

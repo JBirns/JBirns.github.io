@@ -1,0 +1,169 @@
+\title{Prime numbers and congruences}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\strong{Divisibility and the greatest common divisor}}
+
+\transclude{NT03}
+
+\transclude{NT04}
+
+\p{Let #{a_1, \dots, a_n} be integers, not all #{0}, and let}
+
+##{I = \lbrace \lambda_1 a_1 + \cdots + \lambda_n a_n \mid \lambda_i \in \mathbb{Z}\rbrace .}
+
+\p{We note that if #{k, l \in \mathbb{Z}} and #{u, v \in I} then #{ku + lv \in I}. In other words, #{I} is an ideal of the ring #{\mathbb{Z}}.}
+
+\transclude{NT05}
+
+\transclude{NT06}
+
+\transclude{NT07}
+
+\p{The division algorithm gives an effective procedure to compute #{(a, b)}, namely \em{Euclid’s algorithm}. Suppose that #{a > b > 0}. Then we can write}
+
+##{\begin{aligned}
+a &= q_1 b + r_1 & &(0 \le r_1 < b) \\
+b &= q_2 r_1 + r_2 & &(0 \le r_2 < r_1) \\
+r_1 &= q_3 r_2 + r_3 & &(0 \le r_3 < r_2) \\
+&\; \; \vdots \\
+r_k &= q_{k+2} r_{k+1} & &(r_{k+2} = 0).
+\end{aligned}}
+
+\p{The process must terminate because the sequence #{r_k} is strictly decreasing. We claim that #{(a, b) = r_{k+1}}. Indeed, we have}
+
+##{(a, b) = (b, r_1) = (r_1, r_2) = \cdots = (r_{k-1}, r_k) = (r_k, r_{k+1}) = r_{k+1}.}
+
+\p{By \ref{NT07}, there exist #{x, y \in \mathbb{Z}} with #{xa + yb = (a, b)}. Euclid’s algorithm can be used to find such #{x, y}.}
+
+\transclude{NT08}
+
+\p{\strong{Prime numbers}}
+
+\transclude{NT09}
+
+\transclude{NT0A}
+
+\transclude{NT0B}
+
+\p{If #{m, n > 1} are integers and we write #{m = \prod_{i=1}^k p_i^{a_i}}, #{n = \prod_{i=1}^k p_i^{b_i}}, where #{a_i, b_i \ge 0} and the #{p_i} are distinct prime numbers, then we have}
+
+##{(m, n) = \prod_{i=1}^k p_i^{\min(a_i, b_i)}.}
+
+\p{If #{(m, n) = 1}, we say that #{m, n} are \em{coprime}: they have no common prime divisors. If the prime factorisation of #{m, n} is not known in advance then it is much quicker to determine #{(m, n)} using Euclid’s algorithm.}
+
+\transclude{NT0C}
+
+\p{Examples of polynomial time algorithms include multiplying integers (in the usual way), computing GCDs (using Euclid’s algorithm), and primality testing (using the Agrawal–Kayal–Saxena algorithm, only discovered in 2002).}
+
+\p{What about factoring? The simplest algorithm is trial division by integers #{1 < b < \sqrt{N}}, which in the worst case is much worse than polynomial-time. For example, if #{N = pq} where #{p, q} are 50 digit primes, and we can carry out 10 billion divisions per second, it would take about #{10^{50}/10^{10}} seconds or #{3 \times 10^{32}} years to find the factorisation. On the other hand, if #{p, q, r} are 50 digit primes then my laptop can prove that they are prime and find #{(pq, qr)} in less than a millisecond.}
+
+\p{There is no known polynomial-time algorithm to factorise integers #{N > 1}, but there are algorithms that are more efficient than trial division (we will discuss some of them at the end of the course). Nowadays it is practical to factor numbers with up to around 200 digits. The record is 250 digits, a computation which took thousands of computers working in parallel for several months.}
+
+\transclude{NT0D}
+
+\p{This is not an efficient way to find large primes, as it requires factoring large integers. One way to find large primes is simply to choose a random integer and apply a fast primality test. This procedure is used to find RSA numbers (i.e. products #{N = pq} with #{p, q} large primes). For finding very large primes, one can look at numbers of a specific form for which special primality tests exist. For example, the Mersenne numbers #{2^p - 1} (#{p} prime) can be prime. The largest known prime is a Mersenne prime: it is #{2^p - 1} with #{p = 82589933}, and has #{24862048} decimal digits, and was discovered in 2018.}
+
+\p{\strong{Congruences}}
+
+\p{We now discuss congruences. Let #{N > 0} be an integer, the \em{modulus}. If #{a, b} are integers, we write #{a \equiv b \bmod N} (and say that #{a} is \em{congruent} to #{b} modulo #{N}) if #{N} divides #{a - b}. This is an equivalence relation on #{\mathbb{Z}}, and we write #{\mathbb{Z}/N\mathbb{Z}} for the set of equivalence classes #{a + N\mathbb{Z}}. One can check that the operations}
+
+##{\begin{aligned}
+(a + N\mathbb{Z}) + (b + N\mathbb{Z}) &= a + b + N\mathbb{Z} \\
+(a + N\mathbb{Z})(b + N\mathbb{Z}) &= ab + N\mathbb{Z}
+\end{aligned}}
+
+\p{are well-defined. (In other language, #{N\mathbb{Z} \le \mathbb{Z}} is an ideal and #{\mathbb{Z}/N\mathbb{Z}} is the quotient ring.)}
+
+\transclude{NT0E}
+
+\p{If #{N > 1}, then we write #{(\mathbb{Z}/N\mathbb{Z})^\times} for the set of units in #{\mathbb{Z}/N\mathbb{Z}}, i.e. the set of elements #{a + N\mathbb{Z}} satisfying the equivalent conditions of \ref{NT0E}. The Lemma implies that #{(\mathbb{Z}/N\mathbb{Z})^\times} forms a group under multiplication (because every element has an inverse). We write #{\phi(N)} for the number of elements of #{(\mathbb{Z}/N\mathbb{Z})^\times}. (This is \em{Euler’s totient function}.)}
+
+\p{Note that #{\phi(N) \le N - 1}, with equality if and only if #{N} is prime.}
+
+\transclude{NT0F}
+
+\transclude{NT0G}
+
+\transclude{NT0H}
+
+\p{\strong{The Chinese Remainder Theorem}}
+
+\p{We now discuss simultaneous congruences.}
+
+\transclude{NT0I}
+
+\transclude{NT0J}
+
+\p{If #{x} is a solution to #{(\ast)} then so is #{x + nM} for any #{n \in \mathbb{Z}}. The set of all solutions is therefore exactly #{x + M\mathbb{Z}}.}
+
+\p{We can formulate this algebraically:}
+
+\transclude{NT0K}
+
+\transclude{NT0L}
+
+\p{Our next task will be to show that if #{N} is a prime number (or more generally an odd prime power), then #{(\mathbb{Z}/N\mathbb{Z})^\times} is a cyclic group. A consequence of this fact, together with \ref{NT0L}, will be that if #{N > 1} is an odd integer, then #{N} is divisible by at least two distinct primes if and only if the group #{(\mathbb{Z}/N\mathbb{Z})^\times} is not cyclic. This fact underlies some of the primality tests and factorisation algorithms to be introduced later in the course.}
+
+\p{\strong{Multiplicative functions}}
+
+\transclude{NT0M}
+
+\transclude{NT0N}
+
+\p{Note that #{\phi} is not totally multiplicative as e.g. #{\phi(2) = 1}, #{\phi(4) = 2}.}
+
+\transclude{NT0O}
+
+\p{(By convention, #{\sum_{d \mid n}} means we sum over the positive divisors of #{n} only.)}
+
+\transclude{NT0P}
+
+\transclude{NT0Q}
+
+\p{\strong{Polynomial congruences}}
+
+\p{We next consider polynomial congruences. A polynomial with coefficients in #{\mathbb{Z}/N\mathbb{Z}} is a formal linear combination #{f(X) = a_0 + a_1 X + \cdots + a_n X^n} with #{a_i \in \mathbb{Z}/N\mathbb{Z}}. Two polynomials #{f(X), g(X)} are said to be equal if their coefficients are equal; and we can add and multiply them in the usual way. We write #{\mathbb{Z}/N\mathbb{Z}[X]} for the set of polynomials with coefficients in #{\mathbb{Z}/N\mathbb{Z}} (it is a ring).}
+
+\p{The solutions to the equation #{f(X) = 0} in #{\mathbb{Z}/N\mathbb{Z}} are the classes #{a \in \mathbb{Z}/N\mathbb{Z}} such that}
+
+##{f(a) = a_0 + a_1 a + \cdots + a_n a^n \equiv 0 \bmod N.}
+
+\transclude{NT0R}
+
+\transclude{NT0S}
+
+\p{The fact that Lagrange’s Theorem fails for composite numbers will be the basis of the factorisation algorithms discussed in the last part of the course.}
+
+\p{\strong{Primitive roots}}
+
+\p{We apply this to the structure of the group #{(\mathbb{Z}/p\mathbb{Z})^\times}. We know the additive group #{\mathbb{Z}/p\mathbb{Z}} is cyclic — what about the multiplicative group?}
+
+\transclude{NT0T}
+
+\transclude{NT0U}
+
+\transclude{NT0V}
+
+\transclude{NT0W}
+
+\p{This procedure works more generally: if #{p} is a prime number and #{a \in \mathbb{Z}}, #{(a, p) = 1}, then #{a} is a primitive root modulo #{p} if and only if #{a^{(p-1)/q} \not\equiv 1 \bmod p} for each prime #{q \mid p - 1}. However, there is no known polynomial-time algorithm that, given a prime #{p}, finds a primitive root modulo #{p}; this test requires knowing the factorisation of #{p - 1}.}
+
+\p{On the other hand, it is known that if GRH (the generalised Riemann hypothesis) is true, then there is a constant #{c > 0} such that for any prime number #{p}, there is a primitive root #{a} modulo #{p} with #{1 \le a \le c(\log p)^6}.}
+
+\p{We now consider #{(\mathbb{Z}/p^k\mathbb{Z})^\times}, #{k > 1}. By the Chinese Remainder Theorem, determination of this group will lead to a description of #{(\mathbb{Z}/N\mathbb{Z})^\times} for all #{N > 1}.}
+
+\transclude{NT0X}
+
+\p{The theorem is false when #{p = 2}. Indeed, there is an isomorphism #{(\mathbb{Z}/8\mathbb{Z})^\times \cong C_2 \times C_2}.}
+
+\p{Before giving the proof of the Theorem, we prove some useful lemmas.}
+
+\transclude{NT0Y}
+
+\transclude{NT0Z}
+
+\transclude{NT10}
+
+\transclude{NT11}

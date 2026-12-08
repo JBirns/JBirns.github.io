@@ -1,0 +1,13 @@
+\title{Divisor sums of multiplicative functions}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{f : \mathbb{N} \to \mathbb{C}} is a multiplicative function, then so is #{g(n) = \sum_{d \mid n} f(d)}.}
+
+\proof{
+\p{Let #{m, n \in \mathbb{N}}, #{(m, n) = 1}. Then we compute}
+
+##{g(mn) = \sum_{d \mid mn} f(d) = \sum_{d_1 \mid m,\, d_2 \mid n} f(d_1 d_2) = \Bigl(\sum_{d_1 \mid m} f(d_1)\Bigr) \Bigl(\sum_{d_2 \mid n} f(d_2)\Bigr) = g(m)g(n).}
+}

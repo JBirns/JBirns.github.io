@@ -1,0 +1,11 @@
+\title{Discriminant is an invariant}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Equivalent binary quadratic forms have the same discriminant.}
+
+\proof{
+\p{The form #{f} corresponds to the matrix #{F = \begin{pmatrix} a & b/2 \\ b/2 & c \end{pmatrix}}, of determinant #{ac - b^2/4 = -\frac14 \operatorname{disc} f}. It suffices to show that equivalent forms correspond to matrices of the same determinant. The forms equivalent to #{f} have matrices #{AFA^T} for #{A \in \mathrm{SL}_2(\mathbb{Z})}, of determinant #{\det(A)^2 \det(F) = \det(F)}.}
+}

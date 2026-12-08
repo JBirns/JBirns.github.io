@@ -1,0 +1,11 @@
+\title{Möbius inversion formula}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f, g : \mathbb{N} \to \mathbb{C}} be functions such that for all #{n \in \mathbb{N}}, #{g(n) = \sum_{d \mid n} f(d)}. Then #{f(n) = \sum_{d \mid n} \mu(d) g(n/d)}.}
+
+\proof{
+\p{We are given #{g = f \ast 1} and must show #{f = \mu \ast g}. We compute #{\mu \ast g = \mu \ast 1 \ast f = \delta \ast f = f}, using that #{\delta} is an identity for Dirichlet convolution.}
+}

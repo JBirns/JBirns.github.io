@@ -1,0 +1,11 @@
+\title{Prime Number Theorem}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let}
+
+##{\pi(X) = \#\lbrace p \in \mathbb{N} \cap [1, X] \mid p \text{ prime}\rbrace}
+
+\p{denote the prime counting function. Then #{\pi(X) \sim X / \log X} as #{X \to \infty}.}

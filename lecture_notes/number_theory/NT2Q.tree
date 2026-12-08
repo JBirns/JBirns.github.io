@@ -1,0 +1,7 @@
+\title{Riemann Hypothesis}
+\taxon{Conjecture}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{All zeroes of #{\zeta(s)} in the critical strip lie on the line #{\lbrace s \in \mathbb{C} \mid \operatorname{Re}(s) = 1/2\rbrace }.}

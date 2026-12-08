@@ -1,0 +1,20 @@
+\title{Two simultaneous congruences}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Find #{x \in \mathbb{Z}} such that}
+
+##{x \equiv 7 \bmod 10 \quad \text{and} \quad x \equiv 3 \bmod 13.}
+
+\p{To solve this, suppose we could find #{u, v \in \mathbb{Z}} satisfying}
+
+##{\begin{aligned}
+u &\equiv 1 \bmod 10, & u &\equiv 0 \bmod 13, \\
+v &\equiv 0 \bmod 10, & v &\equiv 1 \bmod 13.
+\end{aligned}}
+
+\p{Then #{x = 7u + 3v} would be a solution. We can find such #{u, v} using Euclid’s algorithm. Indeed, we have #{(10, 13) = 1}, so can solve #{10r + 13s = 1}, and can take #{u = 13s}, #{v = 10r}.}
+
+\p{Explicitly, we can take #{r = 4}, #{s = -3}, leading to #{u = -39}, #{v = 40}, and #{x = 7 \times (-39) + 3 \times 40 = -153}.}

@@ -1,0 +1,15 @@
+\title{Continued fraction notation}
+\taxon{Notation}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{a_0, a_1, \dots, a_n} are real numbers with #{a_1, \dots, a_n > 0}, then we define}
+
+##{[a_0, a_1, \dots, a_n] = a_0 + \cfrac{1}{a_1 + \cfrac{1}{a_2 + \cfrac{1}{\ddots + \cfrac{1}{a_n}}}}.}
+
+\p{Thus}
+
+##{[a_0, a_1] = a_0 + \frac{1}{a_1}, \qquad [a_0, a_1, a_2] = a_0 + \cfrac{1}{a_1 + \cfrac{1}{a_2}} = [a_0, [a_1, a_2] ],}
+
+\p{and in general #{[a_0, a_1, \dots, a_n] = [a_0, \dots, a_i, [a_{i+1}, \dots, a_n] ]} for any #{0 \le i \le n - 1}.}

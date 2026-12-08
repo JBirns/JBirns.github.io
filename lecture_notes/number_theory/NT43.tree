@@ -1,0 +1,15 @@
+\title{Square products}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p_1, \dots, p_r} be distinct primes, and let #{c_1, \dots, c_k} be non-zero integers divisible only by primes in #{\lbrace p_1, \dots, p_r\rbrace }. If #{k > r + 1}, then there is a non-empty set #{I \subset \lbrace 1, \dots, k\rbrace } such that #{\prod_{i \in I} c_i} is a square.}
+
+\proof{
+\p{If #{J \subset \lbrace 1, \dots, k\rbrace } is a subset, write}
+
+##{c_J = \prod_{i \in J} c_i = (-1)^{\alpha_{J,0}} p_1^{\alpha_{J,1}} \cdots p_r^{\alpha_{J,r}} m_J^2,}
+
+\p{where #{m_J \ge 1} and #{\alpha_{J,j} \in \lbrace 0, 1\rbrace } for each #{j = 0, \dots, r}. We consider the #{(r + 1)}-tuples #{\alpha_J \in \lbrace 0, 1\rbrace ^{r+1}}. There are #{2^k > 2^{r+1}} possible choices for #{J}. By the pigeonhole principle, we can find #{J \ne J'} such that #{\alpha_J = \alpha_{J'}}, hence #{c_J c_{J'}} is a square. Then the set #{J \Delta J' = (J \cup J') \setminus (J \cap J')} (symmetric difference) is non-empty and #{c_J c_{J'} = c_{J \Delta J'} c_{J \cap J'}^2} is a square, hence #{c_{J \Delta J'}} is a square.}
+}

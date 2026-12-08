@@ -1,0 +1,7 @@
+\title{Definite and indefinite forms}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A (real) \em{quadratic form} is a polynomial of the form #{f(x_1, \dots, x_n) = \sum_{i \le j} a_{ij} x_i x_j} (#{a_{ij} \in \mathbb{R}}). It is said to be \em{positive definite} if #{f(x) > 0} for all #{x \in \mathbb{R}^n - \lbrace 0\rbrace }; \em{negative definite} if #{f(x) < 0} for all #{x \in \mathbb{R}^n - \lbrace 0\rbrace }; and \em{indefinite} if there exist #{x, y \in \mathbb{R}^n} such that #{f(x) > 0}, #{f(y) < 0}.}

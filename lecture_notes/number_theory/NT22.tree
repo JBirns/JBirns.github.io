@@ -1,0 +1,13 @@
+\title{Existence of reduced forms}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Every positive definite binary quadratic form is equivalent to a reduced one.}
+
+\proof{
+\p{We use the operations #{T_\pm : (a, b, c) \mapsto (a, b \pm 2a, c \pm b + a)} and #{S : (a, b, c) \mapsto (c, -b, a)}. If #{a > c}, act by #{S} to decrease #{a} while keeping #{|b|} fixed. If #{a \le c} and #{|b| > a}, act by #{T_\pm} to decrease #{|b|} while keeping #{a} fixed. We see that at each step the quantity #{|b| + a} decreases, so after a finite number of steps it must be the case that #{a \le c} and #{|b| \le a}.}
+
+\p{If #{a < c} and #{b = -a}, then act by #{T_+} to move #{(a, -a, c)} to #{(a, a, c)}, which is reduced. If #{a = c} and #{b < 0}, then act by #{S} to move #{(a, b, a)} to #{(a, -b, a)}, which is reduced. Otherwise, the form #{(a, b, c)} is already reduced.}
+}

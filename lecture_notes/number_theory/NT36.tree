@@ -1,0 +1,9 @@
+\title{The expansion of #{59/13}}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\theta = \frac{59}{13} = \frac{4 \times 13 + 7}{13} = 4 + \frac{7}{13}}, so #{a_0 = 4}, #{\theta_1 = \frac{13}{7}}. Then #{\theta_1 = \frac{1 \times 7 + 6}{7} = 1 + \frac67}, so #{a_1 = 1}, #{\theta_2 = \frac76}. Then #{\theta_2 = \frac{1 \times 6 + 1}{6} = 1 + \frac16}, so #{a_2 = 1}, #{\theta_3 = 6}. Finally #{\theta_3 = 6}, so #{a_3 = 6} and we stop there. Then we find}
+
+##{\theta = \frac{59}{13} = [4, 1, 1, 6] = 4 + \cfrac{1}{1 + \cfrac{1}{1 + \cfrac{1}{6}}}.}

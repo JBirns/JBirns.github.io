@@ -1,0 +1,7 @@
+\title{Multiplicative function}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f : \mathbb{N} = \lbrace 1, 2, 3, \dots\rbrace  \to \mathbb{C}} be a function. We say that #{f} is \em{multiplicative} if for all #{m, n \in \mathbb{N}} with #{(m, n) = 1}, we have #{f(mn) = f(m)f(n)}. We say that #{f} is \em{totally multiplicative} if for all #{m, n \in \mathbb{N}}, we have #{f(mn) = f(m)f(n)}.}

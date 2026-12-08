@@ -1,0 +1,13 @@
+\title{Primes represented by #{x^2 + xy + 2y^2}}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We determine which primes #{p} are properly represented by the form #{f(x, y) = x^2 + xy + 2y^2}. The discriminant of #{f} is #{-7}. If #{(a, b, c)} is a reduced quadratic form of discriminant #{-7}, then #{|b| \le a \le \sqrt{7/3}} and #{b \equiv 1 \bmod 2}, hence #{|b| = a = 1}. The only reduced form is #{(1, 1, 2) = f}. Therefore #{f} properly represents #{N \in \mathbb{N}} if and only if #{X^2 \equiv -7 \bmod 4N} has a solution.}
+
+\p{Let’s first consider the case where #{N = p \notin \lbrace 2, 7\rbrace } is prime. Then the congruence has a solution if and only if we can solve #{X^2 \equiv 1 \bmod 4} and #{X^2 \equiv -7 \bmod p}, if and only if #{\left(\frac{-7}{p}\right) = 1}. By the law of quadratic reciprocity, we have}
+
+##{\left(\frac{-7}{p}\right) = (-1)^{(p-1)/2} \left(\frac{7}{p}\right) = (-1)^{(p-1)/2} (-1)^{(p-1)/2} \left(\frac{p}{7}\right) = \left(\frac{p}{7}\right).}
+
+\p{The quadratic residues modulo #{7} are #{1}, #{2}, and #{4}. The equation #{X^2 \equiv -7 \bmod 8} has a solution, as does the equation #{X^2 \equiv -7 \bmod 7}. We find that a prime number #{p} is represented by #{x^2 + xy + 2y^2} if and only if either #{p = 7} or #{p \equiv 1, 2}, or #{4 \bmod 7}.}

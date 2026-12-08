@@ -1,0 +1,11 @@
+\title{Convergence of #{\zeta(s)}}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{s \in \mathbb{C}}. Then the series for #{\zeta(s)} is absolutely convergent if and only if #{\operatorname{Re}(s) > 1}.}
+
+\proof{
+\p{We have #{n^s = \exp(s \log n)}, so #{|n^s| = \exp(\sigma \log n) = n^\sigma}. Therefore #{\sum_{n \ge 1} |n^{-s}| = \sum_{n \ge 1} n^{-\sigma}}, which converges if and only if #{\sigma > 1}.}
+}

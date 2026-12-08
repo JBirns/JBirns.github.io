@@ -1,0 +1,11 @@
+\title{Congruent squares give factors}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{N > 1} be an odd integer, and suppose that #{x, y \in \mathbb{Z}} satisfy #{x^2 \equiv y^2 \bmod N} but #{x \not\equiv \pm y \bmod N}. Then #{(N, x - y)} and #{(N, x + y)} are non-trivial factors of #{N}.}
+
+\proof{
+\p{#{(N, x - y)} and #{(N, x + y)} are certainly factors of #{N}. We need to show they are non-trivial. If #{(N, x - y) = N} then #{x - y \equiv 0 \bmod N}, a contradiction. If #{(N, x - y) = 1} then we can cancel in the identity #{(x + y)(x - y) \equiv 0 \bmod N} to find #{x + y \equiv 0 \bmod N}, again a contradiction. The argument for #{(N, x + y)} is similar.}
+}

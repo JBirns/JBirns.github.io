@@ -1,0 +1,25 @@
+\title{The symbols for #{-1} and #{2}}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{First take #{a = -1}. Then #{aj = -j} for all #{j = 1, \dots, (p-1)/2}, so #{\mu = (p - 1)/2} and we recover the formula #{\left(\frac{-1}{p}\right) = (-1)^{(p-1)/2}}.}
+
+\p{Now take #{a = 2}. Then #{\lbrace 2j \mid 1 \le j \le (p-1)/2\rbrace  = \lbrace 2, 4, 6, \dots, p - 3, p - 1\rbrace }. If #{0 < j < p/4} then #{2j \in \lbrace 1, \dots, (p-1)/2\rbrace }. If #{p/4 < j < p/2} then #{2j \in \lbrace (p+1)/2, \dots, p - 1\rbrace }. We find that}
+
+##{\mu = \#\lbrace j \in \mathbb{Z} \mid p/4 < j < p/2\rbrace  = \lfloor p/2 \rfloor - \lfloor p/4 \rfloor.}
+
+\p{(Here for a real number #{x}, #{\lfloor x \rfloor} denotes the greatest integer #{\le x}. If #{x \ge 1}, this is the same as the number of integers in the interval #{[1, x]}.) The value #{(-1)^\mu} depends on #{p \bmod 8}:}
+
+##{\begin{array}{c|cccc}
+p & \lfloor p/2 \rfloor & \lfloor p/4 \rfloor & \mu & (-1)^\mu \\ \hline
+8k + 1 & 4k & 2k & 2k & 1 \\
+8k + 3 & 4k + 1 & 2k & 2k + 1 & -1 \\
+8k + 5 & 4k + 2 & 2k + 1 & 2k + 1 & -1 \\
+8k + 7 & 4k + 3 & 2k + 1 & 2k + 2 & 1
+\end{array}}
+
+\p{We find the formula}
+
+##{\left(\frac{2}{p}\right) = \begin{cases} 1 & p \equiv \pm 1 \bmod 8, \\ -1 & p \equiv \pm 3 \bmod 8. \end{cases}}

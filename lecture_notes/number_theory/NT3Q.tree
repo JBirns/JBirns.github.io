@@ -1,0 +1,7 @@
+\title{Fermat pseudoprime}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{N > 1} be an odd composite integer, and let #{b \ge 1} be an integer with #{(b, N) = 1}. We say that #{N} is a \em{Fermat pseudoprime to the base #{b}} if #{b^{N-1} \equiv 1 \bmod N}.}

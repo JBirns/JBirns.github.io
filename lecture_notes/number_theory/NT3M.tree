@@ -1,0 +1,109 @@
+\title{Primality testing and factorisation}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In this last section of the course, we will study the following questions, given a (large) natural number #{N}:}
+
+\ul{
+\li{Can we test whether #{N} is prime?}
+\li{If #{N} is not prime, can we find a non-trivial factor?}
+}
+
+\p{It is possible to test whether #{N} is prime efficiently (i.e. in polynomial-time), but it is not known whether it is possible to factorise #{N} efficiently — but there are some algorithms that are much faster than the most naive ones.}
+
+\p{We will usually assume that #{N} is odd (as removing powers of #{2} is trivial).}
+
+\p{\strong{Pseudoprimes}}
+
+\p{We first begin by looking at necessary conditions for #{N} to be prime. For example, Fermat’s Little Theorem tells us that if #{p} is prime and #{(a, p) = 1} then #{a^{p-1} \equiv 1 \bmod p}.}
+
+\transclude{NT3N}
+
+\transclude{NT3O}
+
+\transclude{NT3P}
+
+\transclude{NT3Q}
+
+\p{Thus #{91} is a Fermat pseudoprime to the base #{3}. Note that this condition only depends on #{b \bmod N}, so makes sense for #{b \in (\mathbb{Z}/N\mathbb{Z})^\times}.}
+
+\transclude{NT3R}
+
+\p{This means that if there is a (possibly unknown) base to which #{N} is not a Fermat pseudoprime, we can expect to find one quickly by choosing elements of #{(\mathbb{Z}/N\mathbb{Z})^\times} at random. However, this does not always work:}
+
+\transclude{NT3S}
+
+\p{It is known that there are infinitely many Carmichael numbers — you will see some examples on the 4th example sheet. Thus Fermat’s Little Theorem can be used to detect many composite numbers, but cannot form the basis of a primality test.}
+
+\transclude{NT3T}
+
+\p{On the right-hand side here we have the Jacobi symbol. If #{N} is prime then it satisfies this congruence: the Jacobi symbol is a Legendre symbol and this is just Euler’s criterion. Once again, the condition of being an Euler pseudoprime to the base #{b} only depends on #{b \bmod N}. The same argument as in the Fermat case shows that the set of bases #{b \in (\mathbb{Z}/N\mathbb{Z})^\times} such that #{N} is an Euler pseudoprime to the base #{b} is closed under multiplication, so forms a subgroup.}
+
+\p{Note that if #{N} is an Euler pseudoprime to the base #{b}, then it is a Fermat pseudoprime to the base #{b} (square both sides), but this notion does give more information:}
+
+\transclude{NT3U}
+
+\p{\strong{Probabilistic primality tests}}
+
+\transclude{NT3V}
+
+\p{We can develop this further. If #{p} is an odd prime and #{(a, p) = 1}, then #{a^{(p-1)/2} \equiv \pm 1 \bmod p}. If it’s #{+1} and #{(p - 1)/2} is even then #{a^{(p-1)/4} \equiv \pm 1 \bmod p}. (Here we are using that #{p} is prime to say that the only square roots of #{1 \bmod p} are #{\pm 1}.) If #{a^{(p-1)/4} \equiv 1 \bmod p} and #{(p - 1)/4} is even, we can carry on further. This leads to the following definition.}
+
+\transclude{NT3W}
+
+\transclude{NT3X}
+
+\p{It can be shown that if #{N} is a strong pseudoprime to the base #{b}, then it is also an Euler pseudoprime to the base #{b}. Moreover, if #{N} is composite then it is a strong pseudoprime to the base #{b} for at most #{\frac14} of the possible #{b \in (\mathbb{Z}/N\mathbb{Z})^\times}.}
+
+\transclude{NT3Y}
+
+\p{Hypothetically, we can be more precise:}
+
+\transclude{NT3Z}
+
+\p{Thus under GRH, performing the strong test for each base #{1 < b < 2(\log N)^2} is a polynomial-time primality test. In 2002, Agrawal–Kayal–Saxena constructed an unconditional polynomial-time primality test, but it is not as easy to implement as the Miller–Rabin test.}
+
+\p{\strong{Factorisation}}
+
+\p{We now turn to factorisation. We focus on the case where #{N > 1} is an odd composite integer, of which we’d like to find a non-trivial factor.}
+
+\transclude{NT40}
+
+\transclude{NT41}
+
+\p{In general, if #{N = ab} with #{a > b > 1}, then Fermat factorisation will find a factor in at most #{(a - b)/2} steps. This is useful only if we know in advance that #{N} has a factorisation where #{a - b} is very small relative to #{N}. Most modern factorisation methods are based on the following generalisation of Fermat factorisation:}
+
+\transclude{NT42}
+
+\p{Finding squares which are congruent modulo #{N} is not much easier than applying the Fermat method. Instead, we try to find several #{x_i} such that #{x_i^2 \equiv c_i \bmod N} for some integers #{c_i} having only small factors. We can then try to multiply these congruences to get #{x^2 \equiv y^2 \bmod N} for some #{x, y}. This is based on the following lemma:}
+
+\transclude{NT43}
+
+\transclude{NT44}
+
+\transclude{NT45}
+
+\p{How likely is this to work? Suppose that #{N = \prod_{i=1}^t p_i^{e_i}}, where the #{p_i} are distinct odd primes. Then the congruence #{X^2 \equiv 1 \bmod p_i^{e_i}} has the two solutions #{\pm 1}. By the Chinese Remainder Theorem, the equation #{X^2 \equiv 1 \bmod N} has #{2^t} solutions (two of which are #{\pm 1 \bmod N}). At the final step, we win if #{x/y} is one of the other #{2^t - 2} solutions mod #{N}, which happens with probability #{1 - 2^{1-t}}. If #{t \ge 2}, this should eventually work.}
+
+\p{If #{N} is a power of a single prime, then the method does not apply, but it is easy to detect and factor such integers: we can compute the integer #{x} closest to #{N^{1/n}} for each #{2 \le n \le \log N / \log 3} and then check if #{x^n = N}.}
+
+\p{We next ask how to find #{B}-numbers. We first look at integers #{x_i = \lfloor \sqrt{kN} \rfloor} or #{\lfloor \sqrt{kN} \rfloor + 1} for #{k \ge 1}, as then #{x_i^2} should be close to a multiple of #{N} (and therefore #{\langle x_i^2 \rangle} is small and more likely to have only small prime factors).}
+
+\transclude{NT46}
+
+\transclude{NT47}
+
+\p{To find #{B}-numbers, we want to find integers #{x_i} such that #{\langle x_i^2 \rangle} is small, or such that #{x_i^2} is close to a multiple of #{N}. Another potential source of such numbers is the continued fraction expansion of #{\sqrt{N}}.}
+
+\transclude{NT48}
+
+\p{In particular, if #{2\sqrt{N} < N/2} (equivalently, if #{N > 16}) then #{\langle p_n^2 \rangle = p_n^2 - N q_n^2}, so #{p_n} has a good chance of being a #{B}-number. Since we can compute #{p_n} recursively as #{p_n = a_n p_{n-1} + p_{n-2}}, we need only keep track of #{p_n \bmod N}.}
+
+\transclude{NT49}
+
+\p{Generalisations of the factor base method include the quadratic sieve and the number field sieve (the fastest known algorithm for factoring very large integers).}
+
+\transclude{NT4A}
+
+\transclude{NT4B}

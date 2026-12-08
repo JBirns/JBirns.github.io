@@ -1,0 +1,18 @@
+\title{Proper representation by some form}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{N \in \mathbb{N}}, and let #{d < 0} be a discriminant (i.e. #{d \equiv 0} or #{1 \bmod 4}). Then the following are equivalent:}
+
+\ol{
+\li{#{N} is properly represented by a binary quadratic form of discriminant #{d}.}
+\li{The polynomial congruence #{X^2 \equiv d \bmod 4N} has a solution.}
+}
+
+\proof{
+\p{Suppose first that we can solve #{N = f(m, n)} where #{(m, n) = 1} and #{f} has discriminant #{d}. By \ref{NT2C}, we can assume that #{f = Nx^2 + bxy + cy^2}, so #{d = b^2 - 4Nc} and #{b} is a solution to #{X^2 \equiv d \bmod 4N}.}
+
+\p{Suppose instead that the congruence is solvable. Then we can find #{b, c \in \mathbb{Z}} such that #{b^2 = d + 4Nc}, and the form #{(N, b, c)} has discriminant #{d} and properly represents #{N}.}
+}

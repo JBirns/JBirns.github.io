@@ -1,0 +1,29 @@
+\title{Legendre’s criterion for convergents}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\theta \in \mathbb{R}} be irrational. Then:}
+
+\ol{
+\li{If #{n \ge 1} then there exists #{p/q \in \lbrace p_n/q_n, p_{n+1}/q_{n+1}\rbrace } such that #{|\theta - p/q| < 1/2q^2}.}
+\li{If #{p \in \mathbb{Z}}, #{q \in \mathbb{N}} and #{|\theta - p/q| < 1/2q^2}, then #{p/q = p_n/q_n} for some #{n \ge 0}.}
+}
+
+\proof{
+\ol{
+\li{\p{Since #{\theta - p_n/q_n} and #{\theta - p_{n+1}/q_{n+1}} have opposite signs, we have}
+##{\begin{aligned}
+|\theta - p_n/q_n| + |\theta - p_{n+1}/q_{n+1}| &= |p_n/q_n - p_{n+1}/q_{n+1}| \\ &= 1/(q_n q_{n+1}) < \frac12 \Bigl(\frac{1}{q_n^2} + \frac{1}{q_{n+1}^2}\Bigr),
+\end{aligned}}
+\p{using the inequality #{\alpha\beta < \frac12(\alpha^2 + \beta^2)} for distinct real numbers #{\alpha, \beta > 0} (equivalent to #{(\alpha - \beta)^2 > 0}).}}
+\li{\p{Suppose that #{p \in \mathbb{Z}}, #{q \in \mathbb{N}}, #{|\theta - p/q| < 1/2q^2}. There exists #{n \ge 0} such that #{q_n \le q < q_{n+1}}. The triangle inequality gives}
+##{|p/q - p_n/q_n| \le |\theta - p_n/q_n| + |\theta - p/q|.}
+\p{On the other hand, \ref{NT3D} implies that #{|q\theta - p| \ge |q_n \theta - p_n|}, hence}
+##{|p/q - p_n/q_n| \le \Bigl(\frac1q + \frac{1}{q_n}\Bigr) |q\theta - p| < \frac{1}{2q} \Bigl(\frac1q + \frac{1}{q_n}\Bigr).}
+\p{If #{p/q \ne p_n/q_n} then the left-hand side is at least #{1/q q_n}, so we get}
+##{\frac{1}{2q_n} < \frac{1}{2q},}
+\p{hence #{q < q_n}, a contradiction.}}
+}
+}

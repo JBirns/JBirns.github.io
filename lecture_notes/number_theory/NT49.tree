@@ -1,0 +1,24 @@
+\title{Factoring 12403}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{N = 12403}. Then #{\sqrt{N} = [111, 2, 1, 2, 2, 7, 1, \dots]}.}
+
+##{\begin{array}{c|ccccccc}
+p_n \bmod N & 111 & 223 & 334 & 891 & 2116 & 3300 & 5416 \\ \hline
+\langle p_n^2 \rangle & -82 & 117 & -71 & 89 & -27 & 166 & -39 \\
+\text{factorisation} & -2 \times 41 & 3^2 \times 13 & -71 & 89 & -3^3 & 2 \times 83 & -3 \times 13 \\
+B\text{-number?} & \text{N} & \text{Y} & \text{N} & \text{N} & \text{Y} & \text{N} & \text{Y}
+\end{array}}
+
+\p{Here we chose #{B = \lbrace -1, 3, 13\rbrace } after examining the factorisations of the #{\langle p_n^2 \rangle}. We observe that}
+
+##{\langle 223^2 \rangle \times \langle 2116^2 \rangle \times \langle 5416^2 \rangle = (3^3 \times 13)^2.}
+
+\p{We compute}
+
+##{223 \times 2116 \times 5416 \equiv 11341 \bmod N \quad \text{and} \quad 3^3 \times 13 \equiv 351 \bmod N.}
+
+\p{We have #{11341 \not\equiv \pm 351 \bmod N} but #{11341^2 \equiv 351^2 \bmod N}, and find the non-trivial factors #{(12403, 10990) = 157}, #{(12403, 11692) = 79}.}

@@ -1,0 +1,22 @@
+\title{Introduction}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Number theory is the study of the ring of integers}
+
+##{\mathbb{Z} = \lbrace \dots, -2, -1, 0, 1, 2, \dots\rbrace .}
+
+\p{We’re interested in questions about:}
+
+\ul{
+\li{\p{The distribution of prime numbers #{p \in \mathbb{Z}}. For example, let}
+##{\pi(X) = \#\lbrace \text{primes } p \le X\rbrace}
+\p{be the prime counting function. How big is #{\pi(X)} (compared to #{X})? The Riemann hypothesis is equivalent to an estimate for #{\pi(X)} of the form (for all #{X \ge 3})}
+##{|\pi(X) - \operatorname{li}(X)| \le \sqrt{X} \log X,}
+\p{where #{\operatorname{li}(X) = \int_{t=2}^X \frac{dt}{\log t}}.}}
+\li{Diophantine equations. For example, Fermat’s Last Theorem says that when #{N \ge 3}, the equation #{X^N + Y^N = Z^N} has no solutions in integers #{(X, Y, Z)} with #{XYZ \ne 0}.}
+\li{Computation. For example, how can you test quickly whether a given #{N \in \mathbb{Z}} is prime? If it’s not prime, how can you quickly find its prime factorisation?}
+}
+
+\p{In this course we will touch on each of these themes using elementary methods, rooted in what you learned in IA Numbers & Sets.}

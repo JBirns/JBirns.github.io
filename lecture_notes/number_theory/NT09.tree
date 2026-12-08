@@ -1,0 +1,7 @@
+\title{Prime number}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{An integer #{n > 1} is said to be a \em{prime number} if the only integers #{b > 0} that divide #{n} are #{b = 1} and #{b = n}.}

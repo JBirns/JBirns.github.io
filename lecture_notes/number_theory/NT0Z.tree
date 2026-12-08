@@ -1,0 +1,13 @@
+\title{Lifting primitive roots}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p} be an odd prime number, and let #{a \in \mathbb{Z}} be a primitive root modulo #{p} such that #{a^{p-1} \not\equiv 1 \bmod p^2}. Then #{a} generates #{(\mathbb{Z}/p^k\mathbb{Z})^\times} for all #{k \ge 1}.}
+
+\proof{
+\p{We can assume that #{k \ge 2}. Let #{d} denote the order of #{a} in #{(\mathbb{Z}/p^k\mathbb{Z})^\times}. Then #{(p - 1) \mid d} (as there is a surjective homomorphism #{(\mathbb{Z}/p^k\mathbb{Z})^\times \to (\mathbb{Z}/p\mathbb{Z})^\times} and #{d} is divisible by the order of the image of #{a}, which is #{p - 1} by assumption). By Lagrange’s Theorem (in group theory), #{d \mid \phi(p^k) = p^{k-1}(p - 1)}. It follows that #{d = p^j(p - 1)} for some #{0 \le j \le k - 1} (and we want to show #{j = k - 1}).}
+
+\p{Let #{x = a^{p-1} = 1 + py}. By assumption, #{p \nmid y}; by \ref{NT0Y}, #{x^{p^{k-2}} \equiv 1 + p^{k-1} y \bmod p^k}. In particular, #{a^{(p-1)p^{k-2}} \not\equiv 1 \bmod p^k}. This shows that #{d \nmid p^{k-2}(p - 1)} and so we must have #{d = p^{k-1}(p - 1)}, as required.}
+}

@@ -1,0 +1,57 @@
+\title{Law of Quadratic Reciprocity}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p, q} be distinct odd primes. Then}
+
+##{\left(\frac{p}{q}\right) \left(\frac{q}{p}\right) = (-1)^{\frac{p-1}{2} \cdot \frac{q-1}{2}}.}
+
+\p{Equivalently, we have}
+
+##{\left(\frac{p}{q}\right) = \begin{cases} -\left(\frac{q}{p}\right) & p \equiv q \equiv 3 \bmod 4; \\ \left(\frac{q}{p}\right) & \text{otherwise.} \end{cases}}
+
+\proof{
+\p{By the above discussion, we have #{\left(\frac{q}{p}\right) = (-1)^{\#A}}, where}
+
+##{A = \lbrace (b, c) \in \mathbb{Z}^2 \mid 0 < b < p/2,\; -p/2 < qb - pc < 0\rbrace .}
+
+\p{Equally, we have #{\left(\frac{p}{q}\right) = (-1)^{\#B}}, where}
+
+##{B = \lbrace (b, c) \in \mathbb{Z}^2 \mid 0 < b < q/2,\; -q/2 < pb - qc < 0\rbrace .}
+
+\p{We have #{\#B = \#C}, where}
+
+##{C = \lbrace (b, c) \in \mathbb{Z}^2 \mid 0 < c < q/2,\; 0 < qb - pc < q/2\rbrace .}
+
+\p{(This is just reversing the roles of #{(b, c)}.) We first claim that both #{A, C} are subsets of}
+
+##{S = \lbrace (b, c) \in \mathbb{Z}^2 \mid 0 < b < p/2,\; 0 < c < q/2\rbrace .}
+
+\p{If #{(b, c) \in A}, then #{-1/2 < qb/p - c < 0}, hence #{1/2 > c - qb/p > 0}, hence #{qb/p + 1/2 > c > qb/p > 0}. As #{b < p/2}, this gives #{c < (q + 1)/2}, hence #{c < q/2} (as #{c} is an integer). This shows that #{A \subset S}. The proof of #{C \subset S} is very similar.}
+
+\p{We next claim that #{A, C} are disjoint. This is clear: in #{A}, #{qb - pc} is negative, while in #{C}, it is positive.}
+
+\p{We next observe that #{\#S = \frac{p-1}{2} \cdot \frac{q-1}{2}}. That is, the result we are trying to prove is equivalent to the identity}
+
+##{(-1)^{\#A + \#C} = (-1)^{\#S}.}
+
+\p{We therefore need to show that #{\#(S \setminus (A \cup C))} is even. The complement of #{A \cup C} in #{S} is the union of the two disjoint sets}
+
+##{X = \lbrace (b, c) \in S \mid qb - pc < -p/2\rbrace}
+
+\p{and}
+
+##{Y = \lbrace (b, c) \in S \mid q/2 < qb - pc\rbrace .}
+
+\p{We claim that #{\#X = \#Y}; this will complete the proof, as then #{\#(X \cup Y) = 2\#X} is indeed even. To show this, observe that there is a bijective map #{\theta : S \to S} given by #{\theta(b, c) = \bigl((p + 1)/2 - b, (q + 1)/2 - c\bigr)}. If we can show that #{\theta(X) = Y} then we’ll be done. This is a computation: if #{(b, c) \in S}, then #{\theta(b, c) \in Y} if and only if}
+
+##{q/2 < q\bigl((p + 1)/2 - b\bigr) - p\bigl((q + 1)/2 - c\bigr) = q/2 - qb - p/2 + pc,}
+
+\p{if and only if}
+
+##{qb - pc < -p/2,}
+
+\p{i.e. #{(b, c) \in X}.}
+}

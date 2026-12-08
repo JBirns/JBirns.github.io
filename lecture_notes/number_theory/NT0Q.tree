@@ -1,0 +1,21 @@
+\title{Formulae for #{\phi}}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{If #{p} is a prime number and #{k \in \mathbb{N}} then #{\phi(p^k) = p^k - p^{k-1}}.}
+\li{If #{N \in \mathbb{N}} factors as #{N = \prod_{i=1}^r p_i^{k_i}}, where the #{p_i} are distinct prime numbers, then #{\phi(N) = N \prod_{i=1}^r (1 - 1/p_i)}.}
+\li{If #{N \in \mathbb{N}}, then #{\sum_{d \mid N} \phi(d) = N}.}
+}
+
+\proof{
+\ol{
+\li{#{\phi(p^k)} is the number of elements #{a = 1, 2, \dots, p^k} satisfying #{(a, p^k) = 1}, i.e. #{p \nmid a}. There are #{p^{k-1}} multiples of #{p} in this list so we find #{\phi(p^k) = p^k - p^{k-1}}.}
+\li{\p{Using that #{\phi} is multiplicative and #{\phi(p_i^{k_i}) = p_i^{k_i}(1 - 1/p_i)}, we compute}
+##{\phi(N) = \prod_{i=1}^r p_i^{k_i}(1 - 1/p_i) = N \prod_{i=1}^r (1 - 1/p_i).}}
+\li{\p{By \ref{NT0O}, both sides are multiplicative functions, so it suffices to check that they agree on prime powers #{N = p^k}. Then the left-hand side becomes}
+##{\sum_{d \mid p^k} \phi(d) = \sum_{i=0}^k \phi(p^i) = 1 + (p - 1) + (p^2 - p) + \cdots + (p^k - p^{k-1}) = p^k.}}
+}
+}

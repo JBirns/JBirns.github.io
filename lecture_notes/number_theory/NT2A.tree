@@ -1,0 +1,7 @@
+\title{Class number}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{d} be a negative integer, #{d \equiv 0, 1 \bmod 4}. We write #{h(d)} for the number of equivalence classes of positive definite binary quadratic forms of discriminant #{d}; by \ref{NT29}, this is the same as the number of reduced forms of discriminant #{d}.}

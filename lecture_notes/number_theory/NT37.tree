@@ -1,0 +1,25 @@
+\title{Finite expansions}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\theta \in \mathbb{R}}. Then the continued fraction expansion of #{\theta} is finite if and only if #{\theta \in \mathbb{Q}}.}
+
+\proof{
+\p{If the expansion is finite then #{\theta = [a_0, \dots, a_n]} with #{a_i \in \mathbb{Z}} for all #{i}; therefore #{\theta \in \mathbb{Q}}.}
+
+\p{Conversely, we must show that if #{\theta \in \mathbb{Q}} then the continued fraction expansion is finite. If #{\theta \in \mathbb{Z}}, then the algorithm terminates at Step #{0}. Otherwise, #{\theta_1 = c_1/c_2} with #{c_1 > c_2 > 0}, #{(c_1, c_2) = 1}. Consider applying Euclid’s algorithm to the pair #{c_1, c_2}:}
+
+##{\begin{aligned}
+c_1 &= d_1 c_2 + c_3 & &(c_2 > c_3 > 0) \\
+c_2 &= d_2 c_3 + c_4 & &(c_3 > c_4 > 0) \\
+&\; \; \vdots \\
+c_{n-1} &= d_{n-1} c_n + c_{n+1} & &(c_n > c_{n+1} > 0) \\
+c_n &= d_n c_{n+1}.
+\end{aligned}}
+
+\p{We claim that #{\theta_i = c_i / c_{i+1}} for each #{i = 1, \dots, n}. We prove this by induction on #{i}, the case #{i = 1} being true by definition. For the induction step, suppose that #{\theta_i = c_i/c_{i+1}} and #{i < n}. Then #{\theta_i = d_i + c_{i+2}/c_{i+1}} with #{0 < c_{i+2}/c_{i+1} < 1}, so #{\theta_{i+1} = c_{i+1}/c_{i+2}}, as claimed.}
+
+\p{When we get to Step #{n}, we have #{\theta_n = c_n / c_{n+1} \in \mathbb{Z}}, so the algorithm terminates at Step #{n} and the continued fraction expansion is finite.}
+}

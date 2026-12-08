@@ -1,0 +1,38 @@
+\title{Solubility of Pell’s equation}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{d \in \mathbb{N}} be a non-square. Then the equation #{x^2 - dy^2 = 1} has a solution with #{x, y \in \mathbb{N}}.}
+
+\proof{
+\p{Consider}
+
+##{\theta = \sqrt{d} = [a_0, \overline{a_1, \dots, a_n}] = [a_0, \dots, a_n, \theta_1],}
+
+\p{where #{\theta_1 = (\sqrt{d} - a_0)^{-1} = [\overline{a_1, \dots, a_n}]}. Then we find}
+
+##{\sqrt{d} = \frac{\theta_1 p_n + p_{n-1}}{\theta_1 q_n + q_{n-1}} = \frac{p_n + p_{n-1}(\sqrt{d} - a_0)}{q_n + q_{n-1}(\sqrt{d} - a_0)}.}
+
+\p{Therefore}
+
+##{q_{n-1} d + (q_n - q_{n-1} a_0)\sqrt{d} = (p_n - p_{n-1} a_0) + p_{n-1}\sqrt{d}.}
+
+\p{Equating coefficients of #{1, \sqrt{d}}, we find}
+
+##{q_{n-1} d = p_n - p_{n-1} a_0 \quad \text{and} \quad p_{n-1} = q_n - q_{n-1} a_0,}
+
+\p{hence}
+
+##{\begin{aligned}
+p_{n-1}^2 - d q_{n-1}^2 &= p_{n-1} q_n - q_{n-1} p_{n-1} a_0 - p_n q_{n-1} + p_{n-1} q_{n-1} a_0 \\
+&= p_{n-1} q_n - p_n q_{n-1} = (-1)^n.
+\end{aligned}}
+
+\p{If #{n} is even, then #{(p_{n-1}, q_{n-1})} is a solution to Pell’s equation. Otherwise, we can repeat the same argument using}
+
+##{\theta = [a_0, \overline{a_1, \dots, a_{2n}}],}
+
+\p{so that #{(p_{2n-1}, q_{2n-1})} is a solution.}
+}

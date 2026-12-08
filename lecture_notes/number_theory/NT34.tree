@@ -1,0 +1,97 @@
+\title{Continued fractions}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\strong{The continued fraction algorithm}}
+
+\p{We are used to describing real numbers using their decimal expansions. In this representation, it is easy to see which of two real numbers is the larger. Continued fraction expansions give another representation of real numbers by sequences of integers. This representation is especially well-adapted to the problem of finding good approximations of real numbers by rational numbers.}
+
+\p{For example, we have}
+
+##{\Bigl| \pi - \frac{314159}{100000} \Bigr| < 3 \times 10^{-6}, \qquad \Bigl| \pi - \frac{355}{113} \Bigr| < 3 \times 10^{-7}.}
+
+\p{Thus #{355/113} gives a better approximation to #{\pi}, even though its denominator is much smaller than #{10^5}. We will see that this approximation arises by truncating the continued fraction expansion of #{\pi}.}
+
+\transclude{NT35}
+
+\p{The \em{continued fraction algorithm} starts with a real number #{\theta} and produces a sequence of real numbers #{\theta = \theta_0, \theta_1, \dots} and integers #{a_0, a_1, \dots} with #{\theta_i > 1} and #{a_i > 0} for all #{i \ge 1}, and #{\theta = [a_0, a_1, \dots, a_{n-1}, \theta_n]} for all #{n \ge 0} such that #{\theta_n} is defined.}
+
+\ul{
+\li{Step #{0}: set #{a_0 = \lfloor \theta \rfloor}. If #{a_0 = \theta}, stop. Otherwise, we have #{0 < \theta - a_0 < 1}; set #{\theta_1 = \frac{1}{\theta - a_0} > 1}, so #{\theta = [a_0, \theta_1]}.}
+\li{Step #{1}: set #{a_1 = \lfloor \theta_1 \rfloor}. If #{a_1 = \theta_1}, stop. Otherwise, we have #{0 < \theta_1 - a_1 < 1}; set #{\theta_2 = \frac{1}{\theta_1 - a_1} > 1}, so #{\theta = [a_0, [a_1, \theta_2] ] = [a_0, a_1, \theta_2]}.}
+\li{\p{Step #{n}: set #{a_n = \lfloor \theta_n \rfloor}. If #{a_n = \theta_n}, stop. Otherwise, we have #{0 < \theta_n - a_n < 1}; set #{\theta_{n+1} = \frac{1}{\theta_n - a_n} > 1}, so #{\theta_n = [a_n, \theta_{n+1}]} and}
+##{\theta = [a_0, a_1, \dots, a_{n-1}, [a_n, \theta_{n+1}] ] = [a_0, a_1, \dots, a_n, \theta_{n+1}].}}
+}
+
+\p{If we stop at Step #{n}, then we find #{\theta = [a_0, a_1, \dots, a_n]} (and #{\theta \in \mathbb{Q}}). Otherwise, the process continues forever and we write formally #{\theta = [a_0, a_1, \dots]}, and call this the \em{continued fraction expansion} of #{\theta}. The coefficients #{a_i} (#{i \ge 0}) are called the \em{partial quotients} of #{\theta}.}
+
+\transclude{NT36}
+
+\transclude{NT37}
+
+\p{The above proof shows that we have #{a_i = d_i} for each #{i = 1, \dots, n}. This explains why the numbers #{a_i} are called the partial quotients.}
+
+\p{\strong{Convergents}}
+
+\transclude{NT38}
+
+\transclude{NT39}
+
+\transclude{NT3A}
+
+\transclude{NT3B}
+
+\transclude{NT3C}
+
+\p{Recall that #{355/113} gives a very good approximation to #{\pi}. The continued fraction expansion of #{\pi} is #{\pi = [3, 7, 15, 1, 292, 1, \dots]} and the first few convergents are}
+
+##{[3] = 3, \qquad [3, 7] = \frac{22}{7}, \qquad [3, 7, 15] = \frac{333}{106}, \qquad [3, 7, 15, 1] = \frac{355}{113}.}
+
+\p{These give increasingly good rational approximations to #{\pi}. Our next goal is to make precise the sense in which convergents in fact give ‘best possible’ rational approximations.}
+
+\p{\strong{Best approximation}}
+
+\transclude{NT3D}
+
+\transclude{NT3E}
+
+\p{\strong{Quadratic irrationals and Pell’s equation}}
+
+\p{As an application of this, we consider the problem of finding solutions to \em{Pell’s equation}. Fix a non-square integer #{d \in \mathbb{N}}, and consider the equation}
+
+##{x^2 - dy^2 = 1.}
+
+\p{We are interested in finding solutions with #{x, y \in \mathbb{N}}. If #{(p, q)} is such a solution, then we have #{(p/q)^2 - d = 1/q^2}, hence}
+
+##{\frac{p}{q} - \sqrt{d} = \frac{1}{q^2} \cdot \frac{1}{p/q + \sqrt{d}} < \frac{1}{2q^2}}
+
+\p{(as #{\sqrt{d} > 1} and #{p/q > \sqrt{d} > 1}). By \ref{NT3E}, #{p/q} must be a convergent of #{\sqrt{d}}. This motivates the study of the continued fraction expansions of the quadratic irrationals #{r + s\sqrt{d}} (#{r, s \in \mathbb{Q}}, #{d \in \mathbb{N}} non-square).}
+
+\transclude{NT3F}
+
+\transclude{NT3G}
+
+\p{Let #{\theta \in \mathbb{R}} be an irrational number with continued fraction expansion #{[\overline{a_0, \dots, a_n}] = [a_0, \dots, a_n, \theta]}. Then \ref{NT3A} gives}
+
+##{\theta = \frac{\theta p_n + p_{n-1}}{\theta q_n + q_{n-1}},}
+
+\p{hence #{\theta} satisfies an equation #{a\theta^2 + b\theta + c = 0} with #{a, b, c \in \mathbb{Z}}, #{a \ne 0}. It follows (by application of the quadratic formula) that #{\theta} is a quadratic irrational. (The same argument applies to #{\theta_m} when the expansion is only essentially periodic, and #{\theta} is then a rational function of #{\theta_m} with integer coefficients.) This proves one direction of the following theorem:}
+
+\transclude{NT3H}
+
+\p{Here is a refinement:}
+
+\transclude{NT3I}
+
+\p{We omit the proof, and instead draw a simple consequence. Let #{d \in \mathbb{N}} be a non-square. Then #{\theta_1 = (\sqrt{d} - a_0)^{-1} > 1} and #{\theta_1' = (-\sqrt{d} - a_0)^{-1} \in (-1, 0)}, so the continued fraction expansion of #{\theta_1} is purely periodic, and}
+
+##{\sqrt{d} = [a_0, \overline{a_1, \dots, a_n}].}
+
+\p{We can use this theory to solve Pell’s equation.}
+
+\transclude{NT3J}
+
+\transclude{NT3K}
+
+\transclude{NT3L}

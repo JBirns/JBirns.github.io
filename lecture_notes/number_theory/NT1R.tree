@@ -1,0 +1,11 @@
+\title{The group #{\mathrm{SL}_2(\mathbb{Z})}}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{(X, Y) = (2x + 3y, y)} is not a unimodular change of variables because the matrix #{\begin{pmatrix} 2 & 0 \\ 3 & 1 \end{pmatrix}} has determinant #{2 \ne 1}.}
+
+\p{#{\mathrm{SL}_2(\mathbb{Z})} is a group because if #{A = \begin{pmatrix} \alpha & \beta \\ \gamma & \delta \end{pmatrix}} has determinant #{1} then #{A^{-1} = \begin{pmatrix} \delta & -\beta \\ -\gamma & \alpha \end{pmatrix}}. It acts on the set of binary quadratic forms by the formula #{(A \cdot f)(x, y) = f\bigl((x, y) \cdot A\bigr)}. By definition, two forms are equivalent if and only if they are in the same #{\mathrm{SL}_2(\mathbb{Z})}-orbit. This gives a proof that equivalence is indeed an equivalence relation.}
+
+\p{Equivalent forms represent the same integers. By symmetry, it’s enough to show that if forms #{f, g} are related by a unimodular change of variable (so #{g(x, y) = f(\alpha x + \gamma y, \beta x + \delta y)}) then the set of integers represented by #{g} is contained in the set of integers represented by #{f}. This follows immediately from the formula.}

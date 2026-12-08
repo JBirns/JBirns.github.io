@@ -1,0 +1,14 @@
+\title{Bézout}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{a, b, c \in \mathbb{Z}} with #{a, b} not both #{0}. Then the following are equivalent:}
+
+\ol{
+\li{There exist #{x, y \in \mathbb{Z}} with #{xa + yb = c}.}
+\li{#{(a, b) \mid c}.}
+}
+
+\p{This is just the case #{n = 2} of \ref{NT05}.}

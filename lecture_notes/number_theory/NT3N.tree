@@ -1,0 +1,11 @@
+\title{15 is not prime}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We prove that #{N = 15} is not prime. Let #{a = 2}. Then #{(a, 15) = 1} and}
+
+##{2^{14} = (2^4)^3 2^2 \equiv 4 \bmod 15.}
+
+\p{So #{a^{N-1} \not\equiv 1 \bmod N}, and #{N = 15} is not prime.}

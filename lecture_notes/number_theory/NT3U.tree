@@ -1,0 +1,13 @@
+\title{No Euler–Carmichael numbers}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{N > 1} be an odd composite integer. Then there exists a base #{b \in (\mathbb{Z}/N\mathbb{Z})^\times} such that #{N} is not an Euler pseudoprime to the base #{b}.}
+
+\proof{
+\p{Suppose first that #{N} is square-free, and write #{N = pm} with #{p} prime, #{m \ge 3}, #{p \nmid m}. Choose #{u \in \mathbb{Z}} such that #{\left(\frac{u}{p}\right) = -1}. By the Chinese Remainder Theorem, we can find #{b \in \mathbb{Z}} such that #{b \equiv u \bmod p}, #{b \equiv 1 \bmod m}, hence #{\left(\frac{b}{N}\right) = -1}. On the other hand, we have #{b^{(N-1)/2} \equiv 1 \bmod m}, hence #{b^{(N-1)/2} \not\equiv -1 = \left(\frac{b}{N}\right) \bmod N}, so #{N} is not an Euler pseudoprime to the base #{b}.}
+
+\p{Now suppose that #{N} is divisible by #{p^2} for an odd prime #{p}. Then we have #{(1 + p)^{N-1} \equiv 1 + (N - 1)p \not\equiv 1 \bmod p^2}. By the Chinese Remainder Theorem, we can find some #{b \in \mathbb{Z}} with #{(b, N) = 1} such that #{b \equiv 1 + p \bmod p^2}. Then #{b^{N-1} \not\equiv 1 \bmod p^2}, so #{b^{(N-1)/2} \not\equiv \pm 1 \bmod p^2}, and #{N} is again not an Euler pseudoprime to the base #{b}.}
+}

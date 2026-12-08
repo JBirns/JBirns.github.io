@@ -1,0 +1,7 @@
+\title{Euler pseudoprime}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{N > 1} be an odd composite integer, and let #{b \in \mathbb{N}}, #{(b, N) = 1}. We say that #{N} is an \em{Euler pseudoprime to the base #{b}} if we have #{b^{(N-1)/2} \equiv \left(\frac{b}{N}\right) \bmod N}.}

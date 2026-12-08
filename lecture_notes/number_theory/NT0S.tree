@@ -1,0 +1,25 @@
+\title{Lagrange’s Theorem}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p} be a prime number, let #{n \ge 1}, and let #{f(X) = a_0 + a_1 X + \cdots + a_n X^n} be a polynomial with coefficients in #{\mathbb{Z}/p\mathbb{Z}} and #{a_n \not\equiv 0 \bmod p}. Then the equation #{f(X) = 0} has at most #{n} solutions in #{\mathbb{Z}/p\mathbb{Z}}.}
+
+\proof{
+\p{If #{n = 1} then we are looking for solutions to #{a_0 + a_1 a \equiv 0 \bmod p}. Since #{(a_1, p) = 1}, there is a unique solution, namely #{a \equiv -a_1^{-1} a_0 \bmod p}.}
+
+\p{In general, we use induction on #{n > 1}. If there are no solutions to the equation #{f(X) = 0}, then we’re done, so assume there is at least one solution #{a \in \mathbb{Z}/p\mathbb{Z}}. Recalling the factorisation}
+
+##{X^j - a^j = (X - a)(X^{j-1} + X^{j-2} a + \cdots + X a^{j-2} + a^{j-1}),}
+
+\p{we see that we can write}
+
+##{f(X) = f(X) - f(a) = \sum_{j=0}^n a_j (X^j - a^j) = (X - a) g(X),}
+
+\p{where #{g(X)} is a polynomial with coefficients in #{\mathbb{Z}/p\mathbb{Z}} with leading term #{a_n X^{n-1}}. If #{b \in \mathbb{Z}/p\mathbb{Z}} and #{f(b) \equiv 0 \bmod p}, then we get}
+
+##{f(b) = (b - a) g(b) \equiv 0 \bmod p,}
+
+\p{so either #{b \equiv a \bmod p} or #{g(b) \equiv 0 \bmod p} (as #{p} is prime). By induction, there are at most #{n - 1} solutions to #{g(b) \equiv 0 \bmod p}. This completes the proof.}
+}

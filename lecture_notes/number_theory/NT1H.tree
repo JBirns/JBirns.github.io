@@ -1,0 +1,19 @@
+\title{Properties of the Jacobi symbol}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{If #{n \in \mathbb{N}} is odd and #{a, b \in \mathbb{Z}} satisfy #{a \equiv b \bmod n} then #{\left(\frac{a}{n}\right) = \left(\frac{b}{n}\right)}.}
+\li{If #{n \in \mathbb{N}} is odd and #{a, b \in \mathbb{Z}} then #{\left(\frac{ab}{n}\right) = \left(\frac{a}{n}\right) \left(\frac{b}{n}\right)}.}
+\li{If #{m, n \in \mathbb{N}} are odd and #{a \in \mathbb{Z}} then #{\left(\frac{a}{mn}\right) = \left(\frac{a}{m}\right) \left(\frac{a}{n}\right)}.}
+}
+
+\proof{
+\ol{
+\li{If #{a \equiv b \bmod n} then #{a \equiv b \bmod p} for each prime #{p \mid n}, so #{\left(\frac{a}{p}\right) = \left(\frac{b}{p}\right)}. As the Jacobi symbol is a product of Legendre symbols, we get #{\left(\frac{a}{n}\right) = \left(\frac{b}{n}\right)}.}
+\li{Follows since #{\left(\frac{ab}{p}\right) = \left(\frac{a}{p}\right) \left(\frac{b}{p}\right)} for each #{p \mid n}.}
+\li{Follows from the definition.}
+}
+}

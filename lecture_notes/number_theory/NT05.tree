@@ -1,0 +1,11 @@
+\title{Ideals of #{\mathbb{Z}}}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{There exists a unique integer #{d > 0} such that #{I = d\mathbb{Z} = \lbrace dn \mid n \in \mathbb{Z}\rbrace }.}
+
+\proof{
+\p{#{I} contains positive integers; let #{d} be the least one. Then #{d\mathbb{Z} \subset I}. If #{a \in I}, we can write #{a = qd + r} with #{0 \le r < d}. If #{r \ne 0} then #{r \in I}, contradicting the minimality of #{d}. Therefore #{a = qd}, showing that #{d\mathbb{Z} = I}.}
+}

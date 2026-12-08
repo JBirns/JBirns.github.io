@@ -1,0 +1,132 @@
+\title{Distribution of prime numbers}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\strong{The Prime Number Theorem}}
+
+\p{We have proved that there are infinitely many prime numbers. We’d like to know the answer to questions such as: what is the probability that a randomly chosen 50 digit number is prime?}
+
+\transclude{NT2I}
+
+\p{By definition, this means that the limit #{\lim_{X \to \infty} \pi(X) / (X / \log X)} exists and equals #{1}. We define}
+
+##{\operatorname{li}(X) = \int_{t=2}^X \frac{dt}{\log t}.}
+
+\p{It is easy to show that #{X / \log X \sim \operatorname{li}(X)} as #{X \to \infty}, so an equivalent formulation of the prime number theorem is the statement #{\pi(X) \sim \operatorname{li}(X)} as #{X \to \infty} (and in fact, #{\operatorname{li}(X)} is a better approximation to #{\pi(X)} for large values of #{X}). This suggests that the density of primes around #{X} is approximately #{1/\log(X)}. In particular, the probability that a randomly chosen 20-digit number is prime is about #{1/\log(5 \times 10^{19}) = 0.0220\dots}. The proportion of 20-digit numbers that are in fact prime is}
+
+##{\bigl(\pi(10^{20}) - \pi(10^{19})\bigr) / \bigl(10^{20} - 10^{19}\bigr) = 0.0220\dots.}
+
+\p{(The exact value of #{\pi(10^{50})} has not yet been computed.)}
+
+\p{There are many variants of the prime number theorem. For example, let #{a, N} be integers with #{N > 1} and #{(a, N) = 1}. Dirichlet’s theorem says that there are infinitely many prime numbers #{p} with #{p \equiv a \bmod N}. (Note that #{(a, N) = 1} is necessary for the existence of infinitely many primes with this property!) In fact, we have the following stronger statement:}
+
+\transclude{NT2J}
+
+\p{This says that an equal proportion of primes (namely, #{1/\phi(N)}) fall into each possible congruence class modulo #{N}. In particular, each congruence class modulo #{N} contains infinitely many primes!}
+
+\p{The proofs of these theorems are beyond the scope of this course. However, we will:}
+
+\ul{
+\li{Introduce and study the basic properties of the Riemann zeta function #{\zeta(s)}, which is the driving force behind the proof of the prime number theorem;}
+\li{\p{and use elementary techniques to prove Chebyshev’s theorem, i.e. that there are constants #{c_1, c_2 > 0} such that}
+##{c_1 \frac{X}{\log X} \le \pi(X) \le c_2 \frac{X}{\log X} \quad \text{for all } X \ge 2.}}
+}
+
+\p{We begin with some more basic results.}
+
+\transclude{NT2K}
+
+\transclude{NT2L}
+
+\p{\strong{The Riemann zeta function}}
+
+\transclude{NT2M}
+
+\p{This was first studied by Euler for real values of #{s}. Riemann realised that one can prove more by allowing #{s} to take complex values (and using the tools of complex analysis).}
+
+\transclude{NT2N}
+
+\p{It is traditional in the study of the Riemann zeta function to write #{s = \sigma + it}, where #{\sigma, t \in \mathbb{R}}. We will follow this convention.}
+
+\p{The same computation shows that #{\zeta(s)} converges uniformly in each half-plane #{\lbrace s \in \mathbb{C} \mid \sigma \ge 1 + \delta\rbrace } (#{\delta > 0}) and therefore defines a holomorphic function in the region #{\lbrace s \in \mathbb{C} \mid \sigma > 1\rbrace }.}
+
+\p{The relation with primes comes from the existence of the Euler product representation:}
+
+\transclude{NT2O}
+
+\transclude{NT2P}
+
+\transclude{NT2Q}
+
+\p{As stated in the first lecture, the Riemann hypothesis is equivalent to the estimate}
+
+##{|\pi(X) - \operatorname{li}(X)| \le \sqrt{X} \log X}
+
+\p{for all #{X \ge 3}. (This marks the end of the non-examinable material.)}
+
+\p{\strong{Dirichlet series and the Möbius function}}
+
+\transclude{NT2R}
+
+\p{The basic example is #{a_n = 1} for all #{n} (in which case we get #{\zeta(s)}). Further examples of Dirichlet series are the series #{\sum_{n=1}^\infty \left(\frac{n}{N}\right) n^{-s}}, where #{a_n = \left(\frac{n}{N}\right)} is the Jacobi symbol with respect to an odd natural number #{N}. These series appear in the proof of Dirichlet’s theorem on primes in arithmetic progressions (where they play a role analogous to that of the Riemann zeta function in the proof of the Prime Number Theorem).}
+
+\p{In general, if there are constants #{A, B} such that #{|a_n| \le A n^B} for all #{n \ge 1}, then #{\sum_{n=1}^\infty a_n n^{-s}} converges absolutely when #{\operatorname{Re}(s) > B + 1}.}
+
+\p{Dirichlet series naturally arise as generating series. If #{f, g : \mathbb{N} \to \mathbb{C}} are functions, then we formally have}
+
+##{\Bigl(\sum_{n \ge 1} f(n) n^{-s}\Bigr) \Bigl(\sum_{n \ge 1} g(n) n^{-s}\Bigr) = \sum_{m, n \ge 1} f(m) g(n) (mn)^{-s} = \sum_{n \ge 1} h(n) n^{-s},}
+
+\p{where #{h(n) = \sum_{d \mid n} f(d) g(n/d)}. The function #{h} is called the \em{Dirichlet convolution} of #{f} and #{g} and denoted #{h = f \ast g}.}
+
+\p{For example, we have}
+
+##{\zeta(s - 1) \zeta(s) = \sum_{n=1}^\infty (n \cdot n^{-s}) \sum_{m=1}^\infty m^{-s} = \sum_{n=1}^\infty \sigma(n) n^{-s},}
+
+\p{where #{\sigma(n) = \sigma_1(n) = \sum_{d \mid n} d}.}
+
+\transclude{NT2S}
+
+\p{The following function plays an important role with respect to Dirichlet convolution:}
+
+\transclude{NT2T}
+
+\transclude{NT2U}
+
+\transclude{NT2V}
+
+\p{We now introduce a Dirichlet series that plays a key role in the proof of the Prime Number Theorem.}
+
+\transclude{NT2W}
+
+\p{The von Mangoldt function can be thought of as a weighted indicator function of primes. We denote #{\psi(X) = \sum_{1 \le n \le X} \Lambda(n)}. It can be shown using elementary methods that #{\psi(X) \sim \pi(X) \log X}; therefore the Prime Number Theorem is equivalent to the statement #{\psi(X) \sim X}.}
+
+\transclude{NT2X}
+
+\p{One can now proceed as follows: by considering a contour integral of the function #{-\frac{\zeta'(s)}{\zeta(s)} \frac{x^s}{s}}, and using Cauchy’s residue theorem, we can obtain a formula}
+
+##{\psi(X) = X - \sum_\rho \frac{X^\rho}{\rho} - \frac{\zeta'(0)}{\zeta(0)},}
+
+\p{valid whenever #{X > 2} is not a prime power, and the sum is over the zeroes #{\rho} of #{\zeta(s)}. In this way, information on the location of the zeroes of #{\zeta} leads directly to information on the growth of #{\psi(X)}.}
+
+\p{\strong{Elementary estimates: Chebyshev and Bertrand}}
+
+\p{We now discuss what can be proved about the distribution of primes using elementary techniques, beginning with:}
+
+\transclude{NT2Y}
+
+\transclude{NT2Z}
+
+\p{Note that if #{M, N \in \mathbb{N}} then #{v_p(MN) = v_p(M) + v_p(N)}.}
+
+\transclude{NT30}
+
+\transclude{NT31}
+
+\p{The proof will give #{c_1 = \frac{\log 2}{2} = 0.34\dots}, #{c_2 = 6 \log 2 = 4.15\dots}.}
+
+\p{Using similar methods, one can show:}
+
+\transclude{NT32}
+
+\transclude{NT33}

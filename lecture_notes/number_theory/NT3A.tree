@@ -1,0 +1,31 @@
+\title{Properties of convergents}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{a_0, a_1, a_2, \dots} be a sequence of integers with #{a_n \ge 1} for all #{n \ge 1}.}
+
+\ol{
+\li{\p{For all #{n \ge 0},}
+##{\frac{p_n}{q_n} = [a_0, a_1, \dots, a_n].}}
+\li{For all #{n \ge 0}, we have #{p_n q_{n-1} - p_{n-1} q_n = (-1)^{n-1}} and #{(p_n, q_n) = 1} and #{p_n/q_n - p_{n-1}/q_{n-1} = (-1)^{n-1}/q_{n-1} q_n}.}
+\li{For all #{n \ge 0}, and for all positive real numbers #{\beta}, we have #{\frac{\beta p_n + p_{n-1}}{\beta q_n + q_{n-1}} = [a_0, a_1, \dots, a_n, \beta]}, and this number lies strictly between #{p_n/q_n} and #{p_{n-1}/q_{n-1}}.}
+}
+
+\p{In particular, if #{\theta \in \mathbb{R}} and #{[a_0, a_1, \dots]} is the continued fraction expansion of #{\theta}, then we have}
+
+##{\theta = [a_0, \dots, a_n, \theta_{n+1}] = \frac{\theta_{n+1} p_n + p_{n-1}}{\theta_{n+1} q_n + q_{n-1}}.}
+
+\proof{
+\ol{
+\li{This follows from (3) applied with #{n - 1} in place of #{n} and #{\beta = a_n} (the case #{n = 0} being immediate).}
+\li{The identity #{p_n q_{n-1} - p_{n-1} q_n = (-1)^{n-1}} follows on taking determinants in the matrix definition of the recursion. This immediately implies that #{(p_n, q_n) = 1}, and the final formula follows on division by #{q_{n-1} q_n}.}
+\li{\p{This is proved using induction on #{n \ge 0}. If #{n = 0}, the left-hand side equals #{\frac{\beta a_0 + 1}{\beta} = a_0 + \frac1\beta = [a_0, \beta]}. If #{n > 0}, let #{\gamma = a_n + \frac1\beta > 0}. Then}
+##{[a_0, \dots, a_n, \beta] = [a_0, \dots, a_{n-1}, [a_n, \beta] ] = [a_0, \dots, a_{n-1}, \gamma] = \frac{\gamma p_{n-1} + p_{n-2}}{\gamma q_{n-1} + q_{n-2}},}
+\p{by induction. This in turn equals}
+##{\frac{a_n p_{n-1} + p_{n-2} + p_{n-1}/\beta}{a_n q_{n-1} + q_{n-2} + q_{n-1}/\beta} = \frac{\beta p_n + p_{n-1}}{\beta q_n + q_{n-1}},}
+\p{after multiplying through and applying the recursive formula for #{p_n, q_n}.}
+\p{We now note that if #{x, y, x', y' \in \mathbb{R}}, #{y, y' > 0}, and #{\frac{x}{y} < \frac{x'}{y'}}, then #{\frac{x}{y} < \frac{x + x'}{y + y'} < \frac{x'}{y'}}. Thus #{[a_0, \dots, a_n, \beta]} lies strictly between #{\beta p_n / \beta q_n = p_n/q_n} and #{p_{n-1}/q_{n-1}} (noting that #{p_n/q_n \ne p_{n-1}/q_{n-1}} by (2)).}}
+}
+}

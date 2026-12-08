@@ -1,0 +1,12 @@
+\title{Convergents}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{a_0, a_1, a_2, \dots} be a sequence of integers with #{a_n \ge 1} for all #{n \ge 1}. Define two sequences #{p_n, q_n} of integers (#{n \ge 0}) recursively by}
+
+##{\begin{aligned}
+p_0 &= a_0, & p_1 &= a_1 a_0 + 1, & p_n &= a_n p_{n-1} + p_{n-2}, \\
+q_0 &= 1, & q_1 &= a_1, & q_n &= a_n q_{n-1} + q_{n-2} \quad (n \ge 2).
+\end{aligned}}

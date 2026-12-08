@@ -1,0 +1,38 @@
+\title{Properties of Dirichlet convolution}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f, g, h : \mathbb{N} \to \mathbb{C}} be functions. Then:}
+
+\ol{
+\li{Dirichlet convolution is commutative: #{f \ast g = g \ast f}.}
+\li{Dirichlet convolution is associative: #{(f \ast g) \ast h = f \ast (g \ast h)}.}
+\li{If #{f, g} are multiplicative then #{f \ast g} is also multiplicative.}
+}
+
+\proof{
+\ol{
+\li{\p{We compute}
+##{(f \ast g)(n) = \sum_{d \mid n} f(d) g(n/d) = \sum_{\substack{a, b \in \mathbb{N} \\ ab = n}} f(a) g(b).}
+\p{This is clearly symmetric in #{f} and #{g}.}}
+\li{\p{We compute}
+##{\begin{aligned}
+((f \ast g) \ast h)(n) &= \sum_{d \mid n} (f \ast g)(d) h(n/d) \\
+&= \sum_{d_2 \mid n,\, d_1 \mid d_2} f(d_1) g(d_2/d_1) h(n/d_2) = \sum_{\substack{a, b, c \in \mathbb{N} \\ abc = n}} f(a) g(b) h(c),
+\end{aligned}}
+\p{while}
+##{\begin{aligned}
+(f \ast (g \ast h))(n) &= \sum_{d \mid n} f(d) (g \ast h)(n/d) \\
+&= \sum_{d_1 \mid n,\, d_2 \mid n/d_1} f(d_1) g(d_2) h(n/(d_1 d_2)) = \sum_{\substack{a, b, c \in \mathbb{N} \\ abc = n}} f(a) g(b) h(c),
+\end{aligned}}
+\p{as required.}}
+\li{\p{Let #{m, n \in \mathbb{N}} be coprime. We must show that #{(f \ast g)(mn) = (f \ast g)(m)(f \ast g)(n)}. We compute}
+##{\begin{aligned}
+(f \ast g)(mn) &= \sum_{d \mid mn} f(d) g(mn/d) = \sum_{d_1 \mid m,\, d_2 \mid n} f(d_1 d_2) g(mn/d_1 d_2) \\
+&= \sum_{d_1 \mid m} \sum_{d_2 \mid n} f(d_1) g(m/d_1) f(d_2) g(n/d_2) = (f \ast g)(m)(f \ast g)(n),
+\end{aligned}}
+\p{as required.}}
+}
+}

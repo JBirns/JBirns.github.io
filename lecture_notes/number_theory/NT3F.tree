@@ -1,0 +1,21 @@
+\title{The expansion of #{\sqrt{6}}}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\theta = \sqrt{6}}. We apply the continued fraction algorithm to #{\theta}. We have #{2 < \theta < 3}, so #{a_0 = 2} and}
+
+##{\theta_1 = (\sqrt6 - 2)^{-1} = \frac{1}{\sqrt6 - 2} = \frac{\sqrt6 + 2}{2} = 2 + \frac{\sqrt6 - 2}{2},}
+
+\p{so #{a_1 = 2} and}
+
+##{\theta_2 = \frac{2}{\sqrt6 - 2} = \sqrt6 + 2,}
+
+\p{so #{a_2 = 4} and}
+
+##{\theta_3 = (\sqrt6 - 2)^{-1} = \theta_1,}
+
+\p{giving #{\theta = [2, \theta_1]} and #{\theta_1 = [2, 4, \theta_1]}, hence #{\theta = [2, \overline{2, 4}]}, where the overline indicates a recurring continued fraction expansion:}
+
+##{\theta = [2, \overline{2, 4}] = [2, 2, 4, 2, 4, 2, 4, 2, 4, \dots].}

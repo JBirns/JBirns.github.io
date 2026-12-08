@@ -1,0 +1,7 @@
+\title{Proper representation}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f} be a positive definite binary quadratic form. An integer #{N \in \mathbb{Z}} is said to be \em{properly represented} by #{f} if we can find #{m, n \in \mathbb{Z}} with #{(m, n) = 1} (in particular, not both #{0}) such that #{f(m, n) = N}.}

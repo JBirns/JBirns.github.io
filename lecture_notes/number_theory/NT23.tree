@@ -1,0 +1,11 @@
+\title{Bounds for reduced forms}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f = (a, b, c)} be a reduced positive definite binary quadratic form of discriminant #{d < 0}. Then #{|b| \le a \le \sqrt{|d|/3}} and #{b \equiv d \bmod 2}.}
+
+\proof{
+\p{We have #{d = b^2 - 4ac}, so #{d \equiv b \bmod 2}. Since the form is reduced, we have #{|b| \le a \le c}, so #{|d| = 4ac - b^2 \ge 4ac - ac = 3ac \ge 3a^2}, so #{a \le \sqrt{|d|/3}}.}
+}

@@ -1,0 +1,7 @@
+\title{Irrationals and sequences}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{With a little more work, we can show that the map #{\theta \mapsto [a_0, a_1, a_2, \dots]} given by the continued fraction algorithm induces a bijection between the set of irrationals #{\theta \in \mathbb{R}} and the set of sequences #{(a_n)_{n \ge 0}} of integers with #{a_n \ge 1} for all #{n \ge 1}.}

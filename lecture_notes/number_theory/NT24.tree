@@ -1,0 +1,7 @@
+\title{Discriminant #{-4}}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We enumerate the reduced forms of discriminant #{d = -4}. For any such form we have #{|b| \le a \le 1}, and #{b} is even, so #{a = 1} (as #{a > 0}) and #{b = 0}. This forces #{c = 1}, showing that #{x^2 + y^2} is the only reduced form of discriminant #{-4}.}

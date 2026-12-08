@@ -1,0 +1,13 @@
+\title{When is #{-1} a square?}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p} be an odd prime. Then}
+
+##{\left(\frac{-1}{p}\right) = \begin{cases} 1 & p \equiv 1 \bmod 4, \\ -1 & p \equiv 3 \bmod 4. \end{cases}}
+
+\proof{
+\p{#{(-1)^{(p-1)/2}} depends only on the parity of #{(p - 1)/2}. It is even if #{p \equiv 1 \bmod 4} and odd otherwise.}
+}

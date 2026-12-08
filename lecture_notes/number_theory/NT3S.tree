@@ -1,0 +1,7 @@
+\title{Carmichael number}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{N > 1} be an odd composite integer. #{N} is said to be a \em{Carmichael number} if #{N} is a Fermat pseudoprime to every base #{b \in (\mathbb{Z}/N\mathbb{Z})^\times}.}

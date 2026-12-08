@@ -1,0 +1,7 @@
+\title{Same discriminant, not equivalent}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Binary quadratic forms of the same discriminant need not be equivalent. For example, #{x^2 + 6y^2} and #{2x^2 + 3y^2} both have discriminant #{-24} but they are not equivalent (as the first form represents #{1} but the second doesn’t).}

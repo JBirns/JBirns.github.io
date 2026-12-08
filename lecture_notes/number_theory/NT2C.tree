@@ -1,0 +1,15 @@
+\title{Proper representation and the first coefficient}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f} be a positive definite binary quadratic form, #{N \in \mathbb{Z}}. Then #{f} properly represents #{N} if and only if #{f} is equivalent to a form #{g = (a, b, c)} with #{a = N}.}
+
+\proof{
+\p{Note that the #{x^2}-coefficient of #{g} is #{g(1, 0)}. So we need to show that #{f} properly represents #{N} if and only if #{f} is equivalent to a form with #{g(1, 0) = N}. Since equivalent forms properly represent the same integers, it is clear that the existence of #{g} implies that #{f} properly represents #{N}. Suppose conversely that #{f(m, n) = N} with #{m, n} coprime. We want to find #{A \in \mathrm{SL}_2(\mathbb{Z})} such that #{g(x, y) = f\bigl((x, y)A\bigr)} satisfies #{g(1, 0) = f\bigl((1, 0)A\bigr) = N}; it is enough to find #{A \in \mathrm{SL}_2(\mathbb{Z})} such that #{(1, 0)A = (m, n)}.}
+
+\p{We can write down such an #{A}. Since #{(m, n) = 1}, we can find #{\alpha, \beta \in \mathbb{Z}} with #{\alpha m + \beta n = 1}. We can take}
+
+##{A = \begin{pmatrix} m & n \\ -\beta & \alpha \end{pmatrix} \in \mathrm{SL}_2(\mathbb{Z}).}
+}

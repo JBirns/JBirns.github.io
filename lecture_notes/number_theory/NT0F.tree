@@ -1,0 +1,11 @@
+\title{Generators of a cyclic group}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{G} be a cyclic group of order #{N > 1}. Then #{G} contains #{\phi(N)} elements of exact order #{N}.}
+
+\proof{
+\p{#{G} is isomorphic (as a group) to #{\mathbb{Z}/N\mathbb{Z}}. An element has exact order #{N} if and only if it generates, so this follows from part (3) of \ref{NT0E}.}
+}

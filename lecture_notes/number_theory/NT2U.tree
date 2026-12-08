@@ -1,0 +1,21 @@
+\title{The identity for Dirichlet convolution}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{1 : \mathbb{N} \to \mathbb{C}} be the constant function #{1}, and let #{\delta : \mathbb{N} \to \mathbb{C}} be defined by #{\delta(1) = 1}, #{\delta(n) = 0} if #{n > 1}. Then:}
+
+\ol{
+\li{For any #{f : \mathbb{N} \to \mathbb{C}}, we have #{\delta \ast f = f}.}
+\li{We have #{\mu \ast 1 = \delta}.}
+}
+
+\proof{
+\ol{
+\li{We have #{(\delta \ast f)(n) = \sum_{d \mid n} \delta(d) f(n/d) = f(n)}.}
+\li{\p{You will show on the example sheet that #{\mu} is multiplicative. It follows from \ref{NT2S} that #{(\mu \ast 1)(n) = \sum_{d \mid n} \mu(d)} is also multiplicative, so it is enough to check that #{(\mu \ast 1)(n) = \delta(n)} when #{n = p^k}, #{p} is prime, and #{k \ge 1} (the case #{n = 1} is immediate). We compute}
+##{(\mu \ast 1)(p^k) = \mu(1) + \mu(p) + \mu(p^2) + \cdots + \mu(p^k) = 1 - 1 + 0 + \cdots + 0 = 0 = \delta(p^k),}
+\p{as required.}}
+}
+}

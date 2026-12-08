@@ -1,0 +1,19 @@
+\title{Convergents to #{\sqrt{N}}}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{N \in \mathbb{N}} be an odd composite integer that is not a square. Let #{p_n/q_n} be a convergent to #{\sqrt{N}}. Then #{|p_n^2 - N q_n^2| \le 2\sqrt{N}}.}
+
+\proof{
+\p{We compute}
+
+##{\begin{aligned}
+|p_n^2 - N q_n^2| &= q_n^2 |p_n/q_n - \sqrt{N}| |p_n/q_n + \sqrt{N}| \\
+&\le q_n^2 \frac{1}{q_n q_{n+1}} \Bigl(2\sqrt{N} + \frac{1}{q_n q_{n+1}}\Bigr) = \frac{1}{q_{n+1}} \Bigl(2 q_n \sqrt{N} + \frac{1}{q_{n+1}}\Bigr) \\
+&\le \frac{1}{q_{n+1}} (2q_n + 1)\sqrt{N} \le 2\sqrt{N},
+\end{aligned}}
+
+\p{as #{q_n < q_{n+1}}.}
+}

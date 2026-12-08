@@ -1,0 +1,32 @@
+\title{The central binomial coefficient}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{n \in \mathbb{N}}, #{N = \binom{2n}{n}}, and let #{p} be a prime number. Then:}
+
+\ol{
+\li{#{2^{2n}/2n \le N < 2^{2n}}.}
+\li{If #{n < p \le 2n} then #{v_p(N) = 1}.}
+\li{If #{p} is odd and #{2n/3 < p \le n} then #{v_p(N) = 0}.}
+\li{If #{k \ge 1} and #{p^k \mid N} then #{p^k \le 2n}.}
+}
+
+\proof{
+\ol{
+\li{\p{We compute #{2^{2n} = (1 + 1)^{2n} = \sum_{m=0}^{2n} \binom{2n}{m} > \binom{2n}{n}}. For each #{m} in the sum, we have #{\binom{2n}{m} \le \binom{2n}{n}}, so we also get}
+##{2^{2n} = 2 + \sum_{m=1}^{2n-1} \binom{2n}{m} \le 2 + (2n - 1)\binom{2n}{n} \le 2nN,}
+\p{as #{2 \le \binom{2n}{n}}.}}
+\li{If #{n < p \le 2n < 2p} then in the expression #{\binom{2n}{n} = (2n)!/(n!)^2}, #{p} divides the numerator exactly once but not the denominator, so #{v_p(N) = 1}.}
+\li{If #{2n/3 < p \le n} then #{4n/3 < 2p \le 2n} and #{2n < 3p}. Therefore in the expression #{\binom{2n}{n} = (2n)!/(n!)^2}, #{p} divides the numerator exactly twice and the denominator exactly twice, so #{v_p(N) = 0}.}
+\li{\p{We will use the formula #{v_p(n!) = \sum_{i=1}^\infty \lfloor n/p^i \rfloor = \lfloor n/p \rfloor + \lfloor n/p^2 \rfloor + \cdots}, to be proved on Example Sheet 3. Note that the sum is finite as if #{n < p^k} then #{\lfloor n/p^k \rfloor = 0}. We compute}
+##{v_p(N) = v_p((2n)!) - 2v_p(n!) = \sum_{i \ge 1} \bigl(\lfloor 2n/p^i \rfloor - 2\lfloor n/p^i \rfloor\bigr).}
+\p{We claim that if #{x \ge 0} is any real number, then #{\lfloor 2x \rfloor - 2\lfloor x \rfloor \in \lbrace 0, 1\rbrace }. Indeed, write #{x = m + \alpha}, with #{m \in \mathbb{Z}} and #{0 \le \alpha < 1}. Then #{2x = 2m + 2\alpha}, so we find}
+##{\lfloor 2x \rfloor - 2\lfloor x \rfloor = \lfloor 2\alpha \rfloor - 2\lfloor \alpha \rfloor = \lfloor 2\alpha \rfloor,}
+\p{which is #{0} if #{\alpha < 1/2} and #{1} if #{1/2 \le \alpha < 1}.}
+\p{Suppose that #{p^k > 2n}; we need to show that #{p^k \nmid N}, or equivalently that #{v_p(N) < k}. But we have}
+##{v_p(N) = \sum_{i=1}^{k-1} \bigl(\lfloor 2n/p^i \rfloor - 2\lfloor n/p^i \rfloor\bigr),}
+\p{which by the claim can be at most #{k - 1}.}}
+}
+}

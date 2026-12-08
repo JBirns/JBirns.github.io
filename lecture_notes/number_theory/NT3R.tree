@@ -1,0 +1,21 @@
+\title{Bases for Fermat pseudoprimes form a subgroup}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{N > 1} be an odd composite integer. Then:}
+
+\ol{
+\li{The set #{B} of #{b \in (\mathbb{Z}/N\mathbb{Z})^\times} such that #{N} is a Fermat pseudoprime to the base #{b} is a subgroup of #{(\mathbb{Z}/N\mathbb{Z})^\times}.}
+\li{If there is some #{b_0 \in (\mathbb{Z}/N\mathbb{Z})^\times} such that #{N} is not a Fermat pseudoprime to the base #{b_0}, then #{N} is not a Fermat pseudoprime to the base #{b} for at least half of the #{b \in (\mathbb{Z}/N\mathbb{Z})^\times}.}
+}
+
+\proof{
+\ol{
+\li{\p{#{N} is certainly a Fermat pseudoprime to the base #{1}. We need to show that if #{N} is a Fermat pseudoprime to the bases #{b_1, b_2} then it is also a Fermat pseudoprime to the base #{b_1 b_2}. We compute}
+##{(b_1 b_2)^{N-1} = b_1^{N-1} b_2^{N-1} \equiv 1 \bmod N,}
+\p{so this is true.}}
+\li{Let #{G = (\mathbb{Z}/N\mathbb{Z})^\times}. We need to show that #{\#(G \setminus B) \ge \frac12 \#G}, or equivalently that #{\#B \le \frac12 \#G}. Since #{B \le G} is a subgroup, we have #{\#B = \#G / [G : B]}. The existence of #{b_0} implies that #{B} is a proper subgroup of #{G}, hence #{[G : B] \ge 2}, hence #{\#B \le \frac12 \#G}, as required.}
+}
+}

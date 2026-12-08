@@ -1,0 +1,11 @@
+\title{A weak lower bound}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \in \mathbb{N}}. Then #{\pi(X) \ge \log(X) / (2 \log 2)}.}
+
+\proof{
+\p{Let #{p_1, \dots, p_r} be the primes #{\le X} (so #{\pi(X) = r}). If #{N \in \mathbb{N}}, #{N \le X}, then #{N} admits a unique expression #{N = k^2 p_1^{a_1} \cdots p_r^{a_r}}, where #{k \in \mathbb{N}} and #{a_i \in \lbrace 0, 1\rbrace } for each #{i}. We have #{k^2 \le X}, hence #{k \le \sqrt{X}}. It follows that the number of natural numbers #{N \le X} (which is #{X}) is at most #{\sqrt{X} 2^r}, hence #{2^r \ge \sqrt{X}}, hence #{r \log 2 \ge \log(X)/2}. Re-arranging now gives the result.}
+}

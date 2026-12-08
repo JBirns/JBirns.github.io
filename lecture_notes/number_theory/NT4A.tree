@@ -1,0 +1,17 @@
+\title{Pollard’s #{p - 1} method}
+\taxon{Method}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{There also exist methods for finding factors of a particular kind. We illustrate one of these — Pollard’s #{(p - 1)} method. Suppose that #{N} is an odd composite integer of the form #{N = pN_0}, where #{(p, N_0) = 1}. We consider an integer #{a} with #{(a, N) = 1}. Then #{a^{p-1} \equiv 1 \bmod p} but it is likely that #{a^{p-1} \not\equiv 1 \bmod N_0}, so #{(N, a^{p-1} - 1)} will usually be a non-trivial factor of #{N}. We don’t know #{p} at the start, so the method proceeds as follows:}
+
+\ol{
+\li{Fix #{m \ge 2}. We will aim to find prime factors #{p} of #{N} such that all prime powers dividing #{p - 1} are at most #{m}.}
+\li{Let #{k = \operatorname{lcm}(1, \dots, m)} (so #{k} is divisible by all prime powers #{\le m}).}
+\li{Choose #{a \ge 2} at random. Test whether #{(a, N) = 1}. If not, we have found a non-trivial factor of #{N}.}
+\li{Otherwise, compute #{a^k \bmod N} by repeated squaring.}
+\li{Compute #{(N, a^k - 1)}; we hope that this is a non-trivial factor of #{N}.}
+}
+
+\p{This will work if all of the prime powers dividing #{p - 1} are #{\le m}, as then #{p - 1 \mid k} so #{a^k \equiv 1 \bmod p} (and most likely #{a^k \not\equiv 1 \bmod N_0}).}

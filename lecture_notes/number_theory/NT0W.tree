@@ -1,0 +1,7 @@
+\title{A primitive root modulo 19}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p = 19}, #{d = } order of #{2} in #{G = (\mathbb{Z}/19\mathbb{Z})^\times}. We know that #{|G| = 18}, hence #{d \mid 18}. We have #{2^6 = 64 \equiv 7 \bmod 19} and #{2^9 \equiv -1 \bmod 19}, so #{d \nmid 6} and #{d \nmid 9}. The only possibility is that #{d = 18} and #{2} is a primitive root modulo #{19}.}

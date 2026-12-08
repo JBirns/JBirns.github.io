@@ -1,0 +1,9 @@
+\title{Polynomial-time algorithm}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{An algorithm with input an integer #{N > 0} is \em{polynomial-time} if it always completes after #{c(\log N)^b} “elementary operations” (such as adding or multiplying digits in a fixed base), for some constants #{b, c > 0} which are independent of #{N}.}
+
+\p{More generally, if an algorithm has integer inputs #{N_1, \dots, N_k} then it is polynomial-time if it completes in #{c(\max_i \log N_i)^b} operations.}

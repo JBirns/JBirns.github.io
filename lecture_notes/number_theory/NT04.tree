@@ -1,0 +1,7 @@
+\title{Divisibility}
+\taxon{Notation}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{r = 0}, then #{a = qb}, in which case we say that #{b} \em{divides} #{a} and write #{b \mid a}. If #{b} does not divide #{a}, then we write #{b \nmid a}.}

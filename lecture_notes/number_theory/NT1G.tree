@@ -1,0 +1,21 @@
+\title{Jacobi symbols and squares}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{a, n} are not coprime, then #{\left(\frac{a}{n}\right) = 0}. If #{n} is prime, then the Jacobi symbol “is” the Legendre symbol. Here are some examples:}
+
+##{\left(\frac{1}{15}\right) = \left(\frac{1}{3}\right) \left(\frac{1}{5}\right) = 1, \qquad \left(\frac{2}{15}\right) = \left(\frac{2}{3}\right) \left(\frac{2}{5}\right) = (-1) \times (-1) = 1.}
+
+\p{We note in particular that #{\left(\frac{2}{15}\right) = 1}, even though the equation #{X^2 = 2} has no solution in #{\mathbb{Z}/15\mathbb{Z}} (as it has no solution in #{\mathbb{Z}/3\mathbb{Z}}). In general, the Jacobi symbol #{\left(\frac{a}{N}\right)} does not tell you whether #{a \bmod N} is a square or not!}
+
+\p{More precisely, suppose that #{N = pq}, where #{p, q} are distinct odd primes, and let #{a} be an integer with #{(a, N) = 1}. According to the Chinese Remainder Theorem, there is an isomorphism}
+
+##{(\mathbb{Z}/N\mathbb{Z})^\times \cong (\mathbb{Z}/p\mathbb{Z})^\times \times (\mathbb{Z}/q\mathbb{Z})^\times.}
+
+\p{In particular, #{a \bmod N} is a square in #{(\mathbb{Z}/N\mathbb{Z})^\times} if and only if #{a} is a quadratic residue modulo #{p} and modulo #{q}; equivalently, if and only if we have #{\left(\frac{a}{p}\right) = \left(\frac{a}{q}\right) = 1}. On the other hand, we have}
+
+##{\left(\frac{a}{N}\right) = \left(\frac{a}{p}\right) \left(\frac{a}{q}\right),}
+
+\p{which equals #{1} if and only if either #{\left(\frac{a}{p}\right) = \left(\frac{a}{q}\right) = 1} or #{\left(\frac{a}{p}\right) = \left(\frac{a}{q}\right) = -1}. We see that in this case #{\left(\frac{a}{N}\right) = 1} is a necessary condition for #{a} (assumed to be prime to #{N}) to be a square modulo #{N}, but not a sufficient condition.}

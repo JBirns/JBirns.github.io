@@ -1,0 +1,7 @@
+\title{Divisor functions}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The function #{n \mapsto n^k} is multiplicative (even totally multiplicative), so #{\sigma_k(n) = \sum_{d \mid n} d^k} is also multiplicative.}

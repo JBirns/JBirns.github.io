@@ -1,0 +1,13 @@
+\title{Division algorithm}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{a, b \in \mathbb{Z}} with #{b > 0}. Then there exist unique integers #{q, r} such that #{a = qb + r} and #{0 \le r < b}.}
+
+\proof{
+\p{We first show existence. Let #{S = \lbrace a - nb \mid n \in \mathbb{Z}\rbrace }. Then #{S} contains non-negative elements, so contains a least non-negative element, call it #{r = a - qb}. If #{r \ge b} then #{r - b = a - (q+1)b} is a smaller non-negative element of #{S}, a contradiction.}
+
+\p{We next show uniqueness. If #{qb + r = ub + s} then #{(q - u)b = s - r}. The left-hand side is an integer multiple of #{b}, while the right-hand side satisfies #{-b < s - r < b}. The only possibility is that #{s = r} and #{q = u}.}
+}

@@ -1,0 +1,11 @@
+\title{Jacobi symbol}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{n \in \mathbb{N}} be odd, with prime factorisation #{n = p_1 \cdots p_k} (perhaps with repeated factors). If #{a \in \mathbb{Z}}, then the associated \em{Jacobi symbol} is}
+
+##{\left(\frac{a}{n}\right) = \prod_{i=1}^k \left(\frac{a}{p_i}\right)}
+
+\p{(where the right-hand side is a product of Legendre symbols). If #{n = 1}, the product is empty and #{\left(\frac{a}{n}\right) = 1} by convention.}

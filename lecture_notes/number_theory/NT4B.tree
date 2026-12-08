@@ -1,0 +1,11 @@
+\title{Pollard’s method for 540143}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{N = 540143}, and let #{k = \operatorname{lcm}(1, 2, \dots, 8) = 840}, #{a = 2}. Then}
+
+##{2^k = 2^{105 \times 8} = \bigl(2^{64 + 32 + 8 + 1}\bigr)^8 \equiv 53047 \bmod N,}
+
+\p{and #{(540143, 53047 - 1) = 421} is a non-trivial prime factor of #{540143}. We see that #{p - 1 = 2^2 \times 3 \times 5 \times 7}.}

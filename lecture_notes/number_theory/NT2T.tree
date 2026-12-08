@@ -1,0 +1,7 @@
+\title{Möbius function}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The \em{Möbius function} #{\mu : \mathbb{N} \to \mathbb{C}} is defined by #{\mu(n) = 0} if #{n} is not square-free, #{\mu(n) = (-1)^k} if #{n = \prod_{i=1}^k p_i} for distinct primes #{p_1, \dots, p_k} (so in particular #{\mu(1) = 1}).}

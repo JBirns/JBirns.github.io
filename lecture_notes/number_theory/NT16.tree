@@ -1,0 +1,9 @@
+\title{Legendre symbol}
+\taxon{Notation}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{p} is an odd prime and #{a \in \mathbb{Z}}, then we define the \em{Legendre symbol}}
+
+##{\left(\frac{a}{p}\right) = \begin{cases} 0 & \text{if } p \mid a, \\ 1 & \text{if } p \nmid a \text{ and } a \text{ is a quadratic residue modulo } p, \\ -1 & \text{if } p \nmid a \text{ and } a \text{ is a quadratic non-residue modulo } p. \end{cases}}

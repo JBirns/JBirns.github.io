@@ -1,0 +1,9 @@
+\title{Units in quadratic fields}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Solutions #{(x, y)} to the equation #{x^2 - dy^2 = \pm 1} give rise to units in the ring of integers of the quadratic field #{\mathbb{Q}(\sqrt{d})} (via the formula #{(x, y) \mapsto x + y\sqrt{d}}). The units of rings of integers are studied in more depth in the Part II Number Fields course.}
+
+\p{With a bit more work, one can show that the solutions #{(x, y) \in \mathbb{Z}^2} to the equation #{x^2 - dy^2 = \pm 1} are precisely the pairs #{\lbrace \pm(p_{kn-1}, q_{kn-1}) \mid k \ge 0\rbrace }, where #{n \ge 1} is minimal such that #{\sqrt{d} = [a_0, \overline{a_1, \dots, a_n}]}. In particular, taking #{k = 0} gives the ‘trivial solution’ #{(p_{-1}, q_{-1}) = (1, 0)}.}

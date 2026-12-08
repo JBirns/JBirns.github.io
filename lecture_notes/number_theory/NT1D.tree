@@ -1,0 +1,22 @@
+\title{Using quadratic reciprocity}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{First let #{p \ge 5} be a prime. We use the Law to compute #{\left(\frac{3}{p}\right)}. It equals #{-\left(\frac{p}{3}\right)} if #{p \equiv 3 \bmod 4} and #{\left(\frac{p}{3}\right)} if #{p \equiv 1 \bmod 4}. On the other hand, if #{(a, 3) = 1} then #{\left(\frac{a}{3}\right) = 1} if #{a \equiv 1 \bmod 3} and #{-1} otherwise. We find}
+
+##{\left(\frac{3}{p}\right) = \begin{cases} 1 & p \equiv \pm 1 \bmod 12, \\ -1 & p \equiv \pm 5 \bmod 12. \end{cases}}
+
+\p{As another example, we decide whether #{X^2 = 19} has a solution in #{\mathbb{Z}/73\mathbb{Z}} (noting that #{19, 73} are both prime). We compute}
+
+##{\left(\frac{19}{73}\right) = \left(\frac{73}{19}\right) = \left(\frac{16}{19}\right) = 1,}
+
+\p{as #{16} is a square, so the quadratic congruence does have a solution. Similarly we can compute}
+
+##{\begin{aligned}
+\left(\frac{34}{97}\right) &= \left(\frac{2}{97}\right) \left(\frac{17}{97}\right) = \left(\frac{17}{97}\right) \\
+&= \left(\frac{97}{17}\right) = \left(\frac{12}{17}\right) = \left(\frac{3}{17}\right) \left(\frac{4}{17}\right) = \left(\frac{3}{17}\right) = -1.
+\end{aligned}}
+
+\p{Thus #{X^2 = 34} has no solution in #{\mathbb{Z}/97\mathbb{Z}}.}

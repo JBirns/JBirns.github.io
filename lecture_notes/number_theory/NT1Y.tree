@@ -1,0 +1,7 @@
+\title{Definiteness is not positivity}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Don’t confuse positive definiteness of a form #{f} with positivity of its coefficients! A binary quadratic form #{f(x, y)} can be indefinite even if #{a, b, c} are all positive, e.g. #{x^2 + 3xy + y^2} has discriminant #{5 > 0}. Similarly we can have #{b < 0} and #{f(x, y)} positive definite, e.g. #{x^2 - xy + 2y^2} has discriminant #{-7}.}

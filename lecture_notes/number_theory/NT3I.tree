@@ -1,0 +1,7 @@
+\title{Galois}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\theta = r + s\sqrt{d}} be a quadratic irrational. Then the continued fraction expansion of #{\theta} is purely periodic if and only if #{\theta > 1} and #{-1 < \theta' < 0}, where #{\theta' = r - s\sqrt{d}} is the conjugate irrational. Moreover, if #{\theta = [\overline{a_1, \dots, a_m}]} then #{-1/\theta' = [\overline{a_m, \dots, a_1}]}.}

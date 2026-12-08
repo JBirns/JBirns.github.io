@@ -1,0 +1,13 @@
+\title{Units and the CRT}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{m_1, \dots, m_k > 1} be pairwise coprime integers and #{M = m_1 \cdots m_k}. Then there is a group isomorphism}
+
+##{(\mathbb{Z}/M\mathbb{Z})^\times \cong (\mathbb{Z}/m_1\mathbb{Z})^\times \times \cdots \times (\mathbb{Z}/m_k\mathbb{Z})^\times.}
+
+\proof{
+\p{Restrict #{\theta} to the unit group.}
+}

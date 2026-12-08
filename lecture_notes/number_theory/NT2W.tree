@@ -1,0 +1,7 @@
+\title{von Mangoldt function}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The \em{von Mangoldt function} #{\Lambda : \mathbb{N} \to \mathbb{C}} is defined by #{\Lambda(n) = \log p}, if #{n = p^k} is a prime power (and #{k \ge 1}), and #{\Lambda(n) = 0} otherwise.}

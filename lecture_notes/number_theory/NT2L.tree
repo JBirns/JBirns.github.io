@@ -1,0 +1,40 @@
+\title{Divergence of #{\sum 1/p}}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{\sum_{p \text{ prime}} \frac1p} diverges.}
+\li{#{\prod_{p \text{ prime}} (1 - \frac1p)^{-1}} diverges.}
+}
+
+\proof{
+\p{We first show (1), (2) are equivalent. We take logarithms to get}
+
+##{\log \prod_{\substack{p \le X \\ \text{prime}}} \Bigl(1 - \frac1p\Bigr)^{-1} = \sum_{\substack{p \le X \\ \text{prime}}} -\log\Bigl(1 - \frac1p\Bigr).}
+
+\p{The Taylor expansion for #{-\log(1 - x)}, valid for #{x \in (-1, 1)}, is #{\sum_{k \ge 1} x^k / k}, so this equals}
+
+##{\sum_{\substack{p \le X \\ \text{prime}}} \sum_{k \ge 1} p^{-k}/k = \sum_{\substack{p \le X \\ \text{prime}}} \frac1p + \sum_{\substack{p \le X \\ \text{prime}}} \sum_{k \ge 2} p^{-k}/k = \sum_{\substack{p \le X \\ \text{prime}}} \frac1p + f(X),}
+
+\p{say. We claim that #{f(X)} tends to a limit as #{X \to \infty}. It suffices to show that the sums #{\sum_{p \le X} \sum_{k \ge 2} p^{-k}/k} are bounded; so we compute}
+
+##{\sum_{\substack{p \le X \\ \text{prime}}} \sum_{k \ge 2} p^{-k}/k \le \sum_{\substack{p \le X \\ \text{prime}}} \sum_{k \ge 2} p^{-k} = \sum_{\substack{p \le X \\ \text{prime}}} \frac{p^{-2}}{1 - p^{-1}} = \sum_{\substack{p \le X \\ \text{prime}}} \frac{1}{p(p - 1)} \le \sum_{n \ge 1} \frac{1}{n^2} < \infty.}
+
+\p{Summarising, we have}
+
+##{\log \prod_{\substack{p \le X \\ \text{prime}}} \Bigl(1 - \frac1p\Bigr)^{-1} = \sum_{\substack{p \le X \\ \text{prime}}} \frac1p + f(X),}
+
+\p{where #{f(X)} tends to a limit as #{X \to \infty}, and we see that #{\sum_{p \le X} \frac1p \to \infty} as #{X \to \infty} if and only if #{\prod_{p \le X} (1 - \frac1p)^{-1} \to \infty} as #{X \to \infty}.}
+
+\p{We next prove (2). Let #{p_1, \dots, p_r} be the primes #{\le X}. Then we compute}
+
+##{\prod_{\substack{p \le X \\ \text{prime}}} \Bigl(1 - \frac1p\Bigr)^{-1} = \prod_{\substack{p \le X \\ \text{prime}}} \sum_{k \ge 0} p^{-k} = \sum_{k_1, \dots, k_r \ge 0} (p_1^{k_1} \cdots p_r^{k_r})^{-1}}
+
+\p{(as a finite product of absolutely convergent sums can be expanded formally). Any integer #{N \le X} is a product of primes #{\le X}, so this is at least}
+
+##{\sum_{N \le X} N^{-1},}
+
+\p{which diverges (it is the harmonic series).}
+}

@@ -1,0 +1,7 @@
+\title{Quadratic residue}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p} be a prime number, and let #{a \in \mathbb{Z}}, #{(a, p) = 1}. We say that #{a \bmod p} is a \em{quadratic residue} if the equation #{X^2 = a} has a solution in #{\mathbb{Z}/p\mathbb{Z}}. Otherwise, we say that #{a} is a \em{quadratic non-residue}.}

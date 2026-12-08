@@ -1,0 +1,11 @@
+\title{Number of quadratic residues}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p} be an odd prime. Then there are exactly #{(p - 1)/2} quadratic residues modulo #{p}.}
+
+\proof{
+\p{Consider the map #{\theta : (\mathbb{Z}/p\mathbb{Z})^\times \to (\mathbb{Z}/p\mathbb{Z})^\times}, #{\theta(x) = x^2}. It suffices to show that each non-empty fibre of #{\theta} has order #{2}. But if #{x^2 \equiv y^2} then #{(x - y)(x + y) \equiv 0 \bmod p}, showing that #{x \equiv \pm y \bmod p}.}
+}

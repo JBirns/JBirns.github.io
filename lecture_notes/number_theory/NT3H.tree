@@ -1,0 +1,32 @@
+\title{Lagrange}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\theta \in \mathbb{R}} be irrational. Then the continued fraction expansion of #{\theta} is essentially periodic if and only if #{\theta} is a quadratic irrational.}
+
+\proof{
+\p{Suppose that #{\theta} is a quadratic irrational, satisfying an equation #{a\theta^2 + b\theta + c = 0} with #{a, b, c \in \mathbb{Z}}. Let #{f(x, y) = ax^2 + bxy + cy^2} (a binary quadratic form), so that #{f(\theta, 1) = 0}. For each #{n \ge 0}, we have #{\theta = [a_0, a_1, \dots, a_n, \theta_{n+1}]}. We define further binary quadratic forms #{f_n(x, y)} (#{n \ge 1}) by the formula}
+
+##{f_n(x, y) = f\Bigl((x, y) \begin{pmatrix} p_n & q_n \\ p_{n-1} & q_{n-1} \end{pmatrix}\Bigr) = f(p_n x + p_{n-1} y, q_n x + q_{n-1} y).}
+
+\p{Then}
+
+##{f_n(\theta_{n+1}, 1) = f(p_n \theta_{n+1} + p_{n-1}, q_n \theta_{n+1} + q_{n-1}) = (q_n \theta_{n+1} + q_{n-1})^2 f(\theta, 1) = 0.}
+
+\p{We claim that as #{n \ge 1} varies, the sequence #{f_n(x, y)} features only finitely many distinct binary quadratic forms. We first explain why this implies the theorem. Since #{f_n} is obtained from #{f} by a change of variable with non-zero determinant, #{f_n} is non-zero, so the equation #{f_n(x, 1) = 0} has at most two distinct solutions. The claim implies that the sequence #{\theta_{n+1}} can itself take on only finitely many distinct values. Therefore, there exist #{n, k \ge 1} such that #{\theta_n = \theta_{n+k}}. This implies that the continued fraction expansion of #{\theta} is indeed essentially periodic.}
+
+\p{We now establish the claim. Write #{f_n(x, y) = A_n x^2 + B_n xy + C_n y^2}. Then #{A_n = f_n(1, 0) = f(p_n, q_n)}, while #{C_n = f_n(0, 1) = f(p_{n-1}, q_{n-1}) = A_{n-1}}. Moreover, we have}
+
+##{\operatorname{disc} f_n = B_n^2 - 4A_n C_n = \det \begin{pmatrix} p_n & q_n \\ p_{n-1} & q_{n-1} \end{pmatrix}^2 \operatorname{disc} f = \operatorname{disc} f,}
+
+\p{since #{p_n q_{n-1} - p_{n-1} q_n = (-1)^{n-1}}. Therefore, it suffices to show that the sequence #{A_n} takes on only finitely many possible values, or equivalently that #{|A_n|} is bounded as #{n} varies. To this end, let us factor #{f(x, 1) = a(x - \theta)(x - \theta')} for #{\theta' \in \mathbb{R}}. Then}
+
+##{\begin{aligned}
+|A_n| = |f(p_n, q_n)| &= q_n^2 |f(p_n/q_n, 1)| \\
+&= q_n^2 |a| |p_n/q_n - \theta| |p_n/q_n - \theta'| \le |a| |p_n/q_n - \theta'|,
+\end{aligned}}
+
+\p{using that #{|p_n/q_n - \theta| \le 1/(q_n q_{n+1})} (\ref{NT3B}). We have #{|p_n/q_n - \theta'| \to |\theta - \theta'|} as #{n \to \infty}, so the sequence #{|a||p_n/q_n - \theta'|} (#{n \ge 1}) is bounded. This shows that #{|A_n|} is also bounded and completes the proof.}
+}

@@ -1,0 +1,19 @@
+\title{Product of primes up to #{X}}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{P(X) = \prod_{p \le X \text{ prime}} p}. Then #{P(X) \le 4^X} for all #{X \ge 1}.}
+
+\proof{
+\p{It suffices to show this when #{X = m \in \mathbb{N}}. We will use induction on #{m}, the cases #{m = 1, 2} being trivial. For the induction step, we will show that if the Lemma holds for #{m = n + 1} then it holds for #{m = 2n + 1} and #{m = 2n + 2}. We have}
+
+##{2\binom{2n+1}{n} = \binom{2n+1}{n} + \binom{2n+1}{n+1} \le (1 + 1)^{2n+1} = 2^{2n+1},}
+
+\p{so #{\binom{2n+1}{n} \le 2^{2n} = 4^n}. If #{p} is a prime with #{n + 2 \le p \le 2n + 1}, then #{p \mid \binom{2n+1}{n}}, so we find #{\prod_{n+2 \le p \le 2n+1} p} divides #{\binom{2n+1}{n}}. We find that for #{n \in \mathbb{N}},}
+
+##{P(2n + 2) = P(2n + 1) = \prod_{p \le n+1} p \cdot \prod_{n+2 \le p \le 2n+1} p \le P(n + 1) 4^n.}
+
+\p{By induction, this is at most #{4^{n+1} 4^n = 4^{2n+1}}. Thus #{P(2n + 1) \le 4^{2n+1}} and #{P(2n + 2) \le 4^{2n+2}}.}
+}

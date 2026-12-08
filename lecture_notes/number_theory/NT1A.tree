@@ -1,0 +1,23 @@
+\title{Gauss’s Lemma}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p} be an odd prime and let #{a \in \mathbb{Z}}, #{(a, p) = 1}. Then #{\left(\frac{a}{p}\right) = (-1)^\mu}, where #{\mu} is the number of #{j \in \lbrace 1, \dots, (p-1)/2\rbrace } such that #{\langle aj \rangle < 0}.}
+
+\proof{
+\p{We compute}
+
+##{\prod_{j=1}^{(p-1)/2} aj = a^{(p-1)/2} \prod_{j=1}^{(p-1)/2} j = a^{(p-1)/2} \bigl((p - 1)/2\bigr)!.}
+
+\p{On the other hand, if #{1 \le j \le (p - 1)/2} then we have #{aj \equiv \langle aj \rangle \bmod p}, and there is a unique sign #{\epsilon_j \in \lbrace \pm 1\rbrace } such that #{\epsilon_j \langle aj \rangle > 0}. We claim that the elements #{\epsilon_j \langle aj \rangle} (#{j = 1, \dots, (p-1)/2}) are exactly #{1, \dots, (p - 1)/2}. We have #{0 < \epsilon_j \langle aj \rangle < p/2} by definition, so it suffices to check that if #{0 < j < k < p/2} then #{\epsilon_j \langle aj \rangle \ne \epsilon_k \langle ak \rangle}. However, if this happens then #{aj \equiv \pm ak \bmod p}, hence #{j \equiv \pm k \bmod p} (as #{(a, p) = 1}), which is not possible. We can then compute}
+
+##{\prod_{j=1}^{(p-1)/2} aj \equiv \prod_{j=1}^{(p-1)/2} \langle aj \rangle = (-1)^\mu \prod_{j=1}^{(p-1)/2} \epsilon_j \langle aj \rangle = (-1)^\mu \bigl((p - 1)/2\bigr)!,}
+
+\p{using that #{\mu = \#\lbrace 0 < j < p/2 \mid \epsilon_j = -1\rbrace }. Cancelling the factorials now gives}
+
+##{a^{(p-1)/2} \equiv (-1)^\mu \bmod p,}
+
+\p{which gives what we want by Euler’s criterion.}
+}

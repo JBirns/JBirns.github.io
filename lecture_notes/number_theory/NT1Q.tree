@@ -1,0 +1,14 @@
+\title{Equivalence of forms}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{\p{A \em{unimodular change of variables} is one of the form #{X = \alpha x + \gamma y}, #{Y = \beta x + \delta y} where #{\alpha, \beta, \gamma, \delta} are integers and #{\alpha\delta - \beta\gamma = 1}. Equivalently, one of the form}
+##{(X, Y) = (x, y) A,}
+\p{where #{A} is an element of the group}
+##{\mathrm{SL}_2(\mathbb{Z}) = \Bigl\lbrace  A = \begin{pmatrix} \alpha & \beta \\ \gamma & \delta \end{pmatrix} \Bigm| \alpha, \beta, \gamma, \delta \in \mathbb{Z},\; \det(A) = 1 \Bigr\rbrace .}}
+\li{\p{Two binary quadratic forms #{f(x, y)}, #{g(x, y)} are said to be \em{equivalent} if there is a unimodular change of variables #{X = \alpha x + \gamma y}, #{Y = \beta x + \delta y} such that}
+##{f(X, Y) = f(\alpha x + \gamma y, \beta x + \delta y) = g(x, y).}}
+}

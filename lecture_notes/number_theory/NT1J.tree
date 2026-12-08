@@ -1,0 +1,21 @@
+\title{Law of Quadratic Reciprocity for the Jacobi symbol}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{m, n \in \mathbb{N}} be odd. Then}
+
+##{\left(\frac{m}{n}\right) = (-1)^{\frac{m-1}{2} \cdot \frac{n-1}{2}} \left(\frac{n}{m}\right).}
+
+\p{If #{m, n} are coprime then}
+
+##{\left(\frac{m}{n}\right) \left(\frac{n}{m}\right) = (-1)^{\frac{m-1}{2} \cdot \frac{n-1}{2}}.}
+
+\proof{
+\p{If #{m, n} are not coprime then both sides are #{0}, so we can assume #{(m, n) = 1}. Write #{m = p_1 \cdots p_k}, #{n = q_1 \cdots q_l}, and let #{r} denote the number of #{p_i} which are #{3 \bmod 4}, #{s} the number of #{q_j} which are #{3 \bmod 4}. Then}
+
+##{\left(\frac{m}{n}\right) = \prod_{i=1}^k \prod_{j=1}^l \left(\frac{p_i}{q_j}\right) = (-1)^{rs} \prod_{i=1}^k \prod_{j=1}^l \left(\frac{q_j}{p_i}\right) = (-1)^{rs} \left(\frac{n}{m}\right).}
+
+\p{The sign is #{-1} only if #{r} and #{s} are both odd, i.e. only if #{m, n} are both congruent to #{3 \bmod 4}. This is what we wanted.}
+}

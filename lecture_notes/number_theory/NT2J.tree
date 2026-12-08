@@ -1,0 +1,13 @@
+\title{Dirichlet’s theorem on primes in arithmetic progressions}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let}
+
+##{\pi(X, a, N) = \#\lbrace p \in (a + N\mathbb{Z}) \cap [1, X] \mid p \text{ prime}\rbrace}
+
+\p{denote the counting function of primes congruent to #{a \bmod N}. Then}
+
+##{\pi(X, a, N) \sim \frac{1}{\phi(N)} \cdot X / \log(X) \quad \text{as } X \to \infty.}

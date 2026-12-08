@@ -1,0 +1,39 @@
+\title{Euler product}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{s = \sigma + it \in \mathbb{C}}, #{\sigma > 1}. Then}
+
+##{\zeta(s) = \prod_{p \text{ prime}} (1 - p^{-s})^{-1}.}
+
+\p{More precisely, we have}
+
+##{\lim_{X \to \infty} \prod_{\substack{p \text{ prime} \\ p \le X}} (1 - p^{-s})^{-1} = \zeta(s),}
+
+\p{and the limit is non-zero.}
+
+\proof{
+\p{Formally, this follows from the fundamental theorem of arithmetic: expanding the geometric series gives}
+
+##{\prod_{p \text{ prime}} (1 - p^{-s})^{-1} = \prod_{p \text{ prime}} (1 + p^{-s} + p^{-2s} + p^{-3s} + \cdots) \overset{?}{=} \sum_{n \ge 1} n^{-s},}
+
+\p{as every natural number appears exactly once when we expand the product. Since the product is infinite we need a more careful argument. However, it does apply to give}
+
+##{\prod_{\substack{p \text{ prime} \\ p \le X}} (1 - p^{-s})^{-1} = \sum_{k_1, \dots, k_r \ge 0} \Bigl(\prod_{i=1}^r p_i^{k_i}\Bigr)^{-s},}
+
+\p{where #{p_1, \dots, p_r} are the primes less than #{X}. The fundamental theorem of arithmetic tells us that each term #{n^{-s}} appears at most once on the right-hand side, and exactly once if #{n \le X}. Therefore we have}
+
+##{\Bigl| \zeta(s) - \prod_{\substack{p \text{ prime} \\ p \le X}} (1 - p^{-s})^{-1} \Bigr| \le \sum_{n > X} n^{-\sigma} \to 0}
+
+\p{as #{X \to \infty}. To show that #{\zeta(s) \ne 0}, we observe that}
+
+##{\prod_{\substack{p \text{ prime} \\ p \le X}} (1 - p^{-s}) \zeta(s) = \prod_{\substack{p \text{ prime} \\ p > X}} (1 - p^{-s})^{-1} = 1 + \sum_{n \in S_X} n^{-s},}
+
+\p{where #{S_X} is the set of natural numbers all of whose prime factors are greater than #{X}. Therefore we have}
+
+##{\Bigl| \prod_{\substack{p \text{ prime} \\ p \le X}} (1 - p^{-s}) \zeta(s) \Bigr| \ge 1 - \sum_{n > X} n^{-\sigma}.}
+
+\p{As #{\sum_{n > X} n^{-\sigma} \to 0} as #{X \to \infty}, we deduce that #{\zeta(s)} must be non-zero.}
+}

@@ -1,0 +1,7 @@
+\title{Primitive root}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{p} is a prime number and #{a \in \mathbb{Z}} generates #{(\mathbb{Z}/p\mathbb{Z})^\times}, we say that #{a} is a \em{primitive root modulo #{p}}.}

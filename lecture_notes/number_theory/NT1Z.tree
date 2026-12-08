@@ -1,0 +1,26 @@
+\title{Reducing a form}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider the form #{(10, 34, 29)} of discriminant #{34^2 - 40 \times 29 = -4}. We try to reduce the size of the coefficients by making unimodular transformations. We first consider the action of the matrix #{T_\lambda = \begin{pmatrix} 1 & 0 \\ \lambda & 1 \end{pmatrix}} for #{\lambda \in \mathbb{Z}}. If #{f(x, y) = ax^2 + bxy + cy^2} then we compute}
+
+##{\begin{aligned}
+(T_\lambda \cdot f)(x, y) = f(x + \lambda y, y) &= a(x + \lambda y)^2 + b(x + \lambda y)y + cy^2 \\
+&= ax^2 + (b + 2a\lambda)xy + (c + b\lambda + a\lambda^2)y^2.
+\end{aligned}}
+
+\p{Taking #{\lambda = \pm 1}, we see that we can replace #{(a, b, c)} by #{(a, b \pm 2a, c \pm b + a)}. In particular, we can make a change of variable to move #{b} into the range #{-a < b \le a}. Acting on the form #{(10, 34, 29)}, this yields}
+
+##{(10, 34, 29) \to (10, 14, 5) \to (10, -6, 1).}
+
+\p{We next consider the action of the matrix #{S = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}}. We compute}
+
+##{(S \cdot f)(x, y) = f(-y, x) = cx^2 - bxy + ay^2.}
+
+\p{So we can replace #{(a, b, c)} by #{(c, -b, a)} and ensure #{a \le c}. Acting on the form #{(10, -6, 1)} yields}
+
+##{(10, -6, 1) \to (1, 6, 10) \to (1, 4, 5) \to (1, 2, 2) \to (1, 0, 1).}
+
+\p{So the form #{10x^2 + 34xy + 29y^2} is equivalent to #{x^2 + y^2}!}

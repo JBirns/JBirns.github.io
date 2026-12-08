@@ -1,0 +1,7 @@
+\title{Fermat–Euler}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{N \in \mathbb{N}}. Then #{N = x^2 + y^2} for integers #{x, y} if and only if each prime #{p \mid N} such that #{p \equiv 3 \bmod 4} divides #{N} an even number of times.}

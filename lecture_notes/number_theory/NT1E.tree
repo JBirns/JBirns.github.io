@@ -1,0 +1,13 @@
+\title{Factoring the numerator}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{7411} and #{9283} are both prime. We have}
+
+##{\left(\frac{7411}{9283}\right) = -\left(\frac{9283}{7411}\right) = -\left(\frac{1872}{7411}\right).}
+
+\p{Now #{1872 = 2^4 \times 3^2 \times 13}, so this equals}
+
+##{-\left(\frac{13}{7411}\right) = -\left(\frac{7411}{13}\right) = -\left(\frac{1}{13}\right) = -1.}

@@ -1,0 +1,23 @@
+\title{Uniqueness of reduced forms}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Every positive definite binary quadratic form is equivalent to a unique reduced form.}
+
+\proof{
+\p{It suffices to show that if #{f = (a, b, c)} and #{g = (a', b', c')} are equivalent reduced forms, then they are equal. Since equivalent forms properly represent the same integers, we have #{a = a'}, #{c = c'}, and #{a - |b| + c = a' - |b'| + c'}, hence #{b' = \pm b}. If #{b = 0}, we’re done, so now suppose #{b \ne 0}.}
+
+\p{Suppose for contradiction that #{b' = -b}. We can assume without loss of generality that #{b > 0} and #{f = (a, b, c)}, #{g = (a, -b, c)}. If #{a = c} then #{g} is not reduced, by definition, so we can assume that #{a < c}. If #{a = b} then again #{g} is not reduced, by definition, so we can assume #{b < a} and so the sequence #{a < c < a - b + c} is strictly increasing.}
+
+\p{Let #{A} be the change of basis matrix so that #{g(x, y) = f\bigl((x, y)A\bigr)}. Then we have (using \ref{NT28})}
+
+##{g(1, 0) = a = f\bigl((1, 0)A\bigr) \Rightarrow (1, 0)A = (\pm 1, 0)}
+
+\p{and}
+
+##{g(0, 1) = c = f\bigl((0, 1)A\bigr) \Rightarrow (0, 1)A = (0, \pm 1).}
+
+\p{Since #{\det(A) = 1}, we have #{A = \pm I}, hence #{f = g}. This contradiction concludes the proof.}
+}

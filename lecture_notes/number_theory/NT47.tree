@@ -1,0 +1,11 @@
+\title{Implementing the factor base method}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{We have #{1829 = 31 \times 59}, hence #{N = (N, x + y)(N, x - y)} in this case. This does not always happen.}
+\li{To implement the factor base method, we need to factorise the integers #{\langle x_i^2 \rangle}, which might seem circular. However, if the factor base #{B} is fixed, we can carry out trial division by the (relatively small in number) members of #{B} to either show that #{\langle x_i^2 \rangle} is a #{B}-number, or discard it (without finding the complete factorisation).}
+\li{In the proof of \ref{NT43}, we used the pigeonhole principle to show that if we have generated enough #{B}-numbers relative to the size of #{B}, then there must exist a square product #{\prod_{i \in I} \langle x_i^2 \rangle = y^2} (with non-empty index set). Rather than computing every possible product and using the pigeonhole principle, it is faster in practice to use linear algebra over #{\mathbb{Z}/2\mathbb{Z}} (applied to the vectors #{\alpha_I} of exponents modulo #{2}).}
+}

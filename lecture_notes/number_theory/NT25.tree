@@ -1,0 +1,11 @@
+\title{Primes that are sums of two squares}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p} be an odd prime. Then #{p} is represented by the form #{x^2 + y^2} if and only if #{p \equiv 1 \bmod 4}.}
+
+\proof{
+\p{The necessity of the condition is obvious. If #{p \equiv 1 \bmod 4} then #{-1} is a quadratic residue modulo #{p}, so we can write #{-1 = b^2 - ap} for some #{a, b \in \mathbb{Z}}. Consider the binary quadratic form #{f = (p, 2b, a)}. Then #{f(1, 0) = p} and #{f} has discriminant #{4b^2 - 4ap = -4}. The form #{f} is equivalent to #{x^2 + y^2}, so #{x^2 + y^2} must also represent #{p} (as equivalent forms represent the same integers).}
+}

@@ -1,0 +1,24 @@
+\title{Powers of #{1 + p^k y}}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p} be an odd prime, let #{k \in \mathbb{N}}, and let #{x, y \in \mathbb{Z}}. Then:}
+
+\ol{
+\li{If #{x \equiv 1 + p^k y \bmod p^{k+1}}, then #{x^p \equiv 1 + p^{k+1} y \bmod p^{k+2}}.}
+\li{#{(1 + py)^{p^k} \equiv 1 + p^{k+1} y \bmod p^{k+2}}.}
+}
+
+\proof{
+\ol{
+\li{\p{We can write #{x = 1 + p^k y + p^{k+1} z} for some #{z \in \mathbb{Z}}. We first check that #{x^p \equiv (1 + p^k y)^p \bmod p^{k+2}}. We compute}
+##{x^p = (1 + p^k y)^p + \sum_{j=1}^p \binom{p}{j} (1 + p^k y)^{p-j} (p^{k+1} z)^j.}
+\p{If #{1 \le j \le p - 1} then #{p \mid \binom{p}{j}}, so the corresponding term is divisible by #{p^{k+2}}. On the other hand the final term #{(p^{k+1} z)^p} is divisible by #{p^{p(k+1)}}. We certainly have #{p(k+1) \ge k + 2}, so this term is divisible by #{p^{k+2}} too.}
+\p{We then compute}
+##{(1 + p^k y)^p = 1 + p^{k+1} y + \sum_{j=2}^{p-1} \binom{p}{j} p^{kj} y^j + p^{pk} y^p.}
+\p{We want to show the extra terms are divisible by #{p^{k+2}}. If #{2 \le j \le p - 1}, then #{p \mid \binom{p}{j}} so #{p^{2k+1} \mid \binom{p}{j} p^{kj}}. Since #{2k + 1 \ge k + 2}, we win in this case. Since #{p > 2}, we have #{pk \ge k + (p - 1) \ge k + 2} so #{p^{k+2} \mid p^{pk} y^p} also.}}
+\li{Apply the first part to #{1 + py} #{k} times.}
+}
+}

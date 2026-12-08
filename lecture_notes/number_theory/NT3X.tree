@@ -1,0 +1,9 @@
+\title{The strong test for #{N = 65}}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{N = 65}, #{b = 8}. Then #{N - 1 = 2^6} so #{s = 6}, #{t = 1}. We have #{8^1 = 8 \not\equiv 1 \bmod N} but #{8^2 = 64 \equiv -1 \bmod N}, so #{N = 65} is a strong pseudoprime to the base #{b = 8}.}
+
+\p{Now take #{b = 2}. Then none of #{2^1}, #{2^2}, #{2^4}, #{2^8 \equiv -4 \bmod N}, #{2^{16} \equiv 16 \bmod N}, #{2^{32} \equiv -4 \bmod N} is congruent to #{-1 \bmod N} (and #{2^1 \not\equiv 1}), so #{N} does not pass the strong test to the base #{2} and is composite.}

@@ -1,0 +1,19 @@
+\title{Analytic continuation and the functional equation (non-examinable)}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{It is a fact that the Riemann zeta function #{\zeta(s)} admits a meromorphic continuation to #{\mathbb{C}}, with a simple pole at #{s = 1} and no other poles. It also satisfies a functional equation. To state this, we need to introduce the Gamma function #{\Gamma(s)}, defined for #{s \in \mathbb{C}}. When #{\operatorname{Re}(s) > 0}, this is defined by the absolutely convergent integral}
+
+##{\Gamma(s) = \int_{t=0}^\infty e^{-t} t^s \frac{dt}{t}.}
+
+\p{Then #{\Gamma(s)} admits a meromorphic continuation to #{\mathbb{C}} with simple poles at #{s = 0, -1, -2, \dots} and no other poles, and no zeroes anywhere in #{\mathbb{C}}. The completed #{\zeta}-function is}
+
+##{\xi(s) = \pi^{-s/2} \Gamma(s/2) \zeta(s).}
+
+\p{It is meromorphic in #{\mathbb{C}}, with simple poles at #{s = 0, 1} and no other poles, and satisfies the functional equation #{\xi(s) = \xi(1 - s)}.}
+
+\p{Since #{\Gamma(s/2)} has poles at #{s = -2, -4, -6, \dots} and #{\xi(s)} is holomorphic at these points, #{\zeta(s)} must vanish at #{s = -2, -4, -6, \dots} (in order to cancel the pole). These are called the \em{trivial zeroes} of the Riemann zeta function. We have shown that #{\zeta(s)} is non-zero when #{\operatorname{Re}(s) > 1}; it follows from the functional equation that any other (‘non-trivial’) zeroes of #{\zeta(s)} must lie in the ‘critical strip’ #{\lbrace s \in \mathbb{C} \mid \operatorname{Re}(s) \in [0, 1]\rbrace }.}
+
+\p{The distribution of prime numbers is intimately tied to the location of these non-trivial zeroes. For example, the hard part of the proof of the Prime Number Theorem is showing that #{\zeta(s)} has no zeroes on the line #{\lbrace s \in \mathbb{C} \mid \operatorname{Re}(s) = 1\rbrace }. The strongest expectation is the Riemann Hypothesis below.}

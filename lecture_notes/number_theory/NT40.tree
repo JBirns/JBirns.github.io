@@ -1,0 +1,11 @@
+\title{Fermat factorisation}
+\taxon{Method}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{N} is an odd composite integer which is not a perfect square. If #{N = ab} with #{a > b > 1}, then we have}
+
+##{N = \bigl((a + b)/2\bigr)^2 - \bigl((a - b)/2\bigr)^2.}
+
+\p{Thus #{N = r^2 - s^2}, where #{s = (a - b)/2}, and #{r = (a + b)/2 > \sqrt{ab} = \sqrt{N}}. Conversely, if we can find #{r, s \in \mathbb{N}} such that #{N = r^2 - s^2}, then #{N = (r - s)(r + s)} is a factorisation of #{N} (which is non-trivial provided #{r - s > 1}). Fermat factorisation proceeds as follows: successively try #{r = \lfloor \sqrt{N} \rfloor + 1, \lfloor \sqrt{N} \rfloor + 2, \dots} and see if #{r^2 - N} is a square. If #{r^2 - N = s^2}, then #{N = (r - s)(r + s)}. We can easily check that under our conditions on #{N} (i.e. #{N} odd, composite, and not a perfect square) the first #{r \ge \lfloor \sqrt{N} \rfloor + 1} such that #{r^2 - N} is a perfect square gives a non-trivial factorisation.}

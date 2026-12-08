@@ -1,0 +1,82 @@
+\title{Quadratic reciprocity}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\strong{Quadratic residues and the Legendre symbol}}
+
+\transclude{NT13}
+
+\p{Thus #{a} is a quadratic residue if and only if its class in #{(\mathbb{Z}/p\mathbb{Z})^\times} is a square.}
+
+\transclude{NT14}
+
+\p{We study quadratic residues as (1) they are the first examples of polynomial congruences beyond the linear ones and (2) they exhibit surprising structure.}
+
+\transclude{NT15}
+
+\transclude{NT16}
+
+\transclude{NT17}
+
+\p{Note that #{0, \pm 1} are distinct modulo #{p}, so this congruence determines #{\left(\frac{a}{p}\right)}.}
+
+\transclude{NT18}
+
+\transclude{NT19}
+
+\p{\strong{Gauss’s Lemma}}
+
+\p{We next want to compute #{\left(\frac{2}{p}\right)}. We will do this using the following result. We first need to introduce some notation. If #{a \in \mathbb{Z}}, and #{p} is an odd prime, then there is a unique integer #{b} such that #{a \equiv b \bmod p} and #{-p/2 < b < p/2}. We write #{\langle a \rangle} for this integer #{b}.}
+
+\transclude{NT1A}
+
+\p{To motivate our proof, we recall one proof of Fermat’s Little Theorem: if #{(a, p) = 1} then multiplication by #{a} permutes the residue classes modulo #{p}. Therefore we have}
+
+##{(p - 1)! = \prod_{j=1}^{p-1} j \equiv \prod_{j=1}^{p-1} (aj) = a^{p-1} \prod_{j=1}^{p-1} j = a^{p-1} (p - 1)! \bmod p,}
+
+\p{and #{a^{p-1} \equiv 1 \bmod p}.}
+
+\transclude{NT1B}
+
+\p{For larger values of #{a}, it becomes more complicated. For #{a = 3}, hence #{p > 3}, we observe that}
+
+\ul{
+\li{#{0 < j < p/6 \Rightarrow 0 < 3j < p/2}, so #{\langle 3j \rangle = 3j > 0};}
+\li{#{p/6 < j < p/3 \Rightarrow p/2 < 3j < p \Rightarrow -p/2 < 3j - p < 0}, so #{\langle 3j \rangle = 3j - p < 0}; and}
+\li{#{p/3 < j < p/2 \Rightarrow p < 3j < 3p/2 \Rightarrow 0 < 3j - p < p/2}, so #{\langle 3j \rangle = 3j - p > 0}.}
+}
+
+\p{Therefore #{\mu = \#\lbrace j \in \mathbb{Z} \mid p/6 < j < p/3\rbrace }. It depends on #{p \bmod 12}; we will shortly give a different way to compute it.}
+
+\p{For a general value of #{a} with #{1 \le a \le p - 1}, we note that if #{b \in \mathbb{Z}}, then there is a unique #{c \in \mathbb{Z}} such that #{-p/2 < ab - pc < p/2}, hence #{\langle ab \rangle = ab - pc}. Therefore we have}
+
+##{\mu = \#\lbrace (b, c) \in \mathbb{Z}^2 \mid 0 < b < p/2,\; -p/2 < ab - pc < 0\rbrace .}
+
+\p{\strong{The Law of Quadratic Reciprocity}}
+
+\p{We use this last formula to prove the famous:}
+
+\transclude{NT1C}
+
+\transclude{NT1D}
+
+\transclude{NT1E}
+
+\p{\strong{The Jacobi symbol}}
+
+\p{We had to factor the numerator in order to be able to apply the Law. We can avoid this by extending the definition of the Legendre symbol.}
+
+\transclude{NT1F}
+
+\transclude{NT1G}
+
+\transclude{NT1H}
+
+\transclude{NT1I}
+
+\transclude{NT1J}
+
+\p{The advantage of the Jacobi symbol is that we can use it to compute Legendre symbols without factorising the numerator (except dividing by #{2}).}
+
+\transclude{NT1K}

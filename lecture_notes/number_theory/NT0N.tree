@@ -1,0 +1,11 @@
+\title{#{\phi} is multiplicative}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Extend #{\phi} to a function #{\phi : \mathbb{N} \to \mathbb{C}} by setting #{\phi(1) = 1}. Then #{\phi} is multiplicative.}
+
+\proof{
+\p{This follows from \ref{NT0L} as if #{m > 1} then #{\phi(m)} is the cardinality of #{(\mathbb{Z}/m\mathbb{Z})^\times}, by definition.}
+}

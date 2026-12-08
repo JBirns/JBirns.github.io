@@ -1,0 +1,7 @@
+\title{Discriminant}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The \em{discriminant} of a binary quadratic form #{f(x, y) = ax^2 + bxy + cy^2} is #{\operatorname{disc} f = b^2 - 4ac}.}

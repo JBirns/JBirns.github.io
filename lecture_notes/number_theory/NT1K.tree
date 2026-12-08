@@ -1,0 +1,10 @@
+\title{Computing with the Jacobi symbol}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+##{\begin{aligned}
+\left(\frac{33}{73}\right) &= \left(\frac{73}{33}\right) = \left(\frac{7}{33}\right) = \left(\frac{33}{7}\right) = \left(\frac{5}{7}\right) = \left(\frac{2}{5}\right) = -1, \\
+\left(\frac{66}{73}\right) &= \left(\frac{2}{73}\right) \left(\frac{33}{73}\right) = -\left(\frac{2}{73}\right) = -1.
+\end{aligned}}

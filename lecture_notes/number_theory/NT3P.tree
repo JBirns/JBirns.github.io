@@ -1,0 +1,11 @@
+\title{A composite passing Fermat’s test}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We consider #{N = 91}, #{a = 3}. We compute}
+
+##{3^{90} \equiv 1 \bmod N,}
+
+\p{but #{N = 7 \times 13} is not prime. The necessary condition #{a^{N-1} \equiv 1 \bmod N} is not sufficient!}

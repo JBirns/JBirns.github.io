@@ -1,0 +1,32 @@
+\title{Convergents are best approximations}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\theta \in \mathbb{R}} be irrational, and let #{p \in \mathbb{Z}}, #{q \in \mathbb{N}}. Then:}
+
+\ol{
+\li{If #{q < q_{n+1}} then #{|q\theta - p| \ge |q_n \theta - p_n|}.}
+\li{If #{|\theta - p/q| < |\theta - p_n/q_n|} then #{q > q_n}.}
+}
+
+\proof{
+\p{(1) #{\Rightarrow} (2): If #{q \le q_n < q_{n+1}} then}
+
+##{|\theta - p/q| = \frac1q |q\theta - p| \ge \frac{1}{q_n} |q_n \theta - p_n| = |\theta - p_n/q_n|.}
+
+\p{(1): There is a unique pair #{(u, v) \in \mathbb{Z}^2} such that}
+
+##{\begin{pmatrix} p_n & p_{n+1} \\ q_n & q_{n+1} \end{pmatrix} \begin{pmatrix} u \\ v \end{pmatrix} = \begin{pmatrix} p \\ q \end{pmatrix}.}
+
+\p{Indeed, the determinant of the matrix on the left is #{p_n q_{n+1} - q_n p_{n+1} = (-1)^{n+1}}. With this choice of #{(u, v)}, we have}
+
+##{q\theta - p = u(q_n \theta - p_n) + v(q_{n+1} \theta - p_{n+1}).}
+
+\p{If #{v = 0} then #{|u| \ge 1} and the result follows immediately, so we can assume that #{v \ne 0}. As #{0 < q < q_{n+1}} and #{q = u q_n + v q_{n+1}}, we see that #{u, v} must have opposite signs (and in particular, #{u \ne 0}). We also know that #{q_n \theta - p_n} and #{q_{n+1} \theta - p_{n+1}} have opposite signs (as we know #{\theta} lies between the two distinct rational numbers #{p_n/q_n} and #{p_{n+1}/q_{n+1}}). Therefore #{u(q_n \theta - p_n)} and #{v(q_{n+1} \theta - p_{n+1})} have the same sign, and}
+
+##{|q\theta - p| = |u(q_n \theta - p_n)| + |v(q_{n+1} \theta - p_{n+1})| \ge |q_n \theta - p_n|,}
+
+\p{as #{u} is a non-zero integer.}
+}

@@ -1,0 +1,7 @@
+\title{A primitive root modulo powers of 7}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We saw that #{3} is a primitive root modulo #{7}. Does it generate #{(\mathbb{Z}/7^k\mathbb{Z})^\times} for all #{k \ge 1}? We need to compute #{3^6 \bmod 7^2}. In fact, #{3^6 \equiv -6 \not\equiv 1 \bmod 7^2}, so #{3} is a generator for all #{k \ge 1}.}
