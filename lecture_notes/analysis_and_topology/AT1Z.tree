@@ -1,0 +1,7 @@
+\title{Homeomorphism}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X, d)} and #{(Y, e)} be metric spaces. Let #{f : X \to Y}. We say #{f} is a \em{homeomorphism} and that #{X, Y} are \em{homeomorphic} if #{f} is a continuous bijection with a continuous inverse.}

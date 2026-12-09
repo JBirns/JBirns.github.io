@@ -1,0 +1,9 @@
+\title{Continuity on #{\mathbb{R}^2}}
+\taxon{Food for thought}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{What about continuity? Let #{f : \mathbb{R}^2 \to \mathbb{R}}. What does it mean for #{f} to be continuous? (A simple modification of the definition for functions #{\mathbb{R} \to \mathbb{R}}.)}
+
+\p{What can we do with it? A big theorem in IA: if #{f} is a continuous function on a closed bounded interval then #{f} is bounded and attains its bounds. That was for #{\mathbb{R} \to \mathbb{R}}; is there a similar theorem for #{\mathbb{R}^2 \to \mathbb{R}}? What do we need to replace ‘closed bounded interval’ with? We proved the IA theorem using BWT. Why did it work? Why did we need a closed bounded interval to make it work? What can we do in #{\mathbb{R}^2}?}

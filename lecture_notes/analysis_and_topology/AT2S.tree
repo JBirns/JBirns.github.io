@@ -1,0 +1,11 @@
+\title{Limits in Hausdorff spaces}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Limits of convergent sequences in Hausdorff spaces are unique.}
+
+\proof{
+\p{Let #{X} be Hausdorff, let #{a, b \in X}, and let #{(x_n)} be a sequence in #{X} with #{x_n \to a} and #{x_n \to b}. Suppose #{a \ne b}. Take open #{G, H} with #{a \in G}, #{b \in H} and #{G \cap H = \emptyset}. Now #{G} is a neighbourhood of #{a}, so there is some #{N_1} s.t. #{\forall n \ge N_1}, #{x_n \in G}. Similarly #{\exists N_2} s.t. #{\forall n \ge N_2}, #{x_n \in H}. Take #{N = \max(N_1, N_2)}. Then #{x_N \in G \cap H = \emptyset}, a contradiction. Hence #{a = b}.}
+}

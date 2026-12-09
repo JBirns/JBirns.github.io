@@ -1,0 +1,7 @@
+\title{Working upstairs}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{This is what makes quotients useful. E.g. recall the torus #{T = \mathbb{R}^2/{\sim}} for an appropriate relation #{\sim}. Hopefully #{T} is homeomorphic to a genuine torus as a surface in #{\mathbb{R}^3}. #{T} is nasty, #{\mathbb{R}^2} is nice. So always work ‘upstairs’ in #{\mathbb{R}^2} rather than ‘downstairs’ in #{T}: e.g. if you want to think about a continuous function on #{T}, instead think about an appropriate continuous function on #{\mathbb{R}^2} respecting #{\sim}.}

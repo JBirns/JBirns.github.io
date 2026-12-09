@@ -1,0 +1,31 @@
+\title{The topologist’s sine curve}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let}
+
+##{A = \lbrace (0, y) : -1 \le y \le 1\rbrace , \qquad B = \lbrace (x, \sin(1/x)) : 0 < x \le 1\rbrace ,}
+
+\p{and let #{X = A \cup B \subset \mathbb{R}^2}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[xscale=4, yscale=1]
+\draw[->] (-0.1, 0) -- (1.1, 0);
+\draw[thick] (0, -1) -- (0, 1);
+\draw[domain=0.03:1, samples=600, smooth] plot (\x, {sin(1/\x r)});
+\end{tikzpicture}}
+
+\p{\em{#{X} is connected.} Clearly #{A} and #{B} are connected (since both are path-connected). Suppose #{U, V} disconnect #{X} in #{\mathbb{R}^2}. Then without loss of generality #{A \subset U}, #{B \subset V}. So #{(0, 0) \in A \subset U}. #{U} is open, so we have some #{\delta > 0} s.t. #{B_\delta((0, 0)) \subset U}. Pick #{n} s.t. #{\frac{1}{2n\pi} < \delta}. Then #{(\frac{1}{2n\pi}, 0) \in U \cap B}, a contradiction.}
+
+\p{\em{But #{X} is not path-connected.} Suppose #{\phi} is a path from #{(0, 0)} to #{(1, \sin 1)} in #{X}. Write #{\phi_1, \phi_2} for the coordinates of #{\phi}. Let #{\sigma = \sup\lbrace t \in [0, 1] : \phi_1(t) = 0\rbrace } and let #{y = \phi_2(\sigma)}. Then, as #{\phi} is continuous, #{\phi(\sigma) = (0, y)}, and #{\sigma < 1}.}
+
+\p{Choose #{\delta > 0} s.t. #{|\sigma - t| < \delta \Rightarrow \Vert \phi(\sigma) - \phi(t)\Vert  < 1}. Without loss of generality #{\delta < 1 - \sigma}.}
+
+\p{By definition of #{\sigma}, #{\phi_1(\sigma + \frac\delta2) = x > 0}. Choose #{w \in (0, x)} s.t. #{|\sin\frac1w - y| \ge 1}.}
+
+\p{Then by the IVT there is some #{t \in (\sigma, \sigma + \frac\delta2)} s.t. #{\phi_1(t) = w}. Then #{|\sigma - t| < \delta} but}
+
+##{\Vert \phi(\sigma) - \phi(t)\Vert  \ge |\phi_2(\sigma) - \phi_2(t)| = \left|\sin\tfrac1w - y\right| \ge 1,}
+
+\p{a contradiction.}

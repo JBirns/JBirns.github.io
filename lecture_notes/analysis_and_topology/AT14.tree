@@ -1,0 +1,15 @@
+\title{Metric space}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A \em{metric space} is a set #{X} endowed with a \em{metric} #{d}, i.e. a function #{d : X^2 \to \mathbb{R}} satisfying:}
+
+\ol{
+\li{#{d(x, y) \ge 0} #{\forall x, y \in X}, with equality iff #{x = y};}
+\li{#{d(x, y) = d(y, x)} #{\forall x, y \in X};}
+\li{#{d(x, z) \le d(x, y) + d(y, z)} #{\forall x, y, z \in X}.}
+}
+
+\p{We could define a metric space as an ordered pair #{(X, d)}. If it is obvious what #{d} is, we sometimes write “the metric space #{X}…”.}

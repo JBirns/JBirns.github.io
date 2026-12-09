@@ -1,0 +1,7 @@
+\title{Compactness}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a metric space. An \em{open cover} of #{X} is a collection #{\mathcal{C}} of open subsets of #{X} s.t. #{X = \bigcup_{G \in \mathcal{C}} G}. A \em{subcover} of #{\mathcal{C}} is an open cover #{\mathcal{B}} of #{X} with #{\mathcal{B} \subset \mathcal{C}}. We say #{X} is \em{compact} if every open cover of #{X} has a finite subcover.}

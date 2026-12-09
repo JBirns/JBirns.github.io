@@ -1,0 +1,7 @@
+\title{Subspace topology}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X, \tau)} be a topological space and let #{Y \subset X}. The \em{subspace topology} on #{Y} is #{\sigma = \lbrace G \cap Y : G \in \tau\rbrace }.}

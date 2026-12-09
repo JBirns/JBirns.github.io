@@ -1,0 +1,15 @@
+\title{Uniform limits and differentiation}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f_n : (u, v) \to \mathbb{R}} (#{n \ge 1}) with #{f_n \to f : (u, v) \to \mathbb{R}} pointwise. Suppose further each #{f_n} is continuously differentiable and that #{f_n' \to g : (u, v) \to \mathbb{R}} uniformly. Then #{f} is differentiable with #{f' = g}.}
+
+\proof{
+\p{Fix #{a \in (u, v)}. Let #{x \in (u, v)}. By the FTC we have #{f_n'} is integrable over #{[a, x]} and #{\int_a^x f_n' = f_n(x) - f_n(a)}. But #{f_n' \to g} uniformly. So by \ref{AT0I}, #{g} is integrable over #{[a, x]} and}
+
+##{\int_a^x g = \lim_{n \to \infty} \int_a^x f_n' = \lim_{n \to \infty} \bigl(f_n(x) - f_n(a)\bigr) = f(x) - f(a).}
+
+\p{So we have shown that #{\forall x \in (u, v)}, #{f(x) = f(a) + \int_a^x g}. By \ref{AT0G}, #{g} is continuous, so by the FTC #{f} is differentiable with #{f' = g}.}
+}

@@ -1,0 +1,37 @@
+\title{Examples of metric spaces}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{X = \mathbb{R}}, #{d(x, y) = |x - y|}: “the usual metric on #{\mathbb{R}}”.}
+\li{#{X = \mathbb{R}^n} with the Euclidean metric #{d(x, y) = \Vert x - y\Vert  = \sqrt{\sum_{i=1}^n (x_i - y_i)^2}}.}
+\li{\p{Uniform convergence of functions doesn’t quite work: we want to define #{d(f, g) = \sup |f - g|}, but this might not exist if #{f - g} is unbounded. However, we can do something with appropriate sets of functions. Let #{Y \subset \mathbb{R}}. Take #{X = B(Y) = \lbrace f : Y \to \mathbb{R} \mid f \text{ bounded}\rbrace } with the \em{uniform metric}}
+##{d(f, g) = \sup_{x \in Y} |f(x) - g(x)|.}
+\p{Check the triangle inequality: let #{f, g, h \in B(Y)}. Let #{x \in Y}. Then}
+##{|f(x) - h(x)| \le |f(x) - g(x)| + |g(x) - h(x)| \le d(f, g) + d(g, h)}
+\p{by the regular triangle inequality and the definition of #{d}. Taking the sup over all #{x \in Y} we get #{d(f, h) \le d(f, g) + d(g, h)}.}}
+\li{\em{Subspaces of #{\mathbb{R}}}: any of #{\mathbb{Q}, \mathbb{Z}, \mathbb{N}, [0, 1], \dots} with the usual metric #{d(x, y) = |x - y|} (see the remark below).}
+\li{Recall that a continuous function on a closed bounded interval is bounded. Define #{C([a, b]) = \lbrace f : [a, b] \to \mathbb{R} \mid f \text{ continuous}\rbrace }. Then #{C([a, b])} is a metric space with the uniform metric #{d(f, g) = \sup_{x \in [a, b]} |f(x) - g(x)|}.}
+\li{The empty metric space #{X = \emptyset}, with the empty metric.}
+}
+
+\p{We could also define different metrics on the same set.}
+
+\ul{
+\li{\strong{(7)} The #{\ell_1} metric on #{\mathbb{R}^n}: #{d(x, y) = \sum_{i=1}^n |x_i - y_i|}.}
+\li{\strong{(8)} The #{\ell_\infty} metric on #{\mathbb{R}^n}: #{d(x, y) = \max_i |x_i - y_i|}. (The proof of the triangle inequality is very similar to example (3).)}
+\li{\strong{(9)} On #{C([a, b])} we can define the #{L_1} metric: #{d(f, g) = \int_a^b |f - g|}.}
+\li{\p{\strong{(10)} #{X = \mathbb{C}} with}
+##{d(z, w) = \begin{cases} 0 & \text{if } z = w, \\ |z| + |w| & \text{if } z \ne w. \end{cases}}
+\p{Triangle inequality: we need #{d(u, w) \le d(u, v) + d(v, w)}. If #{u = w}, the left-hand side is #{0}. If #{u = v} or #{v = w} then LHS #{=} RHS. If #{u, v, w} are distinct, LHS #{= |u| + |w|} and RHS #{= |u| + |w| + 2|v| \ge} LHS. This is the \em{British Rail metric} (or SNCF metric): “the distance when you have to travel via the origin” (London/Paris).}}
+\li{\p{\strong{(11)} Let #{X} be any set. Define a metric #{d} on #{X} by}
+##{d(x, y) = \begin{cases} 0 & x = y, \\ 1 & x \ne y. \end{cases}}
+\p{It is easy to check this works. This is called the \em{discrete metric} on #{X}.}}
+\li{\p{\strong{(12)} Let #{X = \mathbb{Z}}, and let #{p} be a prime. The \em{#{p}-adic metric} on #{\mathbb{Z}} is the metric #{d} defined by}
+##{d(x, y) = \begin{cases} 0 & x = y, \\ p^{-a} & \text{if } x \ne y \text{ and } x - y = p^a m \text{ with } p \nmid m. \end{cases}}
+\p{“Two numbers are close if the difference is divisible by a large power of #{p}.” Triangle inequality: #{d(x, z) \le d(x, y) + d(y, z)}? This is easy if any two of #{x, y, z} are the same. Assume #{x, y, z} are distinct. Let #{x - y = p^a m} and #{y - z = p^b n} where #{p \nmid m} and #{p \nmid n}, and without loss of generality #{a \le b}. So #{d(x, y) = p^{-a}} and #{d(y, z) = p^{-b}}. Now}
+##{x - z = (x - y) + (y - z) = p^a m + p^b n = p^a(m + p^{b-a} n),}
+\p{where #{m + p^{b-a}n} is an integer. So #{p^a \mid (x - z)} and #{d(x, z) \le p^{-a}}. But #{d(x, y) + d(y, z) \ge d(x, y) = p^{-a}}.}}
+}

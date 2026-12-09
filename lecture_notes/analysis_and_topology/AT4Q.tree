@@ -1,0 +1,35 @@
+\title{Symmetry of mixed partial derivatives}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f : \mathbb{R}^n \to \mathbb{R}^m}, #{a \in \mathbb{R}^n} and #{\varepsilon > 0}. Suppose #{D_i D_j f} and #{D_j D_i f} exist on #{B_\varepsilon(a)} and are continuous at #{a}. Then #{D_i D_j f(a) = D_j D_i f(a)}.}
+
+\proof{
+\p{Without loss of generality:}
+
+\ul{
+\li{#{m = 1}, as we can just think about individual components of #{f};}
+\li{#{n = 2}, as we can keep any other coordinates fixed. So #{a = (x, y)};}
+\li{#{i = 1}, #{j = 2}.}
+}
+
+\p{Let}
+
+##{\Delta_h = f(x + h, y + h) - f(x, y + h) - f(x + h, y) + f(x, y) = g(y + h) - g(y),}
+
+\p{where #{g(t) = f(x + h, t) - f(x, t)}. Let #{0 < |h| < \frac{\varepsilon}{2}}. Then}
+
+##{\begin{aligned}
+\Delta_h &= h g'(y + \theta_h h) && \text{for some } \theta_h \in (0, 1) \text{ by the MVT} \\
+&= h \left( D_2 f(x + h, y + \theta_h h) - D_2 f(x, y + \theta_h h) \right) \\
+&= h^2 D_1 D_2 f(x + \phi_h h, y + \theta_h h) && \text{for some } \phi_h \in (0, 1) \text{ by the MVT}.
+\end{aligned}}
+
+\p{Similarly (expanding in the other order) #{\Delta_h = h^2 D_2 D_1 f(x + \xi_h h, y + \zeta_h h)} for some #{\xi_h, \zeta_h \in (0, 1)}. Hence}
+
+##{D_1 D_2 f(x + \phi_h h, y + \theta_h h) = D_2 D_1 f(x + \xi_h h, y + \zeta_h h).}
+
+\p{So let #{h \to 0} and use continuity of #{D_1 D_2 f}, #{D_2 D_1 f} at #{(x, y)}: #{D_2 D_1 f(x, y) = D_1 D_2 f(x, y)}.}
+}

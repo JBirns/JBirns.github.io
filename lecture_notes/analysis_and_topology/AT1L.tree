@@ -1,0 +1,7 @@
+\title{Closed subset (sequential)}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X, d)} be a metric space and #{Y \subset X}. We say #{Y} is \em{closed} if whenever #{(x_n)} is a sequence in #{Y} with #{x_n \to x \in X}, then #{x \in Y}.}

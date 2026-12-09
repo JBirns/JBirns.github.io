@@ -1,0 +1,19 @@
+\title{Derivative vanishes at local extrema}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f : \mathbb{R}^n \to \mathbb{R}} and let #{a} be a local maximum or minimum for #{f}. Suppose #{f} is differentiable at #{a}. Then #{Df|_a} is the zero map.}
+
+\proof{
+\p{Let #{u \in \mathbb{R}^n}. For #{\lambda \ne 0} in #{\mathbb{R}},}
+
+##{\frac{f(a + \lambda u) - f(a)}{\lambda} = \frac{Df|_a(\lambda u) + o(\lambda)}{\lambda} \to Df|_a(u) \quad \text{as } \lambda \to 0.}
+
+\p{Assume without loss of generality #{a} is a local maximum (otherwise consider #{f \mapsto -f}). Then, for #{\lambda} small,}
+
+##{\frac{f(a + \lambda u) - f(a)}{\lambda} \begin{cases} \ge 0 & \text{if } \lambda < 0, \\ \le 0 & \text{if } \lambda > 0. \end{cases}}
+
+\p{Hence #{Df|_a(u) = 0}.}
+}

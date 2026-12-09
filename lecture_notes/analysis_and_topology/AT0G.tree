@@ -1,0 +1,15 @@
+\title{Uniform limits of continuous functions}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \subset \mathbb{R}}, #{f_n : X \to \mathbb{R}} be continuous (#{n \ge 1}) and let #{f_n \to f : X \to \mathbb{R}} uniformly. Then #{f} is continuous.}
+
+\proof{
+\p{Let #{x \in X}. Let #{\varepsilon > 0}. As #{f_n \to f} uniformly, we can find #{N} s.t. #{\forall n \ge N} #{\forall y \in X}, #{|f_n(y) - f(y)| < \varepsilon}. In particular, #{\forall y \in X}, #{|f_N(y) - f(y)| < \varepsilon}. As #{f_N} is continuous, we can find #{\delta > 0} s.t. #{\forall y \in X}, #{|y - x| < \delta \Rightarrow |f_N(y) - f_N(x)| < \varepsilon}. Now let #{y \in X} with #{|y - x| < \delta}. Then}
+
+##{|f(y) - f(x)| \le |f(y) - f_N(y)| + |f_N(y) - f_N(x)| + |f_N(x) - f(x)| < \varepsilon + \varepsilon + \varepsilon = 3\varepsilon.}
+
+\p{But #{3\varepsilon} can be made arbitrarily small by making #{\varepsilon} arbitrarily small. Hence #{f} is continuous.}
+}

@@ -1,0 +1,7 @@
+\title{Connected component}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a topological space. A \em{connected component} of #{X} is a maximal connected subset #{A} of #{X}: that is to say, #{A} is connected but if #{A \subset B \subset X} with #{B} connected then #{A = B}.}

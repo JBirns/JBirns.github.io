@@ -1,0 +1,7 @@
+\title{Uniformly continuous implies continuous}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Clearly if #{f} is uniformly continuous then #{f} is continuous.}

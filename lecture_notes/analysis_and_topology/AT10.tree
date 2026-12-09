@@ -1,0 +1,17 @@
+\title{Continuous on closed bounded implies uniformly continuous}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A continuous real-valued function on a closed bounded interval is uniformly continuous.}
+
+\proof{
+\p{Let #{f : [a, b] \to \mathbb{R}} and suppose #{f} is continuous but not uniformly continuous. Then we can find an #{\varepsilon > 0} s.t. #{\forall \delta > 0}, #{\exists x, y \in [a, b]} with #{|x - y| < \delta} but #{|f(x) - f(y)| \ge \varepsilon}. In particular, taking #{\delta = \frac1n} for #{n = 1, 2, 3, \dots} we can find sequences #{(x_n), (y_n)} in #{[a, b]} with, for each #{n}, #{|x_n - y_n| < \frac1n} but #{|f(x_n) - f(y_n)| \ge \varepsilon}. The sequence #{(x_n)} is bounded so by BWT it has a convergent subsequence #{x_{n_j} \to x}, say. And #{[a, b]} is a closed interval so #{x \in [a, b]}. Then #{x_{n_j} - y_{n_j} \to 0} so also #{y_{n_j} \to x}.}
+
+\p{But #{f} is continuous at #{x}, so #{\exists \delta > 0} s.t. #{\forall y \in [a, b]}, #{|y - x| < \delta \Rightarrow |f(y) - f(x)| < \frac\varepsilon2}. Take such a #{\delta}. As #{x_{n_j} \to x} we can find #{J_1} s.t. #{j \ge J_1 \Rightarrow |x_{n_j} - x| < \delta}. Similarly we can find a #{J_2} s.t. #{j \ge J_2 \Rightarrow |y_{n_j} - x| < \delta}. Now let #{j = \max\lbrace J_1, J_2\rbrace }. Then #{|x_{n_j} - x| < \delta} and #{|y_{n_j} - x| < \delta}, so we have #{|f(x_{n_j}) - f(x)| < \frac\varepsilon2} and #{|f(y_{n_j}) - f(x)| < \frac\varepsilon2}. Then}
+
+##{|f(x_{n_j}) - f(y_{n_j})| \le |f(x_{n_j}) - f(x)| + |f(x) - f(y_{n_j})| < \varepsilon,}
+
+\p{a contradiction.}
+}

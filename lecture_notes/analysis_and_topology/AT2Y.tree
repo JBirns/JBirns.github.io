@@ -1,0 +1,13 @@
+\title{Compatibility with metric subspaces}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X, d)} be a metric space with topology #{\tau} induced by #{d}. Let #{Y} be a subspace of the metric space #{X}. Then #{Y} has the subspace topology.}
+
+\proof{
+\p{Let #{\sigma} be the topology on #{Y} induced by the metric #{d|_{Y^2}}. Suppose #{G \in \tau}. Let #{y \in G \cap Y}. As #{y \in G} and #{G} is open in #{X} we can find #{\delta > 0} s.t. #{\forall x \in X}, #{d(x, y) < \delta \Rightarrow x \in G}. Then #{\forall x \in Y}, #{d(x, y) < \delta \Rightarrow x \in G \cap Y}. So #{G \cap Y} is a neighbourhood of #{y}. So #{G \cap Y \in \sigma}.}
+
+\p{Conversely, suppose #{H \in \sigma}. For each #{y \in H} we can find #{\delta_y > 0} s.t. #{\forall x \in Y}, #{d(x, y) < \delta_y \Rightarrow x \in H}. Consider the open balls #{B_{\delta_y}(y) = \lbrace x \in X : d(x, y) < \delta_y\rbrace } (#{y \in H}). Each #{B_{\delta_y}(y)} is open, for each #{y \in H}, #{y \in B_{\delta_y}(y)}, and #{B_{\delta_y}(y) \cap Y \subset H}. Let #{G = \bigcup_{y \in H} B_{\delta_y}(y)}. Then #{G} is open (a union of open sets) and #{G \cap Y = H}. That is, we’ve found #{G \in \tau} s.t. #{G \cap Y = H}.}
+}

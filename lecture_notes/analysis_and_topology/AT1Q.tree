@@ -1,0 +1,17 @@
+\title{The contraction mapping theorem}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X, d)} be a complete, non-empty metric space and #{f : X \to X} a contraction. Then #{f} has a unique fixed point.}
+
+\proof{
+\p{Let #{\lambda \in \lbrack 0, 1\rparen } satisfy #{\forall x, y \in X}, #{d(f(x), f(y)) \le \lambda d(x, y)}. Let #{x_0 \in X} and #{x_n = f(x_{n-1})} for #{n \ge 1}. Let #{\Delta = d(x_0, x_1)}. Then, by induction, #{d(x_n, x_{n+1}) \le \lambda^n \Delta} #{\forall n}. Now suppose #{N \le m < n}. Then}
+
+##{d(x_m, x_n) \le \sum_{i=m+1}^{n} d(x_{i-1}, x_i) \le \sum_{i=m}^{n-1} \lambda^i \Delta \le \sum_{i=N}^\infty \lambda^i \Delta = \frac{\lambda^N \Delta}{1 - \lambda} \to 0 \quad \text{as } N \to \infty.}
+
+\p{So #{\forall \varepsilon > 0}, #{\exists N} s.t. #{\forall m, n \ge N}, #{d(x_m, x_n) < \varepsilon} (i.e. take #{N} s.t. #{\frac{\lambda^N \Delta}{1 - \lambda} < \varepsilon}). Thus #{(x_n)} is Cauchy, so by completeness, say #{x_n \to x \in X}. But also #{x_n = f(x_{n-1}) \to f(x)} as #{f} is continuous (see the remarks below). So by uniqueness of limits, #{f(x) = x}.}
+
+\p{Suppose also #{f(y) = y} for some #{y \in X}. Then #{d(x, y) = d(f(x), f(y)) \le \lambda d(x, y)} with #{\lambda < 1}. So #{d(x, y) = 0}, i.e. #{x = y}.}
+}

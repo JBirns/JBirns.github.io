@@ -1,0 +1,13 @@
+\title{Topological space}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A \em{topological space} is a set #{X} endowed with a \em{topology} #{\tau}, that is a subset #{\tau \subset \mathcal{P}(X)} satisfying:}
+
+\ol{
+\li{#{\emptyset \in \tau}, #{X \in \tau};}
+\li{if #{\sigma \subset \tau}, then #{\bigcup_{G \in \sigma} G \in \tau};}
+\li{if #{G_1, \dots, G_n \in \tau}, then #{\bigcap_{i=1}^n G_i \in \tau}.}
+}

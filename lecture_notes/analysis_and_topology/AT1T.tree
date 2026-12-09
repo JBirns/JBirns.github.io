@@ -1,0 +1,7 @@
+\title{Bounded metric space}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a metric space. We say #{X} is \em{bounded} if #{\exists M \in \mathbb{R}} #{\forall x, y \in X} s.t. #{d(x, y) \le M}.}

@@ -1,0 +1,11 @@
+\title{Composition of continuous functions}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(W, c)}, #{(X, d)}, #{(Y, e)} be metric spaces, let #{f : W \to X}, #{g : X \to Y} and let #{a \in W}. Suppose #{f} is continuous at #{a} and #{g} is continuous at #{f(a)}. Then #{g \circ f} is continuous at #{a}.}
+
+\proof{
+\p{Let #{(x_n)} be a sequence in #{W} with #{x_n \to a}. Then by \ref{AT1C}, #{f(x_n) \to f(a)} and so also #{g(f(x_n)) \to g(f(a))}. So by \ref{AT1C} #{g \circ f} is continuous at #{a}.}
+}

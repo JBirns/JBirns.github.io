@@ -1,0 +1,9 @@
+\title{Uniform convergence}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \subset \mathbb{R}}, #{f_n : X \to \mathbb{R}} (#{n \ge 1}), #{f : X \to \mathbb{R}}. We say that #{(f_n)} \em{converges uniformly} to #{f} and write #{f_n \to f} uniformly if}
+
+##{\forall \varepsilon > 0\; \exists N\; \forall x \in X\; \forall n \ge N,\; |f_n(x) - f(x)| < \varepsilon.}

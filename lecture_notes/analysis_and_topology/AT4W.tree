@@ -1,0 +1,7 @@
+\title{Local maximum and minimum}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f : \mathbb{R}^n \to \mathbb{R}} and #{a \in \mathbb{R}^n}. We say #{a} is a \em{local maximum} (\em{minimum}) for #{f} if there is some #{\delta > 0} s.t. #{\forall x \in B_\delta(a)} we have #{f(x) \le f(a)} (#{f(x) \ge f(a)}).}

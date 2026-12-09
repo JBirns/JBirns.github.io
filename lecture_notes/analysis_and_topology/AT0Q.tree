@@ -1,0 +1,7 @@
+\title{Uniform convergence of a series}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f_n : X \to \mathbb{R}} (#{X \subset \mathbb{R}}) for each #{n \ge 0}. We say the series #{\sum_{n=0}^\infty f_n} \em{converges uniformly} if the sequence of partial sums #{(F_n)} does, where #{F_N = \sum_{m=0}^N f_m}.}

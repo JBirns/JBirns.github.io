@@ -1,0 +1,12 @@
+\title{Quotients of #{\mathbb{R}}}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{Take #{\mathbb{R}} with the usual topology and #{x \sim y} iff #{x - y \in \mathbb{Z}}. Then #{\mathbb{R}/{\sim}} ‘is’ #{S^1}, the unit circle (a subspace of #{\mathbb{R}^2} with the Euclidean topology). Here ‘is’ means ‘is homeomorphic to’ (proof later).}
+\li{As above but now #{x \sim y} iff #{x - y \in \mathbb{Q}}. What is the quotient topology on #{\mathbb{R}/{\sim}}? Suppose #{G \subset \mathbb{R}/{\sim}} is open, #{G \ne \emptyset}. Then #{q^{-1}(G) \subset \mathbb{R}} is open and non-empty. So it contains some interval #{(a, b) \subset q^{-1}(G)} with #{a \ne b}. Now take any #{x \in \mathbb{R}}. Then #{\exists y \in (a, b)} with #{x - y \in \mathbb{Q}}, i.e. #{x \sim y}. Then #{q(x) = [x]_\sim = [y]_\sim \in G}. Hence #{G = \mathbb{R}/{\sim}}. So the quotient topology on #{\mathbb{R}/{\sim}} is the indiscrete topology.}
+}
+
+\p{So: quotients of metrizable spaces need not be metrizable, and quotients of Hausdorff spaces need not be Hausdorff.}

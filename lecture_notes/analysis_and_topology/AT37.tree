@@ -1,0 +1,16 @@
+\title{Closed and compact subsets}
+\taxon{Lemma}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{A closed subset of a compact space is compact.}
+\li{A compact subset of a Hausdorff space is closed.}
+}
+
+\proof{
+\p{(1) Let #{X} be a compact topological space and let #{F \subset X} be closed. Let #{\mathcal{C}} be an open cover of #{F} in #{X}. Then #{X \setminus F} is open, so #{\mathcal{C}' = \mathcal{C} \cup \lbrace X \setminus F\rbrace } is an open cover of #{X}. #{X} is compact so #{\mathcal{C}'} has a finite subcover #{\mathcal{D}'}. Let #{\mathcal{D} = \mathcal{D}' \setminus \lbrace X \setminus F\rbrace } if #{X \setminus F \in \mathcal{D}'} and #{\mathcal{D} = \mathcal{D}'} otherwise. Then #{\mathcal{D}} is a finite subcover of #{\mathcal{C}}. So #{F} is compact.}
+
+\p{(2) Let #{X} be a Hausdorff space and let #{K \subset X} be compact. We want to show #{K} is closed, i.e. #{X \setminus K} is open, i.e. #{X \setminus K} is a neighbourhood of each of its points. Let #{y \in X \setminus K}. Given #{x \in K}, #{x \ne y}, so as #{X} is Hausdorff, we can find disjoint open #{U_x, V_x \subset X} with #{x \in U_x} and #{y \in V_x}. Then #{\lbrace U_x \mid x \in K\rbrace } is an open cover of #{K} in #{X}, so it has a finite subcover #{\lbrace U_{x_1}, U_{x_2}, \dots, U_{x_n}\rbrace }. Let #{U = \bigcup_{i=1}^n U_{x_i}} and #{V = \bigcap_{i=1}^n V_{x_i}}. We have #{U, V} open, #{K \subset U}, #{y \in V} and #{U \cap V = \emptyset}. In particular, we have found an open set #{V} s.t. #{y \in V \subset X \setminus K}. So #{X \setminus K} is a neighbourhood of each of its points, so it’s open, so #{K} is closed.}
+}

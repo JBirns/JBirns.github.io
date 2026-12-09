@@ -1,0 +1,19 @@
+\title{Local uniform convergence of power series}
+\taxon{Lemma}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\sum a_n x^n} be a real power series with radius of convergence #{R > 0}. Let #{0 < r < R}. Then #{\sum a_n x^n} converges uniformly on #{(-r, r)}.}
+
+\proof{
+\p{Define #{f, f_m : (-r, r) \to \mathbb{R}} by #{f(x) = \sum_{n=0}^\infty a_n x^n} and #{f_m(x) = \sum_{n=0}^m a_n x^n}. Recall that #{\sum a_n x^n} converges absolutely for all #{x} with #{|x| < R}. Let #{x \in (-r, r)}. Then}
+
+##{|f(x) - f_m(x)| = \Bigl| \sum_{n=m+1}^\infty a_n x^n \Bigr| \le \sum_{n=m+1}^\infty |a_n| |x|^n \le \sum_{n=m+1}^\infty |a_n| r^n,}
+
+\p{which converges by absolute convergence at #{r}. Hence, if #{m} is sufficiently large, #{f - f_m} is bounded and}
+
+##{\sup_{x \in (-r, r)} |f(x) - f_m(x)| \le \sum_{n=m+1}^\infty |a_n| r^n \to 0}
+
+\p{as #{m \to \infty} by absolute convergence at #{r}.}
+}

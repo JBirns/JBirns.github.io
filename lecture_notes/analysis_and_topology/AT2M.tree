@@ -1,0 +1,11 @@
+\title{Composition}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X, \tau)}, #{(Y, \sigma)}, #{(Z, \rho)} be topological spaces. Let #{f : X \to Y} be continuous and #{g : Y \to Z} continuous. Then #{g \circ f : X \to Z} is continuous.}
+
+\proof{
+\p{Let #{G \in \rho}. As #{g} is continuous, #{g^{-1}(G) \in \sigma}; as #{f} is continuous, #{f^{-1}(g^{-1}(G)) \in \tau}. That is, #{(g \circ f)^{-1}(G) \in \tau}. So #{g \circ f} is continuous.}
+}

@@ -1,0 +1,7 @@
+\title{Sequential compactness}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A metric space is \em{sequentially compact} if every sequence has a convergent subsequence.}

@@ -1,0 +1,9 @@
+\title{Quotient topology}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X, \tau)} be a topological space and let #{\sim} be an equivalence relation on #{X}. Let #{q : X \to X/{\sim}} be the \em{quotient map}, i.e. #{\forall x \in X}, #{q(x) = [x]_\sim}, the equivalence class of #{x}. The \em{quotient topology} on #{X/{\sim}} is}
+
+##{\rho = \lbrace G \subset X/{\sim} \mid q^{-1}(G) \in \tau\rbrace .}

@@ -1,0 +1,11 @@
+\title{Continuity preserves convergence}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X, Y} be topological spaces and let #{f : X \to Y} be continuous at #{a \in X}. Let #{(x_n)} be a sequence in #{X} with #{x_n \to a}. Then #{f(x_n) \to f(a)}.}
+
+\proof{
+\p{Let #{N \subset Y} be a neighbourhood of #{f(a)}. As #{f} is continuous at #{a} we know #{f^{-1}(N)} is a neighbourhood of #{a}. As #{x_n \to a} we can find #{N'} s.t. #{\forall n \ge N'}, #{x_n \in f^{-1}(N)}. Then #{\forall n \ge N'}, #{f(x_n) \in N}. So #{f(x_n) \to f(a)}.}
+}

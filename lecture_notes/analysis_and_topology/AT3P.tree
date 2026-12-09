@@ -1,0 +1,25 @@
+\title{Products of connected spaces}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A product of connected spaces is connected.}
+
+\proof{
+\p{Let #{(X, \tau)} and #{(Y, \sigma)} be connected topological spaces and let #{\rho} be the product topology on #{X \times Y}.}
+
+\p{Suppose #{U, V \in \rho} with #{U \cap V = \emptyset} and #{U \cup V = X \times Y}. We want to show #{U = \emptyset, V = X \times Y} or #{U = X \times Y, V = \emptyset}.}
+
+\p{Fix #{x \in X}. Then #{\lbrace x\rbrace  \times Y} is homeomorphic to #{Y} (exercise; see example sheet 3). In particular, #{\lbrace x\rbrace  \times Y} is connected. Then #{\lbrace x\rbrace  \times Y \subset U} or #{\lbrace x\rbrace  \times Y \subset V}, as otherwise #{U, V} would disconnect #{\lbrace x\rbrace  \times Y} in #{X \times Y}.}
+
+\p{Let}
+
+##{A = \lbrace x \in X : \lbrace x\rbrace  \times Y \subset U\rbrace , \qquad B = \lbrace x \in X : \lbrace x\rbrace  \times Y \subset V\rbrace .}
+
+\p{Clearly #{A \cap B = \emptyset} (as #{U \cap V = \emptyset}), and we have just proved #{X = A \cup B}.}
+
+\p{Suppose #{x \in A}, so #{\lbrace x\rbrace  \times Y \subset U}. Then (assuming #{Y \ne \emptyset}, which we can do without loss of generality) pick any #{y \in Y}. Then #{(x, y) \in U}. As #{U} is open we can find #{T \in \tau}, #{S \in \sigma} s.t. #{(x, y) \in T \times S \subset U}. In particular, for all #{w \in T} we have #{(w, y) \in U}, and so #{\lbrace w\rbrace  \times Y \subset U}, i.e. #{w \in A}. We now have #{T \in \tau} with #{x \in T \subset A}, so #{A} is a neighbourhood of #{x} in #{X}. Hence #{A} is open.}
+
+\p{Similarly #{B} is open. But #{X} is connected, so #{A = \emptyset}, giving #{U = \emptyset}, or #{B = \emptyset}, giving #{V = \emptyset}. Hence #{X \times Y} is connected.}
+}

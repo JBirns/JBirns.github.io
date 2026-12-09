@@ -20,6 +20,9 @@ can use them, inside or outside of math.
 \def\C{\mathbb{C}}
 \def\id{\mathrm{id}}
 \def\set[x]{\lbrace \x \rbrace}
+\def\align[body]{\begin{align*}
+  \body
+  \end{align*}}
 
 % topic line for blog posts
 \def\topic[t]{\p{\em{Topic: \t}}}

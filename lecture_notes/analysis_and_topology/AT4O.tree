@@ -1,0 +1,10 @@
+\title{Remarks on continuous partial derivatives}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{The same proof basically does #{f : \mathbb{R}^n \to \mathbb{R}} for general #{n} (with more notation). Then we get #{f : \mathbb{R}^n \to \mathbb{R}^m} by looking at each #{f_i : \mathbb{R}^n \to \mathbb{R}} (#{1 \le i \le m}).}
+\li{If you try to prove something like this and don’t use the MVT then it’s probably wrong.}
+}

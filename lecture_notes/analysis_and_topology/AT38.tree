@@ -1,0 +1,11 @@
+\title{Compact to Hausdorff bijections}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A continuous bijection from a compact space to a Hausdorff space is a homeomorphism.}
+
+\proof{
+\p{Let #{f : X \to Y} be a continuous bijection, #{X} compact, #{Y} Hausdorff. Aim: to show #{f^{-1} : Y \to X} is continuous. Let #{G \subset X} be open. Then #{X \setminus G} is closed, so by \ref{AT37}(1), #{X \setminus G} is compact. Hence by \ref{AT35} #{f(X \setminus G)} is compact and so by \ref{AT37}(2), #{f(X \setminus G)} is closed. That is, #{Y \setminus f(G)} is closed, i.e. #{f(G)} is open. But #{f} is a bijection so #{(f^{-1})^{-1}(G) = f(G)} is open. So #{f^{-1}} is continuous.}
+}

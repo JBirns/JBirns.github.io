@@ -1,0 +1,17 @@
+\title{Sequential compactness in #{\mathbb{R}^n}}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \subset \mathbb{R}^n}, with the Euclidean metric. Then #{X} is sequentially compact #{\iff} #{X} is closed and bounded.}
+
+\proof{
+\p{(#{\Leftarrow}) Suppose #{X} is closed and bounded. Let #{(x_n)} be a sequence in #{X}. Then #{(x_n)} is a bounded sequence in #{\mathbb{R}^n}, so by BW in #{\mathbb{R}^n}, #{x_{n_j} \to x} for some #{x \in \mathbb{R}^n} and some subsequence. As #{X} is closed, #{x \in X}. Hence #{(x_{n_j})} converges in #{X}. So #{X} is sequentially compact.}
+
+\p{(#{\Rightarrow}) Suppose #{X} is not closed. Then we can find a sequence #{(x_n)} in #{X} s.t. in #{\mathbb{R}^n}, #{x_n \to x \in \mathbb{R}^n} with #{x \notin X}. Now any subsequence #{(x_{n_j}) \to x} in #{\mathbb{R}^n}. But #{x \notin X}, so by uniqueness of limits #{(x_{n_j})} does not converge in #{X}. So #{X} is not sequentially compact.}
+
+\p{Suppose instead #{X} is not bounded. Then we can find a sequence #{(x_n)} in #{X} with #{\forall n}, #{\Vert x_n\Vert  > n}, i.e. #{\Vert x_n\Vert  \to \infty} as #{n \to \infty}. Suppose we have a subsequence #{x_{n_j} \to x \in X}. Then #{\Vert x_{n_j}\Vert  \to \Vert x\Vert }, but #{\Vert x_{n_j}\Vert  \to \infty}, a contradiction. So again, #{X} is not sequentially compact.}
+
+\p{#{\therefore} By contrapositivity, #{X} is closed and bounded.}
+}

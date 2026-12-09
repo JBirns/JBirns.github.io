@@ -1,0 +1,13 @@
+\title{Continuity is pointwise continuity}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X, Y} be topological spaces and let #{f : X \to Y}. Then #{f} is continuous #{\iff} for all #{a \in X}, #{f} is continuous at #{a}.}
+
+\proof{
+\p{(#{\Rightarrow}) Suppose #{f} is continuous and let #{a \in X}. Let #{N \subset Y} be a neighbourhood of #{f(a)}. Then there is an open set #{G \subset Y} with #{f(a) \in G \subset N}. As #{f} is continuous, #{f^{-1}(G) \subset X} is open. Now #{a \in f^{-1}(G) \subset f^{-1}(N)} with #{f^{-1}(G)} open. So #{f} is continuous at #{a}.}
+
+\p{(#{\Leftarrow}) Suppose for all #{a \in X} we have #{f} continuous at #{a}. Let #{G \subset Y} be open. Let #{a \in f^{-1}(G)}. Then #{f(a) \in G}, but #{G} is open so #{G} is a neighbourhood of #{f(a)}. Now #{f} is continuous at #{a}, so #{f^{-1}(G)} is a neighbourhood of #{a} in #{X}. But #{a} was arbitrary, so #{f^{-1}(G)} is a neighbourhood of each of its points. That is, #{f^{-1}(G) \subset X} is open. Hence #{f} is continuous.}
+}

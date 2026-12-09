@@ -1,0 +1,14 @@
+\title{Continuous functions}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{\mathbb{R} \to \mathbb{R}} with the usual metric. This is the same definition as we had for #{\mathbb{R}} directly. So we already know lots of continuous functions #{\mathbb{R} \to \mathbb{R}}: polynomials, #{\sin}, #{x \mapsto e^x}, …}
+\li{Constant functions are continuous. Also if #{X} is any metric space and #{f : X \to X} is given by #{f(x) = x} #{\forall x \in X} (the identity function), #{f} is continuous.}
+\li{\p{Consider #{\mathbb{R}^n} with the Euclidean metric and #{\mathbb{R}} with the usual metric. The projection maps #{\pi_i : \mathbb{R}^n \to \mathbb{R}} given by #{\pi_i(x) = x_i} are continuous. (Why? We’ve seen convergence in #{\mathbb{R}^n} of sequences is the same as convergence in each coordinate. Let’s denote a sequence in #{\mathbb{R}^n} by #{(x^{(m)})_{m \ge 1}}, so e.g. #{x^{(3)}_5} is the 5th coordinate of the 3rd term. We know #{x^{(m)} \to x} iff for each #{i}, #{x_i^{(m)} \to x_i}, i.e. for each #{i}, #{\pi_i(x^{(m)}) \to \pi_i(x)}. Use \ref{AT1C}.) Similarly suppose #{f_1, \dots, f_n : \mathbb{R} \to \mathbb{R}}. Let #{f : \mathbb{R} \to \mathbb{R}^n} be defined by #{f(x) = (f_1(x), f_2(x), \dots, f_n(x))}. Then #{f} is continuous at a point #{\iff} all of #{f_1, \dots, f_n} are.}
+\p{Using these facts, example (1) and \ref{AT1D} we have many continuous functions #{\mathbb{R}^n \to \mathbb{R}^m}. E.g. #{f : \mathbb{R}^3 \to \mathbb{R}^2}, #{f(x, y, z) = (e^{-x} \sin y, 2x \cos z)} is continuous. (Why? Writing #{w = (x, y, z) \in \mathbb{R}^3}, we have #{f_1(w) = e^{-\pi_1(w)} \sin(\pi_2(w))} and #{f_2(w) = 2\pi_1(w) \cos(\pi_3(w))}. So #{f_1, f_2} are continuous, so #{f} is continuous.)}}
+\li{Recall that if we have the Euclidean metric, the #{\ell_1} metric or the #{\ell_\infty} metric on #{\mathbb{R}^n}, then the convergent sequences are the same in each case. So by \ref{AT1C}, the continuous functions #{X \to \mathbb{R}^n} or from #{\mathbb{R}^n \to Y} are the same with each of these three metrics.}
+\li{Let #{(X, d)} be a discrete metric space and let #{(Y, e)} be any metric space. Which functions #{f : X \to Y} are continuous? Suppose #{a \in X} and #{(x_n)} is a sequence in #{X} with #{x_n \to a}. Then #{(x_n)} is eventually constant (seen previously), i.e. for sufficiently large #{n}, #{x_n = a} and so #{f(x_n) = f(a)}. So #{f(x_n) \to f(a)}. Hence \em{every} function on a discrete metric space is continuous.}
+}

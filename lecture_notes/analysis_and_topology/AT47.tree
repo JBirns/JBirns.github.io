@@ -1,0 +1,7 @@
+\title{Derivatives of functions of one variable}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{f : \mathbb{R} \to \mathbb{R}^m}, #{Df|_a(h) = f'(a) h}.}

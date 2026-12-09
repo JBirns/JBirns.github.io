@@ -1,0 +1,23 @@
+\title{Zero derivative implies constant}
+\taxon{Corollary}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \subset \mathbb{R}^n} be open and connected and let #{f : X \to \mathbb{R}^m} be differentiable with #{Df|_x} the zero map for all #{x \in X}. Then #{f} is constant on #{X}.}
+
+\proof{
+\p{By the MVI, #{f} is locally constant: for each #{x \in X}, there is some #{\delta > 0} s.t. #{B_\delta(x) \subset X}, and so #{f} is constant on #{B_\delta(x)} (since #{B_\delta(x)} is convex, so contains the line segments joining each pair of its points).}
+
+\p{Note that as #{X} is open, if #{U \subset X} then #{U} is open in #{X} iff #{U} is open in #{\mathbb{R}^n}.}
+
+\p{If #{X = \emptyset} there is nothing to prove, so suppose not. Fix #{a \in X}. Let #{U = \lbrace x \in X : f(x) = f(a)\rbrace }.}
+
+\p{\em{#{U \ne \emptyset}:} #{a \in U}.}
+
+\p{\em{#{U} is open:} if #{b \in U} then #{\exists \delta > 0} s.t. #{B_\delta(b) \subset X} and #{f} is constant on #{B_\delta(b)}, so #{B_\delta(b) \subset U}.}
+
+\p{\em{#{U} is closed in #{X}:} if #{b \in X \setminus U}, then #{\exists \delta > 0} s.t. #{B_\delta(b) \subset X} and #{f} is constant on #{B_\delta(b)}, so #{B_\delta(b) \subset X \setminus U}. So #{X \setminus U} is open in #{\mathbb{R}^n}, so open in #{X}. So #{U} is closed in #{X}.}
+
+\p{But #{X} is connected, so #{U = X}.}
+}

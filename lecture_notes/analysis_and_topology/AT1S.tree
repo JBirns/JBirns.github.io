@@ -1,0 +1,11 @@
+\title{Solving #{\cos x = x}}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Suppose we want to numerically approximate the solution to #{\cos x = x}. Any root must lie in #{[-1, 1]}. Consider the metric space #{X = [-1, 1]} with the usual metric. #{X} is a closed subset of the complete space #{\mathbb{R}} #{\Rightarrow} #{X} is complete. Obviously #{X} is non-empty. Think of #{\cos : [-1, 1] \to [-1, 1]}. Suppose #{x, y \in [-1, 1]}. Then by the MVT,}
+
+##{|\cos x - \cos y| = |x - y| |\cos' z| = |x - y| |{-\sin z}| \le |x - y| \sin 1}
+
+\p{for some #{z \in [-1, 1]}. But #{0 \le \sin 1 < 1}, so #{\cos} is a contraction on #{[-1, 1]}. So by the CMT, #{\cos} has a unique fixed point in #{[-1, 1]}. That is, #{\cos x = x} has a unique solution.}

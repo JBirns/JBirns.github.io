@@ -1,0 +1,7 @@
+\title{Connected}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A topological space #{X} is \em{disconnected} if there exist disjoint, non-empty open sets #{U, V} with #{X = U \cup V}. We say #{X} is \em{connected} if #{X} is not disconnected.}

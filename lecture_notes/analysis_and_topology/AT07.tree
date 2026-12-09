@@ -1,0 +1,13 @@
+\title{Coordinatewise convergence}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(z_n)} be a sequence in #{\mathbb{R}^2} and let #{z \in \mathbb{R}^2}. Write #{z_n = (x_n, y_n)} and #{z = (x, y)}. Then #{z_n \to z} iff #{x_n \to x} and #{y_n \to y}.}
+
+\proof{
+\p{(#{\Rightarrow}) #{|x_n - x|, |y_n - y| \le \Vert z_n - z\Vert }. So if #{\Vert z_n - z\Vert  \to 0} then #{|x_n - x| \to 0} and #{|y_n - y| \to 0}.}
+
+\p{(#{\Leftarrow}) If #{|x_n - x| \to 0} and #{|y_n - y| \to 0} then #{\Vert z_n - z\Vert  = \sqrt{(x_n - x)^2 + (y_n - y)^2} \to 0} by results in #{\mathbb{R}}.}
+}

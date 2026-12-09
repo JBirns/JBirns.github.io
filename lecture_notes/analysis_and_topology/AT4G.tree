@@ -1,0 +1,9 @@
+\title{Chain rule}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f : \mathbb{R}^p \to \mathbb{R}^n} be differentiable at #{a \in \mathbb{R}^p} and let #{g : \mathbb{R}^n \to \mathbb{R}^m} be differentiable at #{f(a) \in \mathbb{R}^n}. Then #{g \circ f} is differentiable at #{a} with}
+
+##{D(g \circ f)|_a = Dg|_{f(a)} \circ Df|_a.}

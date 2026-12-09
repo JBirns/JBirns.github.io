@@ -1,0 +1,18 @@
+\title{Limits and continuity}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X, d)} and #{(Y, e)} be metric spaces and let #{f : X \to Y}.}
+
+\ol{
+\li{\p{Let #{a \in X} and #{b \in Y}. We say #{f(x) \to b} as #{x \to a} if}
+##{\forall \varepsilon > 0,\; \exists \delta > 0\; \forall x \in X \text{ s.t. } 0 < d(x, a) < \delta \Rightarrow e(f(x), b) < \varepsilon.}}
+\li{\p{Let #{a \in X}. We say #{f} is \em{continuous at} #{a} if #{f(x) \to f(a)} as #{x \to a}. That is:}
+##{\forall \varepsilon > 0\; \exists \delta > 0\; \forall x \in X \text{ s.t. } d(x, a) < \delta \Rightarrow e(f(x), f(a)) < \varepsilon.}}
+\li{If #{\forall a \in X}, #{f} is continuous at #{a} we say #{f} is a \em{continuous function}, or simply #{f} is \em{continuous}.}
+\li{\p{We say #{f} is \em{uniformly continuous} if}
+##{\forall \varepsilon > 0\; \exists \delta > 0 \text{ s.t. } \forall x, y \in X,\; d(x, y) < \delta \Rightarrow e(f(x), f(y)) < \varepsilon.}}
+\li{Suppose #{W \subset X}. We say #{f} is \em{continuous on #{W}} (respectively \em{uniformly continuous on #{W}}) if the function #{f|_W} is continuous (respectively uniformly continuous), as a function #{W \to Y}, where we are now thinking of #{W} as a subspace of #{X}.}
+}

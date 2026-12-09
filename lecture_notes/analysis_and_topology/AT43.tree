@@ -1,0 +1,11 @@
+\title{Partial derivatives without continuity}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f : \mathbb{R}^2 \to \mathbb{R}},}
+
+##{f(x, y) = \begin{cases} 0, & x = 0 \text{ or } y = 0, \\ 1, & x \ne 0 \text{ and } y \ne 0. \end{cases}}
+
+\p{Both partial derivatives exist at #{(0, 0)}: #{D_1 f(0, 0) = D_2 f(0, 0) = 0}. But #{f} is not continuous at #{(0, 0)}.}

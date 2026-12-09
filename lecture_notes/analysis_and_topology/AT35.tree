@@ -1,0 +1,11 @@
+\title{Continuous images of compact spaces}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A continuous image of a compact space is compact.}
+
+\proof{
+\p{Let #{f : X \to Y} be continuous and #{X} compact. Let #{K = f(X) \subset Y}. Let #{\mathcal{C}} be an open cover of #{K} in #{Y}. Then #{\lbrace f^{-1}(G) : G \in \mathcal{C}\rbrace } is an open cover of #{X}, so by compactness there is a finite #{\mathcal{D} \subset \mathcal{C}} s.t. #{\lbrace f^{-1}(G) : G \in \mathcal{D}\rbrace } is an open cover of #{X}. Then #{\mathcal{D}} is an open cover of #{K} in #{Y}. So #{K} is compact.}
+}

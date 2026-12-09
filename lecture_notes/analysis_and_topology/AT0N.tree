@@ -1,0 +1,13 @@
+\title{General Principle of Uniform Convergence}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(f_n)} be a uniformly Cauchy sequence of functions #{X \to \mathbb{R}} (#{X \subset \mathbb{R}}). Then #{(f_n)} is uniformly convergent.}
+
+\proof{
+\p{Let #{x \in X}. Let #{\varepsilon > 0}. Then #{\exists N} #{\forall m, n \ge N} #{\forall y \in X}, #{|f_m(y) - f_n(y)| < \varepsilon}. In particular, #{\forall m, n \ge N}, #{|f_m(x) - f_n(x)| < \varepsilon}. So #{(f_n(x))_{n \ge 1}} is a Cauchy sequence in #{\mathbb{R}}. So by GPC it converges, say #{f_n(x) \to f(x)} as #{n \to \infty}. We have now constructed #{f : X \to \mathbb{R}} s.t. #{f_n \to f} pointwise.}
+
+\p{Let #{\varepsilon > 0}. Then we can find an #{N} s.t. #{\forall m, n \ge N} #{\forall y \in X}, #{|f_m(y) - f_n(y)| < \varepsilon}. Fix #{y \in X}, keep #{m \ge N} fixed and let #{n \to \infty}: #{|f_m(y) - f(y)| \le \varepsilon}. So we have shown that #{\forall m \ge N}, #{|f_m(y) - f(y)| \le \varepsilon}. But #{y} was arbitrary, so #{\forall x \in X}, #{\forall m \ge N}, #{|f_m(x) - f(x)| \le \varepsilon}. That is, #{f_n \to f} uniformly.}
+}

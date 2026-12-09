@@ -1,0 +1,13 @@
+\title{Continuous functions are bounded}
+\taxon{Corollary}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A continuous real-valued function on a closed bounded interval is bounded.}
+
+\proof{
+\p{Let #{f : [a, b] \to \mathbb{R}} be continuous, and so uniformly continuous by \ref{AT10}. Then we can find #{\delta > 0} s.t. #{\forall x, y \in [a, b]}, #{|x - y| < \delta \Rightarrow |f(x) - f(y)| < 1}. Let #{M = \bigl\lceil \frac{b - a}{\delta} \bigr\rceil}. Now let #{x \in [a, b]}. We can find #{a = x_0 \le x_1 \le \cdots \le x_M = x} with #{|x_i - x_{i-1}| < \delta} for each #{i}. Hence}
+
+##{|f(x)| = \Bigl| f(a) + \sum_{i=1}^M \bigl(f(x_i) - f(x_{i-1})\bigr) \Bigr| \le |f(a)| + \sum_{i=1}^M |f(x_i) - f(x_{i-1})| < |f(a)| + \sum_{i=1}^M 1 = M + |f(a)|.}
+}

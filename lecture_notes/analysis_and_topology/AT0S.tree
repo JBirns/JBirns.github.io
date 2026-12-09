@@ -1,0 +1,23 @@
+\title{#{<} and #{\le}}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For example, in #{\mathbb{R}}, #{x_n \to 0} iff}
+
+\ol{
+\li{#{\forall \varepsilon > 0} #{\exists N} #{\forall n \ge N} #{|x_n| < \varepsilon}; equivalently,}
+\li{#{\forall \varepsilon > 0} #{\exists N} #{\forall n \ge N} #{|x_n| \le \varepsilon}.}
+}
+
+\p{(1) #{\Rightarrow} (2) is obvious. (2) #{\Rightarrow} (1): let #{\varepsilon > 0}. Pick #{N} s.t. #{\forall n \ge N}, #{|x_n| \le \frac12 \varepsilon}. Then #{\forall n \ge N}, #{|x_n| < \varepsilon}.}
+
+\p{Also, for #{f_n, f : X \to \mathbb{R}}, #{f_n \to f} uniformly iff}
+
+\ol{
+\li{#{\forall \varepsilon > 0} #{\exists N} #{\forall x \in X} #{\forall n \ge N} #{|f_n(x) - f(x)| < \varepsilon}; equivalently,}
+\li{for #{n} sufficiently large #{f_n - f} is bounded, and #{\forall \varepsilon > 0} #{\exists N} #{\forall n \ge N} #{\sup_{x \in X} |f_n(x) - f(x)| < \varepsilon}.}
+}
+
+\p{(2) #{\Rightarrow} (1) is clear; (1) #{\Rightarrow} (2) with ‘#{<}’ replaced by ‘#{\le}’, but that is OK by the same argument as above.}

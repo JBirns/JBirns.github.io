@@ -1,0 +1,48 @@
+\title{Sum and product rules}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f, g : \mathbb{R}^n \to \mathbb{R}^m} and #{\lambda : \mathbb{R}^n \to \mathbb{R}} be differentiable at #{a \in \mathbb{R}^n}. Then #{f + g}, #{\lambda f} are differentiable at #{a} with}
+
+##{\begin{aligned}
+D(f + g)|_a &= Df|_a + Dg|_a, \\
+D(\lambda f)|_a(h) &= \lambda(a) Df|_a(h) + D\lambda|_a(h) f(a).
+\end{aligned}}
+
+\proof{
+##{\begin{aligned}
+f(a + h) &= f(a) + Df|_a(h) + \varepsilon(h)\Vert h\Vert , \\
+g(a + h) &= g(a) + Dg|_a(h) + \eta(h)\Vert h\Vert , \\
+\lambda(a + h) &= \lambda(a) + D\lambda|_a(h) + \xi(h)\Vert h\Vert ,
+\end{aligned}}
+
+\p{where #{\varepsilon(h), \eta(h), \xi(h) \to 0} as #{h \to 0}.}
+
+\p{Now,}
+
+##{(f + g)(a + h) = (f + g)(a) + (Df|_a + Dg|_a)(h) + (\varepsilon(h) + \eta(h))\Vert h\Vert ,}
+
+\p{where #{Df|_a + Dg|_a} is linear and #{\varepsilon(h) + \eta(h) \to 0} as #{h \to 0}.}
+
+\p{Also,}
+
+##{(\lambda f)(a + h) = (\lambda f)(a) + \lambda(a) Df|_a(h) + D\lambda|_a(h) f(a) + \zeta(h)\Vert h\Vert ,}
+
+\p{where #{h \mapsto \lambda(a) Df|_a(h) + D\lambda|_a(h) f(a)} is a linear map, and}
+
+##{\begin{aligned}
+\zeta(h) = {}& \xi(h) f(a) + Df|_a(h) D\lambda|_a(h) \frac{1}{\Vert h\Vert } + Df|_a(h) \xi(h) + \lambda(a) \varepsilon(h) \\
+&+ D\lambda|_a(h) \varepsilon(h) + \varepsilon(h) \xi(h) \Vert h\Vert  \\
+\to {}& 0 \quad \text{as } h \to 0,
+\end{aligned}}
+
+\p{since: #{\varepsilon(h), \xi(h) \to 0} as #{h \to 0}; #{\Vert h\Vert  \to 0} as #{h \to 0}; #{Df|_a, D\lambda|_a} are linear so continuous, so #{Df|_a(h), D\lambda|_a(h) \to 0} as #{h \to 0}; and}
+
+##{\begin{aligned}
+\left\Vert  Df|_a(h) D\lambda|_a(h) \frac{1}{\Vert h\Vert } \right\Vert  &\le \Vert Df|_a(h)\Vert  \, \Vert D\lambda|_a(h)\Vert  \frac{1}{\Vert h\Vert } \\
+&\le \Vert Df|_a\Vert  \, \Vert h\Vert  \, \Vert D\lambda|_a\Vert  \, \Vert h\Vert  \frac{1}{\Vert h\Vert } \\
+&= \Vert Df|_a\Vert  \, \Vert D\lambda|_a\Vert  \, \Vert h\Vert  \to 0 \quad \text{as } h \to 0.
+\end{aligned}}
+}

@@ -1,0 +1,80 @@
+\title{The derivative}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\transclude{AT41}
+
+\p{We generalise to #{f : \mathbb{R}^n \to \mathbb{R}^m}. Easy: #{n = 1}, exactly the same definition as above. Problem: if #{n = 2}, dividing by #{h \in \mathbb{R}^n} makes no sense.}
+
+\transclude{AT42}
+
+\transclude{AT43}
+
+\p{Better definition? Return to #{f : \mathbb{R} \to \mathbb{R}}:}
+
+##{\begin{aligned}
+f'(a) = A &\iff \frac{f(a + h) - f(a)}{h} \to A \text{ as } h \to 0 \\
+&\iff \frac{f(a + h) - f(a)}{h} = A + \varepsilon(h) \text{ where } \varepsilon(h) \to 0 \text{ as } h \to 0 \\
+&\iff f(a + h) = f(a) + Ah + |h| \varepsilon(h) \text{ where } \varepsilon(h) \to 0 \text{ as } h \to 0
+\end{aligned}}
+
+\p{(replacing #{\varepsilon(h)} by #{\pm\varepsilon(h)} as needed in the last step). “Small changes in #{a} produce approximately linear changes in #{f(a)}.”}
+
+\transclude{AT44}
+
+\transclude{AT45}
+
+\transclude{AT46}
+
+\transclude{AT47}
+
+\transclude{AT48}
+
+\p{\strong{The operator norm}}
+
+\p{Consider the vector space #{\mathcal{L}(\mathbb{R}^n, \mathbb{R}^m)} of linear maps #{\mathbb{R}^n \to \mathbb{R}^m}. We have #{\mathcal{L}(\mathbb{R}^n, \mathbb{R}^m) \cong \mathbb{R}^{mn}} with the obvious isomorphism (write maps as matrices with respect to the standard bases of #{\mathbb{R}^n} and #{\mathbb{R}^m}). So we could think about the Euclidean norm of a linear map. But this seems a bit unnatural.}
+
+\transclude{AT49}
+
+\transclude{AT4A}
+
+\transclude{AT4B}
+
+\p{\strong{Properties of the derivative}}
+
+\transclude{AT4C}
+
+\transclude{AT4D}
+
+\p{Partial derivatives \em{can} still be useful for computation.}
+
+\transclude{AT4E}
+
+\transclude{AT4F}
+
+\transclude{AT4G}
+
+\transclude{AT4H}
+
+\transclude{AT4I}
+
+\p{\strong{The mean value inequality}}
+
+\transclude{AT4J}
+
+\transclude{AT4K}
+
+\transclude{AT4L}
+
+\p{\strong{Partial derivatives and differentiability}}
+
+\p{We’ve seen that if #{f} is differentiable at #{a} then the partial derivatives all exist at #{a} and the matrix of #{Df|_a} is given by the partial derivatives (#{\dagger}). But, on the other hand, we can have all partial derivatives existing at #{a} but #{f} not differentiable at #{a}. However, there is a partial converse to (#{\dagger}).}
+
+\transclude{AT4M}
+
+\p{How can we prove this? For simplicity, we will just prove this for #{n = 2}, #{m = 1}, so #{f : \mathbb{R}^2 \to \mathbb{R}}, #{a = (x, y)}. We want to think about #{f(x + h, y + k)} for small #{h, k}.}
+
+\transclude{AT4N}
+
+\transclude{AT4O}

@@ -1,0 +1,11 @@
+\title{Differentiable}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f : \mathbb{R}^n \to \mathbb{R}^m} and #{a \in \mathbb{R}^n}. We say #{f} is \em{differentiable} at #{a} if there is a linear map #{\alpha \in \mathcal{L}(\mathbb{R}^n, \mathbb{R}^m)} with}
+
+##{f(a + h) = f(a) + \alpha(h) + \varepsilon(h) \Vert h\Vert  \qquad (*)}
+
+\p{where #{\varepsilon(h) \to 0} as #{h \to 0}.}

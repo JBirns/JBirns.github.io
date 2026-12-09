@@ -1,0 +1,29 @@
+\title{Analysis and Topology | Paul Russell}
+\taxon{Lecture notes}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{These notes are based on lectures given by Dr [Paul Russell](https://www.maths.cam.ac.uk/person/par31) and are not endorsed by him. This course is self-contained including the [examples sheets](https://www.dpmms.cam.ac.uk/study/IB/AnalysisandTopology/2022-2023/).}
+
+\ul{
+\li{\p{\strong{Section I: Generalising continuity and convergence.}}
+\ul{
+\li{\p{Chapter 1. Three examples of convergence:}
+\ol{
+\li{convergence in #{\mathbb{R}};}
+\li{convergence in #{\mathbb{R}^2};}
+\li{convergence of functions (the main part of the chapter).}
+}}
+\li{Chapter 2. Metric spaces: “do convergence in a more general setting.”}
+\li{Chapter 3. Topological spaces: even more general.}
+}}
+\li{\strong{Section II: Generalising differentiation.} Chapter 4. Only looking at functions #{\mathbb{R}^n \to \mathbb{R}^m}.}
+}
+
+\ol{
+    \li{[[AT03]]}
+    \li{[[AT13]]}
+    \li{[[AT2F]]}
+    \li{[[AT3Z]]}
+}

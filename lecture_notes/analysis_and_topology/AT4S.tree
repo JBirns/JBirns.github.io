@@ -1,0 +1,22 @@
+\title{Second derivative of the cube map}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f : M_n \to M_n}, #{f(A) = A^3}. Then}
+
+##{f(A + K) = (A + K)^3 = \underbrace{A^3}_{f(A)} + \underbrace{A^2 K + KA^2 + AKA}_{\text{linear in } K} + \underbrace{\text{terms in } K^2}_{o(K)}.}
+
+\p{So #{f} is everywhere differentiable with #{Df|_A(K) = A^2 K + AKA + KA^2}. Now:}
+
+##{\begin{aligned}
+Df|_{A + H}(K) &= (A + H)^2 K + (A + H)K(A + H) + K(A + H)^2 \\
+&= \underbrace{A^2 K + AKA + KA^2}_{Df|_A(K)} \\
+&\quad + \underbrace{AHK + HAK + AKH + HKA + KAH + KHA}_{\text{bilinear}} \\
+&\quad + \underbrace{H^2 K + HKH + KH^2}_{o_K(H)}.
+\end{aligned}}
+
+\p{So #{f} is twice differentiable at #{A} and}
+
+##{D^2 f|_A(H, K) = AHK + HAK + AKH + HKA + KAH + KHA.}

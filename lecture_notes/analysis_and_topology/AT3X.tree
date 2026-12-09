@@ -1,0 +1,29 @@
+\title{Open connected subsets of Euclidean space}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{An open, connected subset of Euclidean space is path-connected.}
+
+\proof{
+\p{If #{X = \emptyset} this is trivial, so assume #{X \ne \emptyset}.}
+
+\p{Fix #{a \in X}. Let #{U = \lbrace x \in X : \exists \text{ a path in } X \text{ from } a \text{ to } x\rbrace }.}
+
+\p{\em{#{U \ne \emptyset}:} #{a \in U} (constant path at #{a}).}
+
+\p{\em{#{U} is open in #{X}:} Suppose #{b \in U}. #{X} is open, so we can pick #{\delta > 0} s.t. #{B_\delta(b) \subset X}. Let #{\phi} be a path from #{a} to #{b} in #{X} and let #{x \in B_\delta(b)}. Then #{\theta} is a path in #{X} from #{a} to #{x}, where}
+
+##{\theta(t) = \begin{cases} \phi(2t), & 0 \le t \le \frac12, \\ b + 2(t - \frac12)(x - b), & \frac12 \le t \le 1. \end{cases}}
+
+\p{So #{B_\delta(b) \subset U}.}
+
+\p{\em{#{U} is closed in #{X},} i.e. #{X \setminus U} is open in #{X}: Let #{b \in X \setminus U}. Choose #{\delta > 0} s.t. #{B_\delta(b) \subset X}. Suppose #{x \in B_\delta(b) \cap U}. Let #{\phi} be a path in #{X} from #{a} to #{x}. Then}
+
+##{t \mapsto \begin{cases} \phi(2t), & 0 \le t \le \frac12, \\ x + 2(t - \frac12)(b - x), & \frac12 \le t \le 1, \end{cases}}
+
+\p{is a path from #{a} to #{b} in #{X}, a contradiction. So #{B_\delta(b) \subset X \setminus U}.}
+
+\p{Hence, as #{X} is connected, #{U = X}. But the point #{a} was arbitrary. So #{X} is path-connected.}
+}

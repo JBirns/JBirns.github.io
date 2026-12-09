@@ -1,0 +1,51 @@
+\title{A bad, incorrect proof}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{By definition of partial derivatives,}
+
+##{f(x + h, y + k) = f(x + h, y) + k D_2 f(x + h, y) + o(k) \quad \text{and} \quad f(x + h, y) = f(x, y) + h D_1 f(x, y) + o(h).}
+
+\p{Hence}
+
+##{\begin{aligned}
+f(x + h, y + k) &= f(x, y) + h D_1 f(x, y) + k D_2 f(x + h, y) + o(h) + o(k) \\
+&= f(x, y) + h D_1 f(x, y) + k (D_2 f(x, y) + o(1)) + o(h) + o(k) \\
+&= f(x, y) + \underbrace{h D_1 f(x, y) + k D_2 f(x, y)}_{\text{linear in } (h, k)} + \underbrace{o(h) + o(k)}_{o(h, k)}.
+\end{aligned}}
+
+\p{Unfortunately, this is nonsense. The #{o(k)} in the first line is actually also dependent on #{h}. Call it #{\eta(h, k)}. We need #{\frac{\eta(h, k)}{k} \to 0} as #{(h, k) \to (0, 0)}, but we only know that for each #{h}, #{\frac{\eta(h, k)}{k} \to 0} as #{k \to 0}, and this is weaker. In fact, we need the Mean Value Theorem.}
+
+\proof{
+\p{For simplicity, #{n = 2}, #{m = 1}, #{a = (x, y)}. Take #{(h, k)} small. Then by the MVT,}
+
+##{f(x + h, y + k) - f(x + h, y) = k D_2 f(x + h, y + \theta_{h,k} k) \quad \text{for some } \theta_{h,k} \in (0, 1)}
+
+\p{(using subscripts to show what we depend on). Again by the MVT,}
+
+##{f(x + h, y) - f(x, y) = h D_1 f(x + \phi_h h, y) \quad \text{for some } \phi_h \in (0, 1).}
+
+\p{Hence}
+
+##{f(x + h, y + k) - f(x, y) = k D_2 f(x + h, y + \theta_{h,k} k) + h D_1 f(x + \phi_h h, y).}
+
+\p{As #{(h, k) \to (0, 0)} we have #{(x + h, y + \theta_{h,k} k) \to (x, y)} and #{(x + \phi_h h, y) \to (x, y)}, so by continuity of #{D_1 f}, #{D_2 f} at #{(x, y)} we have}
+
+##{D_2 f(x + h, y + \theta_{h,k} k) \to D_2 f(x, y) \quad \text{and} \quad D_1 f(x + \phi_h h, y) \to D_1 f(x, y).}
+
+\p{Write}
+
+##{D_2 f(x + h, y + \theta_{h,k} k) = D_2 f(x, y) + \eta(h, k), \qquad D_1 f(x + \phi_h h, y) = D_1 f(x, y) + \xi(h, k),}
+
+\p{where #{\eta(h, k), \xi(h, k) \to 0} as #{(h, k) \to (0, 0)}. Then}
+
+##{f(x + h, y + k) = f(x, y) + h D_1 f(x, y) + k D_2 f(x, y) + h \xi(h, k) + k \eta(h, k).}
+
+\p{Now, #{(h, k) \mapsto h D_1 f(x, y) + k D_2 f(x, y)} is linear, and}
+
+##{\left| \frac{h \xi(h, k) + k \eta(h, k)}{\sqrt{h^2 + k^2}} \right| \le |\xi(h, k)| + |\eta(h, k)| \to 0 \quad \text{as } (h, k) \to (0, 0).}
+
+\p{So #{f} is differentiable at #{a = (x, y)}.}
+}

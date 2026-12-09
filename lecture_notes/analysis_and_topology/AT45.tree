@@ -1,0 +1,26 @@
+\title{Uniqueness of the derivative}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{f : \mathbb{R}^n \to \mathbb{R}^m}, #{a \in \mathbb{R}^n}, #{\alpha, \beta \in \mathcal{L}(\mathbb{R}^n, \mathbb{R}^m)} and}
+
+##{\begin{aligned}
+f(a + h) &= f(a) + \alpha(h) + \varepsilon(h) \Vert h\Vert , \\
+f(a + h) &= f(a) + \beta(h) + \eta(h) \Vert h\Vert ,
+\end{aligned}}
+
+\p{with #{\varepsilon(h), \eta(h) \to 0} as #{h \to 0}. Then #{\alpha = \beta}.}
+
+\proof{
+\p{Let #{h \in \mathbb{R}^n}, #{h \ne 0}. Then #{\alpha(h) - \beta(h) = (\eta(h) - \varepsilon(h)) \Vert h\Vert }. Therefore for #{\lambda \in \mathbb{R}}, #{\lambda \ne 0},}
+
+##{\begin{aligned}
+\Vert \alpha(h) - \beta(h)\Vert  &= \left\Vert  \frac{\alpha(\lambda h) - \beta(\lambda h)}{\lambda} \right\Vert  \\
+&= \left\Vert  \frac{(\eta(\lambda h) - \varepsilon(\lambda h)) \Vert \lambda h\Vert }{\lambda} \right\Vert  \\
+&= \Vert \eta(\lambda h) - \varepsilon(\lambda h)\Vert  \Vert h\Vert  \to 0 \quad \text{as } \lambda \to 0.
+\end{aligned}}
+
+\p{Hence #{\alpha(h) = \beta(h)}. Hence #{\alpha = \beta}, since #{\alpha(0) = \beta(0)} as they are linear maps.}
+}

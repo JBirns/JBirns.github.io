@@ -1,0 +1,7 @@
+\title{A weaker hypothesis}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{It would have sufficed to assume #{f_n(x) \to f(x)} for a single value of #{x} rather than #{f_n \to f} pointwise.}

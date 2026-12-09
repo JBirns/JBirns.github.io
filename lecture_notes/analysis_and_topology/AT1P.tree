@@ -1,0 +1,7 @@
+\title{Contraction}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X, d)} be a metric space and #{f : X \to X}. We say #{f} is a \em{contraction} if #{\exists \lambda \in \lbrack 0, 1\rparen } s.t. #{\forall x, y \in X}, #{d(f(x), f(y)) \le \lambda d(x, y)}.}

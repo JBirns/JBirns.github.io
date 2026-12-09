@@ -1,0 +1,21 @@
+\title{Continuity and integration of power series}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\sum a_n x^n} be a real power series with radius of convergence #{R > 0}. Define #{f : (-R, R) \to \mathbb{R}} by #{f(x) = \sum_{n=0}^\infty a_n x^n}. Then}
+
+\ol{
+\li{#{f} is continuous;}
+\li{\p{for any #{x \in (-R, R)}, #{f} is integrable over #{[0, x]} with}
+##{\int_0^x f = \sum_{n=0}^\infty \frac{a_n}{n + 1} x^{n+1}.}}
+}
+
+\proof{
+\p{Let #{x \in (-R, R)}. Pick #{r} s.t. #{|x| < r < R}. By \ref{AT0T}, #{\sum a_n y^n} converges uniformly on #{(-r, r)}. But the partial sum functions #{y \mapsto \sum_{n=0}^m a_n y^n} (#{m \ge 0}) are all continuous functions on #{(-r, r)}. Hence by \ref{AT0G}, #{f|_{(-r, r)}} (the function restricted to #{(-r, r)}) is continuous. Hence #{f} is continuous at #{x}. Thus #{f} is a continuous function on #{(-R, R)} since #{x} was arbitrary.}
+
+\p{Moreover, #{[0, x] \subset (-r, r)}, so we also have #{\sum a_n y^n} converges uniformly on #{[0, x]}. Each partial sum function on #{[0, x]} is a polynomial and so can be integrated, with #{\int_0^x \sum_{n=0}^m a_n y^n \, dy = \sum_{n=0}^m \frac{a_n}{n + 1} x^{n+1}}. Hence, by \ref{AT0I}, #{f} is integrable over #{[0, x]} with}
+
+##{\int_0^x f = \lim_{m \to \infty} \int_0^x \sum_{n=0}^m a_n y^n \, dy = \lim_{m \to \infty} \sum_{n=0}^m \frac{a_n}{n + 1} x^{n+1} = \sum_{n=0}^\infty \frac{a_n}{n + 1} x^{n+1}.}
+}

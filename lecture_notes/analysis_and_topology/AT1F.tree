@@ -1,0 +1,9 @@
+\title{Cauchy sequence}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X, d)} be a metric space and let #{(x_n)} be a sequence in #{X}. We say #{(x_n)} is \em{Cauchy} if}
+
+##{\forall \varepsilon > 0\; \exists N\; \forall m, n \ge N \text{ s.t. } d(x_m, x_n) < \varepsilon.}

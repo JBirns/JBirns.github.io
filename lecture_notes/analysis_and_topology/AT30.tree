@@ -1,0 +1,7 @@
+\title{Compact and sequentially compact}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X, \tau)} be a topological space. An \em{open cover} of #{X} is a subset #{\mathcal{C} \subset \tau} s.t. #{X = \bigcup_{G \in \mathcal{C}} G}. A \em{subcover} of #{\mathcal{C}} is #{\mathcal{D} \subset \mathcal{C}} which is itself an open cover. We say #{X} is \em{compact} if every open cover of #{X} has a finite subcover. We say #{X} is \em{sequentially compact} if any sequence in #{X} has a convergent subsequence.}

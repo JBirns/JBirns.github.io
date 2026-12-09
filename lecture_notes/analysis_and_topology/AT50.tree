@@ -1,0 +1,18 @@
+\title{Ordinary differential equations}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\transclude{AT51}
+
+\p{Often we want to solve an ODE but can’t find a closed form solution, so we use numerical methods or phase-plane portraits. But this is silly if the ODE has no solution. So we want a general result telling us that under appropriate conditions, ODEs have unique solutions.}
+
+\p{A typical ODE: #{\frac{dy}{dx} = \phi(x, y)} s.t. #{y = y_0} when #{x = x_0}. It is useful to think about things #{\mathbb{R} \to \mathbb{R}^n} (whatever set we’re interested in). We want to formalise the initial value problem:}
+
+##{f : \mathbb{R} \to \mathbb{R}^n, \quad f'(t) = \phi(t, f(t)) \text{ for all } t \in \dots, \quad \text{and } f(t_0) = y_0. \qquad (*)}
+
+\transclude{AT52}
+
+\transclude{AT53}
+
+\transclude{AT54}

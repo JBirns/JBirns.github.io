@@ -1,0 +1,13 @@
+\title{Continuous but not uniformly continuous}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f : \mathbb{R} \to \mathbb{R}}, #{f(x) = x^2}. We know #{f} is continuous (polynomial). Suppose #{\delta > 0}. Then}
+
+##{f(x + \delta) - f(x) = (x + \delta)^2 - x^2 = 2\delta x + \delta^2 \to \infty \quad \text{as } x \to \infty.}
+
+\p{So in particular, #{\forall \delta > 0}, #{\exists x, y \in \mathbb{R}} s.t. #{|x - y| < \delta} but #{|f(x) - f(y)| \ge 1}. So the condition for uniform continuity fails for #{\varepsilon = 1}, so #{f} is not uniformly continuous.}
+
+\p{Another example (making the domain bounded) can still fail: e.g. #{f : (0, 1) \to \mathbb{R}}, #{f(x) = \frac1x}, is clearly continuous. Exercise: check it is not uniformly continuous.}

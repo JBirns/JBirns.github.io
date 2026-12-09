@@ -1,0 +1,11 @@
+\title{Universal property of the quotient}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X, \tau)} be a topological space and #{\sim} an equivalence relation on #{X}. Let #{\rho} be the quotient topology on #{X/{\sim}}. Suppose #{f : X \to Y} is a continuous function respecting #{\sim}, where #{(Y, \sigma)} is a topological space. Then there is a unique continuous function #{\bar f : X/{\sim} \to Y} s.t. #{f = \bar f \circ q}, where #{q : X \to X/{\sim}} is the quotient map.}
+
+\proof{
+\p{Define #{\bar f : X/{\sim} \to Y} by #{\bar f([x]_\sim) = f(x)}. This is well-defined: #{[x]_\sim = [y]_\sim \Rightarrow x \sim y \Rightarrow f(x) = f(y)}. Clearly #{\bar f \circ q = f}. Let #{G \in \sigma}. Then #{q^{-1}(\bar f^{-1}(G)) = (\bar f \circ q)^{-1}(G) = f^{-1}(G) \in \tau} as #{f} is continuous. So by definition of the quotient topology, #{\bar f^{-1}(G) \in \rho}. Hence #{\bar f} is continuous. Finally, if #{f = h \circ q} for some #{h : X/{\sim} \to Y} then #{\forall x \in X}, #{h([x]_\sim) = h(q(x)) = f(x) = \bar f([x]_\sim)}. So #{h = \bar f}.}
+}

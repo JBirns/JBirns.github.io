@@ -1,0 +1,35 @@
+\title{Intuition for the chain rule}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In principle this should be obvious: if #{f} is approximately linear near #{a} and #{g} is approximately linear near #{f(a)}, then #{g \circ f} is approximately linear near #{a}, and the linear approximation to #{g \circ f} near #{a} is the obvious thing. The proof looks a bit messy: it is a calculation to make sure the error terms behave.}
+
+\proof{
+\p{Write #{f(a + h) = f(a) + \alpha(h) + \varepsilon(h)\Vert h\Vert } and #{g(f(a) + k) = g(f(a)) + \beta(k) + \eta(k)\Vert k\Vert }, where #{\alpha = Df|_a}, #{\beta = Dg|_{f(a)}} are linear, #{\varepsilon(h) \to 0} as #{h \to 0} and #{\eta(k) \to 0} as #{k \to 0}.}
+
+\p{Now, taking #{k = \alpha(h) + \varepsilon(h)\Vert h\Vert },}
+
+##{\begin{aligned}
+g(f(a + h)) &= g(f(a) + \alpha(h) + \varepsilon(h)\Vert h\Vert ) \\
+&= g(f(a)) + \beta(\alpha(h) + \varepsilon(h)\Vert h\Vert ) + \eta(\alpha(h) + \varepsilon(h)\Vert h\Vert ) \, \Vert \alpha(h) + \varepsilon(h)\Vert h\Vert \Vert  \\
+&= g(f(a)) + \underbrace{\beta(\alpha(h))}_{\text{linear}} + \underbrace{\zeta(h)\Vert h\Vert }_{\text{small}},
+\end{aligned}}
+
+\p{where}
+
+##{\zeta(h) = \beta(\varepsilon(h)) + \eta(\alpha(h) + \varepsilon(h)\Vert h\Vert ) \left\Vert  \frac{\alpha(h)}{\Vert h\Vert } + \varepsilon(h) \right\Vert .}
+
+\p{Now, #{\varepsilon(h) \to 0} as #{h \to 0} and #{\beta} is linear so continuous, so #{\beta(\varepsilon(h)) \to \beta(0) = 0} as #{h \to 0}.}
+
+\p{Next, #{\alpha} is linear so continuous so #{\alpha(h) \to \alpha(0) = 0} as #{h \to 0}. And #{\varepsilon(h)\Vert h\Vert  \to 0 \times 0 = 0} as #{h \to 0}. So #{\alpha(h) + \varepsilon(h)\Vert h\Vert  \to 0} as #{h \to 0}.}
+
+\p{Without loss of generality #{\eta(0) = 0}, so #{\eta} is continuous at #{0}. Then #{\eta(\alpha(h) + \varepsilon(h)\Vert h\Vert ) \to 0} as #{h \to 0}.}
+
+\p{Finally,}
+
+##{\left\Vert  \frac{\alpha(h)}{\Vert h\Vert } + \varepsilon(h) \right\Vert  \le \frac{\Vert \alpha(h)\Vert }{\Vert h\Vert } + \Vert \varepsilon(h)\Vert  \le \frac{\Vert \alpha\Vert  \Vert h\Vert }{\Vert h\Vert } + \Vert \varepsilon(h)\Vert  = \Vert \alpha\Vert  + \Vert \varepsilon(h)\Vert  \to \Vert \alpha\Vert}
+
+\p{as #{h \to 0}, so this is bounded near #{0}. Hence #{\zeta(h) \to 0} as #{h \to 0}.}
+}

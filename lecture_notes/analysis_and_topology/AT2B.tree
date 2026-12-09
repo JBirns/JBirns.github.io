@@ -1,0 +1,33 @@
+\title{Characterisations of compactness}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a metric space. Then the following are equivalent:}
+
+\ol{
+\li{#{X} is compact;}
+\li{#{X} is sequentially compact;}
+\li{#{X} is complete and totally bounded;}
+}
+
+\p{and, if #{X} is a subspace of #{\mathbb{R}^n} with the Euclidean metric,}
+
+\ul{
+\li{\strong{(4)} #{X \subset \mathbb{R}^n} is closed and bounded.}
+}
+
+\proof{
+\p{We have done (2) #{\iff} (3) (and #{\iff} (4) where appropriate) in the section on sequential compactness. So it only remains to show (1) #{\iff} (2).}
+
+\p{(#{\Rightarrow}) Suppose #{X} is not sequentially compact. Then there is some sequence #{(x_n)} in #{X} with no convergent subsequence. Hence for every point #{a \in X} we can find a neighbourhood of #{a} and hence an open set #{G_a} containing #{a} but containing #{x_n} for only finitely many values of #{n}. (If not, pick an #{a} for which this is not true; then take #{n_1} s.t. #{x_{n_1} \in B_1(a)}, then #{n_2 > n_1} s.t. #{x_{n_2} \in B_{1/2}(a)}, then #{x_{n_3} \in B_{1/3}(a)} with #{n_3 > n_2}, #{\dots}, giving #{x_{n_j} \to a}, a contradiction.) Now let #{\mathcal{C} = \lbrace G_a \mid a \in X\rbrace }. This is an open cover of #{X}. But if #{\mathcal{B} \subset \mathcal{C}} is finite then #{\bigcup_{G \in \mathcal{B}} G} contains #{x_n} for only finitely many #{n}, so #{\bigcup_{G \in \mathcal{B}} G \ne X}. So #{\mathcal{C}} has no finite subcover. Hence #{X} is not compact.}
+
+\p{(#{\Leftarrow}) Suppose #{X} is sequentially compact. Let #{\mathcal{C}} be an open cover of #{X}.}
+
+\p{\em{Claim.} #{\exists \delta > 0} #{\forall a \in X} #{\exists G \in \mathcal{C}} with #{B_\delta(a) \subset G}.}
+
+\p{\em{Proof of claim.} Suppose not. Then #{\forall \delta > 0} #{\exists a \in X} s.t. #{\forall G \in \mathcal{C}}, #{B_\delta(a) \not\subset G}. Taking #{\delta = \frac1n} for each #{n \in \mathbb{N}} we obtain a sequence #{(x_n)} in #{X} s.t. for each #{n}, #{\forall G \in \mathcal{C}}, #{B_{1/n}(x_n) \not\subset G}. By sequential compactness, we can find a convergent subsequence, #{x_{n_j} \to a \in X}, say. Pick #{G \in \mathcal{C}} s.t. #{a \in G}. As #{G} is open, we can pick #{\varepsilon > 0} s.t. #{B_\varepsilon(a) \subset G}. Pick #{j} sufficiently large that #{x_{n_j} \in B_{\varepsilon /2}(a)} and also #{\frac{1}{n_j} < \frac\varepsilon2}. Then #{B_{1/n_j}(x_{n_j}) \subset B_\varepsilon(a) \subset G}, a contradiction. This proves the claim.}
+
+\p{Now take #{\delta} as in the claim. As #{X} is sequentially compact, it is totally bounded, so we can find some finite set #{A \subset X} s.t. #{\forall x \in X} #{\exists a \in A}, #{d(x, a) < \delta}. That is, #{\forall x \in X} #{\exists a \in A}, #{x \in B_\delta(a)}. That is, #{X = \bigcup_{a \in A} B_\delta(a)}. By choice of #{\delta}, for each #{a \in A} we can pick #{G_a \in \mathcal{C}} s.t. #{B_\delta(a) \subset G_a}. So #{\lbrace G_a \mid a \in A\rbrace } is a finite subcover. So #{X} is compact.}
+}

@@ -1,0 +1,7 @@
+\title{#{\pi}-system}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A \em{#{\pi}-system} on a set #{X} is a non-empty subset #{\Pi \subset \mathcal{P}(X)} s.t. #{A, B \in \Pi \Rightarrow A \cap B \in \Pi}.}

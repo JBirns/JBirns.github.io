@@ -1,0 +1,10 @@
+\title{More complete spaces}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\p{\strong{(6)} If #{[a, b]} is a closed interval, then #{C([a, b])} with the uniform metric is complete.}
+\p{\em{Proof.} (1) Let #{(f_n)} be a Cauchy sequence in #{C([a, b])}. (2) We know #{C([a, b])} is a subspace of #{B([a, b])} with the uniform metric. We know #{B([a, b])} is complete and #{(f_n)} is a Cauchy sequence in #{B([a, b])}, so in #{B([a, b])}, #{f_n \to f} for some #{f}. (3) Each #{f_n} is continuous and #{f_n \to f} uniformly, so #{f} is continuous, i.e. #{f \in C([a, b])}. (4) Finally, each #{f_n \in C([a, b])}, #{f \in C([a, b])} and #{f_n \to f} uniformly, so #{d(f_n, f) \to 0}.}}
+}

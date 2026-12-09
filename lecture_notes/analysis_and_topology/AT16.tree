@@ -1,0 +1,7 @@
+\title{Subspaces}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{(X, d)} is a metric space and #{Y \subset X}. Then #{d|_{Y^2}} (#{d} restricted to #{Y^2}) is a metric on #{Y}. We say #{Y} with this metric is a \em{subspace} of #{X}.}

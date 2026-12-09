@@ -1,0 +1,7 @@
+\title{Global solutions}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{This is not that much use as stated: it doesn’t provide a global solution, and there might or might not be one. In practice, given appropriate conditions on #{\phi}, we can often “patch together” local solutions. This is beyond the scope of this course.}

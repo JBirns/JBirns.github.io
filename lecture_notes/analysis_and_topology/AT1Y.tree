@@ -1,0 +1,19 @@
+\title{Sequentially compact iff complete and totally bounded}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A metric space is sequentially compact #{\iff} it is complete and totally bounded.}
+
+\proof{
+\p{(#{\Leftarrow}) Suppose the metric space #{(X, d)} is complete and totally bounded. Let #{(x_n)_{n \ge 1}} be a sequence in #{X}. As #{X} is totally bounded, we can find a finite #{A_1 \subset X} s.t. #{\forall x \in X} #{\exists a \in A_1}, #{d(x, a) < 1}. In particular, there is an infinite set #{N_1 \subset \mathbb{N}} and a point #{a_1 \in A_1} s.t. #{\forall n \in N_1}, #{d(x_n, a_1) < 1}. Hence #{\forall m, n \in N_1}, #{d(x_n, x_m) < 2}.}
+
+\p{Similarly we can find a finite set #{A_2 \subset X} s.t. #{\forall x \in X} #{\exists a \in A_2}, #{d(x, a) < \frac12}. In particular, there is an infinite set #{N_2 \subset N_1} s.t. #{\forall n \in N_2}, #{d(x_n, a_2) < \frac12} (for some #{a_2 \in A_2}) and thus #{\forall m, n \in N_2}, #{d(x_m, x_n) < 1}.}
+
+\p{Keep going: we get a sequence #{N_1 \supset N_2 \supset N_3 \supset \cdots} of infinite subsets of #{\mathbb{N}} s.t. #{\forall i} #{\forall m, n}, #{m, n \in N_i \Rightarrow d(x_m, x_n) < 2/i}. Now pick #{n_1 \in N_1}. Then pick #{n_2 \in N_2} with #{n_2 > n_1}, then pick #{n_3 \in N_3} with #{n_3 > n_2}, …. We obtain a subsequence #{(x_{n_j})} of #{(x_n)} s.t. #{\forall j}, #{n_j \in N_j}. Thus if #{i \le j} then #{n_i, n_j \in N_i} and so #{d(x_{n_i}, x_{n_j}) < 2/i}. Hence #{(x_{n_j})} is a Cauchy sequence and hence, by completeness, converges. Thus #{X} is sequentially compact.}
+
+\p{(#{\Rightarrow}) Suppose #{X} is not complete. Then #{X} has a Cauchy sequence #{(x_n)} which doesn’t converge. Suppose we have a convergent subsequence, say #{x_{n_j} \to x}. Then #{x_n \to x} (same proof as GPC in reals from here on), a contradiction.}
+
+\p{Suppose #{X} is not totally bounded. Then there is some #{\delta > 0} s.t. whenever #{A \subset X} is finite, #{\exists x \in X} #{\forall a \in A}, #{d(x, a) \ge \delta}. So pick #{x_1 \in X}. Pick #{x_2 \in X} s.t. #{d(x_1, x_2) \ge \delta}. Pick #{x_3 \in X} s.t. #{d(x_1, x_3) \ge \delta} and #{d(x_2, x_3) \ge \delta}, …. You get a sequence #{(x_n)} in #{X} s.t. #{\forall i, j}, #{i \ne j \Rightarrow d(x_i, x_j) \ge \delta}. Hence #{(x_n)} has no convergent subsequence, a contradiction.}
+}

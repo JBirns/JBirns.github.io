@@ -1,0 +1,7 @@
+\title{Pointwise and uniformly bounded}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \subset \mathbb{R}} and let #{f_n : X \to \mathbb{R}} for each #{n \ge 1}. We say #{(f_n)} is \em{pointwise bounded} if #{\forall x\; \exists M\; \forall n} s.t. #{|f_n(x)| \le M}. We say #{(f_n)} is \em{uniformly bounded} if #{\exists M\; \forall x\; \forall n} s.t. #{|f_n(x)| \le M}.}

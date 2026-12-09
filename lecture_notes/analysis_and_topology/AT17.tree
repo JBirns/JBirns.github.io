@@ -1,0 +1,11 @@
+\title{Convergence in a metric space}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X, d)} be a metric space, let #{(x_n)} be a sequence in #{X} and let #{x \in X}. We say #{(x_n)} \em{converges} to #{x} and write ‘#{x_n \to x}’ or ‘#{x_n \to x} as #{n \to \infty}’ if}
+
+##{\forall \varepsilon > 0\; \exists N\; \forall n \ge N \text{ s.t. } d(x_n, x) < \varepsilon.}
+
+\p{Equivalently, #{x_n \to x \iff d(x_n, x) \to 0} in #{\mathbb{R}}.}

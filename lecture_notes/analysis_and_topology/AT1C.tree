@@ -1,0 +1,13 @@
+\title{Sequential continuity}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X, d)}, #{(Y, e)} be metric spaces, let #{f : X \to Y} and #{a \in X}. Then #{f} is continuous at #{a} #{\iff} whenever #{(x_n)} is a sequence in #{X} with #{x_n \to a}, then #{f(x_n) \to f(a)}.}
+
+\proof{
+\p{(#{\Rightarrow}) Suppose #{f} is continuous at #{a}. Let #{(x_n)} be a sequence in #{X} with #{x_n \to a}. Let #{\varepsilon > 0}. As #{f} is continuous at #{a} we can find #{\delta > 0} s.t. #{\forall x \in X}, #{d(x, a) < \delta \Rightarrow e(f(x), f(a)) < \varepsilon}. As #{x_n \to a} we can find #{N} s.t. #{n \ge N \Rightarrow d(x_n, a) < \delta}. Let #{n \ge N}. Then #{d(x_n, a) < \delta} so #{e(f(x_n), f(a)) < \varepsilon}. Hence #{f(x_n) \to f(a)}.}
+
+\p{(#{\Leftarrow}) Suppose #{f} is not continuous at #{a}. Then there is some #{\varepsilon > 0} s.t. #{\forall \delta > 0} #{\exists x \in X} with #{d(x, a) < \delta} but #{e(f(x), f(a)) \ge \varepsilon}. Now take #{\delta = \frac11, \frac12, \frac13, \dots}; we obtain a sequence #{(x_n)} with, for each #{n}, #{d(x_n, a) < \frac1n} but #{e(f(x_n), f(a)) \ge \varepsilon}. Hence #{x_n \to a} but #{f(x_n) \not\to f(a)}.}
+}

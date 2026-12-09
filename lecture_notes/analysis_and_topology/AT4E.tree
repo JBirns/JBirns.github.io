@@ -1,0 +1,30 @@
+\title{Derivatives via components and partial derivatives}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f : \mathbb{R}^n \to \mathbb{R}^m} and #{a \in \mathbb{R}^n}. Write #{f = \begin{pmatrix} f_1 \\ \vdots \\ f_m \end{pmatrix}} where for each #{i}, #{f_i : \mathbb{R}^n \to \mathbb{R}}. Then}
+
+\ol{
+\li{#{f} is differentiable at #{a} #{\iff} each #{f_i} is differentiable at #{a}, in which case #{Df|_a = \begin{pmatrix} Df_1|_a \\ \vdots \\ Df_m|_a \end{pmatrix}};}
+\li{if #{f} is differentiable at #{a} and #{A} is the matrix of #{Df|_a} in terms of the standard bases, then #{A_{ij} = D_j f_i(a)}.}
+}
+
+\proof{
+\p{(1) (#{\Rightarrow}) Write #{f(a + h) = f(a) + Df|_a(h) + \varepsilon(h)\Vert h\Vert } where #{\varepsilon(h) \to 0} as #{h \to 0}. Then #{f_i(a + h) = f_i(a) + (Df|_a)_i(h) + \varepsilon_i(h)\Vert h\Vert } where #{(Df|_a)_i : \mathbb{R}^n \to \mathbb{R}} is linear and #{|\varepsilon_i(h)| \le \Vert \varepsilon(h)\Vert  \to 0} as #{h \to 0}.}
+
+\p{(#{\Leftarrow}) For each #{i}, write #{f_i(a + h) = f_i(a) + Df_i|_a(h) + \varepsilon_i(h)\Vert h\Vert }. Then #{f(a + h) = f(a) + \alpha(h) + \varepsilon(h)\Vert h\Vert }, where}
+
+##{\alpha = \begin{pmatrix} Df_1|_a \\ \vdots \\ Df_m|_a \end{pmatrix} : \mathbb{R}^n \to \mathbb{R}^m}
+
+\p{is linear and}
+
+##{\Vert \varepsilon(h)\Vert  = \left\Vert  \begin{pmatrix} \varepsilon_1(h) \\ \vdots \\ \varepsilon_m(h) \end{pmatrix} \right\Vert  = \sqrt{\sum_{i=1}^m \varepsilon_i(h)^2} \to 0 \quad \text{as } h \to 0.}
+
+\p{(2) Write #{f(a + h) = f(a) + Df|_a(h) + \varepsilon(h)\Vert h\Vert } where #{\varepsilon(h) \to 0} as #{h \to 0}. Let #{e_1, \dots, e_n} be the standard basis of #{\mathbb{R}^n}. Then}
+
+##{\frac{f(a + k e_j) - f(a)}{k} = \frac{Df|_a(k e_j) + \varepsilon(k e_j) \Vert k e_j\Vert }{k} = Df|_a(e_j) \pm \varepsilon(k e_j) \to Df|_a(e_j)}
+
+\p{as #{k \to 0}. So all partial derivatives of #{f} exist at #{a} and #{D_j f(a) = Df|_a(e_j)}, whose #{i}th component is #{A_{ij}}.}
+}

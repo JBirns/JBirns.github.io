@@ -1,0 +1,11 @@
+\title{GPC for #{\mathbb{R}^2}}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Any Cauchy sequence in #{\mathbb{R}^2} converges.}
+
+\proof{
+\p{Let #{(z_n)} be a Cauchy sequence in #{\mathbb{R}^2}. Write #{z_n = (x_n, y_n)}. For all #{m, n}, #{|x_m - x_n| \le \Vert z_m - z_n\Vert }, so #{(x_n)} is a Cauchy sequence in #{\mathbb{R}}, so converges by GPC. Similarly #{(y_n)} converges in #{\mathbb{R}}. So by \ref{AT07}, #{(z_n)} converges.}
+}

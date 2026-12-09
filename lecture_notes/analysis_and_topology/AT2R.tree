@@ -1,0 +1,11 @@
+\title{Hausdorff and non-Hausdorff spaces}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{Metric spaces are Hausdorff. Indeed, if #{(X, d)} is a metric space and #{x, y \in X}, #{x \ne y}, then let #{\delta = d(x, y) > 0} and take #{G = B_{\delta /2}(x)} and #{H = B_{\delta /2}(y)}.}
+\li{Indiscrete spaces are not Hausdorff (assuming #{|X| \ge 2}).}
+\li{The cofinite topology is not Hausdorff. Let #{X} be an infinite set with the cofinite topology and let #{x, y \in X} with #{x \ne y}. Let #{G, H \subset X} be open with #{x \in G}, #{y \in H}. Clearly #{G, H \ne \emptyset}, so #{X \setminus G}, #{X \setminus H} are finite and so #{X \setminus (G \cap H) = (X \setminus G) \cup (X \setminus H)} is finite. In particular, #{G \cap H \ne \emptyset}. Similarly, the cocountable topology is not Hausdorff.}
+}

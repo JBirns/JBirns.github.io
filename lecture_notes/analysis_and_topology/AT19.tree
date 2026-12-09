@@ -1,0 +1,7 @@
+\title{The limit}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{This justifies talking about \em{the} limit of a convergent sequence in a metric space, and writing #{x = \lim_{n \to \infty} x_n} if #{x_n \to x}.}

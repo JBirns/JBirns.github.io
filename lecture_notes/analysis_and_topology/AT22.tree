@@ -1,0 +1,19 @@
+\title{Homeomorphisms preserve convergence and continuity}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(V, b)}, #{(W, c)}, #{(X, d)}, #{(Y, e)} be metric spaces and #{f : X \to V}, #{g : Y \to W} be homeomorphisms.}
+
+\ol{
+\li{In #{X}, #{x_n \to x} iff in #{V}, #{f(x_n) \to f(x)}.}
+\li{A function #{h : X \to Y} is continuous at #{a \in X} iff #{g \circ h \circ f^{-1}} is continuous at #{f(a) \in V}.}
+}
+
+\proof{
+\ol{
+\li{#{x_n \to x \Rightarrow f(x_n) \to f(x)} as #{f} is continuous; #{f(x_n) \to f(x) \Rightarrow x_n = f^{-1}(f(x_n)) \to f^{-1}(f(x)) = x} as #{f^{-1}} is continuous.}
+\li{#{h} continuous #{\Rightarrow} #{g \circ h \circ f^{-1}} continuous (composition of continuous functions), and #{g \circ h \circ f^{-1}} continuous #{\Rightarrow} #{h = g^{-1} \circ (g \circ h \circ f^{-1}) \circ f} is continuous similarly.}
+}
+}

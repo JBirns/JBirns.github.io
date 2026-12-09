@@ -1,0 +1,7 @@
+\title{Open ball}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X, d)} be a metric space, let #{a \in X} and let #{\varepsilon > 0}. The \em{open ball of radius #{\varepsilon} about #{a}} is the set #{B_\varepsilon(a) = \lbrace x \in X \mid d(x, a) < \varepsilon\rbrace }.}

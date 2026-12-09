@@ -1,0 +1,11 @@
+\title{Differentiable implies continuous}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f : \mathbb{R}^n \to \mathbb{R}^m} be differentiable at #{a \in \mathbb{R}^n}. Then #{f} is continuous at #{a}.}
+
+\proof{
+\p{#{f(a + h) = f(a) + Df|_a(h) + \varepsilon(h)\Vert h\Vert } where #{\varepsilon(h) \to 0} as #{h \to 0}, and #{Df|_a} is linear, so continuous, so #{Df|_a(h) \to Df|_a(0) = 0} as #{h \to 0}. Thus #{f(a + h) \to f(a)} as #{h \to 0}.}
+}

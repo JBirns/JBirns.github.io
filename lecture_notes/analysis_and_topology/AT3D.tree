@@ -1,0 +1,22 @@
+\title{Products of Hausdorff and compact spaces}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{A product of Hausdorff spaces is Hausdorff.}
+\li{A product of compact spaces is compact.}
+}
+
+\proof{
+\p{Let #{(X, \tau)}, #{(Y, \sigma)} be topological spaces and let #{\rho} be the product topology on #{X \times Y}.}
+
+\p{(1) Suppose #{X, Y} are Hausdorff. Let #{(x, y), (z, w) \in X \times Y} with #{(x, y) \ne (z, w)}; without loss of generality #{x \ne z}. As #{X} is Hausdorff, we can find #{G, H \in \tau} with #{G \cap H = \emptyset}, #{x \in G}, #{z \in H}. Then #{G \times Y, H \times Y \in \rho} with #{(G \times Y) \cap (H \times Y) = \emptyset} and #{(x, y) \in G \times Y}, #{(z, w) \in H \times Y}. So #{X \times Y} is Hausdorff.}
+
+\p{(2) Suppose #{X, Y} are compact. Let #{\mathcal{C} \subset \rho} be an open cover of #{X \times Y}. Fix #{x \in X}. For each #{y \in Y}, there is some #{G_y \in \mathcal{C}} s.t. #{(x, y) \in G_y}. Hence (as #{G_y} is a union of sets in #{\tau \times \sigma}) we can find #{U_y \in \tau} and #{V_y \in \sigma} s.t. #{(x, y) \in U_y \times V_y \subset G_y}. In particular, we have #{x \in U_y} and #{y \in V_y}. Thus #{\lbrace V_y \mid y \in Y\rbrace  \subset \sigma} is an open cover of #{Y}. So, as #{Y} is compact, it has a finite subcover #{\lbrace V_{y_1}, \dots, V_{y_n}\rbrace }, say. Let #{W = \bigcap_{i=1}^n U_{y_i}}. Then #{W} is open in #{X} and #{x \in W}. Moreover,}
+
+##{W \times Y \subset \bigcup_{i=1}^n (U_{y_i} \times V_{y_i}) \subset \bigcup_{i=1}^n G_{y_i}.}
+
+\p{Now, do this for each #{x \in X} to obtain #{W_x = W}, #{n_x = n} and #{G_{y_i}^{(x)} = G_{y_i}} (#{1 \le i \le n_x}) as above. Then #{\lbrace W_x \mid x \in X\rbrace  \subset \tau} is an open cover of #{X}. So, since #{X} is compact, it has a finite subcover #{\lbrace W_{x_1}, \dots, W_{x_m}\rbrace }. Now #{X = \bigcup_{j=1}^m W_{x_j}} and for each #{j}, #{W_{x_j} \times Y \subset \bigcup_{i=1}^{n_{x_j}} G_{y_i}^{(x_j)}}. Thus #{\lbrace G_{y_i}^{(x_j)} \mid 1 \le j \le m,\; 1 \le i \le n_{x_j}\rbrace } is an open cover of #{X \times Y} and hence a finite subcover of #{\mathcal{C}}. Thus #{X \times Y} is compact.}
+}

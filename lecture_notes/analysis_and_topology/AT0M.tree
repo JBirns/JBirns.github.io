@@ -1,0 +1,9 @@
+\title{Uniformly Cauchy}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \subset \mathbb{R}} and let #{f_n : X \to \mathbb{R}} for each #{n \ge 1}. We say #{(f_n)} is \em{uniformly Cauchy} if}
+
+##{\forall \varepsilon > 0\; \exists N\; \forall m, n \ge N,\; \forall x \in X \text{ s.t. } |f_m(x) - f_n(x)| < \varepsilon.}

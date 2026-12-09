@@ -1,0 +1,38 @@
+\title{Lindelöf–Picard}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{a, b \in \mathbb{R}} (#{a < b}), #{y_0 \in \mathbb{R}^n}, #{\delta > 0} and #{t_0 \in (a, b)}. Let #{\phi : [a, b] \times \overline{B_\delta}(y_0) \to \mathbb{R}^n} be continuous, and suppose there is some #{K > 0} s.t.}
+
+##{\forall t \in [a, b] \; \forall y, z \in \overline{B_\delta}(y_0), \quad \Vert \phi(t, y) - \phi(t, z)\Vert  \le K \Vert y - z\Vert .}
+
+\p{Then #{\exists} some #{\varepsilon > 0} s.t. #{[t_0 - \varepsilon, t_0 + \varepsilon] \subset [a, b]} and the IVP #{f'(t) = \phi(t, f(t))} with #{f(t_0) = y_0} has a unique solution on #{[t_0 - \varepsilon, t_0 + \varepsilon]}.}
+
+\proof{
+\p{As #{\phi} is a continuous function on a compact set, #{\exists M} s.t. #{\forall t \in [a, b]}, #{\forall y \in \overline{B_\delta}(y_0)}, #{\Vert \phi(t, y)\Vert  \le M}. Take #{\varepsilon > 0} s.t. #{[t_0 - \varepsilon, t_0 + \varepsilon] \subset [a, b]}. Let #{X = C([t_0 - \varepsilon, t_0 + \varepsilon], \overline{B_\delta}(y_0))}. Then by \ref{AT51}, #{X} is a complete metric space with the uniform metric #{d}. And obviously #{X \ne \emptyset}.}
+
+\p{For #{g \in X}, define #{Tg : [t_0 - \varepsilon, t_0 + \varepsilon] \to \mathbb{R}^n} by}
+
+##{t \mapsto y_0 + \int_{t_0}^t \phi(x, g(x)) \, dx.}
+
+\p{Note that by the FTC, #{Tf = f} iff #{f} is a solution of (#{*}).}
+
+\p{Now, if #{g \in X} and #{t \in [t_0 - \varepsilon, t_0 + \varepsilon]} then}
+
+##{\Vert Tg(t) - y_0\Vert  = \left\Vert  \int_{t_0}^t \phi(x, g(x)) \, dx \right\Vert  \le \left| \int_{t_0}^t \Vert \phi(x, g(x))\Vert  \, dx \right| \le M\varepsilon.}
+
+\p{Also if #{g, h \in X} and #{t \in [t_0 - \varepsilon, t_0 + \varepsilon]} then}
+
+##{\begin{aligned}
+\Vert Tg(t) - Th(t)\Vert  &= \left\Vert  \int_{t_0}^t \left( \phi(x, g(x)) - \phi(x, h(x)) \right) dx \right\Vert  \\
+&\le \left| \int_{t_0}^t \Vert \phi(x, g(x)) - \phi(x, h(x))\Vert  \, dx \right| \\
+&\le \left| \int_{t_0}^t K \Vert g(x) - h(x)\Vert  \, dx \right| \\
+&\le K\varepsilon \, d(g, h),
+\end{aligned}}
+
+\p{i.e. #{d(Tg, Th) \le K\varepsilon \, d(g, h)}.}
+
+\p{So taking #{\varepsilon \le \min\lbrace \frac{\delta}{M}, \frac{1}{2K}\rbrace } we have that #{T} maps #{X} to #{X} and is a contraction of #{X}, and so has a unique fixed point by the contraction mapping theorem, as desired.}
+}

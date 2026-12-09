@@ -1,6 +1,6 @@
 [forest]
 # Folders that hold your .tree files (one tree = one page / one note).
-trees = ["trees", "references", "lecture_notes/galois", "lecture_notes/computational_learning", "lecture_notes/groups", "lecture_notes/linear_algebra", "lecture_notes/additive_combi", "lecture_notes/classical_combinatorics", "lecture_notes/complex_analysis", "lecture_notes/asymptotic", "lecture_notes/diff_eqns", "lecture_notes/rep_symmetric", "lecture_notes/methods", "trees/teaching/MA221", "lecture_notes/probability", "lecture_notes/numbers_and_sets", "lecture_notes/applied_prob", "lecture_notes/real_analysis", "lecture_notes/v_and_m", "lecture_notes/numerical", "lecture_notes/number_theory"]
+trees = ["trees", "references", "lecture_notes/galois", "lecture_notes/computational_learning", "lecture_notes/groups", "lecture_notes/linear_algebra", "lecture_notes/additive_combi", "lecture_notes/classical_combinatorics", "lecture_notes/complex_analysis", "lecture_notes/asymptotic", "lecture_notes/diff_eqns", "lecture_notes/rep_symmetric", "lecture_notes/methods", "trees/teaching/MA221", "lecture_notes/probability", "lecture_notes/numbers_and_sets", "lecture_notes/applied_prob", "lecture_notes/real_analysis", "lecture_notes/v_and_m", "lecture_notes/numerical", "lecture_notes/number_theory", "lecture_notes/analysis_and_topology"]
 
 # Folders whose files (images, PDFs, ...) are copied to the site as-is.
 assets = ["assets"]

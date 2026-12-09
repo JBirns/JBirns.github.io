@@ -1,0 +1,11 @@
+\title{Limits are unique}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{That is, if #{(X, d)} is a metric space, #{(x_n)} a sequence in #{X}, #{x, y \in X} with #{x_n \to x} and #{x_n \to y}, then #{x = y}.}
+
+\proof{
+\p{For each #{n}, #{d(x, y) \le d(x, x_n) + d(x_n, y) = d(x_n, x) + d(x_n, y) \to 0 + 0 = 0}. So #{d(x, y) \to 0} as #{n \to \infty}. But #{d(x, y)} is constant, so #{d(x, y) = 0}. So #{x = y}.}
+}

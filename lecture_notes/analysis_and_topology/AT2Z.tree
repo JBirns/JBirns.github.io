@@ -1,0 +1,11 @@
+\title{Subspaces of Hausdorff spaces}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A subspace of a Hausdorff space is Hausdorff.}
+
+\proof{
+\p{Let #{(X, \tau)} be Hausdorff, #{Y \subset X}, #{\sigma} the subspace topology on #{Y}. Let #{x, y \in Y} with #{x \ne y}. As #{X} is Hausdorff we can find #{G, H \in \tau} with #{x \in G}, #{y \in H}, #{G \cap H = \emptyset}. Then #{G \cap Y, H \cap Y \in \sigma} with #{x \in G \cap Y}, #{y \in H \cap Y}, #{(G \cap Y) \cap (H \cap Y) = \emptyset}.}
+}

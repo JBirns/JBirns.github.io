@@ -1,0 +1,7 @@
+\title{Sequences are not enough}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In a metric space, the topology is completely determined by convergence of sequences. This is not true for a general topological space. Hence we’ll tend to concentrate more on continuity than on convergence of sequences.}

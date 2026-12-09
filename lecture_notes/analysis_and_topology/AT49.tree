@@ -1,0 +1,11 @@
+\title{Operator norm}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The \em{operator norm} on #{\mathcal{L}(\mathbb{R}^n, \mathbb{R}^m)} is defined by}
+
+##{\Vert \alpha\Vert  = \sup\lbrace \Vert \alpha x\Vert  : \Vert x\Vert  = 1\rbrace ,}
+
+\p{where #{\Vert \alpha x\Vert } is the usual Euclidean norm in #{\mathbb{R}^m}.}

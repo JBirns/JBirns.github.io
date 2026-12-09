@@ -1,0 +1,7 @@
+\title{Totally bounded}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X, d)} be a metric space. We say #{X} is \em{totally bounded} if #{\forall \delta > 0} we can find a finite set #{A \subset X} s.t. #{\forall x \in X}, #{\exists a \in A}, #{d(x, a) < \delta}.}

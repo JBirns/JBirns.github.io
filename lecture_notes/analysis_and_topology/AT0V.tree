@@ -1,0 +1,19 @@
+\title{Radius of convergence of the derivative}
+\taxon{Lemma}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\sum a_n x^n} be a real power series with radius of convergence #{R > 0}. Then the power series #{\sum_{n \ge 1} n a_n x^{n-1}} has radius of convergence at least #{R}.}
+
+\proof{
+\p{Let #{x \in \mathbb{R}}, #{0 < |x| < R}. Pick #{w} with #{|x| < w < R}. Then #{\sum a_n w^n} is absolutely convergent, so #{a_n w^n \to 0}, so #{\exists M} s.t. #{\forall n}, #{|a_n w^n| \le M}. For each #{n},}
+
+##{|n a_n x^{n-1}| = |a_n w^n| \Bigl| \frac{x}{w} \Bigr|^n \frac{1}{|x|} \cdot n.}
+
+\p{Let #{\alpha = |x/w| < 1} and #{C = \frac{M}{|x|}}, a constant. Then #{|n a_n x^{n-1}| \le C n \alpha^n}. By the comparison test, it is enough to show that #{\sum n\alpha^n} converges. Note}
+
+##{\frac{(n + 1)\alpha^{n+1}}{n \alpha^n} = \Bigl(1 + \frac1n\Bigr)\alpha \to \alpha < 1 \quad \text{as } n \to \infty,}
+
+\p{so we are done by the ratio test.}
+}

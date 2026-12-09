@@ -1,0 +1,15 @@
+\title{Convergence in strange topologies}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{Let #{X} be an uncountable set with the cocountable topology. Which sequences converge in #{X}? Suppose #{x_n \to x}. Let #{N = (X \setminus \lbrace x_n \mid n \in \mathbb{N}\rbrace ) \cup \lbrace x\rbrace }. Then #{N} is open and #{x \in N}, so #{N} is a neighbourhood of #{x}. So #{\exists N'} #{\forall n \ge N'}, #{x_n \in N}. So #{\exists N'} #{\forall n \ge N'}, #{x_n = x}. Obviously, if #{\exists N'} #{\forall n \ge N'}, #{x_n = x} then #{x_n \to x}. So the only convergent sequences in this space are the eventually constant ones.}
+\li{\p{Let #{X = \lbrace 1, 2, 3\rbrace } with the indiscrete topology. Let #{x_n = i \in X} with #{i \equiv n \pmod 3}, so the sequence is #{1, 2, 3, 1, 2, 3, 1, \dots}.}
+\p{\em{Claim.} #{x_n \to 2}.}
+\p{\em{Proof.} Let #{N} be a neighbourhood of #{2}. Then #{\exists G} open s.t. #{2 \in G \subset N}. But the only open sets are #{\emptyset} and #{\lbrace 1, 2, 3\rbrace }, so #{G = \lbrace 1, 2, 3\rbrace }. So #{N = \lbrace 1, 2, 3\rbrace }, so #{\forall n}, #{x_n \in N}. #{\square}}
+\p{Similarly #{x_n \to 1} and #{x_n \to 3}.}}
+}
+
+\p{\strong{Limits of convergent sequences need not be unique!} So we can’t write #{\lim_{n \to \infty} x_n}. N.B. The above proof shows that in any indiscrete space every sequence converges to every point of the space.}

@@ -1,0 +1,11 @@
+\title{Path-connected implies connected}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A path-connected space #{X} is connected.}
+
+\proof{
+\p{Suppose #{U, V} disconnect #{X}. Pick #{a \in U}, #{b \in V}. Let #{\phi} be a path in #{X} from #{a} to #{b}. Then #{U, V} disconnect #{\phi([0, 1])}, a contradiction since the continuous image of a connected set is connected.}
+}

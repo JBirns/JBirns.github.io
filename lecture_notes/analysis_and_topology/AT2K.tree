@@ -1,0 +1,13 @@
+\title{Open, closed, neighbourhood, continuous, homeomorphism}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X, \tau)} be a topological space. We say #{G \subset X} is \em{open} if #{G \in \tau}. We say #{F} is \em{closed} if #{X \setminus F \in \tau}. We say #{N \subset X} is a \em{neighbourhood} of #{a \in X} if #{\exists G \subset X} open with #{a \in G \subset N}.}
+
+\p{Let #{(Y, \sigma)} be another topological space. Let #{f : X \to Y}. We say #{f} is \em{continuous} if whenever #{G \subset Y} is open then #{f^{-1}(G) \subset X} is open; that is, #{f} is continuous iff #{\forall G \in \sigma}, #{f^{-1}(G) \in \tau}. We say #{f} is \em{continuous at} #{a \in X} if whenever #{N \subset Y} is a neighbourhood of #{f(a)} then #{f^{-1}(N) \subset X} is a neighbourhood of #{a}.}
+
+\p{We say #{f} is a \em{homeomorphism} and #{X, Y} are \em{homeomorphic} if #{f} is a bijection and both #{f, f^{-1}} are continuous.}
+
+\p{A property is \em{topological} if it is preserved by homeomorphisms, that is to say, if #{X, Y} are homeomorphic then #{X} has the property iff #{Y} does.}

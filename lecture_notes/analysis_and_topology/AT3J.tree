@@ -1,0 +1,7 @@
+\title{#{\mathbb{R}/\mathbb{Z}} is a circle}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Recall we had #{\mathbb{R}} with the usual topology, #{x \sim y} iff #{x - y \in \mathbb{Z}}, and #{S^1 = \lbrace x \in \mathbb{R}^2 \mid \Vert x\Vert  = 1\rbrace } with the subspace topology inherited from the Euclidean topology on #{\mathbb{R}^2}. We claimed #{\mathbb{R}/{\sim}} is homeomorphic to #{S^1}. Define #{f : \mathbb{R} \to S^1} by #{f(x) = (\sin 2\pi x, \cos 2\pi x)}. Clearly #{f} is a continuous surjection, and it respects #{\sim}. By \ref{AT3H} there is a unique continuous #{\bar f : \mathbb{R}/{\sim} \to S^1} with #{\bar f \circ q = f}. Clearly #{\bar f} is a continuous bijection (for injectivity, note each #{x \in S^1} is #{f(a)} for a unique #{a \in \lbrack 0, 1\rparen } and each #{b \in \mathbb{R}} has #{b \sim a} for a unique #{a \in \lbrack 0, 1\rparen }). Now #{\mathbb{R}/{\sim} = q([0, 1])} is a continuous image of a compact set so is compact. And #{S^1} is Hausdorff. Any continuous bijection from a compact space to a Hausdorff space is a homeomorphism. So done: #{\bar f} is a homeomorphism from #{\mathbb{R}/{\sim}} to #{S^1}.}

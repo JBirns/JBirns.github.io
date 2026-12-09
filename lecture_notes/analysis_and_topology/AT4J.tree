@@ -1,0 +1,7 @@
+\title{Zero derivative in one variable}
+\taxon{Recall}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{f : \mathbb{R} \to \mathbb{R}} is differentiable with zero derivative everywhere then #{f} is constant. This followed from the MVT.}

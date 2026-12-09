@@ -1,0 +1,20 @@
+\title{Second derivative test}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f : \mathbb{R}^n \to \mathbb{R}} and #{a \in \mathbb{R}^n}. Suppose #{f} is twice continuously differentiable at #{a} (so in particular #{D^2 f|_a} is a symmetric bilinear form). Then}
+
+\ul{
+\li{#{Df|_a = 0} and #{D^2 f|_a} positive definite #{\Rightarrow} #{a} is a local minimum;}
+\li{#{Df|_a = 0} and #{D^2 f|_a} negative definite #{\Rightarrow} #{a} is a local maximum.}
+}
+
+\proof{
+\p{Suppose without loss of generality #{D^2 f|_a} is positive definite (otherwise consider #{-f}). Then with respect to some orthonormal basis, #{D^2 f|_a} has a diagonal matrix with strictly positive entries on the leading diagonal. Hence #{\forall x \in \mathbb{R}^n}, #{D^2 f|_a(x, x) \ge \mu \Vert x\Vert ^2}, where #{\mu > 0} is the least eigenvalue of #{D^2 f|_a}. By \ref{AT4Y},}
+
+##{\frac{f(a + h) - f(a)}{\Vert h\Vert ^2} = \frac12 \frac{D^2 f|_a(h, h)}{\Vert h\Vert ^2} + o(1) \ge \frac12 \mu + o(1) \to \frac12 \mu \quad \text{as } h \to 0.}
+
+\p{But #{\frac12 \mu > 0}, so for #{h \ne 0} sufficiently small, #{\frac{f(a + h) - f(a)}{\Vert h\Vert ^2} > 0}, so #{f(a + h) - f(a) > 0}. So #{a} is a local minimum for #{f}.}
+}

@@ -1,0 +1,11 @@
+\title{Properties of subsets}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{This does make sense: if #{Y \subset X} then #{Y} itself is a metric space as a subspace of #{X}, so we can say e.g. ‘#{Y} is complete’ to mean the metric space #{Y} (as a subspace of #{X}) is complete. We could do exactly the same with any further properties of metric spaces we define.}
+
+\proof{
+\p{Let #{(X, d)} be a metric space and #{Y \subset X} with #{X} complete and #{Y} closed. (1) Let #{(x_n)} be a Cauchy sequence in #{Y}. (2) Now #{(x_n)} is a Cauchy sequence in #{X}, so by completeness #{x_n \to x} in #{X} for some #{x \in X}. (3) #{Y \subset X} is closed, so #{x \in Y}. (4) Finally we now have each #{x_n \in Y}, #{x \in Y} and #{x_n \to x} in #{X}, so #{d(x_n, x) \to 0}. So #{x_n \to x} in #{Y}.}
+}

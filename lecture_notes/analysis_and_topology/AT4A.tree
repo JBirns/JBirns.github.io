@@ -1,0 +1,17 @@
+\title{Properties of the operator norm}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\Vert \cdot\Vert } be the operator norm on #{V = \mathcal{L}(\mathbb{R}^n, \mathbb{R}^m)}. Let #{\alpha, \beta \in V}. Then}
+
+\ol{
+\li{#{\Vert \alpha\Vert  \ge 0}, with equality iff #{\alpha = 0};}
+\li{#{\forall \lambda \in \mathbb{R}}, #{\Vert \lambda \alpha\Vert  = |\lambda| \Vert \alpha\Vert };}
+\li{#{\Vert \alpha + \beta\Vert  \le \Vert \alpha\Vert  + \Vert \beta\Vert };}
+\li{#{\forall x \in \mathbb{R}^n}, #{\Vert \alpha x\Vert  \le \Vert \alpha\Vert  \Vert x\Vert };}
+\li{#{\Vert \alpha \beta\Vert  \le \Vert \alpha\Vert  \Vert \beta\Vert } (whenever the composite #{\alpha\beta} makes sense);}
+\li{\p{if #{\Vert \cdot\Vert '} is the Euclidean norm on #{V \cong \mathbb{R}^{mn}} with the standard isomorphism, then there exist constants #{c, d > 0} (depending on #{m, n}) s.t.}
+##{c \Vert \alpha\Vert  \le \Vert \alpha\Vert ' \le d \Vert \alpha\Vert .}}
+}

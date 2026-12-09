@@ -1,0 +1,65 @@
+\title{The second derivative}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We’ll start with a result on partial derivatives:}
+
+##{\frac{\partial^2 f}{\partial x \partial y} = \frac{\partial^2 f}{\partial y \partial x}.}
+
+\transclude{AT4Q}
+
+\p{What is the second derivative really? Let #{f : \mathbb{R}^n \to \mathbb{R}^m} be everywhere differentiable. For each #{x \in \mathbb{R}^n}, #{Df|_x \in \mathcal{L}(\mathbb{R}^n, \mathbb{R}^m)}.}
+
+\transclude{AT4R}
+
+\p{What is #{D^2 f|_a}? We have}
+
+##{D^2 f|_a \in \mathcal{L}(\mathbb{R}^n, \mathcal{L}(\mathbb{R}^n, \mathbb{R}^m)) \cong \operatorname{Bil}(\mathbb{R}^n \times \mathbb{R}^n, \mathbb{R}^m),}
+
+\p{the bilinear maps #{\mathbb{R}^n \times \mathbb{R}^n \to \mathbb{R}^m}. So #{D^2 f|_a} is a bilinear map from #{\mathbb{R}^n \times \mathbb{R}^n \to \mathbb{R}^m}.}
+
+\p{If #{f} is twice differentiable at #{a}, this says}
+
+##{Df|_{a + h} = Df|_a + D^2 f|_a(h) + o(h)}
+
+\p{(everything in this expression is a linear map), i.e.}
+
+##{Df|_{a + h}(k) = Df|_a(k) + \underbrace{D^2 f|_a(h, k)}_{\text{bilinear in } h, k} + \underbrace{o_k(h)}_{\text{for every fixed } k \text{ is } o(h)}.}
+
+\transclude{AT4S}
+
+\transclude{AT4T}
+
+\p{How does #{D^2 f|_a} relate to #{D_i D_j f(a)}? Suppose #{f : \mathbb{R}^n \to \mathbb{R}} is twice differentiable at #{a \in \mathbb{R}^n}. Then, with #{\lbrace e_i\rbrace } the standard basis,}
+
+##{\begin{aligned}
+\frac{D_j f(a + h e_i) - D_j f(a)}{h} &= \frac{D^2 f|_a(h e_i, e_j) + o(h)}{h} \\
+&= D^2 f|_a(e_i, e_j) + \frac{o(h)}{h} \\
+&= D^2 f|_a(e_i, e_j) + o(1) \\
+&\to D^2 f|_a(e_i, e_j).
+\end{aligned}}
+
+\p{So #{D_i D_j f(a) = D^2 f|_a(e_i, e_j)}. So if #{H} is the #{n \times n} matrix representing the bilinear form #{D^2 f|_a}, we have #{H_{ij} = D_i D_j f(a)}.}
+
+\transclude{AT4U}
+
+\p{If #{f : \mathbb{R}^n \to \mathbb{R}^m}, we could do this for each #{f_i : \mathbb{R}^n \to \mathbb{R}} (#{i = 1, \dots, m}), or think about matrices whose entries are elements of #{\mathbb{R}^m}.}
+
+\transclude{AT4V}
+
+\p{If #{f} is twice continuously differentiable at #{a} then \ref{AT4Q} tells us that #{H} is a symmetric matrix. Hence under this condition, #{D^2 f|_a} is a symmetric bilinear form.}
+
+\p{\strong{Local extrema}}
+
+\p{An application:}
+
+\transclude{AT4W}
+
+\transclude{AT4X}
+
+\p{The converse of course does not hold: e.g. #{f : \mathbb{R} \to \mathbb{R}}, #{f(x) = x^3}, #{a = 0}.}
+
+\transclude{AT4Y}
+
+\transclude{AT4Z}

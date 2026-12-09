@@ -1,0 +1,11 @@
+\title{BWT in #{\mathbb{R}^2}}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A bounded sequence in #{\mathbb{R}^2} must have a convergent subsequence.}
+
+\proof{
+\p{Let #{(z_n)} be a bounded sequence in #{\mathbb{R}^2}. Write #{z_n = (x_n, y_n)}. Now for all #{n}, #{|x_n| \le \Vert z_n\Vert }, so #{(x_n)} is a bounded sequence in #{\mathbb{R}}. So by BWT, it has a convergent subsequence, say #{x_{n_j} \to x \in \mathbb{R}}. Similarly, #{(y_{n_j})} is a bounded sequence in #{\mathbb{R}} and so has a convergent subsequence, #{y_{n_{j_k}} \to y}. Now also #{x_{n_{j_k}} \to x}. Hence #{z_{n_{j_k}} \to z = (x, y)}.}
+}

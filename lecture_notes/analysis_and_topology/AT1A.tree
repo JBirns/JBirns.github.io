@@ -1,0 +1,28 @@
+\title{Convergence in various metrics}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{Let #{d} be the Euclidean metric on #{\mathbb{R}^n}. Exactly as in #{\mathbb{R}^2}, we have #{x_n \to x} iff the sequence converges in each coordinate in the usual way in #{\mathbb{R}}.}
+\li{\p{What about other metrics on #{\mathbb{R}^n}? E.g. let #{d_\infty} be the uniform metric #{d_\infty(x, y) = \max_i |x_i - y_i|}. Which sequences converge in #{(\mathbb{R}^n, d_\infty)}? We have}
+##{d(x, y) = \sqrt{\sum_{i=1}^n (x_i - y_i)^2} \le \sqrt{\sum_{i=1}^n d_\infty(x, y)^2},}
+\p{so #{d(x, y) \le \sqrt{n}\, d_\infty(x, y)}. But also #{d_\infty(x, y) \le d(x, y)}. Now suppose #{(x_n)} is a sequence in #{\mathbb{R}^n}. Then #{d(x_n, x) \to 0 \iff d_\infty(x_n, x) \to 0}. So exactly the same sequences converge in #{(\mathbb{R}^n, d)} and #{(\mathbb{R}^n, d_\infty)}.}
+\p{What about the #{\ell_1} metric #{d_1(x, y) = \sum_{i=1}^n |x_i - y_i|}? Similarly #{d_\infty(x, y) \le d_1(x, y) \le n\, d_\infty(x, y)}. So again, exactly the same sequences converge in #{(\mathbb{R}^n, d_1)}.}}
+\li{\p{Let #{X = C([0, 1]) = \lbrace f : [0, 1] \to \mathbb{R} \mid f \text{ continuous}\rbrace }. Let #{d_\infty} be the uniform metric on #{X}: #{d_\infty(f, g) = \sup_{x \in [0, 1]} |f(x) - g(x)|}. Then}
+##{f_n \to f \text{ in } (X, d_\infty) \iff d_\infty(f_n, f) \to 0 \iff \sup_{x \in [0, 1]} |f_n(x) - f(x)| \to 0 \iff f_n \to f \text{ uniformly}.}
+\p{We also had the #{L_1} metric #{d_1} on #{X}: #{d_1(f, g) = \int_0^1 |f - g|}. Now #{d_1(f, g) = \int_0^1 |f - g| \le \int_0^1 d_\infty(f, g) = d_\infty(f, g)}. So similarly to the previous example, #{f_n \to f} in #{(X, d_\infty) \Rightarrow f_n \to f} in #{(X, d_1)}. But the converse does not hold, i.e. we can find a sequence #{(f_n)} in #{X} s.t. #{f_n \to 0} in the #{d_1} metric but #{f_n} doesn’t converge in the #{d_\infty} metric, i.e. #{\int_0^1 |f_n| \to 0} as #{n \to \infty} but #{(f_n)} does not converge uniformly. E.g.}
+##{f_n(x) = \begin{cases} 2nx & x \le \frac{1}{2n}, \\ 2n(\frac1n - x) & \frac{1}{2n} < x \le \frac1n, \\ 0 & x > \frac1n. \end{cases}}
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=2.4]
+\draw[->] (0,0) -- (1.3,0) node[right] {$x$};
+\draw[->] (0,0) -- (0,1.2);
+\draw[thick] (0,0) -- (0.25,1) -- (0.5,0) -- (1.2,0);
+\draw[dashed] (0,1) -- (0.25,1) -- (0.25,0);
+\node[left] at (0,1) {$1$};
+\node[below] at (0.25,0) {$\frac{1}{2n}$};
+\node[below] at (0.5,0) {$\frac1n$};
+\end{tikzpicture}}
+\p{So in #{(X, d_1)} we have #{f_n \to 0}. But #{f_n} does not converge uniformly: indeed, #{f_n \to 0} pointwise; if we had uniform convergence then the uniform limit would be the same as the pointwise limit; but #{\forall n}, #{f_n(\frac{1}{2n}) = 1}, so #{f_n \not\to 0} uniformly.}}
+\li{Let #{(X, d)} be a discrete metric space: #{d(x, y) = 0} if #{x = y} and #{1} if #{x \ne y}. When do we have #{x_n \to x} in #{(X, d)}? Suppose #{x_n \to x}, i.e. #{\forall \varepsilon > 0} #{\exists N} #{\forall n \ge N} #{d(x_n, x) < \varepsilon}. Setting #{\varepsilon = 1} in this, we can find #{N} s.t. #{\forall n \ge N}, #{d(x_n, x) < 1}, i.e. #{\forall n \ge N}, #{d(x_n, x) = 0}, i.e. #{\forall n \ge N}, #{x_n = x}. Thus #{(x_n)} is eventually constant. But we know in any metric space eventually constant sequences converge. So in this space, #{(x_n)} converges iff it is eventually constant.}
+}

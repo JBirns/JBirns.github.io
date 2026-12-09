@@ -1,0 +1,15 @@
+\title{Completeness of spaces of continuous functions}
+\taxon{Lemma}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{A \subset \mathbb{R}^n}, #{B \subset \mathbb{R}^m} with #{A} compact and #{B} closed. Let #{X = C(A, B) = \lbrace f : A \to B \mid f \text{ continuous}\rbrace } with the uniform metric}
+
+##{d(f, g) = \sup_{x \in A} \Vert f(x) - g(x)\Vert .}
+
+\p{Then #{X} is a complete metric space.}
+
+\proof{
+\p{As #{A} is compact, #{d} is well-defined. Let #{(f_n)} be a Cauchy sequence in #{X}. Then #{(f_n)} is uniformly Cauchy, so uniformly convergent by the GPUC on each coordinate. So #{f_n \to f} uniformly for some #{f : A \to \mathbb{R}^m}. A uniform limit of continuous functions is continuous (\ref{AT0G}), so #{f} is continuous. And #{\forall x \in A}, #{f_n(x) \to f(x)}, so, as #{B} is closed, #{f(x) \in B}. So #{f \in X} and #{d(f_n, f) \to 0}.}
+}

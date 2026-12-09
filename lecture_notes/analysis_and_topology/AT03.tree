@@ -1,0 +1,180 @@
+\title{Three examples of convergence}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\strong{Convergence in #{\mathbb{R}}}}
+
+\p{Recall from IA: let #{(x_n)} be a sequence in #{\mathbb{R}} and #{x \in \mathbb{R}}. We say #{(x_n)} \em{converges} to #{x} and write #{x_n \to x} if}
+
+##{\forall \varepsilon > 0,\; \exists N,\; \forall n \ge N,\; |x_n - x| < \varepsilon.}
+
+\p{Useful fact: for all #{a, b \in \mathbb{R}}, #{|a + b| \le |a| + |b|} (the triangle inequality).}
+
+\p{Recall two key theorems:}
+
+\ul{
+\li{\em{Bolzano–Weierstrass Theorem} (BWT): a bounded sequence in #{\mathbb{R}} must have a convergent subsequence (proof by interval bisection).}
+\li{\p{A sequence #{(x_n)} in #{\mathbb{R}} is \em{Cauchy} if}
+##{\forall \varepsilon > 0\; \exists N\; \forall m, n \ge N\; |x_m - x_n| < \varepsilon.}
+\p{\em{General Principle of Convergence} (GPC): any Cauchy sequence in #{\mathbb{R}} converges. (Proof: if #{(x_n)} is Cauchy then #{(x_n)} is bounded, so by BWT it has a convergent subsequence, say #{x_{n_j} \to x}. But as #{(x_n)} is Cauchy, #{x_n \to x}.)}}
+}
+
+\p{\strong{Convergence in #{\mathbb{R}^2}}}
+
+\transclude{AT04}
+
+\p{Let #{(z_n)} be a sequence in #{\mathbb{R}^2} and #{z \in \mathbb{R}^2}. What \em{should} #{z_n \to z} mean? In #{\mathbb{R}}: “as #{n} gets large, #{z_n} gets arbitrarily close to #{z}”. What does ‘close’ mean in #{\mathbb{R}^2}? In #{\mathbb{R}}: #{a, b} are close if #{|a - b|} is small. In #{\mathbb{R}^2}: replace #{|\cdot|} by #{\Vert \cdot\Vert }, the Euclidean norm.}
+
+\p{Recall: if #{z = (x, y)} then #{\Vert z\Vert  = \sqrt{x^2 + y^2}}. Triangle inequality: if #{a, b \in \mathbb{R}^2} then #{\Vert a + b\Vert  \le \Vert a\Vert  + \Vert b\Vert }.}
+
+\transclude{AT05}
+
+\transclude{AT06}
+
+\p{In fact, given convergence in #{\mathbb{R}}, convergence in #{\mathbb{R}^2} is easy:}
+
+\transclude{AT07}
+
+\transclude{AT08}
+
+\transclude{AT09}
+
+\p{(We could do something similar to interval bisection, repeatedly quartering a square, but we won’t.)}
+
+\transclude{AT0A}
+
+\p{Easy exercise: convergent #{\Rightarrow} Cauchy.}
+
+\transclude{AT0B}
+
+\transclude{AT0C}
+
+\p{\strong{Convergence of functions}}
+
+\p{Let #{X \subset \mathbb{R}}, let #{f_n : X \to \mathbb{R}} (#{n \ge 1}) and let #{f : X \to \mathbb{R}}. What does it mean for #{(f_n)} to converge to #{f}? (Mostly we can think of #{X = \mathbb{R}} or some interval.)}
+
+\p{Obvious idea:}
+
+\transclude{AT0D}
+
+\p{Good because:}
+
+\ul{
+\li{simple;}
+\li{easy to check;}
+\li{defined in terms of convergence in #{\mathbb{R}}.}
+}
+
+\p{Bad because:}
+
+\ul{
+\li{doesn’t preserve “nice” properties;}
+\li{“doesn’t feel right”.}
+}
+
+\transclude{AT0E}
+
+\p{Better definition:}
+
+\transclude{AT0F}
+
+\p{Compare #{f_n \to f} pointwise:}
+
+##{\forall \varepsilon > 0\; \forall x \in X\; \exists N\; \forall n \ge N\; |f_n(x) - f(x)| < \varepsilon;}
+
+\p{we basically just swapped the two quantifiers #{\forall x \in X} and #{\exists N}, i.e. for uniform convergence we need to pick our #{N} \em{before} we know what #{x} is. In particular, #{f_n \to f} uniformly #{\Rightarrow} #{f_n \to f} pointwise.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1.2]
+\draw[->] (0,0) -- (5,0);
+\draw[->] (0,0) -- (0,3);
+\draw[thick] (0.5,1.5) .. controls (1.5,3) and (2.5,0.5) .. (3.5,1) .. controls (4,1.3) .. (4.5,2);
+\draw[dotted] (0.5,1.9) .. controls (1.5,3.4) and (2.5,0.9) .. (3.5,1.4) .. controls (4,1.7) .. (4.5,2.4);
+\draw[dotted] (0.5,1.1) .. controls (1.5,2.6) and (2.5,0.1) .. (3.5,0.6) .. controls (4,0.9) .. (4.5,1.6);
+\node[right] at (4.5,2) {$f$};
+\node[right] at (4.6,1.0) {\small so $f_n$ is constrained in these bands};
+\node[left] at (0.5,1.7) {$\varepsilon$};
+\node[left] at (0.5,1.3) {$\varepsilon$};
+\end{tikzpicture}}
+
+\p{Equivalently, #{f_n \to f} uniformly iff for sufficiently large #{n}, #{f_n - f} is bounded and #{\sup_{x \in X} |f_n(x) - f(x)| \to 0}.}
+
+\transclude{AT0G}
+
+\p{“A uniform limit of continuous functions is continuous.”}
+
+\transclude{AT0H}
+
+\transclude{AT0I}
+
+\p{What about differentiation? Here uniform convergence is not enough.}
+
+\transclude{AT0J}
+
+\p{In fact we need uniform convergence of the \em{derivatives}.}
+
+\transclude{AT0K}
+
+\transclude{AT0L}
+
+\p{What about the GPC?}
+
+\transclude{AT0M}
+
+\p{Exercise: uniformly convergent #{\Rightarrow} uniformly Cauchy.}
+
+\transclude{AT0N}
+
+\p{Bolzano–Weierstrass?}
+
+\transclude{AT0O}
+
+\p{What would a uniform BWT say? ‘If #{(f_n)} is a uniformly bounded sequence of functions then it has a uniformly convergent subsequence.’ But this is NOT true.}
+
+\transclude{AT0P}
+
+\p{\strong{Application to power series}}
+
+\p{Recall that if #{\sum a_n x^n} is a real power series with radius of convergence #{R > 0} then we can differentiate/integrate it term-by-term within #{(-R, R)}.}
+
+\transclude{AT0Q}
+
+\p{We can apply \ref{AT0G}–\ref{AT0K} to get various results, e.g. if the conditions hold with the #{f_n} continuously differentiable, and we have uniform convergence, then #{\sum f_n} has derivative #{\sum f_n'}.}
+
+\p{Hope: prove #{\sum a_n x^n} converges uniformly on #{(-R, R)}, then hit it with the earlier theorems. This is not quite true.}
+
+\transclude{AT0R}
+
+\p{Back-up plan: it does work if we look at a smaller interval. New plan: show if #{0 < r < R} then we \em{do} have uniform convergence on #{(-r, r)}. Given #{x \in (-R, R)} there’s some #{r} with #{|x| < r < R}. Use uniform convergence on #{(-r, r)} to check everything is nice at #{x}: “local uniform convergence of power series”.}
+
+\transclude{AT0S}
+
+\transclude{AT0T}
+
+\transclude{AT0U}
+
+\p{For differentiation, we need a technical lemma:}
+
+\transclude{AT0V}
+
+\transclude{AT0W}
+
+\p{\strong{Uniform continuity}}
+
+\p{Let #{X \subset \mathbb{R}}. Let #{f : X \to \mathbb{R}}. (We may as well think of #{X = \mathbb{R}} or #{X = (a, b)}.) Recall that #{f} is \em{continuous} if}
+
+##{\forall \varepsilon > 0\; \forall x \in X\; \exists \delta > 0 \text{ s.t. } \forall y \in X, \text{ if } |x - y| < \delta \text{ then } |f(x) - f(y)| < \varepsilon.}
+
+\transclude{AT0X}
+
+\transclude{AT0Y}
+
+\p{We would suspect that #{f} continuous #{\not\Rightarrow} #{f} uniformly continuous.}
+
+\transclude{AT0Z}
+
+\transclude{AT10}
+
+\transclude{AT11}
+
+\transclude{AT12}

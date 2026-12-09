@@ -1,0 +1,7 @@
+\title{Pointwise convergence}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Say #{(f_n)} \em{converges pointwise} to #{f} and write #{f_n \to f} pointwise if #{\forall x \in X}, #{f_n(x) \to f(x)} as #{n \to \infty}.}

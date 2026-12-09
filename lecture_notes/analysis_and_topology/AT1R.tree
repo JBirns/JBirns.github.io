@@ -1,0 +1,10 @@
+\title{On the contraction mapping theorem}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{Why is #{f} continuous? We have, #{\forall x, y \in X}, #{d(f(x), f(y)) \le d(x, y)}. So #{\forall \varepsilon > 0}, #{d(x, y) < \varepsilon \Rightarrow d(f(x), f(y)) < \varepsilon} (i.e. take #{\delta = \varepsilon} in the definition of continuity). (Indeed, this shows #{f} is uniformly continuous.)}
+\li{We have proved more than we claimed. Not only does #{f} have a unique fixed point, but starting from any point of the space and repeatedly applying #{f}, the resulting sequence converges to the fixed point. In fact, the speed of convergence is exponential.}
+}

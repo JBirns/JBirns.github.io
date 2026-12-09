@@ -1,0 +1,7 @@
+\title{Pairwise intersections}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We could replace (3) by: #{G, H \in \tau \Rightarrow G \cap H \in \tau}. This is equivalent to (3) by induction.}

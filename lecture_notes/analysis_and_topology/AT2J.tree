@@ -1,0 +1,7 @@
+\title{The metric topology}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X, d)} be a metric space. Let #{\tau = \lbrace G \subset X : G \text{ open}\rbrace }. Then, by \ref{AT2D}, #{\tau} is a topology on #{X}. We say #{\tau} is the \em{topology induced by the metric #{d}}.}

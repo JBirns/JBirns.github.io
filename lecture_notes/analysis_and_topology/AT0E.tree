@@ -1,0 +1,43 @@
+\title{Pointwise limits lose nice properties}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In all three examples we have #{X = [0, 1]} and #{f_n \to f} pointwise.}
+
+\ol{
+\li{\p{\em{Every #{f_n} continuous but #{f} not continuous.} Let}
+##{f(x) = \begin{cases} 0 & x = 0, \\ 1 & x > 0, \end{cases} \qquad f_n(x) = \begin{cases} nx & x \le 1/n, \\ 1 & x \ge 1/n. \end{cases}}
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=2.2]
+\draw[->] (0,0) -- (1.3,0) node[right] {$x$};
+\draw[->] (0,0) -- (0,1.3);
+\draw[thick] (0,0) -- (0.25,1) -- (1,1);
+\draw[dashed] (0.25,0) -- (0.25,1);
+\fill (0,0) circle (0.6pt);
+\draw (0,1) circle (0.6pt);
+\node[below] at (0.25,0) {$1/n$};
+\node[below] at (1,0) {$1$};
+\node[left] at (0,1) {$1$};
+\node[above] at (0.6,1) {$f_n$};
+\end{tikzpicture}}
+\p{Clearly #{f_n} is continuous for all #{n}, but #{f} is not continuous. If #{x = 0}, for all #{n}, #{f_n(0) = 0 = f(0)}. If #{x > 0}, for sufficiently large #{n}, #{f_n(x) = 1 = f(x)}. So #{f_n(x) \to f(x)}.}}
+\li{\p{\em{Every #{f_n} integrable, #{f} not integrable.} (N.B. As in IA, ‘integrable’ means ‘Riemann integrable’.) Let}
+##{f(x) = \begin{cases} 1 & x \in \mathbb{Q}, \\ 0 & x \notin \mathbb{Q}. \end{cases}}
+\p{Enumerate the rationals in #{[0, 1]} as #{q_1, q_2, \dots}. For #{n \ge 1} set}
+##{f_n(x) = \begin{cases} 1 & x = q_1, \dots, q_n, \\ 0 & \text{otherwise.} \end{cases}}}
+\li{\p{\em{Every #{f_n} integrable, #{f} integrable but #{\int_0^1 f_n \not\to \int_0^1 f}.} Let #{f(x) = 0} for all #{x}, so #{\int_0^1 f = 0}. Define #{f_n} such that #{\int_0^1 f_n = 1} for all #{n}:}
+##{f_n(x) = \begin{cases} n & 0 < x < 1/n, \\ 0 & \text{otherwise.} \end{cases}}
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1.6]
+\draw[->] (-0.1,0) -- (1.5,0) node[right] {$x$};
+\draw[->] (0,-0.1) -- (0,1.4);
+\draw[thick] (0,1.1) -- (0.35,1.1);
+\draw[thick] (0.35,0) -- (1.4,0);
+\draw (0,1.1) circle (0.8pt);
+\draw (0.35,1.1) circle (0.8pt);
+\fill (0,0) circle (0.8pt);
+\draw[dashed] (0.35,0) -- (0.35,1.1);
+\node[below] at (0.35,0) {$1/n$};
+\node[left] at (0,1.1) {$n$};
+\end{tikzpicture}}}
+}

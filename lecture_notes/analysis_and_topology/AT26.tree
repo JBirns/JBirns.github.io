@@ -1,0 +1,22 @@
+\title{Continuity via open sets}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X, d)}, #{(Y, e)} be metric spaces and let #{f : X \to Y}.}
+
+\ol{
+\li{#{f} is continuous at #{a \in X} iff whenever #{N \subset Y} is a neighbourhood of #{f(a)} we have #{f^{-1}(N) \subset X} a neighbourhood of #{a};}
+\li{#{f} is a continuous function iff whenever #{G \subset Y} is open we have #{f^{-1}(G) \subset X} open.}
+}
+
+\proof{
+\p{(1) (#{\Rightarrow}) Suppose #{f} is continuous at #{a \in X}. Let #{N} be a neighbourhood of #{f(a)}. Then #{\exists \varepsilon > 0} s.t. #{B_\varepsilon(f(a)) \subset N} by remark (5). But #{f} is continuous at #{a}, so #{\exists \delta > 0} s.t. #{B_\delta(a) \subset f^{-1}(B_\varepsilon(f(a))) \subset f^{-1}(N)}. So #{f^{-1}(N)} is a neighbourhood of #{a}.}
+
+\p{(#{\Leftarrow}) Suppose #{f^{-1}(N)} is a neighbourhood of #{a} for every neighbourhood #{N} of #{f(a)}. Let #{\varepsilon > 0}. In particular, #{B_\varepsilon(f(a))} is a neighbourhood of #{f(a)}, so #{f^{-1}(B_\varepsilon(f(a)))} is a neighbourhood of #{a}. So #{\exists \delta > 0} s.t. #{B_\delta(a) \subset f^{-1}(B_\varepsilon(f(a)))}. So #{f} is continuous at #{a}.}
+
+\p{(2) (#{\Rightarrow}) Suppose #{f} is a continuous function. Let #{G \subset Y} be open. Let #{a \in f^{-1}(G)}. Then #{f(a) \in G} and #{G} is open, so #{G} is a neighbourhood of #{f(a)}. Moreover, #{f} is continuous at #{a}, so by (1) we have #{f^{-1}(G)} is a neighbourhood of #{a}. Hence #{\exists \delta > 0} s.t. #{B_\delta(a) \subset f^{-1}(G)}. So #{f^{-1}(G)} is open.}
+
+\p{(#{\Leftarrow}) Suppose #{f^{-1}(G)} is open whenever #{G} is open in #{Y}. Let #{a \in X}. Let #{N \subset Y} be a neighbourhood of #{f(a)}. Then #{\exists G \subset Y} open s.t. #{f(a) \in G \subset N}. By assumption, #{f^{-1}(G) \subset X} is open. Now #{a \in f^{-1}(G) \subset f^{-1}(N)} with #{f^{-1}(G)} open, so #{f^{-1}(N)} is a neighbourhood of #{a}. So by (1), #{f} is continuous at #{a}. So #{f} is a continuous function.}
+}

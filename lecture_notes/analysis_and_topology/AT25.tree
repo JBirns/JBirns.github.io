@@ -1,0 +1,7 @@
+\title{Open set and neighbourhood}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a metric space. A subset #{G \subset X} is \em{open} if #{\forall x \in G}, #{\exists \varepsilon > 0} s.t. #{B_\varepsilon(x) \subset G}. A subset #{N \subset X} is a \em{neighbourhood} (nbd) of a point #{a \in X} if there exists an open set #{G \subset X} s.t. #{a \in G \subset N}.}

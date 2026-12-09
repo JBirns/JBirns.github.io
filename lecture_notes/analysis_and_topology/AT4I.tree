@@ -1,0 +1,38 @@
+\title{Examples of derivatives}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{Suppose #{f} is constant. Then #{f(a + h) = f(a) + 0 + 0\Vert h\Vert }. So #{f} is everywhere differentiable with derivative the zero map.}
+\li{Suppose #{f} is linear. Then #{f(a + h) = f(a) + f(h) + 0\Vert h\Vert }. So #{f} is everywhere differentiable with #{Df|_a = f} for all #{a}.}
+\li{Suppose #{f : \mathbb{R} \to \mathbb{R}^m}. As remarked earlier, for #{a \in \mathbb{R}}, #{f} is differentiable in the old sense at #{a} iff it is differentiable in the new sense, in which case #{Df|_a(h) = h f'(a)}.}
+\li{\p{Using the above together with the chain rule, we get lots of differentiable functions, e.g. #{f : \mathbb{R}^2 \to \mathbb{R}^2},}
+##{f\begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} e^{x + y} \\ \cos(xy) \end{pmatrix}}
+\p{is differentiable. Why? The projection maps #{\pi_1, \pi_2 : \mathbb{R}^2 \to \mathbb{R}}, #{\pi_1\begin{pmatrix} x \\ y \end{pmatrix} = x}, #{\pi_2\begin{pmatrix} x \\ y \end{pmatrix} = y} are linear so differentiable. So by the chain rule}
+##{f_1(z) = e^{\pi_1(z) + \pi_2(z)}, \qquad f_2(z) = \cos(\pi_1(z) \pi_2(z))}
+\p{are differentiable. So by \ref{AT4E}(1), #{f} is differentiable.}
+\p{What is the derivative of #{f} at #{z = \begin{pmatrix} x \\ y \end{pmatrix}}? It’s some linear map #{\mathbb{R}^2 \to \mathbb{R}^2}. By \ref{AT4E}(2) the matrix of the derivative is given by the partial derivatives: #{Df|_z} has matrix}
+##{\begin{pmatrix} e^{x + y} & e^{x + y} \\ -y \sin(xy) & -x \sin(xy) \end{pmatrix}.}}
+\li{\p{Let #{M_n} be the vector space of #{n \times n} real matrices. So #{M_n \cong \mathbb{R}^{n^2}}, so we can consider differentiability of #{f : M_n \to M_n}. Recall the definition is still the same if we replace the Euclidean norm by the operator norm, so write #{\Vert \cdot\Vert } for the operator norm on #{M_n}.}
+\p{Define #{f : M_n \to M_n} by #{f(A) = A^2}. Then}
+##{f(A + H) = (A + H)^2 = \underbrace{A^2}_{f(A)} + \underbrace{AH + HA}_{\text{linear}} + \underbrace{H^2}_{\text{higher order}},}
+\p{where}
+##{\frac{\Vert H^2\Vert }{\Vert H\Vert } \le \frac{\Vert H\Vert ^2}{\Vert H\Vert } = \Vert H\Vert  \to 0 \quad \text{as } H \to 0.}
+\p{So #{f} is everywhere differentiable and #{Df|_A(H) = AH + HA}.}}
+\li{\p{We have #{\det : M_n \to \mathbb{R}}. We have}
+##{\det(I + H) = \begin{vmatrix} 1 + H_{11} & & H_{ij} \\ & \ddots & \\ H_{ij} & & 1 + H_{nn} \end{vmatrix} = \underbrace{1}_{\det(I)} + \underbrace{\operatorname{tr}(H)}_{\text{linear in } H} + \text{other terms},}
+\p{where the other terms involve two or more #{H_{ij}} terms multiplied together, so are higher order. Note}
+##{\frac{|H_{ij} H_{k\ell}|}{\Vert H\Vert _2} \le |H_{k\ell}| \to 0 \quad \text{as } H \to 0}
+\p{(#{\Vert \cdot\Vert _2} the Euclidean norm). So #{\det} is differentiable at #{I} with #{D\det|_I(H) = \operatorname{tr}(H)}.}
+\p{Suppose #{A \in M_n} is invertible. Then}
+##{\begin{aligned}
+\det(A + H) &= \det A \det(I + A^{-1}H) \\
+&= \det A \left( 1 + \operatorname{tr}(A^{-1}H) + \varepsilon(A^{-1}H) \Vert A^{-1}H\Vert  \right) \\
+&= \det A + (\det A) \operatorname{tr}(A^{-1}H) + (\det A) \varepsilon(A^{-1}H) \Vert A^{-1}H\Vert ,
+\end{aligned}}
+\p{where #{\varepsilon(K) \to 0} as #{K \to 0}. And}
+##{\left| \frac{(\det A) \varepsilon(A^{-1}H) \Vert A^{-1}H\Vert }{\Vert H\Vert } \right| \le |\det A| \, |\varepsilon(A^{-1}H)| \, \Vert A^{-1}\Vert  \to 0 \quad \text{as } H \to 0.}
+\p{So #{\det} is differentiable at #{A} with #{D\det|_A(H) = \operatorname{tr}(A^{-1}H) \det A}.}}
+}

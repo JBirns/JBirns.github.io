@@ -1,0 +1,13 @@
+\title{Extreme value theorem}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A continuous real-valued function on a compact topological space is bounded and attains its bounds.}
+
+\proof{
+\p{(Idea: cover the space with lots of sets where the function is bounded, then use compactness.) Let #{X} be compact and #{f : X \to \mathbb{R}} continuous. Let #{G_n = f^{-1}((-n, n))} (#{n \in \mathbb{N}}). Then #{\lbrace G_n : n \in \mathbb{N}\rbrace } is an open cover of #{X}, and so as #{X} is compact, it has a finite subcover #{\lbrace G_{n_1}, \dots, G_{n_k}\rbrace }. For all #{x \in G_{n_i}}, #{|f(x)| < n_i}. Hence for all #{x \in X}, #{|f(x)| < \max_{1 \le i \le k} n_i}. Hence #{f} is bounded.}
+
+\p{Let #{\sigma = \sup_{x \in X} f(x)}, and suppose #{\sigma} is not attained by #{f}. Then we can define #{g : X \to \mathbb{R}} by #{g(x) = \frac{1}{\sigma - f(x)}}, which is well-defined and continuous. Hence by the previous part, #{g} is bounded. But as #{\sigma = \sup_{x \in X} f(x)}, given #{\varepsilon > 0} we can find #{x} s.t. #{\sigma - f(x) < \varepsilon}, whence #{g(x) > \frac1\varepsilon}, a contradiction. Similarly the infimum is attained.}
+}

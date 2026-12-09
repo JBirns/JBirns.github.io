@@ -1,0 +1,7 @@
+\title{Notation for topological spaces}
+\taxon{Notation}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We sometimes write “#{(X, \tau)} is a topological space”. If it is obvious what the topology is, we might just write “#{X} is a topological space”.}

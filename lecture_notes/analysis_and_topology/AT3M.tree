@@ -1,0 +1,13 @@
+\title{Connected subsets of #{\mathbb{R}}}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{I \subset \mathbb{R}} with the usual topology. Then #{I} is connected #{\iff} #{I} is an interval.}
+
+\proof{
+\p{(#{\Rightarrow}) Suppose #{I} is not an interval. Then we can find #{a < b < c} s.t. #{a, c \in I}, #{b \notin I}. Then #{(-\infty, b)} and #{(b, \infty)} disconnect #{I} in #{\mathbb{R}}.}
+
+\p{(#{\Leftarrow}) Suppose #{I} is an interval. Work in the subspace topology on #{I}. Let #{S \subset I} be closed, open and non-empty. Let #{a \in S}. Suppose we have #{b \in I \setminus S}; without loss of generality #{b > a}. Let #{c = \sup([a, b] \cap S)}. Then we can find a sequence #{(x_n)} in #{S} with #{x_n \to c \in I}. But #{S} is closed in #{I}, so #{c \in S}. In particular #{c \ne b \Rightarrow c < b}. Also #{S} is open in #{I}, so #{\exists \delta > 0} s.t. #{(c - \delta, c + \delta) \cap I \subset S}; without loss of generality #{\delta < b - c}. Then #{c + \frac\delta2 \in S \cap [a, b]}, contradicting #{c} being the supremum. So, in fact, #{S = I}. Hence #{I} is connected.}
+}

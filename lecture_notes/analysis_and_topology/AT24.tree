@@ -1,0 +1,16 @@
+\title{Continuity via open balls}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{f : X \to Y}, #{a \in X}, #{d} a metric on #{X}, #{e} on #{Y}. Then}
+
+##{\begin{aligned}
+f \text{ continuous at } a &\iff \forall \varepsilon > 0\; \exists \delta > 0\; d(x, a) < \delta \Rightarrow e(f(x), f(a)) < \varepsilon \\
+&\iff \forall \varepsilon > 0\; \exists \delta > 0\; x \in B_\delta(a) \Rightarrow f(x) \in B_\varepsilon(f(a)) \\
+&\iff \forall \varepsilon > 0\; \exists \delta > 0\; f(B_\delta(a)) \subset B_\varepsilon(f(a)) \\
+&\iff \forall \varepsilon > 0\; \exists \delta > 0\; B_\delta(a) \subset f^{-1}(B_\varepsilon(f(a))).
+\end{aligned}}
+
+\p{So we have redefined continuity in terms of open balls. But open balls have radii, so we are still mentioning distance.}

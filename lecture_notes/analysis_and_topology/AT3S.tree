@@ -1,0 +1,19 @@
+\title{Connected components partition a space}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The connected components of a topological space #{X} form a partition of #{X}.}
+
+\proof{
+\p{Define #{\sim} on #{X} by #{x \sim y} iff #{\exists A \subset X} connected with #{x, y \in A}. Clearly #{\sim} is reflexive (#{\lbrace x\rbrace } is connected) and symmetric. So we want to show #{\sim} is transitive.}
+
+\p{Suppose #{x, y, z \in X} with #{x \sim y} and #{y \sim z}. Then #{\exists A, B \subset X} connected with #{x, y \in A} and #{y, z \in B}. Now #{x, z \in A \cup B}. Suppose #{U, V} disconnect #{A \cup B} in #{X}. Without loss of generality #{y \in U}. Pick #{w \in V \cap (A \cup B)}. Without loss of generality #{w \in A}. But also #{y \in A}. So #{U, V} disconnect #{A}, a contradiction. So #{A \cup B} is connected, so #{x \sim z}. Hence #{\sim} is an equivalence relation.}
+
+\p{Suppose #{S} is an equivalence class of #{\sim}. Suppose #{U, V} disconnect #{S}. Then we can find #{x \in U \cap S}, #{y \in V \cap S}, and #{U \cap V \cap S = \emptyset}. Then #{x \sim y}, so there is a connected #{A \subset X} with #{x, y \in A}. For all #{z \in A}, #{x, z \in A} connected, so #{x \sim z}, so #{z \in S}. So #{A \subset S} and so #{U \cap V \cap A = \emptyset}, so #{U, V} disconnect #{A}, a contradiction. So #{S} is connected.}
+
+\p{Suppose #{S \subset T \subset X} with #{T} connected. Let #{x \in S}. Then #{\forall y \in T}, #{x, y \in T} with #{T} connected, so #{x \sim y}. Thus #{T \subset S}, so #{T = S}. So #{S} is a connected component.}
+
+\p{Finally let #{R} be a connected component. Let #{x, y \in R}. Then, as #{R} is connected, #{x \sim y}. So #{R} is contained in some equivalence class #{Q} of #{\sim}. But #{R \subset Q} with #{Q} connected, so #{R = Q}. So the equivalence classes are precisely the connected components.}
+}

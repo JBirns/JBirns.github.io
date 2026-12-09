@@ -1,0 +1,19 @@
+\title{Continuous functions are integrable}
+\taxon{Corollary}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A continuous real-valued function on a closed bounded interval is integrable.}
+
+\proof{
+\p{Let #{f : [a, b] \to \mathbb{R}} be continuous and so uniformly continuous by \ref{AT10}. Let #{\varepsilon > 0}. Then we can find #{\delta > 0} s.t. #{\forall x, y \in [a, b]}, #{|x - y| < \delta \Rightarrow |f(x) - f(y)| < \varepsilon}. Let #{\mathcal{D} = \lbrace x_0 < x_1 < \cdots < x_n\rbrace } be a dissection s.t. for each #{i} we have #{x_i - x_{i-1} < \delta}. Let #{i \in \lbrace 1, \dots, n\rbrace }. Then for any #{u, v \in [x_{i-1}, x_i]} we have #{|u - v| < \delta}, so #{|f(u) - f(v)| < \varepsilon}. Hence}
+
+##{\sup_{x \in [x_{i-1}, x_i]} f(x) - \inf_{x \in [x_{i-1}, x_i]} f(x) \le \varepsilon.}
+
+\p{Hence}
+
+##{S(f, \mathcal{D}) - s(f, \mathcal{D}) = \sum_{i=1}^n (x_i - x_{i-1}) \Bigl( \sup_{x \in [x_{i-1}, x_i]} f(x) - \inf_{x \in [x_{i-1}, x_i]} f(x) \Bigr) \le \varepsilon \sum_{i=1}^n (x_i - x_{i-1}) = \varepsilon(b - a).}
+
+\p{But #{\varepsilon(b - a)} can be made arbitrarily small by taking #{\varepsilon} small. So by Riemann’s criterion #{f} is integrable over #{[a, b]}.}
+}

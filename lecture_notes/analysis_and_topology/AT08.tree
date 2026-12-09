@@ -1,0 +1,7 @@
+\title{Bounded sequence}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A sequence #{(z_n)} in #{\mathbb{R}^2} is \em{bounded} if #{\exists M \in \mathbb{R}} #{\forall n} s.t. #{\Vert z_n\Vert  \le M}.}

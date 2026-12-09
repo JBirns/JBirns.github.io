@@ -1,0 +1,7 @@
+\title{Compactness as smallness}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Think of compactness as a “smallness” condition: the next best thing to finiteness. E.g. a real-valued function on a finite space is bounded (obvious). For a continuous function on a compact space, how do we show boundedness? Use compactness to show the space is not “too big”: we can cover it with finitely many sets on each of which #{f} is bounded (then it’s obvious).}

@@ -1,0 +1,7 @@
+\title{The first isomorphism theorem}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{G} is a group, #{H} another group, and #{\theta : G \to H} a homomorphism. Let #{K = \ker\theta} and define #{\sim} on #{G} by #{g \sim h \iff g^{-1}h \in K}. Then #{G/K = G/{\sim}} and #{\theta} factors as #{\bar\theta \circ q} with #{\bar\theta : G/K \to H}. We can check #{\bar\theta} is a homomorphism and injective, so an isomorphism onto #{\theta(G)}. This is the first isomorphism theorem.}

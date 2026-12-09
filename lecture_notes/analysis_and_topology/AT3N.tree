@@ -1,0 +1,13 @@
+\title{Connectedness via integer-valued functions}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a topological space. Then #{X} is connected iff every continuous #{f : X \to \mathbb{Z}} (with the usual topology) is constant.}
+
+\proof{
+\p{(#{\Rightarrow}) Suppose #{X} is connected and #{f : X \to \mathbb{Z}} is continuous. For any #{n \in \mathbb{Z}}, #{\lbrace n\rbrace  \subset \mathbb{Z}} is open and closed, so #{f^{-1}(\lbrace n\rbrace ) \subset X} is open and closed, so #{f^{-1}(\lbrace n\rbrace ) = \emptyset} or #{f^{-1}(\lbrace n\rbrace ) = X}. So #{f} is constant.}
+
+\p{(#{\Leftarrow}) Suppose #{U, V} disconnect #{X}. Define #{f : X \to \mathbb{Z}} by #{f(x) = 0} if #{x \in U}, #{1} if #{x \in V}. Then for any #{A \subset \mathbb{Z}}, #{f^{-1}(A)} is one of #{\emptyset, X, U, V}, which are open. So #{f} is continuous and non-constant.}
+}

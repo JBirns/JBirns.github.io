@@ -1,0 +1,7 @@
+\title{Cauchy sequence in #{\mathbb{R}^2}}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A sequence #{(z_n)} in #{\mathbb{R}^2} is \em{Cauchy} if #{\forall \varepsilon > 0}, #{\exists N} s.t. #{\forall m, n \ge N}, #{\Vert z_m - z_n\Vert  < \varepsilon}.}

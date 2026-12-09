@@ -1,0 +1,73 @@
+\title{Inverse function theorem}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f : \mathbb{R}^n \to \mathbb{R}^n} be continuously differentiable at #{a \in \mathbb{R}^n} with #{\alpha = Df|_a} non-singular. Then there exist open neighbourhoods #{U} of #{a} and #{V} of #{f(a)} s.t. #{f|_U} is a homeomorphism of #{U} onto #{V}.}
+
+\p{Moreover (not proved here), if #{g : V \to U} is the inverse of #{f|_U}, then #{g} is differentiable at #{f(a)} with #{Dg|_{f(a)} = \alpha^{-1}}.}
+
+\proof{
+\p{Write #{f(a + h) = f(a) + \alpha(h) + \varepsilon(h)\Vert h\Vert } where #{\varepsilon(h) \to 0} as #{h \to 0}. Let #{\delta, \eta > 0} be such that #{f} is differentiable on a neighbourhood of #{\overline{B_\delta}(a)}, to be chosen further below. Let #{W = \overline{B_\delta}(a)}, #{V = B_\eta(f(a))}.}
+
+\p{Define #{\phi : \mathbb{R}^n \to \mathbb{R}^n} by #{\phi(x) = f(x) - \alpha(x)}. Then for #{x \in W}, #{\phi} is differentiable at #{x} with}
+
+##{D\phi|_x = Df|_x - \alpha \to 0 \quad \text{as } x \to a.}
+
+\p{Note #{W} is a complete (closed bounded subset of #{\mathbb{R}^n}), non-empty metric space.}
+
+\p{Fix #{y \in V}. Define #{T_y : W \to \mathbb{R}^n} by #{T_y(x) = x - \alpha^{-1}(f(x) - y)}. Note #{f(x) = y \iff T_y(x) = x}.}
+
+\p{Now, given #{x \in W},}
+
+##{\begin{aligned}
+\Vert T_y(x) - a\Vert  &= \Vert \alpha^{-1}(\alpha(x) - f(x) + y - \alpha(a))\Vert  \\
+&= \Vert \alpha^{-1}(y - f(x) + \alpha(x - a))\Vert  \\
+&= \Vert \alpha^{-1}(y - f(a) - \varepsilon(x - a)\Vert x - a\Vert )\Vert  \\
+&\le \Vert \alpha^{-1}\Vert  \left( \Vert y - f(a)\Vert  + \Vert \varepsilon(x - a)\Vert  \, \Vert x - a\Vert  \right) \\
+&\le \Vert \alpha^{-1}\Vert  \left( \eta + \delta \Vert \varepsilon(x - a)\Vert  \right).
+\end{aligned}}
+
+\p{So we want to pick #{\delta, \eta} s.t. #{\Vert \alpha^{-1}\Vert  (\eta + \delta \Vert \varepsilon(x - a)\Vert ) < \delta}, i.e. #{T_y} maps #{W} to #{W}.}
+
+\p{Also, given #{w, x \in W},}
+
+##{\begin{aligned}
+\Vert T_y(x) - T_y(w)\Vert  &= \Vert \alpha^{-1}(\alpha(x) - f(x) + f(w) - \alpha(w))\Vert  \\
+&= \Vert \alpha^{-1}(\phi(w) - \phi(x))\Vert  \\
+&\le \Vert \alpha^{-1}\Vert  \, \Vert \phi(w) - \phi(x)\Vert  \\
+&\le \Vert \alpha^{-1}\Vert  \, \Vert w - x\Vert  \sup_{z \in W} \Vert D\phi|_z\Vert  && \text{by the MVI}.
+\end{aligned}}
+
+\p{Pick #{\delta > 0} sufficiently small s.t. #{\forall x \in \overline{B_\delta}(a)} we have #{\Vert \varepsilon(x - a)\Vert  \le \frac{1}{2\Vert \alpha^{-1}\Vert }} and also #{\sup_{z \in W} \Vert D\phi|_z\Vert  \le \frac{1}{2\Vert \alpha^{-1}\Vert }} (we can do this since #{\varepsilon(x - a) \to 0} as #{x \to a} and #{D\phi|_x \to 0} as #{x \to a}).}
+
+\p{Take #{\eta = \frac{\delta}{4\Vert \alpha^{-1}\Vert }}. Then for each #{y \in V} we have}
+
+\ul{
+\li{#{\forall x \in W}, #{\Vert T_y x - a\Vert  \le \frac{\delta}{4} + \frac{\delta}{2} < \delta}, and}
+\li{#{\forall x, w \in W}, #{\Vert T_y(x) - T_y(w)\Vert  \le K \Vert w - x\Vert } where #{K = \frac12 < 1} is a constant.}
+}
+
+\p{So #{T_y} is a contraction of #{W} and thus by the CMT it has a unique fixed point, #{x_y \in T_y(W) \subset B_\delta(a)}.}
+
+\p{That is, for each #{y \in V}, there is a unique #{x \in W} with #{f(x) = y}, and in fact #{x \in B_\delta(a)}. Let #{U} be the set of all such #{x}. Let #{h = f|_{B_\delta(a)}}. Then #{U = h^{-1}(V)}, so #{U} is open in #{B_\delta(a)} (as #{h} is continuous). But #{B_\delta(a)} is open in #{\mathbb{R}^n}, so #{U} is open in #{\mathbb{R}^n}.}
+
+\p{So now we have open neighbourhoods #{U} of #{a} and #{V} of #{f(a)} s.t. #{f} maps #{U} bijectively onto #{V}. It remains to show the inverse function is continuous.}
+
+\p{Let #{X = C(V, W)}. As #{W} is bounded, similarly to \ref{AT51} we have that #{X} is a complete non-empty metric space with the uniform metric.}
+
+\p{Define #{S : X \to X} by}
+
+##{(Sg)(y) = g(y) - \alpha^{-1}(f(g(y)) - y) = T_y(g(y)),}
+
+\p{so if #{g} is continuous then #{Sg} is continuous, and #{Sg : V \to W}.}
+
+\p{Given #{g, h \in X} and #{y \in V},}
+
+##{\Vert (Sg)(y) - (Sh)(y)\Vert  = \Vert T_y(g(y)) - T_y(h(y))\Vert  \le K \Vert g(y) - h(y)\Vert  \le K d(g, h).}
+
+\p{So #{d(Sg, Sh) \le K d(g, h)}, i.e. #{S} is a contraction of #{X}. So by the CMT, #{S} has a unique fixed point #{g}. And by definition of #{S}, for each #{y \in V} we have that #{g(y)} is the unique #{x \in W} with #{f(x) = y}. Hence #{g = (f|_U)^{-1}}.}
+
+\p{But #{g \in X}, so #{(f|_U)^{-1}} is continuous, and thus #{f|_U} is a homeomorphism from #{U} onto #{V}.}
+}

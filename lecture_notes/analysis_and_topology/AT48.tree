@@ -1,0 +1,15 @@
+\title{Locality of the derivative and other norms}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{To consider differentiability of #{f} at #{a}, it only matters what happens on some neighbourhood of #{a}. So the definition works if instead of #{f : \mathbb{R}^n \to \mathbb{R}^m} we have #{f : N \to \mathbb{R}^m} where #{N \subset \mathbb{R}^n} is a neighbourhood of #{a}, or in particular, if #{f : B_\delta(a) \to \mathbb{R}^m} where #{\delta > 0}. (Imagine #{f} defined as anything on the rest of #{\mathbb{R}^n}; it makes no difference to whether #{f} satisfies the definition of differentiability.)}
+\li{\p{We can define the #{\ell_1} and #{\ell_\infty} norms on #{\mathbb{R}^n} by}
+##{\Vert x\Vert _1 = d_1(0, x) = \sum_{i=1}^n |x_i|, \qquad \Vert x\Vert _\infty = d_\infty(0, x) = \max_i |x_i|.}
+\p{Note #{\Vert x\Vert _1 \ge 0} with equality iff #{x = 0}, #{\Vert \lambda x\Vert _1 = |\lambda| \Vert x\Vert _1}, and #{\Vert x + y\Vert _1 \le \Vert x\Vert _1 + \Vert y\Vert _1}. Similarly for #{\Vert \cdot\Vert _\infty}.}
+\p{We’ve seen that #{\forall x \in \mathbb{R}^n},}
+##{\Vert x\Vert _\infty \le \Vert x\Vert  \le \sqrt{n} \Vert x\Vert _\infty \quad \text{and} \quad \Vert x\Vert _\infty \le \Vert x\Vert _1 \le n \Vert x\Vert _\infty.}
+\p{So we can replace #{\Vert \cdot\Vert } in the definition of the derivative by #{\Vert \cdot\Vert _1} or #{\Vert \cdot\Vert _\infty} and the definition doesn’t change. Sometimes this is useful for computation.}}
+}

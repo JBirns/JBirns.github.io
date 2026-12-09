@@ -1,0 +1,15 @@
+\title{Convergence via neighbourhoods}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{(x_n)} is a sequence in a metric space #{X} and #{x \in X}. Then}
+
+##{\begin{aligned}
+x_n \to x &\iff \forall \varepsilon > 0\; \exists N\; \forall n \ge N,\; d(x_n, x) < \varepsilon \\
+&\iff \forall \varepsilon > 0\; \exists N\; \forall n \ge N,\; x_n \in B_\varepsilon(x) \\
+&\iff \forall \text{ nbds } N \text{ of } x\; \exists N'\; \forall n \ge N',\; x_n \in N.
+\end{aligned}}
+
+\p{This defines convergence solely in terms of neighbourhoods. We can’t do something similar for Cauchy sequences using neighbourhoods/open sets.}

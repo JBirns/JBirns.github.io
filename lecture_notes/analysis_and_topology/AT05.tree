@@ -1,0 +1,11 @@
+\title{Convergence in #{\mathbb{R}^2}}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(z_n)} be a sequence in #{\mathbb{R}^2} and #{z} in #{\mathbb{R}^2}. We say #{(z_n)} \em{converges} to #{z} and write #{z_n \to z} if}
+
+##{\forall \varepsilon > 0,\; \exists N\; \forall n \ge N \text{ s.t. } \Vert z_n - z\Vert  < \varepsilon.}
+
+\p{Equivalently, #{z_n \to z \iff \Vert z_n - z\Vert  \to 0} (convergence in #{\mathbb{R}}, known). We could just take this as the definition.}

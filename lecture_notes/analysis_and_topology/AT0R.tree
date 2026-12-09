@@ -1,0 +1,7 @@
+\title{Geometric series}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\sum_{n=0}^\infty x^n} has radius of convergence #{1}. This does \em{not} converge uniformly on #{(-1, 1)}. Let #{f(x) = \sum_{n=0}^\infty x^n} and #{F_n(x) = \sum_{m=0}^n x^m}. Note #{f(x) = \frac{1}{1 - x} \to \infty} as #{x \to 1} (by the geometric series). However, #{\forall x \in (-1, 1)}, #{|F_n(x)| \le n + 1}. Fix any #{n}. We can find a point #{x \in (-1, 1)} where #{f(x) \ge n + 2} and so #{|f(x) - F_n(x)| \ge 1}. So we don’t have uniform convergence.}

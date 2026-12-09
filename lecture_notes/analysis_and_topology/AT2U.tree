@@ -1,0 +1,7 @@
+\title{Sequential continuity does not imply continuity}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X = Y = \mathbb{R}}, #{X} with the cocountable topology, #{Y} with the usual topology, and let #{f : X \to Y} be the identity function. Suppose #{x_n \to 0} in #{X}. Then for sufficiently large #{n}, #{x_n = 0}, and for sufficiently large #{n}, #{f(x_n) = x_n = 0 = f(0)}, so #{f(x_n) \to f(0)} in #{Y}. However, #{(-1, 1) \subset Y} is open and #{0 \in (-1, 1)}, so #{(-1, 1)} is a neighbourhood of #{0} in #{Y}. But #{f^{-1}((-1, 1)) = (-1, 1) \subset X} is not a neighbourhood of #{0} in #{X}. So #{f} is not continuous at #{0}.}

@@ -1,0 +1,11 @@
+\title{Differentiability in one variable}
+\taxon{Recall}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{f : \mathbb{R} \to \mathbb{R}} is \em{differentiable} at #{a \in \mathbb{R}} with \em{derivative} #{A} if}
+
+##{\frac{f(a + h) - f(a)}{h} \to A \quad \text{as } h \to 0.}
+
+\p{We write #{f'(a) = A}.}

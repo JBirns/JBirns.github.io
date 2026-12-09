@@ -1,0 +1,13 @@
+\title{Properties of open sets}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a metric space and let #{\tau = \lbrace G \subset X \mid G \text{ open}\rbrace }. Then:}
+
+\ol{
+\li{#{\emptyset \in \tau} and #{X \in \tau};}
+\li{if #{\sigma \subset \tau} then #{\bigcup_{G \in \sigma} G \in \tau} (“any union of open sets is open”);}
+\li{if #{G_1, G_2, \dots, G_n \in \tau} then #{\bigcap_{i=1}^n G_i \in \tau} (“a finite intersection of open sets is open”).}
+}

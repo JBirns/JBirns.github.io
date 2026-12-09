@@ -1,0 +1,7 @@
+\title{A Cauchy sequence that does not converge}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X = \mathbb{R} \setminus \lbrace 0\rbrace } with the usual metric and #{x_n = \frac1n} #{\forall n \in \mathbb{N}}. We saw previously that #{(x_n)} does not converge. Note that #{X} is a subspace of #{\mathbb{R}}. In #{\mathbb{R}}, #{(x_n)} is convergent (#{x_n \to 0}), so #{(x_n)} is Cauchy in #{\mathbb{R}}, so #{(x_n)} is Cauchy in #{X}.}

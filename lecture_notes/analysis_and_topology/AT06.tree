@@ -1,0 +1,9 @@
+\title{Sums of convergent sequences}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{(Not sufficiently interesting to be labelled a theorem.) Let #{(z_n), (w_n)} be sequences in #{\mathbb{R}^2} with #{z_n \to z}, #{w_n \to w}. Then #{z_n + w_n \to z + w}.}
+
+\p{\em{Proof.} #{\Vert (z_n + w_n) - (z + w)\Vert  \le \Vert z_n - z\Vert  + \Vert w_n - w\Vert  \to 0 + 0 = 0} (by results from IA).}

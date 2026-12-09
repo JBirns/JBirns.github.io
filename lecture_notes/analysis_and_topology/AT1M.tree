@@ -1,0 +1,7 @@
+\title{Closed subsets of complete spaces}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A closed subset of a complete metric space is complete.}

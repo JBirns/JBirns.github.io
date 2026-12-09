@@ -1,0 +1,7 @@
+\title{Interval}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A subset #{I \subset \mathbb{R}} is an \em{interval} if whenever #{a < b < c} with #{a, c \in I} then #{b \in I}.}

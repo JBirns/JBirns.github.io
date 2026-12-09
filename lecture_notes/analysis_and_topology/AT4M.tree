@@ -1,0 +1,7 @@
+\title{Continuous partial derivatives imply differentiable}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f : \mathbb{R}^n \to \mathbb{R}^m} and let #{a \in \mathbb{R}^n}. Suppose there is some neighbourhood of #{a} s.t. the partial derivatives #{D_i f} (#{1 \le i \le n}) all exist on this neighbourhood and are continuous at #{a}. Then #{f} is differentiable at #{a}.}

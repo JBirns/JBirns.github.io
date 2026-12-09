@@ -1,0 +1,11 @@
+\title{Partial derivative}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{f : \mathbb{R}^n \to \mathbb{R}^m}, the \em{#{i}th partial derivative} of #{f} at #{a \in \mathbb{R}^n} is}
+
+##{D_i f(a) = \lim_{h \to 0} \frac{f(a + h e_i) - f(a)}{h},}
+
+\p{where this limit exists, where #{e_1, \dots, e_n} is the standard basis of #{\mathbb{R}^n}.}

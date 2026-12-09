@@ -1,0 +1,7 @@
+\title{Bounded via a centre}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{It is easy to check by the triangle inequality that #{X} is bounded #{\iff} (#{X = \emptyset} or #{\exists M \in \mathbb{R}} #{\exists x \in X} s.t. #{\forall y \in X}, #{d(x, y) \le M}). So the definition agrees with the earlier definition for subsets of #{\mathbb{R}^n}.}

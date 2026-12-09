@@ -1,0 +1,13 @@
+\title{Open iff complement closed}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a metric space and #{G \subset X}. Then #{G} is open iff #{F = X \setminus G} is closed.}
+
+\proof{
+\p{(#{\Rightarrow}) Suppose #{F} is not closed. Then there is a sequence #{(x_n)} in #{F} with #{x_n \to x \in G}. Suppose #{N} is a neighbourhood of #{x}; then #{\exists N'} s.t. #{\forall n \ge N'}, #{x_n \in N}, but #{\forall n}, #{x_n \notin G}. So #{N \not\subset G}, i.e. no neighbourhood of #{x} is contained in #{G}. So #{G} is not a neighbourhood of #{x}. So #{G} is not open.}
+
+\p{(#{\Leftarrow}) Suppose #{G} is not open. Then there is some #{x \in G} s.t. #{\forall \varepsilon > 0}, #{B_\varepsilon(x) \not\subset G}. That is, #{B_\varepsilon(x) \cap F \ne \emptyset}. So for #{n = 1, 2, 3, \dots} we can pick #{x_n \in B_{1/n}(x) \cap F}. Then #{(x_n)} is a sequence in #{F} with #{x_n \to x \in G}. So #{F} is not closed.}
+}

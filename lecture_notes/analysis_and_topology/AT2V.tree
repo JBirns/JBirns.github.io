@@ -1,0 +1,11 @@
+\title{Even for Hausdorff spaces}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Take the example as above but replace the topology on #{X} by}
+
+##{\sigma = \lbrace G \subset \mathbb{R} : X \setminus G \text{ countable or } 0 \notin G\rbrace .}
+
+\p{This is a topology (check as an exercise) and it is Hausdorff: suppose #{x, y \in X} with #{x \ne y}. If #{x, y \ne 0} then #{\lbrace x\rbrace , \lbrace y\rbrace  \in \sigma}, while if #{x = 0}, say, then #{\mathbb{R} \setminus \lbrace y\rbrace , \lbrace y\rbrace  \in \sigma}. Now neighbourhoods of #{0} in #{\sigma} are the same as in the cocountable topology. So exactly as before, #{x_n \to 0} in #{X \Rightarrow x_n \to 0} in #{Y}, but #{f} is not continuous at #{0}.}

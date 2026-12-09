@@ -1,0 +1,7 @@
+\title{No uniform Bolzano–Weierstrass}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f_n : \mathbb{R} \to \mathbb{R}}, #{f_n(x) = 1} if #{x = n}, #{0} if #{x \ne n}. Obviously #{(f_n)} is uniformly bounded (by #{1}). However, if #{m \ne n} then #{f_m(m) = 1} and #{f_n(m) = 0}, so #{|f_m(m) - f_n(m)| = 1}, so no subsequence can be uniformly Cauchy, so no subsequence can be uniformly convergent.}

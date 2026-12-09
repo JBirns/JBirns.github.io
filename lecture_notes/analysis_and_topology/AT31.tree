@@ -1,0 +1,7 @@
+\title{Compact subsets}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{X} is a topological space and #{K \subset X}, we might want to say ‘#{K} is compact’. This is clearly meaningful since #{K} is a topological space with the subspace topology. Thinking further: let #{\tau} be the topology on #{X}. Then #{K} is compact iff whenever #{\mathcal{C} \subset \tau} with #{K = \bigcup_{G \in \mathcal{C}} (G \cap K)} there is a finite #{\mathcal{D} \subset \mathcal{C}} s.t. #{K = \bigcup_{G \in \mathcal{D}} (G \cap K)}. Equivalently, #{K} is compact iff whenever #{\mathcal{C} \subset \tau} with #{K \subset \bigcup_{G \in \mathcal{C}} G} there is a finite #{\mathcal{D} \subset \mathcal{C}} with #{K \subset \bigcup_{G \in \mathcal{D}} G}. So we sometimes refer to #{\mathcal{C}} as being an open cover of #{K} (in #{X}).}

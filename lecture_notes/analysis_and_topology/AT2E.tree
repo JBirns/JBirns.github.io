@@ -1,0 +1,15 @@
+\title{Finiteness is needed}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We do need finiteness in (3). E.g. #{\forall n \in \mathbb{N}}, #{(-\frac1n, \frac1n)} is open in #{\mathbb{R}} with the usual metric, but #{\bigcap_{n=1}^\infty (-\frac1n, \frac1n) = \lbrace 0\rbrace } is not.}
+
+\proof{
+\p{(1) Obvious.}
+
+\p{(2) Suppose #{\sigma \subset \tau}. Let #{H = \bigcup_{G \in \sigma} G}. Suppose #{a \in H}. Then #{a \in G} for some #{G \in \sigma}. So #{G} is a neighbourhood of #{a} (as #{G} is open). So #{H} is a neighbourhood of #{a} (as #{G \subset H}). Hence #{H} is open, i.e. #{H \in \tau}.}
+
+\p{(3) Suppose #{G_1, \dots, G_n \in \tau} and let #{J = \bigcap_{i=1}^n G_i}. Suppose #{a \in J}. For each #{i}, #{a \in G_i} and #{G_i} is open, so #{\exists \delta_i > 0} s.t. #{B_{\delta_i}(a) \subset G_i}. Let #{\delta = \min\lbrace \delta_1, \dots, \delta_n\rbrace }. Then #{\delta > 0} (since #{n} is finite) and #{B_\delta(a) = \bigcap_{i=1}^n B_{\delta_i}(a) \subset \bigcap_{i=1}^n G_i = J}. So #{J} is open, i.e. #{J \in \tau}.}
+}

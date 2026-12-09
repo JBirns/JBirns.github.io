@@ -1,0 +1,7 @@
+\title{Complete metric space}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X, d)} be a metric space. We say that #{X} is \em{complete} if every Cauchy sequence in #{X} converges.}

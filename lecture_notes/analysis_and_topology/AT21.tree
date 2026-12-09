@@ -1,0 +1,16 @@
+\title{Homeomorphisms}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{If #{x, y \in \mathbb{R}^n}, #{d_\infty(x, y) \le d_1(x, y) \le n\, d_\infty(x, y)} (seen previously; #{d_1} and #{d_\infty} are the #{\ell_1} and #{\ell_\infty} metrics respectively). So the identity map #{\mathbb{R}^n \to \mathbb{R}^n} is continuous as a map #{(\mathbb{R}^n, d_1) \to (\mathbb{R}^n, d_\infty)} and as a map #{(\mathbb{R}^n, d_\infty) \to (\mathbb{R}^n, d_1)}. So it’s a homeomorphism. Similarly, #{\mathbb{R}^n} with the Euclidean metric is homeomorphic to both these spaces.}
+\li{\p{The same argument would show: if #{(X, d)}, #{(Y, e)} are metric spaces and #{f : X \to Y} is a bijection satisfying}
+\ol{
+\li{#{\exists A} #{\forall x, y \in X}, #{e(f(x), f(y)) \le A\, d(x, y)};}
+\li{#{\exists B} #{\forall x, y \in X}, #{d(x, y) \le B\, e(f(x), f(y))},}
+}
+\p{then #{f, f^{-1}} are continuous and so #{X, Y} are homeomorphic.}}
+\li{Define #{f : (-\frac\pi2, \frac\pi2) \to \mathbb{R}} by #{f(x) = \tan x}. Then #{f} is a homeomorphism (usual metric in each case). But there is no constant #{A} s.t. #{\forall x, y \in (-\frac\pi2, \frac\pi2)}, #{|\tan x - \tan y| \le A|x - y|}.}
+}

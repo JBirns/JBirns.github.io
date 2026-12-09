@@ -1,0 +1,7 @@
+\title{Convergence in a topological space}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a topological space, let #{(x_n)} be a sequence in #{X} and let #{x \in X}. We say #{(x_n)} \em{converges} to #{x} and write #{x_n \to x} if whenever #{N \subset X} is a neighbourhood of #{x} then #{\exists N'} #{\forall n \ge N'}, #{x_n \in N}.}

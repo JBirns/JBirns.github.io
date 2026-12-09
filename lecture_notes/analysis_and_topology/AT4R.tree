@@ -1,0 +1,7 @@
+\title{Second derivative}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Define #{F : \mathbb{R}^n \to \mathcal{L}(\mathbb{R}^n, \mathbb{R}^m) \cong \mathbb{R}^{nm}} by #{F(x) = Df|_x}. If #{F} is differentiable at #{a \in \mathbb{R}^n} then we say #{f} is \em{twice differentiable} at #{a} and the \em{second derivative} of #{f} at #{a} is #{D^2 f|_a = DF|_a}.}

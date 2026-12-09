@@ -1,0 +1,17 @@
+\title{Uniform limit of differentiable functions}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We find #{f_n : (-1, 1) \to \mathbb{R}}, each #{f_n} differentiable, #{f_n \to f} uniformly but #{f} not differentiable. Take #{f(x) = |x|}, which is not differentiable at #{0}. Our #{f_n} will be smoothed-off versions of #{|x|}, getting pointier:}
+
+##{f_n(x) = \begin{cases} |x| & |x| \ge 1/n, \\ ax^2 + bx + c & |x| < 1/n. \end{cases}}
+
+\p{We need #{a (1/n)^2 \pm b/n + c = 1/n}. Then #{b = 0} and #{c = \frac1n - \frac{a}{n^2}}. We also need #{2a \cdot \frac1n = 1} and #{2a(-\frac1n) = -1} (i.e. #{f'(x)} needs to be the same on both sides of the joining points). So take #{a = \frac n2}, giving #{c = \frac1n - \frac{1}{2n} = \frac{1}{2n}}.}
+
+\p{Do we have uniform convergence? If #{|x| \ge \frac1n} then #{|f_n(x) - f(x)| = 0}. If #{|x| < \frac1n} then}
+
+##{|f_n(x) - f(x)| = \Bigl| \frac n2 x^2 + \frac{1}{2n} - |x| \Bigr| \le \frac n2 x^2 + \frac{1}{2n} + |x| \le \frac n2 \Bigl(\frac1n\Bigr)^2 + \frac{1}{2n} + \frac1n = \frac{2}{n}.}
+
+\p{So #{\sup_{x \in (-1, 1)} |f_n(x) - f(x)| \le \frac2n \to 0} as #{n \to \infty}, so #{f_n \to f} uniformly.}

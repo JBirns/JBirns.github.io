@@ -1,0 +1,9 @@
+\title{Closed balls}
+\taxon{Notation}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{a \in \mathbb{R}^n} and #{\delta > 0}, the \em{closed ball} of radius #{\delta} about #{a} is}
+
+##{\overline{B_\delta}(a) = \lbrace x \in \mathbb{R}^n : \Vert x - a\Vert  \le \delta\rbrace .}

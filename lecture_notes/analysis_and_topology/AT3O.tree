@@ -1,0 +1,13 @@
+\title{Continuous images of connected spaces}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A continuous image of a connected space is connected.}
+
+\proof{
+\p{Let #{X} be a connected topological space, let #{Y} be a topological space and let #{f : X \to Y} be continuous. Suppose #{U, V \subset Y} are open with #{f(X) \subset U \cup V} and #{U \cap V \cap f(X) = \emptyset}.}
+
+\p{As #{f} is continuous, #{f^{-1}(U), f^{-1}(V) \subset X} are open. Also #{X = f^{-1}(U) \cup f^{-1}(V)} and #{f^{-1}(U) \cap f^{-1}(V) = \emptyset}. As #{X} is connected, without loss of generality #{f^{-1}(U) = \emptyset}. Then #{U \cap f(X) = \emptyset}. So #{f(X)} is connected.}
+}

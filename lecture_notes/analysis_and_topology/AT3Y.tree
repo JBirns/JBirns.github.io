@@ -1,0 +1,14 @@
+\title{General remark}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Recall that we don’t always specify the topology when defining a topological space; we should always assume it’s the standard one. In particular:}
+
+\ul{
+\li{#{\mathbb{R}} comes with the usual topology;}
+\li{#{\mathbb{R}^n} comes with the Euclidean topology;}
+\li{#{X \subset \mathbb{R}}, #{\mathbb{R}^n} comes with the subspace topology from the above;}
+\li{products and quotients come with the product and quotient topology respectively.}
+}

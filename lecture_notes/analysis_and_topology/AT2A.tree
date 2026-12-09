@@ -1,0 +1,17 @@
+\title{The Heine–Borel theorem}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{[0, 1]} with the usual metric is compact.}
+
+\p{\em{Proof.} Let #{\mathcal{C}} be an open cover of #{[0, 1]}. Let}
+
+##{A = \Bigl\lbrace x \in [0, 1] : \exists \mathcal{B} \subset \mathcal{C} \text{ finite with } [0, x] \subset \bigcup_{G \in \mathcal{B}} G\Bigr\rbrace .}
+
+\p{We know #{\exists G \in \mathcal{C}} with #{0 \in G}, so #{0 \in A}, so #{A \ne \emptyset}. Clearly #{A} is bounded above by #{1}. So #{A} has a supremum, #{\sigma = \sup A} say. As #{G} is open, #{\exists \varepsilon > 0} s.t. #{\lbrack 0, \varepsilon\rparen  = B_\varepsilon\lparen 0\rparen  \subset G}. So #{\frac\varepsilon2 \in A}, so #{\sigma > 0}.}
+
+\p{Suppose #{\sigma < 1}. We can find #{G' \in \mathcal{C}} with #{\sigma \in G'}. As #{G'} is open, #{\exists \varepsilon > 0} s.t. #{(\sigma - \varepsilon, \sigma + \varepsilon) = B_\varepsilon(\sigma) \subset G'}. As #{\sigma = \sup A} we can find #{x \in A} with #{x > \sigma - \varepsilon}, so we have #{\mathcal{B} \subset \mathcal{C}} finite with #{[0, x] \subset \bigcup_{G \in \mathcal{B}} G}. So #{[0, \sigma + \frac\varepsilon2] \subset \bigcup_{G \in \mathcal{B} \cup \lbrace G'\rbrace } G}. So #{\sigma + \frac\varepsilon2 \in A}, a contradiction.}
+
+\p{Hence #{\sigma = 1}. We can find #{G'' \in \mathcal{C}} s.t. #{1 \in G''}. As #{G''} is open, we can find #{\varepsilon > 0} s.t. #{\lparen 1 - \varepsilon, 1\rbrack  = B_\varepsilon\lparen 1\rparen  \subset G''}. As #{1 = \sup A} we can find #{x \in A \cap \lparen 1 - \varepsilon, 1\rbrack }. That says we have a finite #{\mathcal{B} \subset \mathcal{C}} with #{[0, x] \subset \bigcup_{G \in \mathcal{B}} G}. Then #{\mathcal{B} \cup \lbrace G''\rbrace } is an open cover of #{[0, 1]} and so a finite subcover of #{\mathcal{C}}. So #{[0, 1]} is compact.}

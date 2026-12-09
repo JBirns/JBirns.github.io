@@ -1,0 +1,9 @@
+\title{Derivative}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Once we have proved \ref{AT45}, we know the #{\alpha} in (#{*}) is unique. We say #{\alpha} is the \em{derivative} of #{f} at #{a} and write #{Df|_a = \alpha}.}
+
+\p{So if #{f} is differentiable at #{a}, #{f(a + h) = f(a) + Df|_a(h) + \varepsilon(h)\Vert h\Vert } where #{\varepsilon(h) \to 0} as #{h \to 0}.}

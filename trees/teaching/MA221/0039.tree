@@ -1,0 +1,24 @@
+\title{Separable Equation}
+\date{2026-12-08}
+\author{JB00}
+\import{macros}
+\import{names}
+\taxon{Definition}
+
+\p{
+  An equation is called \em{separable} if it can be written in the form
+  ##{\frac{dy}{dx}=f(x) \cdot g(y)}
+}
+
+\p{
+  These equations can be solved directly as then
+  ##{
+    \frac{1}{g(y)}\frac{dy}{dx}= f(x)
+  }
+  and we can integrate both sides with respect to #{x} to obtain
+  ##{\align{
+    \int\frac{1}{g(y)}\frac{dy}{dx}\, dx &= \int f(x)\, dx\\
+    \int\frac{1}{g(y)}\, dy &= \int f(x)\, dx
+  }}
+  Which then becomes an integration problem.
+}

@@ -1,0 +1,29 @@
+\title{Second order Taylor theorem}
+\taxon{Lemma}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f : \mathbb{R}^n \to \mathbb{R}} be twice differentiable at #{a \in \mathbb{R}^n}. Then}
+
+##{f(a + h) = f(a) + Df|_a(h) + \tfrac12 D^2 f|_a(h, h) + o(\Vert h\Vert ^2).}
+
+\proof{
+\p{Define #{g : [0, 1] \to \mathbb{R}} by}
+
+##{g(t) = f(a + th) - f(a) - t Df|_a(h) - \frac{t^2}{2} D^2 f|_a(h, h).}
+
+\p{Clearly (for #{h} small, so that #{f} is differentiable on a neighbourhood of #{[a, a + h]}) #{g} is continuous on #{[0, 1]}, #{g(0) = 0} and #{g} is differentiable on #{(0, 1)} with}
+
+##{g'(t) = Df|_{a + th}(h) - Df|_a(h) - t D^2 f|_a(h, h).}
+
+\p{By the MVT, #{\exists t \in (0, 1)} s.t. #{g(1) - g(0) = g'(t)}. Hence}
+
+##{\begin{aligned}
+\frac{\left| f(a + h) - f(a) - Df|_a(h) - \frac12 D^2 f|_a(h, h) \right|}{\Vert h\Vert ^2}
+&= \frac{\left| Df|_{a + th}(h) - Df|_a(h) - t D^2 f|_a(h, h) \right|}{\Vert h\Vert ^2} \\
+&= \frac{\left| D^2 f|_a(th, h) + o(\Vert h\Vert )\Vert h\Vert  - t D^2 f|_a(h, h) \right|}{\Vert h\Vert ^2} \\
+&= \frac{|o(\Vert h\Vert )| \, \Vert h\Vert }{\Vert h\Vert ^2} \qquad \text{(cancelling by bilinearity)} \\
+&\to 0 \quad \text{as } h \to 0.
+\end{aligned}}
+}

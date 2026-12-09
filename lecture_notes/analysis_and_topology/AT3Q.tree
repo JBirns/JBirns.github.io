@@ -1,0 +1,7 @@
+\title{A disjoint union of connected sets}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Recall #{\lbrack -1, 0\rparen  \cup \lparen 0, 1\rbrack } is not connected. But it is a disjoint union of connected sets: #{\lbrack -1, 0\rparen  \cup \lparen 0, 1\rbrack }. Moreover, any proper superset of #{\lbrack -1, 0\rparen } or #{\lparen 0, 1\rbrack } in #{\lbrack -1, 0\rparen  \cup \lparen 0, 1\rbrack } is disconnected.}

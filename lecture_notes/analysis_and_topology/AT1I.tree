@@ -1,0 +1,14 @@
+\title{Complete and incomplete spaces}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{The example above says #{\mathbb{R} \setminus \lbrace 0\rbrace } with the usual metric is not complete. Similarly #{\mathbb{Q}} with the usual metric is not complete.}
+\li{GPC says #{\mathbb{R}} with the usual metric is complete.}
+\li{GPC for #{\mathbb{R}^n} says that #{\mathbb{R}^n} with the Euclidean metric is complete.}
+\li{GPUC (almost) says if #{X \subset \mathbb{R}} and #{B(X) = \lbrace f : X \to \mathbb{R} \mid f \text{ is bounded}\rbrace } with the uniform metric, then #{B(X)} is complete.}
+\li{\p{If #{X \subset \mathbb{R}} then #{B(X)} with #{d} the uniform metric is complete.}
+\p{\em{Proof.} Let #{(f_n)} be a Cauchy sequence in #{B(X)}. Then #{(f_n)} is uniformly Cauchy, so by GPUC is uniformly convergent. That is, #{f_n \to f} uniformly for some #{f : X \to \mathbb{R}}. As #{f_n \to f} uniformly, we know #{f_n - f} is bounded for #{n} sufficiently large. Take such an #{n}. Then #{f_n - f} and #{f_n} are bounded, so #{f = f_n - (f_n - f)} is bounded. That is, #{f \in B(X)}. Finally, #{f_n \to f} uniformly, so #{d(f_n, f) \to 0}, i.e. #{f_n \to f} in #{(B(X), d)}.}}
+}

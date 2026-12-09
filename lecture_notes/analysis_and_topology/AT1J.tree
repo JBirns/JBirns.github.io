@@ -1,0 +1,16 @@
+\title{Proving completeness}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In many ways this is typical of a proof that a given space #{(X, d)} is complete:}
+
+\ol{
+\li{Take #{(x_n)} Cauchy in #{X}.}
+\li{Construct/find a putative limit object #{x} where it seems #{(x_n)} converges to #{x} in some sense.}
+\li{Show #{x \in X}.}
+\li{Show #{x_n \to x} in the metric space #{(X, d)}, i.e. that #{d(x_n, x) \to 0}.}
+}
+
+\p{This is often tricky/fiddly. But we need to take care as, for example, it’s tempting to talk about #{d(x_n, x)} while doing (2) or (3); but it makes no sense to write ‘#{d(x_n, x)}’ until we’ve completed (3), as #{d} is only defined on #{X^2}.}

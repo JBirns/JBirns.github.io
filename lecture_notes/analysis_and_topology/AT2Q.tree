@@ -1,0 +1,7 @@
+\title{Hausdorff space}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A topological space #{X} is \em{Hausdorff} if whenever #{x, y \in X} with #{x \ne y}, then there are disjoint open sets #{G, H \subset X} with #{x \in G}, #{y \in H}.}

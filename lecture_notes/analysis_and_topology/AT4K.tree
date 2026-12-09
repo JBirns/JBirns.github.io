@@ -1,0 +1,48 @@
+\title{Mean value inequality}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f : \mathbb{R}^n \to \mathbb{R}^m}. Suppose #{f} is differentiable on an open set #{X \subset \mathbb{R}^n} with #{a, b \in X}. Suppose further #{[a, b] = \lbrace a + t(b - a) : 0 \le t \le 1\rbrace  \subset X}. Then}
+
+##{\Vert f(b) - f(a)\Vert  \le \Vert b - a\Vert  \sup_{z \in (a, b)} \Vert Df|_z\Vert ,}
+
+\p{where #{(a, b) = [a, b] \setminus \lbrace a, b\rbrace }.}
+
+\proof{
+\p{Define #{\phi : [0, 1] \to \mathbb{R}} by #{\phi(t) = f(a + t(b - a)) \cdot (f(b) - f(a))}. Then #{\phi = \alpha \circ f \circ \beta} where}
+
+##{\begin{aligned}
+\beta &: [0, 1] \to \mathbb{R}^n, & \beta(t) &= a + t(b - a), \\
+\alpha &: \mathbb{R}^m \to \mathbb{R}, & \alpha(x) &= x \cdot (f(b) - f(a)).
+\end{aligned}}
+
+\p{Clearly #{\phi} is continuous on #{[0, 1]} (as #{f} is differentiable, hence continuous, on #{X}).}
+
+\p{Now, #{\alpha} is a linear map so is everywhere differentiable with #{D\alpha|_x = \alpha}. Next, #{\beta([0, 1]) \subset X} and #{f} is differentiable on #{X}. Finally, if #{t \in (0, 1)} then #{\beta} is differentiable at #{t} with #{\beta'(t) = b - a}, i.e. #{D\beta|_t(h) = h(b - a)}.}
+
+\p{Hence, by the chain rule, if #{t \in (0, 1)} then #{\phi} is differentiable at #{t} and}
+
+##{\begin{aligned}
+D\phi|_t(h) &= D\alpha|_{f(\beta(t))}\left( Df|_{\beta(t)} (D\beta|_t(h)) \right) \\
+&= \alpha\left( Df|_{a + t(b - a)}(h(b - a)) \right) \\
+&= (f(b) - f(a)) \cdot \left( h \, Df|_{a + t(b - a)}(b - a) \right) \\
+&= h (f(b) - f(a)) \cdot Df|_{a + t(b - a)}(b - a).
+\end{aligned}}
+
+\p{That is, #{\phi'(t) = (f(b) - f(a)) \cdot Df|_{a + t(b - a)}(b - a)}.}
+
+\p{So, by the MVT,}
+
+##{\begin{aligned}
+\Vert f(b) - f(a)\Vert ^2 &= (f(b) - f(a)) \cdot f(b) - (f(b) - f(a)) \cdot f(a) \\
+&= \phi(1) - \phi(0) \\
+&= \phi'(t) \text{ for some } t \in (0, 1) \\
+&= (f(b) - f(a)) \cdot Df|_{a + t(b - a)}(b - a) \\
+&\le \Vert f(b) - f(a)\Vert  \, \Vert Df|_{a + t(b - a)}(b - a)\Vert  && \text{by Cauchy--Schwarz} \\
+&\le \Vert f(b) - f(a)\Vert  \, \Vert Df|_{a + t(b - a)}\Vert  \, \Vert b - a\Vert .
+\end{aligned}}
+
+\p{Hence (dividing by #{\Vert f(b) - f(a)\Vert } if it is non-zero; otherwise there is nothing to prove) #{\Vert f(b) - f(a)\Vert  \le \Vert b - a\Vert  \, \Vert Df|_{a + t(b - a)}\Vert }, which gives the result.}
+}

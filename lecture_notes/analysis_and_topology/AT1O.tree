@@ -1,0 +1,25 @@
+\title{The space #{\ell_1}}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\p{\strong{(7)} Define #{\ell_1 = \lbrace (x_n)_{n \ge 1} \in \mathbb{R}^{\mathbb{N}} : \sum_{n=1}^\infty |x_n| \text{ converges}\rbrace }. Define a metric #{d} on #{\ell_1} by #{d((x_n), (y_n)) = \sum_{n=1}^\infty |x_n - y_n|}. Note we have #{\sum |x_n|}, #{\sum |y_n|} converge and for each #{n}, #{|x_n - y_n| \le |x_n| + |y_n|}, so by the comparison test #{\sum |x_n - y_n|} converges. So #{d} is well-defined. It is easy to check #{d} is a metric on #{\ell_1}. Then #{(\ell_1, d)} is complete.}
+\p{\em{Proof.} (1) Let #{(x^{(n)})_{n \ge 1}} be a Cauchy sequence in #{\ell_1}, so for each #{n}, #{(x_i^{(n)})_{i \ge 1}} is a sequence in #{\mathbb{R}} with #{\sum_{i=1}^\infty |x_i^{(n)}|} convergent.}
+\p{(2) For each #{i}, #{(x_i^{(n)})_{n \ge 1}} is a Cauchy sequence in #{\mathbb{R}}, since if #{y, z \in \ell_1} then #{|y_i - z_i| \le d(y, z)}. But #{\mathbb{R}} is complete, so for each #{i} we can find #{x_i \in \mathbb{R}} with #{x_i^{(n)} \to x_i} as #{n \to \infty}. Let #{x = (x_1, x_2, x_3, \dots) \in \mathbb{R}^{\mathbb{N}}}.}
+\p{(3) We next show #{x \in \ell_1}, i.e. that #{\sum_{i=1}^\infty |x_i|} converges. Given #{y \in \ell_1}, define #{\sigma(y) = \sum_{i=1}^\infty |y_i|}, i.e. #{\sigma(y) = d(y, z)} where #{z} is the constant zero sequence. We now have, for any #{m, n},}
+##{\sigma(x^{(m)}) = d(x^{(m)}, z) \le d(x^{(m)}, x^{(n)}) + d(x^{(n)}, z) = d(x^{(m)}, x^{(n)}) + \sigma(x^{(n)}),}
+\p{so #{\sigma(x^{(m)}) - \sigma(x^{(n)}) \le d(x^{(m)}, x^{(n)})}. Similarly, #{\sigma(x^{(n)}) - \sigma(x^{(m)}) \le d(x^{(m)}, x^{(n)})}. Hence #{(\sigma(x^{(m)}))_{m \ge 1}} is a Cauchy sequence in #{\mathbb{R}} and so by GPC converges, say #{\sigma(x^{(m)}) \to K} as #{m \to \infty}.}
+\p{\em{Claim.} For any #{I \in \mathbb{N}}, #{\sum_{i=1}^I |x_i| \le K + 2}.}
+\p{\em{Proof of claim.} As #{\sigma(x^{(n)}) \to K} as #{n \to \infty}, we can find #{N_1} s.t. #{n \ge N_1 \Rightarrow \sum_{i=1}^\infty |x_i^{(n)}| \le K + 1}. Also #{n \ge N_1 \Rightarrow \sum_{i=1}^I |x_i^{(n)}| \le K + 1}. Next, for each #{i \in \lbrace 1, 2, \dots, I\rbrace } we have #{x_i^{(n)} \to x_i} as #{n \to \infty}, so we can find #{N_2} s.t. #{n \ge N_2 \Rightarrow \forall i \in \lbrace 1, 2, \dots, I\rbrace }, #{|x_i^{(n)} - x_i| < \frac1I}. Now let #{n = \max(N_1, N_2)}. Then}
+##{\sum_{i=1}^I |x_i| \le \sum_{i=1}^I |x_i^{(n)}| + \sum_{i=1}^I |x_i^{(n)} - x_i| \le K + 1 + I \cdot \frac1I = K + 2.}
+\p{Now, the partial sums of #{\sum |x_i|} are increasing and bounded above, so #{\sum |x_i|} converges. That is, #{x \in \ell_1}.}
+\p{(4) Finally, we need to check #{x^{(n)} \to x} as #{n \to \infty} in #{\ell_1}, i.e. that #{d(x^{(n)}, x) \to 0} as #{n \to \infty}. We have, for all #{n, I},}
+##{d(x^{(n)}, x) = \sum_{i=1}^\infty |x_i^{(n)} - x_i| \le \sum_{i=1}^I |x_i^{(n)} - x_i| + \sum_{i=I+1}^\infty |x_i^{(n)}| + \sum_{i=I+1}^\infty |x_i|.}
+\p{Let #{\varepsilon > 0}. We know #{\sum |x_i|} is convergent (as #{x \in \ell_1}), so we can pick #{I_1} s.t. #{\sum_{i=I_1+1}^\infty |x_i| < \varepsilon}. As #{(x^{(n)})} is Cauchy, we can find #{N_1} s.t. #{m, n \ge N_1 \Rightarrow d(x^{(m)}, x^{(n)}) < \varepsilon}. As #{\sum_i |x_i^{(N_1)}|} converges, we can find #{I_2} s.t. #{\sum_{i=I_2+1}^\infty |x_i^{(N_1)}| < \varepsilon}. Then}
+##{n \ge N_1 \Rightarrow \sum_{i=I_2+1}^\infty |x_i^{(n)}| \le \sum_{i=I_2+1}^\infty |x_i^{(N_1)}| + \sum_{i=I_2+1}^\infty |x_i^{(n)} - x_i^{(N_1)}| < \varepsilon + d(x^{(n)}, x^{(N_1)}) < 2\varepsilon.}
+\p{Let #{I = \max\lbrace I_1, I_2\rbrace }. For each #{i = 1, 2, \dots, I} we have #{|x_i^{(n)} - x_i| \to 0} as #{n \to \infty}, so #{\sum_{i=1}^I |x_i^{(n)} - x_i| \to 0} as #{n \to \infty}. Hence we can find #{N_2} s.t. #{n \ge N_2 \Rightarrow \sum_{i=1}^I |x_i^{(n)} - x_i| < \varepsilon}. Let #{N = \max\lbrace N_1, N_2\rbrace } and let #{n \ge N}. Then}
+##{d(x^{(n)}, x) \le \sum_{i=1}^I |x_i^{(n)} - x_i| + \sum_{i=I_2+1}^\infty |x_i^{(n)}| + \sum_{i=I_1+1}^\infty |x_i| < \varepsilon + 2\varepsilon + \varepsilon = 4\varepsilon.}
+\p{Hence #{d(x^{(n)}, x) \to 0} as #{n \to \infty}, i.e. #{x^{(n)} \to x} in #{\ell_1}. Hence #{\ell_1} is complete.}}
+}

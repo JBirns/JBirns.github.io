@@ -1,0 +1,7 @@
+\title{Completeness is not topological}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We saw #{(0, 1)} and #{\mathbb{R}} with the usual metric in each case are homeomorphic. But #{\mathbb{R}} is complete and #{(0, 1)} is not. So completeness is not a topological property.}

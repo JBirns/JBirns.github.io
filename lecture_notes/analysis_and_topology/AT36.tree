@@ -1,0 +1,7 @@
+\title{Another proof of the extreme value theorem}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{This, together with the fact that compact subsets of #{\mathbb{R}} are closed and bounded, gives us an alternative proof of \ref{AT33}.}

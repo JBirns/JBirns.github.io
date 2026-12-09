@@ -1,0 +1,18 @@
+\title{Topologies}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{\em{The discrete topology.} Let #{X} be any set and #{\tau = \mathcal{P}(X)}: ‘every set is open’. However, this is not new: it is induced by the discrete metric #{d(x, y) = 0} if #{x = y}, #{1} if #{x \ne y}. Now, in #{(X, d)}, for any #{x \in X}, #{\lbrace x\rbrace  = B_1(x)} is open, and so if #{G \subset X} then #{G = \bigcup_{x \in G} \lbrace x\rbrace } is open.}
+\li{\em{The indiscrete topology.} Let #{X} be any set and #{\tau = \lbrace \emptyset, X\rbrace }: ‘the only open sets are the empty set and the whole space’. This is genuinely new: #{\tau} cannot be induced by a metric (if #{|X| \ge 2}). Indeed, suppose #{|X| \ge 2} and that #{\tau} is induced by a metric #{d}. Let #{x, y \in X} with #{x \ne y}, so #{d(x, y) = \delta > 0}, say. Then #{B_\delta(x)} is open with #{x \in B_\delta(x)} and #{y \notin B_\delta(x)}, a contradiction.}
+\li{\p{\em{The cofinite topology.} Let #{X} be any infinite set and let #{\tau = \lbrace G \subset X \mid X \setminus G \text{ finite}\rbrace  \cup \lbrace \emptyset\rbrace }. Check this is a topology:}
+\ol{
+\li{#{\emptyset \in \tau}; #{X \setminus X = \emptyset} is finite so #{X \in \tau}.}
+\li{Let #{\sigma \subset \tau}. If #{\sigma} is empty or only contains #{\emptyset} then #{\bigcup_{G \in \sigma} G = \emptyset \in \tau}. Otherwise pick #{H \in \sigma} with #{H \ne \emptyset}. Then #{X \setminus H} is finite, so #{X \setminus \bigcup_{G \in \sigma} G = \bigcap_{G \in \sigma} (X \setminus G) \subset X \setminus H} is finite. So #{\bigcup_{G \in \sigma} G \in \tau}.}
+\li{Let #{G, H \in \tau}. If #{G = \emptyset} or #{H = \emptyset} then #{G \cap H = \emptyset \in \tau}. Otherwise #{X \setminus G}, #{X \setminus H} are finite and then #{X \setminus (G \cap H) = (X \setminus G) \cup (X \setminus H)} is finite. So #{G \cap H \in \tau}.}
+}
+\p{So the cofinite topology is indeed a topology. Is it induced by a metric #{d}? No: observe first that if #{G, H} are open and non-empty then #{G \cap H \ne \emptyset}. Now suppose #{x, y \in X} with #{x \ne y}. Then #{d(x, y) = \delta > 0}. So #{B_{\delta /2}(x)}, #{B_{\delta /2}(y)} are non-empty disjoint open sets. So #{d} doesn’t induce #{\tau}.}}
+\li{\em{The cocountable topology.} Let #{X} be any uncountable set and let #{\tau = \lbrace G \subset X \mid X \setminus G \text{ countable}\rbrace  \cup \lbrace \emptyset\rbrace }. Then, very similarly to (3), this is a topology that is not induced by any metric.}
+}

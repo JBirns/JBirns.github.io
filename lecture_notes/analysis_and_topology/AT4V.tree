@@ -1,0 +1,7 @@
+\title{Continuously differentiable}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f : \mathbb{R}^n \to \mathbb{R}^m} and #{a \in \mathbb{R}^n}. We say #{f} is \em{continuously differentiable} at #{a} if #{Df|_x} exists for all #{x} in some ball #{B_\delta(a)} (#{\delta > 0}) and the function #{x \mapsto Df|_x} is continuous at #{a}.}

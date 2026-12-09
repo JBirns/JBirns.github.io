@@ -1,0 +1,32 @@
+\title{Uniform limits and integration}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f_n : [a, b] \to \mathbb{R}} (#{n \ge 1}) be integrable and let #{f_n \to f : [a, b] \to \mathbb{R}} uniformly. Then #{f} is integrable and #{\int_a^b f_n \to \int_a^b f} as #{n \to \infty}.}
+
+\proof{
+\p{As #{f_n \to f} uniformly, we can pick #{n} sufficiently large that #{f_n - f} is bounded. Also #{f_n} is bounded (as it is integrable). So by the triangle inequality, #{f = (f - f_n) + f_n} is bounded.}
+
+\p{Let #{\varepsilon > 0}. As #{f_n \to f} uniformly, #{\exists N} s.t. #{\forall n \ge N}, #{\forall x \in [a, b]} we have #{|f_n(x) - f(x)| < \varepsilon}. In particular #{\forall x \in [a, b]}, #{|f_N(x) - f(x)| < \varepsilon}. By Riemann’s criterion there is some dissection #{\mathcal{D}} of #{[a, b]} for which #{S(f_N, \mathcal{D}) - s(f_N, \mathcal{D}) < \varepsilon}.}
+
+\p{Let #{\mathcal{D} = \lbrace x_0, \dots, x_k\rbrace } where #{a = x_0 < x_1 < \cdots < x_k = b}. Now}
+
+##{\begin{aligned}
+S(f, \mathcal{D}) &= \sum_{i=1}^k (x_i - x_{i-1}) \sup_{x \in [x_{i-1}, x_i]} f(x) \le \sum_{i=1}^k (x_i - x_{i-1}) \sup_{x \in [x_{i-1}, x_i]} \bigl(f_N(x) + \varepsilon\bigr) \\
+&= \sum_{i=1}^k (x_i - x_{i-1}) \sup_{x \in [x_{i-1}, x_i]} f_N(x) + \sum_{i=1}^k (x_i - x_{i-1})\varepsilon = S(f_N, \mathcal{D}) + (b - a)\varepsilon.
+\end{aligned}}
+
+\p{That is, #{S(f, \mathcal{D}) \le S(f_N, \mathcal{D}) + (b - a)\varepsilon}. Similarly #{s(f, \mathcal{D}) \ge s(f_N, \mathcal{D}) - (b - a)\varepsilon}. Hence}
+
+##{S(f, \mathcal{D}) - s(f, \mathcal{D}) \le S(f_N, \mathcal{D}) - s(f_N, \mathcal{D}) + 2(b - a)\varepsilon < \bigl(2(b - a) + 1\bigr)\varepsilon.}
+
+\p{But #{(2(b - a) + 1)\varepsilon} can be made arbitrarily small. Hence by Riemann’s criterion, #{f} is integrable over #{[a, b]}.}
+
+\p{Now for any #{n} sufficiently large that #{f_n - f} is bounded,}
+
+##{\Bigl| \int_a^b f_n - \int_a^b f \Bigr| = \Bigl| \int_a^b (f_n - f) \Bigr| \le \int_a^b |f_n - f| \le (b - a) \sup_{x \in [a, b]} |f_n(x) - f(x)| \to 0}
+
+\p{as #{n \to \infty} since #{f_n \to f} uniformly.}
+}

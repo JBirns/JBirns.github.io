@@ -1,0 +1,195 @@
+\title{Metric spaces}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\strong{Definitions and examples}}
+
+\p{Can we think about convergence in a more general setting? What do we really need? A notion of distance.}
+
+\ul{
+\li{In #{\mathbb{R}}: the distance from #{x} to #{y} is #{|x - y|}.}
+\li{In #{\mathbb{R}^2}: the distance from #{x} to #{y} is #{\Vert x - y\Vert }.}
+\li{For functions: the distance from #{f} to #{g} is #{\sup_{x \in X} |f(x) - g(x)|} (where this exists, i.e. if #{f - g} is bounded).}
+}
+
+\p{The triangle inequality was often important.}
+
+\transclude{AT14}
+
+\transclude{AT15}
+
+\transclude{AT16}
+
+\transclude{AT17}
+
+\transclude{AT18}
+
+\transclude{AT19}
+
+\p{Remarks on the definition:}
+
+\ol{
+\li{Constant sequences obviously converge. Moreover, eventually constant sequences converge.}
+\li{\p{Suppose #{(X, d)} is a metric space and #{Y} is a subspace of #{X}. Suppose #{(x_n)} is a sequence in #{Y} which converges in #{Y} to #{x}. Then also #{(x_n)} converges in #{X} to #{x}. However, the converse is false:}
+\p{e.g. in #{\mathbb{R}} with the usual metric, #{\frac1n \to 0}. Consider the subspace #{\mathbb{R} \setminus \lbrace 0\rbrace }. Then #{(\frac1n)_{n \ge 1}} is a sequence in #{\mathbb{R} \setminus \lbrace 0\rbrace } but it doesn’t converge in #{\mathbb{R} \setminus \lbrace 0\rbrace }. (Why? Suppose #{\frac1n \to x} in #{\mathbb{R} \setminus \lbrace 0\rbrace }. Then also #{\frac1n \to x} in #{\mathbb{R}}. But #{\frac1n \to 0} in #{\mathbb{R}}, so by uniqueness of limits, #{x = 0}. But #{x \in \mathbb{R} \setminus \lbrace 0\rbrace } and #{0 \notin \mathbb{R} \setminus \lbrace 0\rbrace }, a contradiction.)}}
+}
+
+\transclude{AT1A}
+
+\transclude{AT1B}
+
+\p{Remarks:}
+
+\ol{
+\li{We don’t have a nice rephrasing of (1) in terms of similar concepts in #{\mathbb{R}}. We would want to write ‘#{e(f(x), b) \to 0} as #{d(x, a) \to 0}’, but this is meaningless.}
+\li{(1) says nothing about what happens at the point #{a} itself. E.g. let #{f : \mathbb{R} \to \mathbb{R}}, #{f(x) = 1} if #{x = 0} and #{0} if #{x \ne 0}. Then #{f(x) \to 0} as #{x \to 0} (but #{f(0) \ne 0}), so #{f} is not continuous at #{0}. If we have #{f} continuous then #{d(x, a) = 0 \Rightarrow f(x) = f(a) \Rightarrow e(f(x), f(a)) = 0}, so we can drop ‘#{0 <}’ from the definition when we come to define continuity.}
+\li{\p{We can rewrite definition (5): #{f} is continuous on #{W} iff #{f|_W} is a continuous function #{f|_W : W \to Y}, thinking of #{W} as a subspace of #{X}. That is:}
+##{\forall a \in W\; \forall \varepsilon > 0\; \exists \delta > 0\; \forall x \in W \text{ s.t. } d(x, a) < \delta \Rightarrow e(f(x), f(a)) < \varepsilon.}
+\p{In particular, note the subtlety that this \em{only} mentions points of #{W}. So, under this definition, e.g. #{f : \mathbb{R} \to \mathbb{R}}, #{f(x) = 1} if #{x \in [0, 1]} and #{0} if #{x \notin [0, 1]}, is continuous on #{[0, 1]}, but #{f} is not continuous at the points #{0, 1}.}}
+}
+
+\transclude{AT1C}
+
+\transclude{AT1D}
+
+\transclude{AT1E}
+
+\p{\strong{Completeness}}
+
+\p{In Chapter 1 we saw a version of GPC held in each of the three examples we considered. Does GPC hold in a general metric space?}
+
+\transclude{AT1F}
+
+\p{Exercise: #{(x_n)} convergent #{\Rightarrow} #{(x_n)} Cauchy. But the converse is not true in general.}
+
+\transclude{AT1G}
+
+\p{A similar example is #{\mathbb{Q}} with the usual metric.}
+
+\transclude{AT1H}
+
+\transclude{AT1I}
+
+\transclude{AT1J}
+
+\transclude{AT1K}
+
+\p{This generalises:}
+
+\transclude{AT1L}
+
+\transclude{AT1M}
+
+\transclude{AT1N}
+
+\transclude{AT1O}
+
+\p{Now for the main theorem on completeness.}
+
+\transclude{AT1P}
+
+\transclude{AT1Q}
+
+\transclude{AT1R}
+
+\transclude{AT1S}
+
+\p{How do we find it numerically? Use remark (2) above. On a calculator: #{0, \cos 0, \cos\cos 0, \cos\cos\cos 0, \dots}, giving rapid convergence to the root. We will see two major applications of the CMT later.}
+
+\p{\strong{Sequential compactness}}
+
+\p{Recall BW for #{\mathbb{R}^n} says a bounded sequence in #{\mathbb{R}^n} has a convergent subsequence.}
+
+\transclude{AT1T}
+
+\transclude{AT1U}
+
+\p{Recall: let #{(X, d)} be a metric space and #{Y \subset X}. We say #{Y} is \em{closed} in #{X} if whenever #{(x_n)} is a sequence in #{Y} with, in #{X}, #{x_n \to x \in X}, then actually #{x \in Y}.}
+
+\transclude{AT1V}
+
+\p{BW for #{\mathbb{R}^n} is essentially the following:}
+
+\transclude{AT1W}
+
+\p{Does this hold in a general metric space? Obviously not: e.g. in #{\mathbb{R} \setminus \lbrace 0\rbrace } with the usual metric, the set #{\lbrack -1, 0\rparen  \cup \lparen 0, 1\rbrack } is closed and bounded but the sequence #{(\frac1n)_{n \ge 1}} has no convergent subsequence. The problem: the space is not complete.}
+
+\p{Maybe complete #{+} bounded #{\Rightarrow} sequentially compact? Even this doesn’t work. Recall an example from Chapter 1: let #{X = \lbrace f \in B(\mathbb{R}) \mid \sup_{x \in \mathbb{R}} |f(x)| \le 1\rbrace } with the uniform metric. Then #{X} is complete (a closed subset of the complete space #{B(\mathbb{R})}) and bounded (if #{f, g \in X}, #{d(f, g) \le 2}). But consider #{f_n(x) = 1} if #{x = n}, #{0} if #{x \ne n}. Then #{(f_n)} is a sequence in #{X} but #{\forall m, n}, #{m \ne n \Rightarrow d(f_m, f_n) = 1}, so #{(f_n)} cannot have a convergent subsequence. The problem: #{X} is ‘too big’. We need a stronger concept of boundedness.}
+
+\transclude{AT1X}
+
+\transclude{AT1Y}
+
+\p{Exercise: a continuous function on a sequentially compact metric space is uniformly continuous. If the function is real-valued then it’s bounded and attains its bounds.}
+
+\p{\strong{The topology of metric spaces}}
+
+\p{The theme of Chapter 2: to generalise convergence/continuity, all we need is a distance. But e.g. in #{\mathbb{R}^n} we have three very different concepts of distance given by the Euclidean, #{\ell_1} and #{\ell_\infty} metrics. But all give the same concept of convergence and continuity.}
+
+\transclude{AT1Z}
+
+\transclude{AT20}
+
+\transclude{AT21}
+
+\transclude{AT22}
+
+\p{We now have examples of metric spaces that look very different but behave identically with respect to convergence/continuity. Thought: can we dispense with distance altogether?}
+
+\transclude{AT23}
+
+\transclude{AT24}
+
+\transclude{AT25}
+
+\p{Remarks:}
+
+\ol{
+\li{Intuition: a set is open if for each point in the set, it contains all points nearby as well. A set is a neighbourhood of #{a} if it contains all points near #{a}.}
+\li{The open ball #{B_\varepsilon(a)} is open. Why? If #{x \in B_\varepsilon(a)} then #{d(x, a) = \delta < \varepsilon}, say. So by the triangle inequality, #{B_{\varepsilon - \delta}(x) \subset B_\varepsilon(a)}.}
+\li{If #{N} is an open set and #{a \in N}, then certainly #{N} is a neighbourhood of #{a}: #{a \in N \subset N} with #{N} open. However, a neighbourhood of #{a} need not be open, e.g. in #{\mathbb{R}} with the usual metric, #{[-1, 1]} is a neighbourhood of #{0}: #{0 \in (-1, 1) \subset [-1, 1]} with #{(-1, 1)} open.}
+}
+
+\ul{
+\li{\strong{(4)} And #{[-1, 1] \cup \lbrace 396\rbrace } is a neighbourhood of #{0}.}
+\li{\strong{(5)} #{N} is a neighbourhood of #{a} #{\iff} #{\exists \varepsilon > 0} s.t. #{B_\varepsilon(a) \subset N}. (#{\Leftarrow}: #{a \in B_\varepsilon(a) \subset N}, with #{B_\varepsilon(a)} open as seen in remark (2). #{\Rightarrow}: #{a \in G \subset N} with #{G} open, and #{\exists \varepsilon > 0} with #{B_\varepsilon(a) \subset G}.)}
+\li{\strong{(6)} A set #{G} is open #{\iff} it is a neighbourhood of each of its points.}
+}
+
+\transclude{AT26}
+
+\p{Remarks:}
+
+\ol{
+\li{This says that we can define continuity entirely in terms of open sets without mentioning the metric.}
+\li{We saw previously that homeomorphisms preserve convergence and continuity. \ref{AT26}(2) says homeomorphisms also preserve open sets. Precisely, if #{f : X \to Y} is a homeomorphism then #{G \subset X} is open iff #{f(G) \subset Y} is open. (Why? #{G = f^{-1}(f(G))} with #{f} continuous and #{f(G) = (f^{-1})^{-1}(G)} with #{f^{-1}} continuous.)}
+}
+
+\p{What else is preserved by homeomorphisms? Suppose #{f : X \to Y} is a homeomorphism and #{X} is sequentially compact. Let #{(y_n)} be a sequence in #{Y}. Then #{(f^{-1}(y_n))} is a sequence in #{X} and so has a convergent subsequence #{f^{-1}(y_{n_j}) \to x \in X}, say. But convergence of sequences is preserved by homeomorphisms. Hence #{y_{n_j} = f(f^{-1}(y_{n_j})) \to f(x) \in Y}. So #{Y} is sequentially compact. Thus if #{X, Y} are homeomorphic spaces, #{X} is sequentially compact #{\iff} #{Y} is sequentially compact. “Sequential compactness is a \em{topological property}” (preserved by homeomorphisms): if #{X, Y} are homeomorphic and one has the property then so does the other.}
+
+\p{What about completeness? Not so good.}
+
+\transclude{AT27}
+
+\p{What went wrong? The property of being a Cauchy sequence is not preserved by homeomorphisms.}
+
+\transclude{AT28}
+
+\p{We have just seen sequential compactness is a topological property. Can we define sequential compactness in terms of neighbourhoods/open sets? Sequential compactness #{\leftarrow} convergence of sequences #{\leftarrow} neighbourhoods. Is there a ‘nicer’ way to do this?}
+
+\transclude{AT29}
+
+\transclude{AT2A}
+
+\transclude{AT2B}
+
+\p{Finally, two independent properties of open sets. First: the relationship between open and closed.}
+
+\transclude{AT2C}
+
+\p{Second: if #{X} is a metric space, can we say something about the structure of the collection of all open subsets of #{X}?}
+
+\transclude{AT2D}
+
+\transclude{AT2E}

@@ -1,0 +1,11 @@
+\title{Differentiation of power series}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\sum a_n x^n} be a real power series with radius of convergence #{R > 0}. Let #{f : (-R, R) \to \mathbb{R}} be defined by #{f(x) = \sum_{n=0}^\infty a_n x^n}. Then #{f} is differentiable and #{\forall x \in (-R, R)}, #{f'(x) = \sum_{n=1}^\infty n a_n x^{n-1}}.}
+
+\proof{
+\p{Let #{x \in (-R, R)}; pick #{r} with #{|x| < r < R}. Then #{\sum a_n y^n} converges uniformly on #{(-r, r)}. Moreover, the power series #{\sum_{n \ge 1} n a_n y^{n-1}} has radius of convergence #{\ge R} and so also converges uniformly on #{(-r, r)}. The partial sum functions #{f_m(y) = \sum_{n=0}^m a_n y^n} are polynomials so differentiable with #{f_m'(y) = \sum_{n=1}^m n a_n y^{n-1}}. We now have #{f_m'} converging uniformly on #{(-r, r)} to the function #{g(y) = \sum_{n=1}^\infty n a_n y^{n-1}}. Hence by \ref{AT0K}, #{f|_{(-r, r)}} is differentiable and #{\forall y \in (-r, r)}, #{f'(y) = g(y)}. In particular #{f} is differentiable at #{x} with #{f'(x) = g(x)}. Hence #{f} is a differentiable function on #{(-R, R)} with derivative #{g} as desired.}
+}

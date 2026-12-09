@@ -1,0 +1,9 @@
+\title{Uniform continuity}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We say #{f} is \em{uniformly continuous} if}
+
+##{\forall \varepsilon > 0\; \exists \delta > 0 \text{ s.t. } \forall x, y \in X, \text{ if } |x - y| < \delta \text{ then } |f(x) - f(y)| < \varepsilon.}

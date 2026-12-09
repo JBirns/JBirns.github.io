@@ -1,0 +1,11 @@
+\title{Products of topologies form a #{\pi}-system}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(X, \tau)}, #{(Y, \sigma)} be topological spaces. Then #{\tau \times \sigma} is a #{\pi}-system on #{X \times Y}.}
+
+\proof{
+\p{#{\emptyset = \emptyset \times \emptyset \in \tau \times \sigma}, so #{\tau \times \sigma \ne \emptyset}. Now suppose #{A, B \in \tau \times \sigma}. Then #{A = G \times H}, #{B = K \times L} for some #{G, K \in \tau} and some #{H, L \in \sigma}. So #{A \cap B = (G \cap K) \times (H \cap L) \in \tau \times \sigma}.}
+}
