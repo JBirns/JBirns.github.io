@@ -1,0 +1,11 @@
+\title{Confidence interval}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A \em{#{(100 \cdot \gamma)\%}-confidence interval} for a parameter #{\theta} is a random interval #{(A(X), B(X))} such that}
+
+##{\mathbb{P}(A(X) \le \theta \le B(X)) = \gamma}
+
+\p{for all values of #{\theta}. (Here #{\theta} is fixed and the endpoints are random.)}

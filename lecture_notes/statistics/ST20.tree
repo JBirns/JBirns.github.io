@@ -1,0 +1,7 @@
+\title{A drug trial}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{150} patients are split into groups of #{50} for placebo, half dose and full dose. We record whether each patient improved (I), showed no difference (ND) or got worse (W), giving a #{3 \times 3} table with rows placebo, half dose, full dose and columns I, ND, W. Now the row totals are fixed.}

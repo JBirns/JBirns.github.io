@@ -1,0 +1,7 @@
+\title{Bias of the variance mle}
+\taxon{Corollary}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\hat\sigma^2} is biased: #{\mathbb{E}\frac{n\hat\sigma^2}{\sigma^2} = n - p}, so #{\mathbb{E}\hat\sigma^2 = \bigl(\frac{n - p}{n}\bigr)\sigma^2}.}

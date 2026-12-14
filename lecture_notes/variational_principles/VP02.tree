@@ -1,0 +1,29 @@
+\title{Formulating the brachistochrone problem}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{A particle slides on a wire under the influence of gravity, between two points #{A} and #{B}. Which shape of the wire gives the shortest travel time, starting from rest? (Question posed by Johann Bernoulli in 1696.)}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw[->] (-0.3,0) -- (4.5,0) node[right] {$x$};
+\draw[->] (0,-2.6) -- (0,0.8) node[above] {$y$};
+\fill (0,0) circle (1.5pt) node[above left] {$A$};
+\fill (3.6,-2) circle (1.5pt) node[right] {$B$};
+\draw[dotted] (3.6,0) node[above] {$x_2$} -- (3.6,-2);
+\draw[dashed] (0,-2) node[left] {$y_2$} -- (3.6,-2);
+\draw[gray] (0,0) .. controls (0.3,-2.5) and (1.5,-2.4) .. (3.6,-2);
+\draw[gray] (0,0) .. controls (1,-0.6) and (2.4,-1.4) .. (3.6,-2);
+\draw[gray] (0,0) .. controls (1.2,-1.8) and (1.8,-0.6) .. (3.6,-2);
+\end{tikzpicture}}
+
+\p{The travel time is}
+
+##{T = \int_A^B \frac{\mathrm{d}l}{v(x, y)}.}
+
+\p{By energy conservation, #{\text{KE} + V = \text{const} = mgy_1 = 0}, so #{\frac12 mv^2 + mgy = 0}, giving #{v = \sqrt{2g}\sqrt{-y}}. Hence}
+
+##{T[y] = \frac{1}{\sqrt{2g}} \int_0^{x_2} \frac{\sqrt{1 + (y')^2}}{\sqrt{-y}} \, \mathrm{d}x,}
+
+\p{subject to #{y(0) = 0}, #{y(x_2) = y_2}.}

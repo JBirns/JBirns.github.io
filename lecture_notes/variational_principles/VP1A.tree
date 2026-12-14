@@ -1,0 +1,17 @@
+\title{Second order condition for convexity}
+\taxon{Proposition}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{Assume #{f} is twice differentiable. Then #{f} is convex if and only if the Hessian #{\frac{\partial^2 f}{\partial x^i\partial x^j}} has all eigenvalues non-negative. If all eigenvalues are positive, then #{f} is strictly convex.}
+
+\proof{
+\p{(#{\Rightarrow}) Assume #{f} is convex and apply (5.3) with #{\mathbf{y} = \mathbf{x} + \mathbf{h}}: #{\mathbf{h} \cdot (\nabla f(\mathbf{x} + \mathbf{h}) - \nabla f(\mathbf{x})) \ge 0}. For small #{\mathbf{h}}, #{\partial_i f(\mathbf{x} + \mathbf{h}) = \partial_i f(\mathbf{x}) + \sum_j h_jH_{ij}(\mathbf{x}) + o(|\mathbf{h}|)}, where #{H} is the Hessian. So dotting with #{\mathbf{h}},}
+
+##{\sum_{i,j} h_ih_jH_{ij}(\mathbf{x}) + o(|\mathbf{h}|^2) \ge 0,}
+
+\p{and so #{H} is positive semi-definite.}
+
+\p{(#{\Leftarrow}) Exercise.}
+}

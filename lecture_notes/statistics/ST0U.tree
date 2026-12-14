@@ -1,0 +1,17 @@
+\title{Rao–Blackwellisation for a uniform sample}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1, \dots, X_n \overset{\text{IID}}{\sim} \operatorname{Unif}([0, \theta])} with #{\theta \ge 0} unknown. Recall that #{T(X) = \max_i X_i} is sufficient for #{\theta}. Let #{\tilde\theta = 2X_1}, which is unbiased. Then}
+
+##{\begin{aligned}
+\hat\theta = \mathbb{E}[\tilde\theta \mid T = t] &= 2\mathbb{E}[X_1 \mid \max_i X_i = t] \\
+&= 2\mathbb{E}[X_1 \mid \max_i X_i = t, \max_i X_i = X_1] \, \mathbb{P}[\max_i X_i = X_1 \mid \max_i X_i = t] \\
+&\quad + 2\mathbb{E}[X_1 \mid \max_i X_i = t, \max_i X_i \ne X_1] \, \mathbb{P}[\max_i X_i \ne X_1 \mid \max_i X_i = t] \\
+&= 2t \cdot \frac1n + 2 \cdot \frac{n - 1}{n} \mathbb{E}\bigl[X_1 \bigm| X_1 \le t, \max_{i \ge 2} X_i = t\bigr] \quad \text{(by symmetry)} \\
+&= \frac{2t}{n} + \frac{2(n - 1)}{n} \cdot \frac t2,
+\end{aligned}}
+
+\p{by independence, since conditional on #{\lbrace X_1 \le t\rbrace }, #{X_1 \sim \operatorname{Unif}(0, t)}. So #{\hat\theta = \frac{n + 1}{n} \max_i X_i} is a valid estimator with #{\operatorname{mse}(\hat\theta) < \operatorname{mse}(\tilde\theta)}.}

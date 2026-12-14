@@ -1,0 +1,26 @@
+\title{The Sturm–Liouville problem}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\rho(x) > 0} for #{x \in [\alpha, \beta]}, and #{\sigma = \sigma(x)}. Let}
+
+##{F[y] = \int_\alpha^\beta [\rho(y')^2 + \sigma y^2] \, \mathrm{d}x, \qquad G[y] = \int_\alpha^\beta y^2 \, \mathrm{d}x.}
+
+\p{We minimise #{F} subject to #{G = 1} (with fixed ends). Let #{\Phi[y; \lambda] = F[y] - \lambda(G[y] - 1)}, so}
+
+##{h = \rho(y')^2 + \sigma y^2 - \lambda\left( y^2 - \frac{1}{\beta - \alpha} \right), \qquad \frac{\partial h}{\partial y'} = 2\rho y', \quad \frac{\partial h}{\partial y} = 2\sigma y - 2\lambda y.}
+
+\p{The Euler–Lagrange equation is}
+
+##{-\frac{\mathrm{d}}{\mathrm{d}x}(\rho y') + \sigma y = \lambda y, 
+ \qquad (3.2)}
+
+\p{i.e. #{\mathcal{L}(y) = \lambda y}, where #{\mathcal{L}} is the Sturm–Liouville operator and #{\lambda} is the “eigenvalue”. E.g. with #{\rho = 1}, #{-y'' + \sigma y = \lambda y}: the Schrödinger equation (IB Quantum Mechanics).}
+
+\p{If #{\sigma(x) > 0} and #{y(\alpha) = y(\beta) = 0}, the positive minimum of #{F[y]} is the lowest eigenvalue in (3.2). Indeed, take (3.2), multiply by #{y} and integrate by parts:}
+
+##{F[y] - \underbrace{[yy'\rho]_\alpha^\beta}_{0 \text{ since } y(\alpha) = y(\beta) = 0} = \lambda\underbrace{G[y]}_{1},}
+
+\p{so #{F[y] = \lambda} for each solution, and the lowest eigenvalue is the minimum of #{F}.}

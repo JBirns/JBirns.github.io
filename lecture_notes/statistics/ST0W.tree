@@ -1,0 +1,11 @@
+\title{Bernoulli mle}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1, \dots, X_n \overset{\text{IID}}{\sim} \operatorname{Ber}(\theta)}. Then #{\ell(\theta) = (\sum X_i)\log\theta + (n - \sum X_i)\log(1 - \theta)} and}
+
+##{\frac{\partial \ell}{\partial \theta} = \frac{\sum X_i}{\theta} - \frac{n - \sum X_i}{1 - \theta},}
+
+\p{which is #{0} if and only if #{\theta = \frac1n \sum X_i = \bar X}. Hence #{\bar X} is the mle for #{\theta}. This is unbiased as #{\mathbb{E}(\bar X) = \theta}.}

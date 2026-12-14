@@ -1,0 +1,7 @@
+\title{Wilks’ theorem for the two-sided normal mean test}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{In the two-sided normal mean test (\ref{ST1T}), #{\Theta_0 = \lbrace \mu_0\rbrace }, #{\Theta_1 = \mathbb{R} \setminus \lbrace \mu_0\rbrace }, and we found #{2\log\Lambda_X \sim \chi^2_1}. If we take #{\Theta_1 = \mathbb{R}}, the GLR statistic doesn’t change, so #{2\log\Lambda_X \sim \chi^2_1}. Since #{\dim(\Theta_1) - \dim(\Theta_0) = 1 - 0 = 1}, the prediction of Wilks’ theorem is exact.}

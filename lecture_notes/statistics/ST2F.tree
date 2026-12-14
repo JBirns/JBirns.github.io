@@ -1,0 +1,254 @@
+\title{The linear model}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Data are pairs #{(x_1, Y_1), \dots, (x_n, Y_n)}, where #{Y_i \in \mathbb{R}} are the random “responses” and #{x_i \in \mathbb{R}^p} are the fixed “predictors”.}
+
+\transclude{ST2G}
+
+\p{In a \em{linear model}, we assume}
+
+##{Y_i = \alpha + \beta_1 x_{i1} + \beta_2 x_{i2} + \dots + \beta_p x_{ip} + \varepsilon_i,}
+
+\p{where #{\alpha} is the \em{intercept}, #{\beta_1, \dots, \beta_p} are the \em{coefficients}, and #{\varepsilon_1, \dots, \varepsilon_n} are random noise variables.}
+
+\transclude{ST2H}
+
+\p{\em{Matrix formulation:}}
+
+##{Y = \begin{pmatrix} Y_1 \\ \vdots \\ Y_n \end{pmatrix}, \quad X = \begin{pmatrix} x_{11} & x_{12} & \cdots & x_{1p} \\ \vdots & & & \vdots \\ x_{n1} & \cdots & \cdots & x_{np} \end{pmatrix}, \quad \beta = \begin{pmatrix} \beta_1 \\ \vdots \\ \beta_p \end{pmatrix}, \quad \varepsilon = \begin{pmatrix} \varepsilon_1 \\ \vdots \\ \varepsilon_n \end{pmatrix},}
+
+\p{where #{X} is the \em{design matrix}. Then #{Y = X\beta + \varepsilon}, with #{Y} random, #{X} fixed and #{\varepsilon} random.}
+
+\p{Moment assumptions on #{\varepsilon}:}
+
+\ol{
+\li{#{\mathbb{E}\varepsilon = 0}, so #{\mathbb{E}Y = X\beta}.}
+\li{#{\operatorname{Var}\varepsilon = \sigma^2 I}, so #{\operatorname{Var}(\varepsilon_i) = \sigma^2} for all #{i} (“homoskedasticity”) and #{\operatorname{Cov}(\varepsilon_i, \varepsilon_j) = 0} for all #{i \ne j}.}
+}
+
+\p{We’ll assume throughout the course that #{X \in \mathbb{R}^{n \times p}} has full rank. In particular, #{p \le n} (more samples than predictors).}
+
+\p{\strong{Least squares estimator}}
+
+\transclude{ST2I}
+
+\p{This is a quadratic (positive definite) polynomial in #{\beta}, so #{\hat\beta} satisfies #{\nabla S(\beta)|_{\beta = \hat\beta} = 0}:}
+
+##{\left.\frac{\partial S(\beta)}{\partial\beta_k}\right|_{\beta = \hat\beta} = -2\sum_{i=1}^n x_{ik}\Bigl( Y_i - \sum_{j=1}^p x_{ij}\hat\beta_j \Bigr) = 0 \quad \text{for each } k = 1, \dots, p,}
+
+\p{or in matrix form, #{X^TX\hat\beta = X^TY}. As #{X} has rank #{p}, the matrix #{X^TX \in \mathbb{R}^{p \times p}} is invertible, so}
+
+##{\hat\beta = (X^TX)^{-1}X^TY,}
+
+\p{which is linear in #{Y}.}
+
+\ul{
+\li{#{\mathbb{E}\hat\beta = \mathbb{E}[(X^TX)^{-1}X^TY] = (X^TX)^{-1}X^T\mathbb{E}Y = (X^TX)^{-1}X^TX\beta = \beta}, so #{\hat\beta} is unbiased.}
+\li{#{\operatorname{Var}(\hat\beta) = \operatorname{Var}((X^TX)^{-1}X^TY) = (X^TX)^{-1}X^T\operatorname{Var}(Y)X(X^TX)^{-1} = (X^TX)^{-1}X^T\sigma^2 IX(X^TX)^{-1} = \sigma^2(X^TX)^{-1}}.}
+}
+
+\transclude{ST2J}
+
+\transclude{ST2K}
+
+\p{\strong{Fitted values and residuals}}
+
+\transclude{ST2L}
+
+\transclude{ST2M}
+
+\transclude{ST2N}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw (-3,-1) -- (3,-1) -- (4,1) -- (-2,1) -- cycle;
+\fill (0,0) circle (1.5pt);
+\draw[->, thick] (0,0) -- (1.2,2.6) node[above left] {$Y$};
+\draw[->, thick, red] (0,0) -- (1.2,0) node[below] {$\hat Y = X\hat\beta = PY$};
+\draw[->, thick, red, dashed] (1.2,0) -- (1.2,2.5) node[midway, right] {$(I - P)Y = Y - \hat Y$};
+\node at (3.4,-1.3) {$\operatorname{col}(X)$, of dimension $p \le n$};
+\node at (4,2.2) {$\mathbb{R}^n$};
+\end{tikzpicture}}
+
+\p{\strong{Normal assumptions}}
+
+\p{Assume, in addition to #{\mathbb{E}\varepsilon = 0} and #{\operatorname{Var}\varepsilon = \sigma^2 I}, that #{\varepsilon} is MVN, i.e. #{\varepsilon \sim N(0, \sigma^2 I_n)}. #{\sigma^2} is usually unknown, so the parameters in the model are #{(\beta, \sigma^2)}.
+We’ll see that the mle of #{\beta} is the least squares estimator #{\hat\beta}.}
+
+\p{\strong{The normal linear model}}
+
+\p{Take #{Y = X\beta + \varepsilon}, #{\varepsilon \sim N(0, \sigma^2 I)}. There are two parameters: #{\beta \in \mathbb{R}^p} and #{\sigma^2 \in \mathbb{R}_+}. The log-likelihood is}
+
+##{\ell(\beta, \sigma^2) = \text{const} - \frac n2 \log\sigma^2 - \frac{1}{2\sigma^2}\Vert Y - X\beta\Vert ^2.}
+
+\p{For any #{\sigma^2 > 0}, the log-likelihood is maximised as a function of #{\beta} at the minimiser of #{\Vert Y - X\beta\Vert ^2}, i.e. the least squares estimator #{\hat\beta}. Now find #{\operatorname{argmax}_{\sigma^2 > 0} \ell(\hat\beta, \sigma^2)}:}
+
+##{\ell(\hat\beta, \sigma^2) = \text{const} - \frac n2 \log\sigma^2 - \frac{1}{2\sigma^2}\Vert Y - X\hat\beta\Vert ^2, \qquad \frac{\partial\ell(\hat\beta, \sigma^2)}{\partial\sigma^2} = -\frac{n}{2\sigma^2} + \frac{1}{2(\sigma^2)^2}\Vert Y - X\hat\beta\Vert ^2.}
+
+\p{As #{\sigma^2 \mapsto \ell(\hat\beta, \sigma^2)} has a unique stationary point, which is a maximum, the unique maximiser is where #{\frac{\partial\ell}{\partial\sigma^2} = 0}:}
+
+##{\hat\sigma^2 = \frac{\Vert Y - X\hat\beta\Vert ^2}{n} = \frac{\Vert (I - P)Y\Vert ^2}{n}.}
+
+\transclude{ST2O}
+
+\transclude{ST2P}
+
+\transclude{ST2Q}
+
+\transclude{ST2R}
+
+\p{\strong{Confidence sets for #{\beta}}}
+
+\p{Suppose we want a #{100(1 - \alpha)\%} confidence interval for one of the coefficients, WLOG #{\beta_1}. Note}
+
+##{\frac{\hat\beta_1 - \beta_1}{\sqrt{\sigma^2(X^TX)^{-1}_{11}}} \sim N(0, 1),}
+
+\p{where #{(X^TX)^{-1}_{11}} is the #{(1, 1)} entry of #{(X^TX)^{-1}}, because #{\hat\beta_1 \sim N(\beta_1, \sigma^2(X^TX)^{-1}_{11})}. Also #{\frac{n\hat\sigma^2}{\sigma^2} \sim \chi^2_{n-p}}, and these two statistics are independent. So}
+
+##{\frac{\dfrac{\hat\beta_1 - \beta_1}{\sqrt{\sigma^2(X^TX)^{-1}_{11}}}}{\sqrt{\dfrac{\hat\sigma^2}{\sigma^2}\dfrac{n}{n - p}}} \sim \frac{N(0, 1)}{\sqrt{\chi^2_{n-p}/(n - p)}} \sim t_{n-p}.}
+
+\p{This only depends on #{\beta_1} and not on #{\sigma^2}, so we can use it as a pivot:}
+
+##{\mathbb{P}_{\beta, \sigma^2}\left( -t_{n-p}\left(\frac\alpha2\right) \le \frac{\hat\beta_1 - \beta_1}{\sqrt{(X^TX)^{-1}_{11}}}\sqrt{\frac{n - p}{n\hat\sigma^2}} \le t_{n-p}\left(\frac\alpha2\right) \right) = 1 - \alpha,}
+
+\p{using that the #{t_n} distribution is symmetric around #{0}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\fill[gray!50, domain=2.2:3.5, samples=30] (2.2,0) -- plot (\x, {2/(1+\x*\x /3)^2}) -- (3.5,0) -- cycle;
+\fill[gray!50, domain=-3.5:-2.2, samples=30] (-3.5,0) -- plot (\x, {2/(1+\x*\x /3)^2}) -- (-2.2,0) -- cycle;
+\draw[->] (-3.7,0) -- (3.7,0);
+\draw (0,0) -- (0,2.4);
+\draw[domain=-3.5:3.5, samples=80] plot (\x, {2/(1+\x*\x /3)^2});
+\node[below] at (0,0) {$0$};
+\node[below] at (-2.2,0) {$-t_{n-p}(\alpha /2)$};
+\node[below] at (2.2,0) {$t_{n-p}(\alpha /2)$};
+\node at (-3,0.8) {$\alpha /2$};
+\node at (3,0.8) {$\alpha /2$};
+\end{tikzpicture}}
+
+\p{Rearranging the inequality, we get}
+
+##{\mathbb{P}_{\beta, \sigma^2}\left( \hat\beta_1 - t_{n-p}(\alpha /2)\sqrt{\frac{(X^TX)^{-1}_{11}\hat\sigma^2}{(n - p)/n}} \le \beta_1 \le \hat\beta_1 + t_{n-p}(\alpha /2)\sqrt{\frac{(X^TX)^{-1}_{11}\hat\sigma^2}{(n - p)/n}} \right) = 1 - \alpha.}
+
+\p{We conclude that}
+
+##{\left[ \hat\beta_1 \pm t_{n-p}(\alpha /2)\sqrt{\frac{(X^TX)^{-1}_{11}\hat\sigma^2}{(n - p)/n}} \right]}
+
+\p{is a #{100(1 - \alpha)\%} confidence interval for #{\beta_1}.}
+
+\transclude{ST2S}
+
+\p{\strong{Confidence ellipsoids for #{\beta}}}
+
+\p{Note #{\hat\beta - \beta \sim N(0, \sigma^2(X^TX)^{-1})}. As #{X} has full rank, #{X^TX} is positive definite, so it has an eigendecomposition #{X^TX = UDU^T} with #{U} orthogonal and #{D_{ii} > 0} for #{i = 1, \dots, p}. Define #{(X^TX)^\alpha = UD^\alpha U^T}, where #{D^\alpha = \operatorname{diag}(D_{11}^\alpha, \dots, D_{pp}^\alpha)}. Then #{(X^TX)^{1/2}(\hat\beta - \beta) \sim N(0, \sigma^2 I)}. Hence}
+
+##{\frac{\Vert (X^TX)^{1/2}(\hat\beta - \beta)\Vert ^2}{\sigma^2} = \frac{\Vert X(\hat\beta - \beta)\Vert ^2}{\sigma^2} \sim \chi^2_p.}
+
+\p{This is a function of #{\hat\beta}, so is independent of #{\frac{n\hat\sigma^2}{\sigma^2} \sim \chi^2_{n-p}}. So}
+
+##{\frac{\Vert X(\hat\beta - \beta)\Vert ^2/p}{n\hat\sigma^2/(n - p)} \sim F_{p, n-p}.}
+
+\p{This only depends on #{\beta}, not on #{\sigma^2}, so it can be used as a pivot. For all #{\beta, \sigma^2},}
+
+##{\mathbb{P}_{\beta, \sigma^2}\left( \frac{\Vert X(\hat\beta - \beta)\Vert ^2/p}{n\hat\sigma^2/(n - p)} \le F_{p, n-p}(\alpha) \right) = 1 - \alpha.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}, x=0.7cm, y=4cm]
+\fill[gray!50, domain=4.5:7, samples=30] (4.5,0) -- plot (\x, {\x*exp(-\x /1.2)/1.2}) -- (7,0) -- cycle;
+\draw[->] (0,0) -- (7.3,0);
+\draw[->] (0,0) -- (0,0.5) node[above] {$F_{p, n-p}$};
+\draw[domain=0:7, samples=60] plot (\x, {\x*exp(-\x /1.2)/1.2});
+\node[below] at (4.5,0) {$F_{p, n-p}(\alpha)$};
+\node at (5.6,0.15) {$\alpha$};
+\end{tikzpicture}}
+
+\p{So the set}
+
+##{\left\lbrace  \beta \in \mathbb{R}^p : \frac{\Vert X(\hat\beta - \beta)\Vert ^2/p}{n\hat\sigma^2/(n - p)} \le F_{p, n-p}(\alpha) \right\rbrace}
+
+\p{is a #{100(1 - \alpha)\%} confidence set for #{\beta}. It is an ellipsoid centred at #{\hat\beta}, with principal axes given by the eigenvectors of #{X^TX}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw[->] (0,0) -- (4.5,0) node[right] {$\beta_1$};
+\draw[->] (0,0) -- (0,3) node[above] {$\beta_2$};
+\draw[rotate around={20:(2.3,1.6)}] (2.3,1.6) ellipse (1.6 and 0.8);
+\fill (2.3,1.6) circle (1.5pt) node[right] {$\hat\beta$};
+\end{tikzpicture}}
+
+\p{\strong{The #{F}-test}}
+
+\p{Take #{Y = X\beta + \varepsilon}, #{\varepsilon \sim N(0, \sigma^2 I)}, and}
+
+##{H_0 : \beta_1 = \beta_2 = \dots = \beta_{p_0} = 0, \qquad H_1 : \beta \in \mathbb{R}^p.}
+
+\p{Let #{X = (X_0 \; X_1)} with #{X_0 \in \mathbb{R}^{n \times p_0}} and #{X_1 \in \mathbb{R}^{n \times (p - p_0)}}, and #{\beta = \begin{pmatrix} \beta^0 \\ \beta^1 \end{pmatrix}} with #{\beta^0 = (\beta_1, \dots, \beta_{p_0})^T} and #{\beta^1 = (\beta_{p_0+1}, \dots, \beta_p)^T}. The null is #{\beta^0 = 0}; this is a normal linear model #{Y = X_1\beta^1 + \varepsilon}. Write}
+
+##{P = X(X^TX)^{-1}X^T, \qquad P_1 = X_1(X_1^TX_1)^{-1}X_1^T.}
+
+\p{As #{X, P} have full rank, so do #{X_1, P_1}. Recall that the maximum log-likelihood in a linear model is}
+
+##{\max_{\beta \in \mathbb{R}^p, \sigma^2 > 0} \ell(\beta, \sigma^2) = \ell(\hat\beta, \hat\sigma^2) = -\frac n2 \log\left( \frac{\Vert (I - P)Y\Vert ^2}{n} \right) + \text{const}.}
+
+\p{The generalised likelihood ratio statistic is}
+
+##{\begin{aligned}
+2\log\Lambda &= 2\Bigl( \max_{\beta \in \mathbb{R}^p, \sigma^2 > 0} \ell(\beta, \sigma^2) - \max_{\beta^0 = 0, \beta^1 \in \mathbb{R}^{p - p_0}, \sigma^2 > 0} \ell(\beta, \sigma^2) \Bigr) \\
+&= \frac{2n}{2}\left( -\log\frac{\Vert (I - P)Y\Vert ^2}{n} + \log\frac{\Vert (I - P_1)Y\Vert ^2}{n} \right).
+\end{aligned}}
+
+\p{This is a monotone increasing function of}
+
+##{\begin{aligned}
+\frac{\Vert (I - P_1)Y\Vert ^2}{\Vert (I - P)Y\Vert ^2} &= \frac{\Vert (I - P + P - P_1)Y\Vert ^2}{\Vert (I - P)Y\Vert ^2} \\
+&= \frac{\Vert (I - P)Y\Vert ^2 + \Vert (P - P_1)Y\Vert ^2 + 2Y^T(I - P)(P - P_1)Y}{\Vert (I - P)Y\Vert ^2},
+\end{aligned}}
+
+\p{where the cross term vanishes since the columns of #{P - P_1} lie in #{\operatorname{col}(X)}. This is monotone increasing in}
+
+##{F := \frac{\Vert (P - P_1)Y\Vert ^2/p_0}{\Vert (I - P)Y\Vert ^2/(n - p)},}
+
+\p{the “#{F} statistic”.}
+
+\transclude{ST2T}
+
+\p{To recap, the GLRT rejects #{H_0} when #{F} is large. What is the null distribution of #{F}? Under #{H_0},}
+
+##{(P - P_1)Y = (P - P_1)(X\beta + \varepsilon) = (P - P_1)(X_1\beta^1 + \varepsilon) = (P - P_1)\varepsilon.}
+
+\p{Therefore, under #{H_0},}
+
+##{F = \frac{\frac{1}{\sigma^2}\Vert (P - P_1)\varepsilon\Vert ^2/p_0}{\frac{1}{\sigma^2}\Vert (I - P)\varepsilon\Vert ^2/(n - p)},}
+
+\p{where the numerator is #{\chi^2_{p_0}/p_0} and the denominator is #{\chi^2_{n-p}/(n - p)}. Furthermore #{\begin{pmatrix} (P - P_1)\varepsilon \\ (I - P)\varepsilon \end{pmatrix}} is MVN with #{\operatorname{Cov}((P - P_1)\varepsilon, (I - P)\varepsilon) = \sigma^2(P - P_1)(I - P) = 0}, so #{(P - P_1)\varepsilon} and #{(I - P)\varepsilon} are independent, and the numerator and denominator in #{F} are independent. We conclude that #{F \sim F_{p_0, n-p}}. So the test rejects #{H_0} with size #{\alpha} if #{F \ge F_{p_0, n-p}(\alpha)}.}
+
+\p{Earlier we derived a size #{\alpha} test for #{H_0 : \beta_1 = 0} using the #{100(1 - \alpha)\%} confidence interval for #{\beta_1}. That test rejects #{H_0} when}
+
+##{|\hat\beta_1| > t_{n-p}\left(\frac\alpha2\right)\sqrt{\frac{\hat\sigma^2 n(X^TX)^{-1}_{11}}{n - p}}.}
+
+\transclude{ST2U}
+
+\p{\strong{Categorical predictors}}
+
+\transclude{ST2V}
+
+\p{\em{Corner point constraint:} call one of the groups the “baseline category” and remove it from the linear model (e.g. drop #{\beta_1 x_{i1}}). The interpretation of #{\beta_j} depends on the baseline: #{\beta_j} is the effect of being in group #{j} relative to the baseline. However, #{\operatorname{col}(X)} and the matrix #{P} are insensitive to the choice of baseline, and so are the fitted values #{\hat Y = PY}. This can be extended to a model with more than one categorical predictor, e.g. group and gender.}
+
+\p{\strong{ANOVA (analysis of variance)}}
+
+\p{This is the #{F}-test for #{H_0 : \beta_j = 0} for a categorical predictor (#{\alpha \ne 0}), against #{H_1 : \alpha, \beta \in \mathbb{R}^3}. In this case, we can write the #{F} statistic in a simpler way. Take group #{3} as the baseline, so}
+
+##{X_1 = \begin{pmatrix} 1 \\ \vdots \\ 1 \end{pmatrix}, \qquad X_0 = \begin{pmatrix} 1 & 0 \\ \vdots & \vdots \\ 0 & 1 \\ \vdots & \vdots \\ 0 & 0 \end{pmatrix},}
+
+\p{where the columns of #{X_0} indicate groups #{1} and #{2}. Then #{P_1 = \frac1n \mathbf{1}\mathbf{1}^T} is the projection onto constant vectors, and #{P} is the projection onto vectors which are constant on each group. So}
+
+##{F = \frac{\Vert (P - P_1)Y\Vert ^2/p_0}{\Vert (I - P)Y\Vert ^2/(n - p)}, \qquad P_1Y = \begin{pmatrix} \bar Y \\ \vdots \\ \bar Y \end{pmatrix}, \qquad PY = \begin{pmatrix} \bar Y_1 \\ \vdots \\ \bar Y_1 \\ \bar Y_2 \\ \vdots \\ \bar Y_2 \\ \bar Y_3 \\ \vdots \\ \bar Y_3 \end{pmatrix},}
+
+\p{where #{\bar Y = \frac1n \sum_{i=1}^n Y_i} and}
+
+##{\bar Y_j = \frac{\sum_{i=1}^n Y_i \mathbf{1}_{\lbrace z_i = j\rbrace }}{\sum_{i=1}^n \mathbf{1}_{\lbrace z_i = j\rbrace }}}
+
+\p{is the average response for group #{j}. Assume all groups are of size #{N}, and write #{Y_{ij}} for the #{i}th response in group #{j}. Then}
+
+##{F = \frac{\sum_{j=1}^3 N(\bar Y_j - \bar Y)^2/2}{\sum_{i=1}^N \sum_{j=1}^3 (Y_{ij} - \bar Y_j)^2/(3N - 3)},}
+
+\p{where the numerator measures the variance between groups and the denominator the variance within groups.}

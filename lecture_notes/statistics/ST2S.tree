@@ -1,0 +1,7 @@
+\title{Exactness of the #{t}-interval}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{This is not asymptotic. By the duality between tests of significance and confidence intervals (\ref{ST22}), we can find a size #{\alpha} test for #{H_0 : \beta_1 = \beta^*} against #{H_1 : \beta_1 \ne \beta^*}: simply reject #{H_0} if #{\beta^*} is not contained in the #{100(1 - \alpha)\%} confidence interval for #{\beta_1}.}

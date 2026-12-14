@@ -1,0 +1,11 @@
+\title{Choice of prior is clear: a covid test}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A patient gets a covid test. Let #{\theta = 0} if the patient doesn’t have covid and #{\theta = 1} if they do. The data is #{X = 0} for a negative test and #{X = 1} for a positive test. We know the sensitivity of the test, #{f_X(X = 1 \mid \theta = 1)}, and the specificity of the test, #{f_X(X = 0 \mid \theta = 0)}. What prior? Suppose we don’t know anything about the patient, but we know the proportion #{p} of people in the UK who are infected today. The natural choice is #{\pi(\theta = 1) = p}. The chance of infection given a positive test is}
+
+##{\pi(\theta = 1 \mid X = 1) = \frac{\pi(\theta = 1) f_X(X = 1 \mid \theta = 1)}{\pi(\theta = 0) f_X(X = 1 \mid \theta = 0) + \pi(\theta = 1) f_X(X = 1 \mid \theta = 1)}.}
+
+\p{If #{\pi(\theta = 0) \gg \pi(\theta = 1)}, this posterior can be small.}

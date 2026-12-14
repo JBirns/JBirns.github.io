@@ -1,0 +1,11 @@
+\title{A pathological unbiased estimator}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{X \sim \operatorname{Po}(\lambda)} and we wish to estimate #{\theta = \mathbb{P}(X = 0)^2 = e^{-2\lambda}}. For an estimator #{T(X)} to be unbiased, we must have, for all values of #{\lambda},}
+
+##{\mathbb{E}_\lambda[\hat\theta] = \sum_{x=0}^\infty T(x) e^{-\lambda} \frac{\lambda^x}{x!} = e^{-2\lambda} = \theta \iff \sum_{x=0}^\infty T(x) \frac{\lambda^x}{x!} = e^{-\lambda} = \sum_{x=0}^\infty (-1)^x \frac{\lambda^x}{x!}.}
+
+\p{For this to hold for all #{\lambda > 0}, we need #{T(X) = (-1)^X}. This estimator makes no sense.}

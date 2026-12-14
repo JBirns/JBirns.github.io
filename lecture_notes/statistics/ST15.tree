@@ -1,0 +1,16 @@
+\title{Interpreting confidence intervals}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{X_1, X_2} are IID #{\operatorname{Unif}[\theta - \frac12, \theta + \frac12]}. What is a sensible #{50\%} confidence interval for #{\theta}? Consider}
+
+##{\begin{aligned}
+\mathbb{P}(\theta \text{ is between } X_1, X_2) &= \mathbb{P}(\min(X_1, X_2) \le \theta \le \max(X_1, X_2)) \\
+&= \mathbb{P}(X_1 \le \theta \le X_2) + \mathbb{P}(X_2 \le \theta \le X_1) = \tfrac12 \cdot \tfrac12 + \tfrac12 \cdot \tfrac12 = \tfrac12.
+\end{aligned}}
+
+\p{We immediately conclude that #{(\min(X_1, X_2), \max(X_1, X_2))} is a #{50\%} confidence interval for #{\theta}. But suppose we observe #{X_1 = x_1}, #{X_2 = x_2} with #{|x_1 - x_2| > \frac12}. In this case we can be sure that #{\theta} is in #{(\min(x_1, x_2), \max(x_1, x_2))}.}
+
+\p{The frequentist interpretation of the confidence interval is entirely correct: if we repeat the experiment many times, #{\theta \in (\min(x_1, x_2), \max(x_1, x_2))} exactly #{50\%} of the time. However, we cannot say that, given a specific observation #{(x_1, x_2)}, we are “#{50\%} certain that #{\theta} is in the confidence interval”.}

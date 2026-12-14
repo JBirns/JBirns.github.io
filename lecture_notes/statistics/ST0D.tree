@@ -1,0 +1,7 @@
+\title{Mean squared error}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{mean squared error} (mse) of #{\hat\theta} is #{\operatorname{mse}(\hat\theta) = \mathbb{E}_\theta[(\hat\theta - \theta)^2]}. Like the bias, #{\operatorname{mse}(\hat\theta)} is a function of #{\theta}.}

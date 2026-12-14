@@ -1,0 +1,11 @@
+\title{#{p}-value}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For any test with a critical region of the form #{\lbrace x : T(x) > k\rbrace } for some statistic #{T}, a \em{#{p}-value} or \em{observed significance level} is}
+
+##{p = \mathbb{P}_{H_0}(T(X) > T(x^*)),}
+
+\p{where #{x^*} is the observed data.}

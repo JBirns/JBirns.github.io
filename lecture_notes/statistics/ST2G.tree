@@ -1,0 +1,7 @@
+\title{Insurance claims}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{Y_i} is the number of insurance claims for client #{i} in 2022, and #{x_i = (\text{age}, \text{number of claims in 2021}, \text{number of years with driver's license}, \dots)}.}

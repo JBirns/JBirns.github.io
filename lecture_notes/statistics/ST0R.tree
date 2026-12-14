@@ -1,0 +1,21 @@
+\title{Rao–Blackwell theorem}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{T} be a sufficient statistic for #{\theta}, and let #{\tilde\theta} be some estimator for #{\theta} with #{\mathbb{E}(\tilde\theta^2) < \infty} for all #{\theta}. Define a new estimator #{\hat\theta = \mathbb{E}(\tilde\theta \mid T(X))}. Then for all #{\theta},}
+
+##{\mathbb{E}[(\hat\theta - \theta)^2] \le \mathbb{E}[(\tilde\theta - \theta)^2], \qquad \text{i.e.} \quad \operatorname{mse}(\hat\theta) \le \operatorname{mse}(\tilde\theta).}
+
+\p{The inequality is strict unless #{\tilde\theta} is a function of #{T(X)}.}
+
+\proof{
+\p{By the tower property, #{\mathbb{E}\hat\theta = \mathbb{E}[\mathbb{E}[\tilde\theta \mid T] ] = \mathbb{E}\tilde\theta}, so #{\operatorname{bias}(\hat\theta) = \operatorname{bias}(\tilde\theta)} for all #{\theta}. By the conditional variance formula,}
+
+##{\operatorname{Var}(\tilde\theta) = \mathbb{E}[\operatorname{Var}(\tilde\theta \mid T)] + \operatorname{Var}(\mathbb{E}[\tilde\theta \mid T]) = \underbrace{\mathbb{E}[\operatorname{Var}(\tilde\theta \mid T)]}_{\ge 0} + \operatorname{Var}(\hat\theta),}
+
+\p{since #{\operatorname{Var}(\tilde\theta \mid T) \ge 0} with probability #{1}. So #{\operatorname{Var}(\tilde\theta) \ge \operatorname{Var}(\hat\theta)} for all #{\theta}, and therefore #{\operatorname{mse}(\tilde\theta) \ge \operatorname{mse}(\hat\theta)} by the bias–variance decomposition.}
+
+\p{Note that #{\operatorname{Var}(\tilde\theta \mid T) > 0} with some positive probability unless #{\tilde\theta} is a function of #{T(X)}. So #{\operatorname{mse}(\tilde\theta) > \operatorname{mse}(\hat\theta)} unless #{\tilde\theta} is a function of #{T(X)}.}
+}

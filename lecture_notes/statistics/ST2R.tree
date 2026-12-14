@@ -1,0 +1,7 @@
+\title{The #{F} distribution}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{V \sim \chi^2_n} and #{W \sim \chi^2_m} are independent, then we say #{F = \dfrac{V/n}{W/m}} has an #{F_{n,m}} distribution.}

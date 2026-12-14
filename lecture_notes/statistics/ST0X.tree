@@ -1,0 +1,21 @@
+\title{Normal mle}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1, \dots, X_n \overset{\text{IID}}{\sim} N(\mu, \sigma^2)}. Then}
+
+##{\ell(\mu, \sigma^2) = -\frac n2 \log(2\pi) - \frac n2 \log(\sigma^2) - \frac{1}{2\sigma^2} \sum_{i=1}^n (X_i - \mu)^2.}
+
+\p{This is maximised when #{\frac{\partial \ell}{\partial \mu} = \frac{\partial \ell}{\partial \sigma^2} = 0}. Now #{\frac{\partial \ell}{\partial \mu} = \frac{1}{\sigma^2} \sum_{i=1}^n (X_i - \mu)}, which is #{0} when #{\mu = \bar X}, for all #{\sigma^2}. And}
+
+##{\frac{\partial \ell}{\partial \sigma^2} = -\frac{n}{2\sigma^2} + \frac{1}{2\sigma^4} \sum_{i=1}^n (X_i - \mu)^2,}
+
+\p{which is #{0} when #{\sigma^2 = \frac1n \sum_{i=1}^n (X_i - \bar X)^2 = \frac1n S_{XX}}. Hence #{(\hat\mu, \hat\sigma^2) = (\bar X, S_{XX}/n)} is the mle in this model. Note that #{\hat\mu = \bar X} is unbiased.}
+
+\p{Is #{\hat\sigma^2} biased? We could compute #{\mathbb{E}\hat\sigma^2} directly. Later in the course we will show that #{\frac{S_{XX}}{\sigma^2} = \frac{n\hat\sigma^2}{\sigma^2} \sim \chi^2_{n-1}}. So}
+
+##{\mathbb{E}\hat\sigma^2 = \mathbb{E}(\chi^2_{n-1}) \frac{\sigma^2}{n} = \frac{n - 1}{n} \sigma^2 \ne \sigma^2.}
+
+\p{So #{\hat\sigma^2} is biased, but asymptotically unbiased: #{\operatorname{bias}(\hat\sigma^2) \to 0} as #{n \to \infty}, for all #{\sigma^2}.}

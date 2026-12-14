@@ -1,0 +1,116 @@
+\title{Introduction}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Statistics is “the science of making informed decisions”. It can include:}
+
+\ul{
+\li{the design of an experiment;}
+\li{graphical exploration of data;}
+\li{formal statistical inference (including decision theory);}
+\li{communication.}
+}
+
+\p{Let #{X_1, \dots, X_n} be independent observations from some distribution #{f_X(\cdot \mid \theta)}, with parameter #{\theta}. We wish to infer the value of #{\theta} from the observations:}
+
+\ul{
+\li{estimating #{\theta};}
+\li{quantifying uncertainty in an estimator;}
+\li{testing a hypothesis about #{\theta}.}
+}
+
+\p{\strong{Probability review}}
+
+\p{Let #{\Omega} be the \em{sample space} of outcomes in an experiment. A “nice” or measurable subset of #{\Omega} is called an \em{event}; denote the set of events by #{\mathcal{F}}. A function #{\mathbb{P} : \mathcal{F} \to [0, 1]} is called a \em{probability measure} if #{\mathbb{P}(\emptyset) = 0}, #{\mathbb{P}(\Omega) = 1}, and #{\mathbb{P}(\bigcup_{i=1}^\infty A_i) = \sum_{i=1}^\infty \mathbb{P}(A_i)} if the #{A_i} are disjoint.}
+
+\p{A \em{random variable} is a (measurable) function #{X : \Omega \to \mathbb{R}}. For example, tossing a coin twice, #{\Omega = \lbrace HH, HT, TH, TT\rbrace }, and #{X} the number of heads: #{X(HH) = 2}, #{X(TH) = X(HT) = 1}, #{X(TT) = 0}.}
+
+\p{The \em{distribution function} of #{X} is #{F_X(x) = \mathbb{P}(X \le x)}. A \em{discrete} random variable takes values in a countable set #{\mathcal{X} \subseteq \mathbb{R}}; its \em{probability mass function} (pmf) is #{p_X(x) = \mathbb{P}(X = x)}. We say #{X} has a \em{continuous distribution} if it has a \em{probability density function} (pdf) #{f_X} satisfying #{\mathbb{P}(X \in A) = \int_A f_X(x) \, \mathrm{d}x} for any “nice” set #{A}.}
+
+\p{The \em{expectation} of #{X} is}
+
+##{\mathbb{E}[X] = \begin{cases} \sum_{x \in \mathcal{X}} x \, p_X(x) & X \text{ discrete}, \\ \int x f_X(x) \, \mathrm{d}x & X \text{ continuous}. \end{cases}}
+
+\p{If #{g : \mathbb{R} \to \mathbb{R}}, then #{\mathbb{E}g(X) = \int g(x) f_X(x) \, \mathrm{d}x}. The \em{variance} of #{X} is #{\operatorname{Var}(X) = \mathbb{E}[(X - \mathbb{E}X)^2]}.}
+
+\p{We say that #{X_1, \dots, X_n} are \em{independent} if for all #{x_1, \dots, x_n},}
+
+##{\mathbb{P}(X_1 \le x_1, \dots, X_n \le x_n) = \mathbb{P}(X_1 \le x_1) \cdots \mathbb{P}(X_n \le x_n).}
+
+\p{If the variables have pdfs then #{f_X(\mathbf{x}) = \prod_{i=1}^n f_{X_i}(x_i)}, where #{X = (X_1, \dots, X_n)}.}
+
+\p{\strong{Linear transformations}}
+
+\p{If #{a_1, \dots, a_n \in \mathbb{R}}, then}
+
+##{\begin{gathered}
+\mathbb{E}(a_1X_1 + \dots + a_nX_n) = a_1\mathbb{E}X_1 + \dots + a_n\mathbb{E}X_n, \\
+\operatorname{Var}(a_1X_1 + \dots + a_nX_n) = \sum_{i,j} a_i a_j \operatorname{Cov}(X_i, X_j),
+\end{gathered}}
+
+\p{where #{\operatorname{Cov}(X_i, X_j) = \mathbb{E}[(X_i - \mathbb{E}X_i)(X_j - \mathbb{E}X_j)]}. If #{X = (X_1, \dots, X_n)^T}, then #{\mathbb{E}[X] = (\mathbb{E}X_1, \dots, \mathbb{E}X_n)^T} and}
+
+##{\mathbb{E}(a^TX) = a^T\mathbb{E}X, \qquad \operatorname{Var}(a^TX) = a^T \operatorname{Var}(X) a, \quad \text{where } \operatorname{Var}(X)_{ij} = \operatorname{Cov}(X_i, X_j).}
+
+\p{\strong{Moment generating functions}}
+
+\p{The \em{moment generating function} (mgf) of #{X} is #{M_X(t) = \mathbb{E}(e^{tX})}. This may only exist for #{t} in some neighbourhood of #{0}.}
+
+\ul{
+\li{#{\mathbb{E}(X^n) = \frac{\mathrm{d}^n}{\mathrm{d}t^n} M_X(0)}.}
+\li{#{M_X = M_Y \implies F_X = F_Y}.}
+\li{The mgf makes it easy to find the distribution function for a sum of IID variables.}
+}
+
+\transclude{ST02}
+
+\p{\strong{Limit theorems}}
+
+\p{Let #{X_1, \dots, X_n} be IID with #{\mathbb{E}X_1 = \mu}, and let #{\bar X_n = \frac1n \sum_{i=1}^n X_i} be the “sample mean”.}
+
+\transclude{ST03}
+
+\p{Here the event depends only on the first #{n} random variables.}
+
+\transclude{ST04}
+
+\p{Here the event depends on the whole sequence #{X_1, X_2, \dots}; recall that #{\bar X_n \to \mu} if and only if for all #{\varepsilon > 0} there exists #{N} such that #{|\bar X_n - \mu| < \varepsilon} for all #{n > N}.}
+
+\transclude{ST05}
+
+\p{\strong{Conditioning}}
+
+\p{Let #{X, Y} be discrete random variables. Their joint pmf is #{p_{X,Y}(x, y) = \mathbb{P}(X = x, Y = y)}. The marginal pmf is #{p_X(x) = \mathbb{P}(X = x) = \sum_{y \in \mathcal{Y}} p_{X,Y}(x, y)}. The conditional pmf of #{X} given #{Y = y} is}
+
+##{p_{X|Y}(x \mid y) = \mathbb{P}(X = x \mid Y = y) = \frac{\mathbb{P}(X = x, Y = y)}{\mathbb{P}(Y = y)} = \frac{p_{X,Y}(x, y)}{p_Y(y)}}
+
+\p{(defined to be #{0} if #{p_Y(y) = 0}).}
+
+\p{If #{X, Y} are continuous, then the joint pdf #{f_{X,Y}} has #{\mathbb{P}(X \le x, Y \le y) = \int_{-\infty}^x \int_{-\infty}^y f_{X,Y}(x', y') \, \mathrm{d}y' \, \mathrm{d}x'}. The marginal pdf of #{Y} is #{f_Y(y) = \int_{-\infty}^\infty f_{X,Y}(x, y) \, \mathrm{d}x}, and the conditional pdf of #{X} given #{Y} is}
+
+##{f_{X|Y}(x \mid y) = \frac{f_{X,Y}(x, y)}{f_Y(y)}.}
+
+\p{The conditional expectation is}
+
+##{\mathbb{E}(X \mid Y) = \begin{cases} \sum_x x \, p_{X|Y}(x \mid Y) & \text{discrete}, \\ \int_{-\infty}^\infty x f_{X|Y}(x \mid Y) \, \mathrm{d}x & \text{continuous}, \end{cases}}
+
+\p{a random variable which is a function of #{Y}.}
+
+\transclude{ST06}
+
+\transclude{ST07}
+
+\p{\strong{Change of variables}}
+
+\transclude{ST08}
+
+\p{\strong{Important distributions}}
+
+\ul{
+\li{#{X \sim \operatorname{NegBin}(k, p)}: in successive IID Bernoulli trials, #{X} is the time at which the #{k}th success occurs. When #{k = 1}, we have the geometric distribution.}
+\li{#{X \sim \operatorname{Po}(\lambda)} is the limit of #{\operatorname{Bin}(n, \lambda /n)} as #{n \to \infty}.}
+\li{\p{If #{X_i \sim \Gamma(\alpha_i, \lambda)} for #{i = 1, \dots, n} with #{X_1, \dots, X_n} independent, what is the distribution of #{S_n = X_1 + \dots + X_n}? We have}
+##{M_{S_n}(t) = \prod_{i=1}^n M_{X_i}(t) = \left(\frac{\lambda}{\lambda - t}\right)^{\alpha_1 + \dots + \alpha_n},}
+\p{which is the mgf of a #{\Gamma(\sum \alpha_i, \lambda)}. Also, if #{X \sim \Gamma(\alpha, \lambda)} then for any #{b \in (0, \infty)}, #{bX \sim \Gamma(\alpha, \lambda /b)}; #{\lambda} is a “rate parameter”. Special cases: #{\Gamma(1, \lambda) = \operatorname{Exp}(\lambda)}, and #{\Gamma(k/2, 1/2) = \chi^2_k}, “chi-squared with #{k} degrees of freedom”, the distribution of the sum of #{k} independent squared #{N(0, 1)} random variables.}}
+}

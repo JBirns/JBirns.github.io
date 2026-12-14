@@ -1,0 +1,15 @@
+\title{Confidence interval for a normal variance}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1, \dots, X_n \overset{\text{IID}}{\sim} N(0, \sigma^2)}. Find a #{95\%} confidence interval for #{\sigma^2}.}
+
+\ol{
+\li{Note that #{\frac{X_i}{\sigma} \sim N(0, 1)}, so #{\sum_i \frac{X_i^2}{\sigma^2} \sim \chi^2_n}. Hence #{R(X, \sigma^2) = \sum \frac{X_i^2}{\sigma^2}} is a pivot.}
+\li{Let #{c_1 = F^{-1}_{\chi^2_n}(0.025)} and #{c_2 = F^{-1}_{\chi^2_n}(0.975)}. Then #{\mathbb{P}(c_1 \le \frac{1}{\sigma^2} \sum X_i^2 \le c_2) = 0.95}.}
+\li{Rearranging, #{\mathbb{P}\left( \frac{\sum X_i^2}{c_2} \le \sigma^2 \le \frac{\sum X_i^2}{c_1} \right) = 0.95}.}
+}
+
+\p{Hence #{\bigl[\frac{\sum X_i^2}{c_2}, \frac{\sum X_i^2}{c_1}\bigr]} is a #{95\%} confidence interval for #{\sigma^2}, and, applying the proposition with #{T(x) = \sqrt x}, #{\bigl[\sqrt{\sum X_i^2/c_2}, \sqrt{\sum X_i^2/c_1}\bigr]} is a #{95\%} confidence interval for #{\sigma}.}

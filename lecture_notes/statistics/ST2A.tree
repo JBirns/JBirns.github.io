@@ -1,0 +1,11 @@
+\title{Complementary projection}
+\taxon{Corollary}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{P} is an orthogonal projection then #{I - P} is as well.}
+
+\proof{
+\p{#{(I - P)^T = I - P^T = I - P}, and #{(I - P)(I - P) = I - 2P + PP = I - P} since #{P} is idempotent.}
+}

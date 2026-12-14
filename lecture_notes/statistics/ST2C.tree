@@ -1,0 +1,7 @@
+\title{Rank equals trace for projections}
+\taxon{Corollary}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\operatorname{rank}(P) = k = \operatorname{Tr}(U^TU) = \operatorname{Tr}(UU^T) = \operatorname{Tr}(P)}, using #{U^TU = I_k} and the cyclic property of the trace.}

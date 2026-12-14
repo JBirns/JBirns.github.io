@@ -1,0 +1,22 @@
+\title{Central force in two dimensions}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{In polar coordinates,}
+
+##{L = \frac12 m(\dot r^2 + r^2\dot\theta^2) - V(r).}
+
+\p{The Euler–Lagrange equations are}
+
+##{\frac{\mathrm{d}}{\mathrm{d}t}\frac{\partial L}{\partial\dot r} - \frac{\partial L}{\partial r} = 0, \qquad \frac{\mathrm{d}}{\mathrm{d}t}\frac{\partial L}{\partial\dot\theta} - \underbrace{\frac{\partial L}{\partial\theta}}_{0} = 0.}
+
+\p{So #{\frac{\partial L}{\partial\dot\theta} = mr^2\dot\theta = \text{const}}: a first integral, the conservation of angular momentum. Also #{\frac{\partial L}{\partial t} = 0}, so by (the multivariable version of) (2.5),}
+
+##{\begin{aligned}
+\dot r\frac{\partial L}{\partial\dot r} + \dot\theta\frac{\partial L}{\partial\dot\theta} - L &= \dot r m\dot r + \dot\theta mr^2\dot\theta - \frac12 m(\dot r^2 + r^2\dot\theta^2) + V(r) \\
+&= \frac12 m\dot r^2 + \frac12 mr^2\dot\theta^2 + V(r) = E = \text{const},
+\end{aligned}}
+
+\p{the conservation of total energy.}

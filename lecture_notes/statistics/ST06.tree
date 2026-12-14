@@ -1,0 +1,7 @@
+\title{Tower property}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\mathbb{E}(\mathbb{E}(X \mid Y)) = \mathbb{E}(X)}.}

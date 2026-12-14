@@ -1,0 +1,7 @@
+\title{Bias}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{bias} of #{\hat\theta = T(X)} is #{\operatorname{bias}(\hat\theta) = \mathbb{E}_\theta[\hat\theta] - \theta}, where #{\mathbb{E}_\theta} denotes expectation under the model #{X_i \overset{\text{IID}}{\sim} f_X(\cdot \mid \theta)}. Note: in general, the bias is a function of #{\theta}, even if the notation #{\operatorname{bias}(\hat\theta)} does not make it explicit. We say that #{\hat\theta} is \em{unbiased} if #{\operatorname{bias}(\hat\theta) = 0} for all #{\theta \in \Theta}.}

@@ -1,0 +1,11 @@
+\title{Quadratic loss}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{L(\theta, \delta) = (\theta - \delta)^2}, so #{h(\delta) = \int (\theta - \delta)^2 \pi(\theta \mid x) \, \mathrm{d}\theta}. Then #{h'(\delta) = 0} if}
+
+##{\int (\theta - \delta) \pi(\theta \mid x) \, \mathrm{d}\theta = 0 \iff \int \theta\pi(\theta \mid x) \, \mathrm{d}\theta = \delta \underbrace{\int \pi(\theta \mid x) \, \mathrm{d}\theta}_{= 1}.}
+
+\p{The left-hand side is the posterior mean of #{\theta}. Hence #{\hat\theta^{(b)}} is the posterior mean of #{\theta}.}

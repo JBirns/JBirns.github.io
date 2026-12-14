@@ -1,0 +1,11 @@
+\title{Sufficient condition for a local minimum}
+\taxon{Proposition}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{If #{y_0(x)} is a solution to the Euler–Lagrange equation (2.3), and}
+
+##{\int_\alpha^\beta \bigl( Q\eta^2 + P(\eta')^2 \bigr) \, \mathrm{d}x > 0}
+
+\p{for all #{\eta \not\equiv 0} vanishing at #{\alpha} and #{\beta}, then #{y_0(x)} is a local minimiser of #{F[y]}.}

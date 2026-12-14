@@ -1,0 +1,20 @@
+\title{Normal sample with unknown mean and variance}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose that #{X_1, \dots, X_n \overset{\text{IID}}{\sim} N(\mu, \sigma^2)} with parameters #{(\mu, \sigma^2)} unknown. Then}
+
+##{\begin{aligned}
+\frac{f_X(x \mid \theta)}{f_X(y \mid \theta)} &= \frac{(2\pi\sigma^2)^{-n/2} \exp\lbrace -\frac{1}{2\sigma^2} \sum_i (x_i - \mu)^2\rbrace }{(2\pi\sigma^2)^{-n/2} \exp\lbrace -\frac{1}{2\sigma^2} \sum_i (y_i - \mu)^2\rbrace } \\
+&= \exp\left( -\frac{1}{2\sigma^2}\Bigl(\sum x_i^2 - \sum y_i^2\Bigr) + \frac{\mu}{\sigma^2}\Bigl(\sum x_i - \sum y_i\Bigr) \right).
+\end{aligned}}
+
+\p{If #{\sum x_i^2 = \sum y_i^2} and #{\sum x_i = \sum y_i}, this ratio does not depend on #{(\mu, \sigma^2)}. The converse is also true: if the ratio does not depend on #{(\mu, \sigma^2)}, then we must have #{\sum x_i^2 = \sum y_i^2} and #{\sum x_i = \sum y_i}. By the theorem, #{T(X) = (\sum X_i^2, \sum X_i)} is minimal sufficient.}
+
+\p{Recall that bijections of #{T} are also minimal sufficient. A more common way of expressing a minimal sufficient statistic in this model is}
+
+##{S(X) = (\bar X, S_{XX}), \qquad \bar X = \frac1n \sum X_i, \quad S_{XX} = \sum_i (X_i - \bar X)^2.}
+
+\p{In this example, #{(\mu, \sigma^2)} and #{T(X)} are both #{2}-dimensional. In general, the parameter and sufficient statistic can have different dimensions. For example, if #{X_1, \dots, X_n \overset{\text{IID}}{\sim} N(\mu, \mu^2)} with #{\mu \ge 0}, then the minimal sufficient statistic is #{S(X) = (\bar X, S_{XX})}.}

@@ -1,0 +1,23 @@
+\title{A #{p}-value for the #{z}-test}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{In \ref{ST1N}, let #{\mu_0 = 5}, #{\mu_1 = 6}, #{\sigma_0 = 1}, #{\alpha = 0.05}, and observe #{x^* = (5.1, 5.5, 4.9, 5.3)}. Then #{\bar x^* = 5.2}, #{z^* = 0.4} and #{z_\alpha = \Phi^{-1}(1 - \alpha) = 1.645}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\fill[blue!20, domain=0.4:3.5, samples=40] (0.4,0) -- plot (\x, {2*exp(-\x*\x /2)}) -- (3.5,0) -- cycle;
+\fill[blue!50, domain=1.645:3.5, samples=30] (1.645,0) -- plot (\x, {2*exp(-\x*\x /2)}) -- (3.5,0) -- cycle;
+\draw[->] (-3.5,0) -- (3.8,0);
+\draw[domain=-3.5:3.5, samples=60] plot (\x, {2*exp(-\x*\x /2)});
+\node[below] at (0,0) {$0$};
+\node[below] at (0.4,-0.25) {$z^* = 0.4$};
+\node[below] at (1.645,0) {$1.645$};
+\node[blue] at (1.6,1.6) {$p$-value};
+\draw[blue, ->] (1.6,1.45) -- (0.9,0.8);
+\node at (3.1,0.8) {critical region, $\alpha = 0.05$};
+\draw[->] (2.7,0.65) -- (2.1,0.15);
+\end{tikzpicture}}
+
+\p{Here we fail to reject #{H_0 : \mu_0 = 5}, with #{p = 0.35}.}

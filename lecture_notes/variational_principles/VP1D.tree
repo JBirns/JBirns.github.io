@@ -1,0 +1,12 @@
+\title{The Legendre transform of a function}
+\taxon{Definition}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{The \em{Legendre transform} of #{f : \mathbb{R}^n \to \mathbb{R}} is}
+
+##{f^*(\mathbf{p}) = \sup_{\mathbf{x}}(\mathbf{p} \cdot \mathbf{x} - f(\mathbf{x})). 
+ \qquad (6.1)}
+
+\p{The domain of #{f^*} consists of all vectors #{\mathbf{p} \in \mathbb{R}^n} such that the supremum is finite.}

@@ -1,0 +1,11 @@
+\title{The hat matrix is a projection}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{P} is the orthogonal projection onto #{\operatorname{col}(X)}.}
+
+\proof{
+\p{#{P} is clearly symmetric, and #{P^2 = X(X^TX)^{-1}X^TX(X^TX)^{-1}X^T = P}. Therefore #{P} is the orthogonal projection onto #{\operatorname{col}(P)}. We need to show #{\operatorname{col}(P) = \operatorname{col}(X)}. For any #{a}, #{Pa = X[(X^TX)^{-1}X^Ta] \in \operatorname{col}(X)}. Also if #{b = Xc} is a vector in #{\operatorname{col}(X)}, then #{b = Xc = X(X^TX)^{-1}X^TXc = Pb \in \operatorname{col}(P)}.}
+}

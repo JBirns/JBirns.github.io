@@ -1,0 +1,33 @@
+\title{Mortality rate for a new surgery}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\theta \in [0, 1]} be the mortality rate for a new surgery at Addenbrooke’s. In the first #{10} operations, there were no deaths. Model: #{X_i \sim \operatorname{Ber}(\theta)}, with #{X_i = 1} if the #{i}th operation results in death and #{0} otherwise, so #{f_X(x \mid \theta) = \theta^{\sum x_i}(1 - \theta)^{10 - \sum x_i}}.}
+
+\p{Prior: we’re told the surgery is performed in other hospitals with a mortality rate ranging from #{3\%} to #{20\%}, with an average of #{10\%}. We’ll say that #{\pi(\theta)} is #{\operatorname{Beta}(a, b)}. We choose #{a = 3}, #{b = 27}, so that the mean of #{\pi(\theta)} is #{0.1} and #{\pi(0.03 < \theta < 0.2) = 0.9} (arbitrarily chosen).}
+
+\p{Posterior:}
+
+##{\begin{aligned}
+\pi(\theta \mid x) &\propto \pi(\theta) f_X(x \mid \theta) \propto \theta^{a-1}(1 - \theta)^{b-1} \theta^{\sum x_i}(1 - \theta)^{10 - \sum x_i} \\
+&= \theta^{\sum x_i + a - 1}(1 - \theta)^{b + 10 - \sum x_i - 1},
+\end{aligned}}
+
+\p{omitting the normalisation constant of #{\operatorname{Beta}(a, b)} because it does not depend on #{\theta}. We deduce this is a #{\operatorname{Beta}(\sum x_i + a, 10 - \sum x_i + b)} distribution. In our case #{\sum_{i=1}^{10} x_i = 0}, #{a = 3}, #{b = 27}, so the posterior is #{\operatorname{Beta}(3, 37)}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}, x=8cm, y=0.13cm]
+\draw[->] (0,0) -- (1.05,0);
+\draw[->] (0,0) -- (0,13);
+\draw[thick, domain=0.002:0.6, samples=80] plot (\x, {exp(ln(3654)+2*ln(\x)+26*ln(1-\x))});
+\draw[thick, blue, domain=0.002:0.4, samples=80] plot (\x, {exp(10.29688+2*ln(\x)+36*ln(1-\x))});
+\draw[dashed] (0.1,0) -- (0.1,9);
+\draw[dashed, blue] (0.075,0) -- (0.075,11);
+\node[below] at (0,0) {$0$};
+\node[below] at (1,0) {$1$};
+\node[blue] at (0.2,11.5) {posterior};
+\node at (0.3,5) {prior};
+\end{tikzpicture}}
+
+\p{The prior mean is #{0.1} and the posterior mean is #{\frac{3}{40}}. Note: here, the prior and posterior are in the same family of distributions. This is known as \em{conjugacy}.}

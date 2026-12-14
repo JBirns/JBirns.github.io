@@ -1,0 +1,11 @@
+\title{Likelihood ratio test}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{H_0, H_1} be simple, and let #{X} have pdf #{f_i} under #{H_i}, #{i = 0, 1}. The \em{likelihood ratio statistic} is}
+
+##{\Lambda_X(H_0; H_1) = \frac{f_1(X)}{f_0(X)}.}
+
+\p{A \em{likelihood ratio test} (LRT) rejects #{H_0} when #{X \in C = \lbrace x : \Lambda_x(H_0; H_1) > k\rbrace }, for some threshold or “critical value” #{k}.}

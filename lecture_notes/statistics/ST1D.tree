@@ -1,0 +1,11 @@
+\title{Credible interval}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A \em{#{100\gamma\%} credible interval} #{(A(x), B(x))} is one which satisfies}
+
+##{\pi(A(x) \le \theta \le B(x) \mid x) = \gamma, \qquad \text{i.e.} \quad \int_{A(x)}^{B(x)} \pi(\theta \mid x) \, \mathrm{d}\theta = \gamma.}
+
+\p{Here the endpoints are fixed at the observed data #{x}, and #{\theta} is random.}

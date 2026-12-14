@@ -1,0 +1,12 @@
+\title{Examples of hypotheses}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{X_1, \dots, X_n \overset{\text{IID}}{\sim} \operatorname{Ber}(\theta)}, #{H_0 : \theta = \frac12} (fair coin), #{H_1 : \theta = \frac34}. Both are simple.}
+\li{As in (1), but #{H_0 : \theta = \frac12}, #{H_1 : \theta \ne \frac12}. Here #{H_0} is simple and #{H_1} is not.}
+\li{#{X_1, \dots, X_n} take values in #{\mathbb{N}_0}, #{H_0 : X_i \overset{\text{IID}}{\sim} \operatorname{Po}(\lambda)} for some #{\lambda > 0}, #{H_1 : X_i \overset{\text{IID}}{\sim} f_1} for some other pmf #{f_1}. This is a “goodness of fit test”. Neither hypothesis is simple.}
+\li{#{X} has pdf #{f(\cdot \mid \theta)}, #{\theta \in \Theta}, with #{H_0 : \theta \in \Theta_0 \subset \Theta} and #{H_1 : \theta \notin \Theta_0}. #{H_0} is simple if #{\Theta_0 = \lbrace \theta_0\rbrace }.}
+}

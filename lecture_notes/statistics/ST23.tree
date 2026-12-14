@@ -1,0 +1,7 @@
+\title{Normal mean: interval and test}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1, \dots, X_n \overset{\text{IID}}{\sim} N(\mu, \sigma_0^2)} with #{\sigma_0^2} known. Then #{I(X) = \bigl(\bar X \pm \frac{z_{\alpha /2}\sigma_0}{\sqrt n}\bigr)} is a confidence interval, corresponding to the test of #{H_0 : \mu = \mu_0} with critical region #{\bigl\lbrace x : \bigl|\sqrt n \frac{\mu_0 - \bar x}{\sigma_0}\bigr| > z_{\alpha /2}\bigr\rbrace }.}

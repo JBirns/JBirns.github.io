@@ -1,0 +1,11 @@
+\title{Conservation of angular momentum via Noether}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{Back to the central force, #{L = \frac12 m(\dot r^2 + r^2\dot\theta^2) - V(r)}. Consider #{\Theta = \theta + s}, #{R = r}; then #{\frac{\mathrm{d}L}{\mathrm{d}s} = 0}. (4.3) gives}
+
+##{\left.\left( \frac{\partial L}{\partial\dot\theta}\underbrace{\frac{\partial\Theta}{\partial s}}_{1} + \frac{\partial L}{\partial\dot r}\underbrace{\frac{\partial R}{\partial s}}_{0} \right)\right|_{s=0} = mr^2\dot\theta.}
+
+\p{Isotropy of space #{\to} rotational invariance of #{L} #{\to} conservation of angular momentum.}

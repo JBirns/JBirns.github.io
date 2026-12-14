@@ -1,0 +1,18 @@
+\title{Hamilton’s equations from a variational principle}
+\taxon{Remark}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{Hamilton’s equations can also be derived from extremising a functional on phase space,}
+
+##{S[\mathbf{q}, \mathbf{p}] = \int_{t_1}^{t_2} \underbrace{\bigl(\dot q^ip_i - H(\mathbf{q}, \mathbf{p}, t)\bigr)}_{f(\mathbf{q}, \mathbf{p}, \dot{\mathbf{q}}, \dot{\mathbf{p}}, t)} \, \mathrm{d}t.}
+
+\p{The Euler–Lagrange equations for #{S} are:}
+
+\ul{
+\li{variation with respect to #{p_i}: #{\frac{\partial f}{\partial p_i} - \frac{\mathrm{d}}{\mathrm{d}t}\underbrace{\left(\frac{\partial f}{\partial\dot p_i}\right)}_{0} = 0}, so #{\dot q^i = \frac{\partial H}{\partial p_i}};}
+\li{variation with respect to #{q^i}: #{\frac{\partial f}{\partial q^i} - \frac{\mathrm{d}}{\mathrm{d}t}\left(\frac{\partial f}{\partial\dot q^i}\right) = 0}, so #{-\frac{\partial H}{\partial q^i} - \frac{\mathrm{d}}{\mathrm{d}t}(p_i) = 0}, i.e. #{\dot p_i = -\frac{\partial H}{\partial q^i}}.}
+}
+
+\p{We recover (7.2).}

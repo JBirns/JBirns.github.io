@@ -1,0 +1,28 @@
+\title{Factorisation criterion}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{T} is sufficient for #{\theta} if and only if #{f_X(x \mid \theta) = g(T(x), \theta) h(x)} for suitable functions #{g, h}.}
+
+\proof{
+\p{(Discrete case; the continuous case is similar.) Suppose #{f_X(x \mid \theta) = g(T(x), \theta) h(x)}. If #{T(x) = t}, then}
+
+##{\begin{aligned}
+f_{X|T=t}(x \mid T &= t) = \frac{\mathbb{P}_\theta(X = x, T(X) = t)}{\mathbb{P}_\theta(T(X) = t)} \\
+&= \frac{g(T(x), \theta) h(x)}{\sum_{x' : T(x') = t} g(T(x'), \theta) h(x')} \\
+&= \frac{g(t, \theta)}{g(t, \theta)} \cdot \frac{h(x)}{\sum_{x' : T(x') = t} h(x')}.
+\end{aligned}}
+
+\p{Since this doesn’t depend on #{\theta}, #{T(X)} is a sufficient statistic.}
+
+\p{Conversely, suppose #{T(X)} is sufficient. Then, with #{t = T(x)},}
+
+##{\begin{aligned}
+\mathbb{P}_\theta(X &= x) = \mathbb{P}_\theta(X = x, T(X) = t) \\
+&= \underbrace{\mathbb{P}_\theta(T(X) = t)}_{\text{call this } g(t, \theta)} \cdot \underbrace{\mathbb{P}_\theta(X = x \mid T = t)}_{\text{independent of } \theta \text{ since } T \text{ sufficient; call it } h(x)}.
+\end{aligned}}
+
+\p{Thus the pmf factorises as in the statement of the theorem.}
+}

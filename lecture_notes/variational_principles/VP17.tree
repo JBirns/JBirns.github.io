@@ -1,0 +1,26 @@
+\title{First order condition for convexity}
+\taxon{Proposition}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{If #{f} is once differentiable, then #{f} is convex if and only if}
+
+##{f(\mathbf{y}) \ge f(\mathbf{x}) + (\mathbf{y} - \mathbf{x}) \cdot \nabla f(\mathbf{x}) 
+ \qquad (5.2)}
+
+\p{for all #{\mathbf{x}, \mathbf{y}} in the domain.}
+
+\proof{
+\p{(#{\Leftarrow}) Apply (5.2) twice:}
+
+##{f(\mathbf{x}) \ge f(\mathbf{z}) + (\mathbf{x} - \mathbf{z}) \cdot \nabla f(\mathbf{z}) \quad (\mathrm{i}), \qquad f(\mathbf{y}) \ge f(\mathbf{z}) + (\mathbf{y} - \mathbf{z}) \cdot \nabla f(\mathbf{z}) \quad (\mathrm{ii}).}
+
+\p{Take #{\mathbf{z} = (1 - t)\mathbf{x} + t\mathbf{y} \in S} (the domain of #{f}), #{0 < t < 1}. In #{(1 - t)(\mathrm{i}) + t(\mathrm{ii})} the terms in #{\nabla f(\mathbf{z})} cancel, and we get (5.1).}
+
+\p{(#{\Rightarrow}) Set #{h(t) = (1 - t)f(\mathbf{x}) + tf(\mathbf{y}) - f((1 - t)\mathbf{x} + t\mathbf{y}) \ge 0} for #{t \in (0, 1)}. Then}
+
+##{h'(0) = -f(\mathbf{x}) + f(\mathbf{y}) - (\mathbf{y} - \mathbf{x}) \cdot \nabla f(\mathbf{x}),}
+
+\p{so (5.2) is equivalent to #{h'(0) \ge 0}. Note #{h(0) = 0}, so #{\frac{h(t) - h(0)}{t} \ge 0} for #{0 < t < 1}. Now take the limit #{t \to 0}.}
+}

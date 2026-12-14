@@ -1,0 +1,10 @@
+\title{Problems with the #{\chi^2} independence test}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{The #{\chi^2} approximation can be bad when we have a large table. Rule of thumb: we need #{N_{ij} \ge 5} for all #{i, j}. Solution: exact testing (non-examinable). Idea: under #{H_0}, the margins of #{N}, #{(N_{i+})} and #{(N_{+j})}, are sufficient statistics for #{p}. So two tables #{N, \tilde N} with the same margins are equally likely under #{H_0}. An exact test contrasts the test statistic observed, #{2\log\Lambda(N)}, with the distribution of this statistic for the set of tables with the same margins as #{N}. This gives a test of exact size #{\alpha}.}
+\li{#{2\log\Lambda} can detect deviations from #{H_0} in any direction, so it has low power, especially when #{r, c} are large. This is why #{H_0} is not rejected in a test of size #{1\%} in the covid-19 example. Solutions: define a parametric alternative #{H_1} with fewer degrees of freedom; or, simpler, lump categories in the table.}
+}

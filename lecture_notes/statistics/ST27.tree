@@ -1,0 +1,15 @@
+\title{A multivariate normal is determined by its mean and variance}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A MVN distribution is fully specified by its mean and variance.}
+
+\proof{
+\p{Take #{X_1, X_2} both MVN with mean #{\mu} and variance #{\Sigma}. We’ll show their mgfs are equal, hence #{X_1} and #{X_2} have the same distribution. Since #{t^TX_1} is normal,}
+
+##{\mathbb{E}[e^{1 \cdot t^TX_1}] = M_{t^TX_1}(1) = \exp\bigl(1 \cdot \mathbb{E}(t^TX_1) + \tfrac12 \operatorname{Var}(t^TX_1) \cdot 1^2\bigr) = \exp\bigl(t^T\mu + \tfrac12 t^T\Sigma t\bigr).}
+
+\p{This just depends on #{\mu, \Sigma}, so it is the same for #{X_1} and #{X_2}.}
+}

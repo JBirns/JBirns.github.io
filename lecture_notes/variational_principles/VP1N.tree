@@ -1,0 +1,15 @@
+\title{The Legendre condition is not sufficient}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{Let}
+
+##{F[y] = \int_0^\beta \underbrace{(y')^2 - y^2}_{f} \, \mathrm{d}x, \qquad y(0) = y(\beta) = 0, \quad \beta \ne N\pi, \; N \in \mathbb{N}.}
+
+\p{The Euler–Lagrange equation is #{y'' + y = 0}, and #{y = y_0 = 0} is a stationary point. Then}
+
+##{\delta^2 F[0] = \int_0^\beta (\eta')^2 - \eta^2 \, \mathrm{d}x, \qquad P = 2 > 0, \quad Q = -2 < 0.}
+
+\p{Examine the eigenvalue problem (after normalising): #{-\eta'' - \eta = -\omega^2\eta}, #{\eta(0) = \eta(\beta) = 0}. Trying #{\eta = A\sin\left(\frac{\pi x}{\beta}\right)}, after substituting we get #{\frac{\pi^2}{\beta^2} = 1 - \omega^2}, which is possible for #{\beta > \pi}. So even if #{P > 0}, a problem with the positivity of #{\delta^2 F} may arise if the interval is “too large”. We now quantify this.}

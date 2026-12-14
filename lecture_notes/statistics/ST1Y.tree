@@ -1,0 +1,11 @@
+\title{Three genotypes}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Individuals can have #{3} genotypes, with #{H_0 : p_1 = \theta^2}, #{p_2 = 2\theta(1 - \theta)}, #{p_3 = (1 - \theta)^2} for some #{\theta \in [0, 1]}. Then}
+
+##{\ell(\theta) = \sum_i N_i \log p_i(\theta) = 2N_1 \log\theta + N_2 \log(2\theta(1 - \theta)) + 2N_3 \log(1 - \theta).}
+
+\p{Maximising over #{\theta \in [0, 1]} gives #{\hat\theta = \frac{2N_1 + N_2}{2n}}. In this model #{2\log\Lambda} and #{\sum \frac{(o_i - e_i)^2}{e_i}} have a #{\chi^2_d} distribution with #{d = k - 1 - \dim(\Theta_0) = k - 1 - 1 = k - 2 = 3 - 2 = 1}.}

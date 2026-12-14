@@ -1,0 +1,11 @@
+\title{Newton’s second law}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{Let #{T = \frac12 m|\dot{\mathbf{x}}|^2} and #{V = V(\mathbf{x})}. The Euler–Lagrange equations are}
+
+##{\frac{\mathrm{d}}{\mathrm{d}t}\left( \frac{\partial L}{\partial\dot x_i} \right) = \frac{\partial L}{\partial x_i}, \qquad i = 1, 2, 3,}
+
+\p{three second order ODEs, giving #{m\ddot x_i = -\frac{\partial V}{\partial x_i}}, or #{m\ddot{\mathbf{x}} = -\nabla V}: Newton’s second law.}

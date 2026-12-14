@@ -1,0 +1,21 @@
+\title{An absolute minimum}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{Extremise #{F[y] = \int_0^1 (y'')^2 \, \mathrm{d}x} where #{y(0) = y'(0) = y(1) = 0} and #{y'(1) = 1}. The first integral gives #{\frac{\mathrm{d}}{\mathrm{d}x}(2y'') = \text{const}}, i.e. #{y''' = k}, a constant. Imposing the boundary conditions gives #{y = x^3 - x^2}.}
+
+\p{This is an absolute minimum. Let #{y_0 = x^3 - x^2} and #{y_0 \mapsto y_0 + \eta} (we do not assume #{\eta} is small), with #{\eta(0) = \eta'(0) = \eta(1) = \eta'(1) = 0}. Then}
+
+##{F[y_0 + \eta] - F[y_0] = \underbrace{\int_0^1 (\eta'')^2 \, \mathrm{d}x}_{\ge 0} + 2\int_0^1 y_0''\eta'' \, \mathrm{d}x,}
+
+\p{and}
+
+##{\begin{aligned}
+2\int_0^1 y_0''\eta'' \, \mathrm{d}x &= 4\int_0^1 (3x - 1)\eta'' \, \mathrm{d}x \\
+&= 4\left( \bigl[(3x - 1)\eta'\bigr]_0^1 - \int_0^1 3\eta' \, \mathrm{d}x \right) \\
+&= 4\Bigl( \bigl[(3x - 1)\eta'\bigr]_0^1 - [3\eta]_0^1 \Bigr) = 0
+\end{aligned}}
+
+\p{by the boundary conditions on #{\eta}. So #{F[y_0 + \eta] \ge F[y_0]}: #{y_0} is an absolute minimum of #{F}.}

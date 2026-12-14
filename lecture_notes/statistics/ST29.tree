@@ -1,0 +1,17 @@
+\title{Characterisation of orthogonal projections}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{P \in \mathbb{R}^{n \times n}} is an orthogonal projection if and only if for any #{v \in \operatorname{col}(P)} (the column space of #{P}), #{Pv = v}, and for any #{w \in \operatorname{col}(P)^\perp}, #{Pw = 0}.}
+
+\proof{
+\p{(#{\Rightarrow}) Take #{v \in \operatorname{col}(P)}, so #{v = Pa} for some #{a \in \mathbb{R}^n}. Then #{Pv = PPa = Pa = v}. Take #{w \in \operatorname{col}(P)^\perp}; then #{P^Tw = 0}, so #{Pw = P^Tw = 0}.}
+
+\p{(#{\Leftarrow}) We can write any #{a \in \mathbb{R}^n} uniquely as #{a = v + w} with #{v \in \operatorname{col}(P)}, #{w \in \operatorname{col}(P)^\perp}. Then #{P^2a = PP(v + w) = Pv = P(v + w) = Pa}. As #{a} was arbitrary, #{P = P^2}. For symmetry, take #{u_1, u_2 \in \mathbb{R}^n}. Then}
+
+##{\underbrace{(Pu_1)^T}_{\in \operatorname{col}(P)} \underbrace{((I - P)u_2)}_{\in \operatorname{col}(P)^\perp} = 0 \implies u_1^T(P^T - P^TP)u_2 = 0.}
+
+\p{Since this holds for all #{u_1, u_2 \in \mathbb{R}^n}, #{P^T = P^TP}, which is symmetric. Therefore #{P^T = P}.}
+}

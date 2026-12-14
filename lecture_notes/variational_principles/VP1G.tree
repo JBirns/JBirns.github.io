@@ -1,0 +1,35 @@
+\title{Hamilton’s equations}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{Recall the Lagrangian #{L = T - V = L(\mathbf{q}, \dot{\mathbf{q}}, t)}, a function on the configuration space. The \em{Hamiltonian} is the Legendre transform of #{L} with respect to the velocity #{\dot{\mathbf{q}} = \mathbf{v}}:}
+
+##{H(\mathbf{q}, \mathbf{p}, t) = \sup_{\mathbf{v}}(\mathbf{p} \cdot \mathbf{v} - L) = \mathbf{p} \cdot \mathbf{v} - L(\mathbf{q}, \mathbf{v}, t), 
+ \qquad (7.1)}
+
+\p{where #{\mathbf{v} = \mathbf{v}(\mathbf{p})} is the solution to #{p_i = \frac{\partial L}{\partial\dot q_i}} (assuming convexity of #{L} in #{\mathbf{v}}). The #{\mathbf{p}} are the \em{generalised momenta}.}
+
+\transclude{VP1H}
+
+\p{What happened to the Euler–Lagrange equations? Summing over #{i}, #{H = H(\mathbf{q}, \mathbf{p}, t) = p_i\dot q^i - L(q^i, \dot q^i, t)}, so on the one hand}
+
+##{\mathrm{d}H = \frac{\partial H}{\partial q^i}\mathrm{d}q^i + \frac{\partial H}{\partial p_i}\mathrm{d}p_i + \frac{\partial H}{\partial t}\mathrm{d}t, \qquad (1)}
+
+\p{and on the other hand}
+
+##{\mathrm{d}H = p_i\,\mathrm{d}\dot q^i + \dot q^i\,\mathrm{d}p_i - \frac{\partial L}{\partial q^i}\mathrm{d}q^i - \underbrace{\frac{\partial L}{\partial\dot q^i}}_{p_i}\mathrm{d}\dot q^i - \frac{\partial L}{\partial t}\mathrm{d}t = \dot q^i\,\mathrm{d}p_i - \dot p_i\,\mathrm{d}q^i - \frac{\partial L}{\partial t}\mathrm{d}t, \qquad (2)}
+
+\p{since by the Euler–Lagrange equations #{\frac{\partial L}{\partial q^i} = \frac{\mathrm{d}}{\mathrm{d}t}\left(\frac{\partial L}{\partial\dot q^i}\right) = \dot p_i}.
+Comparing the differentials (1) and (2) gives \em{Hamilton’s equations}}
+
+##{\dot q^i = \frac{\partial H}{\partial p_i}, \qquad \dot p_i = -\frac{\partial H}{\partial q^i}, \qquad \frac{\partial H}{\partial t} = -\frac{\partial L}{\partial t}, \qquad i = 1, \dots, n. 
+ \qquad (7.2)}
+
+\p{Note #{\left.\frac{\partial}{\partial t}\right|_{\mathbf{p}, \mathbf{q}} \ne \left.\frac{\partial}{\partial t}\right|_{\mathbf{q}, \dot{\mathbf{q}}}} (for the third equation).}
+
+\p{Assume there is no explicit #{t}-dependence in #{L}. Then (7.2) is a system of #{2n} first order ODEs, and we need to specify #{q^i(0), p_i(0)}, #{i = 1, \dots, n}. Solution curves of (7.2) are trajectories in the #{2n}-dimensional \em{phase space}.}
+
+\transclude{VP1I}
+
+\p{Newton’s equations, Lagrange’s equations and Hamilton’s equations: so far (7.2) is just another formulation. But around 1926 Paul Dirac, walking to Grantchester, realised that Hamilton’s equations are the bridge between classical and quantum physics. (See Dirac, \em{Principles of Quantum Mechanics}, and Part II.)}

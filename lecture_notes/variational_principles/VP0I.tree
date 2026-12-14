@@ -1,0 +1,49 @@
+\title{Solving the brachistochrone problem}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{Going back to \ref{VP02},}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw[->] (-0.3,0) -- (4.5,0) node[right] {$x$};
+\fill (0,0) circle (1.5pt) node[above] {$A$};
+\fill (3.6,-1.6) circle (1.5pt) node[right] {$B$};
+\draw[dashed] (0,-1.6) -- (3.6,-1.6);
+\draw (0,0) .. controls (1,-1.4) and (2.4,-1.6) .. (3.6,-1.6);
+\draw[thick] (0,0) .. controls (0.2,-2.4) and (2.2,-2.6) .. (3.6,-1.6);
+\end{tikzpicture}}
+
+##{F[y] = \frac{1}{\sqrt{2g}} \int_0^\beta \underbrace{\frac{\sqrt{1 + (y')^2}}{\sqrt{-y}}}_{f} \, \mathrm{d}x.}
+
+\p{Here #{\frac{\partial f}{\partial x} = 0}, so we use (2.5):}
+
+##{\frac{\sqrt{1 + (y')^2}}{\sqrt{-y}} - y'\frac{y'}{\sqrt{1 + (y')^2}\sqrt{-y}} = K \implies \frac{1}{\sqrt{1 + (y')^2}} = K\sqrt{-y}.}
+
+\p{So}
+
+##{\frac{\mathrm{d}y}{\mathrm{d}x} = \pm\frac{\sqrt{1 + K^2y}}{K\sqrt{-y}}, \qquad x = \pm K\int \frac{\sqrt{-y}}{\sqrt{1 + K^2y}} \, \mathrm{d}y.}
+
+\p{Substitute #{y = -\frac{1}{K^2}\sin^2\left(\frac\theta2\right)}, #{\mathrm{d}y = -\frac{1}{K^2}\sin\left(\frac\theta2\right)\cos\left(\frac\theta2\right)\mathrm{d}\theta}:}
+
+##{x = \pm\int (-1)\frac{1}{K^2}\frac{\sin^2(\theta /2)\cos(\theta /2)}{\sqrt{1 - \sin^2(\theta /2)}} \, \mathrm{d}\theta = \mp\frac{1}{2K^2}\int (1 - \cos\theta) \, \mathrm{d}\theta = \mp\frac{1}{2K^2}(\theta - \sin\theta) + c.}
+
+\p{The initial point #{(0, 0)} gives #{\theta_0 = 0}, #{c = 0}. Take the positive root.
+So}
+
+##{x = \frac{\theta - \sin\theta}{2K^2}, \qquad y = -\frac{1}{K^2}\sin^2\frac\theta2.}
+
+\p{This is the parametrised form of a \em{cycloid}: the curve traced by a point on the rim of a wheel as the wheel rolls along a straight line.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}, scale=0.8]
+\draw[->] (-1.2,0) -- (7,0);
+\draw[->] (0,-2.4) -- (0,0.6);
+\draw (0,-1) circle (1);
+\draw[dashed] (1.6,-1) circle (1);
+\draw[dashed] (3.14,-1) circle (1);
+\draw[thick, gray, domain=0:6.283, samples=60] plot ({\x - sin(\x r)}, {-(1 - cos(\x r))});
+\fill (0,0) circle (2pt);
+\end{tikzpicture}}
+
+\p{Brachistochrone #{=} cycloid (Bernoulli, 1697).}

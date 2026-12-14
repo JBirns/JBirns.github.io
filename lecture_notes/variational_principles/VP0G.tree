@@ -1,0 +1,9 @@
+\title{Geodesics on #{\mathbb{R}^2}}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+##{F[y] = \int_\alpha^\beta \sqrt{\mathrm{d}x^2 + \mathrm{d}y^2} = \int_\alpha^\beta \underbrace{\sqrt{1 + (y')^2}}_{f(y')} \, \mathrm{d}x.}
+
+\p{Here #{\frac{\partial f}{\partial y} = 0}, so #{\frac{\partial f}{\partial y'} = \frac{y'}{\sqrt{1 + (y')^2}} = \text{const}}. So #{y' = \text{const} = m}, and #{y = mx + c}, the equation of a straight line segment.}

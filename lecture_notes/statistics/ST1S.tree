@@ -1,0 +1,34 @@
+\title{A one-sided UMP test}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1, \dots, X_n \overset{\text{IID}}{\sim} N(\mu, \sigma_0^2)} with #{\sigma_0^2} known. We wish to test #{H_0 : \mu \le \mu_0} against #{H_1 : \mu > \mu_0}, for some fixed #{\mu_0}. We just studied the simple hypotheses #{H_0' : \mu = \mu_0}, #{H_1' : \mu = \mu_1} (#{\mu_1 > \mu_0}). The LRT was}
+
+##{C = \left\lbrace  x : z = \frac{\sqrt n(\bar x - \mu_0)}{\sigma_0} > z_\alpha \right\rbrace .}
+
+\p{\em{Claim:} the same test #{C} is UMP for #{H_0} against #{H_1}. The power function for #{C} is}
+
+##{\begin{aligned}
+W(\mu) = \mathbb{P}_\mu(X \in C) &= \mathbb{P}_\mu\left( \frac{\sqrt n(\bar X - \mu_0)}{\sigma_0} > z_\alpha \right) \\
+&= \mathbb{P}_\mu\left( \underbrace{\frac{\sqrt n(\bar X - \mu)}{\sigma_0}}_{N(0, 1) \text{ under } \mathbb{P}_\mu} > z_\alpha + \frac{\sqrt n(\mu_0 - \mu)}{\sigma_0} \right) \\
+&= 1 - \Phi\left( z_\alpha + \sqrt n \frac{\mu_0 - \mu}{\sigma_0} \right).
+\end{aligned}}
+
+\p{This is monotone increasing in #{\mu \in (-\infty, \infty)}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw[->] (-3.5,0) -- (3.5,0) node[right] {$\mu$};
+\draw[->] (0,0) -- (0,2.2);
+\draw[thick, domain=-3.3:3.3, samples=60] plot (\x, {1.8/(1+exp(-3*(\x+0.6)))});
+\draw[dashed] (-0.2,0.32) -- (0,0.32) node[left, shift={(-0.2,0)}] {$\alpha$};
+\node[below] at (0,0) {$\mu_0$};
+\node at (3.3,2) {$W(\mu)$};
+\draw[blue, <-] (-3.3,-0.5) -- node[below] {$\Theta_0$} (0,-0.5);
+\draw[red, ->] (0,-0.5) -- node[below] {$\Theta_1$} (3.3,-0.5);
+\end{tikzpicture}}
+
+\p{The test #{C} has size #{\alpha}, as #{\sup_{\mu \in \Theta_0} W(\mu) = W(\mu_0) = \alpha}. It remains to show that if #{C^*} is another test of size #{\le \alpha} with power function #{W^*}, then #{W(\mu_1) \ge W^*(\mu_1)} for all #{\mu_1 > \mu_0}.}
+
+\p{Main observation: the critical region for this test only depends on #{\mu_0}, and #{C} is the LRT for the simple hypotheses #{H_0' : \mu = \mu_0}, #{H_1' : \mu = \mu_1}. Any test #{C^*} of #{H_0} against #{H_1} of size #{\le \alpha} also has size #{\le \alpha} for #{H_0'} against #{H_1'}, since #{W^*(\mu_0) \le \sup_{\mu \in \Theta_0} W^*(\mu) \le \alpha}. Hence, by the Neyman–Pearson lemma, #{W(\mu_1) \ge W^*(\mu_1)}. As we can apply this argument for any #{\mu_1 > \mu_0}, we have #{W^*(\mu_1) \le W(\mu_1)} for all #{\mu_1 > \mu_0}.}

@@ -1,0 +1,21 @@
+\title{Monotonicity of the gradient}
+\taxon{Proposition}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{If #{f} is convex and differentiable, then}
+
+##{(\nabla f(\mathbf{y}) - \nabla f(\mathbf{x})) \cdot (\mathbf{y} - \mathbf{x}) \ge 0. 
+ \qquad (5.3)}
+
+\p{(For #{n = 1} this says #{f'} is monotonically increasing.) Conversely, (5.3) implies that #{f} is convex.}
+
+\proof{
+\p{Using (5.2) twice,}
+
+##{\begin{aligned}
+(\mathbf{y} - \mathbf{x}) \cdot (\nabla f(\mathbf{y}) - \nabla f(\mathbf{x})) &\ge f(\mathbf{x}) - f(\mathbf{y}) - (\mathbf{x} - \mathbf{y}) \cdot \nabla f(\mathbf{y}) \\
+&\ge \bigl(f(\mathbf{y}) + (\mathbf{x} - \mathbf{y}) \cdot \nabla f(\mathbf{y})\bigr) - f(\mathbf{y}) - (\mathbf{x} - \mathbf{y}) \cdot \nabla f(\mathbf{y}) = 0.
+\end{aligned}}
+}

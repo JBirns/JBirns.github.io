@@ -1,0 +1,24 @@
+\title{Geodesics}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{Find the shortest path #{\gamma} between two points #{A} and #{B} on a surface #{\Sigma}. Take #{\Sigma = \mathbb{R}^2}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw[->] (-0.3,0) -- (3.6,0) node[right] {$x$};
+\draw[->] (0,-0.3) -- (0,2.2) node[above] {$y$};
+\fill (0.6,0.7) circle (1.5pt);
+\fill (3,1.7) circle (1.5pt);
+\draw[dotted] (0,0.7) node[left] {$y_1$} -- (0.6,0.7) -- (0.6,0) node[below] {$x_1$};
+\draw[dotted] (0,1.7) node[left] {$y_2$} -- (3,1.7) -- (3,0) node[below] {$x_2$};
+\draw[thick] (0.6,0.7) .. controls (1.6,0.3) and (1.8,1.7) .. (3,1.7);
+\draw[gray] (0.6,0.7) -- (3,1.7);
+\end{tikzpicture}}
+
+\p{The distance along #{\gamma} is}
+
+##{D[y] = \int_A^B \mathrm{d}l = \int_{x_1}^{x_2} \sqrt{1 + (y')^2} \, \mathrm{d}x.}
+
+\p{We seek to minimise #{D} by varying the path #{\gamma} between the points.}

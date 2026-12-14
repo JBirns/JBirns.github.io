@@ -1,0 +1,36 @@
+\title{Projections of an isotropic normal vector}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{X} is MVN, #{X \sim N(0, \sigma^2 I)}, and #{P} is an orthogonal projection, then}
+
+\ol{
+\li{#{PX \sim N(0, \sigma^2 P)}, #{(I - P)X \sim N(0, \sigma^2(I - P))}, and #{PX, (I - P)X} are independent;}
+\li{#{\dfrac{\Vert PX\Vert ^2}{\sigma^2} \sim \chi^2_{\operatorname{rank}(P)}}.}
+}
+
+\proof{
+\p{The vector #{\begin{pmatrix} P \\ I - P \end{pmatrix} X} is MVN because it is a linear function of #{X}. The distribution is specified by the mean and variance:}
+
+##{\mathbb{E}\begin{pmatrix} PX \\ (I - P)X \end{pmatrix} = \begin{pmatrix} P \\ I - P \end{pmatrix} \mathbb{E}[X] = 0,}
+
+##{\begin{aligned}
+\operatorname{Var}\begin{pmatrix} PX \\ (I - P)X \end{pmatrix} &= \begin{pmatrix} P \\ I - P \end{pmatrix} \sigma^2 I \begin{pmatrix} P \\ I - P \end{pmatrix}^T \\
+&= \sigma^2 \begin{pmatrix} P & P(I - P) \\ (I - P)P & I - P \end{pmatrix} \\
+&= \sigma^2 \begin{pmatrix} P & 0 \\ 0 & I - P \end{pmatrix}.
+\end{aligned}}
+
+\p{Let #{Z \sim N(0, \sigma^2 P)} and #{Z' \sim N(0, \sigma^2(I - P))} be independent. Then #{\begin{pmatrix} Z \\ Z' \end{pmatrix} \sim N\left(0, \sigma^2 \begin{pmatrix} P & 0 \\ 0 & I - P \end{pmatrix}\right)}. So #{\begin{pmatrix} PX \\ (I - P)X \end{pmatrix} \overset{d}{=} \begin{pmatrix} Z \\ Z' \end{pmatrix}}, hence #{PX} and #{(I - P)X} are independent. This proves (1).}
+
+\p{For (2), write #{P = UU^T} as in \ref{ST2B}. Then}
+
+##{\begin{aligned}
+\frac{\Vert PX\Vert ^2}{\sigma^2} &= \frac{(PX)^TPX}{\sigma^2} = \frac{X^T(UU^T)^TUU^TX}{\sigma^2} \\
+&= \frac{X^TUU^TX}{\sigma^2} = \frac{\Vert U^TX\Vert ^2}{\sigma^2} \\
+&= \sum_{i=1}^{\operatorname{rank}(P)} \frac{(U^TX)_i^2}{\sigma^2}.
+\end{aligned}}
+
+\p{But #{U^TX \sim N(0, \sigma^2 I)}, as #{\operatorname{Var}(U^TX) = U^T\operatorname{Var}(X)U = \sigma^2 U^TU = \sigma^2 I}. Therefore #{(U^TX)_i}, #{i = 1, \dots, \operatorname{rank}(P)}, are IID #{N(0, \sigma^2)}, so #{\frac{(U^TX)_i}{\sigma} \overset{\text{IID}}{\sim} N(0, 1)}. Hence #{\frac{\Vert PX\Vert ^2}{\sigma^2}} is the sum of #{\operatorname{rank}(P)} squared independent #{N(0, 1)} variables, i.e. #{\chi^2_{\operatorname{rank}(P)}}.}
+}

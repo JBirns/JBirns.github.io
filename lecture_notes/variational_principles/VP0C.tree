@@ -1,0 +1,35 @@
+\title{Fundamental lemma of the calculus of variations}
+\taxon{Lemma}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{g : [\alpha, \beta] \to \mathbb{R}} is continuous on #{[\alpha, \beta]} and}
+
+##{\int_\alpha^\beta g(x)\eta(x) \, \mathrm{d}x = 0}
+
+\p{for all #{\eta} continuous on #{[\alpha, \beta]} with #{\eta(\alpha) = \eta(\beta) = 0}. Then #{g = 0} on #{[\alpha, \beta]}.}
+
+\proof{
+\p{Suppose for contradiction that there exists #{\bar x \in (\alpha, \beta)} such that #{g(\bar x) \ne 0}; WLOG #{g(\bar x) > 0}. Then by continuity there is an interval #{[x_1, x_2] \subset (\alpha, \beta)} such that #{g(x) > c > 0} on #{[x_1, x_2]} for some #{c}. Take}
+
+##{\eta(x) = \begin{cases} (x - x_1)(x_2 - x) & \text{if } x \in [x_1, x_2], \\ 0 & \text{if } x \notin [x_1, x_2]. \end{cases} 
+ \qquad (2.2)}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[every node/.style={font=\small}]
+\draw (0,0) -- (5,0);
+\fill[gray!30] (1.5,0) -- plot[domain=1.5:3.5, samples=30] (\x, {0.8*(\x-1.5)*(3.5-\x)}) -- cycle;
+\draw[thick, domain=1.5:3.5, samples=30] plot (\x, {0.8*(\x-1.5)*(3.5-\x)});
+\foreach \q in {0,1.5,3.5,5} \fill (\q,0) circle (1.5pt);
+\node[below] at (0,0) {$\alpha$};
+\node[below] at (1.5,0) {$x_1$};
+\node[below] at (3.5,0) {$x_2$};
+\node[below] at (5,0) {$\beta$};
+\end{tikzpicture}}
+
+\p{Then}
+
+##{\int_\alpha^\beta g(x)\eta(x) \, \mathrm{d}x > c\int_{x_1}^{x_2} (x - x_1)(x_2 - x) \, \mathrm{d}x > 0,}
+
+\p{a contradiction.}
+}

@@ -1,0 +1,14 @@
+\title{Convex function}
+\taxon{Definition}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{A function #{f : \mathbb{R}^n \to \mathbb{R}} is \em{convex} if}
+
+\ol{
+\li{the domain of #{f} is a convex set, and}
+\li{#{f((1 - t)\mathbf{x} + t\mathbf{y}) \le (1 - t)f(\mathbf{x}) + tf(\mathbf{y})} for all #{\mathbf{x}, \mathbf{y}} in the domain and #{0 \le t \le 1}. (5.1)}
+}
+
+\p{That is, #{f} is convex if its graph lies below or on its chords.}

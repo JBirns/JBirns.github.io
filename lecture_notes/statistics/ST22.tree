@@ -1,0 +1,16 @@
+\title{Duality between tests and confidence sets}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{\p{Suppose that for each #{\theta_0 \in \Theta} there is a test of #{H_0 : \theta = \theta_0} of size #{\alpha} with acceptance region #{A(\theta_0)}. Then the set}
+##{I(X) = \lbrace \theta : X \in A(\theta)\rbrace}
+\p{is a #{100(1 - \alpha)\%} confidence set. (Here #{X} is random and #{\theta} is fixed.)}}
+\li{Suppose #{I(X)} is a #{100(1 - \alpha)\%} confidence set for #{\theta}. Then #{A(\theta_0) = \lbrace x : \theta_0 \in I(x)\rbrace } is the acceptance region of a size #{\alpha} test for #{H_0 : \theta = \theta_0}.}
+}
+
+\proof{
+\p{In each part of the theorem, #{\theta_0 \in I(X) \iff X \in A(\theta_0)}. For (1), we want to show #{\mathbb{P}_{\theta_0}(I(X) \ni \theta_0) = 1 - \alpha}; this equals #{\mathbb{P}_{\theta_0}(X \in A(\theta_0)) = 1 - \alpha}. For (2), we want to show #{\mathbb{P}_{\theta_0}(X \notin A(\theta_0)) = \alpha}; this equals #{\mathbb{P}_{\theta_0}(I(X) \not\ni \theta_0) = \alpha}.}
+}

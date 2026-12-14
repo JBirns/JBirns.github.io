@@ -1,0 +1,11 @@
+\title{A strictly convex function of two variables}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f(x, y) = \frac{1}{xy}}, #{x, y > 0}. Then}
+
+##{H = \frac{1}{xy}\begin{pmatrix} 2/x^2 & 1/xy \\ 1/xy & 2/y^2 \end{pmatrix}, \qquad \det(H) = \frac{3}{x^4y^4} > 0, \qquad \operatorname{Tr}(H) > 0.}
+
+\p{So #{f} is strictly convex.}

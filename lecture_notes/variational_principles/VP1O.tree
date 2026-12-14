@@ -1,0 +1,27 @@
+\title{Jacobi condition on a short interval}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{Take}
+
+##{F[y] = \frac12\int_\alpha^\beta \bigl[(y')^2 - y^2\bigr] \, \mathrm{d}x.}
+
+\p{With #{y \mapsto y + \varepsilon\eta}, #{\delta^2 F[y] = \frac12\int_\alpha^\beta [(\eta')^2 - \eta^2] \, \mathrm{d}x}, so #{P = 1}, #{Q = -1}. Then (8.4) is #{u'' + u = 0}, with general solution #{u = A\sin x - B\cos x}. We want #{u} to be non-zero on #{[\alpha, \beta]}, i.e. #{\tan(x) \ne B/A}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}, xscale=0.9, yscale=0.6]
+\draw[->] (-1.6,0) -- (8.2,0) node[right] {$x$};
+\draw (0,-2.6) -- (0,2.6);
+\draw[thick, domain=-1.2:1.2, samples=40] plot (\x, {tan(\x r)});
+\draw[thick, domain=1.94:4.34, samples=40] plot (\x, {tan(\x r)});
+\draw[thick, domain=5.08:7.48, samples=40] plot (\x, {tan(\x r)});
+\draw[dashed] (1.5708,-2.6) -- (1.5708,2.6);
+\draw[dashed] (4.7124,-2.6) -- (4.7124,2.6);
+\node[below right] at (1.5708,0) {$\frac\pi2$};
+\node[below right] at (4.7124,0) {$\frac{3\pi}{2}$};
+\draw[dashed] (-1.6,1.2) -- (8,1.2);
+\node[left] at (-1.6,1.2) {$B/A$};
+\end{tikzpicture}}
+
+\p{It is possible to avoid #{B/A} on an interval of size smaller than #{\pi}. So if #{|\beta - \alpha| < \pi}, we can have a positive second variation, #{\delta^2 F[y] > 0}.}

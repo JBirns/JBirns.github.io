@@ -27,7 +27,9 @@ trees = ["trees",
     "lecture_notes/grm",
     "lecture_notes/markov",
     "trees/research/PHW",
-    "lecture_notes/electromagnetism"
+    "lecture_notes/electromagnetism",
+    "lecture_notes/statistics",
+    "lecture_notes/variational_principles"
 ]
 
 # Folders whose files (images, PDFs, ...) are copied to the site as-is.

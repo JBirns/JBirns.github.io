@@ -1,0 +1,7 @@
+\title{Orthogonal projection}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We say #{P \in \mathbb{R}^{n \times n}} is an \em{orthogonal projection} if it is idempotent, #{PP = P}, and symmetric, #{P^T = P}.}

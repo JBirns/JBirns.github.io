@@ -1,0 +1,7 @@
+\title{Fitted values and residuals}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{fitted values} are #{\hat Y = X\hat\beta = X(X^TX)^{-1}X^TY = PY}, where #{P = X(X^TX)^{-1}X^T} is the “hat matrix”. The \em{residuals} are #{Y - \hat Y = (I - P)Y}.}

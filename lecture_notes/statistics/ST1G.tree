@@ -1,0 +1,203 @@
+\title{Hypothesis testing}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{\strong{Simple hypotheses}}
+
+\p{A \em{hypothesis} is some assumption about the distribution of the data #{X}. Scientific questions are phrased as a choice between a \em{null hypothesis} #{H_0} (base case, simple model, no effect) and an \em{alternative hypothesis} #{H_1} (complex model, interesting case, positive or negative effect).}
+
+\transclude{ST1H}
+
+\transclude{ST1I}
+
+\transclude{ST1J}
+
+\p{There is a trade-off between minimising the size and maximising the power. Usually we fix an acceptable size (e.g. #{\alpha = 1\%}), then pick the test of size #{\alpha} which maximises the power.}
+
+\transclude{ST1K}
+
+\transclude{ST1L}
+
+\transclude{ST1M}
+
+\transclude{ST1N}
+
+\p{\strong{#{p}-values}}
+
+\transclude{ST1O}
+
+\transclude{ST1P}
+
+\transclude{ST1Q}
+
+\p{\strong{Composite hypotheses}}
+
+\p{Let #{X \sim f_X(\cdot \mid \theta)}, #{\theta \in \Theta}, with #{H_0 : \theta \in \Theta_0 \subset \Theta} and #{H_1 : \theta \in \Theta_1 \subset \Theta}. The type I and II error probabilities depend on the value of #{\theta} within #{\Theta_0} or #{\Theta_1} respectively. Let #{C} be some critical region.}
+
+\transclude{ST1R}
+
+\p{Note: UMP tests need not exist. But in some simple cases the LRT is UMP.}
+
+\transclude{ST1S}
+
+\p{\strong{Generalised likelihood ratio tests}}
+
+\p{Let #{X \sim f_X(\cdot \mid \theta)}, with #{H_0 : \theta \in \Theta_0} and #{H_1 : \theta \in \Theta_1}. The \em{generalised likelihood ratio statistic} is}
+
+##{\Lambda_X(H_0; H_1) = \frac{\sup_{\theta \in \Theta_1} f_X(x \mid \theta)}{\sup_{\theta \in \Theta_0} f_X(x \mid \theta)}.}
+
+\p{Large values of #{\Lambda_X} indicate a larger departure from #{H_0}.}
+
+\transclude{ST1T}
+
+\p{In general, we can approximate the distribution of #{2\log\Lambda_X} with a #{\chi^2} distribution when #{n} is large.}
+
+\p{\strong{Wilks’ theorem}}
+
+\p{Suppose #{\theta} is #{k}-dimensional, #{\theta = (\theta_1, \dots, \theta_k)}. The \em{dimension} of a hypothesis #{H_0 : \theta \in \Theta_0} is the number of “free parameters” in #{\Theta_0}. For example:}
+
+\ol{
+\li{#{\Theta_0 = \lbrace \theta \in \mathbb{R}^k : \theta_1 = \theta_2 = \dots = \theta_p = 0\rbrace } for some #{p < k}. Here #{\dim(\Theta_0) = k - p}.}
+\li{Let #{A \in \mathbb{R}^{p \times k}}, #{b \in \mathbb{R}^p}, #{p < k}, and #{\Theta_0 = \lbrace \theta \in \mathbb{R}^k : A\theta = b\rbrace }. Then #{\dim(\Theta_0) = k - p} if the rows of #{A} are linearly independent (#{\Theta_0} is a hyperplane).}
+\li{#{\Theta_0 = \lbrace \theta \in \mathbb{R}^k : \theta_i = f_i(\phi), \phi \in \mathbb{R}^p\rbrace }. Here #{\phi} are the free parameters, and the #{f_i} need not be linear. Under regularity conditions, #{\dim(\Theta_0) = p}.}
+}
+
+\transclude{ST1U}
+
+\p{How do we use this? If we reject #{H_0} when #{2\log\Lambda_X \ge \chi^2_p(\alpha)}, then when #{n} is large, the size of the test is #{\approx \alpha}.}
+
+\transclude{ST1V}
+
+\p{\strong{Tests of goodness-of-fit}}
+
+\p{Let #{X_1, \dots, X_n} be IID samples from a distribution on #{\lbrace 1, \dots, k\rbrace }. Let #{p_i = \mathbb{P}(X_1 = i)}, and let #{N_i} be the number of observations equal to #{i}. So #{\sum_{i=1}^k p_i = 1} and #{\sum_{i=1}^k N_i = n}. The goodness-of-fit test has #{H_0 : p = \tilde p} for some fixed distribution #{\tilde p} on #{\lbrace 1, \dots, k\rbrace }, and #{H_1 : p} is any distribution, i.e. #{\sum p_i = 1}, #{p_i \ge 0}.}
+
+\transclude{ST1W}
+
+\p{It’s common to write}
+
+##{2\log\Lambda_X = 2\sum_i o_i \log\left( \frac{o_i}{e_i} \right),}
+
+\p{where #{o_i = N_i} is the “observed number of type #{i}” and #{e_i = n\tilde p_i} is the “expected number of type #{i} under the null”.}
+
+\p{\strong{Pearson’s statistic}}
+
+\p{Let #{\delta_i = o_i - e_i}. Then, using #{\log(1 + \frac{\delta_i}{e_i}) = \frac{\delta_i}{e_i} - \frac{\delta_i^2}{2e_i^2} + O\bigl(\frac{\delta_i^3}{e_i^3}\bigr)},}
+
+##{\begin{aligned}
+2\log\Lambda_X &= 2\sum_i (e_i + \delta_i)\log\left(1 + \frac{\delta_i}{e_i}\right) \approx 2\sum_i \left( \delta_i + \frac{\delta_i^2}{e_i} - \frac{\delta_i^2}{2e_i} \right) \\
+&= \sum_i \frac{\delta_i^2}{e_i} = \sum_i \frac{(o_i - e_i)^2}{e_i},
+\end{aligned}}
+
+\p{since #{\sum_i \delta_i = \sum_i (o_i - e_i) = n - n = 0}. This is called \em{Pearson’s statistic}. It is also referred to a #{\chi^2_{k-1}} distribution when #{n} is large.}
+
+\transclude{ST1X}
+
+\p{\strong{Goodness-of-fit test for a composite null}}
+
+\p{Now let #{H_0 : p_i = p_i(\theta)} for some parameter #{\theta}, and #{H_1 : p} is any distribution on #{\lbrace 1, \dots, k\rbrace }. Then}
+
+##{2\log\Lambda = 2\Bigl( \sup_{p : \sum p_i = 1} \ell(p) - \sup_\theta \ell(p(\theta)) \Bigr) = 2(\ell(\hat p) - \ell(p(\hat\theta))),}
+
+\p{where #{\hat p} is the mle in #{H_1} and #{\hat\theta} is the mle in #{H_0}. We found #{\hat p_i = \frac{N_i}{n}}, and #{\hat\theta} would need to be computed for the null model in question. Then}
+
+##{2\log\Lambda = 2\sum_i N_i \log\left( \frac{N_i}{np_i(\hat\theta)} \right) = 2\sum_i o_i \log\left( \frac{o_i}{e_i} \right),}
+
+\p{where #{o_i = N_i} is the observed number of type #{i} and #{e_i = np_i(\hat\theta)} is the expected number of type #{i} under #{H_0}. We can define a Pearson statistic #{\sum_i \frac{(o_i - e_i)^2}{e_i}} using the same argument as before. Each statistic can be referred to #{\chi^2_d} when #{n} is large, by Wilks’ theorem, where}
+
+##{d = \dim(\Theta_1) - \dim(\Theta_0) = k - 1 - \dim(\Theta_0).}
+
+\transclude{ST1Y}
+
+\p{\strong{Testing independence in contingency tables}}
+
+\p{Let #{(X_1, Y_1), \dots, (X_n, Y_n)} be IID, with #{X_i} taking values in #{\lbrace 1, \dots, r\rbrace } and #{Y_i} taking values in #{\lbrace 1, \dots, c\rbrace }. The entries in the \em{contingency table} are}
+
+##{N_{ij} = \#\lbrace \ell : 1 \le \ell \le n, (X_\ell, Y_\ell) = (i, j)\rbrace ,}
+
+\p{the number of samples of type #{(i, j)}.}
+
+\p{For example, for covid-19 deaths, #{X_i} is the age group of the #{i}th death and #{Y_i} is the week on which it fell. Question: are deaths decreasing faster for the older age group that had been vaccinated?}
+
+\p{\em{Probability model.} We’ll assume #{n} is fixed. A sample #{(X_\ell, Y_\ell)} has probability #{p_{ij}} of falling in the #{(i, j)} entry of the table, so}
+
+##{(N_{11}, \dots, N_{1c}, N_{21}, \dots, N_{2c}, \dots, N_{rc}) \sim \operatorname{Multinomial}(n; p_{11}, \dots, p_{1c}, \dots, p_{rc}).}
+
+\p{(Fixing #{n} may not be natural; we’ll consider other models later.)}
+
+\p{\em{Null hypothesis:} the week of death is independent of age, i.e. #{X_i} is independent of #{Y_i} for each sample. Let #{p_{i+} = \sum_{j=1}^c p_{ij}} and #{p_{+j} = \sum_{i=1}^r p_{ij}}. Then}
+
+##{H_0 : p_{ij} = p_{i+} p_{+j} \qquad [\mathbb{P}(X_\ell = i, Y_\ell = j) = \mathbb{P}(X_\ell = i)\mathbb{P}(Y_\ell = j)].}
+
+\p{#{H_1}: #{(p_{ij})} is unconstrained except for #{p_{ij} \ge 0}, #{\sum_{i,j} p_{ij} = 1}. The generalised LRT is}
+
+##{2\log\Lambda = 2\sum_{i,j} o_{ij} \log\left( \frac{o_{ij}}{e_{ij}} \right), \qquad o_{ij} = N_{ij}, \quad e_{ij} = n\hat p_{ij},}
+
+\p{where #{\hat p} is the mle under the independence model #{H_0}. Using Lagrange multipliers we can find}
+
+##{\hat p_{ij} = \hat p_{i+} \hat p_{+j}, \qquad \hat p_{i+} = \frac{N_{i+}}{n}, \quad \hat p_{+j} = \frac{N_{+j}}{n}, \qquad N_{i+} = \sum_j N_{ij}, \quad N_{+j} = \sum_i N_{ij}.}
+
+\p{So}
+
+##{2\log\Lambda = 2\sum_{i=1}^r \sum_{j=1}^c N_{ij} \log\frac{N_{ij}}{n\hat p_{i+}\hat p_{+j}} \approx \sum_{i,j} \frac{(o_{ij} - e_{ij})^2}{e_{ij}}.}
+
+\p{By Wilks’ theorem, the asymptotic distribution of these statistics is #{\chi^2_d} with}
+
+##{d = \dim(\Theta_1) - \dim(\Theta_0) = (rc - 1) - \bigl((r - 1) + (c - 1)\bigr) = (r - 1)(c - 1),}
+
+\p{where #{r - 1} and #{c - 1} are the degrees of freedom in #{(p_{1+}, \dots, p_{r+})} and #{(p_{+1}, \dots, p_{+c})} respectively.}
+
+\transclude{ST1Z}
+
+\p{\strong{Tests of homogeneity}}
+
+\p{Instead of assuming #{\sum_{i,j} N_{ij}} is fixed, we assume the row totals are fixed.}
+
+\transclude{ST20}
+
+\p{The null of homogeneity is that the probability of each outcome is the same in each treatment group. Model:}
+
+##{(N_{i1}, \dots, N_{ic}) \sim \operatorname{Multinomial}(n_{i+}; p_{i1}, \dots, p_{ic}), \quad \text{independent for } i = 1, \dots, r,}
+
+\p{where the #{n_{i+}} are fixed. The parameters satisfy #{\sum_j p_{ij} = 1} for all #{i}, and}
+
+##{\begin{gathered}
+H_0 : p_{1j} = p_{2j} = \dots = p_{rj} \quad \forall j = 1, \dots, c, \\
+H_1 : (p_{i1}, \dots, p_{ic}) \text{ is a probability distribution for all } i.
+\end{gathered}}
+
+\p{The likelihood is}
+
+##{L(p) = \prod_{i=1}^r \frac{n_{i+}!}{N_{i1}! \cdots N_{ic}!} p_{i1}^{N_{i1}} \cdots p_{ic}^{N_{ic}}, \qquad \ell(p) = \text{const} + \sum_{i,j} N_{ij} \log p_{ij}.}
+
+\p{To find #{2\log\Lambda} we need to maximise #{\ell(p)} over #{H_0} and #{H_1}.}
+
+\ul{
+\li{#{H_1}: using Lagrange multipliers with the constraints #{\sum_j p_{ij} = 1} for all #{i}, the mle is #{\hat p_{ij} = \frac{N_{ij}}{n_{i+}}}.}
+\li{#{H_0}: let #{p_j = p_{1j} = \dots = p_{rj}}, so #{\ell(p) = \text{const} + \sum_{j=1}^c N_{+j} \log p_j}. By Lagrange multipliers, the mle is #{\hat p_j = \frac{N_{+j}}{n_{++}}}, where #{n_{++} = \sum_i n_{i+}}.}
+}
+
+\p{Thus}
+
+##{2\log\Lambda = 2\sum_{i,j} N_{ij} \log\left( \frac{N_{ij}}{n_{i+} N_{+j}/n_{++}} \right).}
+
+\p{This is exactly the same statistic as #{2\log\Lambda} for the independence test. Let #{o_{ij} = N_{ij}} and #{e_{ij} = n_{i+}\hat p_j = n_{i+}\frac{N_{+j}}{n_{++}}}. Then}
+
+##{2\log\Lambda = 2\sum_{i,j} o_{ij} \log\left( \frac{o_{ij}}{e_{ij}} \right) \approx \sum_{i,j} \frac{(o_{ij} - e_{ij})^2}{e_{ij}},}
+
+\p{which is also the same as Pearson’s statistic for the independence test. By Wilks’ theorem, #{2\log\Lambda} is approximately #{\chi^2_d} with}
+
+##{d = \dim(\Theta_1) - \dim(\Theta_0) = (c - 1)r - (c - 1) = (c - 1)(r - 1).}
+
+\p{The asymptotic distribution of #{2\log\Lambda} is also the same as in the independence test. So testing independence or homogeneity with size #{\alpha} always has the same conclusion.}
+
+\p{\strong{Relationship between tests and confidence sets}}
+
+\transclude{ST21}
+
+\p{Let #{X \sim f_X(\cdot \mid \theta)} for some #{\theta \in \Theta}.}
+
+\transclude{ST22}
+
+\transclude{ST23}

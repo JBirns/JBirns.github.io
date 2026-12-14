@@ -1,0 +1,18 @@
+\title{Critical region, errors, size and power}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A test of #{H_0} is defined by a \em{critical region} #{C \subseteq \mathcal{X}} (the space where the data takes values). When #{X \in C} we “reject” #{H_0}, and when #{X \notin C} we “fail to reject” or “find no evidence against” #{H_0}.}
+
+\ul{
+\li{\em{Type I error}: we reject #{H_0} when #{H_0} is true.}
+\li{\em{Type II error}: we fail to reject #{H_0} when #{H_0} is false.}
+}
+
+\p{When #{H_0} and #{H_1} are simple, we define}
+
+##{\alpha = \mathbb{P}_{H_0}(H_0 \text{ is rejected}) = \mathbb{P}_{H_0}(X \in C), \qquad \beta = \mathbb{P}_{H_1}(H_0 \text{ is not rejected}) = \mathbb{P}_{H_1}(X \notin C),}
+
+\p{the probabilities of type I and type II error. #{\alpha} is the \em{size} of the test and #{1 - \beta} is the \em{power} of the test.}

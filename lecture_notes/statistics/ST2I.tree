@@ -1,0 +1,11 @@
+\title{Least squares estimator}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{least squares estimator} #{\hat\beta} minimises the residual sum of squares}
+
+##{S(\beta) = \Vert Y - X\beta\Vert ^2 = \sum_{i=1}^n (Y_i - x_i^T\beta)^2,}
+
+\p{where #{Y_i} is the observed response and #{x_i^T\beta = \mathbb{E}Y_i} in the model with parameter #{\beta}.}

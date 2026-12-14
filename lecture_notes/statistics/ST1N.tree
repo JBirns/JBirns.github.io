@@ -1,0 +1,19 @@
+\title{The #{z}-test}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1, \dots, X_n \overset{\text{IID}}{\sim} N(\mu, \sigma_0^2)} with #{\sigma_0^2} known. We want the best size #{\alpha} test for #{H_0 : \mu = \mu_0} against #{H_1 : \mu = \mu_1}, for some fixed #{\mu_1 > \mu_0}. We have}
+
+##{\Lambda(H_0; H_1) = \frac{(2\pi\sigma_0^2)^{-n/2} \exp\bigl(-\frac{1}{2\sigma_0^2} \sum (X_i - \mu_1)^2\bigr)}{(2\pi\sigma_0^2)^{-n/2} \exp\bigl(-\frac{1}{2\sigma_0^2} \sum (X_i - \mu_0)^2\bigr)} = \exp\left( \frac{\mu_1 - \mu_0}{\sigma_0^2} n\bar X + \frac{n(\mu_0^2 - \mu_1^2)}{2\sigma_0^2} \right),}
+
+\p{where #{\bar X} is the only part that depends on #{X}. #{\Lambda_X(H_0; H_1)} is monotone increasing in #{\bar X = \frac1n \sum X_i}. Hence, for any #{k}, there is a #{c} such that #{\Lambda(H_0; H_1) > k \iff \bar X > c}. Thus the LRT critical region is #{\lbrace x : \bar x > c\rbrace } for some constant #{c}. By the same logic, the LRT is of the form}
+
+##{\left\lbrace  \sqrt n \frac{\bar X - \mu_0}{\sigma_0} > c' \right\rbrace .}
+
+\p{We want to pick #{c'} such that #{\mathbb{P}_{H_0}\bigl(\sqrt n \frac{\bar X - \mu_0}{\sigma_0} > c'\bigr) = \alpha}. But #{\sqrt n \frac{\bar X - \mu_0}{\sigma_0} \sim N(0, 1)} under #{H_0} (this is a pivot). So we take #{c' = \Phi^{-1}(1 - \alpha) = z_\alpha}, giving the critical region}
+
+##{\left\lbrace  X : \frac{\sqrt n(\bar X - \mu_0)}{\sigma_0} > z_\alpha \right\rbrace .}
+
+\p{By the Neyman–Pearson lemma, this is the most powerful test of size #{\alpha}. This is the “#{z}-test”, because we use a #{Z} statistic #{Z = \sqrt n \frac{\bar X - \mu_0}{\sigma_0}} to define the critical region.}

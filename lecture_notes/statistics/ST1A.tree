@@ -1,0 +1,9 @@
+\title{Bayes estimator}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{Bayes estimator} #{\hat\theta^{(b)}} minimises}
+
+##{h(\delta) = \int_\Theta L(\theta, \delta) \pi(\theta \mid x) \, \mathrm{d}\theta.}

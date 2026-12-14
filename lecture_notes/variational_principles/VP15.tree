@@ -1,0 +1,15 @@
+\title{The square function is strictly convex}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f : \mathbb{R} \to \mathbb{R}}, #{f(x) = x^2}, with domain #{\mathbb{R}} (convex). Then}
+
+##{\begin{aligned}
+f((1 - t)x + ty) - (1 - t)f(x) - tf(y) &= [(1 - t)x + ty]^2 - (1 - t)x^2 - ty^2 \\
+&= -x^2(1 - t)t - ty^2(1 - t) + 2(1 - t)txy \\
+&= -(1 - t)t(x - y)^2 < 0
+\end{aligned}}
+
+\p{for all #{t \in (0, 1)} and #{x \ne y}. So #{f} is strictly convex.}

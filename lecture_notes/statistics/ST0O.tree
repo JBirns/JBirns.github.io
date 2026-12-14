@@ -1,0 +1,21 @@
+\title{Criterion for minimal sufficiency}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose that #{T(X)} is a statistic such that #{f_X(x \mid \theta)/f_X(y \mid \theta)} is constant as a function of #{\theta} if and only if #{T(x) = T(y)}. Then #{T} is minimal sufficient.}
+
+\proof{
+\p{For any value #{t} of #{T}, let #{z_t} be a representative from the equivalence class #{\lbrace x : T(x) = t\rbrace }. Then}
+
+##{f_X(x \mid \theta) = \underbrace{f_X(z_{T(x)} \mid \theta)}_{\text{call this } g(T(x), \theta)} \underbrace{\frac{f_X(x \mid \theta)}{f_X(z_{T(x)} \mid \theta)}}_{\text{call this } h(x)},}
+
+\p{where #{h(x)} does not depend on #{\theta} by the hypothesis, as #{x \overset{2}{\sim} z_{T(x)}}. By the factorisation criterion, #{T} is sufficient.}
+
+\p{To prove that #{T} is minimal, take any other sufficient statistic #{S}. We want to prove that #{S(x) = S(y) \implies T(x) = T(y)}. By the factorisation criterion, there are functions #{g_S, h_S} such that #{f_X(x \mid \theta) = g_S(S(x), \theta) h_S(x)}. Suppose #{S(x) = S(y)}. Then}
+
+##{\frac{f_X(x \mid \theta)}{f_X(y \mid \theta)} = \frac{g_S(S(x), \theta) h_S(x)}{g_S(S(y), \theta) h_S(y)} = \frac{h_S(x)}{h_S(y)},}
+
+\p{which doesn’t depend on #{\theta}. Hence #{x \overset{1}{\sim} y}. By hypothesis, #{x \overset{2}{\sim} y}, hence #{T(x) = T(y)}.}
+}

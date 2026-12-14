@@ -1,0 +1,11 @@
+\title{Extremising potential energy in two dimensions}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{Take #{n = 2} and}
+
+##{F[\phi] = \iint_{D \subset \mathbb{R}^2} \frac12(\phi_x^2 + \phi_y^2) \, \mathrm{d}x\,\mathrm{d}y.}
+
+\p{Then #{\frac{\partial f}{\partial\phi} = 0}, #{\frac{\partial f}{\partial\phi_x} = \phi_x}, #{\frac{\partial f}{\partial\phi_y} = \phi_y}, so (3.4) becomes #{\frac{\partial}{\partial x}(\phi_x) + \frac{\partial}{\partial y}(\phi_y) = 0}, or #{\phi_{xx} + \phi_{yy} = 0} (Laplace’s equation).}

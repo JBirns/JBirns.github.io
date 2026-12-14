@@ -1,0 +1,7 @@
+\title{Strong law of large numbers}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\mathbb{P}(\bar X_n \to \mu \text{ as } n \to \infty) = 1}.}

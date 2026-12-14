@@ -1,0 +1,13 @@
+\title{Wilks’ theorem}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{\Theta_0 \subseteq \Theta_1} (“nested hypotheses”) and #{\dim(\Theta_1) - \dim(\Theta_0) = p}. If #{X_1, \dots, X_n} are IID from #{f_X(\cdot \mid \theta)}, then as #{n \to \infty}, the limiting distribution of #{2\log\Lambda_X} under #{H_0} is #{\chi^2_p}. That is, for any #{\theta \in \Theta_0} and any #{\ell > 0},}
+
+##{\mathbb{P}_\theta(2\log\Lambda_X \le \ell) \xrightarrow{n \to \infty} \mathbb{P}(\Xi \le \ell), \qquad \Xi \sim \chi^2_p.}
+
+\proof{
+\p{See Part II Principles of Statistics.}
+}

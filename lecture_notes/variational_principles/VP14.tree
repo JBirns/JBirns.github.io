@@ -1,0 +1,11 @@
+\title{Concavity and strict convexity}
+\taxon{Remark}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{f} is \em{concave} if we replace #{\le} by #{\ge} in (5.1).}
+\li{#{f} is concave if and only if #{-f} is convex.}
+\li{#{f} is \em{strictly convex} if we replace #{\le} by #{<} in (5.1) (for #{\mathbf{x} \ne \mathbf{y}}, #{0 < t < 1}).}
+}

@@ -1,0 +1,11 @@
+\title{Affine maps preserve multivariate normality}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{X} is MVN then #{AX + b} is MVN.}
+
+\proof{
+\p{Say #{AX + b \in \mathbb{R}^m}, and take #{t \in \mathbb{R}^m}. Then #{t^T(AX + b) = (A^Tt)^TX + t^Tb}, where #{(A^Tt)^TX \sim N(\mu, \sigma^2)} for some #{\mu, \sigma^2} and #{t^Tb} is constant. So #{t^T(AX + b) \sim N(\mu + t^Tb, \sigma^2)}.}
+}

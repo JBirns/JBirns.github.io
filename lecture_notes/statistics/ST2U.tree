@@ -1,0 +1,11 @@
+\title{Equivalence of the #{t}-test and the #{F}-test}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{This test is equivalent to the #{F}-test with #{p_0 = 1}.}
+
+\proof{
+\p{Exercise.}
+}

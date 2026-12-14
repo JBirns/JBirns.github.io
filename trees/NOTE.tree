@@ -15,12 +15,3 @@
 \transclude{\camII}
 
 \transclude{\othernotes}
-
-\subtree{
-    \title{Courses for which I intend to create notes}
-    \ul{
-   %     \li{IB Electromagnetism}
-        \li{IB Statistics}
-        \li{IB Variational Principles}
-    }
-}

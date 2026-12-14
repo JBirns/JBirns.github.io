@@ -1,0 +1,7 @@
+\title{Randomised likelihood ratio tests}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A LRT of size #{\alpha} need not exist (try to think of an example). Even then, there is a “randomised LRT” with size #{\alpha}.}

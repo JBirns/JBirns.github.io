@@ -1,0 +1,7 @@
+\title{Fitted values and residuals as projections}
+\taxon{Corollary}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The fitted values are the projection of #{Y} onto #{\operatorname{col}(X)}. The residuals are the projection of #{Y} onto #{\operatorname{col}(X)^\perp}.}

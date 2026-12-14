@@ -1,0 +1,9 @@
+\title{Partial versus total derivatives}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f = x[(y')^2 - y^2]}. Then #{\partial_x f = (y')^2 - y^2}, #{\partial_y f = -2xy}, #{\partial_{y'} f = 2xy'}, and}
+
+##{\frac{\mathrm{d}f}{\mathrm{d}x} = (y')^2 - y^2 - 2xyy' + 2xy'y''.}

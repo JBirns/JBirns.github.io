@@ -1,0 +1,7 @@
+\title{Transforming confidence intervals}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{T : \mathbb{R} \to \mathbb{R}} is a monotone increasing function and #{(A(X), B(X))} is a #{100\gamma\%} confidence interval for #{\theta}, then #{(T(A(X)), T(B(X)))} is a #{100\gamma\%} confidence interval for #{T(\theta)}.}

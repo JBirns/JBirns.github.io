@@ -1,0 +1,11 @@
+\title{Straight lines are local length minimisers}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{For geodesics on #{\mathbb{R}^2}, #{f = \sqrt{1 + (y')^2}}, so #{Q = 0} and}
+
+##{P = \frac{\partial}{\partial y'}\left( \frac{y'}{\sqrt{1 + (y')^2}} \right) = \frac{1}{(1 + (y')^2)^{3/2}} > 0.}
+
+\p{If #{\eta' \equiv 0} then #{\eta \equiv 0} since #{\eta(\alpha) = 0}, so there is no variation. So for a genuine variation #{\eta' \not\equiv 0}, and #{\int P(\eta')^2 > 0}. Therefore straight lines are local length minimisers.}

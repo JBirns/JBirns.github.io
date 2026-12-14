@@ -1,0 +1,13 @@
+\title{Principle of least action}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{Let #{T} be the kinetic energy (e.g. #{m|\dot{\mathbf{x}}|^2/2}) and #{V} the potential energy (e.g. #{V = V(\mathbf{x})}), #{\mathbf{x} \in \mathbb{R}^3}. The \em{action} is}
+
+##{S[\gamma] = \int_{t_1}^{t_2} (T - V) \, \mathrm{d}t.}
+
+\p{“Action is minimised along paths of motion” (e.g. #{m\ddot{\mathbf{x}} = -\nabla V}).}
+
+\p{Leibniz’s take on this example: we live in “the best of all possible worlds” (\em{Théodicée}): science #{\to} theology (not this course…). Feynman’s take: “This is wrong. In quantum theory the motion takes place along all possible paths with different probabilities.” (See Part III Quantum Field Theory.)}

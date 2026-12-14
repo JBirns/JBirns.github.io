@@ -1,0 +1,15 @@
+\title{Conditional variance formula}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\operatorname{Var}(X) = \mathbb{E}(\operatorname{Var}(X \mid Y)) + \operatorname{Var}(\mathbb{E}(X \mid Y))}.}
+
+\proof{
+##{\begin{aligned}
+\operatorname{Var}(X) &= \mathbb{E}(X^2) - (\mathbb{E}X)^2 = \mathbb{E}(\mathbb{E}(X^2 \mid Y)) - \mathbb{E}(\mathbb{E}(X \mid Y))^2 \\
+&= \mathbb{E}\bigl[\mathbb{E}(X^2 \mid Y) - \mathbb{E}(X \mid Y)^2\bigr] + \mathbb{E}\bigl(\mathbb{E}(X \mid Y)^2\bigr) - \bigl(\mathbb{E}(\mathbb{E}(X \mid Y))\bigr)^2 \\
+&= \mathbb{E}(\operatorname{Var}(X \mid Y)) + \operatorname{Var}(\mathbb{E}(X \mid Y)).
+\end{aligned}}
+}

@@ -1,0 +1,7 @@
+\title{Likelihood and maximum likelihood estimator}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{likelihood function} is #{L : \theta \mapsto f_X(x \mid \theta)}. The \em{maximum likelihood estimator} (mle) is any value of #{\theta} maximising #{L(\theta)}.}

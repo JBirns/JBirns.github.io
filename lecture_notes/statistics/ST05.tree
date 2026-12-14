@@ -1,0 +1,7 @@
+\title{Central limit theorem}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{Z_n = \frac{(\bar X_n - \mu)\sqrt n}{\sigma}}, where #{\sigma^2 = \operatorname{Var}(X_i)}. Then #{Z_n} is approximately #{N(0, 1)} as #{n \to \infty}, i.e. #{\mathbb{P}(Z_n \le z) \to \Phi(z)} as #{n \to \infty} for all #{z \in \mathbb{R}}, where #{\Phi} is the distribution function of a #{N(0, 1)} variable.}

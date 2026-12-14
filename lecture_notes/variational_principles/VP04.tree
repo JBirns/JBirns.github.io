@@ -1,0 +1,7 @@
+\title{Function spaces}
+\taxon{Notation}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{#{C(\mathbb{R})} is the space of continuous functions on #{\mathbb{R}}; #{C^k(\mathbb{R})} is the space of continuous functions with continuous #{k}th derivatives; #{C^k_{\alpha,\beta}(\mathbb{R})} is the space of such functions with #{f(\alpha) = \beta}.}

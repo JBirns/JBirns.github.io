@@ -1,0 +1,59 @@
+\title{Calculus for functions on #{\mathbb{R}^n}}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f \in C^2(\mathbb{R}^n)}, #{f : \mathbb{R}^n \to \mathbb{R}}, with continuous second derivatives. The point #{\mathbf{a} \in \mathbb{R}^n} is \em{stationary} if}
+
+##{\nabla f(\mathbf{a}) = (\partial_1 f, \dots, \partial_n f)|_{\mathbf{x} = \mathbf{a}} = 0, \qquad \partial_i f = \frac{\partial f}{\partial x^i}.}
+
+\p{Expanding near #{\mathbf{a}},}
+
+##{f(\mathbf{x}) = f(\mathbf{a}) + \underbrace{(\mathbf{x} - \mathbf{a}) \cdot \nabla f|_{\mathbf{a}}}_{0 \text{ since } \mathbf{a} \text{ stationary}} + \frac12 (x_i - a_i)(x_j - a_j) \partial^2_{ij} f|_{\mathbf{a}} + o(|\mathbf{x} - \mathbf{a}|^2).}
+
+\p{The \em{Hessian matrix} is #{H_{ij} \equiv \partial_i \partial_j f = H_{ji}}. Shift the origin to set #{\mathbf{a} = 0}, and diagonalise #{H(0)} by an orthogonal transformation:}
+
+##{H' = R^TH(0)R = \operatorname{diag}(\lambda_1, \lambda_2, \dots, \lambda_n), \qquad f(\mathbf{x}') - f(0) = \frac12 \sum_i \lambda_i (x_i')^2 + o(|\mathbf{x}|^2).}
+
+\ol{
+\li{If all #{\lambda_i > 0}, #{f(\mathbf{x}') > f(0)} in all directions: \em{local minimum}.}
+\li{If all #{\lambda_i < 0}: \em{local maximum}.}
+\li{Some #{\lambda_i > 0}, some #{\lambda_i < 0}: #{f} increases in some directions and decreases in others: \em{saddle point}.}
+\li{Some #{\lambda_i = 0}: need to consider higher order terms in the expansion.}
+}
+
+\p{Special case #{n = 2}: #{\det(H) = \lambda_1\lambda_2}, #{\operatorname{Tr}(H) = \lambda_1 + \lambda_2}.}
+
+\ul{
+\li{#{\det > 0}, #{\operatorname{Tr} > 0}: local minimum.}
+\li{#{\det > 0}, #{\operatorname{Tr} < 0}: local maximum.}
+\li{#{\det < 0}: saddle point.}
+\li{#{\det = 0}: ?, look at higher derivatives.}
+}
+
+\transclude{VP08}
+
+\transclude{VP09}
+
+\p{\strong{Constraints and Lagrange multipliers}}
+
+\transclude{VP0A}
+
+\p{Why does it work? Geometrically, #{\nabla f \perp \lbrace f = \text{const}\rbrace } and #{\nabla g \perp \lbrace g = 0\rbrace }. At an extremum the level set of #{f} is tangent to the constraint curve, so #{\nabla f \parallel \nabla g}, i.e. #{\nabla f = \lambda\nabla g}, i.e. #{\nabla(f - \lambda g) = \nabla h = 0}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}, scale=1.2]
+\draw (-1.6,0) -- (1.6,0);
+\draw[thick, domain=-1.3:1.3, samples=50] plot (\x, {\x*\x - 1});
+\draw (0,0) circle (0.866);
+\draw (0,0) circle (0.12);
+\draw[->, thick] (0.707,-0.5) -- (1.2,-0.85) node[right] {$\nabla f$};
+\draw[->, thick] (0.707,-0.5) -- (1.25,-0.12) node[right] {$\nabla g$};
+\end{tikzpicture}}
+
+\p{\strong{Multiple constraints}}
+
+\p{To extremise #{f : \mathbb{R}^n \to \mathbb{R}} subject to #{k} constraints #{g_a(\mathbf{x}) = 0}, #{a = 1, \dots, k}, introduce #{k} Lagrange multipliers and set}
+
+##{h(x_1, \dots, x_n, \lambda_1, \dots, \lambda_k) = f - \sum_a \lambda_a g_a.}
+
+\p{Solve #{\frac{\partial h}{\partial x^i} = 0}, #{\frac{\partial h}{\partial\lambda_a} = 0}, eliminate the #{\lambda_a} and solve for #{\mathbf{x}}.}

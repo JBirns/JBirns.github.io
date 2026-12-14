@@ -1,0 +1,7 @@
+\title{Graph and chord}
+\taxon{Definition}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{The \em{graph} of a function #{f : \mathbb{R}^n \to \mathbb{R}} is the surface #{\lbrace z - f(\mathbf{x}) = 0\rbrace } in #{\mathbb{R}^{n+1}}; for example the graph of #{f = \sqrt{1 - |\mathbf{x}|^2}} is a hemisphere. A \em{chord} of #{f} is a line segment in #{\mathbb{R}^{n+1}} joining two points on the graph.}

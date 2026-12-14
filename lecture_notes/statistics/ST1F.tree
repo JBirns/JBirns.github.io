@@ -1,0 +1,18 @@
+\title{Poisson data with exponential prior}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1, \dots, X_n \overset{\text{IID}}{\sim} \operatorname{Po}(\lambda)}, with prior #{\pi(\lambda) \sim \operatorname{Exp}(1)}, i.e. #{\pi(\lambda) = e^{-\lambda}}. Then for #{\lambda > 0},}
+
+##{\pi(\lambda \mid x) \propto f_X(x \mid \lambda)\pi(\lambda) \propto e^{-n\lambda}\lambda^{\sum x_i} e^{-\lambda} = e^{-(n+1)\lambda}\lambda^{\sum x_i}.}
+
+\p{This is a #{\Gamma(\sum x_i + 1, n + 1)} distribution.
+The Bayes estimator under quadratic loss is the posterior mean}
+
+##{\hat\lambda^{(b)} = \frac{\sum X_i + 1}{n + 1} \xrightarrow{n \to \infty} \frac{\sum X_i}{n} = \hat\lambda^{(\mathrm{mle})}.}
+
+\p{Under absolute error loss, the Bayes estimator #{\hat\lambda^{(b)}} satisfies}
+
+##{\int_0^{\hat\lambda^{(b)}} \frac{(n + 1)^{\sum x_i + 1}}{(\sum x_i)!} \lambda^{\sum x_i} e^{-(n+1)\lambda} \, \mathrm{d}\lambda = \frac12.}

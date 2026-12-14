@@ -1,0 +1,7 @@
+\title{Student’s #{t}-distribution}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{U \sim N(0, 1)} and #{V \sim \chi^2_n} are independent, then we say #{T = \dfrac{U}{\sqrt{V/n}}} has a #{t_n} distribution.}

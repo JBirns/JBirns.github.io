@@ -1,0 +1,11 @@
+\title{The Hamiltonian of a particle in a potential}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{Let #{T = \frac12 m|\dot{\mathbf{q}}|^2} and #{V = V(\mathbf{q})}. Then #{\mathbf{p} = \frac{\partial L}{\partial\dot{\mathbf{q}}} = m\dot{\mathbf{q}}}, so #{\dot{\mathbf{q}} = \frac{\mathbf{p}}{m}}, and}
+
+##{H(\mathbf{q}, \mathbf{p}, t) = \mathbf{p} \cdot \frac{\mathbf{p}}{m} - \left\lbrace  \frac12 m\frac{|\mathbf{p}|^2}{m^2} - V(\mathbf{q}) \right\rbrace  = \frac{1}{2m}|\mathbf{p}|^2 + V(\mathbf{q}),}
+
+\p{the total energy.}

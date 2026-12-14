@@ -1,0 +1,19 @@
+\title{Approximate confidence interval for a Bernoulli parameter}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1, \dots, X_n \overset{\text{IID}}{\sim} \operatorname{Ber}(p)} with #{n} large. Find an approximate #{95\%} confidence interval for #{p}.}
+
+\ol{
+\li{The mle for #{p} is #{\hat p = \frac1n \sum_{i=1}^n X_i}. By the central limit theorem, when #{n} is large, #{\hat p} is approximately #{N(p, \frac{p(1 - p)}{n})}, so #{\sqrt n \frac{\hat p - p}{\sqrt{p(1 - p)}}} is approximately #{N(0, 1)}.}
+\li{Let #{z = \Phi^{-1}(0.975)}. Then #{\mathbb{P}\left( -z \le \frac{\sqrt n(\hat p - p)}{\sqrt{p(1 - p)}} \le z \right) \approx 0.95} (approximately, when #{n} is large).}
+\li{\p{Rearranging this is tricky. Argue that as #{n \to \infty}, #{\hat p(1 - \hat p) \to p(1 - p)}, so replace the denominator:}
+##{\mathbb{P}\left( -z \le \frac{\sqrt n(\hat p - p)}{\sqrt{\hat p(1 - \hat p)}} \le z \right) \approx 0.95.}
+\p{Now it’s easier to rearrange:}
+##{\mathbb{P}\left( \hat p - z\frac{\sqrt{\hat p(1 - \hat p)}}{\sqrt n} \le p \le \hat p + z\frac{\sqrt{\hat p(1 - \hat p)}}{\sqrt n} \right) \approx 0.95,}
+\p{so #{\Bigl[\hat p \pm z\sqrt{\frac{\hat p(1 - \hat p)}{n}}\Bigr]} is an approximate #{95\%} confidence interval for #{p}.}}
+}
+
+\p{Note that #{z \approx 1.96} and #{\sqrt{\hat p(1 - \hat p)} \le \frac12} for all #{\hat p \in (0, 1)}. So a “conservative” confidence interval is #{\bigl[\hat p \pm 1.96 \cdot \frac12 \cdot \frac{1}{\sqrt n}\bigr]}.}

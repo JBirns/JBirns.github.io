@@ -1,0 +1,11 @@
+\title{Uniform sample}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1, \dots, X_n \overset{\text{IID}}{\sim} \operatorname{Unif}([0, \theta])}, #{\theta > 0}. Then}
+
+##{f_X(x \mid \theta) = \prod_{i=1}^n \frac1\theta \mathbf{1}_{\lbrace x_i \in [0, \theta]\rbrace } = \underbrace{\frac{1}{\theta^n} \mathbf{1}_{\lbrace \max_i x_i \le \theta\rbrace }}_{g(T(x), \theta)} \underbrace{\mathbf{1}_{\lbrace \min_i x_i \ge 0\rbrace }}_{h(x)}.}
+
+\p{So #{T(X) = \max_i X_i} is a sufficient statistic by the factorisation criterion.}

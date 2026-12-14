@@ -1,0 +1,53 @@
+\title{Legendre transform}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\transclude{VP1D}
+
+\p{For #{n = 1}, #{f^*(p)} is the maximum vertical distance between the graphs of #{z = px} and #{z = f(x)}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw[->] (-0.3,0) -- (4.5,0) node[right] {$x$};
+\draw (0,-0.3) -- (0,3);
+\draw (0,0) -- (4.2,2.4) node[right] {$z = px$};
+\draw[thick, domain=0:3.2, samples=40] plot (\x, {0.25*\x*\x});
+\node[right] at (3.2,2.56) {$z = f(x)$};
+\draw[<->] (1.14,0.32) -- (1.14,0.65);
+\node[below right] at (1.2,0.4) {$f^*(p)$};
+\end{tikzpicture}}
+
+\transclude{VP1E}
+
+\transclude{VP1F}
+
+\p{In practice, if #{f} is convex and differentiable, #{\mathbf{p}\cdot\mathbf{x} - f(\mathbf{x})} is concave in #{\mathbf{x}}, and its supremum is attained where}
+
+##{\nabla(\mathbf{p} \cdot \mathbf{x} - f(\mathbf{x})) = 0 \implies \mathbf{p} = \nabla f(\mathbf{x}). \qquad (*)}
+
+\p{If #{f} is strictly convex, there is a unique inversion of (#{*}), #{\mathbf{x} = \mathbf{x}(\mathbf{p})}, so that}
+
+##{f^*(\mathbf{p}) = \mathbf{p} \cdot \mathbf{x}(\mathbf{p}) - f(\mathbf{x}(\mathbf{p})). 
+ \qquad (6.2)}
+
+\p{\strong{Applications to thermodynamics}}
+
+\p{Many particles (a gas has #{\sim 10^{23}}) are described by a few macroscopic variables: #{P} (pressure), #{V} (volume), #{T} (temperature), #{S} (entropy). (See Part II Statistical Physics.) The \em{internal energy} is #{U(S, V)}. The \em{Helmholtz free energy} is}
+
+##{F(T, V) = \min_S(U(S, V) - TS) = -\max_S(TS - U(S, V)) = -U^*(T, V),}
+
+\p{minus the Legendre transform of #{U} with respect to #{S}, with #{V} held fixed as a parameter. At the extremum,}
+
+##{\left.\frac{\partial}{\partial S}(TS - U(S, V))\right|_{T, V} = 0 \implies T = \left.\frac{\partial U}{\partial S}\right|_V.}
+
+\p{Other quantities arise as Legendre transforms, e.g. the \em{enthalpy}}
+
+##{H(S, P) = \min_V(U(S, V) + PV) = -U^*(S, -P),}
+
+\p{the Legendre transform now being in #{V}, with the entropy a fixed parameter; at the minimum, #{P = -\left.\frac{\partial U}{\partial V}\right|_S}. The Legendre transform is a way to swap from #{(S, V)} dependence to dependence on other variables:}
+
+##{\begin{array}{ccc}
+U(S, V) & \longrightarrow & F(T, V) \\
+\downarrow & & \downarrow \\
+H(S, P) & \longrightarrow & \cdots
+\end{array}}

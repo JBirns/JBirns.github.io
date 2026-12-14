@@ -1,0 +1,25 @@
+\title{Neyman–Pearson lemma}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose that #{f_0, f_1} are non-zero on the same sets. Suppose there exists #{k} such that the LRT with critical region #{C = \lbrace x : \Lambda_x(H_0; H_1) > k\rbrace } has size #{\alpha}. Then this is the test with the smallest #{\beta} (highest power) out of all tests of size #{\le \alpha}.}
+
+\proof{
+\p{Let #{\bar C} be the complement of #{C}. The LRT has}
+
+##{\alpha = \mathbb{P}_{H_0}(X \in C) = \int_C f_0(x) \, \mathrm{d}x, \qquad \beta = \mathbb{P}_{H_1}(X \notin C) = \int_{\bar C} f_1(x) \, \mathrm{d}x.}
+
+\p{Let #{C^*} be the critical region of another test with size #{\alpha^*} and power #{1 - \beta^*}, with #{\alpha^* \le \alpha}. We want to prove #{\beta \le \beta^*}, i.e. #{\beta - \beta^* \le 0}. Now}
+
+##{\begin{aligned}
+\beta - \beta^* &= \int_{\bar C} f_1(x) \, \mathrm{d}x - \int_{\bar C^*} f_1(x) \, \mathrm{d}x = \int_{\bar C \cap C^*} f_1(x) \, \mathrm{d}x - \int_{C \cap \bar C^*} f_1(x) \, \mathrm{d}x \\
+&= \int_{\bar C \cap C^*} \underbrace{\frac{f_1(x)}{f_0(x)}}_{\le k \text{ on } \bar C} f_0(x) \, \mathrm{d}x - \int_{C \cap \bar C^*} \underbrace{\frac{f_1(x)}{f_0(x)}}_{> k \text{ on } C} f_0(x) \, \mathrm{d}x \\
+&\le k\left[ \int_{\bar C \cap C^*} f_0(x) \, \mathrm{d}x - \int_{C \cap \bar C^*} f_0(x) \, \mathrm{d}x \right].
+\end{aligned}}
+
+\p{Adding and subtracting #{\int_{C \cap C^*} f_0(x) \, \mathrm{d}x} inside the brackets,}
+
+##{\beta - \beta^* \le k\left[ \int_{C^*} f_0(x) \, \mathrm{d}x - \int_C f_0(x) \, \mathrm{d}x \right] = k(\alpha^* - \alpha) \le 0.}
+}

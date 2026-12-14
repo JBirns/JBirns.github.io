@@ -1,0 +1,20 @@
+\title{Boundaries and harmonic functions}
+\taxon{Remark}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{\p{If #{f : D \to \mathbb{R}} is defined on a domain #{D}, we must also check the boundary values.}
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw[->] (-0.3,0) -- (4.5,0) node[right] {$x$};
+\draw[->] (0,-0.3) -- (0,2.4) node[above] {$f$};
+\draw[dashed] (0.6,0) -- (0.6,2);
+\draw[dashed] (3.9,0) -- (3.9,0.4);
+\draw[thick] (0.6,2) .. controls (0.9,0.8) and (1.2,0.8) .. (1.5,0.9) .. controls (2.2,1.1) and (2.4,1.6) .. (2.8,1.6) .. controls (3.2,1.6) and (3.5,0.6) .. (3.9,0.4);
+\fill (0.6,2) circle (1.5pt) node[above right] {global max};
+\fill (2.8,1.6) circle (1.5pt) node[above] {local max};
+\fill (1.4,0.88) circle (1.5pt);
+\end{tikzpicture}}}
+\li{If #{f} is harmonic on #{D \subset \mathbb{R}^2}, #{f_{xx} + f_{yy} = 0}, i.e. #{\operatorname{Tr}(H) = 0}. Then any turning point is a saddle, and the min/max are on the boundary.}
+}

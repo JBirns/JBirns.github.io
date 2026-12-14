@@ -1,0 +1,15 @@
+\title{Sum of Poisson variables}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1, \dots, X_n} be IID #{\operatorname{Poisson}(\mu)}. Then}
+
+##{M_{X_1}(t) = \mathbb{E}(e^{tX_1}) = \sum_{x=0}^\infty e^{tx} \frac{e^{-\mu}\mu^x}{x!} = e^{-\mu} \sum_{x=0}^\infty \frac{(e^t\mu)^x}{x!} = e^{-\mu} \exp(e^t\mu) = \exp(\mu(e^t - 1)).}
+
+\p{Let #{S_n = X_1 + \dots + X_n}. Then}
+
+##{M_{S_n}(t) = \mathbb{E}e^{t(X_1 + \dots + X_n)} = \prod_{i=1}^n \mathbb{E}e^{tX_i} = e^{-\mu(1 - e^t)n}}
+
+\p{by independence. Observe that this is the #{\operatorname{Poisson}(\mu n)} mgf, so #{S_n \sim \operatorname{Poisson}(\mu n)}.}

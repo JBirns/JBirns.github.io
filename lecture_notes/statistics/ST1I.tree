@@ -1,0 +1,7 @@
+\title{Simple and composite hypotheses}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A hypothesis is said to be \em{simple} if it fully specifies the distribution of #{X}. Otherwise we say it is \em{composite}.}

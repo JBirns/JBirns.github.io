@@ -1,0 +1,11 @@
+\title{Projection difference in the #{F}-test}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{P - P_1} is an orthogonal projection with rank #{p_0}.}
+
+\proof{
+\p{#{P - P_1} is symmetric as both #{P} and #{P_1} are. Also #{(P - P_1)(P - P_1) = P + P_1 - 2PP_1 = P - P_1}, since #{PP_1 = P_1}. Finally #{\operatorname{rank}(P - P_1) = \operatorname{Tr}(P - P_1) = \operatorname{Tr}(P) - \operatorname{Tr}(P_1) = p - (p - p_0) = p_0}.}
+}

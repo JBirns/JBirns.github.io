@@ -1,0 +1,7 @@
+\title{Minimal sufficient statistics are unique up to bijection}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Any two minimal sufficient statistics #{T, T'} are in bijection with each other: #{T(x) = T(y) \iff T'(x) = T'(y)}.}

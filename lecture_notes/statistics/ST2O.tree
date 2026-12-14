@@ -1,0 +1,23 @@
+\title{Distribution of the mle in the normal linear model}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{\hat\beta \sim N(\beta, \sigma^2(X^TX)^{-1})};}
+\li{#{\dfrac{n\hat\sigma^2}{\sigma^2} \sim \chi^2_{n-p}};}
+\li{#{\hat\beta} and #{\hat\sigma^2} are independent.}
+}
+
+\proof{
+\p{#{\hat\beta} is linear in #{Y}, hence MVN. We already know #{\mathbb{E}\hat\beta = \beta} and #{\operatorname{Var}\hat\beta = \sigma^2(X^TX)^{-1}}. This proves (1). For (2), note}
+
+##{\frac{n\hat\sigma^2}{\sigma^2} = \frac{\Vert (I - P)Y\Vert ^2}{\sigma^2} = \frac{\Vert (I - P)(X\beta + \varepsilon)\Vert ^2}{\sigma^2} = \frac{\Vert (I - P)\varepsilon\Vert ^2}{\sigma^2} \sim \chi^2_{\operatorname{rank}(I - P)}}
+
+\p{since #{(I - P)X = 0}, by \ref{ST2D}. And #{\operatorname{rank}(I - P) = \operatorname{Tr}(I - P) = n - p} since #{X \in \mathbb{R}^{n \times p}} has full rank. For (3), note #{\hat\sigma^2} is a function of #{(I - P)\varepsilon}. We’ll show that #{\hat\beta} is a function of #{P\varepsilon}, which implies #{\hat\sigma^2} and #{\hat\beta} are independent as #{P\varepsilon} and #{(I - P)\varepsilon} are independent. Indeed}
+
+##{\hat\beta = (X^TX)^{-1}X^TY = (X^TX)^{-1}X^T(X\beta + \varepsilon) = \beta + (X^TX)^{-1}X^TP\varepsilon}
+
+\p{since #{X^TP = X^T}.}
+}

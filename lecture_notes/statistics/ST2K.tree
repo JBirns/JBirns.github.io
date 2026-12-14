@@ -1,0 +1,7 @@
+\title{Interpreting the Gauss–Markov theorem}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Think of #{t \in \mathbb{R}^p} as the value of the predictors for a new sample. Then #{t^T\hat\beta} and #{t^T\beta^*} are estimators of the mean response. These are both unbiased, so the mse is the variance of #{t^T\hat\beta}, #{t^T\beta^*}. The theorem says the variance is “best” using the least squares estimator.}

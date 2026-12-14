@@ -1,0 +1,53 @@
+\title{Bayesian inference}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{So far we have assumed there is some true parameter #{\theta}, and that the data #{X} has pdf (or pmf) #{f_X(\cdot \mid \theta)}. Bayesian analysis is a different framework where we treat #{\theta} as a random variable taking values in #{\Theta}. We begin by assigning to #{\theta} a \em{prior distribution} #{\pi(\theta)}, which represents the investigator’s opinion or information about #{\theta} before seeing any data. Conditional on #{\theta}, the data #{X} has pdf (or pmf) #{f_X(x \mid \theta)}. Having observed a specific value #{X = x}, this information is combined with the prior to form the \em{posterior distribution} #{\pi(\theta \mid x)}, which is the conditional distribution of #{\theta} given #{X = x}. By Bayes’ rule,}
+
+##{\pi(\theta \mid x) = \frac{\pi(\theta) f_X(x \mid \theta)}{f_X(x)} \propto f_X(x \mid \theta) \pi(\theta),}
+
+\p{where #{f_X(x)} is the marginal probability of #{X}:}
+
+##{f_X(x) = \begin{cases} \int_\Theta f_X(x \mid \theta) \pi(\theta) \, \mathrm{d}\theta & \text{if } \theta \text{ is continuous}, \\ \sum_{\theta \in \Theta} f_X(x \mid \theta) \pi(\theta) & \text{if } \theta \text{ is discrete}. \end{cases}}
+
+\transclude{ST17}
+
+\transclude{ST18}
+
+\transclude{ST19}
+
+\p{What do we do with the posterior? The information in the posterior #{\pi(\theta \mid x)} can be used to make decisions given uncertainty. The formal process is:}
+
+\ol{
+\li{we must pick a decision #{\delta \in D};}
+\li{the \em{loss function} #{L(\theta, \delta)} is the loss incurred when we make decision #{\delta} and the true parameter has value #{\theta};}
+\li{\p{we pick the decision which minimises the posterior expected loss:}
+##{\delta^* = \mathop{\mathrm{arg\,min}}_{\delta \in D} \int_\Theta L(\theta, \delta) \pi(\theta \mid x) \, \mathrm{d}\theta.}}
+}
+
+\p{(This is justified by the von Neumann–Morgenstern theorem.) For example, in \ref{ST17}, #{\delta \in \lbrace 0, 1\rbrace }, where #{\delta = 1} means we ask the patient to self-isolate. Then #{L(\theta = 0, \delta = 1)} is the loss incurred when we ask a non-infected patient to self-isolate.}
+
+\p{\strong{Point estimation}}
+
+\p{Here the decision is a “best guess” for the true parameter, so #{\delta \in \Theta}.}
+
+\transclude{ST1A}
+
+\transclude{ST1B}
+
+\transclude{ST1C}
+
+\p{\strong{Credible intervals}}
+
+\transclude{ST1D}
+
+\p{For instance, in \ref{ST18} a #{95\%} credible interval is an interval carrying #{95\%} of the posterior mass.}
+
+\p{Note: we can interpret credible intervals conditionally (“given #{x}, we are #{100\gamma\%} sure that #{\theta \in [A(x), B(x)]}”), unlike confidence intervals. Note also that if #{T} is a sufficient statistic, #{\pi(\theta \mid x)} only depends on #{x} through #{T(x)}:}
+
+##{\pi(\theta \mid x) \propto \pi(\theta) f_X(x \mid \theta) = \pi(\theta) g(T(x), \theta) h(x) \propto \pi(\theta) g(T(x), \theta).}
+
+\transclude{ST1E}
+
+\transclude{ST1F}

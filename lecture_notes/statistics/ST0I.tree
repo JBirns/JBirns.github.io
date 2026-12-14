@@ -1,0 +1,20 @@
+\title{Bernoulli sample}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1, \dots, X_n \overset{\text{IID}}{\sim} \operatorname{Ber}(\theta)} for #{\theta \in [0, 1]}. Then}
+
+##{f_X(x \mid \theta) = \prod_{i=1}^n \theta^{x_i}(1 - \theta)^{1 - x_i} = \theta^{\sum x_i}(1 - \theta)^{n - \sum x_i}.}
+
+\p{Note that this only depends on #{x} through the statistic #{T(x) = \sum_{i=1}^n x_i}. Now}
+
+##{\begin{aligned}
+f_{X|T=t}(x \mid T(X) &= t) = \frac{\mathbb{P}_\theta(X = x, T(X) = t)}{\mathbb{P}_\theta(T(X) = t)} \\
+&= \frac{\mathbb{P}_\theta(X = x)}{\mathbb{P}_\theta(T(X) = t)} \mathbf{1}_{\lbrace \sum x_i = t\rbrace } \\
+&= \frac{\theta^{\sum x_i}(1 - \theta)^{n - \sum x_i}}{\binom nt \theta^t (1 - \theta)^{n-t}} \mathbf{1}_{\lbrace \sum x_i = t\rbrace } \\
+&= \binom nt^{-1} \mathbf{1}_{\lbrace \sum x_i = t\rbrace },
+\end{aligned}}
+
+\p{since a sum of Bernoullis is binomial. As this is independent of #{\theta}, #{T(X)} is sufficient for #{\theta}.}

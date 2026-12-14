@@ -1,0 +1,95 @@
+\title{The second variation}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{The Euler–Lagrange equation can lead to a minimum, maximum or saddle point. We look at the nature of the stationary points of}
+
+##{F[y] = \int_\alpha^\beta f(x, y, y') \, \mathrm{d}x.}
+
+\p{Assume #{y} is a critical point, and expand #{F[y + \varepsilon\eta]} to second order in #{\varepsilon} around a solution to the Euler–Lagrange equation:}
+
+##{\begin{aligned}
+F[y + \varepsilon\eta] - F[y] &= \int_\alpha^\beta \bigl(f(x, y + \varepsilon\eta, y' + \varepsilon\eta') - f\bigr) \, \mathrm{d}x \\
+&= 0 + \varepsilon\int_\alpha^\beta \eta\left( \frac{\partial f}{\partial y} - \frac{\mathrm{d}}{\mathrm{d}x}\frac{\partial f}{\partial y'} \right) \mathrm{d}x \\
+&\quad + \frac{\varepsilon^2}{2}\int_\alpha^\beta \left( \eta^2\frac{\partial^2 f}{\partial y^2} + 2\eta\eta'\frac{\partial^2 f}{\partial y\partial y'} + (\eta')^2\frac{\partial^2 f}{(\partial y')^2} \right) \mathrm{d}x + O(\varepsilon^3).
+\end{aligned}}
+
+\p{The \em{second variation} is}
+
+##{\delta^2 F[y] = \frac12\int_\alpha^\beta \left( \eta^2\frac{\partial^2 f}{\partial y^2} + \frac{\mathrm{d}}{\mathrm{d}x}(\eta^2)\frac{\partial^2 f}{\partial y\partial y'} + (\eta')^2\frac{\partial^2 f}{(\partial y')^2} \right) \mathrm{d}x = \frac12\int_\alpha^\beta \bigl( Q\eta^2 + P(\eta')^2 \bigr) \, \mathrm{d}x, 
+ \qquad (8.1)}
+
+\p{integrating the middle term by parts using #{\eta(\alpha) = \eta(\beta) = 0}, where}
+
+##{P = \frac{\partial^2 f}{(\partial y')^2}, \qquad Q = \frac{\partial^2 f}{\partial y^2} - \frac{\mathrm{d}}{\mathrm{d}x}\left( \frac{\partial^2 f}{\partial y\partial y'} \right).}
+
+\transclude{VP1K}
+
+\transclude{VP1L}
+
+\transclude{VP1M}
+
+\p{“#{P} is more important than #{Q} in the second variation (8.1).”}
+
+\p{The Legendre condition (8.2) is not sufficient for a local minimum (see below). On the other hand, #{P > 0} and #{Q \ge 0} together are sufficient: if #{\eta \not\equiv 0} on #{(\alpha, \beta)}, then there exists #{x_0 \in (\alpha, \beta)} such that #{\eta'(x_0) \ne 0}, so #{\int P(\eta')^2 > 0}.}
+
+\p{\strong{The associated eigenvalue problem}}
+
+\p{Going back to (8.1), integrating by parts,}
+
+##{Q\eta^2 + P(\eta')^2 = Q\eta^2 + \underbrace{\frac{\mathrm{d}}{\mathrm{d}x}(P\eta\eta')}_{\text{boundary term}} - \eta(P\eta')'.}
+
+\p{Integrating and dropping the boundary term, which vanishes,}
+
+##{\delta^2 F[y_0] = \frac12\int_\alpha^\beta \eta\,\underbrace{\bigl[-(P\eta')' + Q\eta\bigr]}_{\mathcal{L}(\eta)} \, \mathrm{d}x,}
+
+\p{where #{\mathcal{L}} is the Sturm–Liouville operator (compare with (3.2)). If there exists #{\eta} such that}
+
+##{\mathcal{L}(\eta) = -\omega^2\eta \quad (\omega \text{ real}), \qquad \eta(\alpha) = \eta(\beta) = 0,}
+
+\p{then #{y_0} is not a local minimum, as}
+
+##{\delta^2 F[y_0] = -\frac12\omega^2\int_\alpha^\beta \eta^2 \, \mathrm{d}x < 0.}
+
+\p{This eigenvalue problem can have solutions even if #{P > 0}, so the Legendre condition (8.2) is not sufficient for #{y_0} to be a minimiser.}
+
+\transclude{VP1N}
+
+\p{\strong{The Jacobi condition}}
+
+\p{Legendre tried to prove that #{P > 0} is sufficient for #{y = y_0} to be a local minimum. This could not have worked (see the last example), but the idea is good.}
+
+\p{Let #{\phi = \phi(x)} be differentiable on #{[\alpha, \beta]}. Then}
+
+##{0 = \int_\alpha^\beta (\phi\eta^2)' \, \mathrm{d}x = \int_\alpha^\beta \bigl(\phi'\eta^2 + 2\eta\eta'\phi\bigr) \, \mathrm{d}x,}
+
+\p{and we may add this to the integrand in (8.1) without changing it, since it integrates to #{0}. So (8.1) becomes}
+
+##{\delta^2 F[y] = \frac12\int_\alpha^\beta \bigl( P(\eta')^2 + 2\eta\eta'\phi + (Q + \phi')\eta^2 \bigr) \, \mathrm{d}x.}
+
+\p{Assume #{P|_y > 0}, and complete the square:}
+
+##{\delta^2 F[y] = \frac12\int_\alpha^\beta \left[ P\left(\eta' + \frac\phi P\eta\right)^2 + \left( Q + \phi' - \frac{\phi^2}{P} \right)\eta^2 \right] \mathrm{d}x.}
+
+\p{The last bracket is #{0}, and so #{\delta^2 F[y] > 0}, if we can choose #{\phi} such that}
+
+##{\phi^2 = P(Q + \phi'). 
+ \qquad (8.3)}
+
+\p{Indeed, if (8.3) holds, then #{\delta^2 F > 0} unless #{\eta' + \frac\phi P\eta = 0} on the whole interval #{[\alpha, \beta]} #{(**)}. But #{\eta = 0} at #{\alpha}, so #{\eta'(\alpha) = 0} if #{(**)} holds, and then #{\eta \equiv 0} on #{[\alpha, \beta]} by uniqueness of solutions to first order ODEs. So #{(**)} is false for a genuine variation.}
+
+\p{Does a solution to (8.3) exist on #{[\alpha, \beta]}? (8.3) is a Riccati equation, which can be transformed into a second order linear ODE: set #{\phi = -P\frac{u'}{u}}, where #{u \ne 0} on #{[\alpha, \beta]}. Then (8.3) becomes}
+
+##{P\left(\frac{u'}{u}\right)^2 = Q - \left( \frac{Pu'}{u} \right)' = Q - \frac{(Pu')'}{u} + P\left(\frac{u'}{u}\right)^2,}
+
+\p{i.e.}
+
+##{-(Pu')' + Qu = 0. 
+ \qquad (8.4)}
+
+\p{This is called the \em{Jacobi accessory condition}. We need a solution to (8.4) (which is #{\mathcal{L}(u) = 0}: Sturm–Liouville again!) such that #{u \ne 0} on #{[\alpha, \beta]}. This might not exist on a large enough interval.}
+
+\transclude{VP1O}
+
+\transclude{VP1P}

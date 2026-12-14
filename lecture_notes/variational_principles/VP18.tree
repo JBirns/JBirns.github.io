@@ -1,0 +1,11 @@
+\title{Stationary points of convex functions}
+\taxon{Corollary}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{If #{f} is convex and has a stationary point, then the stationary point is a global minimum.}
+
+\proof{
+\p{Given #{\nabla f(\mathbf{x}_0) = 0}, (5.2) gives #{f(\mathbf{y}) \ge f(\mathbf{x}_0)} for all #{\mathbf{y}}.}
+}

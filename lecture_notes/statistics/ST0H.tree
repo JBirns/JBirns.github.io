@@ -1,0 +1,7 @@
+\title{Sufficient statistic}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A statistic #{T} is \em{sufficient} for #{\theta} if the conditional distribution of #{X} given #{T(X)} does not depend on #{\theta}. (Note that #{\theta} and #{T(X)} could be vector-valued.)}

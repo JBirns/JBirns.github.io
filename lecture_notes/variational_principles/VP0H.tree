@@ -1,0 +1,41 @@
+\title{Geodesics on a sphere}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{Consider #{S^2 \subset \mathbb{R}^3}, #{x^2 + y^2 + z^2 = 1}, parametrised by}
+
+##{x = \sin\theta\cos\phi, \quad y = \sin\theta\sin\phi, \quad z = \cos\theta, \qquad 0 \le \theta \le \pi, \quad 0 \le \phi < 2\pi.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw (0,0) circle (1.6);
+\draw[->] (0,0) -- (0,2.2) node[above] {$z$};
+\draw[->] (0,0) -- (2.2,0) node[right] {$y$};
+\draw[->] (0,0) -- (-1.2,-1.4) node[below left] {$x$};
+\draw[dashed] (0,1.6) arc (90:270:0.6 and 1.6);
+\draw[thick] (0.9,1.32) .. controls (0.6,0.2) and (0,-1.2) .. (-0.6,-1.48);
+\fill (0.62,0.6) circle (1.5pt) node[right] {$B$};
+\fill (0.05,-0.9) circle (1.5pt) node[right] {$A$};
+\end{tikzpicture}}
+
+\p{Then #{\mathrm{d}s^2 = \mathrm{d}x^2 + \mathrm{d}y^2 + \mathrm{d}z^2}, with #{\mathrm{d}x = x_\theta\,\mathrm{d}\theta + x_\phi\,\mathrm{d}\phi} etc., gives}
+
+##{\mathrm{d}s^2 = \mathrm{d}\theta^2 + \sin^2\theta\,\mathrm{d}\phi^2.}
+
+\p{Parametrise the curve by #{\phi = \phi(\theta)}. Then #{\mathrm{d}s = \sqrt{1 + \sin^2\theta(\phi')^2}\,\mathrm{d}\theta} and}
+
+##{F[\phi] = \int_{\theta_1 = \alpha}^{\theta_2 = \beta} \sqrt{1 + \sin^2\theta(\phi')^2} \, \mathrm{d}\theta.}
+
+\p{Compared with the previous example, #{x \mapsto \theta}, #{y \mapsto \phi}, and #{f = f(\theta, \phi')}. Since #{\frac{\partial f}{\partial\phi} = 0}, the first integral is #{\frac{\partial f}{\partial\phi'} = K} (constant):}
+
+##{\begin{aligned}
+\frac{\sin^2\theta\,\phi'}{\sqrt{1 + \sin^2\theta(\phi')^2}} = K &\implies (\phi')^2 = \frac{K^2}{\sin^2\theta(\sin^2\theta - K^2)} \\
+&\implies \phi = \pm\int \frac{K\,\mathrm{d}\theta}{\sin\theta\sqrt{\sin^2\theta - K^2}}.
+\end{aligned}}
+
+\p{There are two solutions, each going one way (#{A \to B} or #{B \to A}). Using the substitution #{u = \cot\theta},}
+
+##{\pm\frac{\sqrt{1 - K^2}}{K}\cos(\phi - \phi_0) = \cot\theta.}
+
+\p{Substituting back #{x, y, z} gives the equation of a plane through the origin, which intersects the sphere in a \em{great circle}. Therefore the geodesic must lie on a great circle.}

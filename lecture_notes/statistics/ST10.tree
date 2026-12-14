@@ -1,0 +1,22 @@
+\title{Confidence interval for a normal mean}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1, \dots, X_n \overset{\text{IID}}{\sim} N(\theta, 1)}. Find a #{95\%} confidence interval for #{\theta}. We know that #{\bar X = \frac1n \sum X_i \sim N(\theta, \frac1n)}, so #{Z := \sqrt n(\bar X - \theta) \sim N(0, 1)}; #{Z} has this distribution for all #{\theta}. Let #{z_1, z_2} be any two numbers such that #{\Phi(z_2) - \Phi(z_1) = 0.95}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[every node/.style={font=\small}]
+\fill[gray!40, domain=-1.2:1.6, samples=40] (-1.2,0) -- plot (\x, {1.5*exp(-\x*\x /2)}) -- (1.6,0) -- cycle;
+\draw[->] (-3,0) -- (3,0);
+\draw[domain=-3:3, samples=60] plot (\x, {1.5*exp(-\x*\x /2)});
+\node[below] at (-1.2,0) {$z_1$};
+\node[below] at (0,0) {$0$};
+\node[below] at (1.6,0) {$z_2$};
+\end{tikzpicture}}
+
+\p{Then #{\mathbb{P}(z_1 \le (\bar X - \theta)\sqrt n \le z_2) = 0.95}. Rearranging,}
+
+##{\mathbb{P}\left( \bar X - \frac{z_2}{\sqrt n} \le \theta \le \bar X - \frac{z_1}{\sqrt n} \right) = 0.95.}
+
+\p{Then #{\bigl(\bar X - \frac{z_2}{\sqrt n}, \bar X - \frac{z_1}{\sqrt n}\bigr)} is a #{95\%} confidence interval. Normally we minimise the width of the interval; in this case this is achieved by #{z_1 = \Phi^{-1}(0.025)}, #{z_2 = \Phi^{-1}(0.975)}.}

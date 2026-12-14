@@ -1,0 +1,24 @@
+\title{Uniform mle}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1, \dots, X_n \overset{\text{IID}}{\sim} \operatorname{Unif}[0, \theta]}. Then #{L(\theta) = \frac{1}{\theta^n} \mathbf{1}_{\lbrace \max_i x_i \le \theta\rbrace }}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw[->] (0,0) -- (5,0) node[right] {$\theta$};
+\draw[->] (0,0) -- (0,3) node[above] {$L(\theta)$};
+\draw[thick] (0,0) -- (1.5,0);
+\draw[thick, domain=1.5:4.8, samples=40] plot (\x, {2.5*(1.5/\x)^3});
+\draw[dashed] (0,2.5) node[left] {$\frac{1}{(\max_i x_i)^n}$} -- (1.5,2.5);
+\fill (1.5,2.5) circle (0.05);
+\draw (1.5,0) circle (0.05);
+\node[below] at (1.5,0) {$\max_i x_i$};
+\end{tikzpicture}}
+
+\p{We can see from the plot that #{\hat\theta_{\mathrm{mle}} = \max_i X_i} is the mle for #{\theta}. In \ref{ST0U}, we started from the unbiased estimator #{\tilde\theta = 2X_1} and, using the Rao–Blackwell theorem, found the estimator #{\hat\theta = \frac{n + 1}{n} \max_i X_i}. This is also unbiased, since Rao–Blackwellisation does not change the bias. So in this model the mle is biased, as}
+
+##{\mathbb{E}[\hat\theta_{\mathrm{mle}}] = \mathbb{E}\left[\frac{n}{n + 1} \hat\theta\right] = \frac{n}{n + 1}\theta,}
+
+\p{but it is asymptotically unbiased.}

@@ -1,0 +1,11 @@
+\title{Remarks on the linear model}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{We normally remove the intercept by including a dummy predictor equal to #{1} for all #{i}: #{x_{i1} = 1} for all #{i = 1, \dots, n}.}
+\li{We can also model non-linear relationships between #{Y_i} and #{x_i} using a linear model, e.g. #{x_i = (\text{age}, \text{age}^2, \log(\text{age}))}.}
+\li{#{\beta_j} is the effect on #{Y_i} of increasing #{x_{ij}} by a unit, whilst keeping all other predictors constant. Estimates of #{\beta} should not be interpreted causally, unless we have a randomised experiment.}
+}

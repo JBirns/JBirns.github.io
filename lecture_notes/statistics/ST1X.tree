@@ -1,0 +1,18 @@
+\title{Mendel’s data}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Mendel’s data is #{(n_1, n_2, n_3, n_4) = (315, 108, 102, 31)}. Then #{2\log\Lambda \approx 0.618} and #{\sum \frac{(o_i - e_i)^2}{e_i} \approx 0.604}. We refer each statistic to a #{\chi^2_{k-1} = \chi^2_3} distribution, with #{\chi^2_3(0.05) = 7.815}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}, x=0.6cm, y=8cm]
+\fill[gray!50, domain=7.815:12, samples=30] (7.815,0) -- plot (\x, {sqrt(\x)*exp(-\x /2)/2.5066}) -- (12,0) -- cycle;
+\draw[->] (0,0) -- (12.5,0);
+\draw[->] (0,0) -- (0,0.3);
+\draw[domain=0:12, samples=60] plot (\x, {sqrt(\x)*exp(-\x /2)/2.5066});
+\node[below] at (7.815,0) {$\chi^2_3(0.05)$};
+\node at (10,0.08) {$0.05$};
+\end{tikzpicture}}
+
+\p{We don’t reject #{H_0} at size #{5\%}. The #{p}-value is #{\mathbb{P}(\chi^2_3 > 0.6) \approx 0.96}: the data fits the null model almost too well.}

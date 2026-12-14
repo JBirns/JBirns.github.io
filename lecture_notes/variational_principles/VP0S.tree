@@ -1,0 +1,34 @@
+\title{Principle of least action and Noether’s theorem}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{A particle in #{\mathbb{R}^3} has some kinetic energy #{T} and potential energy #{V}. The \em{Lagrangian} is}
+
+##{L(\mathbf{x}, \dot{\mathbf{x}}, t) = T - V. 
+ \qquad (4.1)}
+
+\p{So #{f \leadsto L}, with #{3} dependent variables #{\mathbf{x} = (x_1, x_2, x_3)} and #{1} independent variable #{t}, “time”. The \em{action functional} is}
+
+##{S[\mathbf{x}] = \int_{t_1}^{t_2} L \, \mathrm{d}t. 
+ \qquad (4.2)}
+
+\p{\em{Principle (of least action)}: the motion is such that #{S[\mathbf{x}]} is stationary, i.e. #{L} is subject to the Euler–Lagrange equations. (This is sometimes called Hamilton’s principle, or the principle of stationary action.)}
+
+\transclude{VP0T}
+
+\transclude{VP0U}
+
+\transclude{VP0V}
+
+\p{\strong{Noether’s theorem}}
+
+\p{Let #{F[\mathbf{y}] = \int_\alpha^\beta f(y_i, y_i', x) \, \mathrm{d}x}, #{i = 1, \dots, N}. Suppose there is a #{1}-parameter family of transformations #{y_i(x) \mapsto Y_i(x, s)} with #{Y_i(x, 0) = y_i(x)}.}
+
+\transclude{VP0W}
+
+\transclude{VP0X}
+
+\transclude{VP0Y}
+
+\transclude{VP0Z}

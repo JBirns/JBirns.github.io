@@ -1,0 +1,11 @@
+\title{Orthonormal factorisation of a projection}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{P \in \mathbb{R}^{n \times n}} is an orthogonal projection, then #{P = UU^T}, where the columns of #{U} form an orthonormal basis for #{\operatorname{col}(P)}. (If #{k = \operatorname{rank}(P)} then #{U \in \mathbb{R}^{n \times k}}.)}
+
+\proof{
+\p{#{UU^T} is clearly symmetric, and idempotent since #{UU^TUU^T = U I_k U^T = UU^T}. So #{UU^T} is an orthogonal projection. To show it is equal to #{P}, note that #{\operatorname{col}(P) = \operatorname{col}(UU^T)} by construction, and use \ref{ST29}.}
+}

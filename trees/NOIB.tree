@@ -18,13 +18,15 @@
     \transclude{GRM00}
     \transclude{NA00}
     \transclude{EM00}
+    \transclude{ST00}
     }
 }
 
-%%%%%%\subtree{\title{Easter Term}
-%%%\scope{\put\transclude/expanded{false}
-%%%    }
-%%%}
+\subtree{\title{Easter Term}
+\scope{\put\transclude/expanded{false}
+ \transclude{VP00}
+    }
+}
 
 \p{\strong{Courses I attended but do not intend to create notes for:}}
 \ul{

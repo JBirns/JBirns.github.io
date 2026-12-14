@@ -1,0 +1,9 @@
+\title{Bump functions}
+\taxon{Remark}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{(2.2) is an example of a \em{bump function}. #{C^k} bump functions are given by}
+
+##{\eta(x) = \begin{cases} [(x - x_1)(x_2 - x)]^{k+1} & x \in [x_1, x_2], \\ 0 & x \notin [x_1, x_2]. \end{cases}}

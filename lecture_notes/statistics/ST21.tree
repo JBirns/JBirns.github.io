@@ -1,0 +1,7 @@
+\title{Acceptance region}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{acceptance region} #{A} of a test is the complement of the critical region.}

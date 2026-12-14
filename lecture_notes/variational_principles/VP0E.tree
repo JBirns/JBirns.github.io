@@ -1,0 +1,14 @@
+\title{Remarks on the Euler–Lagrange equation}
+\taxon{Remark}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{(2.3) is a second order ODE for #{y(x)} with boundary conditions #{y(\alpha) = y_1}, #{y(\beta) = y_2}.}
+\li{Notation: the LHS of (2.3) is denoted #{\frac{\delta F}{\delta y(x)}} and called the \em{functional derivative}. Some books write #{\delta y = \varepsilon\eta(x)}, “the small variation”.}
+\li{Other boundary conditions are possible, e.g. #{\left.\frac{\partial f}{\partial y'}\right|_{\alpha, \beta} = 0}.}
+\li{\p{Be careful with derivatives: #{\frac{\partial f}{\partial y} = \left( \frac{\partial f}{\partial y} \right)_{x, y'}}, treating #{x, y, y'} as independent, whereas}
+##{\frac{\mathrm{d}h}{\mathrm{d}x} = \frac{\partial h}{\partial x} + \frac{\partial h}{\partial y}y' + \frac{\partial h}{\partial y'}y'', \qquad \frac{\mathrm{d}}{\mathrm{d}x} = \frac{\partial}{\partial x} + y'\frac{\partial}{\partial y} + y''\frac{\partial}{\partial y'}}
+\p{is the total derivative.}}
+}

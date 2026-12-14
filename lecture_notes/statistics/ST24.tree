@@ -1,0 +1,32 @@
+\title{Normal models}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{\strong{Multivariate normal theory}}
+
+\p{Recall: if #{X} is a random vector, then #{\mathbb{E}[AX + b] = A\mathbb{E}[X] + b} and #{\operatorname{Var}(AX + b) = A\operatorname{Var}(X)A^T}.}
+
+\transclude{ST25}
+
+\transclude{ST26}
+
+\transclude{ST27}
+
+\p{\strong{Orthogonal projections}}
+
+\transclude{ST28}
+
+\transclude{ST29}
+
+\transclude{ST2A}
+
+\transclude{ST2B}
+
+\transclude{ST2C}
+
+\transclude{ST2D}
+
+\p{\em{Application.} Let #{X_1, \dots, X_n \overset{\text{IID}}{\sim} N(\mu, \sigma^2)} with both #{\mu, \sigma^2} unknown. Recall the mle for #{\mu} is #{\bar X = \frac1n \sum X_i} and the mle for #{\sigma^2} is #{\hat\sigma^2 = \frac{S_{XX}}{n}}, where #{S_{XX} = \sum_i (X_i - \bar X)^2}.}
+
+\transclude{ST2E}

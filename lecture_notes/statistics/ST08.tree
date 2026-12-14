@@ -1,0 +1,9 @@
+\title{Change of variables in 2D}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(x, y) \mapsto (u, v)} be a differentiable bijection. Then}
+
+##{f_{U,V}(u, v) = f_{X,Y}(x(u, v), y(u, v)) \, |\det J|, \qquad J = \frac{\partial(x, y)}{\partial(u, v)} = \begin{pmatrix} \partial x/\partial u & \partial x/\partial v \\ \partial y/\partial u & \partial y/\partial v \end{pmatrix}.}

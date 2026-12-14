@@ -1,0 +1,18 @@
+\title{#{p}-values are uniform under the null}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Under #{H_0}, #{p \sim \operatorname{Unif}(0, 1)}. (Here #{p} is a function of #{x^*}, and the null distribution assumes #{x^* \sim H_0}.)}
+
+\proof{
+\p{Let #{F} be the cdf of #{T} (assumed continuous and strictly increasing). Then}
+
+##{\begin{aligned}
+\mathbb{P}_{H_0}(p < u) &= \mathbb{P}_{H_0}(1 - F(T) < u) = \mathbb{P}_{H_0}(F(T) > 1 - u) \\
+&= \mathbb{P}_{H_0}(T > F^{-1}(1 - u)) = 1 - F(F^{-1}(1 - u)) = u
+\end{aligned}}
+
+\p{for all #{u \in [0, 1]}, since #{F} is a bijection. Thus #{p \sim \operatorname{Unif}(0, 1)}.}
+}

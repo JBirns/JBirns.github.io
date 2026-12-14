@@ -1,0 +1,11 @@
+\title{Conservation of momentum}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f = \frac12(y')^2 + \frac12(z')^2 - V(y - z)}, with #{\mathbf{y} = (y, z)}. Consider #{Y = y + s}, #{Z = z + s}. Then #{Y' = y'}, #{Z' = z'} and #{V(y - z) = V(Y - Z)}, so #{\frac{\mathrm{d}}{\mathrm{d}s}f = 0}. (4.3) gives}
+
+##{\left.\left( \frac{\partial f}{\partial y'}\frac{\partial Y}{\partial s} + \frac{\partial f}{\partial z'}\frac{\partial Z}{\partial s} \right)\right|_{s=0} = y' + z',}
+
+\p{the conserved momentum in the #{y + z} direction.}

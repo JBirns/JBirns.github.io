@@ -1,0 +1,50 @@
+\title{Dido’s problem, or the isoperimetric problem}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{What simple closed curve of fixed length maximises the enclosed area in the plane?}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[every node/.style={font=\small}]
+\draw (0,0) .. controls (0.2,0.9) and (1.4,0.9) .. (1.4,0) .. controls (1.4,-0.9) and (0.2,-0.9) .. (0,-0.2) -- (0.7,0) -- cycle;
+\fill (0.75,0) circle (2pt);
+\node at (0.7,-1) {hole};
+\draw (2.2,0.4) .. controls (1.8,0.9) and (2.8,0.9) .. (2.4,0.4) .. controls (2,-0.1) and (2,-0.7) .. (2.3,-0.7) .. controls (2.6,-0.7) and (2.6,-0.1) .. (2.2,0.4);
+\node at (1.7,-1.4) {not simple};
+\draw (3.6,0.7) -- (4.6,0.7) -- (4.6,-0.7) -- (3.6,-0.7) -- (3.6,-0.2) -- (4.2,-0.2) -- (4.2,0.2) -- (3.6,0.2) -- cycle;
+\node at (4.1,-1) {non-convex};
+\draw (5.5,0.2) -- (5.5,0.7) -- (6.6,0.7) .. controls (7.2,0.7) and (7.2,-0.7) .. (6.6,-0.7) -- (5.5,-0.7) -- (5.5,-0.2) -- (5.8,-0.2) -- (5.8,0.2) -- cycle;
+\node at (6.3,-1) {convex};
+\end{tikzpicture}}
+
+\p{A non-convex curve can be replaced by a convex curve with the same perimeter and larger area, so we assume convexity.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw[->] (-0.5,0) -- (5,0) node[right] {$x$};
+\draw[->] (0,-0.3) -- (0,2.6) node[above] {$y$};
+\draw[thick] (2.6,0.5) .. controls (1.2,0.5) and (1,2.2) .. (2.6,2.2) .. controls (4.6,2.2) and (4.6,0.5) .. (2.6,0.5);
+\draw[dashed] (1.4,1.35) -- (1.4,0) node[below] {$\alpha$};
+\draw[dashed] (4.1,1.35) -- (4.1,0) node[below] {$\beta$};
+\draw[dashed] (2,0) -- (2,2.1);
+\draw[dashed] (0,0.62) node[left] {$y_1$} -- (2,0.62);
+\draw[dashed] (0,2.1) node[left] {$y_2$} -- (2,2.1);
+\end{tikzpicture}}
+
+\p{Given #{x \in (\alpha, \beta)}, there exist #{y_1(x) < y_2(x)} on the curve; the closed curve is not single valued, but #{y_1, y_2} are single valued. The area is}
+
+##{A[y] = \int_\alpha^\beta (y_2(x) - y_1(x)) \, \mathrm{d}x = \oint_\gamma y(x) \, \mathrm{d}x,}
+
+\p{and the constrained (fixed) length is #{L[y] = \oint_\gamma \sqrt{1 + (y')^2} \, \mathrm{d}x}. Note we need not worry about boundary conditions since the curve is closed, i.e. #{\gamma} has no boundary. Let}
+
+##{h = f - \lambda g = y - \lambda\sqrt{1 + (y')^2}; \qquad \frac{\partial h}{\partial x} = 0.}
+
+\p{Using (2.5),}
+
+##{\begin{aligned}
+K &= \text{const} = h - y'\frac{\partial h}{\partial y'} \\
+&= y - \lambda\sqrt{1 + (y')^2} + y'\frac{\lambda y'}{\sqrt{1 + (y')^2}} \\
+&= y - \frac{\lambda}{\sqrt{1 + (y')^2}} \implies (y')^2 = \frac{\lambda^2}{(y - K)^2} - 1.
+\end{aligned}}
+
+\p{The solution is #{(x - x_0)^2 + (y - y_0)^2 = \lambda^2}, a circle of radius #{\lambda}. Since #{2\pi\lambda = L}, #{\lambda = L/2\pi}, and the maximal area is #{\pi\lambda^2 = L^2/4\pi}.}

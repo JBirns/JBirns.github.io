@@ -1,0 +1,7 @@
+\title{The reciprocal function}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{#{f(x) = \frac1x} has domain #{\mathbb{R} \setminus \lbrace 0\rbrace }, which is not a convex set. If we restrict the domain to #{x > 0}, #{f} is convex.}

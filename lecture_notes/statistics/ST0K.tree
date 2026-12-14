@@ -1,0 +1,7 @@
+\title{Bernoulli sample via factorisation}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For #{X_1, \dots, X_n \overset{\text{IID}}{\sim} \operatorname{Ber}(\theta)}, #{f_X(x \mid \theta) = \theta^{\sum x_i}(1 - \theta)^{n - \sum x_i}}. Taking #{g(t, \theta) = \theta^t(1 - \theta)^{n-t}} and #{h(x) = 1} immediately implies that #{T(X) = \sum X_i} is sufficient.}

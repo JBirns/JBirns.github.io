@@ -1,0 +1,7 @@
+\title{Sample mean of normal data}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1, \dots, X_n} be IID #{N(\mu, 1)} and #{\hat\mu = T(X) = \frac1n \sum_{i=1}^n X_i}. The sampling distribution of #{\hat\mu} is #{N(\mu, \frac1n)}.}

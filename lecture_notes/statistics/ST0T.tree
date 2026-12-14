@@ -1,0 +1,22 @@
+\title{Rao–Blackwellisation for a Poisson sample}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Say #{X_1, \dots, X_n \overset{\text{IID}}{\sim} \operatorname{Po}(\lambda)}. We wish to estimate #{\theta = \mathbb{P}(X_1 = 0) = e^{-\lambda}}. We have}
+
+##{f_X(x \mid \lambda) = \frac{e^{-n\lambda} \lambda^{\sum x_i}}{\prod x_i!} \implies f_X(x \mid \theta) = \frac{\theta^n (-\log\theta)^{\sum x_i}}{\prod x_i!}.}
+
+\p{Letting #{h(x) = \frac{1}{\prod x_i!}} and #{g(T(x), \theta) = \theta^n(-\log\theta)^{T(x)}}, by the factorisation criterion #{T(X) = \sum X_i} is a sufficient statistic. Let #{\tilde\theta = \mathbf{1}_{\lbrace X_1 = 0\rbrace }} (unbiased, but only uses one observation #{X_1}!). Then}
+
+##{\begin{aligned}
+\hat\theta &= \mathbb{E}[\tilde\theta \mid T = t] = \mathbb{P}\Bigl(X_1 = 0 \Bigm| \sum_{i=1}^n X_i = t\Bigr) \\
+&= \frac{\mathbb{P}(X_1 = 0, \sum_{i=1}^n X_i = t)}{\mathbb{P}(\sum_{i=1}^n X_i = t)} \\
+&= \frac{\mathbb{P}(X_1 = 0) \, \mathbb{P}(\sum_{i=2}^n X_i = t)}{\mathbb{P}(\sum_{i=1}^n X_i = t)} \\
+&= \left(\frac{n - 1}{n}\right)^t,
+\end{aligned}}
+
+\p{using that sums of independent Poissons are Poisson (by mgfs). So #{\hat\theta = (1 - \frac1n)^{\sum X_i}} is an estimator which, by the Rao–Blackwell theorem, has #{\operatorname{mse}(\hat\theta) < \operatorname{mse}(\tilde\theta)}.}
+
+\p{Sanity check: what happens as #{n \to \infty}? We have #{\hat\theta = (1 - \frac1n)^{n\bar X} \approx e^{-\bar X}}, and by the SLLN #{\bar X \to \mathbb{E}[X_1] = \lambda}, so #{\hat\theta \approx e^{-\lambda} = \theta} as #{n} grows large.}

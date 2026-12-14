@@ -1,0 +1,18 @@
+\title{Normal data with normal prior}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1, \dots, X_n \overset{\text{IID}}{\sim} N(\mu, 1)}, and let the prior #{\pi(\mu)} be #{N(0, 1/\tau^2)}. Then}
+
+##{\begin{aligned}
+\pi(\mu \mid x) &\propto f_X(x \mid \mu) \pi(\mu) \propto \exp\left[ -\frac12 \sum_{i=1}^n (x_i - \mu)^2 \right] \exp\left[ -\frac{\mu^2\tau^2}{2} \right] \\
+&\propto \exp\left[ -\frac12 (n + \tau^2)\left( \mu - \frac{\sum x_i}{n + \tau^2} \right)^2 \right],
+\end{aligned}}
+
+\p{omitting constants independent of #{\mu} and completing the square. We recognise this as a #{N\bigl(\frac{\sum x_i}{n + \tau^2}, \frac{1}{n + \tau^2}\bigr)} distribution. The Bayes estimator is #{\hat\mu^{(b)} = \frac{\sum X_i}{n + \tau^2}} for both quadratic loss and absolute error loss (whereas #{\hat\mu^{(\mathrm{mle})} = \frac{\sum X_i}{n}}). A #{95\%} credible interval is}
+
+##{\left( \hat\mu^{(b)} - \frac{1.96}{\sqrt{n + \tau^2}}, \hat\mu^{(b)} + \frac{1.96}{\sqrt{n + \tau^2}} \right).}
+
+\p{This is close to a #{95\%} confidence interval when #{n \gg \tau^2}.}

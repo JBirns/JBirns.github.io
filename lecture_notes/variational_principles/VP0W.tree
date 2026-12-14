@@ -1,0 +1,9 @@
+\title{Continuous symmetry}
+\taxon{Definition}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{The family #{Y_i(x, s)} is a \em{continuous symmetry} (or just “symmetry” for short) of a Lagrangian #{f} if}
+
+##{\frac{\mathrm{d}}{\mathrm{d}s} f(Y_i(x, s), Y_i'(x, s), x) = 0.}

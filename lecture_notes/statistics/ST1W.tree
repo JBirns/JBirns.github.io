@@ -1,0 +1,19 @@
+\title{Mendel’s peas}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Mendel crossed #{n = 556} smooth yellow peas with wrinkled green peas. Each member of the progeny can have any combination of the two features: SY, SG, WY, WG. Let #{(p_1, \dots, p_4)} be the probabilities of each type, and #{(N_1, \dots, N_4)} the number of progeny of each type, with #{\sum N_i = n = 556}. Mendel’s hypothesis is}
+
+##{H_0 : p = \left( \frac{9}{16}, \frac{3}{16}, \frac{3}{16}, \frac{1}{16} \right) =: \tilde p.}
+
+\p{Is there any evidence in #{N_1, \dots, N_4} to reject #{H_0}? The model can be written #{(N_1, \dots, N_k) \sim \operatorname{Multinomial}(n; p_1, \dots, p_k)}. The likelihood is #{L(p) \propto p_1^{N_1} \cdots p_k^{N_k}}, so #{\ell(p) = \text{const} + \sum_i N_i \log p_i}. We can test #{H_0} against #{H_1} using a GLR test:}
+
+##{2\log\Lambda_X = 2\Bigl( \sup_{p \in \Theta_1} \ell(p) - \sup_{p \in \Theta_0} \ell(p) \Bigr),}
+
+\p{and #{\sup_{p \in \Theta_0} \ell(p) = \ell(\tilde p)} as #{\Theta_0 = \lbrace \tilde p\rbrace }. In the alternative, #{p} must satisfy #{\sum p_i = 1}, so #{\sup_{p \in \Theta_1} \ell(p) = \sup_{p : \sum p_i = 1} \sum_i N_i \log p_i}. Using the Lagrangian #{\mathcal{L}(p, \lambda) = \sum N_i \log p_i - \lambda(\sum p_i - 1)}, we find that #{\hat p_i = \frac{N_i}{n}}, the observed proportion of samples of type #{i}. So}
+
+##{2\log\Lambda_X = 2(\ell(\hat p) - \ell(\tilde p)) = 2\sum_i N_i \log\left( \frac{N_i}{n\tilde p_i} \right).}
+
+\p{Wilks’ theorem tells us that #{2\log\Lambda_X} is approximately #{\chi^2_p} with #{p = \dim(\Theta_1) - \dim(\Theta_0) = (k - 1) - 0 = k - 1}. So we can reject #{H_0} with size #{\approx \alpha} when #{2\log\Lambda_X > \chi^2_{k-1}(\alpha)}.}

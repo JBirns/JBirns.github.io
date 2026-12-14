@@ -1,0 +1,7 @@
+\title{Multivariate normal distribution}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We say #{X} has a \em{multivariate normal} (MVN) distribution if for any #{t \in \mathbb{R}^n}, #{t^TX} is normal.}

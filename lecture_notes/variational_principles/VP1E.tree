@@ -1,0 +1,11 @@
+\title{Legendre transform of a quadratic}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{Let #{n = 1}, #{f(x) = ax^2}, #{a > 0}. Then #{f^*(p) = \sup_x(px - ax^2)}, and #{\frac{\partial}{\partial x}(px - ax^2) = 0} gives #{p = 2ax}. So #{x = \frac{p}{2a}}, and substituting,}
+
+##{f^*(p) = p\frac{p}{2a} - a\left(\frac{p}{2a}\right)^2 = \frac{p^2}{4a}.}
+
+\p{Computing #{(f^*)^*(s) = \sup_p\bigl(sp - \frac{p^2}{4a}\bigr)} gives #{p = 2as}, so #{f^{**}(s) = as^2 = f(s)}; this is always true if #{f} is convex. If #{a < 0}, #{\sup_x(px - ax^2) = \infty} for all #{p}, so #{f^*} has empty domain.}

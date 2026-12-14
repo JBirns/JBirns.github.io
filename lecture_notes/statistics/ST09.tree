@@ -1,0 +1,125 @@
+\title{Estimation}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose we observe #{X_1, \dots, X_n} which are IID from some pdf (or pmf) #{f_X(x \mid \theta)}, with #{\theta} unknown. Let #{X = (X_1, \dots, X_n)}.}
+
+\transclude{ST0A}
+
+\transclude{ST0B}
+
+\transclude{ST0C}
+
+\p{For example (continued), #{\hat\mu = \frac1n \sum_{i=1}^n X_i} is unbiased because #{\mathbb{E}_\mu \hat\mu = \mu} for all #{\mu \in \mathbb{R}}.}
+
+\transclude{ST0D}
+
+\transclude{ST0E}
+
+\p{The two terms on the right-hand side are non-negative. In general, there is a trade-off between bias and variance.}
+
+\transclude{ST0F}
+
+\transclude{ST0G}
+
+\p{\strong{Sufficiency}}
+
+\p{Let #{X_1, \dots, X_n} be IID random variables from a distribution with pdf (or pmf) #{f_X(\cdot \mid \theta)}, and let #{X = (X_1, \dots, X_n)}. Question: is there a statistic #{T(X)} which contains all the information in #{X} which is needed to estimate #{\theta}?}
+
+\transclude{ST0H}
+
+\transclude{ST0I}
+
+\transclude{ST0J}
+
+\transclude{ST0K}
+
+\transclude{ST0L}
+
+\p{\strong{Minimal sufficiency}}
+
+\p{Sufficient statistics are not unique. Indeed, any one-to-one function of a sufficient statistic is also sufficient. Also #{T(X) = X} is always sufficient, but not very useful.}
+
+\transclude{ST0M}
+
+\transclude{ST0N}
+
+\p{A useful sufficient condition to check minimal sufficiency is the following.}
+
+\transclude{ST0O}
+
+\p{Let #{x \overset{1}{\sim} y} if #{\frac{f_X(x \mid \theta)}{f_X(y \mid \theta)}} is constant in #{\theta}. It’s easy to check that #{\overset{1}{\sim}} is an equivalence relation. Similarly, for a given statistic #{T}, #{x \overset{2}{\sim} y} if #{T(x) = T(y)} defines another equivalence relation. The condition of the theorem says that #{\overset{1}{\sim}} and #{\overset{2}{\sim}} are the same. Note: we can always construct a statistic #{T} which is constant on the equivalence classes of #{\overset{1}{\sim}}, which by the theorem is minimal sufficient.}
+
+\transclude{ST0P}
+
+\transclude{ST0Q}
+
+\p{\strong{The Rao–Blackwell theorem}}
+
+\p{Notation: so far we’ve written #{\mathbb{E}_\theta, \mathbb{P}_\theta} to denote expectation and probability in the model where #{X_1, \dots, X_n \overset{\text{IID}}{\sim} f_X(\cdot \mid \theta)}. From now on, we’ll drop the subscript #{\theta}.}
+
+\transclude{ST0R}
+
+\transclude{ST0S}
+
+\p{Message: we can improve the mse of any estimator #{\tilde\theta} by taking a conditional expectation given #{T(X)}.}
+
+\transclude{ST0T}
+
+\transclude{ST0U}
+
+\p{\strong{Maximum likelihood estimators}}
+
+\p{Let #{X = (X_1, \dots, X_n)} have joint pdf (or pmf) #{f_X(x \mid \theta)}.}
+
+\transclude{ST0V}
+
+\p{If #{X_1, \dots, X_n} are IID, each with pdf (or pmf) #{f_X(\cdot \mid \theta)}, then #{L(\theta) = \prod_{i=1}^n f_X(x_i \mid \theta)}. We denote the logarithm by}
+
+##{\ell(\theta) = \log L(\theta) = \sum_{i=1}^n \log f_X(x_i \mid \theta).}
+
+\transclude{ST0W}
+
+\transclude{ST0X}
+
+\transclude{ST0Y}
+
+\p{\strong{Properties of the mle}}
+
+\ol{
+\li{If #{T} is a sufficient statistic, then the mle is a function of #{T(X)}. Indeed, by the factorisation criterion #{L(\theta) = g(T(x), \theta) h(x)}. If #{T(x) = T(y)}, the likelihood with data #{x} or #{y} is the same up to a multiplicative constant. Hence the mle in each case is the same.}
+\li{If #{\phi = h(\theta)} where #{h} is a bijection, then the mle of #{\phi} is #{\hat\phi = h(\hat\theta)}, where #{\hat\theta} is the mle of #{\theta}.}
+\li{\p{Asymptotic normality: #{\sqrt n(\hat\theta - \theta)} is approximately normal with mean #{0} when #{n} is large. Under some regularity conditions, for a “nice” set #{A},}
+##{\mathbb{P}(\sqrt n(\hat\theta - \theta) \in A) \xrightarrow{n \to \infty} \mathbb{P}(Z \in A), \qquad Z \sim N(0, \Sigma),}
+\p{for all “regular” values of #{\theta} (for the proof see Part II Principles of Statistics). Here #{\Sigma} is some function of #{\ell}, and there is a theorem (Cramér–Rao) which says that this is the smallest variance attainable.}}
+\li{Sometimes, if the mle is not available analytically, we can find it numerically.}
+}
+
+\p{\strong{Confidence intervals}}
+
+\p{For example: a vaccine has #{76\%} efficacy in a three-month period, with #{95\%} confidence interval #{(59\%, 86\%)}.}
+
+\transclude{ST0Z}
+
+\p{The correct, or frequentist, interpretation: there exists some fixed true parameter #{\theta}. We repeat the experiment many times. On average, #{(100 \cdot \gamma)\%} of the time the interval #{(A(X), B(X))} contains #{\theta}. A misleading interpretation is: “having observed #{X = x}, there is a probability #{\gamma} that #{\theta} is in #{(A(x), B(x))}”.}
+
+\transclude{ST10}
+
+\p{This is the recipe for a confidence interval:}
+
+\ol{
+\li{Find some quantity #{R(X, \theta)} such that the #{\mathbb{P}_\theta}-distribution of #{R(X, \theta)} does not depend on #{\theta}. This is called a \em{pivot}. For example, #{Z = \sqrt n(\bar X - \mu) \sim N(0, 1)} for all #{\mu}.}
+\li{Write down a probability statement about the pivot of the form #{\mathbb{P}(c_1 \le R(X, \theta) \le c_2) = \gamma}, by using quantiles of the distribution of #{R(X, \theta)} (typically a #{N(0, 1)} or #{\chi^2_p} distribution).}
+\li{Rearrange the inequalities to leave #{\theta} in the middle.}
+}
+
+\transclude{ST11}
+
+\transclude{ST12}
+
+\transclude{ST13}
+
+\transclude{ST14}
+
+\transclude{ST15}

@@ -1,0 +1,7 @@
+\title{Estimator}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An \em{estimator} is a statistic, or a function of the data, #{T(X) = \hat\theta}, which we use to approximate the true parameter #{\theta}. The distribution of #{T(X)} is called the \em{sampling distribution}.}

@@ -1,0 +1,16 @@
+\title{Power function, size and uniformly most powerful tests}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{power function} of the test #{C} is #{W(\theta) = \mathbb{P}_\theta(X \in C)}, the probability that #{H_0} is rejected. The \em{size} of #{C} is the worst-case type I error probability}
+
+##{\alpha = \sup_{\theta \in \Theta_0} W(\theta).}
+
+\p{We say that #{C} is \em{uniformly most powerful} (UMP) of size #{\alpha} for #{H_0} against #{H_1} if}
+
+\ol{
+\li{#{\sup_{\theta \in \Theta_0} W(\theta) = \alpha};}
+\li{for any other test #{C^*} of size #{\le \alpha} with power function #{W^*}, we have #{W(\theta) \ge W^*(\theta)} for all #{\theta \in \Theta_1}.}
+}

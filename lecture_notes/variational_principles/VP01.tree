@@ -1,0 +1,37 @@
+\title{Motivation}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\transclude{VP02}
+
+\transclude{VP03}
+
+\p{Mathematically: minimise (or maximise)}
+
+##{F[y] = \int_{x_1}^{x_2} f(x, y, y') \, \mathrm{d}x 
+ \qquad (0.1)}
+
+\p{among all functions such that #{y(x_1) = y_1}, #{y(x_2) = y_2}. (0.1) is a \em{functional} (informally: a function on the space of functions). Functions map numbers to numbers; functionals map functions to numbers. For example, #{f = y} maps a function to the area under its graph, and #{f = \sqrt{1 + (y')^2}} maps a curve to its length.}
+
+\p{\em{Calculus of variations}: finding extrema (min/max/saddle) of functionals on spaces of functions.}
+
+\transclude{VP04}
+
+\p{We need to specify the function space beforehand. (This is a branch of functional analysis, i.e. analysis on spaces of functions, as opposed to Analysis I, analysis on the number line.)}
+
+\p{\em{Variational principles} (the name of this course): principles in Nature where the laws follow from extremising functionals.}
+
+\transclude{VP05}
+
+\transclude{VP06}
+
+\p{This course:}
+
+\ul{
+\li{“Necessary conditions” for extrema of (0.1): the Euler–Lagrange equations.}
+\li{Lots of examples from geometry and physics; problems with constraints (e.g. maximise area given by a fixed length perimeter).}
+\li{Second variation (some sufficient conditions for extrema).}
+}
+
+\p{Book: Gelfand–Fomin, \em{Calculus of Variations}.}

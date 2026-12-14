@@ -1,0 +1,7 @@
+\title{Confidence sets}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{When #{\theta} is a vector, we talk about \em{confidence sets}.}

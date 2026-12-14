@@ -1,0 +1,28 @@
+\title{Sample mean and variance for normal data}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{\bar X \sim N(\mu, \sigma^2/n)};}
+\li{#{\dfrac{S_{XX}}{\sigma^2} \sim \chi^2_{n-1}};}
+\li{#{\bar X} and #{S_{XX}} are independent.}
+}
+
+\proof{
+\p{Let #{\mathbf{1} = (1, \dots, 1)^T \in \mathbb{R}^n}, and let #{P = \frac1n \mathbf{1}\mathbf{1}^T} be the orthogonal projection onto #{\operatorname{span}(\mathbf{1})} (it is easy to check #{P} is symmetric and idempotent). We can write}
+
+##{X = \begin{pmatrix} X_1 \\ \vdots \\ X_n \end{pmatrix} = \mu\mathbf{1} + \varepsilon, \qquad \varepsilon \sim N(0, \sigma^2 I).}
+
+\p{Note:}
+
+\ul{
+\li{#{\bar X} is a function of #{PX}, because #{\bar X = (PX)_1}. Moreover #{PX = \mu\mathbf{1} + P\varepsilon}, so in particular #{\bar X} is a function of #{P\varepsilon}.}
+\li{#{S_{XX} = \sum_i (X_i - \bar X)^2 = \Vert X - \mathbf{1}\bar X\Vert ^2 = \Vert (I - P)X\Vert ^2 = \Vert (I - P)\varepsilon\Vert ^2}. So #{S_{XX}} is a function of #{(I - P)\varepsilon}.}
+}
+
+\p{By \ref{ST2D}, #{P\varepsilon} and #{(I - P)\varepsilon} are independent. Hence #{\bar X} and #{S_{XX}} are independent, proving (3). Part (1) we have shown before. For (2),}
+
+##{\frac{S_{XX}}{\sigma^2} = \frac{\Vert (I - P)\varepsilon\Vert ^2}{\sigma^2} \sim \chi^2_{\operatorname{Tr}(I - P)} = \chi^2_{n-1}.}
+}

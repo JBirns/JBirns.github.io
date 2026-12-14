@@ -1,0 +1,22 @@
+\title{Gauss–Markov}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\beta^* = CY} be any linear estimator of #{\beta} which is unbiased. Then for any #{t \in \mathbb{R}^p},}
+
+##{\operatorname{Var}(t^T\hat\beta) \le \operatorname{Var}(t^T\beta^*).}
+
+\p{We say #{\hat\beta} is the “Best Linear Unbiased Estimator” (BLUE).}
+
+\proof{
+\p{We need #{\operatorname{Var}(t^T\beta^*) - \operatorname{Var}(t^T\hat\beta) = t^T(\operatorname{Var}\beta^* - \operatorname{Var}\hat\beta)t \ge 0} for all #{t \in \mathbb{R}^p}, i.e. that the matrix #{\operatorname{Var}\beta^* - \operatorname{Var}\hat\beta} is positive semi-definite. Recall #{\beta^* = CY} and #{\hat\beta = (X^TX)^{-1}X^TY}. Let #{A = C - (X^TX)^{-1}X^T}. Note #{\mathbb{E}AY = \mathbb{E}\beta^* - \mathbb{E}\hat\beta = \beta - \beta = 0} since both are unbiased. So #{\mathbb{E}AY = A\mathbb{E}Y = AX\beta = 0} for all #{\beta \in \mathbb{R}^p}, hence #{AX = 0}. Then}
+
+##{\begin{aligned}
+\operatorname{Var}\beta^* &= \operatorname{Var}\bigl((A + (X^TX)^{-1}X^T)Y\bigr) = (A + (X^TX)^{-1}X^T)\underbrace{\operatorname{Var}Y}_{\sigma^2 I}(A + (X^TX)^{-1}X^T)^T \\
+&= \sigma^2\bigl(AA^T + (X^TX)^{-1} + \underbrace{AX}_{0}(X^TX)^{-1} + (X^TX)^{-1}\underbrace{X^TA^T}_{0}\bigr) = \sigma^2 AA^T + \operatorname{Var}\hat\beta.
+\end{aligned}}
+
+\p{So #{\operatorname{Var}\beta^* - \operatorname{Var}\hat\beta = \sigma^2 AA^T}, which is positive semi-definite.}
+}

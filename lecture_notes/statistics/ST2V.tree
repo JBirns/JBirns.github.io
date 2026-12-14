@@ -1,0 +1,25 @@
+\title{A clinical trial}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{Y_i \in \mathbb{R}} be a clinical response and #{z_i \in \lbrace \text{control}, \text{treatment 1}, \text{treatment 2}\rbrace }. Let}
+
+##{x_{ij} = \mathbf{1}_{\lbrace z_i = j\rbrace } = \mathbf{1}_{\lbrace \text{subject } i \text{ was in group } j\rbrace },}
+
+\p{so that #{x_i \in \mathbb{R}^3} is numerical, and model #{Y_i = \alpha + \beta_1 x_{i1} + \beta_2 x_{i2} + \beta_3 x_{i3}}. Problem: the design matrix}
+
+##{X = \begin{pmatrix}
+1 & 1 & 0 & 0 \\
+\vdots & \vdots & \vdots & \vdots \\
+1 & 1 & 0 & 0 \\
+1 & 0 & 1 & 0 \\
+\vdots & \vdots & \vdots & \vdots \\
+1 & 0 & 1 & 0 \\
+1 & 0 & 0 & 1 \\
+\vdots & \vdots & \vdots & \vdots \\
+1 & 0 & 0 & 1
+\end{pmatrix}}
+
+\p{(intercept column first, then rows for groups 1, 2, 3) has rank #{3 < 4}, since the last three columns sum to the first.}

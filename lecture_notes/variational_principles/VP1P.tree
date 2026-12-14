@@ -1,0 +1,28 @@
+\title{Geodesics on the sphere revisited}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{For geodesics on the sphere, the length element is}
+
+##{\sqrt{\mathrm{d}\theta^2 + \sin^2\theta\,\mathrm{d}\phi^2} = \underbrace{\sqrt{(\theta')^2 + \sin^2\theta}}_{f} \, \mathrm{d}\phi, \qquad \theta = \theta(\phi).}
+
+\p{We found earlier (\ref{VP0H}) that the critical points are segments of great circles. We can rotate any great circle to be the equatorial great circle, #{\theta = \text{const}}, #{\theta_0 = \frac\pi2}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[every node/.style={font=\small}]
+\draw (0,0) circle (1.6);
+\draw[dashed] (1.6,0) arc (0:180:1.6 and 0.4);
+\draw (-1.6,0) arc (180:360:1.6 and 0.4);
+\draw[very thick] (-0.7,-0.36) arc (243:297:1.6 and 0.4);
+\fill (-0.7,-0.36) circle (1.5pt) node[below] {$\phi_1$};
+\fill (0.7,-0.36) circle (1.5pt) node[below] {$\phi_2$};
+\node[right] at (1.7,-0.6) {shortest};
+\node[right] at (1.7,0.5) {not shortest};
+\end{tikzpicture}}
+
+\p{Then #{\left.\frac{\partial^2 f}{(\partial\theta')^2}\right|_{\theta_0} = 1 = P} and #{Q = -1} (a short computation). So}
+
+##{\delta^2 F\left[\theta_0 = \frac\pi2; \eta\right] = \frac12\int_{\phi_1}^{\phi_2} \bigl[(\eta')^2 - \eta^2\bigr] \, \mathrm{d}\phi,}
+
+\p{and by the previous example this is positive if #{\phi_2 - \phi_1 < \pi}: the shorter arc of the great circle is a local minimum of length.}

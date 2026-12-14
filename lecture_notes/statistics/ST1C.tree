@@ -1,0 +1,18 @@
+\title{Absolute error loss}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{L(\theta, \delta) = |\theta - \delta|}. Then}
+
+##{\begin{aligned}
+h(\delta) &= \int |\theta - \delta| \pi(\theta \mid x) \, \mathrm{d}\theta = \int_{-\infty}^\delta -(\theta - \delta)\pi(\theta \mid x) \, \mathrm{d}\theta + \int_\delta^\infty (\theta - \delta)\pi(\theta \mid x) \, \mathrm{d}\theta \\
+&= -\int_{-\infty}^\delta \theta\pi(\theta \mid x) \, \mathrm{d}\theta + \int_\delta^\infty \theta\pi(\theta \mid x) \, \mathrm{d}\theta + \delta\int_{-\infty}^\delta \pi(\theta \mid x) \, \mathrm{d}\theta - \delta\int_\delta^\infty \pi(\theta \mid x) \, \mathrm{d}\theta.
+\end{aligned}}
+
+\p{Taking the derivative with respect to #{\delta}, by the fundamental theorem of calculus,}
+
+##{h'(\delta) = \int_{-\infty}^\delta \pi(\theta \mid x) \, \mathrm{d}\theta - \int_\delta^\infty \pi(\theta \mid x) \, \mathrm{d}\theta,}
+
+\p{so #{h'(\delta) = 0 \iff \int_{-\infty}^\delta \pi(\theta \mid x) \, \mathrm{d}\theta = \int_\delta^\infty \pi(\theta \mid x) \, \mathrm{d}\theta}. So in this case #{\hat\theta^{(b)}} is the median of the posterior.}

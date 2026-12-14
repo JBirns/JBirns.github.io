@@ -1,0 +1,11 @@
+\title{Validity of the Rao–Blackwell estimator}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\hat\theta} is a valid estimator, i.e. it does not depend on #{\theta}, only on #{X}, because #{T} is sufficient:}
+
+##{\hat\theta(T(X)) = \int \tilde\theta(x) f_{X|T}(x \mid T) \, \mathrm{d}x,}
+
+\p{where #{\tilde\theta} is an estimator, so does not depend on #{\theta}, and #{f_{X|T}} does not depend on #{\theta} since #{T} is sufficient.}

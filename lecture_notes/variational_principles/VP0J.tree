@@ -1,0 +1,20 @@
+\title{Refraction between two media}
+\taxon{Example}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{Suppose there are two regions, a fast one with #{c_f = \text{const}} and a slow one with #{c_s = \text{const}}, #{c_f > c_s}. Light travels from #{A} in the fast region to #{B} in the slow region. The path of least time is the one obeying Snell’s law, bending at the interface: it is neither the straight line #{AB} nor the path minimising the time spent in the slow region.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw (2.5,-0.3) -- (2.5,2.6);
+\node at (1,2.4) {fast, $c_f$};
+\node at (4,2.4) {slow, $c_s$};
+\fill (0,0) circle (1.5pt) node[below left] {$A$};
+\fill (5,2) circle (1.5pt) node[right] {$B$};
+\draw[gray] (0,0) -- (5,2);
+\draw (0,0) -- (2.5,0) -- (5,2);
+\draw (0,0) -- (2.5,2) -- (5,2);
+\draw[thick] (0,0) -- (2.5,1.35) -- (5,2);
+\node[right] at (3,0.9) {least time, by Snell's law};
+\end{tikzpicture}}

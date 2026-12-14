@@ -1,0 +1,7 @@
+\title{Ranges depending on the parameter}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Sometimes the range of #{X} depends on #{\theta} (e.g. #{X_1, \dots, X_n \overset{\text{IID}}{\sim} \operatorname{Unif}([0, \theta])}). In this case we can interpret “#{\frac{f_X(x \mid \theta)}{f_X(y \mid \theta)}} constant in #{\theta}” to mean that #{f_X(x \mid \theta) = c(x, y) f_X(y \mid \theta)} for some function #{c} which does not depend on #{\theta}.}

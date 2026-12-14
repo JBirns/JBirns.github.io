@@ -1,0 +1,7 @@
+\title{Minimal sufficient statistic}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A sufficient statistic #{T} is \em{minimal sufficient} if it is a function of any other sufficient statistic, i.e. if #{T'} is also sufficient, then #{T'(x) = T'(y) \implies T(x) = T(y)} for all #{x, y \in \mathcal{X}^n}.}

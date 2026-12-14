@@ -1,0 +1,17 @@
+\title{Convexity of the Legendre transform}
+\taxon{Proposition}
+\date{2022-04-17}
+\author{JB00}
+\import{macros}
+
+\p{The domain of #{f^*} is a convex set, and #{f^*} is convex.}
+
+\proof{
+##{\begin{aligned}
+f^*((1 - t)\mathbf{p} + t\mathbf{q}) &= \sup_{\mathbf{x}}\bigl[ (1 - t)\mathbf{p} \cdot \mathbf{x} + t\mathbf{q} \cdot \mathbf{x} - f(\mathbf{x}) \bigr] \\
+&= \sup_{\mathbf{x}}\bigl[ (1 - t)(\mathbf{p} \cdot \mathbf{x} - f(\mathbf{x})) + t(\mathbf{q} \cdot \mathbf{x} - f(\mathbf{x})) \bigr] \\
+&\le (1 - t)f^*(\mathbf{p}) + tf^*(\mathbf{q}),
+\end{aligned}}
+
+\p{using #{\sup(A + B) \le \sup(A) + \sup(B)}. This shows (i) #{(1 - t)\mathbf{p} + t\mathbf{q} \in D(f^*)} (the domain is convex), and (ii) #{f^*} satisfies the convexity definition (5.1).}
+}

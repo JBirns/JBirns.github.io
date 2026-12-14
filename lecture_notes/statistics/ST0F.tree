@@ -1,0 +1,39 @@
+\title{Estimating a binomial proportion}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \sim \operatorname{Bin}(n, \theta)}; suppose #{n} is known and we wish to estimate #{\theta}. The standard estimator is #{T_U = \frac Xn}, with #{\mathbb{E}_\theta T_U = \frac{\mathbb{E}_\theta X}{n} = \theta} for all #{\theta \in [0, 1]}. Hence #{T_U} is unbiased, and}
+
+##{\operatorname{mse}(T_U) = \operatorname{Var}_\theta(T_U) = \frac{\operatorname{Var}_\theta X}{n^2} = \frac{n\theta(1 - \theta)}{n^2} = \frac{\theta(1 - \theta)}{n}.}
+
+\p{Consider a second estimator}
+
+##{T_B = \frac{X + 1}{n + 2} = w\underbrace{\frac Xn}_{T_U} + (1 - w)\underbrace{\frac12}_{\text{``constant estimator''}}, \qquad w = \frac{n}{n + 2}.}
+
+\p{For example, if #{X = 8}, #{n = 10} (#{8} successes in #{10} trials), then #{T_U = 0.8} and #{T_B = \frac{9}{12} = 0.75}. Now}
+
+##{\operatorname{bias}(T_B) = \mathbb{E}_\theta(T_B) - \theta = \mathbb{E}\left[\frac{X + 1}{n + 2}\right] - \theta = \frac{n}{n + 2}\theta + \frac{1}{n + 2} - \theta,}
+
+\p{which is non-zero for all but one value of #{\theta}. Hence #{T_B} is biased. Also}
+
+##{\operatorname{Var}_\theta(T_B) = \left(\frac{1}{n + 2}\right)^2 n\theta(1 - \theta) = w^2 \frac{\theta(1 - \theta)}{n},}
+
+\p{so}
+
+##{\operatorname{mse}(T_B) = \operatorname{Var}_\theta(T_B) + \operatorname{bias}^2(T_B) = w^2 \underbrace{\frac{\theta(1 - \theta)}{n}}_{\operatorname{mse}(T_U)} + (1 - w)^2\left(\frac12 - \theta\right)^2.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}, x=6cm, y=150cm]
+\draw[->] (0,0) -- (1.1,0) node[right] {$\theta$};
+\draw[->] (0,0) -- (0,0.03) node[above] {mse};
+\draw[domain=0:1, samples=60, thick] plot (\x, {\x*(1-\x)/10});
+\draw[domain=0:1, samples=60, thick, blue] plot (\x, {(10/12)^2*\x*(1-\x)/10 + (2/12)^2*(0.5-\x)^2});
+\node at (0.5,-0.002) [below] {$\frac12$};
+\node at (1,-0.002) [below] {$1$};
+\node at (0,-0.002) [below] {$0$};
+\node at (0.62,0.027) {$\operatorname{mse}(T_U)$};
+\node[blue] at (0.95,0.012) {$\operatorname{mse}(T_B)$};
+\end{tikzpicture}}
+
+\p{(Here #{n = 10}.) Message: our prior judgements about #{\theta} affect our choice of estimator. Unbiasedness is not necessarily desirable.}

@@ -1,0 +1,33 @@
+\title{Two-sided normal mean test}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1, \dots, X_n \overset{\text{IID}}{\sim} N(\mu, \sigma_0^2)} with #{\sigma_0} known. We wish to test #{H_0 : \mu = \mu_0} against #{H_1 : \mu \ne \mu_0} for fixed #{\mu_0}. Here #{\Theta_0 = \lbrace \mu_0\rbrace } and #{\Theta_1 = \mathbb{R} \setminus \lbrace \mu_0\rbrace }. The GLR is}
+
+##{\Lambda_X(H_0; H_1) = \frac{(2\pi\sigma_0^2)^{-n/2} \exp\lbrace -\frac{1}{2\sigma_0^2} \sum (X_i - \bar X)^2\rbrace }{(2\pi\sigma_0^2)^{-n/2} \exp\lbrace -\frac{1}{2\sigma_0^2} \sum (X_i - \mu_0)^2\rbrace },}
+
+\p{using the mle #{\bar X} in the numerator. Taking #{2\log\Lambda_X} (a monotone increasing transformation),}
+
+##{2\log\Lambda_X = \frac{n}{\sigma_0^2} (\bar X - \mu_0)^2.}
+
+\p{The GLR test rejects #{H_0} when #{\Lambda_X} is large (or when #{2\log\Lambda_X} is large), i.e. when #{\bigl|\sqrt n \frac{\bar X - \mu_0}{\sigma_0}\bigr|} is large; this has a #{N(0, 1)} distribution under #{H_0}. For a test of size #{\alpha}, reject when}
+
+##{\left| \sqrt n \frac{\bar X - \mu_0}{\sigma_0} \right| > z_{\alpha /2} = \Phi^{-1}\left(1 - \frac\alpha2\right).}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\fill[gray!50, domain=1.96:3.3, samples=30] (1.96,0) -- plot (\x, {2*exp(-\x*\x /2)}) -- (3.3,0) -- cycle;
+\fill[gray!50, domain=-3.3:-1.96, samples=30] (-3.3,0) -- plot (\x, {2*exp(-\x*\x /2)}) -- (-1.96,0) -- cycle;
+\draw[->] (-3.5,0) -- (3.5,0);
+\draw[domain=-3.3:3.3, samples=60] plot (\x, {2*exp(-\x*\x /2)});
+\node[below] at (-1.96,0) {$-z_{\alpha /2}$};
+\node[below] at (1.96,0) {$z_{\alpha /2}$};
+\node at (3,1) {areas sum to $\alpha$};
+\end{tikzpicture}}
+
+\p{This is called a \em{two-sided test}. Note that #{2\log\Lambda_X = \frac{n(\bar X - \mu_0)^2}{\sigma_0^2} \sim \chi^2_1} under #{H_0}. We can define the critical region of the GLR test as}
+
+##{\left\lbrace  x : \frac{n(\bar x - \mu_0)^2}{\sigma_0^2} > \chi^2_1(\alpha) \right\rbrace ,}
+
+\p{where #{\chi^2_1(\alpha)} is the upper #{\alpha} point of a #{\chi^2_1} distribution.}
