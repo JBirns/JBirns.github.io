@@ -1,0 +1,7 @@
+\title{Stone–Weierstrass fails for complex functions}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Stone–Weierstrass is false in #{C_{\mathbb{C}}(K)}. E.g. let #{\Delta} be the closed unit disc in #{\mathbb{C}}, and #{A(\Delta) = \lbrace f \in C_{\mathbb{C}}(\Delta) : f \text{ analytic on the interior of } \Delta\rbrace }. Then #{A(\Delta)} contains the constants, separates the points, and is a closed subalgebra, but #{A(\Delta) \ne C_{\mathbb{C}}(\Delta)} (e.g. #{\overline{z}} is not analytic).}

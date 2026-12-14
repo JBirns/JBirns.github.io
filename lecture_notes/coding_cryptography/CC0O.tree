@@ -1,0 +1,11 @@
+\title{Maximum entropy}
+\taxon{Corollary}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{H(p_1, \dots, p_n) \le \log n}, with equality iff #{p_1 = \dots = p_n = \frac1n}.}
+
+\proof{
+\p{Take #{q_1 = \dots = q_n = \frac1n} in Gibbs’ inequality.}
+}

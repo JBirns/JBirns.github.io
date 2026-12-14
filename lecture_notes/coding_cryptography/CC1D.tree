@@ -1,0 +1,11 @@
+\title{Parameters of the first codes}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{The repetition code of length #{n} is an #{[n, 2, n]}-code; it is #{(n - 1)}-error detecting and #{\lfloor \frac{n - 1}{2} \rfloor}-error correcting.}
+\li{The simple parity check code is an #{[n, 2^{n-1}, 2]}-code; it is #{1}-error detecting and #{0}-error correcting.}
+\li{Hamming’s original code is #{1}-error correcting, so #{d \ge 3}. Also #{0000000} and #{1110000} are codewords, so #{d = 3}. This is a #{[7, 16, 3]}-code. It is #{2}-error detecting.}
+}

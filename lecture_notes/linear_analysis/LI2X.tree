@@ -1,0 +1,18 @@
+\title{Stone–Weierstrass theorem}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{K} be compact Hausdorff and #{A \subset C(K)} a subalgebra s.t.}
+
+\ol{
+\li{#{A} contains the constants (#{1 \in A});}
+\li{#{A} separates the points of #{K} (for all distinct #{x, y \in K}, #{\exists f \in A} s.t. #{f(x) \ne f(y)}).}
+}
+
+\p{Then #{A} is dense in #{C(K)}.}
+
+\proof{
+\p{#{\overline{A}} is a closed subalgebra, so #{\overline{A}} is a sublattice. Also, for all distinct #{x, y \in K} and all #{s, t \in \mathbb{R}}, #{\exists g \in A} s.t. #{g(x) = s}, #{g(y) = t} (by (1) and (2)). So, in particular, we can approximate (exactly) any #{f \in C(K)} at #{x, y}. So for all #{f \in C(K)}, we can approximate #{f} within #{\varepsilon} on #{K} by some #{g \in \overline{A}} (\ref{LI2U}, as #{\overline{A}} is a sublattice). Thus for all #{f \in C(K)}: #{f \in \overline{(\overline{A})} = \overline{A}}.}
+}

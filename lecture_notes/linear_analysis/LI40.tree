@@ -1,0 +1,14 @@
+\title{Matrices of operators on the 2-sequence space}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{With #{H = \ell_2} and the usual ONB:}
+
+\ul{
+\li{#{T = I} has matrix #{\begin{pmatrix} 1 & & \\ & 1 & \\ & & \ddots \end{pmatrix}}.}
+\li{#{T = } right shift has matrix #{\begin{pmatrix} 0 & 0 & \cdots \\ 1 & 0 & \\ 0 & 1 & \ddots \\ \vdots & & \ddots \end{pmatrix}} (ones just below the diagonal).}
+\li{#{T = } left shift has matrix #{\begin{pmatrix} 0 & 1 & 0 & \cdots \\ 0 & 0 & 1 & \\ \vdots & & \ddots & \ddots \end{pmatrix}} (ones just above the diagonal).}
+\li{#{T\left( \sum x_n e_n \right) = \sum \frac{x_n}{2^n} e_n} has matrix #{\begin{pmatrix} \frac12 & & \\ & \frac14 & \\ & & \frac18 \\ & & & \ddots \end{pmatrix}}.}
+}

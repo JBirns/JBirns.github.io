@@ -1,0 +1,318 @@
+\title{Normed spaces and linear operators}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\transclude{LI03}
+
+\transclude{LI04}
+
+\p{A norm on #{X} gives rise to a metric on #{X}: #{d(x, y) = \Vert x - y\Vert }. Check:}
+
+\ul{
+\li{#{d(x, y) = 0 \iff x = y};}
+\li{#{d(x, y) = d(y, x)} (take #{\lambda = -1} in (2));}
+\li{#{d(x, z) \le d(x, y) + d(y, z)} (i.e. #{\Vert z - x\Vert  \le \Vert y - x\Vert  + \Vert z - y\Vert }, true by the triangle inequality).}
+}
+
+\p{This metric is \em{translation invariant}: #{d(x + z, y + z) = d(x, y)}.}
+
+\p{So we can talk about open sets, closed sets, convergent sequences, etc.}
+
+\transclude{LI05}
+
+\p{It is often helpful to consider the \em{unit ball} #{B(X)} of a normed space #{X}:}
+
+##{B = B(X) = \lbrace x \in X : \Vert x\Vert  \le 1\rbrace .}
+
+\p{For example, in #{\mathbb{R}^2} the unit balls of #{\ell_2^2}, #{\ell_1^2} and #{\ell_\infty^2} are a disc, a diamond and a square respectively:}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]
+\begin{scope}
+\draw[->] (-1.5, 0) -- (1.5, 0);
+\draw[->] (0, -1.5) -- (0, 1.5);
+\fill[gray!40, opacity=0.6] (0, 0) circle (1);
+\draw (0, 0) circle (1);
+\end{scope}
+\begin{scope}[xshift=4cm]
+\draw[->] (-1.5, 0) -- (1.5, 0);
+\draw[->] (0, -1.5) -- (0, 1.5);
+\fill[gray!40, opacity=0.6] (1, 0) -- (0, 1) -- (-1, 0) -- (0, -1) -- cycle;
+\draw (1, 0) -- (0, 1) -- (-1, 0) -- (0, -1) -- cycle;
+\end{scope}
+\begin{scope}[xshift=8cm]
+\draw[->] (-1.5, 0) -- (1.5, 0);
+\draw[->] (0, -1.5) -- (0, 1.5);
+\fill[gray!40, opacity=0.6] (-1, -1) rectangle (1, 1);
+\draw (-1, -1) rectangle (1, 1);
+\end{scope}
+\end{tikzpicture}}
+
+\ul{
+\li{#{B} does determine the norm, since #{\Vert x\Vert  = \inf\lbrace t > 0 : x \in tB\rbrace }.}
+\li{\p{#{B} is always convex: if #{x, y \in B} and #{0 < \lambda < 1} then #{\lambda x + (1 - \lambda) y \in B}, because}
+##{\Vert \lambda x + (1 - \lambda) y\Vert  \le \Vert \lambda x\Vert  + \Vert (1 - \lambda) y\Vert  = \lambda \Vert x\Vert  + (1 - \lambda) \Vert y\Vert  \le 1.}}
+}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) circle (1.2); \node at (1.15,1.05) {$B$};
+\fill (0.5,0.45) circle (0.04) node[right] {$x$};
+\fill (-0.45,-0.5) circle (0.04) node[left] {$y$};
+\draw (0.5,0.45) -- (-0.45,-0.5);
+\end{tikzpicture}}
+
+\transclude{LI06}
+
+\transclude{LI07}
+
+\p{For example, #{\ell_1^n}, #{\ell_2^n}, #{\ell_\infty^n} are all Banach spaces, since #{x^{(m)} \to x \iff x^{(m)}_i \to x_i} for all #{1 \le i \le n}.}
+
+\transclude{LI08}
+
+\transclude{LI09}
+
+\transclude{LI0A}
+
+\p{We’ll see that #{\ell_p} (#{1 \le p \le \infty}) and #{c_0} are Banach spaces.}
+
+\p{\strong{Hölder and Minkowski}}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.8]
+\draw (-1, 0) -- (3, 0);
+\draw (0, -0.5) -- (0, 3);
+\draw[thick, domain=-0.5:2.5, samples=50] plot (\x, {0.4*(\x-1)*(\x-1)+0.6});
+\draw (0.2, 0.86) -- (2.3, 1.28);
+\node at (2.9, 2.5) {convex};
+\begin{scope}[xshift=6cm]
+\draw (-1, 0) -- (3, 0);
+\draw (0, -0.5) -- (0, 3);
+\draw[thick, domain=-0.5:2.5, samples=50] plot (\x, {-0.4*(\x-1)*(\x-1)+2.4});
+\draw (0, 2.0) -- (2.2, 1.82);
+\node at (2.9, 2.5) {concave};
+\end{scope}
+\end{tikzpicture}}
+
+\transclude{LI0B}
+
+\transclude{LI0C}
+
+\transclude{LI0D}
+
+\transclude{LI0E}
+
+\transclude{LI0F}
+
+\p{Aim: #{p, q} conjugate #{\Rightarrow} #{|x \cdot y| \le \Vert x\Vert _p \Vert y\Vert _q} (generalising Cauchy–Schwarz).}
+
+\transclude{LI0G}
+
+\transclude{LI0H}
+
+\transclude{LI0I}
+
+\transclude{LI0J}
+
+\transclude{LI0K}
+
+\transclude{LI0L}
+
+\p{\strong{Notes on the sequence spaces}}
+
+\p{In #{\ell_p} (#{1 \le p \le \infty}), write #{e_n} for #{(0, 0, \dots, 0, 1, 0, \dots)} (with the #{1} in the #{n}th place).}
+
+\p{Then #{\ell_p} is \em{not} the linear span of the #{e_n}. Indeed, #{\langle e_n : n \ge 1 \rangle} is #{F}, the space of all finite sequences:}
+
+##{F = \lbrace x \in S : x_n = 0 \; \forall n \ge n_0, \text{ some } n_0\rbrace .}
+
+\p{#{F} does “get close”: for #{1 \le p < \infty}, the closed linear span of the #{e_n} (i.e. #{\overline{F}}) is #{\ell_p}. Given #{x \in \ell_p}, we have #{\sum_{n=1}^k x_n e_n \to x} as #{k \to \infty}, because #{x - \sum_1^k x_n e_n} has norm #{\left( \sum_{n=k+1}^\infty |x_n|^p \right)^{1/p}}, which #{\to 0} because #{\sum_1^\infty |x_n|^p} is convergent.}
+
+\p{This is false in #{\ell_\infty}. For example, take #{x = (1, 1, \dots)}. Then for all #{y \in F}, #{\Vert x - y\Vert _\infty \ge 1}.}
+
+\p{(Recall a subset #{A} of a topological space #{X} is \em{dense} if #{\overline{A} = X}.)}
+
+\transclude{LI0M}
+
+\p{E.g. #{\mathbb{Q}} is dense in #{\mathbb{R}}, so #{\mathbb{R}} is separable.}
+
+\p{The above remarks show that #{\ell_p}, #{1 \le p < \infty}, is separable (take rational sequences, i.e. finite sequences with rational entries).}
+
+\p{\em{Exercise:} #{\ell_\infty} is not separable.}
+
+\transclude{LI0N}
+
+\transclude{LI0O}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (-0.5,0) -- (4,0); \node[above] at (-0.3,0) {$Y$};
+\fill (0.8,0) circle (0.04) node[below] {$y_1$};
+\fill (1.8,0) circle (0.04) node[below] {$y_2$};
+\fill (2.5,0) circle (0.04) node[below] {$y_3$};
+\fill (3.4,0) circle (0.04) node[below] {$x$};
+\draw[->, dashed] (2.6,0.25) -- (3.3,0.25);
+\end{tikzpicture}}
+
+\p{\strong{Linear operators}}
+
+\transclude{LI0P}
+
+\transclude{LI0Q}
+
+\p{Thus #{\Vert Tx\Vert  \le \Vert T\Vert  \Vert x\Vert }.}
+
+\p{Note that #{\mathcal{L}(X, Y)} is a vector space. Indeed, given #{S, T \in \mathcal{L}(X, Y)}: for all #{x \in X},}
+
+##{\Vert (S + T)x\Vert  \le \Vert Sx\Vert  + \Vert Tx\Vert  \le \Vert S\Vert  \Vert x\Vert  + \Vert T\Vert  \Vert x\Vert  = (\Vert S\Vert  + \Vert T\Vert ) \Vert x\Vert .}
+
+\p{So #{S + T \in \mathcal{L}(X, Y)} with #{\Vert S + T\Vert  \le \Vert S\Vert  + \Vert T\Vert }, and so #{\Vert \cdot\Vert _{\mathrm{op}}} is a norm on #{\mathcal{L}(X, Y)}.}
+
+\transclude{LI0R}
+
+\transclude{LI0S}
+
+\transclude{LI0T}
+
+\transclude{LI0U}
+
+\transclude{LI0V}
+
+\transclude{LI0W}
+
+\transclude{LI0X}
+
+\transclude{LI0Y}
+
+\transclude{LI0Z}
+
+\transclude{LI10}
+
+\transclude{LI11}
+
+\transclude{LI12}
+
+\p{\strong{The dual of the sequence spaces}}
+
+\p{Let #{1 < p < \infty} and #{\frac1p + \frac1q = 1}. For #{y \in \ell_q}, we have #{\phi_y \in \ell_p^*}: #{\phi_y(x) = \sum x_n y_n}. By Hölder we have #{\left| \sum x_n y_n \right| \le \Vert x\Vert _p \Vert y\Vert _q}. So #{\Vert \phi_y\Vert  \le \Vert y\Vert _q}.}
+
+\p{How big is #{\Vert \phi_y\Vert }? Let #{x_n = |y_n|^{q/p} \operatorname{sgn}(y_n)} (we know #{\frac1p + \frac1q = 1}, so #{\frac{q}{p} + 1 = q}). Then #{x \in \ell_p} since #{\sum |x_n|^p = \sum |y_n|^q}, and #{\Vert x\Vert _p = \left( \sum |y_n|^q \right)^{1/p} = \Vert y\Vert _q^{q/p}}. Also}
+
+##{\phi_y(x) = \sum x_n y_n = \sum |y_n|^{q/p + 1} = \sum |y_n|^q = \Vert y\Vert _q^q.}
+
+\p{Hence (for #{y \ne 0}) #{\Vert \phi_y\Vert  \ge \frac{\Vert y\Vert _q^q}{\Vert y\Vert _q^{q/p}} = \Vert y\Vert _q}.}
+
+\p{Conclusion: #{\Vert \phi_y\Vert  = \Vert y\Vert _q}.}
+
+\transclude{LI13}
+
+\transclude{LI14}
+
+\p{\strong{Finite-dimensional spaces}}
+
+\transclude{LI15}
+
+\transclude{LI16}
+
+\transclude{LI17}
+
+\transclude{LI18}
+
+\transclude{LI19}
+
+\transclude{LI1A}
+
+\p{Aim: #{B(X)} is \em{never} compact for infinite-dimensional #{X}.}
+
+\transclude{LI1B}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (2,0) ellipse (1.1 and 0.8); \draw (2,0) ellipse (0.8 and 0.55); \node at (2,0) {$Y$};
+\fill (-0.6,0.3) circle (0.04) node[left] {$x$};
+\draw[dotted, thick] (-0.6,0.3) -- (0.9,0.1); \node[below] at (0.2,0.15) {$d$};
+\end{tikzpicture}}
+
+\p{E.g. #{d(x, Y) = 0 \iff x \in Y}. (#{\Leftarrow}) is obvious. (#{\Rightarrow}): #{\exists y_1, y_2, \dots \in Y} with #{d(x, y_n) \to 0}; then #{x \in \overline{Y} = Y}.}
+
+\p{\em{Warning:} the infimum need not be attained. E.g. in #{\ell_1}, let #{x = 0}, #{Y = \lbrace (1 + \frac1n) e_n : n = 1, 2, \dots\rbrace }.}
+
+\transclude{LI1C}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) circle (1); \draw (-1.6,0) -- (1.6,0); \node[right] at (1.6,0) {$Y$};
+\fill (0.35,0.94) circle (0.04) node[above right] {$x$};
+\fill (0.35,0) circle (0.04) node[below] {$y$};
+\draw[dashed] (0.35,0.94) -- (0.35,0);
+\end{tikzpicture}}
+
+\transclude{LI1D}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) ellipse (1.6 and 1.1); \draw[dashed] (-1.6,0) arc (180:360:1.6 and 0.35); \draw[dashed] (-1.6,0) arc (180:0:1.6 and 0.35);
+\fill (0,1.1) circle (0.04) node[above] {$x_1$};
+\fill (0,-0.35) circle (0.04) node[below] {$x_2$};
+\fill (-1.6,0) circle (0.04) node[left] {$x_3$};
+\draw[<->] (0.1,1.05) -- (0.1,-0.3); \node[right] at (0.1,0.4) {$\ge 1$};
+\node at (2.2,0.6) {$B_X$};
+\end{tikzpicture}}
+
+\transclude{LI1E}
+
+\p{\strong{Compact operators}}
+
+\transclude{LI1F}
+
+\transclude{LI1G}
+
+\transclude{LI1H}
+
+\transclude{LI1I}
+
+\p{In particular, any limit of finite-rank operators is compact.}
+
+\transclude{LI1J}
+
+\transclude{LI1K}
+
+\transclude{LI1L}
+
+\p{\strong{The open mapping lemma}}
+
+\p{We know that #{T \in \mathcal{L}(X, Y)} surjective and #{X} Banach #{\not\Rightarrow} #{Y} Banach. E.g. #{T : (\ell_1, \Vert \cdot\Vert _1) \to (\ell_1, \Vert \cdot\Vert _2)}, #{x \mapsto x}: the right-hand space is dense in #{\ell_2 \ne \ell_1}, so it is not complete. But if #{x = (\frac{1}{\sqrt n}, \dots, \frac{1}{\sqrt n}, 0, 0, \dots)} (#{n} times) then #{\Vert x\Vert _2 = 1} but #{\Vert x\Vert _1 = \sqrt n}.}
+
+\transclude{LI1M}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-1.3,0) -- (1.3,0);
+\draw[->] (0,-1.3) -- (0,1.3);
+
+\draw (0,0) circle (0.8); \node at (0.9,0.9) {$B_X$};
+\fill (0.3,0.3) circle (0.03);
+\draw[->] (0.3,0.3) to[bend left] (4.7,0.4);
+\draw[->] (3.2,0) -- (5.8,0);
+\draw[->] (4.5,-1.3) -- (4.5,1.3);
+
+\draw (3.7,-0.8) rectangle (5.3,0.8); \node at (5.6,0.9) {$B_Y$};
+\fill (4.7,0.4) circle (0.03);
+\end{tikzpicture}}
+
+\transclude{LI1N}
+
+\p{\strong{New spaces from old}}
+
+\p{\em{Products.} Given normed spaces #{X, Y}, we can make #{X \oplus Y} into a normed space by setting #{\Vert (x, y)\Vert  = \Vert x\Vert  + \Vert y\Vert }. This is usually called #{X \oplus_1 Y}.}
+
+\p{Similarly for any #{1 \le p \le \infty} we have #{X \oplus_p Y}, e.g. in #{X \oplus_2 Y} we have #{\Vert (x, y)\Vert  = (\Vert x\Vert ^2 + \Vert y\Vert ^2)^{1/2}}. These are all equivalent, and induce the usual product topology on #{X \oplus Y}.}
+
+\p{We have #{X, Y} complete #{\Rightarrow} #{X \oplus Y} complete.}
+
+\p{\em{Quotients.} Let #{X} be normed and #{N} a closed subspace of #{X}. We have the quotient vector space #{X/N} and the projection map #{\pi : X \to X/N}, #{x \mapsto x + N}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) rectangle (1.6,1.4); \draw (0.2,0.2) -- (1.4,1.2); \node at (0.5,0.95) {$N$}; \node at (0.8,1.7) {$X$};
+\draw[->] (2,0.7) -- node[above] {$\pi$} (3.2,0.7);
+\draw (3.6,0.2) rectangle (4.6,1.2); \node at (4.1,1.5) {$X/N$};
+\end{tikzpicture}}
+
+\p{(Think of #{X/N} as the image under the projection map, not as the set of cosets.)}
+
+\transclude{LI1O}
+
+\transclude{LI1P}

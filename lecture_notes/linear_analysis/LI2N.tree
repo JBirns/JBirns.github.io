@@ -1,0 +1,10 @@
+\title{Remarks on Arzelà–Ascoli}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{The proof shows #{S} totally bounded #{\iff} #{S} bounded and equicontinuous.}
+\li{The same proof works for #{C_{\mathbb{C}}(K)} (#{\mathbb{C}^n} rather than #{\mathbb{R}^n}).}
+}

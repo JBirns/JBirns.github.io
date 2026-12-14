@@ -1,0 +1,20 @@
+\title{Repetition, parity check and Hamming codes}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{A \em{repetition code} of length #{n} has codewords #{0 \dots 0}, #{1 \dots 1} (each of length #{n}). This is an #{[n, 2]}-code. It is #{(n - 1)}-error detecting and #{\lfloor \frac{n - 1}{2} \rfloor}-error correcting. Its information rate is #{\frac1n \log 2 = \frac1n \to 0}: bad.}
+\li{\em{Simple parity check code / paper tape code:} identify #{\lbrace 0, 1\rbrace } with #{\mathbb{F}_2}. #{C = \lbrace (x_1, \dots, x_n) \in \lbrace 0, 1\rbrace ^n : \sum x_i = 0\rbrace }. This is an #{[n, 2^{n-1}]}-code. It is #{1}-error detecting but cannot correct errors. Its information rate is #{\frac{n - 1}{n}}, which is high.}
+\li{\p{\em{Hamming’s original code:} a #{1}-error correcting binary #{[7, 16]}-code. Take #{C \subseteq \mathbb{F}_2^7},}
+##{C = \left\lbrace  c \in \mathbb{F}_2^7 : \begin{array}{l} c_1 + c_3 + c_5 + c_7 \equiv 0 \pmod 2 \\ c_2 + c_3 + c_6 + c_7 \equiv 0 \pmod 2 \\ c_4 + c_5 + c_6 + c_7 \equiv 0 \pmod 2 \end{array} \right\rbrace .}
+\p{The bits #{c_3, c_5, c_6, c_7} are arbitrary, and then the check digits #{c_1, c_2, c_4} are forced (#{\Rightarrow |C| = 2^4}). The information rate is #{\frac47}.}
+\p{\em{Decoding:} we receive #{x \in \mathbb{F}_2^7}. Form the \em{syndrome} #{z = z_x = (z_1, z_2, z_3) \in \mathbb{F}_2^3}:}
+##{\begin{aligned}
+z_1 &\equiv x_1 + x_3 + x_5 + x_7 \pmod 2, \\
+z_2 &\equiv x_2 + x_3 + x_6 + x_7 \pmod 2, \\
+z_3 &\equiv x_4 + x_5 + x_6 + x_7 \pmod 2.
+\end{aligned}}
+\p{If #{x \in C} then #{z_x = (0, 0, 0)}. If #{d(x, c) = 1} for some #{c \in C}, then the place where #{x} and #{c} differ is given by #{z_1 + 2z_2 + 4z_3} (ordinary addition). Check: if #{x = c + e_i}, where #{e_i} is the vector with a single #{1} in the #{i}th place, then #{z_x = z_{e_i}}; e.g. #{z_{e_3} = (1, 1, 0)}, the binary expansion of #{3}. Check for each #{1 \le i \le 7}. So the code is #{1}-error correcting.}}
+}

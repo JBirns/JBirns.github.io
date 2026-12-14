@@ -1,0 +1,13 @@
+\title{Hermitian operators have real spectrum}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{H} be Hilbert and #{T \in \mathcal{L}(H)} Hermitian. Then #{\sigma(T) \subset \mathbb{R}}.}
+
+\proof{
+\p{For #{\lambda} an approximate eigenvalue of #{T}: there exist #{(x_n)}, #{\Vert x_n\Vert  = 1}, with #{(T - \lambda)x_n \to 0}. So #{(Tx_n - \lambda x_n, x_n) \to 0}, i.e. #{(Tx_n, x_n) \to \lambda}. But #{(Tx_n, x_n) \in \mathbb{R}} for all #{n} because #{(Tx_n, x_n) = (x_n, Tx_n) = \overline{(Tx_n, x_n)}} since #{T} is Hermitian. Thus #{\lambda \in \mathbb{R}}.}
+
+\p{So #{\sigma_{ap}(T) \subset \mathbb{R}}, whence #{\partial\sigma(T) \subset \mathbb{R}}. Hence #{\sigma(T) \subset \mathbb{R}} (if #{\lambda \in \sigma(T)} were non-real, moving from #{\lambda} away from #{\mathbb{R}} we would leave the bounded set #{\sigma(T)}, passing through a non-real boundary point).}
+}

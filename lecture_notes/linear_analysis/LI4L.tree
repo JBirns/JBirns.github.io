@@ -1,0 +1,9 @@
+\title{Resolvent}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We call #{\mathbb{C} \setminus \sigma(T)} the \em{resolvent set} of #{T}, and the \em{resolvent function} #{R_T} (or simply #{R}) is the function}
+
+##{R_T : \mathbb{C} \setminus \sigma(T) \to \mathcal{L}(X), \qquad \lambda \mapsto (T - \lambda I)^{-1}.}

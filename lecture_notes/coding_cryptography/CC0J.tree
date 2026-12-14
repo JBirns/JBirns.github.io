@@ -1,0 +1,26 @@
+\title{Shannon’s noiseless coding theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Entropy is a measure of “randomness” or “uncertainty”. Suppose a random variable #{X} takes values #{x_1, \dots, x_n} with probabilities #{p_1, \dots, p_n} (#{0 \le p_i \le 1}, #{\sum p_i = 1}). The entropy #{H(X)} is (roughly speaking) the expected number of fair coin tosses needed to simulate #{X}.}
+
+\transclude{CC0K}
+
+\transclude{CC0L}
+
+\transclude{CC0M}
+
+\transclude{CC0N}
+
+\transclude{CC0O}
+
+\p{Let #{\mathcal{A} = \lbrace \mu_1, \dots, \mu_m\rbrace }, #{|\mathcal{B}| = a} (#{m, a \ge 2}). The random variable #{X} takes values #{\mu_1, \dots, \mu_m} with probabilities #{p_1, \dots, p_m}.}
+
+\transclude{CC0P}
+
+\transclude{CC0Q}
+
+\transclude{CC0R}
+
+\transclude{CC0S}

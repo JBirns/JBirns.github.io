@@ -1,0 +1,15 @@
+\title{Young’s inequality}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{1 < p, q < \infty} be conjugate. Then #{ab \le \frac{a^p}{p} + \frac{b^q}{q}} for all #{a, b \ge 0}.}
+
+\proof{
+\p{We may assume #{a, b > 0}. Let #{x = a^p}, #{y = b^q}. We need #{x^{1/p} y^{1/q} \le \frac{x}{p} + \frac{y}{q}}, i.e.}
+
+##{\frac1p \log x + \frac1q \log y \le \log\left( \frac{x}{p} + \frac{y}{q} \right),}
+
+\p{which holds by concavity of #{\log}.}
+}

@@ -1,0 +1,19 @@
+\title{Spectral radius of a Hermitian operator}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{H} be Hilbert and #{T \in \mathcal{L}(H)} Hermitian. Then #{r(T) = \Vert T\Vert }.}
+
+\proof{
+\p{Without loss of generality #{\Vert T\Vert  = 1}. We’ll show #{1} or #{-1} is an approximate eigenvalue of #{T} (the natural thing to do given #{\sigma = \sigma_{ap}}).}
+
+\p{We have #{(x_n)}, #{\Vert x_n\Vert  = 1}, #{\Vert Tx_n\Vert  \to 1}. So #{(Tx_n, Tx_n) \to 1}, i.e. #{(T^2 x_n, x_n) \to 1}. Then}
+
+##{\Vert (T^2 - I)x_n\Vert ^2 = (T^2 x_n - x_n, T^2 x_n - x_n) = \underbrace{\Vert T^2 x_n\Vert ^2}_{\le 1} + \underbrace{\Vert x_n\Vert ^2}_{= 1} - 2\underbrace{(T^2 x_n, x_n)}_{\to 1},}
+
+\p{whence #{(T^2 - I)x_n \to 0}, i.e. #{(T + I)(T - I)x_n \to 0}.}
+
+\p{If #{(T - I)x_n \to 0} then #{1} is an approximate eigenvalue of #{T}. If #{(T - I)x_n \not\to 0}, passing to a subsequence we have #{\Vert (T - I)x_n\Vert  \ge \delta} for all #{n}, some #{\delta > 0}. But #{(T + I)(T - I)x_n \to 0}, so (normalising #{(T - I)x_n}) #{-1} is an approximate eigenvalue of #{T}.}
+}

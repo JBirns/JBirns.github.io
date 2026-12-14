@@ -1,0 +1,11 @@
+\title{Information rate of a Bernoulli source}
+\taxon{Corollary}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A Bernoulli source #{X_1, X_2, \dots} has information rate #{H = H(X_1)}.}
+
+\proof{
+\p{From the example after \ref{CC1Y}, #{-\frac1n \log p(X_1, \dots, X_n) \xrightarrow{\mathbb{P}} H(X_1)} as #{n \to \infty}. So the AEP holds with constant #{H(X_1)}; now apply Shannon’s first coding theorem.}
+}

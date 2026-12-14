@@ -1,0 +1,12 @@
+\title{Parameters of a code}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An #{[n, m]}-code with minimum distance #{d} is an \em{#{[n, m, d]}-code}.}
+
+\ul{
+\li{#{m \le 2^n}, with equality iff #{C = \mathbb{F}_2^n}: the \em{trivial code}.}
+\li{#{d \le n}, with equality in the case of the repetition code.}
+}

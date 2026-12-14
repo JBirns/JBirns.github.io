@@ -1,0 +1,11 @@
+\title{Eigenspaces of compact operators}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a Banach space and #{T \in \mathcal{L}(X)} compact. Then every eigenspace #{E(\lambda)} for #{\lambda \ne 0} is finite-dimensional.}
+
+\proof{
+\p{Suppose #{\dim E(\lambda) = \infty}. We have #{T(B_X) \supset T(B_{E(\lambda)}) = \lambda B_{E(\lambda)}}. But #{B_{E(\lambda)}} is not totally bounded, as it is the unit ball of an infinite-dimensional space. This contradicts compactness of #{T}.}
+}

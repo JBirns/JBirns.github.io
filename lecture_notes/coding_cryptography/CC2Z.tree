@@ -1,0 +1,22 @@
+\title{Using capacity in practice}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{(Non-examinable.) How does it work in practice? Suppose the capacity is #{0.8}, and we have a message, a binary string. Take #{R = 0.75 < 0.8}. For #{n} large, there is a set of #{2^{0.75n}} codewords of length #{n} that have error rate below some prescribed threshold.}
+
+\p{To encode a message stream from the source, you:}
+
+\ul{
+\li{break it up into blocks of size #{3\lceil \frac n4 \rceil = m}, sufficiently large;}
+\li{encode these #{m}-blocks into #{C_n}, using codewords of length #{\frac43 m} for each #{m}-block;}
+\li{transmit the new message through the channel.}
+}
+
+\p{You then get:}
+
+\ul{
+\li{a marked reduction in error rate;}
+\li{this is done at the cost of complexity of encoding and a slower rate of transmission.}
+}

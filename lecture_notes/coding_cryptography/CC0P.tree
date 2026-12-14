@@ -1,0 +1,7 @@
+\title{Optimal code}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A code #{c : \mathcal{A} \to \mathcal{B}^*} is \em{optimal} if it has the smallest possible expected word length #{\sum_{i=1}^m p_i \ell_i = \mathbb{E} S} amongst all decipherable codes (where the #{\ell_i} are the word lengths).}

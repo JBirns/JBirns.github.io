@@ -1,0 +1,7 @@
+\title{Existential forgeries for Elgamal}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Several existential forgeries are known, i.e. we can find solutions #{m, r, s} to #{g^m \equiv y^r r^s \pmod p}, but with no control over #{m}. In practice, this is stopped by signing a hash value of the message instead of the message itself.}

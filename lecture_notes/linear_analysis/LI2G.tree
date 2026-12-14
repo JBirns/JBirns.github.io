@@ -1,0 +1,21 @@
+\title{Infinite compact Hausdorff spaces}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{K} be an infinite compact Hausdorff space. Then #{C(K)} is infinite-dimensional.}
+
+\proof{
+\p{We have distinct #{x_1, x_2, \dots \in K}. For each #{n}, #{\lbrace x_1, \dots, x_n\rbrace } and #{\lbrace x_{n+1}\rbrace } are disjoint closed sets. So there is #{f_n \in C(K)} with #{f_n(x_i) = 0} for all #{1 \le i \le n} and #{f_n(x_{n+1}) = 1}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) ellipse (2 and 1.1); \node at (1.9,1.0) {$K$};
+\fill (-1.2,0.5) circle (0.04) node[right] {$x_1$};
+\fill (-0.3,0.6) circle (0.04) node[right] {$x_2$};
+\fill (0.6,0.1) circle (0.04) node[right] {$x_3$};
+\fill (1.1,-0.5) circle (0.04) node[right] {$x_4$};
+\end{tikzpicture}}
+
+\p{Then #{f_1, f_2, \dots} are linearly independent.}
+}

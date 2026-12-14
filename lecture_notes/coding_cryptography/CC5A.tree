@@ -1,0 +1,10 @@
+\title{Remarks on RSA}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{We’ve shown that finding #{(N, d)} from #{(N, e)} is as hard as factoring #{N}. It appears to be unknown whether decrypting messages sent via RSA is as hard as factoring #{N}.}
+\li{RSA avoids the issue of key sharing, but it is slow. Symmetric ciphers are often faster, so we are still interested in sharing keys.}
+}

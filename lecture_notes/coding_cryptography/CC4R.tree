@@ -1,0 +1,19 @@
+\title{Key equivocation bounds message equivocation}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{H(M \mid C) \le H(K \mid C)}.}
+
+\proof{
+\p{Note #{M = d(C, K)}, hence #{H(M \mid C, K) = 0}. So #{H(C, K) = H(M, C, K)}. So}
+
+##{\begin{aligned}
+H(K \mid C) &= H(K, C) - H(C) = H(M, K, C) - H(M \mid K, C) - H(C) \\
+&= H(M, K, C) - H(C) = H(K \mid M, C) + H(M, C) - H(C) \\
+&= \underbrace{H(K \mid M, C)}_{\ge 0} + H(M \mid C).
+\end{aligned}}
+
+\p{So #{H(K \mid C) \ge H(M \mid C)}.}
+}

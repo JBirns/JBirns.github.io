@@ -1,0 +1,11 @@
+\title{Riesz–Fischer theorem}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(e_n)} be an ONS in a Hilbert space #{H}. Then for all #{c \in \ell_2}, #{\exists x \in H} s.t. #{(x, e_n) = c_n} for all #{n}.}
+
+\proof{
+\p{Let #{x = \sum c_n e_n}, which converges as #{c \in \ell_2}. Then #{\left( \sum_1^N c_n e_n, e_k \right) = c_k} for all #{N \ge k}, so #{(x, e_k) = c_k} (by continuity of the inner product).}
+}

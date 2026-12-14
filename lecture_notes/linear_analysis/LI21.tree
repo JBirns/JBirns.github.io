@@ -1,0 +1,11 @@
+\title{Principle of uniform boundedness}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be Banach, #{Y} normed, and #{\mathcal{T} \subset \mathcal{L}(X, Y)}. Suppose #{\mathcal{T}} is pointwise bounded (i.e. #{\forall x \in X}, #{\exists k} s.t. #{\Vert T(x)\Vert  \le k} for all #{T \in \mathcal{T}}). Then #{\mathcal{T}} is uniformly bounded (i.e. #{\exists k} s.t. #{\Vert T\Vert  \le k} for all #{T \in \mathcal{T}}).}
+
+\proof{
+\p{For #{n = 1, 2, \dots} let #{E_n = \lbrace x \in X : \Vert T(x)\Vert  \le n \; \forall T \in \mathcal{T}\rbrace }. Then #{E_n} is closed (an intersection of closed sets). But #{\bigcup_{n=1}^\infty E_n = X}. So some #{E_n} contains a ball #{B(x, \varepsilon)}. For #{y \in X} with #{\Vert y\Vert  < \varepsilon} and #{T \in \mathcal{T}} we have #{T(y) = T(x + y) - T(x)}, so #{\Vert T(y)\Vert  \le 2n}. Hence #{\Vert T\Vert  \le \frac{2n}{\varepsilon}}.}
+}

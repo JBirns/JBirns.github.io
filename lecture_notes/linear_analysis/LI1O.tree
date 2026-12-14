@@ -1,0 +1,24 @@
+\title{Quotient norm}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be normed and #{N} a closed subspace of #{X}, with #{\pi : X \to X/N} the projection map. Then}
+
+##{\Vert z\Vert  = \inf\lbrace \Vert x\Vert  : \pi(x) = z\rbrace  \quad (z \in X/N)}
+
+\p{is a norm on #{X/N}. Moreover,}
+
+\ol{
+\li{#{\pi} is continuous;}
+\li{#{X} Banach #{\Rightarrow} #{X/N} Banach.}
+}
+
+\proof{
+\p{\em{Norm:} the only thing that needs checking is that for all #{z \in X/N}, #{\Vert z\Vert  = 0 \Rightarrow z = 0}. So suppose we are given #{\pi(x)} with #{\Vert \pi(x)\Vert  = 0}. Then #{\exists x_1, x_2, \dots} in #{X} with #{\Vert x_n\Vert  \to 0} and #{\pi(x_n) = \pi(x)} for all #{n}. Thus #{x - x_n \in N} for all #{n}. Hence #{x \in N} (as #{N} is closed), i.e. #{\pi(x) = 0}.}
+
+\p{(1) #{\Vert \pi(x)\Vert  \le \Vert x\Vert } for all #{x \in X}.}
+
+\p{(2) Given #{z \in X/N} with #{\Vert z\Vert  < 1}, #{\exists x \in X}, #{\Vert x\Vert  < 1}, with #{\pi(x) = z}. Thus #{\pi(B_X)} is dense in #{B_{X/N}}, so #{X/N} is complete by the OML.}
+}

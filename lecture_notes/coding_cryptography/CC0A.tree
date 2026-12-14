@@ -1,0 +1,7 @@
+\title{Code}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\mathcal{A}, \mathcal{B}} be alphabets. A \em{code} is a function #{c : \mathcal{A} \to \mathcal{B}^*}. The strings #{c(a)} for #{a \in \mathcal{A}} are called \em{codewords} or \em{words}.}

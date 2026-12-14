@@ -1,0 +1,13 @@
+\title{Bessel’s inequality}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(e_n)} be an ONS in an inner product space #{X}. Then #{\left( (x, e_n) \right)_{n=1}^\infty \in \ell_2} for all #{x \in X}.}
+
+\proof{
+\p{We will show that #{\sum_1^N |(x, e_n)|^2 \le \Vert x\Vert ^2} for all #{N}. Let #{y = \sum_1^N (x, e_n) e_n}. We want #{\Vert y\Vert ^2 \le \Vert x\Vert ^2}.}
+
+\p{We have #{(y, e_n) = (x, e_n)} for all #{n \le N}, so in particular #{x - y \perp e_1, \dots, e_N}. So #{x - y \perp \langle e_1, \dots, e_N \rangle}. Thus #{x - y \perp y}, so that #{\Vert x\Vert ^2 = \Vert y\Vert ^2 + \Vert x - y\Vert ^2}, as required.}
+}

@@ -1,0 +1,11 @@
+\title{Bound on the spectral radius}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a complex Banach space and #{T \in \mathcal{L}(X)}. Then #{r(T) \le \inf_{n \ge 1} \Vert T^n\Vert ^{1/n}}.}
+
+\proof{
+\p{We have #{r(T^n) \le \Vert T^n\Vert } and #{r(T^n) = r(T)^n} (by the SMT). So #{r(T)^n \le \Vert T^n\Vert }.}
+}

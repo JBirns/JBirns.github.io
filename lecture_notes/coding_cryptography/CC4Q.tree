@@ -1,0 +1,10 @@
+\title{Equivocation}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{The \em{message equivocation} is #{H(M \mid C)}.}
+\li{The \em{key equivocation} is #{H(K \mid C)}.}
+}

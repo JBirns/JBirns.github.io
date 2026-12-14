@@ -1,0 +1,30 @@
+\title{Cauchy–Schwarz and the triangle inequality}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be an inner product space.}
+
+\ol{
+\li{(Cauchy–Schwarz) For all #{x, y \in X}: #{|(x, y)| \le \Vert x\Vert  \Vert y\Vert }.}
+\li{(Triangle inequality) For all #{x, y \in X}: #{\Vert x + y\Vert  \le \Vert x\Vert  + \Vert y\Vert }. (So #{\Vert \cdot\Vert } is a norm.)}
+}
+
+\proof{
+\p{(1) Without loss of generality #{(x, y)} is real (replacing #{x} by #{xe^{i\theta}} for suitable #{\theta}). For all #{t \in \mathbb{R}},}
+
+##{0 \le \Vert x + ty\Vert ^2 = (x + ty, x + ty) = \Vert x\Vert ^2 + t^2\Vert y\Vert ^2 + 2t(x, y)}
+
+\p{(no conjugates since #{(x, y)} is real). For #{y \ne 0}, put #{t = -\frac{(x, y)}{\Vert y\Vert ^2}} (to minimise the right-hand side):}
+
+##{\Vert x\Vert ^2 + \frac{(x, y)^2}{\Vert y\Vert ^2} - 2\frac{(x, y)^2}{\Vert y\Vert ^2} \ge 0,}
+
+\p{i.e. #{\Vert x\Vert ^2 - \frac{(x, y)^2}{\Vert y\Vert ^2} \ge 0}, i.e. #{(x, y)^2 \le \Vert x\Vert ^2 \Vert y\Vert ^2}.}
+
+\p{(2)}
+
+##{\Vert x + y\Vert ^2 = \Vert x\Vert ^2 + \Vert y\Vert ^2 + 2\operatorname{Re}(x, y) \le \Vert x\Vert ^2 + \Vert y\Vert ^2 + 2\Vert x\Vert  \Vert y\Vert  = (\Vert x\Vert  + \Vert y\Vert )^2}
+
+\p{by Cauchy–Schwarz.}
+}

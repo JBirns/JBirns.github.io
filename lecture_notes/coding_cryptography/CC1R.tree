@@ -1,0 +1,11 @@
+\title{Parity check extension}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{parity check extension} is}
+
+##{C^+ = \left\lbrace  \left( c_1, \dots, c_n, \sum_{i=1}^n c_i \right) : (c_1, \dots, c_n) \in C \right\rbrace ,}
+
+\p{where the sum is taken mod #{2}. It is an #{[n + 1, m, d']}-code where #{d \le d' \le d + 1}, depending on the parity of #{d}.}

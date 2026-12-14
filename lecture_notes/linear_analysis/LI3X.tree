@@ -1,0 +1,22 @@
+\title{Fourier series}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In #{C_{\mathbb{C}}[0, 2\pi]}, with #{(f, g) = \frac{1}{2\pi} \int_0^{2\pi} f\overline{g}}, we know the maps #{\theta \mapsto e^{in\theta}} for all #{n \in \mathbb{Z}} form an ONB. So for all #{f \in C_{\mathbb{C}}[0, 2\pi]} we have #{f = \sum_{-\infty}^\infty c_n e^{in\theta}}, where}
+
+##{c_n = (f, e^{in\theta}) = \frac{1}{2\pi} \int_0^{2\pi} f \cdot e^{-in\theta} \, d\theta.}
+
+\p{This is the \em{Fourier series} of #{f}; convergence is in #{\Vert \cdot\Vert _2}.}
+
+\p{For #{f \in C_{\mathbb{C}}[0, 2\pi]} with #{f(0) = f(2\pi)}, write #{S_k = \sum_{n=-k}^k (f, e^{in\theta}) e^{in\theta}}. We know #{S_k \to f} in #{\Vert \cdot\Vert _2}. It is not true in general that #{S_k \to f} uniformly (in #{\Vert \cdot\Vert _\infty}); it is not even true that #{S_k \to f} pointwise.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-0.2,0) -- (3.3,0); \draw[->] (0,-0.2) -- (0,1.4);
+\draw[thick] plot[smooth] coordinates {(0,0.2) (0.6,0.9) (1.2,0.7) (1.8,1.1) (2.4,0.8) (3,0.2)};
+\draw[red, domain=0:3, samples=100] plot (\x, {0.2+0.75*sin(60*\x)+0.07*sin(700*\x)});
+\node[below] at (0,0) {$0$}; \node[below] at (3,0) {$2\pi$}; \node[red] at (3.2,0.6) {$S_k$}; \node at (2.5,1.15) {$f$};
+\end{tikzpicture}}
+
+\p{But \em{Fejér’s theorem} says #{\frac{S_1 + \dots + S_k}{k} \to f} uniformly.}

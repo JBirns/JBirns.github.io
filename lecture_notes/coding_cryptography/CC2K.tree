@@ -1,0 +1,20 @@
+\title{Conditioning on an extra variable}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X, Y, Z} be random variables. Then #{H(X \mid Y) \le H(X \mid Y, Z) + H(Z)}.}
+
+\proof{
+\p{We use \ref{CC2H} to expand #{H(X, Y, Z)} in two ways:}
+
+##{\begin{aligned}
+H(X, Y, Z) &= H(Z \mid X, Y) + \underbrace{H(X \mid Y) + H(Y)}_{H(X, Y)}, \\
+H(X, Y, Z) &= H(X \mid Y, Z) + \underbrace{H(Z \mid Y) + H(Y)}_{H(Y, Z)}.
+\end{aligned}}
+
+\p{Since #{H(Z \mid X, Y) \ge 0}, we get}
+
+##{H(X \mid Y) \le H(X \mid Y, Z) + H(Z \mid Y) \le H(X \mid Y, Z) + H(Z).}
+}

@@ -1,0 +1,24 @@
+\title{Finite rank operators are compact}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{T} has \em{finite rank} (#{T(X)} is finite-dimensional) and is continuous. Then #{T(B_X)} is bounded, and #{\overline{T(B_X)} \subset T(X)} since #{\dim T(X) < \infty} (so #{T(X)} is closed).}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-1.1,0) -- (1.1,0);
+\draw[->] (0,-1.1) -- (0,1.1);
+
+\draw[gray] (0,0) ellipse (0.7 and 0.45); \node at (0.9,0.6) {$B_X$};
+\draw[->] (1.4,0.5) to[bend left] node[above] {$T$} (3.4,0.5);
+\draw[->] (3.6999999999999997,0) -- (5.9,0);
+\draw[->] (4.8,-1.1) -- (4.8,1.1);
+
+\draw (3.8,-0.8) -- (5.8,0.8); \node[right] at (5.8,0.8) {$T X$};
+\draw[gray, rotate around={38.7:(4.8,0)}] (4.8,0) ellipse (0.6 and 0.12);
+\end{tikzpicture}}
+
+\p{Thus #{\overline{T(B_X)}} is a closed and bounded subset of #{T(X)} and so is compact.}
+
+\p{So every (continuous) finite rank operator is compact.}

@@ -1,0 +1,23 @@
+\title{Information rate and optimal codes}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The information rate of a Bernoulli source #{X_1, X_2, \dots} is at most the expected word length of an optimal code #{c : \mathcal{A} \to \lbrace 0, 1\rbrace ^*} for #{X_1}.}
+
+\proof{
+\p{Let #{\ell_1, \ell_2, \dots} be the lengths of the codewords when we encode #{X_1, X_2, \dots} using #{c}. Let #{\varepsilon > 0}. Set}
+
+##{A_n = \lbrace x \in \mathcal{A}^n : c^*(x) \text{ has length less than } n(\mathbb{E}\ell_1 + \varepsilon)\rbrace .}
+
+\p{Then}
+
+##{\mathbb{P}((X_1, \dots, X_n) \in A_n) = \mathbb{P}\left( \sum_{i=1}^n \ell_i < n(\mathbb{E}\ell_1 + \varepsilon) \right) \ge \mathbb{P}\left( \left| \frac1n \sum \ell_i - \mathbb{E}\ell_1 \right| < \varepsilon \right) \to 1}
+
+\p{as #{n \to \infty}, by the WLLN.}
+
+\p{#{c} is decipherable, so #{c^*} is injective (by the [definition of decipherability](CC0D)). Hence #{|A_n| \le 2^{n(\mathbb{E}\ell_1 + \varepsilon)}}. Making #{A_n} larger if necessary, we may assume #{|A_n| = \lfloor 2^{n(\mathbb{E}\ell_1 + \varepsilon)} \rfloor}, so #{\frac{\log |A_n|}{n} \to \mathbb{E}\ell_1 + \varepsilon} as #{n \to \infty}.}
+
+\p{So #{X_1, X_2, \dots} is reliably encodable at rate #{r = \mathbb{E}\ell_1 + \varepsilon} for all #{\varepsilon > 0}. Hence the information rate is at most #{\mathbb{E}\ell_1}.}
+}

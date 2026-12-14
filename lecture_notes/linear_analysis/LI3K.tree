@@ -1,0 +1,7 @@
+\title{Orthonormal sequence and basis}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For an inner product space #{X}, say #{x_1, x_2, \dots} in #{X} is an \em{orthonormal sequence} if #{\Vert x_n\Vert  = 1} for all #{n} and #{(x_n, x_m) = 0} for all #{n \ne m}. It is an \em{orthonormal basis} if, in addition, #{\overline{\langle x_n : n \in \mathbb{N} \rangle} = X}. [We use the same terminology for a finite sequence as well.]}

@@ -1,0 +1,11 @@
+\title{Tossing a biased coin}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Toss a (biased) coin, #{\mathbb{P}(H) = p}, and let #{(X_i)} be the results of independent tosses. If we toss a large number #{N} of times, we expect approximately #{pN} heads and #{(1 - p)N} tails. The probability of any particular sequence of #{pN} heads and #{(1 - p)N} tails is}
+
+##{p^{pN} (1 - p)^{(1 - p)N} = 2^{N(p \log p + (1 - p) \log(1 - p))} = 2^{-NH(X)}.}
+
+\p{Not every sequence will be like this, but there is only a small probability of atypical sequences (e.g. #{N} heads).}

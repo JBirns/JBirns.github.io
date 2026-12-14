@@ -1,0 +1,13 @@
+\title{Examples of adjoints}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{H = \ell_2}.}
+
+\ul{
+\li{#{I = } identity: #{I^* = I}, because #{(x, y) = (x, y)} (or by matrices).}
+\li{#{(\lambda I)^* = \overline{\lambda} I}, as #{(\lambda x, y) = (x, \overline{\lambda} y)}.}
+\li{#{(\text{left shift})^* = \text{right shift}} (by matrices).}
+}

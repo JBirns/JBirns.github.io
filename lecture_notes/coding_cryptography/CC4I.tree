@@ -1,0 +1,14 @@
+\title{Two problems, one technique}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The two problems}
+
+\ul{
+\li{recovering the LFSR from its stream (see [linear feedback shift registers](CC4F)),}
+\li{decoding BCH codes (\ref{CC4B}),}
+}
+
+\p{both involve writing a power series as a ratio of polynomials.}

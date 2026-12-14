@@ -1,0 +1,7 @@
+\title{Reed–Solomon codes}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{\mathbb{F} = \mathbb{F}_q} and #{n = q - 1}, this is known as a \em{Reed–Solomon code}. These are used in CDs: two Reed–Solomon codes over #{\mathbb{F}_{2^8}} with #{\delta = 5}, of lengths #{n = 32, 28} respectively. An error burst caused by scratches of about #{4000} binary errors can be corrected.}

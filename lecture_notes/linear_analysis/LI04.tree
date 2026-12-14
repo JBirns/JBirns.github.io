@@ -1,0 +1,11 @@
+\title{Finite-dimensional examples}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{\ell_2^n}: #{X = \mathbb{R}^n} (or #{\mathbb{C}^n}), #{\Vert x\Vert  = \left( \sum |x_i|^2 \right)^{1/2}}. The triangle inequality is by Cauchy–Schwarz.}
+\li{#{\ell_1^n}: #{X = \mathbb{R}^n}, #{\Vert x\Vert  = \sum |x_i|}, the “#{1}-norm”, written #{\Vert x\Vert _1}. The triangle inequality holds as #{|x_i + y_i| \le |x_i| + |y_i|} for all #{i}.}
+\li{#{\ell_\infty^n}: #{X = \mathbb{R}^n}, #{\Vert x\Vert  = \max_{1 \le i \le n} |x_i|}, the “#{\infty}-norm”, written #{\Vert x\Vert _\infty}.}
+}

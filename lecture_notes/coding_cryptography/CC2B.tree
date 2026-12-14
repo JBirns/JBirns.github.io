@@ -1,0 +1,12 @@
+\title{Reliable transmission}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A channel can \em{transmit reliably at rate #{R}} if there exist codes #{C_1, C_2, \dots} with #{C_n} of length #{n}, s.t.}
+
+\ol{
+\li{#{\lim_{n \to \infty} \rho(C_n) = R}, and}
+\li{#{\lim_{n \to \infty} \hat{e}(C_n) = 0}.}
+}

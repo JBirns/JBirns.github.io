@@ -1,0 +1,11 @@
+\title{Examples of subalgebras}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{In #{C[0, 1]}: #{\lbrace f : f \text{ a polynomial}\rbrace }. We will see later that this is dense.}
+\li{In #{C(K)}: #{\lbrace f : f(x) = 0\rbrace }, for some fixed #{x \in K}. This is not dense.}
+\li{In #{C(K)}: #{\lbrace f : f(x) = f(y)\rbrace }, for some fixed #{x, y \in K} (#{x \ne y}). This is not dense, by Urysohn.}
+}

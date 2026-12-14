@@ -1,0 +1,23 @@
+\title{Existence of adjoints}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{H} be a Hilbert space and #{T \in \mathcal{L}(H)}. Then there is a unique map #{T^* : H \to H} s.t. #{(Tx, y) = (x, T^*y)} for all #{x, y \in H}. Moreover, #{T^* \in \mathcal{L}(H)}.}
+
+\proof{
+\p{For a fixed #{y \in H}, the map #{x \mapsto (Tx, y)} is a continuous linear map (#{|(Tx, y)| \le \Vert y\Vert  \Vert T\Vert  \Vert x\Vert }). So there is a unique #{z \in H} s.t. #{(Tx, y) = (x, z)} for all #{x}, by the Riesz representation theorem (or “#{H^* = H}”). This #{z} is #{T^*y} (i.e. #{T^*} exists and is unique).}
+
+\p{\em{#{T^*} linear:} #{(Tx, \lambda y + \mu z) = (x, T^*(\lambda y + \mu z))} for all #{x}. Also}
+
+##{\begin{aligned}
+(Tx, \lambda y + \mu z) &= \overline{\lambda}(Tx, y) + \overline{\mu}(Tx, z) \\
+&= \overline{\lambda}(x, T^*y) + \overline{\mu}(x, T^*z) \\
+&= (x, \lambda T^*y + \mu T^*z) \quad (\forall x).
+\end{aligned}}
+
+\p{Hence #{T^*(\lambda y + \mu z) = \lambda T^*y + \mu T^*z}.}
+
+\p{\em{#{T^*} continuous:} we have #{|(x, T^*y)| \le \Vert y\Vert  \Vert T\Vert  \Vert x\Vert } for all #{x}. So #{\Vert T^*y\Vert  \le \Vert y\Vert  \Vert T\Vert } (take #{x = T^*y}). So #{\Vert T^*\Vert  \le \Vert T\Vert }.}
+}

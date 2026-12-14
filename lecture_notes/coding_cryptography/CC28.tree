@@ -1,0 +1,11 @@
+\title{Remarks on the AEP}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{The AEP is useful for noiseless coding. We can encode the typical sequences using block codes, and encode the atypical sequences arbitrarily.}
+\li{Many sources, which are not necessarily Bernoulli, satisfy the AEP. Under suitable hypotheses, the sequence #{\frac1n H(X_1, \dots, X_n)} is decreasing and bounded below by #{0}, and the AEP is satisfied with constant #{H = \lim_{n \to \infty} \frac1n H(X_1, \dots, X_n)}.}
+\li{For a Bernoulli source, #{H(X_1, \dots, X_n) = nH(X_1)}.}
+}

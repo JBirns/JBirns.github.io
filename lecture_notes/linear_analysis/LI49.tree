@@ -1,0 +1,15 @@
+\title{Hermitian decomposition}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{H} be a complex Hilbert space and #{T \in \mathcal{L}(H)}. Then there exist Hermitian #{T_1, T_2 \in \mathcal{L}(H)} s.t. #{T = T_1 + iT_2}.}
+
+\proof{
+\p{We have that #{T + T^*} is Hermitian, and #{i(T - T^*)} is Hermitian. Moreover}
+
+##{T = \tfrac12 (T + T^*) + i \cdot \tfrac{1}{2i} (T - T^*),}
+
+\p{with #{\frac{1}{2i}(T - T^*) = -\frac{i}{2}(T - T^*)} Hermitian.}
+}

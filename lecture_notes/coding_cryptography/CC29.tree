@@ -1,0 +1,80 @@
+\title{Capacity and Shannon’s second coding theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Recall from \ref{CC03}:}
+
+\transclude{CC2A}
+
+\transclude{CC2B}
+
+\transclude{CC2C}
+
+\p{Suppose we are given a source, with information rate #{r} bits per symbol, emitting symbols at #{s} symbols per second; and a channel, with capacity #{R} bits per transmission, transmitting symbols at #{S} transmissions per second. Usually information theorists take #{S = s = 1}. If #{rs \le RS} then you can encode and transmit reliably. If #{rs > RS} you cannot.}
+
+\p{We’ll compute the capacity of a binary symmetric channel, with error probability #{0 \le p \le 1}, later.}
+
+\transclude{CC2D}
+
+\transclude{CC2E}
+
+\transclude{CC2F}
+
+\p{\strong{Conditional entropy}}
+
+\transclude{CC2G}
+
+\transclude{CC2H}
+
+\transclude{CC2I}
+
+\p{We can replace #{X, Y} with random vectors #{X^{(r)} = (X_1, \dots, X_r)}, #{Y^{(s)} = (Y_1, \dots, Y_s)}, and similarly define #{H(X^{(r)} \mid Y^{(s)})}.}
+
+\transclude{CC2J}
+
+\transclude{CC2K}
+
+\transclude{CC2L}
+
+\transclude{CC2M}
+
+\p{By \ref{CC0Z} and \ref{CC2H}, #{I(X; Y) = H(X) + H(Y) - H(X, Y) \ge 0}, with equality iff #{X, Y} are independent. Clearly #{I(X; Y) = I(Y; X)}.}
+
+\p{Given a DMC (discrete memoryless channel) with input alphabet #{\mathcal{A}}, #{|\mathcal{A}| = m}, and output alphabet #{\mathcal{B}} finite: let #{X} be a random variable taking values in #{\mathcal{A}}, used as an input to the channel. Let #{Y} be the random variable output, depending on #{X} and the channel matrix.}
+
+\transclude{CC2N}
+
+\transclude{CC2O}
+
+\transclude{CC2P}
+
+\transclude{CC2Q}
+
+\p{Assuming \ref{CC2P}, let’s compute the capacity of certain channels.}
+
+\transclude{CC2R}
+
+\transclude{CC2S}
+
+\transclude{CC2T}
+
+\p{Now we model using the channel #{n} times as the #{n}th extension, i.e. we replace the input and output alphabets #{\mathcal{A}, \mathcal{B}} by #{\mathcal{A}^n, \mathcal{B}^n}, and}
+
+##{\mathbb{P}(y_1 \dots y_n \text{ received} \mid x_1 \dots x_n \text{ sent}) = \prod_{i=1}^n \mathbb{P}(y_i \mid x_i).}
+
+\transclude{CC2U}
+
+\transclude{CC2V}
+
+\p{To complete the proof of Shannon’s second coding theorem for the BSC with error probability #{p}, we show the operational capacity is #{\ge 1 - H(p)}.}
+
+\transclude{CC2W}
+
+\p{(Note that \ref{CC2W} deals with the average error rate #{e}, not the error rate #{\hat{e}}, but we will show that this is OK later.)}
+
+\transclude{CC2X}
+
+\transclude{CC2Y}
+
+\transclude{CC2Z}

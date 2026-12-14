@@ -1,0 +1,7 @@
+\title{Error rate and information rate}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider a communication channel with input alphabet #{\mathcal{A}} and output alphabet #{\mathcal{B}}. A code of length #{n} is a subset #{C} of #{\mathcal{A}^n}. The \em{error rate} is #{\hat{e}(C) = \max_{c \in C} \mathbb{P}(\text{error} \mid c \text{ sent})}. The \em{information rate} is #{\rho(C) = \frac{\log |C|}{n}}.}

@@ -1,0 +1,11 @@
+\title{Entropy}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{entropy} of #{X} is}
+
+##{H(X) = -\sum_{i=1}^n p_i \log p_i = H(p_1, \dots, p_n),}
+
+\p{where #{\log \equiv \log_2}. Note #{H(X) \ge 0}, with equality iff #{X} is (almost surely) constant. It is measured in \em{bits} (binary digits). Convention: #{0 \log 0 = 0}.}

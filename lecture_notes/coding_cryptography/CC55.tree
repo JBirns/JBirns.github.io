@@ -1,0 +1,62 @@
+\title{Examples of public key cryptography}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{\strong{The Rabin cryptosystem}}
+
+\ul{
+\li{\em{Private key:} two large distinct primes #{p, q \equiv 3 \pmod 4}.}
+\li{\em{Public key:} #{N = pq}.}
+\li{#{\mathcal{M} = \mathcal{C} = \lbrace 1, 2, \dots, N - 1\rbrace  = \mathbb{Z}_N^\times}, the alphabet.}
+\li{Encrypt #{m \in \mathcal{M}} as #{c \equiv m^2 \pmod N}. Usually we restrict the alphabet s.t. #{(m, N) = 1} and #{m > \sqrt N}. The ciphertext is #{c \in \mathcal{C}}.}
+\li{Receive #{c}. Use \ref{CC54} to solve for #{x_1, x_2} s.t. #{x_1^2 \equiv c \pmod p} and #{x_2^2 \equiv c \pmod q}. Then use the CRT to find #{x} s.t. #{x \equiv x_1 \pmod p}, #{x \equiv x_2 \pmod q}, hence #{x^2 \equiv c \pmod N}.}
+}
+
+\p{Claim: breaking Rabin is essentially as difficult as factoring #{N}.}
+
+\transclude{CC56}
+
+\p{To decrypt Rabin: find all four solutions to #{x^2 \equiv c \pmod N}. Messages should include enough redundancy that only one of these possibilities makes sense.}
+
+\transclude{CC57}
+
+\p{\strong{RSA}}
+
+\p{Preliminaries: suppose #{N = pq}, with #{p, q} distinct large primes. We claim that if we know a multiple #{m} of #{\phi(N) = (p - 1)(q - 1)}, then factoring #{N} is “easy”.}
+
+\p{Write #{O_p(x)} for the order of #{x} in #{(\mathbb{Z}/p\mathbb{Z})^\times}. Write #{m = 2^a b}, #{a \ge 1}, #{b} odd. Let}
+
+##{X = \lbrace x \in (\mathbb{Z}/N\mathbb{Z})^\times : O_p(x^b) \ne O_q(x^b)\rbrace .}
+
+\transclude{CC58}
+
+\p{To factorise #{N} when #{x \in X}, compute #{(y^{2^t} - 1, N)} for #{0 \le t < a}. We know it equals #{p} for one of these choices, hence we obtain a factor of #{N}.}
+
+\p{\strong{The RSA cryptosystem}}
+
+\p{Named after Rivest, Shamir, Adleman (1977); earlier developed by C. Cocks at GCHQ in 1973.}
+
+\ul{
+\li{Choose two large distinct primes #{p, q} at random, kept secret. Set #{N = pq}, the public key (a.k.a. public modulus).}
+\li{Choose #{e} randomly s.t. #{(e, \phi(N)) = 1}; #{e} is the \em{encrypting exponent}.}
+\li{Euclid says there exist #{d, k} s.t. #{de - k\phi(N) = 1} (found in polynomial time); #{d} is the \em{decrypting exponent}. Note #{de \equiv 1 \pmod{\phi(N)}}.}
+\li{\em{Public key:} #{(N, e)}. Encrypt #{m \in \mathcal{M}} as #{c \equiv m^e \pmod N}.}
+\li{\em{Private key:} #{(N, d)} [or #{d}]. Decrypt #{c \in \mathcal{C}} as #{x \equiv c^d \pmod N}.}
+}
+
+\p{By Euler–Fermat, #{x \equiv (m^e)^d \equiv m^{de} = m^{k\phi(N) + 1} \equiv m \pmod N}. So the decrypting function is inverse to the encrypting function. (Note #{\mathbb{P}((m, N) \ne 1)} is very small.)}
+
+\p{#{E} intercepts some ciphertext and needs to find the plaintext, knowing only the public key. This is tantamount to finding the factors #{p, q} of #{N}, so that #{\phi(N)} can be computed.}
+
+\transclude{CC59}
+
+\transclude{CC5A}
+
+\transclude{CC5B}
+
+\p{This suggests:}
+
+\transclude{CC5C}
+
+\p{Diffie and Hellman conjectured this is as difficult as solving the discrete logarithm problem.}

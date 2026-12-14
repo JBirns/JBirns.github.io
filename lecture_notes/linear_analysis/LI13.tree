@@ -1,0 +1,27 @@
+\title{The dual of the p-sequence space}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{1 < p < \infty} and #{\frac1p + \frac1q = 1}. Then the mapping #{\theta : \ell_q \to \ell_p^*}, #{y \mapsto \phi_y}, is an isometric isomorphism. (“#{\ell_p^* = \ell_q}”.)}
+
+\proof{
+\p{\em{#{\theta} linear:} as #{\phi_{\lambda y + \mu y'} = \lambda \phi_y + \mu \phi_{y'}}.}
+
+\p{\em{#{\theta} isometry:} #{\Vert \phi_y\Vert  = \Vert y\Vert _q} for all #{y}. Hence #{\theta} is injective since #{\ker \theta = \lbrace 0\rbrace }.}
+
+\p{\em{#{\theta} surjective:} given #{T \in \ell_p^*}, define #{y_n = Te_n} for all #{n}. We need to show #{y \in \ell_q} and #{T = \phi_y}.}
+
+\p{Let}
+
+##{x_n = \begin{cases} |y_n|^{q/p} \operatorname{sgn}(y_n), & n \le N, \\ 0, & n > N, \end{cases}}
+
+\p{where #{N} is fixed. Then #{x \in \ell_p} with #{\Vert x\Vert _p = \left( \sum_1^N |y_n|^q \right)^{1/p}}. Now}
+
+##{Tx = \sum_1^N x_n y_n = \sum_1^N |y_n|^{q/p + 1} = \sum_1^N |y_n|^q.}
+
+\p{So #{\sum_1^N |y_n|^q \le \Vert T\Vert  \left( \sum_1^N |y_n|^q \right)^{1/p}}, i.e. #{\left( \sum_1^N |y_n|^q \right)^{1 - 1/p} \le \Vert T\Vert }, so #{\sum_1^N |y_n|^q \le \Vert T\Vert ^q}. Hence #{y \in \ell_q}.}
+
+\p{\em{#{T = \phi_y}:} #{T = \phi_y} on #{e_1, e_2, \dots}. Hence #{T = \phi_y} on the closed linear span of #{e_1, e_2, \dots}, since #{T, \phi_y} are linear and continuous. So #{T = \phi_y} on #{\ell_p}.}
+}

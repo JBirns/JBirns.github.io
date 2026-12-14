@@ -1,0 +1,16 @@
+\title{Typical sets}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The AEP for a source #{X_1, X_2, \dots} is equivalent to the following property: for all #{\varepsilon > 0}, there exists #{n_0(\varepsilon)} s.t. for all #{n \ge n_0(\varepsilon)} there exists a “typical set” #{T_n \subseteq \mathcal{A}^n} s.t.}
+
+\ol{
+\li{#{\mathbb{P}((X_1, \dots, X_n) \in T_n) > 1 - \varepsilon};}
+\li{#{2^{-n(H + \varepsilon)} \le p(x_1, \dots, x_n) \le 2^{-n(H - \varepsilon)}} for all #{(x_1, \dots, x_n) \in T_n}.}
+}
+
+\proof{
+\p{Omitted.}
+}

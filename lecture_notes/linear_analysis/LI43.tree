@@ -1,0 +1,7 @@
+\title{Adjoint}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{T^*} is called the \em{adjoint} of #{T}.}

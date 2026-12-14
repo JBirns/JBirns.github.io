@@ -1,0 +1,7 @@
+\title{Inner product space}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{An \em{inner product space} is a vector space #{X} with an inner product #{(\cdot, \cdot)}.}

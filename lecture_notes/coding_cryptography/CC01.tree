@@ -1,0 +1,37 @@
+\title{Overview}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A schematic diagram of Shannon’s model of communication:}
+
+##{\text{SOURCE} \longrightarrow \text{ENCODER} \xrightarrow{\; \text{channel}\; } \text{DECODER} \longrightarrow \text{RECEIVER}.}
+
+\p{The source is Alice (#{A}) and the receiver is Bob (#{B}). Alice’s message is encoded as codewords and sent through the channel, where it is subject to “noise” (errors) and perhaps to an eavesdropper, Eve (#{E}). The decoder takes the received word, corrects errors, and recovers the message.}
+
+\p{Examples: optical and electrical telegraphs, mobile messaging (compression), postcodes, audio CDs (error correction), zip and gz files (compression), digital photos: jpeg (compression with data loss), PINs (cryptography).}
+
+\p{Given a source and a channel (modelled probabilistically), the basic problem is to design an encoder to transmit messages \em{economically} (noiseless coding; data compression) and \em{reliably} (noisy coding).}
+
+\transclude{CC02}
+
+\p{Requirements:}
+
+\ul{
+\li{IA Probability: expectation, WLLN;}
+\li{IA Numbers and Sets: division algorithm, congruences;}
+\li{IB Linear Algebra: vector spaces (usually over #{\mathbb{F}_2});}
+\li{IB Groups, Rings and Modules: finite fields, e.g. #{\mathbb{F}_q}, #{q = 2^\alpha}.}
+}
+
+\p{Plan:}
+
+\ol{
+\li{Noiseless coding: entropy, optimality;}
+\li{Error correcting codes: noisy channels;}
+\li{Information theory: Shannon’s theorems;}
+\li{Examples of codes;}
+\li{Cryptography: public key ciphers, e.g. RSA.}
+}
+
+\p{Books: Welsh [W] for chapters 1–4; Goldie and Pinch [GP]; online notes: Carne, Körner.}

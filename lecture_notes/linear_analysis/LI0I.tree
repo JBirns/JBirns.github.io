@@ -1,0 +1,7 @@
+\title{Completeness of the sequence spaces}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In fact, each #{\ell_p} (#{1 \le p \le \infty}) is complete: exercise (or see later).}

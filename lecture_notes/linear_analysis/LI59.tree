@@ -1,0 +1,11 @@
+\title{Non-zero approximate eigenvalues are eigenvalues}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a Banach space, #{T \in \mathcal{L}(X)} compact, and #{\lambda \in \mathbb{C}} with #{\lambda \ne 0}. Then #{\lambda} an approximate eigenvalue #{\Rightarrow} #{\lambda} an eigenvalue.}
+
+\proof{
+\p{Let #{\lambda} be an approximate eigenvalue of #{T}. So there is #{(x_n)} in #{X} with #{\Vert x_n\Vert  = 1} for all #{n} and #{Tx_n - \lambda x_n \to 0}. So there is a subsequence #{(x_{n_i})} with #{Tx_{n_i} \to y}, some #{y \in X}. So #{\lambda x_{n_i} \to y} (so #{y \ne 0} as #{\Vert \lambda x_{n_i}\Vert  = |\lambda|}). So #{x_{n_i} \to \frac{y}{\lambda}} (since #{\lambda \ne 0}). But #{Tx_{n_i} - \lambda x_{n_i} \to 0}, so #{T(\frac{y}{\lambda}) - \lambda(\frac{y}{\lambda}) = 0}.}
+}

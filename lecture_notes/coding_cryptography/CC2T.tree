@@ -1,0 +1,26 @@
+\title{Capacity of the binary erasure channel}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{BEC, erasure probability #{p}, input #{X}, output #{Y}. Let #{\mathbb{P}(X = 0) = \alpha}, #{\mathbb{P}(X = 1) = 1 - \alpha}. Then #{\mathbb{P}(Y = 0) = \alpha(1 - p)}, #{\mathbb{P}(Y = \ast) = p}, #{\mathbb{P}(Y = 1) = (1 - \alpha)(1 - p)}. So #{H(X \mid Y = 0) = H(X \mid Y = 1) = 0}, and}
+
+##{H(X \mid Y = \ast) = -\sum_x \mathbb{P}(X = x \mid Y = \ast) \log \mathbb{P}(X = x \mid Y = \ast) = \dots = H(\alpha).}
+
+\p{So #{H(X \mid Y) = pH(\alpha)}. So}
+
+##{\begin{aligned}
+C = \max_\alpha I(X; Y) &= \max_\alpha \left( H(X) - H(X \mid Y) \right) = \max_\alpha \left( H(\alpha) - pH(\alpha) \right) \\
+&= (1 - p) \max_\alpha H(\alpha) = 1 - p,
+\end{aligned}}
+
+\p{with the max attained for #{\alpha = \frac12}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=2]
+\draw[->] (0, 0) -- (1.2, 0) node[right] {$p$};
+\draw[->] (0, 0) -- (0, 1.2) node[above] {$C$};
+\draw[thick] (0, 1) -- (1, 0);
+\node[below] at (1, 0) {$1$};
+\node[left] at (0, 1) {$1$};
+\end{tikzpicture}}

@@ -1,0 +1,19 @@
+\title{Subadditivity of entropy}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X, Y} be random variables taking values in #{\mathcal{A}, \mathcal{B}} respectively. Then #{H(X, Y) \le H(X) + H(Y)}, with equality iff #{X, Y} are independent.}
+
+\proof{
+\p{Let #{\mathcal{A} = \lbrace x_1, \dots, x_m\rbrace }, #{\mathcal{B} = \lbrace y_1, \dots, y_n\rbrace }. Let #{p_{ij} = \mathbb{P}(X = x_i, Y = y_j)}, #{p_i = \mathbb{P}(X = x_i)}, #{q_j = \mathbb{P}(Y = y_j)}. Apply Gibbs’ inequality to the probability distributions #{\lbrace p_{ij}\rbrace }, #{\lbrace p_i q_j\rbrace } to obtain}
+
+##{\begin{aligned}
+-\sum_{i,j} p_{ij} \log p_{ij} &\le -\sum_{i,j} p_{ij} \log(p_i q_j) \\
+&= -\sum_i \Big( \sum_j p_{ij} \Big) \log p_i - \sum_j \Big( \sum_i p_{ij} \Big) \log q_j \\
+&= -\sum_i p_i \log p_i - \sum_j q_j \log q_j.
+\end{aligned}}
+
+\p{So #{H(X, Y) \le H(X) + H(Y)}. By Gibbs, we have equality #{\iff} #{p_{ij} = p_i q_j} for all #{i, j} #{\iff} #{X, Y} are independent.}
+}

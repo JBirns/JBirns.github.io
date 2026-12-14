@@ -1,0 +1,11 @@
+\title{Parity check matrix from standard form}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An #{(n, k)}-linear code with generator matrix #{G = (I_k \mid B)} has parity check matrix #{H = (B^T \mid I_{n-k})}.}
+
+\proof{
+\p{#{GH^T = (I_k \mid B) \begin{pmatrix} B \\ I_{n-k} \end{pmatrix} = B + B = 0}. So the rows of #{H} generate a subcode of #{C^\perp}. But #{\operatorname{rank} H = n - k}, since #{H} contains #{I_{n-k}} as a submatrix, and #{n - k = \operatorname{rank} C^\perp} by \ref{CC39}. Hence #{C^\perp} has generator matrix #{H}, and #{H} is a parity check matrix for #{C}.}
+}

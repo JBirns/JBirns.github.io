@@ -1,0 +1,7 @@
+\title{Constructing finite fields}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{p} is prime, #{\mathbb{F}_p = \mathbb{Z}/p\mathbb{Z}}, and #{f(X) \in \mathbb{F}_p[X]} is irreducible. Then #{K = \mathbb{F}_p[X]/(f)} is a field of order #{p^{\deg f}}, and every finite field so arises.}

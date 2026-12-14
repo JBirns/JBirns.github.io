@@ -1,0 +1,27 @@
+\title{Asymptotics of the volume}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\displaystyle \lim_{n \to \infty} \frac{\log V(n, \lfloor n\delta \rfloor)}{n} = H(\delta)}.}
+
+\proof{
+\p{Without loss of generality #{0 < \delta < \frac12}. Let #{0 \le r \le \frac n2}. Recall #{V(n, r) = \sum_{i=0}^r \binom{n}{i}}, so}
+
+##{\binom{n}{r} \le V(n, r) \le (r + 1) \binom{n}{r}. \qquad (*)}
+
+\p{Recall Stirling’s formula: #{\ln n! = n \ln n - n + O(\log n)}. So}
+
+##{\ln \binom{n}{r} = (n \ln n - n) - (r \ln r - r) - \left( (n - r) \ln(n - r) - (n - r) \right) + O(\log n),}
+
+\p{so}
+
+##{\log \binom{n}{r} = -r \log \frac{r}{n} - (n - r) \log\left( \frac{n - r}{n} \right) + O(\log n) = nH\left( \frac{r}{n} \right) + O(\log n).}
+
+\p{By (#{*}),}
+
+##{H\left( \frac{r}{n} \right) + O\left( \frac{\log n}{n} \right) \le \frac{\log V(n, r)}{n} \le H\left( \frac{r}{n} \right) + O\left( \frac{\log n}{n} \right).}
+
+\p{Taking #{r = \lfloor n\delta \rfloor} and using continuity of #{H}, #{\lim_{n \to \infty} \frac{\log V(n, \lfloor n\delta \rfloor)}{n} = H(\delta)}.}
+}

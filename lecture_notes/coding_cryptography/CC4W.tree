@@ -1,0 +1,12 @@
+\title{Remarks on stream ciphers}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{The maximum period of an FSR of length #{d} is #{2^d}.}
+\li{The maximum period of an LFSR of length #{d} is #{2^d - 1}.}
+\li{Stream ciphers using LFSRs can fail at level 2 due to the Berlekamp–Massey method.}
+\li{Why should we use this cryptosystem? It’s cheap, fast and easy to use; messages are encrypted and decrypted “on the fly”; it is error tolerant.}
+}

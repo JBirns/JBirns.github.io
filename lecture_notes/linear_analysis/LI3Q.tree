@@ -1,0 +1,11 @@
+\title{Finite-dimensional inner product spaces}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be an #{n}-dimensional inner product space. Then #{X} is isometrically isomorphic to #{\ell_2^n}.}
+
+\proof{
+\p{Let #{e_1, \dots, e_n} be an ONB. Define #{T : X \to \ell_2^n}, #{\sum \lambda_i e_i \mapsto (\lambda_1, \dots, \lambda_n)}. Then #{T} is a linear bijection. Also #{\left\Vert  \sum \lambda_i e_i \right\Vert ^2 = \sum |\lambda_i|^2} and #{\Vert (\lambda_1, \dots, \lambda_n)\Vert ^2 = \sum |\lambda_i|^2}. So #{\Vert Tx\Vert  = \Vert x\Vert } for all #{x \in X}.}
+}

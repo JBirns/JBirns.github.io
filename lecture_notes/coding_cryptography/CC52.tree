@@ -1,0 +1,7 @@
+\title{Polynomial time}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An algorithm \em{runs in polynomial time} if the number of operations is #{\le c(\text{input size})^d} for some constants #{c, d}.}

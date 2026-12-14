@@ -1,0 +1,11 @@
+\title{Examples of inner products}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{Usual Euclidean space: #{\mathbb{R}^n} (or #{\mathbb{C}^n}) with #{(x, y) = \sum_1^n x_i \overline{y_i}}, #{\Vert x\Vert  = \left( \sum |x_i|^2 \right)^{1/2}}.}
+\li{On #{\ell_2}: #{(x, y) = \sum_1^\infty x_i \overline{y_i}} (converges, by Hölder): #{\Vert x\Vert  = \left( \sum |x_i|^2 \right)^{1/2}}.}
+\li{On #{C[0, 1]}: #{(f, g) = \int_0^1 f\overline{g} \, dx}, giving #{\Vert f\Vert  = \left( \int |f|^2 \right)^{1/2}}.}
+}

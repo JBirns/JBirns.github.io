@@ -1,0 +1,7 @@
+\title{Norms that see the definition of the space}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In general, we often need the norm to “take into account” the definition of the vector space to have completeness.}

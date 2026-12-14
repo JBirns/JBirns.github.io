@@ -1,0 +1,16 @@
+\title{Finite-dimensional spaces are complete}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{Every finite-dimensional normed space is complete.}
+\li{If #{X} is normed and #{Y} is a finite-dimensional subspace of #{X}, then #{Y} is closed.}
+}
+
+\proof{
+\p{(1) True for #{\Vert \cdot\Vert _2}, and all other norms are equivalent, so #{X} is complete with them too.}
+
+\p{(2) In a metric space, complete #{\Rightarrow} closed, and #{Y} is complete by (1).}
+}

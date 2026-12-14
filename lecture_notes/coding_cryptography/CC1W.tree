@@ -1,0 +1,16 @@
+\title{Source and information rate}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A \em{source} is a sequence of random variables #{X_1, X_2, \dots} taking values in some alphabet #{\mathcal{A}}. A source is \em{Bernoulli} (memoryless) if #{X_1, X_2, \dots} are IID. Sometimes we write #{(X_i)}.}
+
+\p{A source #{X_1, X_2, \dots} is \em{reliably encodable at rate #{r}} if there exist subsets #{A_n \subset \mathcal{A}^n} s.t.}
+
+\ol{
+\li{#{\lim_{n \to \infty} \frac{\log |A_n|}{n} = r};}
+\li{#{\lim_{n \to \infty} \mathbb{P}((X_1, \dots, X_n) \in A_n) = 1}.}
+}
+
+\p{The \em{information rate} #{H} of a source is the infimum of all reliable encoding rates.}

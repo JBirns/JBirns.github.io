@@ -1,0 +1,14 @@
+\title{Parity check polynomial}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{(Definition/Corollary.) If #{g \cdot h = X^n - 1}, taking #{h(X) = b_0 + b_1 X + \dots + b_{n-k} X^{n-k}} (#{b_{n-k} \ne 0}), the \em{parity check matrix} is the #{k \times n} matrix}
+
+##{H = \begin{pmatrix}
+b_{n-k} & b_{n-k-1} & \cdots & b_1 & b_0 & & \\
+& b_{n-k} & \cdots & & b_1 & b_0 & \\
+& & \ddots & & & & \ddots \\
+& & & b_{n-k} & \cdots & & b_0
+\end{pmatrix}.}

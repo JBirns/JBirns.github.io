@@ -1,0 +1,17 @@
+\title{Matrix of the adjoint}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{T} has matrix #{A} (with respect to an ONB #{(e_n)}) then #{T^*} has matrix #{\overline{A}^T}. Indeed,}
+
+##{(T^*e_j, e_i) = \overline{(e_i, T^*e_j)} = \overline{(Te_i, e_j)} = \overline{a_{ji}}.}
+
+\p{But we cannot use “#{\overline{A}^T}” to define #{T^*} because:}
+
+\ul{
+\li{#{H} might not have an ONB (i.e. #{H} not separable);}
+\li{it might depend on the choice of ONB;}
+\li{there is no reason why #{\overline{A}^T} should correspond to an operator.}
+}

@@ -1,0 +1,7 @@
+\title{Equivalent description of the maximum code size}
+\taxon{Corollary}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Equivalently, #{A(n, d) = \max\lbrace m : \exists \text{ an } [n, m, d']\text{-code for some } d' \ge d\rbrace }.}

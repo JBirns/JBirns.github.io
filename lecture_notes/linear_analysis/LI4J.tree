@@ -1,0 +1,7 @@
+\title{Thinking about invertibility}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The last condition for #{\lambda \in \sigma(T)} is generally not helpful. In general, it is less helpful to think of “invertible” as injective and surjective. It is better to think of “invertible” as having an inverse, i.e. multiplying to the identity, as seen from the proofs of the previous two theorems.}

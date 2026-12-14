@@ -1,0 +1,48 @@
+\title{Prefix-free codes}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For an alphabet #{\mathcal{A}}, #{|\mathcal{A}| < \infty}, let #{\mathcal{A}^* = \bigcup_{n \ge 0} \mathcal{A}^n}, the set of all finite strings in #{\mathcal{A}}. The \em{concatenation} of two strings #{x = x_1 \dots x_r}, #{y = y_1 \dots y_s} is #{xy = x_1 \dots x_r y_1 \dots y_s}.}
+
+\transclude{CC0A}
+
+\transclude{CC0B}
+
+\transclude{CC0C}
+
+\p{We send a message #{x_1 \dots x_n \in \mathcal{A}^*} as #{c(x_1) \dots c(x_n) \in \mathcal{B}^*}, i.e. #{c} extends to a function #{c^* : \mathcal{A}^* \to \mathcal{B}^*}.}
+
+\transclude{CC0D}
+
+\p{We need #{c} to be injective, but this is not enough:}
+
+\transclude{CC0E}
+
+\p{Terminology: if #{|\mathcal{A}| = m}, #{|\mathcal{B}| = a}, we call #{c} an \em{#{a}-ary code of size #{m}}. #{2}-ary #{\equiv} binary, #{3}-ary #{\equiv} ternary.}
+
+\p{Our aim is to construct decipherable codes with short word lengths. Assuming #{c} is injective, the following codes are always decipherable:}
+
+\ol{
+\li{A \em{block code} has all codewords the same length (e.g. the Greek fire code, ASCII).}
+\li{A \em{comma code} reserves a letter from #{\mathcal{B}} to signal the end of a word (e.g. spelling words).}
+\li{A \em{prefix-free code} is one where no codeword is the prefix of any other distinct word (if #{x, y \in \mathcal{B}^*} then #{x} is a \em{prefix} of #{y} if #{y = xz} for some #{z \in \mathcal{B}^*}).}
+}
+
+\p{(1) and (2) are special cases of (3). As we can decode the message as it is received, prefix-free codes are sometimes called \em{instantaneous} or \em{self-punctuating} codes.}
+
+\p{\em{Exercise:} find a decipherable code which is not prefix-free.}
+
+\p{\em{Kraft’s inequality.} Let #{|\mathcal{A}| = m}, #{|\mathcal{B}| = a}, and let the code #{c : \mathcal{A} \to \mathcal{B}^*} have word lengths #{\ell_1, \dots, \ell_m}. Kraft’s inequality is}
+
+##{\sum_{i=1}^m a^{-\ell_i} \le 1. \qquad (*)}
+
+\transclude{CC0F}
+
+\transclude{CC0G}
+
+\transclude{CC0H}
+
+\transclude{CC0I}
+
+\p{We can therefore restrict attention to prefix-free codes.}

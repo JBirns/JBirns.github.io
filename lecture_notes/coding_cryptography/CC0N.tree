@@ -1,0 +1,27 @@
+\title{Gibbs’ inequality}
+\taxon{Proposition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(p_1, \dots, p_n)}, #{(q_1, \dots, q_n)} be probability distributions. Then}
+
+##{-\sum p_i \log p_i \le -\sum p_i \log q_i,}
+
+\p{with equality #{\iff} #{p_i = q_i} for all #{i}.}
+
+\proof{
+\p{Since #{\log x = \frac{\ln x}{\ln 2}}, we may replace #{\log} by #{\ln} in the proof. Put #{I = \lbrace 1 \le i \le n : p_i \ne 0\rbrace }.}
+
+\p{Now #{\ln x \le x - 1} for all #{x > 0}, with equality iff #{x = 1}. So #{\ln \frac{q_i}{p_i} \le \frac{q_i}{p_i} - 1} for all #{i \in I}. So}
+
+##{\sum_{i \in I} p_i \ln \frac{q_i}{p_i} \le \sum_{i \in I} q_i - \sum_{i \in I} p_i = \sum_{i \in I} q_i - 1 \le 1 - 1 = 0.}
+
+\p{So #{-\sum_{i \in I} p_i \ln p_i \le -\sum_{i \in I} p_i \ln q_i}, so #{-\sum_{i=1}^n p_i \ln p_i \le -\sum_{i=1}^n p_i \ln q_i}.}
+
+\p{If equality holds then #{\sum_{i \in I} q_i = 1} and #{\frac{q_i}{p_i} = 1} for all #{i \in I}. So}
+
+##{q_i = \begin{cases} p_i, & i \in I, \\ 0, & \text{otherwise}, \end{cases}}
+
+\p{i.e. #{q_i = p_i} for all #{i}.}
+}

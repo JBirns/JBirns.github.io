@@ -1,0 +1,7 @@
+\title{Uniqueness of the Hermitian decomposition}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{T_1, T_2} are unique. Indeed, if also #{T = T_1' + iT_2'}, then #{(T_1 - T_1') + i(T_2 - T_2') = 0} and (taking adjoints) #{(T_1 - T_1') - i(T_2 - T_2') = 0}. So #{T_1 - T_1' = T_2 - T_2' = 0}.}

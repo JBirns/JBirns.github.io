@@ -1,0 +1,12 @@
+\title{Properties of compact operators}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\strong{(2)} #{T} compact #{\Rightarrow} #{T(B_X)} bounded #{\Rightarrow} #{T} continuous.}
+\li{\strong{(3)} For #{X} infinite-dimensional, #{\mathrm{Id}_X : X \to X}, #{x \mapsto x}, is \em{not} a compact operator, because #{B_X} is not compact.}
+\li{\strong{(4)} #{T : X \to Y} is compact #{\iff} every bounded sequence #{(x_n)} in #{X} has a subsequence #{(x_{n_i})} s.t. #{(Tx_{n_i})} is convergent in #{Y} (because compact #{\iff} sequentially compact).}
+\li{\strong{(5)} If #{Y} is Banach then #{T : X \to Y} is compact #{\iff} #{T(B_X)} is totally bounded.}
+}

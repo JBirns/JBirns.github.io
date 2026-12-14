@@ -1,0 +1,20 @@
+\title{Rank of Reed–Muller codes}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{The vectors #{v_{i_1} \wedge \dots \wedge v_{i_s}} (#{1 \le i_1 < i_2 < \dots < i_s \le d} and #{0 \le s \le d}) are a basis for #{\mathbb{F}_2^n}.}
+\li{#{\operatorname{rank}(RM(d, r)) = \sum_{s=0}^r \binom{d}{s}}.}
+}
+
+\proof{
+\p{(1) We’ve listed #{\sum_{s=0}^d \binom{d}{s} = (1 + 1)^d = 2^d = n} vectors, so it is enough to check spanning, i.e. #{RM(d, d) = \mathbb{F}_2^n}. Let #{p \in X}. Put}
+
+##{y_i = \begin{cases} v_i, & p_i = 0, \\ v_0 + v_i, & p_i = 1. \end{cases}}
+
+\p{Then #{\mathbf{1}_{\lbrace p\rbrace } = y_1 \wedge \dots \wedge y_d}. Expand this using the distributive law to see #{\mathbf{1}_{\lbrace p\rbrace } \in RM(d, d)}. But the #{\lbrace \mathbf{1}_{\lbrace p\rbrace } : p \in X\rbrace } span #{\mathbb{F}_2^n}, so the given vectors form a basis.}
+
+\p{(2) #{RM(d, r)} is spanned by #{v_{i_1} \wedge \dots \wedge v_{i_s}} for #{1 \le i_1 < \dots < i_s \le d} with #{0 \le s \le r}. These vectors are linearly independent by (1), so they form a basis. Hence the rank is #{\sum_{s=0}^r \binom{d}{s}}.}
+}

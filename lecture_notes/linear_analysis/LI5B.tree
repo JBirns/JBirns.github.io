@@ -1,0 +1,21 @@
+\title{Few large eigenvalues}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a Banach space and #{T \in \mathcal{L}(X)} compact. Then for all #{\delta > 0}, #{T} has only finitely many eigenvalues with #{|\lambda| > \delta}.}
+
+\proof{
+\p{Suppose #{\lambda_1, \lambda_2, \dots} are distinct eigenvalues of #{T} with #{|\lambda_n| > \delta} for all #{n}. For each #{n}, there is #{x_n \in X}, #{x_n \ne 0}, with #{Tx_n = \lambda_n x_n}. Then the #{x_n} are linearly independent (if #{c_{i_1} x_{i_1} + \dots + c_{i_k} x_{i_k} = 0} is the shortest linear dependence, apply #{T - \lambda_{i_1}} to get a shorter one).}
+
+\p{Let #{X_n = \langle x_1, \dots, x_n \rangle}. There is #{y_n \in X_n}, #{\Vert y_n\Vert  = 1}, s.t. #{d(y_n, X_{n-1}) = 1}, by Riesz’s lemma.}
+
+\p{Claim: #{(Ty_n)} has no convergent subsequence. Say #{y_n = c_1 x_1 + \dots + c_n x_n} for some #{c_1, \dots, c_n \in \mathbb{C}}. Then #{Ty_n = \lambda_1 c_1 x_1 + \dots + \lambda_n c_n x_n}. Thus #{Ty_n \in X_n}. Also #{Ty_n - \lambda_n y_n \in X_{n-1}}. So}
+
+##{d(Ty_n, X_{n-1}) = d(\lambda_n y_n, X_{n-1}) = |\lambda_n|.}
+
+\p{So for any #{m < n}: #{Ty_m \in X_m \subset X_{n-1}} and #{d(Ty_n, X_{n-1}) = |\lambda_n| \ge \delta}. So #{\Vert Ty_n - Ty_m\Vert  \ge \delta}.}
+
+\p{This contradicts the compactness of #{T}.}
+}

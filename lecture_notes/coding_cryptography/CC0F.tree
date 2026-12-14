@@ -1,0 +1,29 @@
+\title{Kraft}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A prefix-free code (with word lengths #{\ell_1, \dots, \ell_m}) exists #{\iff} (#{*}) holds.}
+
+\proof{
+\p{Rewrite (#{*}) as}
+
+##{\sum_{\ell=1}^s n_\ell a^{-\ell} \le 1, \qquad (**)}
+
+\p{where #{n_\ell} is the number of codewords of length #{\ell}, and #{s = \max_{1 \le i \le m} \ell_i}.}
+
+\p{(#{\Rightarrow}) If #{c : \mathcal{A} \to \mathcal{B}^*} is prefix-free then}
+
+##{n_1 a^{s-1} + n_2 a^{s-2} + \dots + n_{s-1} a + n_s \le a^s,}
+
+\p{since the LHS is the number of strings of length #{s} in #{\mathcal{B}} with some codeword of #{c} as a prefix, and the RHS is the number of strings of length #{s}. Now divide by #{a^s} to get (#{**}).}
+
+\p{(#{\Leftarrow}) Given #{n_1, \dots, n_s} satisfying (#{**}), we try to construct a prefix-free code #{c} with #{n_\ell} codewords of length #{\ell} for all #{\ell \le s}. Proceed by induction on #{s}, where #{s = 1} is clear (as (#{**}) gives #{n_1 \le a}, so we can choose a code).}
+
+\p{By the induction hypothesis, there is a prefix-free code #{\hat{c}} with #{n_\ell} codewords of length #{\ell} for all #{\ell \le s - 1}. Now (#{**}) gives}
+
+##{\underbrace{n_1 a^{s-1} + \dots + n_{s-1} a}_{} + n_s \le a^s,}
+
+\p{where the first #{s - 1} terms on the LHS sum to the number of strings of length #{s} with some codeword of #{\hat{c}} as a prefix, and the RHS is the number of strings of length #{s}. Hence we can add #{n_s} new codewords of length #{s} to #{\hat{c}} and maintain the prefix-free property.}
+}

@@ -1,0 +1,21 @@
+\title{Cyclic codes are ideals}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A code #{C \subseteq \mathbb{F}_2^n} is cyclic iff #{\mathcal{C} = \pi(C)} satisfies}
+
+\ol{
+\li{#{0 \in \mathcal{C}};}
+\li{#{f, g \in \mathcal{C} \Rightarrow f + g \in \mathcal{C}};}
+\li{#{f \in \mathbb{F}_2[X]}, #{g \in \mathcal{C} \Rightarrow f \cdot g \in \mathcal{C}};}
+}
+
+\p{i.e. #{\mathcal{C} \trianglelefteq \mathbb{F}_2[X]/(X^n - 1)}.}
+
+\proof{
+\p{If #{g(X) = a_0 + a_1 X + \dots + a_{n-1} X^{n-1} \pmod{X^n - 1}}, then #{Xg(X) = a_{n-1} + a_0 X + \dots + a_{n-2} X^{n-1} \pmod{X^n - 1}}. So #{C} is cyclic iff (1), (2) hold and (3#{'}) holds, where (3#{'}) is: #{g(X) \in \mathcal{C} \Rightarrow Xg(X) \in \mathcal{C}}.}
+
+\p{Note (3#{'}) is the case #{f(X) = X} of (3), and in general #{f(X) = \sum a_i X^i}, so #{f(X)g(X) = \sum a_i X^i g(X) \in \mathcal{C}} by (2), as each #{X^i g(X) \in \mathcal{C}} by (3#{'}).}
+}

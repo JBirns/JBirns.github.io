@@ -1,0 +1,7 @@
+\title{Perfect secrecy}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The system #{(\mathcal{M}, \mathcal{K}, \mathcal{C})} has \em{perfect secrecy} if #{H(M \mid C) = H(M)}.}

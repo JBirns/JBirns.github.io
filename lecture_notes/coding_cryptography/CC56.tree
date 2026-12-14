@@ -1,0 +1,21 @@
+\title{Number of square roots}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{Let #{p} be an odd prime, #{(d, p) = 1}. Then #{x^2 \equiv d \pmod p} has no or two solutions.}
+\li{Let #{N = pq}, with #{p, q} distinct odd primes, and #{(d, N) = 1}. Then #{x^2 \equiv d \pmod N} has no or four solutions.}
+}
+
+\proof{
+\p{(1)}
+
+##{\begin{aligned}
+x^2 \equiv y^2 \pmod p &\iff p \mid (x^2 - y^2) \iff p \mid (x - y)(x + y) \\
+&\iff p \mid (x - y) \text{ or } p \mid (x + y) \iff x \equiv \pm y \pmod p.
+\end{aligned}}
+
+\p{(2) If #{x_0} is a solution, then by the CRT there are solutions #{x} with #{x \equiv \pm x_0 \pmod p}, #{x \equiv \pm x_0 \pmod q}, for any of the four choices of #{\pm}. By (1), these are the only solutions.}
+}

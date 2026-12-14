@@ -1,0 +1,9 @@
+\title{Approximate eigenvalue}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a complex Banach space and let #{T \in \mathcal{L}(X)}. Then #{\lambda \in \mathbb{C}} is an \em{approximate eigenvalue} of #{T} if for all #{\varepsilon > 0}, #{\exists x \in X} with #{\Vert x\Vert  = 1} and #{\Vert Tx - \lambda x\Vert  < \varepsilon}.}
+
+\p{Equivalently, #{\exists x_1, x_2, \dots \in X} with #{\Vert x_n\Vert  = 1} for all #{n} and #{Tx_n - \lambda x_n \to 0}. Call #{(x_n)} an \em{approximate eigenvector} for #{T}, eigenvalue #{\lambda}.}

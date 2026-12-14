@@ -1,0 +1,39 @@
+\title{Asymptotic GSV bound}
+\taxon{Proposition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{0 < \delta < \frac12}. Then}
+
+\ol{
+\li{#{\log V(n, \lfloor n\delta \rfloor) \le nH(\delta)};}
+\li{#{\frac1n \log A(n, \lfloor n\delta \rfloor) \ge 1 - H(\delta)},}
+}
+
+\p{where #{H(\delta) = -\delta \log \delta - (1 - \delta) \log(1 - \delta)}, as seen in \ref{CC0J}.}
+
+\proof{
+\p{(1) #{\Rightarrow} (2): by the GSV bound,}
+
+##{A(n, \lfloor n\delta \rfloor) \ge \frac{2^n}{V(n, \lfloor n\delta \rfloor - 1)} \ge \frac{2^n}{V(n, \lfloor n\delta \rfloor)},}
+
+\p{so}
+
+##{\frac{\log A(n, \lfloor n\delta \rfloor)}{n} \ge 1 - \frac{\log V(n, \lfloor n\delta \rfloor)}{n} \ge 1 - H(\delta).}
+
+\p{(1): #{H(\delta)} is increasing for #{\delta < \frac12}, so without loss of generality #{n\delta \in \mathbb{Z}}. Now}
+
+##{\begin{aligned}
+1 = (\delta + (1 - \delta))^n &= \sum_{i=0}^n \binom{n}{i} \delta^i (1 - \delta)^{n-i} \\
+&\ge \sum_{i=0}^{n\delta} \binom{n}{i} \delta^i (1 - \delta)^{n-i} = (1 - \delta)^n \sum_{i=0}^{n\delta} \binom{n}{i} \left( \frac{\delta}{1 - \delta} \right)^i \\
+&\ge (1 - \delta)^n \sum_{i=0}^{n\delta} \binom{n}{i} \left( \frac{\delta}{1 - \delta} \right)^{n\delta} \qquad \left(\text{as } \tfrac{\delta}{1 - \delta} < 1\right) \\
+&= \delta^{n\delta} (1 - \delta)^{n(1 - \delta)} V(n, n\delta).
+\end{aligned}}
+
+\p{Taking logs:}
+
+##{0 \ge n\left( \delta \log \delta + (1 - \delta) \log(1 - \delta) \right) + \log V(n, n\delta),}
+
+\p{so #{0 \ge -nH(\delta) + \log V(n, n\delta)}.}
+}

@@ -1,0 +1,18 @@
+\title{Properties of the bar product}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{\operatorname{rank}(C_1 \mid C_2) = \operatorname{rank} C_1 + \operatorname{rank} C_2};}
+\li{#{d(C_1 \mid C_2) = \min\lbrace 2d(C_1), d(C_2)\rbrace }.}
+}
+
+\proof{
+\p{(1) Suppose #{C_1} has basis #{x_1, \dots, x_k} and #{C_2} has basis #{y_1, \dots, y_\ell}. Then #{C_1 \mid C_2} has basis #{\lbrace (x_i \mid x_i) : 1 \le i \le k\rbrace  \cup \lbrace (0 \mid y_i) : 1 \le i \le \ell\rbrace }. Therefore the rank is #{k + \ell = \operatorname{rank} C_1 + \operatorname{rank} C_2}.}
+
+\p{(2) Let #{0 \ne (x \mid x + y) \in C_1 \mid C_2}. If #{y \ne 0} then #{w(x \mid x + y) = w(x) + w(x + y) \ge w(y) \ge d(C_2)}. If #{y = 0} then #{w(x \mid x + y) = 2w(x) \ge 2d(C_1)}. So #{d(C_1 \mid C_2) \ge \min\lbrace 2d(C_1), d(C_2)\rbrace }.}
+
+\p{Now, we can find #{0 \ne x \in C_1} with #{w(x) = d(C_1)}. Then #{d(C_1 \mid C_2) \le w(x \mid x) = 2d(C_1)}. Also there is #{0 \ne y \in C_2} with #{w(y) = d(C_2)}. Then #{d(C_1 \mid C_2) \le w(0 \mid y) = d(C_2)}. Hence #{d(C_1 \mid C_2) \le \min\lbrace 2d(C_1), d(C_2)\rbrace }.}
+}

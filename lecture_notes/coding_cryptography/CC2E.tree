@@ -1,0 +1,21 @@
+\title{Few errors in a BSC}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\varepsilon > 0}. A BSC with error probability #{p} is used to transmit #{n} digits. Then}
+
+##{\lim_{n \to \infty} \mathbb{P}(\text{BSC makes at least } n(p + \varepsilon) \text{ errors}) = 0.}
+
+\proof{
+\p{Consider the random variables}
+
+##{U_i = \begin{cases} 1, & \text{the } i\text{th digit is mistransmitted}, \\ 0, & \text{otherwise}. \end{cases}}
+
+\p{#{U_1, U_2, \dots} are IID and #{\mathbb{P}(U_i = 1) = p}, #{\mathbb{P}(U_i = 0) = 1 - p}. So #{\mathbb{E} U_i = p}. So}
+
+##{\mathbb{P}(\text{BSC makes } n(p + \varepsilon) \text{ errors}) = \mathbb{P}\left( \sum_{i=1}^n U_i \ge n(p + \varepsilon) \right) \le \mathbb{P}\left( \left| \frac1n \sum U_i - p \right| \ge \varepsilon \right) \to 0}
+
+\p{as #{n \to \infty}, by the WLLN (\ref{CC1Y}).}
+}

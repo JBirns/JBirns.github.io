@@ -1,0 +1,17 @@
+\title{Coding and Cryptography | Stuart Martin}
+\taxon{Lecture notes}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{These notes are based on lectures given by Professor [Stuart Martin](https://www.dpmms.cam.ac.uk/~sm137/) in Lent 2024 and are not endorsed by him. This course is self-contained including the [examples sheets](https://www.dpmms.cam.ac.uk/study/II/Coding/2023-2024/).}
+
+\ol{
+    \li{[[CC01]]}
+    \li{[[CC03]]}
+    \li{[[CC08]]}
+    \li{[[CC10]]}
+    \li{[[CC1U]]}
+    \li{[[CC30]]}
+    \li{[[CC4K]]}
+}

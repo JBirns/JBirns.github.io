@@ -1,0 +1,7 @@
+\title{Baire category theorem, nowhere dense version}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a (non-empty) complete metric space and #{F_1, F_2, \dots} closed nowhere dense. Then #{\bigcup_{n=1}^\infty F_n \ne X}.}

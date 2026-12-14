@@ -1,0 +1,11 @@
+\title{Polynomial time algorithms}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{An algorithm for factoring #{N} has input size #{\log_2 N} (#{=} the number of digits of #{N}).}
+\li{Polynomial time algorithms include: arithmetic of integers (#{+, -, \times}, division algorithm); computation of the GCD (using the Euclidean algorithm); modular exponentiation, i.e. #{x^\alpha \pmod N}; primality testing.}
+\li{Polynomial time algorithms are not known for the [factoring and discrete logarithm problems](CC51).}
+}

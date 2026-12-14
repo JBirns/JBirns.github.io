@@ -1,0 +1,19 @@
+\title{Spectral mapping theorem}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a complex Banach space, #{T \in \mathcal{L}(X)} and #{p} a (non-constant) complex polynomial. Then #{\sigma(p(T)) = \lbrace p(\lambda) : \lambda \in \sigma(T)\rbrace }.}
+
+\proof{
+\p{Given #{\mu \in \mathbb{C}}, write #{p(z) - \mu} as #{c(z - \lambda_1) \cdots (z - \lambda_n)}, for some #{c, \lambda_1, \dots, \lambda_n \in \mathbb{C}}, #{c \ne 0}.}
+
+\p{Claim: #{p(T) - \mu I} is invertible #{\iff} all #{T - \lambda_i I} are invertible. [Then we are done: #{\mu \in \sigma(p(T)) \iff} some #{\lambda_i \in \sigma(T)}, and #{\lambda_1, \dots, \lambda_n} are precisely all the #{z} with #{p(z) = \mu}.]}
+
+\p{We have #{p(T) - \mu I = c(T - \lambda_1 I) \cdots (T - \lambda_n I)}.}
+
+\p{(#{\Leftarrow}) If all #{T - \lambda_i I} are invertible, then #{p(T) - \mu I} is invertible (since #{A, B} invertible #{\Rightarrow} #{AB} invertible).}
+
+\p{(#{\Rightarrow}) Suppose some #{T - \lambda_i I} is not invertible, so #{T - \lambda_i I} is not injective or not surjective. Whence #{(T - \lambda_1 I) \cdots (T - \lambda_n I)} is not invertible [as #{A} non-injective #{\Rightarrow} #{BA} non-injective and #{A} non-surjective #{\Rightarrow} #{AB} non-surjective, and #{T - \lambda_1 I, \dots, T - \lambda_n I} commute, so we can put #{T - \lambda_i I} last or first].}
+}

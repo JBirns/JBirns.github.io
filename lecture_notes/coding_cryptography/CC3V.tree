@@ -1,0 +1,24 @@
+\title{Generator polynomials}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{C \subseteq \mathbb{F}_2[X]/(X^n - 1)} be a cyclic code. Then there is a unique #{g(X) \in \mathbb{F}_2[X]} s.t.}
+
+\ol{
+\li{#{C = \lbrace f(X) g(X) \bmod (X^n - 1) : f(X) \in \mathbb{F}_2[X]\rbrace  = (g)};}
+\li{#{g(X) \mid X^n - 1}.}
+}
+
+\p{In particular, #{p(X) \in \mathbb{F}_2[X]} represents a codeword iff #{g \mid p}. We say #{g} is the \em{generator polynomial} of #{C}.}
+
+\proof{
+\p{Let #{g} be of least degree representing a non-zero codeword. Note #{\deg g < n}. Since #{C} is cyclic, we have #{\supseteq} in (1).}
+
+\p{Let #{p \in \mathbb{F}_2[X]} represent a codeword. By the division algorithm, #{p = qg + r} for some #{q, r \in \mathbb{F}_2[X]}, #{\deg r < \deg g}. So #{r(X) = p - qg \in C}, contradicting the choice of #{g} unless #{r \equiv 0 \pmod{X^n - 1}}, i.e. #{g \mid p}. This shows #{\subseteq} in (1).}
+
+\p{Take #{p = X^n - 1} for (2).}
+
+\p{\em{Uniqueness:} suppose #{g_1, g_2} both satisfy (1) and (2). Then #{g_1 \mid g_2} and #{g_2 \mid g_1}, so #{g_1 = ug_2} for some unit #{u}. The units in #{\mathbb{F}_2[X]} are #{\lbrace 1\rbrace }, so #{g_1 = g_2}.}
+}

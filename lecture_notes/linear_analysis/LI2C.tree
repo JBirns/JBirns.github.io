@@ -1,0 +1,32 @@
+\title{Compact Hausdorff spaces are normal}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{K} be compact Hausdorff. Then #{K} is normal.}
+
+\proof{
+\p{Given disjoint closed #{A, B \subset K}: for all #{a \in A}, #{b \in B} there exist disjoint open #{U_{ab}, V_{ab}} with #{a \in U_{ab}}, #{b \in V_{ab}}.}
+
+\p{For fixed #{a \in A}, the sets #{V_{ab}} (#{b \in B}) cover #{B}. So there is a finite subcover (as #{B} is compact, being closed in #{K}), say #{V_{ab_1} \cup \dots \cup V_{ab_n}}. Let}
+
+##{U_a = U_{ab_1} \cap \dots \cap U_{ab_n}, \qquad V_a = V_{ab_1} \cup \dots \cup V_{ab_n}.}
+
+\p{So #{U_a, V_a} are disjoint and open with #{a \in U_a}, #{B \subset V_a}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) ellipse (2.4 and 1.5); \node at (2.2,1.3) {$K$};
+\draw (-1.0,0.3) circle (0.6); \node at (-1.0,1.05) {$A$};
+\fill (-1.0,0.3) circle (0.03) node[below] {$a$};
+\draw[dashed] (-1.0,0.3) circle (0.25); \node at (-1.45,0.25) {$U_a$};
+\draw (1.0,-0.3) circle (0.55); \node at (1.0,-0.3) {$B$};
+\draw[dashed] (1.0,-0.3) circle (0.8); \node at (1.95,-0.6) {$V_a$};
+\end{tikzpicture}}
+
+\p{Now, the #{U_a} (#{a \in A}) cover #{A}. So there is a finite subcover #{U_{a_1} \cup \dots \cup U_{a_r}}. Put}
+
+##{U = U_{a_1} \cup \dots \cup U_{a_r}, \qquad V = V_{a_1} \cap \dots \cap V_{a_r}.}
+
+\p{Then #{U, V} are open and disjoint, with #{A \subset U}, #{B \subset V}.}
+}

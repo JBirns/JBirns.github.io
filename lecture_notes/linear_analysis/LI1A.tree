@@ -1,0 +1,7 @@
+\title{Unit balls need not be compact}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{It is false in general that #{B(X)} is compact. E.g. in #{\ell_p}, we have #{\Vert e_n\Vert  = 1} for all #{n}, but #{\Vert e_n - e_m\Vert  \ge 1} for all #{n \ne m}. So #{B(X)} is not sequentially compact, so not compact.}

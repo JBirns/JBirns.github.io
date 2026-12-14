@@ -1,0 +1,24 @@
+\title{Noiseless coding theorem}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{(Also called the source coding theorem; Shannon 1948.) The expected word length #{\mathbb{E} S} of an optimal code satisfies}
+
+##{\frac{H(X)}{\log a} \le \mathbb{E} S < \frac{H(X)}{\log a} + 1.}
+
+\proof{
+\p{(Lower bound.) Take #{c : \mathcal{A} \to \mathcal{B}^*} decipherable with word lengths #{\ell_1, \dots, \ell_m}. Set #{q_i = \frac{a^{-\ell_i}}{D}}, where #{D = \sum_{i=1}^m a^{-\ell_i}}. Note #{\sum_{i=1}^m q_i = 1}. By Gibbs’ inequality (\ref{CC0N}),}
+
+##{\begin{aligned}
+H(X) &\le -\sum_{i=1}^m p_i \log q_i = -\sum_{i=1}^m p_i (-\ell_i \log a - \log D) \\
+&= \left( \sum p_i \ell_i \right) \log a + \log D.
+\end{aligned}}
+
+\p{By McMillan (\ref{CC0H}), #{D \le 1}, so #{\log D \le 0}. So #{H(X) \le \left( \sum p_i \ell_i \right) \log a}, i.e. #{\frac{H(X)}{\log a} \le \mathbb{E} S}. We have equality iff #{p_i = a^{-\ell_i}} for some integers #{\ell_1, \dots, \ell_m}.}
+
+\p{(Upper bound.) Take #{\ell_i = \lceil -\log_a p_i \rceil}. Then #{-\log_a p_i \le \ell_i < -\log_a p_i + 1}, so #{p_i \ge a^{-\ell_i}}. Now #{\sum a^{-\ell_i} \le \sum p_i \le 1}. By Kraft (\ref{CC0F}), there is a prefix-free code #{c} with word lengths #{\ell_1, \dots, \ell_m}. The optimal code has expected word length at most that of #{c}, which is}
+
+##{\sum_{i=1}^m p_i \ell_i < \sum_{i=1}^m p_i (-\log_a p_i + 1) = \frac{H(X)}{\log a} + 1.}
+}

@@ -1,0 +1,41 @@
+\title{The one-time pad and stream ciphers}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider streams (sequences in #{\mathbb{F}_2}) s.t. we have plaintext #{p_0, p_1, p_2, \dots}, key stream #{k_0, k_1, k_2, \dots} and ciphertext #{z_0, z_1, z_2, \dots}, with #{z_i = k_i + p_i} for all #{i}.}
+
+\transclude{CC4U}
+
+\p{So #{z = p + k} gives a stream of IID random variables with #{z_i = 0} or #{1} with probability #{\frac12} also. So without the key stream, deciphering is impossible.}
+
+\p{\em{Exercise:} a one-time pad has perfect secrecy.}
+
+\p{Problems:}
+
+\ul{
+\li{How do we generate the #{k}’s? Hard.}
+\li{How do we share the key stream? Same as the initial problem.}
+}
+
+\p{In most applications the one-time pad is not viable. Instead, share #{k_0, k_1, \dots, k_{d-1}}, using a shared FSR of length #{d} to generate #{k}. Then apply:}
+
+\transclude{CC4V}
+
+\transclude{CC4W}
+
+\p{We can also generate new key streams from old ones:}
+
+\transclude{CC4X}
+
+\p{Conclusions:}
+
+\ul{
+\li{Adding the outputs of two LFSRs is no more economical than producing the same string with a single LFSR.}
+\li{Multiplying streams looks promising until we realise #{x_n y_n = 0} #{75\%} of the time.}
+\li{Non-linear registers look appealing, but are hard to analyse. In particular, #{E} may understand them better than you do.}
+}
+
+\transclude{CC4Y}
+
+\transclude{CC4Z}

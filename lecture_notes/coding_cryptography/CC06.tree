@@ -1,0 +1,11 @@
+\title{Codes, rate and error rate}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We model #{n} uses of a channel by the \em{#{n}th extension}, with input alphabet #{\mathcal{A}^n} and output alphabet #{\mathcal{B}^n}. A \em{code} #{C} of length #{n} is a function #{\mathcal{M} \to \mathcal{A}^n}, where #{\mathcal{M}} is the set of possible messages. Implicitly we also have a decoding rule #{\mathcal{B}^n \to \mathcal{M}}.}
+
+\p{The \em{size} of #{C} is #{m = |\mathcal{M}|}. The \em{(information) rate} is #{\rho(C) = \frac1n \log_2 m}. The \em{error rate} is}
+
+##{\hat{e}(C) = \max_{x \in \mathcal{M}} \mathbb{P}(\text{error} \mid x \text{ sent}).}

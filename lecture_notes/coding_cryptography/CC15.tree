@@ -1,0 +1,24 @@
+\title{Comparing decoding rules}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{If all messages are equally likely then (1) and (2) always agree.}
+\li{If #{p < \frac12}, then (2) and (3) agree.}
+}
+
+\proof{
+\p{(1)}
+
+##{\mathbb{P}(c \text{ sent} \mid x \text{ received}) = \frac{\mathbb{P}(c \text{ sent}, x \text{ received})}{\mathbb{P}(x \text{ received})} = \frac{\mathbb{P}(c \text{ sent})}{\mathbb{P}(x \text{ received})} \mathbb{P}(x \text{ received} \mid c \text{ sent})}
+
+\p{by Bayes’ rule. By hypothesis, #{\mathbb{P}(c \text{ sent})} is independent of #{c \in C}. So for fixed #{x}, maximising #{\mathbb{P}(c \text{ sent} \mid x \text{ received})} is the same as maximising #{\mathbb{P}(x \text{ received} \mid c \text{ sent})}.}
+
+\p{(2) Let #{r = d(x, c)}. Then}
+
+##{\mathbb{P}(x \text{ received} \mid c \text{ sent}) = p^r (1 - p)^{n - r} = (1 - p)^n \left( \frac{p}{1 - p} \right)^r.}
+
+\p{Since #{p < \frac12}, #{\frac{p}{1 - p} < 1}. So maximising #{\mathbb{P}(x \text{ received} \mid c \text{ sent})} is the same as minimising #{d(x, c)}.}
+}

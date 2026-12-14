@@ -1,0 +1,18 @@
+\title{Generator matrix of a cyclic code}
+\taxon{Corollary}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Given a generator polynomial of degree #{k} as above, a generator matrix for #{C} is given by the #{(n - k) \times n} matrix}
+
+##{G = \begin{pmatrix}
+a_0 & a_1 & \cdots & a_k & & & \\
+& a_0 & a_1 & \cdots & a_k & & \\
+& & \ddots & & & \ddots & \\
+& & & a_0 & a_1 & \cdots & a_k
+\end{pmatrix}.}
+
+\proof{
+\p{Immediate.}
+}

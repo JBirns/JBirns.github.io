@@ -1,0 +1,31 @@
+\title{The Berlekamp–Massey method}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(x_n)} be the output of an LFSR. Can we find the (unknown) #{d} and #{a_0 (= 1), a_1, a_2, \dots, a_{d-1}, a_d (= 1)} s.t.}
+
+##{x_n + \sum_{i=1}^d a_{d-i} x_{n-i} = 0 \quad \forall n \ge d?}
+
+\p{We have}
+
+##{\underbrace{\begin{pmatrix}
+x_d & x_{d-1} & \cdots & x_1 & x_0 \\
+x_{d+1} & x_d & \cdots & x_2 & x_1 \\
+\vdots & & & & \vdots \\
+x_{2d} & x_{2d-1} & \cdots & x_{d+1} & x_d
+\end{pmatrix}}_{A_d}
+\begin{pmatrix} a_d = 1 \\ a_{d-1} \\ \vdots \\ a_0 = 1 \end{pmatrix}
+= \begin{pmatrix} 0 \\ \vdots \\ 0 \end{pmatrix}. \qquad (*)}
+
+\p{Look successively at the matrices}
+
+##{A_0 = (x_0), \quad A_1 = \begin{pmatrix} x_1 & x_0 \\ x_2 & x_1 \end{pmatrix}, \quad A_2 = \begin{pmatrix} x_2 & x_1 & x_0 \\ x_3 & x_2 & x_1 \\ x_4 & x_3 & x_2 \end{pmatrix}, \quad \dots,}
+
+\p{starting at #{A_r} if we happen to know #{d \ge r}. For each #{A_i}, compute #{|A_i|}:}
+
+\ul{
+\li{if #{|A_i| \ne 0} then #{d \ne i}; replace #{i} by #{i + 1} and repeat;}
+\li{if #{|A_i| = 0}, solve (#{*}) on the assumption #{d = i}. Check the candidates for #{a_0, \dots, a_{d-1}} over as many terms of the stream as we wish. If this fails the test, we know #{d > i}; replace #{i} by #{i + 1} and repeat.}
+}

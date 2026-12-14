@@ -1,0 +1,16 @@
+\title{Combining LFSRs}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(x_n), (y_n)} be outputs from LFSRs of length #{M, N} respectively.}
+
+\ol{
+\li{The sequence #{(x_n + y_n)} is the output from an LFSR of length #{M + N}.}
+\li{The sequence #{(x_n y_n)} is the output from an LFSR of length #{MN}.}
+}
+
+\proof{
+\p{Beyond the scope of this course.}
+}

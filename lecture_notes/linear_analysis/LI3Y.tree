@@ -1,0 +1,11 @@
+\title{Separable Hilbert spaces}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{H} be a separable, infinite-dimensional Hilbert space. Then #{H} is isometrically isomorphic to #{\ell_2}. (“#{H = \ell_2}”.)}
+
+\proof{
+\p{Pick an ONB #{e_1, e_2, \dots} for #{H} (\ref{LI3O}). Define #{T : H \to \ell_2}, #{x \mapsto \left( (x, e_n) \right)_{n=1}^\infty}. Then #{T} is linear, and #{\Vert x\Vert ^2 = \sum |(x, e_n)|^2} (\ref{LI3V}), so #{T} is an isometry (hence injective). Also #{T} is surjective (Riesz–Fischer).}
+}

@@ -1,0 +1,28 @@
+\title{Spectral theorem for compact Hermitian operators}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{H} be a separable Hilbert space and #{T \in \mathcal{L}(H)} compact Hermitian. Then}
+
+\ol{
+\li{there is an ONB #{(e_n)} of eigenvectors of #{T};}
+\li{the corresponding eigenvalues #{\lambda_n \to 0} (if #{H} is infinite-dimensional).}
+}
+
+\p{(“Every compact Hermitian operator is diagonalisable”.)}
+
+\proof{
+\p{For each eigenvalue #{\lambda} (there might be only finitely many, or none), choose an ONB for #{E(\lambda)}. Then the union of these ONBs, say #{(e_n)}, is an ONB for #{\overline{\langle E(\lambda) : \lambda \text{ an eigenvalue} \rangle} = Y}, say (as #{E(\lambda) \perp E(\mu)} for all #{\lambda \ne \mu}). (The #{e_n} form a sequence, maybe finite, as the set of eigenvalues is countable by \ref{LI5C}, and each #{E(\lambda)} is separable.)}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) rectangle (3,2); \node at (2.8,1.8) {$H$};
+\draw (0.3,1) -- (2.7,1); \node[right] at (2.7,1) {$Y$};
+\draw (1.5,0.2) -- (1.5,1.8); \node[above] at (1.5,1.8) {$Y^\perp$};
+\end{tikzpicture}}
+
+\p{Claim: #{Y = H}. #{T} acts on each #{E(\lambda)}. So #{T} acts on each #{E(\lambda)^\perp} (as #{T} is Hermitian). So #{T} acts on #{\bigcap_{\lambda \text{ eigenvalue}} E(\lambda)^\perp = Y^\perp}.}
+
+\p{Also #{T|_{Y^\perp}} has no eigenvectors (by definition of #{Y}). Now #{T|_{Y^\perp}} is Hermitian (as #{T} is Hermitian) and compact (#{T} compact, #{Y^\perp} closed). Thus no #{\lambda \ne 0} can be in #{\sigma(T|_{Y^\perp})}, by \ref{LI5C}. In other words #{r(T|_{Y^\perp}) = 0}. But #{r(T|_{Y^\perp}) = \Vert T|_{Y^\perp}\Vert } (Hermitian), so #{T = 0} on #{Y^\perp}, whence #{Y^\perp = \lbrace 0\rbrace } because #{0} is not an eigenvalue of #{T|_{Y^\perp}}.}
+}

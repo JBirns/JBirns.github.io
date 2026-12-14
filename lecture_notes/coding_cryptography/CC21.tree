@@ -1,0 +1,11 @@
+\title{A first bound on the information rate}
+\taxon{Corollary}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A Bernoulli source has information rate less than #{H(X_1) + 1}.}
+
+\proof{
+\p{Use \ref{CC20} together with the noiseless coding theorem (\ref{CC0Q}).}
+}

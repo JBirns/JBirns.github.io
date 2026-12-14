@@ -1,0 +1,7 @@
+\title{The role of the closures}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The closures gave us the ability to make this work; otherwise the sets #{O_q} would be insufficient to make #{\lbrace x : f(x) > a\rbrace } open.}

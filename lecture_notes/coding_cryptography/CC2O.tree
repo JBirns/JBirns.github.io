@@ -1,0 +1,11 @@
+\title{Remarks on information capacity}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{The max is over all probability distributions #{p_1, \dots, p_m} for #{X}.}
+\li{The max is attained since #{I} is a continuous function on the compact set #{\lbrace (p_1, \dots, p_m) \in \mathbb{R}^m : p_i \ge 0 \; \forall i, \sum p_i = 1\rbrace  \subseteq \mathbb{R}^m} (closed and bounded).}
+\li{The information capacity depends only on the channel matrix.}
+}

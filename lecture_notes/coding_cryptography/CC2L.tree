@@ -1,0 +1,25 @@
+\title{Fano’s inequality}
+\taxon{Proposition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X, Y} be random variables taking values in #{\mathcal{A}}, #{|\mathcal{A}| = m} say. Let #{p = \mathbb{P}(X \ne Y)}. Then}
+
+##{H(X \mid Y) \le H(p) + p \log(m - 1).}
+
+\proof{
+\p{Define}
+
+##{Z = \begin{cases} 0, & X = Y, \\ 1, & X \ne Y. \end{cases}}
+
+\p{Then #{\mathbb{P}(Z = 0) = 1 - p}, #{\mathbb{P}(Z = 1) = p}, so #{H(Z) = H(p)}. By \ref{CC2K},}
+
+##{H(X \mid Y) \le H(p) + H(X \mid Y, Z). \qquad (*)}
+
+\p{Since #{Z = 0 \Rightarrow X = Y}, #{H(X \mid Y = y, Z = 0) = 0}, as there is no uncertainty. There are just #{m - 1} remaining possibilities for #{X} when #{Z = 1}, so #{H(X \mid Y = y, Z = 1) \le \log(m - 1)}. So}
+
+##{H(X \mid Y, Z) = \sum_{y, z} \mathbb{P}(Y = y, Z = z) H(X \mid Y = y, Z = z) \le \sum_y \mathbb{P}(Y = y, Z = 1) \log(m - 1) = \mathbb{P}(Z = 1) \log(m - 1) = p \log(m - 1).}
+
+\p{By (#{*}), #{H(X \mid Y) \le H(p) + p \log(m - 1)}.}
+}

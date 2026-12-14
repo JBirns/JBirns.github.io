@@ -1,0 +1,10 @@
+\title{Remarks on Kraft’s inequality}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{The proof is constructive: just choose codewords in order of increasing length, ensuring no codeword is a prefix of another.}
+\li{There are different proofs in [W] and Carne.}
+}

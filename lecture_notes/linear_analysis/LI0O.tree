@@ -1,0 +1,18 @@
+\title{Complete subspaces and closed subspaces}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a normed space and #{Y} a subspace of #{X}.}
+
+\ol{
+\li{If #{Y} is complete then #{Y} is closed.}
+\li{If #{X} is complete and #{Y} is closed then #{Y} is complete.}
+}
+
+\proof{
+\p{(1) Given #{x \in \overline{Y}}, we have #{y_1, y_2, \dots} in #{Y} with #{y_n \to x}. So #{(y_n)} is Cauchy, so #{y_n \to y} for some #{y \in Y} (as #{Y} is complete). Thus #{x = y}, so that #{x \in Y}.}
+
+\p{(2) Given #{(y_n)} Cauchy in #{Y}: we have #{(y_n)} Cauchy in #{X}, so that #{y_n \to x} for some #{x \in X} (#{X} complete). Hence #{x \in Y} as #{Y} is closed.}
+}

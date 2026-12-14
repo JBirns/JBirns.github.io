@@ -1,0 +1,13 @@
+\title{Decoding rules}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Three possible decoding rules:}
+
+\ol{
+\li{The \em{ideal observer} decoding rule decodes #{x \in \lbrace 0, 1\rbrace ^n} as #{c \in C} maximising #{\mathbb{P}(c \text{ sent} \mid x \text{ received})}.}
+\li{The \em{maximum likelihood} decoding rule decodes #{x \in \lbrace 0, 1\rbrace ^n} as #{c \in C} maximising #{\mathbb{P}(x \text{ received} \mid c \text{ sent})}.}
+\li{The \em{minimum distance} decoding rule decodes #{x \in \lbrace 0, 1\rbrace ^n} as #{c \in C} minimising #{d(x, c)}.}
+}

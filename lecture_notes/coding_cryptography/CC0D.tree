@@ -1,0 +1,7 @@
+\title{Decipherable code}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{c} is \em{decipherable} (or \em{uniquely decodable}) provided #{c^*} is injective, i.e. each string from #{\mathcal{B}^*} corresponds to at most one message.}

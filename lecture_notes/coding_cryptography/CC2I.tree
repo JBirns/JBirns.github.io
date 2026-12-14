@@ -1,0 +1,11 @@
+\title{Conditioning reduces entropy}
+\taxon{Corollary}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{H(X \mid Y) \le H(X)}, with equality iff #{X, Y} are independent.}
+
+\proof{
+\p{Combine \ref{CC0Z} and \ref{CC2H}.}
+}

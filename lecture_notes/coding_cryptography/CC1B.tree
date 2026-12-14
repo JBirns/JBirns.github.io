@@ -1,0 +1,30 @@
+\title{Minimum distance and error correction}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{C} be a code with minimum distance #{d > 0}.}
+
+\ol{
+\li{#{C} is #{(d - 1)}-error detecting, but cannot detect all sets of #{d} errors.}
+\li{#{C} is #{\lfloor \frac{d - 1}{2} \rfloor}-error correcting, but cannot correct all sets of #{\lfloor \frac{d - 1}{2} \rfloor + 1} errors.}
+}
+
+\proof{
+\p{(1) Suppose #{x \in \mathbb{F}_2^n} and #{c \in C} with #{1 \le d(x, c) \le d - 1}. Then #{x \notin C}. So #{d - 1} errors are detected.}
+
+\p{Suppose #{c_1, c_2 \in C} s.t. #{d(c_1, c_2) = d}. Then #{c_1} can be corrupted to #{c_2} with just #{d} errors. This set of errors will not be detected.}
+
+\p{(2) Take #{e = \lfloor \frac{d - 1}{2} \rfloor}. So #{e \le \frac{d - 1}{2} < e + 1}, i.e.}
+
+##{2e < d \le 2(e + 1). \qquad (*)}
+
+\p{Take #{x \in \mathbb{F}_2^n}. If there is #{c_1 \in C} with #{d(x, c_1) \le e}, we want to show #{d(x, c_2) > e} for all #{c_2 \in C}, #{c_2 \ne c_1}. By the triangle inequality,}
+
+##{d(x, c_2) \ge d(c_1, c_2) - d(x, c_1) \ge d - e > e \quad \text{by } (*).}
+
+\p{So #{C} is #{e}-error correcting.}
+
+\p{Let #{c_1, c_2 \in C} with #{d(c_1, c_2) = d}. Let #{x \in \mathbb{F}_2^n} differ from #{c_1} in precisely #{e + 1} places where #{c_1, c_2} differ. Then #{d(x, c_1) = e + 1} and #{d(x, c_2) = d - (e + 1) \le e + 1} by (#{*}). So #{C} cannot correct all sets of #{e + 1} errors.}
+}

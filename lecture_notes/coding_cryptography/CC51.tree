@@ -1,0 +1,10 @@
+\title{Factoring and discrete logarithms}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{\em{Factoring:} let #{N = pq} for #{p, q} large primes. Given #{N}, find #{p, q}.}
+\li{\em{Discrete logarithms:} let #{p} be a large prime and #{g} a primitive root mod #{p}, i.e. #{(\mathbb{Z}/p\mathbb{Z})^\times = \langle g \rangle}. Given #{x}, find #{a} s.t. #{x \equiv g^a \pmod p}.}
+}

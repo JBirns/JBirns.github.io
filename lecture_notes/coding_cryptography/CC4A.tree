@@ -1,0 +1,11 @@
+\title{Error locator polynomial}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{error locator polynomial} is}
+
+##{\sigma(X) = \prod_{i \in \mathcal{E}} (1 - \alpha^i X) \in K[X],}
+
+\p{where #{\mathcal{E} = \lbrace 0 \le i \le n - 1 : e_i = 1\rbrace }, the indices where errors occur.}

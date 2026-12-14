@@ -1,0 +1,9 @@
+\title{Hilbert space}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A \em{Hilbert space} is a complete inner product space.}
+
+\p{E.g. #{\mathbb{R}^n} or #{\mathbb{C}^n}, #{\ell_2}, but \em{not} #{C[0, 1]}.}

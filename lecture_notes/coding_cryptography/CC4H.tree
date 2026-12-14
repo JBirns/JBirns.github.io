@@ -1,0 +1,16 @@
+\title{Streams as ratios of polynomials}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The stream #{(y_n)} comes from an LFSR with auxiliary polynomial #{P(X)} #{\iff} its generating function is (formally) of the form #{\frac{A(X)}{\check{P}(X)}} with #{A(X) \in \mathbb{F}_2[X]}, #{\deg A < \deg \check{P}}.}
+
+\proof{
+\p{Take #{P(X)}, #{\check{P}(X)} as above, and write #{a_d = 1}. We require #{\left( \sum y_j X^j \right) \left( \sum_{i=0}^d a_{d-i} X^i \right)} to be a polynomial of degree #{< d}. This holds iff the coefficient of #{X^n} in #{G(X)\check{P}(X)} is #{0} for all #{n \ge d}, i.e.}
+
+##{\begin{aligned}
+\sum_{i=0}^d a_{d-i} y_{n-i} = 0 \; \forall n \ge d &\iff y_n = \sum_{i=0}^{d-1} a_i y_{n-d+i} \; \forall n \ge d \\
+&\iff (y_n) \text{ comes from an LFSR with auxiliary polynomial } P.
+\end{aligned}}
+}

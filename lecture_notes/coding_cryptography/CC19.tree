@@ -1,0 +1,15 @@
+\title{Hamming distance is a metric}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The Hamming distance is a metric on #{\mathbb{F}_2^n}.}
+
+\proof{
+\p{#{d(x, y) \ge 0} with equality iff #{x = y}. Also #{d(x, y) = d(y, x)}. Triangle inequality: let #{x, y, z \in \mathbb{F}_2^n}. Then}
+
+##{\lbrace 1 \le i \le n : x_i \ne z_i\rbrace  \subseteq \lbrace 1 \le i \le n : x_i \ne y_i\rbrace  \cup \lbrace 1 \le i \le n : y_i \ne z_i\rbrace ,}
+
+\p{so #{d(x, z) \le d(x, y) + d(y, z)}.}
+}

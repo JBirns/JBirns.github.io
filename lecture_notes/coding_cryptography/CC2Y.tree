@@ -1,0 +1,10 @@
+\title{Remarks on Shannon’s second coding theorem}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{A BSC with error probability #{p} has operational capacity #{1 - H(p)}, since \ref{CC2X} says we can transmit reliably at any rate #{R < 1 - H(p)}, so the capacity is #{\ge 1 - H(p)}, whereas \ref{CC2V} says the capacity is #{\le 1 - H(p)}.}
+\li{The theorem shows good codes exist, but the proof does not tell us how to construct them.}
+}

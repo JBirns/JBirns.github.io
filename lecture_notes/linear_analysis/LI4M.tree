@@ -1,0 +1,10 @@
+\title{Spectra of some operators}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{Let #{S} be the left shift on #{\ell_2}. For each #{|\lambda| < 1}, #{\lambda} is an eigenvalue with eigenvector #{(1, \lambda, \lambda^2, \dots)}. But #{\sigma(S) \subset \lbrace z : |z| \le 1\rbrace } and is closed, so #{\sigma(S) = \lbrace z : |z| \le 1\rbrace }.}
+\li{Consider #{T : \ell_2 \to \ell_2} with #{\sum x_n e_n \mapsto \sum 2^{-n} x_n e_n}. Then #{0} is not an eigenvalue since #{T} is injective, but #{\Vert e_n\Vert  = 1} for all #{n} with #{\Vert Te_n\Vert  \to 0}, so #{T} cannot be invertible since #{T^{-1}} could not be continuous.}
+}

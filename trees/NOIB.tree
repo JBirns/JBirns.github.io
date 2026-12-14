@@ -23,7 +23,8 @@
 %%%    }
 %%%}
 
-\p{\strong{Courses I attended but I do not intend to create notes for:}}
+\p{\strong{Courses I attended but do not intend to create notes for:}}
 \ul{
     \li{Complex Methods; [Professor Ulrich Sperhake's Notes](https://www.damtp.cam.ac.uk/user/us248/Lectures/lectures.html)}
+    \li{Optimisation; [Professor Richard Weber's Notes](https://www.statslab.cam.ac.uk/~rrw1/opt/O.pdf)}
 }

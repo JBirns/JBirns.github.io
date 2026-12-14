@@ -1,0 +1,37 @@
+\title{Approximating the modulus by polynomials}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The function #{|x|} from #{[-1, 1]} to #{\mathbb{R}} can be uniformly approximated by polynomials.}
+
+\proof{
+\p{Given #{\varepsilon > 0}, it is sufficient to uniformly approximate the function #{(x^2 + \varepsilon)^{1/2}}. Indeed,}
+
+##{\left| |x| - (x^2 + \varepsilon)^{1/2} \right| = \frac{\varepsilon}{|x| + (x^2 + \varepsilon)^{1/2}} \le \frac{\varepsilon}{\varepsilon^{1/2}} = \varepsilon^{1/2}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-1.6,0) -- (1.6,0); \draw[->] (0,-0.2) -- (0,1.5);
+\draw[thick] (-1.2,1.2) -- (0,0) -- (1.2,1.2); \node[right] at (1.2,1.2) {$|x|$};
+\draw[red, domain=-1.2:1.2, samples=60] plot (\x, {sqrt(\x*\x+0.06)}); \node[red] at (-1.9,0.9) {$\sqrt{x^2 + \varepsilon}$};
+\node[below] at (-1,0) {$-1$}; \node[below] at (1,0) {$1$};
+\end{tikzpicture}}
+
+\p{Now, the function #{(x + \varepsilon)^{1/2}} has a Taylor series about #{x = \frac12}, uniformly convergent on #{[0, 1]}:}
+
+##{(x + \varepsilon)^{1/2} = \sum a_n \left( x - \tfrac12 \right)^n}
+
+\p{(because #{(z + \varepsilon)^{1/2}} is analytic in #{\operatorname{Re}(z) > -\varepsilon}, which contains a disc about #{\frac12} of radius greater than #{\frac12}).}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-1,0) -- (2.2,0); \draw[->] (0,-1.2) -- (0,1.2);
+\draw[dashed] (-0.35,-1.2) -- (-0.35,1.2); \node[left] at (-0.35,1.0) {$-\varepsilon$};
+\draw (0.5,0) circle (0.75); \fill (0.5,0) circle (0.03) node[below] {$\frac12$};
+\node at (2,1) {$\mathbb{C}$};
+\end{tikzpicture}}
+
+\p{Hence #{\exists N} s.t. #{\left| (x + \varepsilon)^{1/2} - \sum_0^N a_n (x - \frac12)^n \right| < \varepsilon} for all #{x \in [0, 1]}, i.e.}
+
+##{\left| (x^2 + \varepsilon)^{1/2} - \sum_0^N a_n \left( x^2 - \tfrac12 \right)^n \right| < \varepsilon \quad \forall x \in [-1, 1].}
+}

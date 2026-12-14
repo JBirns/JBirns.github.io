@@ -1,0 +1,35 @@
+\title{Operational capacity is at most information capacity}
+\taxon{Proposition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For a DMC, the operational capacity is at most the information capacity.}
+
+\proof{
+\p{Let #{C} be the information capacity. Suppose reliable transmission is possible at some rate #{R > C}, i.e. there is a sequence of codes #{(C_n)_{n \ge 1}} with #{C_n} of length #{n} and size #{\lfloor 2^{nR} \rfloor} s.t. #{\lim_{n \to \infty} \rho(C_n) = R} and #{\lim_{n \to \infty} \hat{e}(C_n) = 0}.}
+
+\p{Recall that #{\hat{e}(C_n) = \max_{c \in C_n} \mathbb{P}(\text{error} \mid c \text{ sent})}. Define the \em{average error rate}}
+
+##{e(C_n) = \frac{1}{|C_n|} \sum_{c \in C_n} \mathbb{P}(\text{error} \mid c \text{ sent}),}
+
+\p{so that #{e(C_n) \le \hat{e}(C_n) \to 0}, so #{e(C_n) \to 0} as #{n \to \infty}.}
+
+\p{Take the input random variable #{X} equidistributed over #{C_n}. Let #{Y} be the random variable output when #{X} is transmitted and decoded. So #{e(C_n) = \mathbb{P}(X \ne Y) =: p}. Also}
+
+##{H(X) = \log |C_n| = \log \lfloor 2^{nR} \rfloor \ge nR - 1}
+
+\p{for #{n} sufficiently large. By Fano’s inequality (\ref{CC2L}),}
+
+##{H(X \mid Y) \le H(p) + p \log(|C_n| - 1) \le 1 + pnR,}
+
+\p{since #{H(p) \le 1} and #{|C_n| = \lfloor 2^{nR} \rfloor}.}
+
+\p{Recall #{I(X; Y) = H(X) - H(X \mid Y)}. By \ref{CC2U}, #{nC \ge I(X; Y)}. So #{nC \ge nR - 1 - (1 + pnR)}, so #{pnR \ge n(R - C) - 2}, so}
+
+##{p \ge \frac{n(R - C) - 2}{nR} \to \frac{R - C}{R} \ne 0 \quad \text{as } n \to \infty.}
+
+\p{As #{R > C}, this contradicts #{p \to 0} as #{n \to \infty}.}
+
+\p{We conclude that we cannot transmit reliably at any rate #{R > C}. Hence the capacity is at most #{C}.}
+}

@@ -1,0 +1,7 @@
+\title{Sublattice}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A \em{sublattice} of #{C(K)} is a subset #{A \subset C(K)} closed under the lattice operations: #{f, g \in A \Rightarrow f \wedge g, f \vee g \in A}.}

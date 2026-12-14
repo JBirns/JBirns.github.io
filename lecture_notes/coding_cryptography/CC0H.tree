@@ -1,0 +1,21 @@
+\title{McMillan}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Any decipherable code satisfies Kraft’s inequality.}
+
+\proof{
+\p{Let #{c : \mathcal{A} \to \mathcal{B}^*} be a decipherable code with word lengths #{\ell_1, \dots, \ell_m}. Set #{s = \max_{1 \le i \le m} \ell_i}. For #{R \in \mathbb{N}} consider}
+
+##{\left( \sum_{i=1}^m a^{-\ell_i} \right)^R = \sum_{\ell=1}^{Rs} b_\ell a^{-\ell}, \qquad (\dagger)}
+
+\p{where #{b_\ell} is the number of ways of choosing #{R} codewords of total length #{\ell}, i.e. #{b_\ell = |\lbrace x \in \mathcal{A}^R : c^*(x) \text{ has length } \ell\rbrace |}.}
+
+\p{Since #{c} is decipherable, any string of length #{\ell} formed from codewords must correspond to at most one sequence of codewords, so #{b_\ell \le |\mathcal{B}^\ell| = a^\ell} for #{1 \le \ell \le Rs}. Hence substituting in (#{\dagger}), we obtain}
+
+##{\left( \sum_{i=1}^m a^{-\ell_i} \right)^R \le \sum_{\ell=1}^{Rs} a^\ell a^{-\ell} = Rs.}
+
+\p{So #{\sum_{i=1}^m a^{-\ell_i} \le (Rs)^{1/R} \to 1} as #{R \to \infty}. So #{\sum_{i=1}^m a^{-\ell_i} \le 1}. (Karush, 1961.)}
+}

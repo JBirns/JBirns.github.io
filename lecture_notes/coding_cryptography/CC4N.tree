@@ -1,0 +1,10 @@
+\title{Levels of security}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{The examples in \ref{CC4M} fail at level 1 if messages are in English (highly predictable) and are sufficiently long. Even for random plaintext, both can fail at level 2.}
+\li{For modern applications, level 3 is desirable.}
+}

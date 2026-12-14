@@ -1,0 +1,11 @@
+\title{The invariant subspace problem}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The Invariant Subspace Problem: does every #{T \in \mathcal{L}(X)} have a closed invariant subspace (apart from #{\lbrace 0\rbrace } and #{X}) for #{\dim X > 1}?}
+
+\p{No (Enflo, Read (1980s)). Read’s example is on #{\ell_1}. Of course, it satisfies that for all #{x \ne 0}, #{\lbrace x, Tx, T^2x, \dots\rbrace } has dense linear span. In fact, it is “hypercyclic”: the set itself is dense in #{X}.}
+
+\p{The Invariant Subspace Problem is unsolved for Hilbert spaces (#{\ell_2}).}

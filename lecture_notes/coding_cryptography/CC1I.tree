@@ -1,0 +1,7 @@
+\title{Non-existence of perfect codes}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{\frac{2^n}{V(n, e)} \notin \mathbb{Z}} then there is no perfect #{e}-error correcting code of length #{n} (example sheet 2).}

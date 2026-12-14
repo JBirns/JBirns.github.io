@@ -1,0 +1,36 @@
+\title{Covering estimates}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{x \in \mathbb{F}_2^n}, #{r \ge 0}. #{B(x, r) = \lbrace y \in \mathbb{F}_2^n : d(x, y) \le r\rbrace } is the \em{(closed) Hamming ball}. Denote #{V(n, r) = |B(x, r)| = \sum_{i=0}^r \binom{n}{i}}, independent of #{x}, called the \em{volume}.}
+
+\transclude{CC1F}
+
+\transclude{CC1G}
+
+\transclude{CC1H}
+
+\transclude{CC1I}
+
+\transclude{CC1J}
+
+\p{The numbers #{A(n, d)} are unknown in general. Special cases: #{A(n, 1) = 2^n} (trivial code); #{A(n, n) = 2} (repetition code); #{A(n, 2) = 2^{n-1}} (simple parity check; not obvious).}
+
+\transclude{CC1K}
+
+\transclude{CC1L}
+
+\transclude{CC1M}
+
+\transclude{CC1N}
+
+\p{\strong{Asymptotics for the volume}}
+
+\p{Now we study #{\frac{\log A(n, \lfloor n\delta \rfloor)}{n}} as #{n \to \infty}, to see how large the information rate can be for a given error rate.}
+
+\transclude{CC1O}
+
+\p{Finally, the constant #{H(\delta)} in \ref{CC1O} is “best possible”:}
+
+\transclude{CC1P}

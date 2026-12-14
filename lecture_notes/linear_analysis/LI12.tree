@@ -1,0 +1,38 @@
+\title{Completeness of spaces of operators}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X, Y} be normed spaces with #{Y} complete. Then #{\mathcal{L}(X, Y)} is complete. In particular #{X^*} is complete.}
+
+\proof{
+\p{Let #{(T_n)} be Cauchy in #{\mathcal{L}(X, Y)}. Then for each #{x \in X}, #{(T_n x)} is Cauchy in #{Y}, since #{\Vert T_n x - T_m x\Vert  \le \Vert T_n - T_m\Vert  \Vert x\Vert }.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-1,0) -- (1,0);
+\draw[->] (0,-1) -- (0,1);
+
+\fill (0.5,0.4) circle (0.04) node[right] {$x$}; \node at (0,-1.3) {$X$};
+\draw[->] (1.3,0.4) to[bend left] node[above] {$T_n$} (3.2,0.4);
+\draw[->] (3.5,0) -- (5.5,0);
+\draw[->] (4.5,-1) -- (4.5,1);
+
+\foreach \pt in {(5.0,0.5),(5.15,0.4),(5.08,0.6),(5.2,0.52),(5.12,0.47),(5.25,0.45)} \fill \pt circle (0.03);
+\node at (4.5,-1.3) {$Y$}; \node[right] at (5.3,0.6) {$T_n x$};
+\end{tikzpicture}}
+
+\p{Hence #{T_n(x) \to T(x)}, some #{T(x) \in Y}, as #{Y} is complete.}
+
+\p{We need #{T \in \mathcal{L}(X, Y)} and #{T_n \to T} in #{\Vert \cdot\Vert _{\mathrm{op}}}.}
+
+\p{\em{#{T} linear:} #{T_n(\lambda x + \mu x') = \lambda T_n x + \mu T_n x'} for all #{n}; as #{n \to \infty}, #{T(\lambda x + \mu x') = \lambda Tx + \mu Tx'}.}
+
+\p{\em{#{T} bounded:} given #{\varepsilon > 0}, #{\exists N} s.t. #{\Vert T_m - T_n\Vert  \le \varepsilon} for all #{m, n \ge N}. So for all #{x}, #{\Vert T_m x - T_n x\Vert  \le \varepsilon \Vert x\Vert } for all #{m, n \ge N}. Fix #{m} and let #{n \to \infty}. We get}
+
+##{\Vert T_m x - Tx\Vert  \le \varepsilon \Vert x\Vert . \qquad (*)}
+
+\p{So #{\Vert Tx\Vert  \le (\Vert T_m\Vert  + \varepsilon) \Vert x\Vert }.}
+
+\p{\em{#{T_n \to T}:} (#{*}) says #{\Vert (T_m - T)x\Vert  \le \varepsilon \Vert x\Vert }, so #{\Vert T_m - T\Vert  \le \varepsilon} for all #{m \ge N}.}
+}

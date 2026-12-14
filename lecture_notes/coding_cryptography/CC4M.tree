@@ -1,0 +1,18 @@
+\title{Substitution and Vigenère ciphers}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\mathcal{M} = \mathcal{C} = \lbrace A, B, \dots, Z\rbrace ^* = \Sigma^*}.}
+
+\ul{
+\li{\em{Substitution:} #{\mathcal{K} = \lbrace \text{permutations of } \Sigma\rbrace }. Each letter of plaintext is replaced by its image under the permutation.}
+\li{\p{\em{Vigenère cipher:} #{\mathcal{K} = \Sigma^d} for some #{d \in \mathbb{N}}. Identify #{\Sigma} and #{\mathbb{Z}/26\mathbb{Z}} (#{A = 0}, #{B = 1}, …). Write out the key repeatedly below the message and add mod #{26}. E.g. with #{d = 5}:}
+##{\begin{array}{l}
+\texttt{ATTACKATDAWN} \\
+\texttt{LEMONLEMONLE} \\ \hline
+\texttt{LXFOPVEFRNHR}
+\end{array}}
+\p{When #{d = 1} this is the \em{Caesar cipher} (the key is a single letter).}}
+}

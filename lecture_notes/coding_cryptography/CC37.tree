@@ -1,0 +1,11 @@
+\title{Parity check codes are linear}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Every parity check code is linear.}
+
+\proof{
+\p{#{0 \in C} since #{p \cdot 0 = 0} for all #{p \in P}. If #{x, y \in C} then #{p \cdot (x + y) = 0} for all #{p \in P}, so #{x + y \in C}.}
+}

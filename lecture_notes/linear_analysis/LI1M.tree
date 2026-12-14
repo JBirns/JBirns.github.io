@@ -1,0 +1,24 @@
+\title{Open mapping lemma}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{T \in \mathcal{L}(X, Y)}, with #{X, Y} normed spaces and #{X} complete. Suppose that #{B_Y \subset \overline{T(B_X)}} (that is, #{T(B_X)} is dense in #{B_Y}: for all #{y \in B_Y} and #{\varepsilon > 0}, #{\exists x \in B_X} s.t. #{\Vert y - Tx\Vert  < \varepsilon}). Then}
+
+\ol{
+\li{#{B_Y \subset T(2B_X)}, hence #{T} is surjective;}
+\li{#{Y} is complete.}
+}
+
+\proof{
+\p{(1) Given #{y \in B_Y}, we seek #{x \in X} with #{\Vert x\Vert  \le 2} and #{Tx = y}.}
+
+\p{We have #{T(B_X)} dense in #{B_Y}. So #{\exists x_1 \in X}, #{\Vert x_1\Vert  \le 1}, with #{\Vert y - Tx_1\Vert  \le \frac12}. Now, #{T(\frac12 B_X)} is dense in #{\frac12 B_Y}, so #{\exists x_2 \in X}, #{\Vert x_2\Vert  \le \frac12}, with #{\Vert y - Tx_1 - Tx_2\Vert  \le \frac14}. Repeat: #{\exists x_3 \in X} s.t. #{\Vert x_3\Vert  \le \frac14} with #{\Vert y - Tx_1 - Tx_2 - Tx_3\Vert  \le \frac18}.}
+
+\p{Continuing, we obtain #{x_1, x_2, \dots \in X} with #{\Vert x_n\Vert  \le \frac{1}{2^{n-1}}} for all #{n} and #{\Vert y - Tx_1 - Tx_2 - \dots - Tx_n\Vert  \le \frac{1}{2^n}} for all #{n}. Let #{x = \sum x_n} (convergent as the partial sums are Cauchy and #{X} is complete). Then #{\Vert x\Vert  \le \sum \Vert x_n\Vert  \le 2} and #{\Vert y - Tx\Vert  = 0}, i.e. #{y = Tx}.}
+
+\p{(2) Given #{(y_n)} Cauchy in #{Y}, without loss of generality #{\Vert y_n - y_{n-1}\Vert  \le \frac{1}{2^n}} for all #{n} (by passing to a subsequence).}
+
+\p{By (1), pick #{x_1 \in X} with #{\Vert x_1\Vert  \le 2\Vert y_1\Vert } and #{Tx_1 = y_1}. Also pick #{x_2, x_3, \dots \in X} with #{Tx_n = y_n - y_{n-1}} and #{\Vert x_n\Vert  \le \frac{1}{2^{n-1}}}. Thus #{T(x_1) = y_1}, #{T(x_1 + x_2) = y_2}, #{T(x_1 + x_2 + x_3) = y_3}, …. Let #{x = \sum x_n} (convergent as Cauchy). Then #{\sum_1^k x_n \to x} as #{k \to \infty}, so (applying #{T}) #{y_k \to Tx} as #{k \to \infty}.}
+}

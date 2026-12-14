@@ -1,0 +1,46 @@
+\title{The AEP and Shannon’s first coding theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\transclude{CC1W}
+
+\p{\em{Exercise:} #{0 \le H \le \log |\mathcal{A}|}.}
+
+\p{Shannon’s first coding theorem computes the information rate of certain sources, including Bernoulli sources.}
+
+\p{Recall from IA Probability: #{(\Omega, \mathcal{F}, \mathbb{P})} is a probability space. A discrete random variable #{X} is a function defined on the sample space, with some countable range, #{\mathcal{A}} say. The probability mass function of #{X} is #{p_X : \mathcal{A} \to [0, 1]}, #{x \mapsto \mathbb{P}(X = x)}. We consider #{p(X) : \Omega \xrightarrow{X} \mathcal{A} \xrightarrow{p_X} [0, 1]}, #{\omega \mapsto \mathbb{P}(X = X(\omega))}, and #{p(X)} is another random variable.}
+
+\p{In general, given a source #{X_1, X_2, \dots} of random variables with values in #{\mathcal{A}}, the probability mass function of #{X^{(n)} = (X_1, \dots, X_n)} is #{p_n}, given by #{p_n(x_1, \dots, x_n) = \mathbb{P}(X_1 = x_1, \dots, X_n = x_n)}. Since #{p_n : \mathcal{A}^n \to [0, 1]} and #{X^{(n)} : \Omega \to \mathcal{A}^n}, we can form the composite #{p_n(X^{(n)}) : \omega \mapsto p_n(X^{(n)} = X^{(n)}(\omega))}.}
+
+\transclude{CC1X}
+
+\p{A source #{X_1, X_2, \dots} \em{converges in probability} to a random variable #{L} (possibly constant) if for all #{\varepsilon > 0}, #{\lim_{n \to \infty} \mathbb{P}(|X_n - L| \ge \varepsilon) = 0}. We write #{X_n \xrightarrow{\mathbb{P}} L} as #{n \to \infty}.}
+
+\transclude{CC1Y}
+
+\transclude{CC1Z}
+
+\transclude{CC20}
+
+\transclude{CC21}
+
+\p{We encode #{X_1, X_2, \dots} in blocks: #{Y_1 = (X_1, \dots, X_N)}, #{Y_2 = (X_{N+1}, \dots, X_{2N})}, …, s.t. #{Y_1, Y_2, \dots} take values in #{\mathcal{A}^N}.}
+
+\p{\em{Exercise:} show that if #{X_1, X_2, \dots} has information rate #{H}, then #{Y_1, Y_2, \dots} has information rate #{NH}.}
+
+\transclude{CC22}
+
+\transclude{CC23}
+
+\transclude{CC24}
+
+\p{With high probability, we get a “typical” sequence.}
+
+\transclude{CC25}
+
+\transclude{CC26}
+
+\transclude{CC27}
+
+\transclude{CC28}

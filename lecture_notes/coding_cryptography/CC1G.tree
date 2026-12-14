@@ -1,0 +1,9 @@
+\title{Perfect code}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A code #{C} of length #{n} that can correct #{e} errors is \em{perfect} if #{|C| = \frac{2^n}{V(n, e)}}.}
+
+\p{Equivalently, for all #{x \in \mathbb{F}_2^n} there is a unique #{c \in C} s.t. #{d(x, c) \le e}. Equivalently, #{\mathbb{F}_2^n = \bigcup_{c \in C} B(c, e)} (a disjoint union).}

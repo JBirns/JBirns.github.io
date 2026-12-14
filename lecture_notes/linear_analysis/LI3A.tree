@@ -1,0 +1,11 @@
+\title{Parallelogram law}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be an inner product space and #{x, y \in X}. Then #{\Vert x + y\Vert ^2 + \Vert x - y\Vert ^2 = 2\Vert x\Vert ^2 + 2\Vert y\Vert ^2}.}
+
+\proof{
+\p{Expand.}
+}

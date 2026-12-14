@@ -1,0 +1,7 @@
+\title{General linear group}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Write #{GL(X)} for #{\lbrace T \in \mathcal{L}(X) : T \text{ invertible}\rbrace }. This is also written #{G(X)}, or just #{G} if #{X} is obvious.}

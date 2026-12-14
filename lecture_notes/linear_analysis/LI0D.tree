@@ -1,0 +1,23 @@
+\title{Minkowski’s inequality}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{1 \le p < \infty} and #{x, y \in \ell_p}. Then #{x + y \in \ell_p} and #{\Vert x + y\Vert _p \le \Vert x\Vert _p + \Vert y\Vert _p}.}
+
+\proof{
+\p{First we show that #{\Vert x\Vert _p = \Vert y\Vert _p = 1 \Rightarrow \Vert \lambda x + (1 - \lambda) y\Vert _p \le 1} for all #{0 < \lambda < 1}.}
+
+\p{We have #{|\lambda x_n + (1 - \lambda) y_n|^p \le \lambda |x_n|^p + (1 - \lambda) |y_n|^p} by \ref{LI0C} (and the triangle inequality in the scalars). Summing,}
+
+##{\sum_1^k |\lambda x_n + (1 - \lambda) y_n|^p \le \lambda \sum_1^k |x_n|^p + (1 - \lambda) \sum_1^k |y_n|^p.}
+
+\p{Letting #{k \to \infty}: #{\sum_1^\infty |\lambda x_n + (1 - \lambda) y_n|^p \le \lambda \cdot 1 + (1 - \lambda) \cdot 1 = 1}.}
+
+\p{For general non-zero #{x, y}, apply the above to #{\frac{x}{\Vert x\Vert _p}}, #{\frac{y}{\Vert y\Vert _p}} with #{\lambda = \frac{\Vert x\Vert _p}{\Vert x\Vert _p + \Vert y\Vert _p}}:}
+
+##{\left\Vert  \frac{\Vert x\Vert _p}{\Vert x\Vert _p + \Vert y\Vert _p} \frac{x}{\Vert x\Vert _p} + \frac{\Vert y\Vert _p}{\Vert x\Vert _p + \Vert y\Vert _p} \frac{y}{\Vert y\Vert _p} \right\Vert _p \le 1,}
+
+\p{i.e. #{\Vert x + y\Vert _p \le \Vert x\Vert _p + \Vert y\Vert _p}.}
+}

@@ -1,0 +1,17 @@
+\title{Bounds on the maximum code size}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+##{\frac{2^n}{V(n, d - 1)} \le A(n, d) \le \frac{2^n}{V(n, \lfloor \frac{d - 1}{2} \rfloor)}.}
+
+\p{The lower bound is the \em{Gilbert–(Shannon)–Varshamov bound} (GSV bound; sphere covering), and the upper bound is Hamming’s bound (sphere packing).}
+
+\proof{
+\p{(GSV.) Let #{m = A(n, d)} and let #{C} be an #{[n, m, d]}-code. Then there is no #{x \in \mathbb{F}_2^n} with #{d(x, c) \ge d} for all #{c \in C} (otherwise we could replace #{C} by #{C \cup \lbrace x\rbrace } and create an #{[n, m + 1, d]}-code). So #{\mathbb{F}_2^n \subseteq \bigcup_{c \in C} B(c, d - 1)}, so}
+
+##{2^n \le \sum_{c \in C} |B(c, d - 1)| = m V(n, d - 1).}
+
+\p{The upper bound is \ref{CC1F}, as an #{[n, m, d]}-code is #{\lfloor \frac{d - 1}{2} \rfloor}-error correcting.}
+}

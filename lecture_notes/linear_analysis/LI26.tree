@@ -1,0 +1,11 @@
+\title{Comparable Banach norms are equivalent}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\Vert \cdot\Vert _1} and #{\Vert \cdot\Vert _2} be complete norms on a vector space #{V}. Suppose that #{\exists c > 0} s.t. #{\Vert x\Vert _2 \le c\Vert x\Vert _1} for all #{x \in V}. Then #{\Vert \cdot\Vert _1} and #{\Vert \cdot\Vert _2} are equivalent.}
+
+\proof{
+\p{Let #{T : (V, \Vert \cdot\Vert _1) \to (V, \Vert \cdot\Vert _2)} be the identity. Then #{T} is continuous as #{\Vert x\Vert _2 \le c\Vert x\Vert _1}. Also #{T} is bijective. So the inversion theorem gives #{T^{-1}} continuous, i.e. #{\exists d} s.t. #{\Vert x\Vert _1 \le d\Vert x\Vert _2} for all #{x}.}
+}

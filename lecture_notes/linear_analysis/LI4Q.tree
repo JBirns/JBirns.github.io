@@ -1,0 +1,13 @@
+\title{Boundary points of the spectrum}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a complex Banach space, #{T \in \mathcal{L}(X)} and #{\lambda \in \partial\sigma(T)} (where the boundary is #{\partial A = \overline{A} \setminus \operatorname{int}(A) = \overline{A} \cap \overline{X \setminus A}}). Then #{\lambda} is an approximate eigenvalue of #{T}.}
+
+\proof{
+\p{Choose #{\lambda_1, \lambda_2, \dots} in #{\mathbb{C} \setminus \sigma(T)} with #{\lambda_n \to \lambda}. So #{T - \lambda_n I \to T - \lambda I}. Hence #{\Vert (T - \lambda_n I)^{-1}\Vert  \to \infty} as #{n \to \infty}, by “invertible #{\to} non-invertible” (\ref{LI4F}(3)).}
+
+\p{So there exist #{x_1, x_2, \dots} in #{X} with #{\Vert x_n\Vert  \to 0} and #{\Vert (T - \lambda_n I)^{-1} x_n\Vert  = 1} for all #{n}. Put #{y_n = (T - \lambda_n I)^{-1} x_n}. Then #{\Vert y_n\Vert  = 1} for all #{n}. Also #{(T - \lambda_n I) y_n = x_n \to 0}, whence #{(T - \lambda I) y_n \to 0} (since #{(T - \lambda I) y_n = (T - \lambda_n I) y_n + (\lambda_n - \lambda) y_n}).}
+}

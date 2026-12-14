@@ -1,0 +1,11 @@
+\title{Convex and concave functions}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Say #{f : \mathbb{R}_+ \to \mathbb{R}} is \em{convex} if}
+
+##{f(\lambda x + (1 - \lambda) y) \le \lambda f(x) + (1 - \lambda) f(y)}
+
+\p{for all #{x, y \in \mathbb{R}_+}, #{0 < \lambda < 1}, and it is \em{concave} if the same holds with #{\ge}.}

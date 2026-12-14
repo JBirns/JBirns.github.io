@@ -1,0 +1,11 @@
+\title{Finite-dimensional unit balls are compact}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a finite-dimensional normed space. Then #{B(X)} is compact.}
+
+\proof{
+\p{#{B(X)} is bounded in #{\Vert \cdot\Vert _2} (as it is bounded in #{\Vert \cdot\Vert }) and closed in #{\Vert \cdot\Vert _2} (as it is closed in #{\Vert \cdot\Vert }). Hence #{B(X)} is compact in #{\Vert \cdot\Vert _2}, so compact in #{\Vert \cdot\Vert } (the norms give the same topology).}
+}

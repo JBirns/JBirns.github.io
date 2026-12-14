@@ -1,0 +1,25 @@
+\title{Remarks on the spectral theorem for compact operators}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{(3) is \ref{LI5A}.}
+\li{(2) #{\Rightarrow} (1). Indeed, suppose #{\sigma(T)} is infinite. For each #{\delta > 0} we know #{\lbrace \lambda \in \sigma(T) : |\lambda| > \delta\rbrace } is finite by (2) and \ref{LI5B}. Hence we can list #{\lbrace \lambda \in \sigma(T) : \lambda \ne 0\rbrace } as #{\lambda_1, \lambda_2, \dots} with #{\lambda_n \to 0} (e.g. list by decreasing #{|\lambda|}). But now also #{0 \in \sigma(T)} because #{\sigma(T)} is closed (or: #{X} is infinite-dimensional, so #{0 \in \sigma(T)}).}
+}
+
+\proof{
+\p{We just need to prove part (2). For any #{\delta > 0}, we’ll show that #{\lambda \in \sigma(T)}, #{|\lambda| > \delta} #{\Rightarrow} #{\lambda} is an eigenvalue.}
+
+\p{We know that if #{\lambda \in \partial\sigma(T)} and #{\lambda \ne 0} then #{\lambda \in \sigma_{ap}(T)}, so #{\lambda} is an eigenvalue (since #{T} is compact). Hence #{\partial\sigma(T) \cap \lbrace z \in \mathbb{C} : |z| > \delta\rbrace } is finite, say #{\lbrace \lambda_1, \dots, \lambda_n\rbrace }.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-1.8,0) -- (2.2,0); \draw[->] (0,-1.4) -- (0,1.4);
+\draw[dashed] (0,0) circle (0.6); \node at (0.5,-0.7) {$\delta$};
+\draw[thick] plot[smooth cycle] coordinates {(-0.4,0.1) (-0.1,0.4) (0.3,0.2) (0.2,-0.3)};
+\foreach \pt in {(1.3,0.6),(-1.2,0.7),(0.9,-0.9)} \fill \pt circle (0.04);
+\end{tikzpicture}}
+
+\p{It follows that #{\sigma(T) \cap \lbrace z \in \mathbb{C} : |z| > \delta\rbrace  = \lbrace \lambda_1, \dots, \lambda_n\rbrace }. (If #{\lambda \in \sigma(T)}, #{|\lambda| > \delta}, #{\lambda \notin \lbrace \lambda_1, \dots, \lambda_n\rbrace }, go outwards from #{\lambda} in any direction, yielding infinitely many points in #{\partial\sigma(T) \cap \lbrace z : |z| > \delta\rbrace }.)}
+}

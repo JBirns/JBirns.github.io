@@ -1,0 +1,17 @@
+\title{The disc algebra}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\Delta = \lbrace z \in \mathbb{C} : |z| \le 1\rbrace }, the closed unit disc.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-1.6,0) -- (1.6,0);
+\draw[->] (0,-1.6) -- (0,1.6);
+
+\fill[gray!40, opacity=0.6] (0,0) circle (1); \draw (0,0) circle (1);
+\node at (1.1,1.0) {$\Delta$}; \node at (1.5,1.4) {$\mathbb{C}$};
+\end{tikzpicture}}
+
+\p{Write #{A(\Delta)} for #{\lbrace f \in C_{\mathbb{C}}(\Delta) : f \text{ holomorphic in } \operatorname{int} \Delta\rbrace }, with the supremum norm #{\Vert \cdot\Vert _\infty}. This is complete: a uniform limit of analytic functions is analytic.}

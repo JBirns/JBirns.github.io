@@ -1,0 +1,12 @@
+\title{Remarks on meagre sets}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{Meagre sets can be dense, e.g. #{\mathbb{Q}} in #{\mathbb{R}}.}
+\li{Nowhere dense sets can be uncountable, e.g. in #{\mathbb{R}} we have the Cantor set #{C = \left\lbrace  \sum_1^\infty a_n 3^{-n} : a_n = 0 \text{ or } 2 \; \forall n \right\rbrace }.}
+\li{“Meagre” is a bit close to “measure zero” (but not the same).}
+\li{Sometimes, meagre is called “of first category” and non-meagre is called “of second category”.}
+}

@@ -1,0 +1,21 @@
+\title{Huffman coding}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{How do we construct an optimal code? For simplicity take #{a = |\mathcal{B}| = 2}. Take #{\mathcal{A} = \lbrace \mu_1, \dots, \mu_m\rbrace }, #{p_i = \mathbb{P}(X = \mu_i)}. Without loss of generality #{p_1 \ge p_2 \ge \dots \ge p_m} (#{> 0}).}
+
+\p{Huffman gave an inductive definition of codes that we can prove are optimal:}
+
+\ul{
+\li{If #{m = 2}, take codewords #{0, 1}.}
+\li{If #{m > 2}, first take the Huffman code for messages #{\mu_1, \dots, \mu_{m-2}, \nu} with probabilities #{p_1, \dots, p_{m-2}, (p_{m-1} + p_m)}, then append #{0} (resp. #{1}) to the codeword for #{\nu} to give a codeword for #{\mu_{m-1}} (resp. #{\mu_m}).}
+}
+
+\transclude{CC0U}
+
+\transclude{CC0V}
+
+\transclude{CC0W}
+
+\transclude{CC0X}

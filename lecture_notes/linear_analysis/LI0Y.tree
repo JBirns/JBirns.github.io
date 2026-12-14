@@ -1,0 +1,9 @@
+\title{Equivalent norms}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Norms #{\Vert \cdot\Vert _1} and #{\Vert \cdot\Vert _2} on a vector space #{V} are \em{equivalent} if they induce the same topology, i.e. the identity from #{(V, \Vert \cdot\Vert _1)} to #{(V, \Vert \cdot\Vert _2)} is continuous both ways, i.e. #{\exists c, d > 0} with #{c\Vert x\Vert _1 \le \Vert x\Vert _2 \le d\Vert x\Vert _1} for all #{x \in V}. [I.e. #{\exists c, d > 0} s.t. #{cB_1 \subset B_2 \subset dB_1}, where the #{B_i} are the unit balls.]}
+
+\p{E.g. the norms of #{\ell_1^n}, #{\ell_2^n}.}

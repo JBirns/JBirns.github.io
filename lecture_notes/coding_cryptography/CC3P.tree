@@ -1,0 +1,22 @@
+\title{Reed–Muller codes as bar products}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{RM(d, r) = RM(d - 1, r) \mid RM(d - 1, r - 1)} for #{0 < r < d}.}
+\li{#{RM(d, r)} has minimum distance #{2^{d-r}} for all #{r}.}
+}
+
+\proof{
+\p{(1) #{RM(d - 1, r - 1) \subseteq RM(d - 1, r)}, so the bar product is defined. Order the elements of #{X = \mathbb{F}_2^d} s.t. #{v_d = (0 \dots 0 \mid 1 \dots 1)} (each block of length #{2^{d-1}}) and #{v_i = (v_i' \mid v_i')} (#{1 \le i \le d - 1}).}
+
+\p{If #{z \in RM(d, r)} then #{z} is a sum of wedge products of #{v_1, \dots, v_d}. Write #{z = x + (y \wedge v_d)}, where #{x, y} are sums of wedge products of #{v_1, \dots, v_{d-1}}. Then #{x = (x' \mid x')} for some #{x' \in RM(d - 1, r)} (the vector containing the first #{2^{d-1}} components of #{x}), and #{y = (y' \mid y')} for some #{y' \in RM(d - 1, r - 1)} similarly. Then}
+
+##{z = x + (y \wedge v_d) = (x' \mid x') + (y' \mid y') \wedge (0 \dots 0 \mid 1 \dots 1) = (x' \mid x' + y') \in RM(d - 1, r) \mid RM(d - 1, r - 1).}
+
+\p{(The reverse inclusion is similar, or follows by comparing ranks using \ref{CC3M} and \ref{CC3O}.)}
+
+\p{(2) If #{r = 0} then #{RM(d, 0)} is a repetition code of length #{n = 2^d}. This has minimum distance #{2^{d-0}}. If #{r = d} then #{RM(d, d)} has minimum distance #{1 = 2^{d-d}}. We prove the case #{0 < r < d} by induction on #{d}. By (1), for #{d > 1}, #{RM(d, r) = RM(d - 1, r) \mid RM(d - 1, r - 1)}. The minimum distance of #{RM(d - 1, r)} is #{2^{d-1-r}} and that of #{RM(d - 1, r - 1)} is #{2^{d-r}}. By \ref{CC3O}, the minimum distance of #{RM(d, r)} is #{\min(2 \cdot 2^{d-1-r}, 2^{d-r}) = 2^{d-r}}.}
+}

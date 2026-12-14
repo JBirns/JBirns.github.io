@@ -1,0 +1,12 @@
+\title{More examples of operators}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\strong{(5)} Say #{F} has #{\Vert \cdot\Vert _1}. Define #{T : F \to \mathbb{R}}, #{\sum_1^k x_n e_n \mapsto \sum_1^k n x_n} (#{e_1 \mapsto 1}, #{e_2 \mapsto 2}, …). Then #{T} is not bounded, since #{\Vert Te_n\Vert  = n}.}
+\li{\p{\strong{(6)} #{T : \ell_1 \to \ell_2} given by #{T(x) = x}. Note #{x \in \ell_1 \Rightarrow x \in \ell_2}, since #{\sum |x_n| \le 1 \Rightarrow \sum |x_n|^2 \le 1}. We have #{T \in \mathcal{L}(\ell_1, \ell_2)} with #{\Vert T\Vert  \le 1} (and in fact #{\Vert T\Vert  = 1} as #{T(e_1) = e_1}).}
+\p{#{T} is not surjective: #{(1, \frac12, \frac13, \dots) \notin \operatorname{image}}.}
+\p{Note: the image #{T(\ell_1)} is dense in #{\ell_2} (e.g. as #{T(\ell_1) \supset F}), and #{T(\ell_1) \ne \ell_2}, so #{T(\ell_1)} is not complete.}}
+}

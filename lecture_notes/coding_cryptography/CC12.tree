@@ -1,0 +1,7 @@
+\title{Binary code}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A \em{(binary) #{[n, m]}-code} is a subset #{C \subseteq \lbrace 0, 1\rbrace ^n} of size #{m = |C|}; #{n} is the \em{length} of the code; the elements of #{C} are called \em{codewords}.}

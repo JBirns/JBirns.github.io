@@ -1,0 +1,19 @@
+\title{Hamming codes are perfect}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For #{d \ge 2}, the Hamming #{(n, n - d)}-code #{C} has minimum distance #{3} and is a perfect #{1}-error correcting code.}
+
+\proof{
+\p{Any two columns of #{H} are linearly independent (where #{H} is the parity check matrix), hence there are no non-zero codewords of weight #{\le 2}. Hence #{d(C) \ge 3}. But if}
+
+##{H = \begin{pmatrix} 1 & 0 & 1 & \cdots \\ 0 & 1 & 1 & \cdots \\ \vdots & \vdots & \vdots & \end{pmatrix},}
+
+\p{then #{1110 \dots 0 \in C}, hence #{d(C) = 3}. By \ref{CC1B}, #{C} is #{\lfloor \frac{3 - 1}{2} \rfloor = 1}-error correcting.}
+
+\p{To be perfect we need #{|C| = \frac{2^n}{V(n, e)}}. Here #{n = 2^d - 1} and #{e = 1}, so}
+
+##{\frac{2^n}{V(n, 1)} = \frac{2^n}{1 + 2^d - 1} = 2^{n - d} = |C|.}
+}

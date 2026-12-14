@@ -8,6 +8,7 @@
 \subtree{\title{Michaelmas Term}
 \scope{\put\transclude/expanded{false}
     \transclude{GA00}
+    \transclude{LI00}
     \transclude{AM00}
     \transclude{NT00}
     }
@@ -15,10 +16,12 @@
 
 \subtree{\title{Lent Term}
 \scope{\put\transclude/expanded{false}
-    \transclude{AP00}}
+    \transclude{AP00}
+    \transclude{CC00}
+    }
 }
 
-\p{\strong{Courses I attended but I do not intend to create notes for:}}
+\p{\strong{Courses I attended but do not intend to create notes for:}}
 \ul{
     \li{Graph Theory; [Professor Imre Leader's Notes](https://tartarus.org/gareth/maths/notes/ii/Graph_Theory.pdf), [Professor Reinhard Diestel's book](https://diestel-graph-theory.com/)}
     \li{Logic and Set Theory; [Dexter Chua's Notes](https://dec41.user.srcf.net/notes/II_L/logic_and_set_theory.pdf)}

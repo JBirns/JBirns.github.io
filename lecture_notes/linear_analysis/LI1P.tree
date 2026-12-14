@@ -1,0 +1,9 @@
+\title{Induced maps on quotients}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{T \in \mathcal{L}(X, Y)} and #{T|_N = 0}, then #{T} induces a linear #{\tilde{T} : X/N \to Y}, namely #{\tilde{T}(x + N) = T(x)}. In fact, #{\tilde{T}} is continuous.}
+
+\p{But we need \em{not} have #{X/\ker T \cong \operatorname{Im} T}. E.g. #{T : \ell_1 \to \ell_2}, #{x \mapsto x}, has #{X/\ker T = \ell_1}, but #{\operatorname{Im} T} is not complete.}

@@ -1,0 +1,9 @@
+\title{Operator norm convergence and pointwise convergence}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\em{Warning:} If #{T_1, T_2, \dots \in \mathcal{L}(X, Y)} and #{T_n \to T} in #{\Vert \cdot\Vert _{\mathrm{op}}}, then #{T_n x \to Tx} for all #{x \in X}, since #{\Vert Tx - T_n x\Vert  \le \Vert T - T_n\Vert  \Vert x\Vert }.}
+
+\p{The converse is false. E.g. #{T_1, T_2, \dots \in \ell_1^*} with #{T_n(x) = x_n} for all #{x \in X}. Then #{T_n x \to 0} for all #{x \in X} (#{x \in \ell_1 \Rightarrow \sum |x_n|} convergent), but #{T_n \not\to 0} in #{\Vert \cdot\Vert _{\mathrm{op}}} since #{\Vert T_n\Vert  = 1} for all #{n}.}

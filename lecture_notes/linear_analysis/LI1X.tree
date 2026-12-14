@@ -1,0 +1,7 @@
+\title{Meagre}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{A} is \em{meagre} if #{A} is a countable union of nowhere dense sets.}

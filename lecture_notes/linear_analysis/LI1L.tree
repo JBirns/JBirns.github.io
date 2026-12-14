@@ -1,0 +1,18 @@
+\title{Compositions with compact operators}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X \xrightarrow{S} Y \xrightarrow{T} Z}, with #{X, Y, Z} normed spaces, #{S \in \mathcal{L}(X, Y)}, #{T \in \mathcal{L}(Y, Z)}. Then}
+
+\ol{
+\li{#{S} compact #{\Rightarrow} #{T \circ S} compact;}
+\li{#{T} compact #{\Rightarrow} #{T \circ S} compact.}
+}
+
+\proof{
+\p{(1) Given #{(x_n)} bounded in #{X}: we have a subsequence #{(x_{n_i})} with #{Sx_{n_i} \to y \in Y} (#{S} compact). So #{TSx_{n_i} \to Ty} (#{T} continuous).}
+
+\p{(2) Given #{(x_n)} bounded in #{X}: #{(Sx_n)} is bounded in #{Y} (#{S} continuous). So there is a subsequence #{(Sx_{n_i})} s.t. #{TSx_{n_i} \to z \in Z} (#{T} compact).}
+}

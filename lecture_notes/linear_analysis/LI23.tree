@@ -1,0 +1,15 @@
+\title{Open mapping theorem}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X, Y} be Banach and #{T \in \mathcal{L}(X, Y)} surjective. Then #{T} is an open mapping, i.e. #{\exists k} s.t. #{\forall y \in Y}, #{\exists x \in X} with #{Tx = y} and #{\Vert x\Vert  \le k\Vert y\Vert }.}
+
+\proof{
+\p{Let #{E_n = \overline{T(nB_X)}}, #{n = 1, 2, \dots}. The #{E_n} are closed for all #{n}. Also #{\bigcup_{n=1}^\infty E_n = Y} as #{T} is surjective. So by Baire, some #{E_n} contains an open ball #{B(y, \delta)}. Without loss of generality #{n = 1} (by scaling), i.e. #{\overline{T(B_X)} \supset B(y, \delta)}.}
+
+\p{Convexity and symmetry of #{T(B_X)} now give #{\overline{T(B_X)} \supset B(0, \delta)}. Indeed, given #{z \in Y} with #{\Vert z\Vert  < \delta} and #{\varepsilon > 0}: #{y + z, y - z \in B(y, \delta)}, so #{\exists x, x' \in B_X} with #{\Vert Tx - (y + z)\Vert  < \varepsilon} and #{\Vert Tx' - (y - z)\Vert  < \varepsilon}. So #{\left\Vert  T\left( \frac{x - x'}{2} \right) - z \right\Vert  < \varepsilon}, with #{\frac{x - x'}{2} \in B_X}.}
+
+\p{Thus #{\overline{T(B_X)} \supset \delta B_Y}. So the open mapping lemma (applied to #{T/\delta}) gives that #{T} is an open mapping.}
+}

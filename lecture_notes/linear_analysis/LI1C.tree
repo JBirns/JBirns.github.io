@@ -1,0 +1,26 @@
+\title{Riesz’s lemma}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a normed space and #{Y} a closed proper subspace (#{Y \ne X}).}
+
+\ol{
+\li{For all #{\varepsilon > 0}, #{\exists x \in X} with #{\Vert x\Vert  = 1} and #{d(x, Y) \ge 1 - \varepsilon}.}
+\li{If #{\dim X < \infty}, then #{\exists x \in X} with #{\Vert x\Vert  = 1} and #{d(x, Y) = 1}.}
+}
+
+\proof{
+\p{(1) Choose #{x \in X} with #{\Vert x\Vert  = 1}, #{x \notin Y}; so #{d(x, Y) > 0} as #{Y} is closed. Pick #{y \in Y} with #{\Vert x - y\Vert  \le (1 + \varepsilon) d(x, Y)} and let #{z = \frac{x - y}{\Vert x - y\Vert }}.}
+
+\p{Claim: #{d(z, Y) \ge 1 - \varepsilon}. For any #{y' \in Y},}
+
+##{z - y' = \frac{1}{\Vert x - y\Vert } \big( x - \underbrace{(y + \Vert x - y\Vert  y')}_{\in Y} \big),}
+
+\p{so}
+
+##{\Vert z - y'\Vert  \ge \frac{1}{\Vert x - y\Vert } d(x, Y) \ge \frac{1}{1 + \varepsilon} \ge 1 - \varepsilon.}
+
+\p{(2) On #{\lbrace x : \Vert x\Vert  = 1\rbrace }, which is compact, the function #{x \mapsto d(x, Y)} is continuous, and so attains its upper bound. By (1) this bound is at least #{1 - \varepsilon} for every #{\varepsilon > 0}, and #{d(x, Y) \le \Vert x - 0\Vert  = 1}, so it equals #{1}.}
+}

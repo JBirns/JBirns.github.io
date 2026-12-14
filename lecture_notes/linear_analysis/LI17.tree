@@ -1,0 +1,11 @@
+\title{Finite-dimensional spaces of equal dimension are isomorphic}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X, Y} be normed spaces with #{\dim X = \dim Y < \infty}. Then #{X, Y} are isomorphic.}
+
+\proof{
+\p{Let #{T} be a linear bijection from #{X} to #{Y}. Then #{T}, #{T^{-1}} are continuous by \ref{LI16}.}
+}

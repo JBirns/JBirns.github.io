@@ -1,0 +1,44 @@
+\title{Asymmetric ciphers}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The key is split into two parts:}
+
+\ul{
+\li{the \em{private key}, for decryption;}
+\li{the \em{public key}, for encryption.}
+}
+
+\p{Knowing the encryption and decryption procedures and the public key, it should be hard to find the private key or to decrypt messages. This aim implies security at level 3 (chosen plaintext). There is also no key exchange problem. The idea is to base the system on mathematical problems that are believed to be “hard”. Two such problems:}
+
+\transclude{CC51}
+
+\transclude{CC52}
+
+\transclude{CC53}
+
+\p{Elementary methods for the [factoring and discrete logarithm problems](CC51) take much longer than polynomial time:}
+
+\ul{
+\li{For (1): trial division is #{O(\sqrt N) = O(2^{B/2})}, where #{B = \log_2 N}.}
+\li{For (2): “baby-step, giant-step”. Set #{m = \lceil \sqrt p \rceil}, and write #{a = qm + r}, #{0 \le q, r < m}. Then #{x \equiv g^a = g^{qm + r} \pmod p}, so #{g^{qm} \equiv g^{-r} x \pmod p}. List #{g^{qm} \pmod p} for #{q = 0, \dots, m - 1} and #{g^{-r} x \pmod p} for #{r = 0, \dots, m - 1}. Sort these two lists and look for a match. This takes #{O(\sqrt p \log p)} time.}
+\li{The best known methods for solving (1) use a factor base, called the \em{number field sieve}. It has running time #{O\left( \exp\left( c (\log N)^{1/3} (\log \log N)^{2/3} \right) \right)}, where #{c} is a known constant.}
+}
+
+\p{RSA factoring challenges (ran up to 2007; see Carne p. 64):}
+
+##{\begin{array}{lccc}
+\text{Challenge} & \text{Decimal digits} & \text{Factored} & \text{Prize (USD)} \\ \hline
+\text{RSA-100} & 100 & 4/91 & 1\text{K} \\
+\text{RSA-576} & 174 & 12/3 & 10\text{K} \\
+\text{RSA-640} & 193 & 11/5 & 20\text{K} \\
+\text{RSA-704} & 212 & 7/12 & (30\text{K}) \\
+\text{RSA-768} & 232 & 12/9 & (50\text{K}) \\
+\text{RSA-896} & 270 & \text{--} & (75\text{K}) \\
+\text{RSA-1024} & 309 & \text{--} & (100\text{K})
+\end{array}}
+
+\p{Recall: Euler’s totient function, the Fermat–Euler theorem, Fermat’s little theorem.}
+
+\transclude{CC54}

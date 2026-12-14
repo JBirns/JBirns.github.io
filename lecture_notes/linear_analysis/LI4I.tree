@@ -1,0 +1,9 @@
+\title{Spectrum}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a complex Banach space and #{T \in \mathcal{L}(X)}. The \em{spectrum} of #{T} is}
+
+##{\sigma(T) = \lbrace \lambda : T - \lambda I \text{ not invertible}\rbrace .}

@@ -1,0 +1,25 @@
+\title{The BSC has non-zero capacity}
+\taxon{Proposition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A BSC with error probability #{p < \frac14} has non-zero capacity.}
+
+\proof{
+\p{Use the GSV bound. Pick #{\delta} with #{2p < \delta < \frac12}. We claim reliable transmission at rate #{R = 1 - H(\delta) > 0}.}
+
+\p{Let #{C_n} be a code of length #{n} and minimum distance #{\lfloor n\delta \rfloor}, of maximal size. Then}
+
+##{|C_n| = A(n, \lfloor n\delta \rfloor) \ge 2^{n(1 - H(\delta))} = 2^{nR}}
+
+\p{by \ref{CC1O}(2). Replacing #{C_n} with a subcode if necessary, we can assume #{|C_n| = \lfloor 2^{nR} \rfloor} and still minimum distance #{\ge \lfloor n\delta \rfloor}. Using minimum distance decoding,}
+
+##{\hat{e}(C_n) \le \mathbb{P}\left( \text{in } n \text{ uses, the BSC makes at least } \left\lfloor \tfrac{\lfloor n\delta \rfloor - 1}{2} \right\rfloor \text{ errors} \right) \le \mathbb{P}\left( \text{at least } \tfrac{n\delta - 1}{2} - 1 \text{ errors} \right).}
+
+\p{Pick #{\varepsilon > 0} with #{p + \varepsilon < \frac\delta2}. For #{n} sufficiently large, #{\frac{n\delta - 1}{2} - 1 = n\left( \frac\delta2 - \frac{3}{2n} \right) > n(p + \varepsilon)}. So}
+
+##{\hat{e}(C_n) \le \mathbb{P}(\text{BSC makes at least } n(p + \varepsilon) \text{ errors}) \to 0}
+
+\p{as #{n \to \infty}, using the next lemma.}
+}

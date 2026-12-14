@@ -1,0 +1,7 @@
+\title{Feedback polynomial}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{feedback polynomial} is #{\check{P}(X) = a_0 X^d + \dots + a_{d-1} X + 1}. A sequence #{y_0, y_1, \dots} of elements of #{\mathbb{F}_2} has \em{generating function} #{G(X) = \sum_{j=0}^\infty y_j X^j \in \mathbb{F}_2[ [X] ]}.}

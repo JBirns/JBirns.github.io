@@ -1,0 +1,19 @@
+\title{Solutions of linear congruences}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Given #{a, b, m}, the congruence}
+
+##{ax \equiv b \pmod m \qquad (3)}
+
+\p{has either no or #{\gcd(a, m)} solutions for #{x \bmod m}.}
+
+\proof{
+\p{Let #{d = (a, m)}. If #{d \nmid b} then there is no solution. Otherwise rewrite (3) as}
+
+##{\frac{a}{d} x \equiv \frac{b}{d} \pmod{\frac{m}{d}}. \qquad (4)}
+
+\p{Now #{(\frac ad, \frac md) = 1}, so (4) has a unique solution mod #{\frac md}, hence (3) has #{d} solutions mod #{m}.}
+}

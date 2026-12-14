@@ -1,0 +1,7 @@
+\title{Via the spectral radius formula}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Alternatively, we have #{\Vert T^2\Vert  = \Vert T\Vert ^2} (as #{\Vert T^*T\Vert  = \Vert T\Vert ^2} for all #{T \in \mathcal{L}(H)}), so iterate to get #{\Vert T^{2^n}\Vert  = \Vert T\Vert ^{2^n}} for all #{n} (#{T} Hermitian #{\Rightarrow} #{T^2} Hermitian). So the spectral radius formula would tell us #{r(T) = \lim \Vert T^n\Vert ^{1/n} = \Vert T\Vert }.}

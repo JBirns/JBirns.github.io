@@ -1,0 +1,40 @@
+\title{Examples III}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\em{If an exercise has a typo or is wrong, correct it and then solve it.}}
+
+\transclude{CO3D}
+
+\transclude{CO3E}
+
+\transclude{CO3F}
+
+\transclude{CO3G}
+
+\transclude{CO3H}
+
+\transclude{CO3I}
+
+\transclude{CO3J}
+
+\transclude{CO3K}
+
+\transclude{CO3L}
+
+\transclude{CO3M}
+
+##{* \quad * \quad *}
+
+\p{Prove the next five assertions, which were mentioned in \ref{CO26}.}
+
+\transclude{CO28}
+
+\transclude{CO29}
+
+\transclude{CO2A}
+
+\transclude{CO2B}
+
+\transclude{CO2C}

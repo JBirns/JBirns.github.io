@@ -1,0 +1,12 @@
+\title{Remarks on orthonormal sequences}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{An ONS #{(e_n)} is linearly independent. Indeed, if #{\sum_1^N \lambda_n e_n = 0}, then #{\left( \sum_1^N \lambda_n e_n, e_i \right) = 0} for all #{i \le N}, so #{\lambda_i = 0} for all #{i \le N}.}
+\li{An ONB is not, in general, an algebraic basis, where the whole space is all \em{finite} linear combinations of the basis.}
+\li{If an inner product space #{X} has an ONB, then #{X} is separable, by taking finite linear combinations with rational coefficients.}
+\li{In a Hilbert space #{H}, an ONS #{(e_n)} is an ONB iff #{\overline{\langle e_1, e_2, \dots \rangle} = H} #{\iff} #{\langle e_1, e_2, \dots \rangle^\perp = \lbrace 0\rbrace } #{\iff} for all #{x \in H}, #{(x, e_n) = 0 \; \forall n \Rightarrow x = 0}.}
+}

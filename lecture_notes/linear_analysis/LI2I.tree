@@ -1,0 +1,31 @@
+\title{Remarks on Tietze}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{\p{The condition #{\Vert g\Vert _\infty = \Vert f\Vert _\infty} is trivial: if #{g} extends #{f} (say #{\Vert f\Vert _\infty = 1}), then so does #{g'}, where}
+##{g'(x) = \begin{cases} 1 & \text{if } g(x) \ge 1, \\ -1 & \text{if } g(x) \le -1, \\ g(x) & \text{otherwise.} \end{cases}}}
+\li{Tietze extends Urysohn, as Urysohn is the case #{Y = A \cup B} with #{f : Y \to \mathbb{R}} being #{0} on #{A} and #{1} on #{B}.}
+\li{\p{We do need #{Y} closed: e.g. #{X = [0, 1]}, #{Y = \lparen 0, 1\rbrack }, #{f(x) = \sin(\frac1x)}.}
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (0,0) -- (3.3,0); \draw (0,-0.6) -- (0,0.6);
+\draw[domain=0.012:1, samples=800] plot ({3*\x}, {0.5*sin(1/\x r)}); \draw[thick] (0,-0.5) -- (0,0.5); \node[below] at (3,0) {$1$};
+\end{tikzpicture}}}
+\li{Tietze is \em{not} obvious when #{X} is metric. (From now on, metric spaces are non-trivial examples to think of.)}
+}
+
+\proof{
+\p{\em{Proof of Tietze.} Given continuous #{f : Y \to \mathbb{R}}, say #{\Vert f\Vert _\infty \le 1}. Define}
+
+##{A = \lbrace x \in Y : f(x) \le -\tfrac13\rbrace , \qquad B = \lbrace x \in Y : f(x) \ge \tfrac13\rbrace .}
+
+\p{So #{A, B} are disjoint closed subsets of #{X} (as #{Y} is closed), whence by Urysohn there exists a continuous #{g_1 : X \to \mathbb{R}} with #{\Vert g_1\Vert  \le \frac13}, #{g_1|_A = -\frac13}, #{g_1|_B = \frac13}.}
+
+\p{Also for all #{x \in Y}, #{|f(x) - g_1(x)| \le \frac23} (true on #{A}, on #{B} and on #{Y \setminus (A \cup B)}). In other words #{\Vert f - g_1|_Y\Vert  \le \frac23}.}
+
+\p{By applying the previous steps to #{f - g_1|_Y} in place of #{f} we obtain a continuous #{g_2 : X \to \mathbb{R}} with #{\Vert g_2\Vert  \le \frac23 \cdot \frac13} and with #{\Vert f - g_1|_Y - g_2|_Y\Vert  \le \left( \frac23 \right)^2}. Continuing, we obtain #{g_n} with #{\Vert g_n\Vert  \le \left( \frac23 \right)^{n-1} \frac13} and #{\Vert f - g_1|_Y - \dots - g_n|_Y\Vert  \le \left( \frac23 \right)^n}.}
+
+\p{Now let #{g = \sum_{n=1}^\infty g_n}. Then #{g} is continuous as it is a uniform limit of continuous functions, and #{\Vert f - g|_Y\Vert  = 0}, i.e. #{g|_Y = f}.}
+}

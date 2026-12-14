@@ -1,0 +1,11 @@
+\title{Norm of a composition}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X, Y, Z} be normed spaces, #{S \in \mathcal{L}(X, Y)}, #{T \in \mathcal{L}(Y, Z)}. Then #{T \circ S \in \mathcal{L}(X, Z)} and #{\Vert T \circ S\Vert  \le \Vert S\Vert  \Vert T\Vert }.}
+
+\proof{
+\p{For all #{x \in X}, #{\Vert (T \circ S)x\Vert  = \Vert T(S(x))\Vert  \le \Vert T\Vert  \Vert Sx\Vert  \le \Vert T\Vert  \Vert S\Vert  \Vert x\Vert }.}
+}

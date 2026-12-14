@@ -1,0 +1,29 @@
+\title{Double orthogonal complements}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{H} be a Hilbert space. Then}
+
+\ol{
+\li{#{F} a closed subspace #{\Rightarrow} #{(F^\perp)^\perp = F};}
+\li{#{S \subset H} #{\Rightarrow} #{(S^\perp)^\perp = \overline{\langle S \rangle}};}
+\li{#{S \subset H} has dense linear span #{\iff} #{S^\perp = \lbrace 0\rbrace }.}
+}
+
+\proof{
+\p{(1) We know #{F \subset (F^\perp)^\perp}. Conversely, if #{x \notin F} then #{x = y + z} with #{y \in F} and non-zero #{z \in F^\perp}, by \ref{LI3G}. So #{(x, z) = (y + z, z) = \Vert z\Vert ^2 \ne 0}, whence #{x \notin (F^\perp)^\perp}.}
+
+\p{(2) For #{S \subset H}:}
+
+##{\begin{aligned}
+y \in S^\perp &\iff (y, x) = 0 \; \forall x \in S \\
+&\iff (y, x) = 0 \; \forall x \in \langle S \rangle \\
+&\iff (y, x) = 0 \; \forall x \in \overline{\langle S \rangle}
+\end{aligned}}
+
+\p{since #{(\cdot, \cdot)} is continuous. So #{S^\perp = \overline{\langle S \rangle}^\perp}, whence #{(S^\perp)^\perp = \left( \overline{\langle S \rangle}^\perp \right)^\perp = \overline{\langle S \rangle}} by (1).}
+
+\p{(3) If #{S} has dense linear span: #{S^\perp = \overline{\langle S \rangle}^\perp = H^\perp = \lbrace 0\rbrace }. If #{S} does not have dense linear span: #{\overline{\langle S \rangle} \ne H}, so #{\overline{\langle S \rangle}^\perp \ne \lbrace 0\rbrace } (as #{H = \overline{\langle S \rangle} \oplus \overline{\langle S \rangle}^\perp}).}
+}

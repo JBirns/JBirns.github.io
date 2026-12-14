@@ -1,0 +1,7 @@
+\title{Dual space}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In general, #{\mathcal{L}(X, \mathbb{R})} is the \em{dual} of #{X}, written #{X^*}. Elements of #{X^*} are called \em{functionals} on #{X}.}

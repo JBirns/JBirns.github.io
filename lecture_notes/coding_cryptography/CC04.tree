@@ -1,0 +1,13 @@
+\title{Communication channel}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A \em{(communication) channel} accepts symbols from an alphabet #{\mathcal{A} = \lbrace a_1, \dots, a_r\rbrace } and outputs symbols from an alphabet #{\mathcal{B} = \lbrace b_1, \dots, b_s\rbrace }. The channel is modelled by the probabilities #{\mathbb{P}(y_1, \dots, y_n \text{ received} \mid x_1, \dots, x_n \text{ sent})}.}
+
+\p{A \em{discrete memoryless channel} (DMC) is a channel with}
+
+##{p_{ij} = \mathbb{P}(b_j \text{ received} \mid a_i \text{ was sent})}
+
+\p{the \em{same} for each channel use, and independent of all past and future uses of the channel. The \em{channel matrix} is #{P = (p_{ij})}, an #{r \times s} stochastic matrix.}

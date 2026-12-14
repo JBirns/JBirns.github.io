@@ -1,0 +1,24 @@
+\title{Capacity of the binary symmetric channel}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{BSC, error probability #{p}, input #{X}, output #{Y}. Let #{\mathbb{P}(X = 0) = \alpha}, #{\mathbb{P}(X = 1) = 1 - \alpha}. Then #{\mathbb{P}(Y = 0) = \alpha(1 - p) + (1 - \alpha)p} and #{\mathbb{P}(Y = 1) = (1 - \alpha)(1 - p) + \alpha p}. Then}
+
+##{\begin{aligned}
+C = \max_\alpha I(X; Y) &= \max_\alpha \left( H(Y) - H(Y \mid X) \right) \\
+&= \max_\alpha \left( H(\alpha(1 - p) + (1 - \alpha)p) - H(p) \right) \\
+&\qquad \text{since } H(Y \mid X) = \mathbb{P}(X = 0) H(p) + \mathbb{P}(X = 1) H(p) \\
+&= 1 - H(p),
+\end{aligned}}
+
+\p{where the max is attained for #{\alpha = \frac12}. Hence #{C = 1 + p \log p + (1 - p) \log(1 - p)}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[xscale=4, yscale=2]
+\draw[->] (0, 0) -- (1.15, 0) node[right] {$p$};
+\draw[->] (0, 0) -- (0, 1.2) node[above] {$C$};
+\draw[thick, domain=0.001:0.999, samples=100] plot (\x, {1 + \x*ln(\x)/ln(2) + (1-\x)*ln(1-\x)/ln(2)});
+\node[below] at (0.5, 0) {$\frac12$};
+\node[left] at (0, 1) {$1$};
+\end{tikzpicture}}

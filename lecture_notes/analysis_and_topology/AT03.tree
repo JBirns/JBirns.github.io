@@ -14,8 +14,8 @@
 \p{Recall two key theorems:}
 
 \ul{
-\li{\em{Bolzano–Weierstrass Theorem} (BWT): a bounded sequence in #{\mathbb{R}} must have a convergent subsequence (proof by interval bisection).}
-\li{\p{A sequence #{(x_n)} in #{\mathbb{R}} is \em{Cauchy} if}
+\li{\em{[Bolzano–Weierstrass Theorem](RA0A)} (BWT): a bounded sequence in #{\mathbb{R}} must have a convergent subsequence (proof by interval bisection).}
+\li{\p{A sequence #{(x_n)} in #{\mathbb{R}} is \em{[Cauchy](RA0C)} if}
 ##{\forall \varepsilon > 0\; \exists N\; \forall m, n \ge N\; |x_m - x_n| < \varepsilon.}
 \p{\em{General Principle of Convergence} (GPC): any Cauchy sequence in #{\mathbb{R}} converges. (Proof: if #{(x_n)} is Cauchy then #{(x_n)} is bounded, so by BWT it has a convergent subsequence, say #{x_{n_j} \to x}. But as #{(x_n)} is Cauchy, #{x_n \to x}.)}}
 }

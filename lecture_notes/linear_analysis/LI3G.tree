@@ -1,0 +1,31 @@
+\title{Orthogonal decomposition}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{H} be a Hilbert space and #{F} a closed subspace of #{H}. Then #{H = F \oplus F^\perp}.}
+
+\p{(We say #{F^\perp} is the \em{orthogonal complement} of #{F} and that #{H} is the \em{orthogonal direct sum} of #{F} and #{F^\perp}.)}
+
+\proof{
+\p{We need #{F \cap F^\perp = \lbrace 0\rbrace } and #{F + F^\perp = H}.}
+
+\p{\em{#{F \cap F^\perp = \lbrace 0\rbrace }:} suppose #{x \in F}, #{x \in F^\perp}; then #{(x, x) = 0}, so #{x = 0}.}
+
+\p{\em{#{F, F^\perp} span:} given #{x \in H}, we seek #{y \in F} s.t. #{x - y \in F^\perp}. Let #{y \in F} be s.t. #{\Vert x - y\Vert  = d(x, F)}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (-0.5,-0.5) -- (2.5,1.5); \node[right] at (2.5,1.5) {$F$};
+\fill (0,-0.17) circle (0.03) node[below right] {$0$};
+\fill (0.6,1.6) circle (0.04) node[above] {$x$};
+\fill (1.37,0.75) circle (0.04) node[below right] {$y$};
+\draw[dashed] (0.6,1.6) -- (1.37,0.75);
+\end{tikzpicture}}
+
+\p{Claim: #{x - y \in F^\perp}. Suppose not, so #{\exists z \in F} with #{(x - y, z) \ne 0}. Without loss of generality #{(x - y, z)} is real and #{> 0}. Then for #{t > 0}:}
+
+##{\Vert x - y\Vert ^2 \le \Vert x - (y + tz)\Vert ^2 = \Vert x - y\Vert ^2 + t^2\Vert z\Vert ^2 - 2t(x - y, z).}
+
+\p{So #{t^2\Vert z\Vert ^2 - 2t(x - y, z) \ge 0}, which is false for sufficiently small #{t}. Contradiction.}
+}

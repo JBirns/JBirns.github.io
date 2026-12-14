@@ -1,0 +1,10 @@
+\title{Remarks on minimum distance decoding}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{Minimum distance decoding may be expensive in terms of time and storage, if #{|C|} is large.}
+\li{We need to specify a convention in case of a tie (e.g. make a random choice, request to send again, etc.).}
+}

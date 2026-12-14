@@ -1,0 +1,11 @@
+\title{Hamming’s bound}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An #{e}-error correcting code #{C} of length #{n} has #{|C| \le \frac{2^n}{V(n, e)}}.}
+
+\proof{
+\p{#{C} is #{e}-error correcting, so #{B(c_1, e) \cap B(c_2, e) = \emptyset} for all #{c_1 \ne c_2}. So #{\sum_{c \in C} |B(c, e)| \le |\mathbb{F}_2^n|}, i.e. #{|C| \cdot V(n, e) \le 2^n}.}
+}

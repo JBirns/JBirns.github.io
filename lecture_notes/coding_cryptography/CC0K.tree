@@ -1,0 +1,12 @@
+\title{Entropy via coin tosses}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{p_1 = p_2 = p_3 = p_4 = \frac14}. Identify #{\lbrace x_1, x_2, x_3, x_4\rbrace  = \lbrace HH, HT, TH, TT\rbrace }. The entropy is #{2}.}
+\li{\p{#{(p_1, p_2, p_3, p_4) = (\frac12, \frac14, \frac18, \frac18)}: toss a coin; on #{H} stop (#{x_1}), otherwise toss again; on #{H} stop (#{x_2}), otherwise toss a third time to decide between #{x_3, x_4}. So}
+##{H(X) = \tfrac12 \cdot 1 + \tfrac14 \cdot 2 + \tfrac18 \cdot 3 + \tfrac18 \cdot 3 = \tfrac74.}
+\p{In a sense, (1) is “more random” than (2).}}
+}

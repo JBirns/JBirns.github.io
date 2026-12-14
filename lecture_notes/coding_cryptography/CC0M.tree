@@ -1,0 +1,21 @@
+\title{Entropy of a biased coin}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For a biased coin, #{\mathbb{P}(H) = p}, #{\mathbb{P}(T) = 1 - p}. Write #{H(p, 1 - p) = H(p)}. Then}
+
+##{H(p) = -p \log p - (1 - p) \log(1 - p).}
+
+\p{Now #{H'(p) = \log\left( \frac{1 - p}{p} \right)}, so #{H} increases on #{[0, \frac12]} and decreases on #{[\frac12, 1]}, with #{H(0) = H(1) = 0} and maximum #{H(\frac12) = 1}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[xscale=4, yscale=2.5]
+\draw[->] (0, 0) -- (1.15, 0) node[right] {$p$};
+\draw[->] (0, 0) -- (0, 1.2) node[above] {$H(p)$};
+\draw[thick, domain=0.001:0.999, samples=100] plot (\x, {-\x*ln(\x)/ln(2) - (1-\x)*ln(1-\x)/ln(2)});
+\draw[dashed] (0.5, 0) -- (0.5, 1);
+\node[below] at (0.5, 0) {$\frac12$};
+\node[below] at (1, 0) {$1$};
+\node[left] at (0, 1) {$1$};
+\end{tikzpicture}}

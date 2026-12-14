@@ -1,0 +1,9 @@
+\title{Legendre polynomials}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In #{C[-1, 1]} with #{(f, g) = \int_{-1}^1 fg}, the sequence #{1, t, t^2, \dots} is linearly independent and has dense span (by Stone–Weierstrass). So by Gram–Schmidt we obtain an ONB #{\frac{1}{\sqrt 2}, \sqrt{\frac32}\, t, \dots}.}
+
+\p{These are the \em{normalised Legendre polynomials}: the #{n}th term is a multiple of #{\frac{d^n}{dt^n}\left( (t^2 - 1)^n \right)}.}

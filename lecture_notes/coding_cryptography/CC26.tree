@@ -1,0 +1,23 @@
+\title{Shannon’s first coding theorem}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If a source #{X_1, X_2, \dots} satisfies the AEP with constant #{H}, then the source has information rate #{H}.}
+
+\proof{
+\p{Let #{\varepsilon > 0} and let #{T_n \subseteq \mathcal{A}^n} be typical sets. Then for all #{n \ge n_0(\varepsilon)}, #{p(x_1, \dots, x_n) \ge 2^{-n(H + \varepsilon)}} for all #{(x_1, \dots, x_n) \in T_n}. So #{\mathbb{P}(T_n) \ge 2^{-n(H + \varepsilon)} |T_n|}, so #{1 \ge 2^{-n(H + \varepsilon)} |T_n|}, so #{\frac{\log |T_n|}{n} \le H + \varepsilon}. Taking #{A_n = T_n} in the [definition of reliable encodability](CC1W) shows the source is reliably encodable at rate #{H + \varepsilon}.}
+
+\p{Conversely, if #{H = 0} we are done. Otherwise, pick #{0 < \varepsilon < \frac H2} and suppose for a contradiction that the source is reliably encodable at rate #{H - 2\varepsilon}, say with sets #{A_n \subseteq \mathcal{A}^n}. Let #{T_n \subseteq \mathcal{A}^n} be typical sets. Then for all #{(x_1, \dots, x_n) \in T_n}, #{p(x_1, \dots, x_n) \le 2^{-n(H - \varepsilon)}}. So #{\mathbb{P}(A_n \cap T_n) \le 2^{-n(H - \varepsilon)} |A_n|}, so}
+
+##{\frac{\log \mathbb{P}(A_n \cap T_n)}{n} \le -(H - \varepsilon) + \frac{\log |A_n|}{n} \to -(H - \varepsilon) + (H - 2\varepsilon) = -\varepsilon}
+
+\p{as #{n \to \infty}. So #{\log \mathbb{P}(A_n \cap T_n) \to -\infty}, so #{\mathbb{P}(A_n \cap T_n) \to 0} as #{n \to \infty}. But}
+
+##{\mathbb{P}(T_n) \le \mathbb{P}(A_n \cap T_n) + \mathbb{P}(\mathcal{A}^n \setminus A_n) \to 0 \quad \text{as } n \to \infty,}
+
+\p{which contradicts the fact that the #{T_n} are typical sets. So we cannot reliably encode at rate #{H - 2\varepsilon}, so the information rate is #{\ge H}.}
+
+\p{Thus the information rate is #{H}.}
+}

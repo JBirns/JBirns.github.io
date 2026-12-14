@@ -1,0 +1,9 @@
+\title{The right shift has no eigenvalues}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Take #{X = \ell_2} and #{T} the right shift, #{T(x_1, x_2, \dots) = (0, x_1, x_2, \dots)}. Note that #{T} is not invertible since it is not surjective. Now #{\Vert Tx\Vert  = \Vert x\Vert } for all #{x}, and so #{T} has no eigenvalues. Indeed, if #{\lambda} is an eigenvalue, then #{|\lambda| = 1}. Then comparing coordinates of #{Tx = \lambda x}: #{0 = |x_1| = |x_2| = \dots}, so #{x = 0}, a contradiction.}
+
+\p{Note the contrast with the finite-dimensional case, where every operator has an eigenvalue if #{X \ne \lbrace 0\rbrace }.}

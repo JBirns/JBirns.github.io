@@ -1,0 +1,15 @@
+\title{Number of cyclic codes}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{n} is odd, then #{X^n - 1 = f_1(X) \cdots f_t(X)} with the #{f_i(X)} distinct and irreducible in #{\mathbb{F}_2[X]}. [False if #{n} is even, e.g. #{X^2 - 1 = (X - 1)^2} in #{\mathbb{F}_2[X]}.] Thus there are #{2^t} cyclic codes of length #{n}.}
+
+\proof{
+\p{(Non-examinable.) If #{X^n - 1} has a repeated factor then there is a field extension #{K} over #{\mathbb{F}_2} s.t. #{X^n - 1 = (X - \lambda)^2 g(X)} for some #{\lambda \in K}, some #{g(X) \in K[X]}. Taking formal derivatives,}
+
+##{nX^{n-1} = 2(X - \lambda) g(X) + (X - \lambda)^2 g'(X).}
+
+\p{So #{n\lambda^{n-1} = 0}, so #{\lambda = 0} since #{n} is odd, hence #{0 = \lambda^n = 1}, a contradiction.}
+}

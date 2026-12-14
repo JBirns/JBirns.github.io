@@ -1,0 +1,11 @@
+\title{Expansion in an orthonormal basis}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{H} be a Hilbert space and #{(e_n)} an ONB for #{H}. Then #{x = \sum_1^\infty (x, e_n) e_n} for all #{x \in H}.}
+
+\proof{
+\p{We have #{\left( (x, e_n) \right)_{n=1}^\infty \in \ell_2} (Bessel). So #{\sum (x, e_n) e_n} is convergent, to #{y} say (we want to show #{y = x}). Note that #{(y, e_n) = (x, e_n)} for all #{n}, i.e. #{y - x \perp e_n} for all #{n}, whence #{y - x \in \langle e_1, e_2, \dots \rangle^\perp = \lbrace 0\rbrace }.}
+}

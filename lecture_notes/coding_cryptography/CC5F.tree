@@ -1,0 +1,7 @@
+\title{Authenticity using RSA}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{A} uses the private key #{(N, d)} to encrypt #{m}. Anyone can decrypt #{m} using the public key (#{(m^d)^e = (m^e)^d = m}), but they cannot forge messages sent by Alice. [#{B} picks a random message #{m} and sends it to #{A}. If #{B} receives a message which after decryption ends in #{m}, then he can be sure that it comes from #{A}.]}

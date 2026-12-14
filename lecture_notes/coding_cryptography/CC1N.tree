@@ -1,0 +1,7 @@
+\title{Bounds for length ten and distance three}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{n = 10}, #{d = 3}: #{V(n, 2) = 56}, #{V(n, 1) = 11}, so #{\frac{2^{10}}{56} \le A(10, 3) \le \frac{2^{10}}{11}}, i.e. #{19 \le A(10, 3) \le 93}. It was known that #{72 \le A(10, 3) \le 79}, but the exact value (#{72}) was only found in 1999.}

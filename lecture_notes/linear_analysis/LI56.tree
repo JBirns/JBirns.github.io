@@ -1,0 +1,11 @@
+\title{Invariance of orthogonal complements}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{H} be a Hilbert space, #{T \in \mathcal{L}(H)} and #{Y} a subspace of #{H}. Then #{T} acts on #{Y} #{\Rightarrow} #{T^*} acts on #{Y^\perp}. In particular, if #{T} is Hermitian, #{T} acts on #{Y} #{\Rightarrow} #{T} acts on #{Y^\perp}.}
+
+\proof{
+\p{Given #{x \in Y^\perp} we need #{T^*x \in Y^\perp}. For any #{y \in Y}: #{(y, T^*x) = (Ty, x) = 0} (#{Ty \in Y}, #{x \in Y^\perp}).}
+}

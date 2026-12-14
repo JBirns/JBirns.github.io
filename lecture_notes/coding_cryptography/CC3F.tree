@@ -1,0 +1,7 @@
+\title{Encoding with a standard form generator matrix}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A message #{y \in \mathbb{F}_2^k}, viewed as a row vector, is encoded as #{yG}. So if #{G = (I_k \mid B)} then #{yG = (y \mid yB)}, where #{y} is the message and #{yB} are the check digits.}

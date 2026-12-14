@@ -1,0 +1,7 @@
+\title{Spectral radius}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The \em{spectral radius} of #{T} is #{r(T) = \sup\lbrace |\lambda| : \lambda \in \sigma(T)\rbrace }. So #{r(T) \le \Vert T\Vert }.}

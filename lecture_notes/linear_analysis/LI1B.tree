@@ -1,0 +1,7 @@
+\title{Distance to a set}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For #{X} a metric space, #{x \in X} and #{Y \subset X} closed, the \em{distance} from #{x} to #{Y} is #{d(x, Y) = \inf_{y \in Y} d(x, y)}.}

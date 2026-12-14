@@ -1,0 +1,9 @@
+\title{Continuity of the operations}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Note that #{+} is continuous: #{x_n \to x}, #{y_n \to y} #{\Rightarrow} #{x_n + y_n \to x + y}; and scalar multiplication is continuous: #{x_n \to x}, #{\lambda_n \to \lambda} (in #{\mathbb{R}} or #{\mathbb{C}}) #{\Rightarrow} #{\lambda_n x_n \to \lambda x}.}
+
+\p{Also #{\Vert \cdot\Vert  : X \to \mathbb{R}} is continuous: #{d(x, y) < \varepsilon \iff \Vert x - y\Vert  < \varepsilon \Rightarrow \big| \Vert x\Vert  - \Vert y\Vert  \big| < \varepsilon}, as #{y = x + (y - x)} and #{x = y + (x - y)}.}

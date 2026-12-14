@@ -1,0 +1,14 @@
+\title{Linear code}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A code #{C \subseteq \mathbb{F}_2^n} is \em{linear} if}
+
+\ol{
+\li{#{0 \in C};}
+\li{whenever #{x, y \in C} then #{x + y \in C},}
+}
+
+\p{i.e. #{C} is an #{\mathbb{F}_2}-vector subspace of #{\mathbb{F}_2^n}.}

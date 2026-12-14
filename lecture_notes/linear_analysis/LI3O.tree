@@ -1,0 +1,11 @@
+\title{Separable inner product spaces have orthonormal bases}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a separable inner product space. Then #{X} has an ONB.}
+
+\proof{
+\p{Let #{x_1, x_2, \dots} be dense in #{X}, so in particular #{\langle x_1, x_2, \dots \rangle} is dense. By removing any #{x_i} dependent on its predecessors, without loss of generality the #{x_i} are linearly independent. Now apply Gram–Schmidt: we obtain an ONS #{e_1, e_2, \dots} with dense linear span (thus an ONB).}
+}

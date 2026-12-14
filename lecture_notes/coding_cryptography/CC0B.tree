@@ -1,0 +1,7 @@
+\title{Greek fire code}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\mathcal{A} = \lbrace \alpha, \dots, \omega\rbrace }, #{\mathcal{B} = \lbrace 1, 2, 3, 4, 5\rbrace }, #{c : \alpha \mapsto 11}, #{\beta \mapsto 12}, …, #{\psi \mapsto 53}, #{\omega \mapsto 54}.}

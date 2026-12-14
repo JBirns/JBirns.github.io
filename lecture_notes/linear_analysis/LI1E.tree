@@ -1,0 +1,18 @@
+\title{Compactness and total boundedness}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Recall from Analysis and Topology that if #{X} is a metric space then}
+
+##{X \text{ compact} \iff X \text{ sequentially compact} \iff X \text{ complete and totally bounded},}
+
+\p{where \em{totally bounded} means for all #{\varepsilon > 0} there is a finite covering by #{\varepsilon}-balls.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[thick] plot[smooth cycle] coordinates {(0,0) (1.2,0.4) (2,0) (1.6,-0.8) (0.5,-0.9)};
+\foreach \c in {(0.2,-0.1),(0.8,0.2),(1.4,0.15),(1.9,-0.1),(1.6,-0.6),(1.0,-0.5),(0.5,-0.7)} \draw \c circle (0.35);
+\end{tikzpicture}}
+
+\p{Note that for any #{A \subset X}, when #{X} is complete, we have #{A} totally bounded #{\iff} #{\overline{A}} totally bounded. Hence in a complete metric space #{X}, for #{A \subset X} we have #{\overline{A}} compact #{\iff} #{A} totally bounded.}

@@ -1,0 +1,11 @@
+\title{Shortened code}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Fix #{1 \le i \le n} and #{\alpha \in \mathbb{F}_2}. The \em{shortened code} #{C'} is}
+
+##{\lbrace (c_1, \dots, c_{i-1}, c_{i+1}, \dots, c_n) : (c_1, \dots, c_{i-1}, \alpha, c_{i+1}, \dots, c_n) \in C\rbrace .}
+
+\p{It has parameters #{[n - 1, m', d']} with #{d' \ge d} and #{m' \ge \frac{m}{2}}, for a suitable choice of #{\alpha}.}

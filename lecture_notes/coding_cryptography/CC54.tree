@@ -1,0 +1,11 @@
+\title{Square roots modulo a prime}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p = 4k - 1} be prime and #{d \in \mathbb{Z}}. If #{x^2 \equiv d \pmod p} is soluble then a solution is #{x \equiv d^k \pmod p}.}
+
+\proof{
+\p{Let #{x_0} be a solution. Without loss of generality, we may assume #{x_0 \not\equiv 0 \pmod p}. Then #{d^{2k-1} \equiv x_0^{2(2k-1)} = x_0^{p-1} \equiv 1 \pmod p}. So #{(d^k)^2 = d \cdot d^{2k-1} \equiv d \pmod p}.}
+}

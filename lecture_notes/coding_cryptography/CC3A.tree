@@ -1,0 +1,15 @@
+\title{Double dual}
+\taxon{Corollary}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{C} is linear then #{(C^\perp)^\perp = C}. In particular #{C} is a parity check code.}
+
+\proof{
+\p{If #{x \in C}, then #{x \cdot y = 0} for all #{y \in C^\perp}, so #{x \in (C^\perp)^\perp}, i.e. #{C \subseteq (C^\perp)^\perp}. By \ref{CC39},}
+
+##{\operatorname{rank} C = n - \operatorname{rank} C^\perp = n - (n - \operatorname{rank}(C^\perp)^\perp) = \operatorname{rank}(C^\perp)^\perp.}
+
+\p{So #{C = (C^\perp)^\perp}.}
+}

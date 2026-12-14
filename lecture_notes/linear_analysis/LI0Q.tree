@@ -1,0 +1,11 @@
+\title{Operator norm}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We write #{\mathcal{L}(X, Y)} (or #{\mathcal{B}(X, Y)}) for #{\lbrace T : X \to Y \mid T \text{ linear, continuous}\rbrace }.}
+
+\p{For #{T \in \mathcal{L}(X, Y)}, the \em{norm} or \em{operator norm} of #{T} is}
+
+##{\Vert T\Vert  = \Vert T\Vert _{\mathrm{op}} = \sup\lbrace \Vert Tx\Vert  : \Vert x\Vert  \le 1\rbrace .}

@@ -1,0 +1,9 @@
+\title{Projections onto complementary closed subspaces}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{X} is Banach, and #{Y, Z} are closed subspaces with #{X = Y \oplus Z} as vector spaces. Then the projections from #{X} to #{Y} and to #{Z} are continuous.}
+
+\p{Because: using the CGT, it is enough to show that if #{y_n + z_n \to 0} and #{y_n \to y} then #{y = 0}. We have #{y_n \to y}, so #{z_n \to -y}. But #{y \in Y} as #{Y} is closed. Also #{-y \in Z} (#{Z} closed), so #{y = 0} (the sum is direct).}

@@ -1,0 +1,7 @@
+\title{Subalgebra}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A \em{subalgebra} #{A} of #{C(K)} is a subspace s.t. #{f, g \in A \Rightarrow f \cdot g \in A}.}

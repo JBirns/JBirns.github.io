@@ -1,0 +1,15 @@
+\title{Rank of the dual}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\operatorname{rank}(C) + \operatorname{rank}(C^\perp) = n}.}
+
+\proof{
+\p{The linear algebra proof (using #{C^\perp = \operatorname{ann}(C)}) works. See later for an alternative proof.}
+}
+
+\proof{
+\p{Without loss of generality #{C} has a generator matrix #{G = (I_k \mid B)}. #{G} has #{k} linearly independent columns, so the linear map #{\gamma : \mathbb{F}_2^n \to \mathbb{F}_2^k}, #{x \mapsto Gx}, is surjective and #{\ker \gamma = C^\perp}. By the rank-nullity theorem, #{\dim \mathbb{F}_2^n = \dim \ker \gamma + \dim \operatorname{im} \gamma}, i.e. #{n = \operatorname{rank}(C^\perp) + \operatorname{rank}(C)}.}
+}

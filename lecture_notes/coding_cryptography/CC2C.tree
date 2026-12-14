@@ -1,0 +1,7 @@
+\title{Operational capacity}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{(operational) capacity} of the channel is the supremum of all reliable transmission rates.}

@@ -1,0 +1,7 @@
+\title{Weight}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{weight} of #{x \in \mathbb{F}_2^n} is #{w(x) = d(x, 0)}.}

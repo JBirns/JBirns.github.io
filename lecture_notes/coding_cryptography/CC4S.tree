@@ -1,0 +1,7 @@
+\title{Unicity distance}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{unicity distance} is the least #{n} s.t. #{H(K \mid C^{(n)}) = 0}, i.e. the smallest number of encrypted messages required to uniquely determine the key.}

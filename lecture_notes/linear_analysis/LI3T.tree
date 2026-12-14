@@ -1,0 +1,7 @@
+\title{Fourier coefficients}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For #{(e_n)} an ONS in an inner product space #{X}, and #{x \in X}, the values #{(x, e_n)} are called the \em{coefficients} or \em{Fourier coefficients} of #{x} with respect to #{(e_n)}.}

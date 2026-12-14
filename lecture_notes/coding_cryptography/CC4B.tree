@@ -1,0 +1,37 @@
+\title{Characterising the error locator}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Assume #{\deg \sigma = |\mathcal{E}| \le t}. Then #{\sigma(X)} is the unique polynomial in #{K[X]} of least degree s.t.}
+
+\ol{
+\li{#{\sigma(0) = 1};}
+\li{#{\sigma(X) \sum_{j=1}^{2t} r(\alpha^j) X^j = \omega(X) \pmod{X^{2t+1}}} for some polynomial #{\omega(X) \in K[X]} with #{\deg \omega \le t}.}
+}
+
+\proof{
+\p{Define the \em{error co-locator} #{\omega(X) = -X\sigma'(X)},}
+
+##{\omega(X) = \sum_{i \in \mathcal{E}} \alpha^i X \prod_{\substack{j \in \mathcal{E} \\ j \ne i}} (1 - \alpha^j X),}
+
+\p{a polynomial of degree #{= \deg \sigma}.}
+
+\p{Work in the ring of formal power series #{K[ [X] ] = \lbrace \sum_{i=0}^\infty \beta_i X^i : \beta_i \in K\rbrace }:}
+
+##{\begin{aligned}
+\frac{\omega(X)}{\sigma(X)} &= \sum_{i \in \mathcal{E}} \frac{\alpha^i X}{1 - \alpha^i X} = \sum_{i \in \mathcal{E}} \sum_{j=1}^\infty (\alpha^i X)^j \qquad \left( \text{by } \frac{1}{1 - \alpha^i X} = \sum_{j=0}^\infty (\alpha^i X)^j \right) \\
+&= \sum_{j=1}^\infty \Big( \sum_{i \in \mathcal{E}} (\alpha^j)^i \Big) X^j = \sum_{j=1}^\infty e(\alpha^j) X^j.
+\end{aligned}}
+
+\p{So #{\sigma(X) \sum_{j=1}^\infty e(\alpha^j) X^j = \omega(X)}.}
+
+\p{By definition of #{C}, #{c(\alpha^j) = 0} for all #{1 \le j \le \delta - 1}, so in particular for all #{1 \le j \le 2t}. As #{r = c + e}, #{r(\alpha^j) = e(\alpha^j)} for #{1 \le j \le 2t}. Hence}
+
+##{\sigma(X) \sum_{j=1}^{2t} r(\alpha^j) X^j \equiv \omega(X) \pmod{X^{2t+1}}.}
+
+\p{This verifies (1) and (2) with #{\omega(X) = -X\sigma'(X)}, so #{\deg \omega = \deg \sigma = |\mathcal{E}| \le t}.}
+
+\p{\em{Uniqueness:} suppose #{\tilde\sigma, \tilde\omega \in K[X]} also satisfy (1), (2), with #{\deg \tilde\sigma \le \deg \sigma}. Now #{\sigma(X)} has non-zero roots, so #{\sigma(X)} and #{\omega(X) = -X\sigma'(X)} are coprime (check). By (2), #{\tilde\sigma(X)\omega(X) \equiv \sigma(X)\tilde\omega(X) \pmod{X^{2t+1}}}. So #{\tilde\sigma\omega = \sigma\tilde\omega}, since #{\tilde\sigma, \tilde\omega, \sigma, \omega} all have degree #{\le t}. But #{\sigma, \omega} are coprime, so #{\sigma \mid \tilde\sigma}. By assumption #{\deg \tilde\sigma \le \deg \sigma}, so #{\tilde\sigma = \lambda\sigma} for some #{\lambda \in K}. By (1), #{\tilde\sigma = \sigma}.}
+}

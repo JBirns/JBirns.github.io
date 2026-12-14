@@ -1,0 +1,11 @@
+\title{Nowhere dense}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A set #{A \subset X} is \em{nowhere dense} if it is not dense in any open ball, i.e. #{\overline{A}} has empty interior.}
+
+\p{E.g. in #{\mathbb{R}}, #{\lbrace 1, \frac12, \frac13, \dots\rbrace }. [We can see it is nowhere dense by “chucking in limits and finding no open set”.]}
+
+\p{Note: #{A} is nowhere dense #{\iff} #{\overline{A}} is nowhere dense #{\iff} #{\overline{A}} contains no open ball.}

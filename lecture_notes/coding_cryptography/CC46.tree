@@ -1,0 +1,7 @@
+\title{BCH code}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The cyclic code with defining set #{\lbrace \alpha, \alpha^2, \dots, \alpha^{\delta - 1}\rbrace } is called a \em{BCH code} (Bose, Ray-Chaudhuri, Hocquenghem) with \em{design distance} #{\delta}.}

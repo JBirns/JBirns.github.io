@@ -1,0 +1,36 @@
+\title{Random coding for the BSC}
+\taxon{Proposition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider a BSC with error probability #{p}. Let #{R < 1 - H(p)}. Then there is a sequence of codes #{(C_n)_{n \ge 1}}, with #{C_n} of length #{n} and size #{\lfloor 2^{nR} \rfloor}, s.t. #{\lim_{n \to \infty} \rho(C_n) = R} and #{\lim_{n \to \infty} e(C_n) = 0}.}
+
+\proof{
+\p{We’ll use the “method of random coding” from [W, 3.5]. Without loss of generality #{p < \frac12}. Take #{\varepsilon > 0} s.t. #{p + \varepsilon < \frac12} and #{R < 1 - H(p + \varepsilon)} (possible since #{H} is continuous). Use minimum distance decoding.}
+
+\p{Let #{m = \lfloor 2^{nR} \rfloor}. Pick #{C = \lbrace c_1, \dots, c_m\rbrace } at random from #{\mathcal{C} = \lbrace [n, m]\text{-codes}\rbrace }, a set of size #{\binom{2^n}{m}}. Choose #{1 \le i \le m} at random. We send #{c_i} through the channel to get output #{Y}. Then #{\mathbb{P}(Y \text{ not decoded as } c_i)} is the average value of #{e(C)} as #{C} runs through #{\mathcal{C}}, i.e. #{\frac{1}{|\mathcal{C}|} \sum_{C \in \mathcal{C}} e(C)}. We can pick some #{C_n}, an #{[n, m]}-code with #{e(C_n)} at most this average. So it is enough to show #{\mathbb{P}(Y \text{ is not decoded as } c_i) \to 0} as #{n \to \infty}.}
+
+\p{Let #{r = \lfloor n(p + \varepsilon) \rfloor}. If #{B(Y, r) \cap C_n = \lbrace c_i\rbrace } then #{Y} is correctly decoded as #{c_i}. So}
+
+##{\mathbb{P}(Y \text{ not decoded as } c_i) \le \mathbb{P}(c_i \notin B(Y, r)) + \mathbb{P}(B(Y, r) \cap C_n \supsetneq \lbrace c_i\rbrace ).}
+
+\p{We consider the two cases on the RHS separately:}
+
+\ol{
+\li{#{c_i \notin B(Y, r)} #{\Rightarrow} #{d(c_i, Y) > r};}
+\li{#{B(Y, r) \cap C_n \supsetneq \lbrace c_i\rbrace } #{\Rightarrow} some codeword other than #{c_i} is within distance #{r} of #{Y}.}
+}
+
+\p{(1) #{\mathbb{P}(d(c_i, Y) > r) = \mathbb{P}(\text{BSC makes more than } r \text{ errors}) \le \mathbb{P}(\text{BSC makes at least } n(p + \varepsilon) \text{ errors}) \to 0} as #{n \to \infty}, by \ref{CC2E}.}
+
+\p{(2) For #{j \ne i}, #{\mathbb{P}(c_j \in B(Y, r)) = \frac{V(n, r)}{2^n}}. So the probability that at least one of the other #{m - 1} codewords is within distance #{r} of #{Y} satisfies}
+
+##{\begin{aligned}
+\mathbb{P}(B(Y, r) \cap C_n \supsetneq \lbrace c_i\rbrace ) &\le (m - 1) \frac{V(n, r)}{2^n} \le m \frac{V(n, r)}{2^n} \\
+&\le 2^{nR} \cdot 2^{-n} \cdot 2^{nH(p + \varepsilon)} \qquad \text{by the asymptotic GSV bound, part (1)} \\
+&= 2^{n(R - (1 - H(p + \varepsilon)))} \to 0
+\end{aligned}}
+
+\p{since #{R < 1 - H(p + \varepsilon)}.}
+}

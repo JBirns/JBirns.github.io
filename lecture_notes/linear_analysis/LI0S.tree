@@ -1,0 +1,13 @@
+\title{Examples of operators}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{T : \ell_2^n \to \ell_2^n} given by #{T(x_1, \dots, x_n) = (x_1, \dots, x_m, 0, \dots, 0)} for some fixed #{1 \le m \le n}. Then #{T} is continuous with #{\Vert T\Vert  \le 1} (in fact #{\Vert T\Vert  = 1}, e.g. as #{T(e_1) = e_1}).}
+\li{The \em{right shift} #{T} on #{\ell_p} (#{1 \le p \le \infty}): #{T(x_1, x_2, \dots) = (0, x_1, x_2, \dots)}. Then #{\Vert T\Vert  = 1}, and indeed #{T} is an \em{isometry} (#{\Vert Tx\Vert  = \Vert x\Vert } for all #{x}). Note #{T} is injective since #{Tx = 0 \iff x = 0}.}
+\li{The \em{left shift} on #{\ell_p} (#{1 \le p \le \infty}): #{T(x_1, x_2, \dots) = (x_2, x_3, \dots)}. We have #{\Vert T\Vert  = 1} (as #{Te_2 = e_1}). Also #{T} is surjective but not injective (as #{Te_1 = 0}).}
+\li{\p{Fix #{p, q} (#{1 \le p, q \le \infty}) with #{\frac1p + \frac1q = 1}. For #{x \in \ell_p}, #{y \in \ell_q} write #{x \cdot y} for #{\sum x_n y_n}; this sum converges (absolutely) with #{\sum |x_n y_n| \le \Vert x\Vert _p \Vert y\Vert _q} by Hölder.}
+\p{For fixed #{y \in \ell_q}, define #{\phi_y : \ell_p \to \mathbb{R}}, #{x \mapsto x \cdot y}. Then #{\phi_y} is linear, and also #{|\phi_y(x)| = |x \cdot y| \le \Vert x\Vert _p \Vert y\Vert _q}. So #{\phi_y \in \mathcal{L}(\ell_p, \mathbb{R})} with #{\Vert \phi_y\Vert  \le \Vert y\Vert _q}.}}
+}

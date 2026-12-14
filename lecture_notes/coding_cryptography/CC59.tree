@@ -1,0 +1,13 @@
+\title{Finding the RSA private key is as hard as factoring}
+\taxon{Corollary}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Finding the RSA private key #{d} from the public key #{(N, e)} is essentially as difficult as factoring #{N}.}
+
+\proof{
+\p{We’ve seen that factoring #{N} allows us to find #{d}.}
+
+\p{Conversely, assume we have an algorithm that gives #{d} in terms of #{N, e}. Then #{de \equiv 1 \pmod{\phi(N)}}, and then taking #{m = de - 1} in the proof of \ref{CC58} allows us to factor #{N}: choose an integer #{x} at random from #{(\mathbb{Z}/N\mathbb{Z})^\times}. Then #{\mathbb{P}(x \in X) \ge \frac12}. When #{x \in X} we can find a factor of #{N}. If #{x \notin X}, choose another random value of #{x}. After #{r} such random choices we will have found a factor of #{N} with probability #{\ge 1 - (\frac12)^r}.}
+}

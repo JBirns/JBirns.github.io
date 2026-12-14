@@ -1,0 +1,15 @@
+\title{Standard form of a generator matrix}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Every #{(n, k)}-linear code is equivalent to one with generator matrix #{G = (I_k \mid B)} for some #{k \times (n - k)} matrix #{B}.}
+
+\proof{
+\p{Given a #{k \times n} generator matrix #{G} for #{C}: using Gaussian elimination, we can transform #{G} into row echelon form, i.e.}
+
+##{G_{ij} = \begin{cases} 0, & j < \ell(i), \\ 1, & j = \ell(i), \end{cases}}
+
+\p{for some #{\ell(1) < \ell(2) < \dots < \ell(k)}. Permuting the columns replaces the code by an equivalent code, so without loss of generality we can assume #{\ell(i) = i} for all #{1 \le i \le k}. Hence #{G} is upper triangular with #{1}s on the diagonal in its first #{k} columns. Further elementary row operations give #{G = (I_k \mid B)}.}
+}

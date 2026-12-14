@@ -1,0 +1,7 @@
+\title{Invertible operator}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Say #{T} is \em{invertible} if #{\exists S \in \mathcal{L}(X)} with #{ST = TS = I}.}

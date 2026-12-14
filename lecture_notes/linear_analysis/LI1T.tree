@@ -1,0 +1,7 @@
+\title{Baire category theorem, closed sets version}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a (non-empty) complete metric space and #{F_1, F_2, \dots} closed in #{X}. Then #{\bigcup_{i=1}^\infty F_i = X} #{\Rightarrow} some #{F_n} has an interior point.}

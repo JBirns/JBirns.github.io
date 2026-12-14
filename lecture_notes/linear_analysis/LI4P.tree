@@ -1,0 +1,12 @@
+\title{Eigenvalues, approximate eigenvalues and the spectrum}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{If #{\lambda} is an eigenvalue of #{T}, then #{\lambda} is an approximate eigenvalue of #{T}.}
+\li{If #{\lambda} is an approximate eigenvalue of #{T}, then #{\lambda \in \sigma(T)}, since #{(T - \lambda I)^{-1}} could not be a continuous linear map.}
+}
+
+\p{We can write #{\sigma_p(T) = \lbrace \lambda : \lambda \text{ an eigenvalue of } T\rbrace }, the \em{point spectrum} of #{T}, and #{\sigma_{ap}(T) = \lbrace \lambda : \lambda \text{ an approximate eigenvalue of } T\rbrace }, the \em{approximate point spectrum} of #{T}. We have #{\sigma_p(T) \subset \sigma_{ap}(T) \subset \sigma(T)}.}

@@ -1,0 +1,11 @@
+\title{Capacity}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A channel can \em{transmit reliably at a rate #{R}} if there exists #{(C_n)_{n=1}^\infty}, with #{C_n} a code of length #{n}, s.t.}
+
+##{\lim_{n \to \infty} \rho(C_n) = R \quad \text{and} \quad \lim_{n \to \infty} \hat{e}(C_n) = 0.}
+
+\p{The \em{capacity} of a channel is the supremum over all reliable transmission rates.}

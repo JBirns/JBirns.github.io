@@ -1,0 +1,22 @@
+\title{Powers are convex}
+\taxon{Lemma}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For #{1 \le p < \infty}, the function #{x \mapsto x^p} is convex.}
+
+\proof{
+\p{We need that #{(\lambda x + (1 - \lambda) y)^p \le \lambda x^p + (1 - \lambda) y^p}, where without loss of generality #{x \le y}.}
+
+\p{When #{x = y} this is clear. Also, differentiating with respect to #{x},}
+
+##{\begin{aligned}
+\frac{\partial}{\partial x}(\mathrm{LHS}) &= \lambda p (\lambda x + (1 - \lambda) y)^{p-1}, \\
+\frac{\partial}{\partial x}(\mathrm{RHS}) &= \lambda p x^{p-1},
+\end{aligned}}
+
+\p{so #{\frac{\partial}{\partial x}(\mathrm{LHS}) \ge \frac{\partial}{\partial x}(\mathrm{RHS})} for all #{x \le y}. Hence, decreasing #{x} from #{y}, the LHS decreases at least as fast as the RHS, so #{\mathrm{LHS} \le \mathrm{RHS}} for all #{x \le y}.}
+
+\p{Or: #{x \mapsto x^p} has derivative that is an increasing function.}
+}

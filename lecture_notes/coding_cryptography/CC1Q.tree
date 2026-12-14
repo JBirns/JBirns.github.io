@@ -1,0 +1,14 @@
+\title{Constructing new codes from old}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{(See [GP, 5.3].) Given #{C}, an #{[n, m, d]}-code, consider the following constructions.}
+
+\transclude{CC1R}
+
+\transclude{CC1S}
+
+\transclude{CC1T}
+
+\p{Note that puncturing and shortening are not the same thing!}

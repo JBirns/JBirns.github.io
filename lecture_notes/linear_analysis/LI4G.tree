@@ -1,0 +1,7 @@
+\title{Eigenvalue}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For #{X} a complex Banach space, let #{T \in \mathcal{L}(X)}. Then #{\lambda \in \mathbb{C}} is an \em{eigenvalue} if #{\exists x \ne 0} with #{Tx = \lambda x} (i.e. #{T - \lambda I} is not injective). Such an #{x} is an \em{eigenvector} of #{T} for eigenvalue #{\lambda}.}

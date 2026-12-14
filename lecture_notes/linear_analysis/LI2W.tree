@@ -1,0 +1,17 @@
+\title{Closed subalgebras are sublattices}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{K} be compact Hausdorff and #{A \subset C(K)} a closed subalgebra. Then #{A} is a sublattice.}
+
+\proof{
+\p{It is sufficient to show that #{f \in A \Rightarrow |f| \in A}. Indeed,}
+
+##{(f \vee g)(x) = \tfrac12 \left( f(x) + g(x) + |f(x) - g(x)| \right), \qquad (f \wedge g)(x) = \tfrac12 \left( f(x) + g(x) - |f(x) - g(x)| \right).}
+
+\p{Given #{f \in A} with #{\Vert f\Vert _\infty \le 1} (by scaling) and #{\varepsilon > 0}: there is a polynomial #{P} with #{P(0) = 0} s.t. #{||t| - P(t)| < \varepsilon} for all #{t \in [-1, 1]}.}
+
+\p{So consider #{P(f)}; certainly #{P(f) \in A} (as #{P} has no constant term). Also, for all #{x \in K}, #{f(x) \in [-1, 1]}, so #{||f(x)| - P(f)(x)| < \varepsilon}. Thus #{\Vert |f| - P(f)\Vert _\infty \le \varepsilon}. Hence #{|f| \in A} because #{A} is closed.}
+}

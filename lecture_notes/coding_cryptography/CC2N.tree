@@ -1,0 +1,7 @@
+\title{Information capacity}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{(information) capacity} is #{\max_X I(X; Y)}.}

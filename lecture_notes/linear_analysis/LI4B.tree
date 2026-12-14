@@ -1,0 +1,174 @@
+\title{Spectral theory}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{T \in \mathcal{L}(X)} where #{X} is a Banach space.}
+
+\transclude{LI4C}
+
+\p{So}
+
+##{\begin{aligned}
+T \in \mathcal{L}(X) \text{ invertible} &\iff T \text{ bijective, with } T^{-1} \text{ continuous} \\
+&\iff T \text{ bijective (inversion theorem)} \\
+&\iff T \text{ injective and surjective}.
+\end{aligned}}
+
+\p{(Recall we do need both conditions (e.g. left shift, right shift), unlike in finite dimensions.)}
+
+\transclude{LI4D}
+
+\p{[Note: #{\sum_{n=0}^\infty T^n} does converge, as #{\sum_{n=0}^\infty \Vert T\Vert ^n} is finite, so the partial sums are Cauchy in #{\mathcal{L}(X)}. This is the key idea.]}
+
+\transclude{LI4E}
+
+\transclude{LI4F}
+
+\p{\strong{Spectrum and resolvent}}
+
+\p{From now on we restrict to \em{complex} vector spaces.}
+
+\transclude{LI4G}
+
+\transclude{LI4H}
+
+\transclude{LI4I}
+
+\p{So each eigenvalue of #{T} is in #{\sigma(T)}, and for #{\dim X < \infty}, #{\sigma(T)} is precisely the set of eigenvalues. But in general #{\sigma(T)} can be bigger, e.g. #{0 \in \sigma(\text{right shift})}. Also:}
+
+##{\lambda \in \sigma(T) \iff T - \lambda I \text{ not invertible} \iff T - \lambda I \text{ not injective or not surjective}.}
+
+\transclude{LI4J}
+
+\transclude{LI4K}
+
+\transclude{LI4L}
+
+\p{Note that if #{|\lambda| > \Vert T\Vert }, then #{R(\lambda) = -\frac1\lambda \sum_{n=0}^\infty \left( \frac{T}{\lambda} \right)^n}.}
+
+\transclude{LI4M}
+
+\transclude{LI4N}
+
+\transclude{LI4O}
+
+\transclude{LI4P}
+
+\transclude{LI4Q}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-1.6,0) -- (1.8,0); \draw[->] (0,-1.2) -- (0,1.4);
+\draw[thick] plot[smooth cycle] coordinates {(-1.0,0.2) (-0.3,0.9) (0.7,0.8) (1.1,0.1) (0.5,-0.7) (-0.6,-0.6)};
+\fill (0.95,0.55) circle (0.04) node[left] {$\lambda$};
+\foreach \pt in {(1.2,0.75),(1.4,0.95),(1.6,1.15)} \fill \pt circle (0.03);
+\end{tikzpicture}}
+
+\transclude{LI4R}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-1.6,0) -- (1.6,0); \draw[->] (0,-1.4) -- (0,1.4);
+\draw (0,0) circle (1); \node at (1.1,1.0) {$\Delta$};
+\draw[gray, pattern=north east lines] plot[smooth cycle] coordinates {(-0.4,0.1) (-0.1,0.4) (0.3,0.3) (0.35,-0.2) (0,-0.35)};
+\foreach \pt in {(0.62,0.5),(0.55,-0.6),(-0.65,0.5)} \fill[red] \pt circle (0.03);
+\end{tikzpicture}}
+
+\transclude{LI4S}
+
+\p{Note: we did not use the false fact that #{A} non-invertible #{\Rightarrow} #{AB} non-invertible (e.g. #{A = } left shift, #{B = } right shift).}
+
+\transclude{LI4T}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-1.6,0) -- (1.6,0); \draw[->] (0,-1.4) -- (0,1.4);
+\draw (0,0) circle (1.2);
+\draw[thick] plot[smooth cycle] coordinates {(-0.6,0.2) (-0.2,0.7) (0.5,0.5) (0.7,-0.1) (0.2,-0.6) (-0.5,-0.4)};
+\node at (0.1,0.05) {$\sigma$};
+\end{tikzpicture}}
+
+\transclude{LI4U}
+
+\p{E.g. if #{T} is nilpotent (#{T^n = 0}, some #{n}), then #{r(T) = 0} (e.g. in #{\ell_2^2}: #{e_1 \mapsto e_2 \mapsto 0}). So we can have #{r(T) < \Vert T\Vert }; we can also have #{r(T) = \Vert T\Vert }, e.g. the left shift or the right shift.}
+
+\transclude{LI4V}
+
+\transclude{LI4W}
+
+\p{\strong{Spectral theory of Hermitian operators}}
+
+\p{All spaces are complex.}
+
+\transclude{LI4X}
+
+\transclude{LI4Y}
+
+\transclude{LI4Z}
+
+\p{Note: since #{\sigma(T) \subset \mathbb{R}} we have #{\sigma(T) = \partial\sigma(T)}. So \em{every} #{\lambda \in \sigma(T)} is an approximate eigenvalue of #{T}.}
+
+\transclude{LI50}
+
+\transclude{LI51}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-1.6,0) -- (1.6,0); \draw[->] (0,-1.3) -- (0,1.3);
+\draw (0,0) circle (1);
+\draw[thick, gray] (-1,0) -- (1,0);
+\fill (1,0) circle (0.04) node[below right] {$1$}; \fill (-1,0) circle (0.04) node[below left] {$-1$};
+\end{tikzpicture}}
+
+\transclude{LI52}
+
+\transclude{LI53}
+
+\transclude{LI54}
+
+\transclude{LI55}
+
+\transclude{LI56}
+
+\transclude{LI57}
+
+\p{Aim: generalise this to infinite dimensions.}
+
+\p{\strong{Spectral theory of compact operators}}
+
+\p{Let #{X} be a Banach space and #{T \in \mathcal{L}(X)}. Recall that #{T} is compact if #{\overline{T(B_X)}} is compact. Equivalently, #{T} is compact #{\iff} every bounded sequence #{(x_n)} in #{X} has a subsequence #{(x_{n_i})} with #{(Tx_{n_i})} convergent. Any limit of finite rank operators is compact, e.g. #{T : \ell_2 \to \ell_2} defined by #{T\left( \sum_n x_n e_n \right) = \sum_n \frac{1}{2^n} x_n e_n}.}
+
+\transclude{LI58}
+
+\p{Note: #{0} need not be an eigenvalue of #{T}, e.g. #{T : \ell_2 \to \ell_2} defined by #{T\left( \sum_n x_n e_n \right) = \sum_n \frac{1}{2^n} x_n e_n}.}
+
+\transclude{LI59}
+
+\transclude{LI5A}
+
+\p{A more elaborate version is the following:}
+
+\transclude{LI5B}
+
+\transclude{LI5C}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-2,0) -- (2,0); \draw[->] (0,-1.2) -- (0,1.2);
+\fill (1.6,0.8) circle (0.04) node[above right] {$\lambda_{1}$};
+\fill (-1.4,0.7) circle (0.04) node[above right] {$\lambda_{2}$};
+\fill (1.0,-0.7) circle (0.04) node[above right] {$\lambda_{3}$};
+\fill (-0.7,-0.5) circle (0.04) node[above right] {$\lambda_{4}$};
+\fill (0.4,0.4) circle (0.04) node[above right] {$\lambda_{5}$};
+\fill (0,0) circle (0.04);
+\end{tikzpicture}}
+
+\transclude{LI5D}
+
+\p{Putting it all together… We have a nice example of a compact Hermitian operator: the diagonal matrix #{\begin{pmatrix} \lambda_1 & & \\ & \lambda_2 & \\ & & \ddots \end{pmatrix}} where #{\lambda_n \in \mathbb{R}} and #{\lambda_n \to 0} (Hermitian by matrices; compact as a limit of finite rank operators). Now we show this is the \em{only} example.}
+
+\transclude{LI5E}
+
+\p{Note (1) #{\Rightarrow} (2). Indeed, if there is a subsequence #{\lambda_{n_1}, \lambda_{n_2}, \dots} with #{|\lambda_{n_i}| \ge \delta} for all #{i}, then #{(e_{n_i})} is a bounded sequence with #{(Te_{n_i}) = (\lambda_{n_i} e_{n_i})} having no convergent subsequence. (Or use \ref{LI5A} and \ref{LI5B}.)}
+
+\p{What if #{H} is non-separable?}
+
+\transclude{LI5F}
+
+\transclude{LI5G}

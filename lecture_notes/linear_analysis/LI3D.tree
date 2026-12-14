@@ -1,0 +1,38 @@
+\title{Closest point theorem}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{H} be a Hilbert space, #{x \in H} and #{S} a closed subspace of #{H}. Then the distance from #{x} to #{S} is attained, i.e. #{\exists y \in S} s.t. #{\Vert x - y\Vert  = d(x, S)}. Moreover, #{y} is unique.}
+
+\proof{
+\p{Choose #{y_1, y_2, \dots \in S} s.t. #{\Vert x - y_n\Vert  \to d(x, S)}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,-0.3) -- (3.2,1.3); \node[right] at (3.2,1.3) {$S$};
+\fill (0.6,1.8) circle (0.04) node[left] {$x$};
+\fill (2.6,1.0) circle (0.03) node[below right] {$y_1$};
+\fill (2.0,0.7) circle (0.03) node[below right] {$y_2$};
+\fill (1.6,0.5) circle (0.03) node[below right] {$y$};
+\draw[dotted] (0.6,1.8) -- (1.6,0.5); \draw[dotted] (0.6,1.8) -- (2.6,1.0);
+\end{tikzpicture}}
+
+\p{Claim: #{(y_n)} is Cauchy. By the parallelogram law,}
+
+##{2\Vert x - y_n\Vert ^2 + 2\Vert x - y_m\Vert ^2 = \Vert y_n - y_m\Vert ^2 + \Vert 2x - y_m - y_n\Vert ^2,}
+
+\p{i.e.}
+
+##{\begin{aligned}
+\Vert y_m - y_n\Vert ^2 &= 2\Vert x - y_n\Vert ^2 + 2\Vert x - y_m\Vert ^2 - 4\Big\Vert  x - \underbrace{\tfrac{y_n + y_m}{2}}_{\in S} \Big\Vert ^2 \\
+&\le 2\Vert x - y_n\Vert ^2 + 2\Vert x - y_m\Vert ^2 - 4d(x, S)^2 \\
+&\to 0 \quad \text{as } \min(m, n) \to \infty
+\end{aligned}}
+
+\p{(as the right-hand side #{\to 0}, and #{\Vert \cdot\Vert ^2 \ge 0}).}
+
+\p{Hence #{y_n \to y \in S}, some #{y} (#{S} is complete, being closed in #{H}), and #{\Vert x - y\Vert  = \lim \Vert x - y_n\Vert  = d(x, S)}.}
+
+\p{\em{Uniqueness:} suppose #{\Vert x - y\Vert  = \Vert x - z\Vert  = d(x, S) = d}, with #{y, z \in S}. Then, as above, #{\Vert y - z\Vert ^2 \le 2d^2 + 2d^2 - 4d^2 = 0}.}
+}

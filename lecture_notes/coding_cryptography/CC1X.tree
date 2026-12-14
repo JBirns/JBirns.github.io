@@ -1,0 +1,18 @@
+\title{Probability of the outcome as a random variable}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\mathcal{A} = \lbrace A, B, C\rbrace }, and}
+
+##{X^{(2)} = \begin{cases}
+AB & \text{with probability } 0.3, \\
+AC & \text{with probability } 0.1, \\
+BC & \text{with probability } 0.1, \\
+BA & \text{with probability } 0.2, \\
+CA & \text{with probability } 0.25, \\
+CB & \text{with probability } 0.05.
+\end{cases}}
+
+\p{Then #{p_2(X^{(2)})} takes values #{0.3} with probability #{0.3}, #{0.1} with probability #{0.2}, #{0.2} with probability #{0.2}, #{0.25} with probability #{0.25}, and #{0.05} with probability #{0.05} (some lumping together has occurred).}

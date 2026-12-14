@@ -1,0 +1,7 @@
+\title{Equivalent norms and completeness}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{\Vert \cdot\Vert _1} is equivalent to #{\Vert \cdot\Vert _2} and #{\Vert \cdot\Vert _1} is complete, then so is #{\Vert \cdot\Vert _2}. This is false in general metric spaces (e.g. #{(0, 1) \cong \mathbb{R}}).}

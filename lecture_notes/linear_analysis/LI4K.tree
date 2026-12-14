@@ -1,0 +1,13 @@
+\title{The spectrum is compact}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a complex Banach space and #{T \in \mathcal{L}(X)}. Then #{\sigma(T)} is a closed subset of #{\lbrace z \in \mathbb{C} : |z| \le \Vert T\Vert \rbrace }. In particular, #{\sigma(T)} is compact.}
+
+\proof{
+\p{\em{#{\sigma(T)} closed:} note #{\lambda \in \mathbb{C} \setminus \sigma(T) \iff T - \lambda I \in G}. But the map #{\lambda \mapsto T - \lambda I} from #{\mathbb{C}} to #{\mathcal{L}(X)} is continuous and #{G} is open, so #{\mathbb{C} \setminus \sigma(T)} is open.}
+
+\p{\em{#{\sigma(T) \subset \lbrace z \in \mathbb{C} : |z| \le \Vert T\Vert \rbrace }:} given #{\lambda \in \mathbb{C}} with #{|\lambda| > \Vert T\Vert }, we have #{T - \lambda I = -\lambda(I - \frac{T}{\lambda})}. But #{\Vert \frac{T}{\lambda}\Vert  < 1}, so #{-\lambda(I - \frac{T}{\lambda})} is invertible with inverse #{\sum_{n=0}^\infty \left( \frac{T}{\lambda} \right)^n \left( -\frac1\lambda \right)}.}
+}

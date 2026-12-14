@@ -1,0 +1,10 @@
+\title{Remarks on the Baire category theorem}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{The proof shows #{\bigcap_{n=1}^\infty O_n} is dense in #{X} (start the construction inside any given open ball).}
+\li{We do need #{X} complete: e.g. in #{\mathbb{Q}}, write #{\mathbb{Q} = \lbrace q_1, q_2, \dots\rbrace } and put #{O_n = \mathbb{Q} \setminus \lbrace q_n\rbrace }. Then each #{O_n} is dense, but #{\bigcap O_n = \emptyset}.}
+}

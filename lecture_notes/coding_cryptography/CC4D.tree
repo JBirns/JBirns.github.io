@@ -1,0 +1,20 @@
+\title{Shift registers}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\transclude{CC4E}
+
+\transclude{CC4F}
+
+\p{The stream produced by an LFSR is a recurrence (difference) relation #{y_n = \sum_{i=0}^{d-1} a_i y_{n-d+i}} for all #{n \ge d} over #{\mathbb{F}_2}, with \em{auxiliary polynomial} #{P(X) = X^d + a_{d-1} X^{d-1} + \dots + a_0}.}
+
+\p{Over #{\mathbb{C}} the general solution is a linear combination of #{\alpha^n, n\alpha^n, \dots, n^{t-1}\alpha^n}, for #{\alpha} running over the roots of #{P(X)} and #{t} the multiplicity of the root #{\alpha}. Over #{\mathbb{F}_2}, #{n^2 \equiv n \pmod 2}, so this doesn’t give enough solutions. This is resolved by replacing #{n^i \alpha^n} by #{\binom{n}{i} \alpha^n}.}
+
+\transclude{CC4G}
+
+\transclude{CC4H}
+
+\transclude{CC4I}
+
+\transclude{CC4J}

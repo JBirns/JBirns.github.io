@@ -1,0 +1,62 @@
+\title{BCH codes}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{These are a certain type of cyclic code.}
+
+\p{Reminders on finite fields:}
+
+\transclude{CC42}
+
+\transclude{CC43}
+
+\transclude{CC44}
+
+\p{Let #{n} be an odd integer, and pick #{r \ge 1} s.t. #{2^r \equiv 1 \pmod n} (this exists since #{(2, n) = 1}). Let #{K = \mathbb{F}_{2^r}}. Let #{\mu_n(K) = \lbrace x \in K : x^n = 1\rbrace }. Since #{n \mid (2^r - 1) = |K^\times|}, #{\mu_n(K)} is cyclic of order #{n}. So #{\mu_n(K) = \lbrace 1, \alpha, \dots, \alpha^{n-1}\rbrace } for some #{\alpha \in K}, called a \em{primitive #{n}th root of unity}.}
+
+\transclude{CC45}
+
+\p{The generator polynomial is the non-zero polynomial of least degree s.t. #{g(a) = 0} for all #{a \in A}. Equivalently, #{g(X)} is the lcm of the minimal polynomials of the elements #{a \in A}.}
+
+\transclude{CC46}
+
+\transclude{CC47}
+
+\p{The proof needs:}
+
+\transclude{CC48}
+
+\transclude{CC49}
+
+\p{\strong{Decoding BCH codes}}
+
+\p{Take the cyclic code with defining set #{\lbrace \alpha, \alpha^2, \dots, \alpha^{\delta - 1}\rbrace }, where #{\alpha \in K} is a primitive #{n}th root of unity. By \ref{CC47} and \ref{CC1B} we should be able to correct #{t = \lfloor \frac{\delta - 1}{2} \rfloor} errors.}
+
+\p{We send #{c \in C} and receive #{r = c + e}, where #{e} is the error pattern with #{\le t} non-zero entries. Under #{\mathbb{F}_2^n \leftrightarrow \mathbb{F}_2[X]/(X^n - 1)}, #{r, c, e \leftrightarrow r(X), c(X), e(X)}, where #{e(X) = \sum e_i X^i}. Now #{c(\alpha^j) = 0} (#{1 \le j \le \delta - 1}), so #{r(\alpha^j) = e(\alpha^j)} (#{1 \le j \le \delta - 1}).}
+
+\transclude{CC4A}
+
+\transclude{CC4B}
+
+\p{\strong{The decoding algorithm}}
+
+\p{(Unlikely to appear in the exam.) Recall #{e(\alpha^j) = r(\alpha^j)}, #{j = 1, 2, \dots, 2t}.}
+
+\ul{
+\li{\p{Set}
+##{(\sigma_0 + \sigma_1 X + \dots + \sigma_t X^t)\left( r(\alpha) X + r(\alpha^2) X^2 + \dots + r(\alpha^{2t}) X^{2t} + e(\alpha^{2t+1}) X^{2t+1} + \dots \right) = \sum_{i=0}^t \omega_i X^i.}}
+\li{The coefficients of #{X^i} for #{t < i \le 2t} give #{\sum_j \sigma_j r(\alpha^{i-j}) = 0}, which don’t involve any of the #{e(\alpha^j)} with #{j > 2t}.}
+\li{\p{We get the system}
+##{\begin{pmatrix}
+r(\alpha^{t+1}) & r(\alpha^t) & \cdots & r(\alpha) \\
+r(\alpha^{t+2}) & r(\alpha^{t+1}) & \cdots & r(\alpha^2) \\
+\vdots & \vdots & & \vdots \\
+r(\alpha^{2t}) & r(\alpha^{2t-1}) & \cdots & r(\alpha^t)
+\end{pmatrix}
+\begin{pmatrix} \sigma_0 \\ \sigma_1 \\ \vdots \\ \sigma_t \end{pmatrix} = 0,}
+\p{a #{t \times (t + 1)} matrix.}}
+\li{So there is #{\sigma} in the kernel. This determines #{\sigma(X)}, hence what the errors are that we need to correct.}
+}
+
+\transclude{CC4C}

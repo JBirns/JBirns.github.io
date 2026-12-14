@@ -1,0 +1,11 @@
+\title{Linear maps on finite-dimensional spaces are continuous}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{T} is a linear map from #{X} to #{Y} (#{X, Y} normed) with #{\dim X < \infty}, then #{T} is continuous.}
+
+\proof{
+\p{Define a norm on #{X} by #{\Vert x\Vert  = \Vert x\Vert _X + \Vert Tx\Vert _Y}. So #{\exists c > 0} s.t. #{\Vert x\Vert  \le c\Vert x\Vert _X} for all #{x \in X}. Hence #{\Vert Tx\Vert _Y \le (c - 1)\Vert x\Vert _X}.}
+}

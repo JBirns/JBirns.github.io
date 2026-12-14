@@ -1,0 +1,27 @@
+\title{Huffman codes are optimal}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{(Huffman 1952.) Huffman codes are optimal.}
+
+\proof{
+\p{We show by induction on #{m} that Huffman codes of size #{m = |\mathcal{A}|} are optimal.}
+
+\p{#{m = 2}: the codewords are #{0, 1}, clearly optimal.}
+
+\p{#{m > 2}: let #{c_m} be a Huffman code for #{X_m}, which takes values #{\mu_1, \dots, \mu_m} with probabilities #{p_1 \ge \dots \ge p_m}. #{c_m} is constructed from a Huffman code #{c_{m-1}} for #{X_{m-1}}, which takes values #{\mu_1, \dots, \mu_{m-2}, \nu} with probabilities #{p_1, \dots, p_{m-2}, (p_{m-1} + p_m)}. The expected word length is}
+
+##{\mathbb{E} S_m = \mathbb{E} S_{m-1} + p_{m-1} + p_m. \qquad (*)}
+
+\p{Let #{c_m'} be an optimal code for #{X_m}. Without loss of generality #{c_m'} is prefix-free (\ref{CC0I}), and without loss of generality the last two codewords of #{c_m'} have maximal length and differ only in the last digit (see \ref{CC0W} below). Say #{c_m'(\mu_{m-1}) = y0}, #{c_m'(\mu_m) = y1} for some string #{y \in \lbrace 0, 1\rbrace ^*}. Let #{c_{m-1}'} be the prefix-free code for #{X_{m-1}} given by}
+
+##{c_{m-1}'(\mu_i) = c_m'(\mu_i) \; (1 \le i \le m - 2), \qquad c_{m-1}'(\nu) = y.}
+
+\p{Its expected word length satisfies}
+
+##{\mathbb{E} S_m' = \mathbb{E} S_{m-1}' + p_{m-1} + p_m. \qquad (**)}
+
+\p{By the inductive hypothesis #{c_{m-1}} is optimal, hence #{\mathbb{E} S_{m-1} \le \mathbb{E} S_{m-1}'}. Then by (#{*}), (#{**}), #{\mathbb{E} S_m \le \mathbb{E} S_m'}, hence #{c_m} is optimal.}
+}

@@ -1,0 +1,9 @@
+\title{Equicontinuous families of sine functions}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In #{C[0, 1]}, the set #{\lbrace \sin(n + x) : n \in \mathbb{N}\rbrace } is equicontinuous, since #{|f'| \le 1} for all #{f \in S}, thus given #{\varepsilon} we can take #{\delta = \varepsilon}.}
+
+\p{However, the set #{\lbrace \sin(nx) : n \in \mathbb{N}\rbrace } is not equicontinuous at #{0}, since there are arbitrarily large #{f'} there.}

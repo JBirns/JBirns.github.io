@@ -1,0 +1,9 @@
+\title{Banach–Mazur distance}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The \em{Banach–Mazur distance} between isomorphic #{X, Y} is}
+
+##{d(X, Y) = \inf\lbrace \Vert T\Vert  \Vert T^{-1}\Vert  : T \in \mathcal{L}(X, Y) \text{ an isomorphism}\rbrace .}

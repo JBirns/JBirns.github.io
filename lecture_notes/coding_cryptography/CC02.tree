@@ -1,0 +1,10 @@
+\title{Morse code and ISBNs}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{(Noiseless coding) Morse code: common letters are assigned shorter codewords, e.g. #{A \mapsto {\cdot}{-}}, #{E \mapsto {\cdot}}, #{Q \mapsto {-}{-}{\cdot}{-}}, #{S \mapsto {\cdot}{\cdot}{\cdot}}, #{O \mapsto {-}{-}{-}}, #{Z \mapsto {-}{-}{\cdot}{\cdot}}. Noiseless coding is adapted to the source.}
+\li{(Noisy coding) Every book has an ISBN #{a_1 a_2 \dots a_{10}}, with #{a_i \in \lbrace 0, \dots, 9\rbrace } (#{1 \le i \le 9}) and #{a_{10} \in \lbrace 0, 1, \dots, 9, X\rbrace }, with #{\sum_{j=1}^{10} j a_j \equiv 0 \pmod{11}}. This detects common errors (e.g. one incorrect digit, transposition of two digits). Noisy coding is adapted to the channel.}
+}

@@ -1,0 +1,7 @@
+\title{Subspaces need not be closed}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Subspaces need not be closed: e.g. #{F \subset \ell_1} has #{F \ne \ell_1} but #{\overline{F} = \ell_1}.}

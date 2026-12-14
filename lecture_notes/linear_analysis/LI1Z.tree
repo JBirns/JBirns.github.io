@@ -1,0 +1,11 @@
+\title{Osgood’s theorem}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f_1, f_2, \dots} be continuous functions on #{[0, 1]}, pointwise bounded (i.e. for all #{x \in [0, 1]} the set #{\lbrace f_1(x), f_2(x), \dots\rbrace } is bounded). Then on some interval #{(a, b)} the #{f_n} are uniformly bounded (i.e. #{\exists k} s.t. #{\forall x \in (a, b)}, #{\forall n}, #{|f_n(x)| \le k}).}
+
+\proof{
+\p{For #{n = 1, 2, \dots} let #{E_n = \lbrace x \in [0, 1] : |f_i(x)| \le n \; \forall i\rbrace }. Then #{E_n} is closed (an intersection of closed sets). But #{\bigcup_n E_n = [0, 1]}. So by Baire some #{E_n} contains an interval.}
+}

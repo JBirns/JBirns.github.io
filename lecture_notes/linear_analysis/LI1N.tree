@@ -1,0 +1,24 @@
+\title{Open maps}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For #{X, Y} topological spaces, #{f : X \to Y} is \em{open} if #{f(A)} is open in #{Y} for all open #{A \subset X}.}
+
+\ul{
+\li{Continuous functions need not be open: e.g. a constant function, or #{f : \mathbb{R} \to \mathbb{R}}, #{x \mapsto x^2}, since #{f\lparen \lparen -1, 1\rparen \rparen  = \lbrack 0, 1\rparen }.}
+\li{For #{X, Y} normed spaces and #{T \in \mathcal{L}(X, Y)}: #{T} is open #{\iff} #{T(\text{open neighbourhood of } 0)} is an open neighbourhood of #{0} in #{Y} #{\iff} #{T(B_X) \supset \frac1k B_Y} for some #{k} #{\iff} #{\exists k} s.t. #{\forall y \in Y}, #{\exists x \in X} with #{\Vert x\Vert  \le k\Vert y\Vert } and #{Tx = y}.}
+\li{\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-1,0) -- (1,0);
+\draw[->] (0,-1) -- (0,1);
+
+\draw[dashed] (0,0) circle (0.6); \node at (0,-1.3) {$X$};
+\draw[->] (1.2,0.4) to[bend left] node[above] {$T$} (3.3,0.4);
+\draw[->] (3.5,0) -- (5.5,0);
+\draw[->] (4.5,-1) -- (4.5,1);
+
+\draw[dashed] (4.5,0) circle (0.45); \node at (4.5,-1.3) {$Y$};
+\end{tikzpicture}}
+\p{So the OML says: if #{T(B_X)} is dense in #{B_Y}, then #{T} is an open mapping.}}
+}

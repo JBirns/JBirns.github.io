@@ -1,0 +1,7 @@
+\title{Spelling words}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\mathcal{A} = } words in a given dictionary, #{\mathcal{B} = \lbrace A, B, \dots, Z, \sqcup\rbrace }, and #{c = } “spell the word and follow by a space”.}

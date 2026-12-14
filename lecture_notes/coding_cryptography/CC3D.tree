@@ -1,0 +1,7 @@
+\title{Equivalent codes}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Codes #{C_1, C_2 \subseteq \mathbb{F}_2^n} are \em{equivalent} if reordering each codeword of #{C_1} using the same permutation gives #{C_2}. Usually we only consider codes up to equivalence.}

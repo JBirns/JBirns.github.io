@@ -1,0 +1,64 @@
+\title{Linear codes}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{To allow for more efficient coding we impose extra structure.}
+
+\transclude{CC32}
+
+\transclude{CC33}
+
+\p{Let #{\lbrace v_1, \dots, v_k\rbrace } be a basis of #{C}. Then #{C = \lbrace \sum \lambda_i v_i : \lambda_i \in \mathbb{F}_2\rbrace }. So #{|C| = 2^k}. So an #{(n, k)}-code is an #{[n, 2^k]}-code. The information rate is #{\frac kn}.}
+
+\transclude{CC34}
+
+\transclude{CC35}
+
+\p{For #{x, y \in \mathbb{F}_2^n} let #{x \cdot y = \sum_{i=1}^n x_i y_i \in \mathbb{F}_2}. This is symmetric and bilinear, but beware: there exist #{x \ne 0} with #{x \cdot x = 0}.}
+
+\transclude{CC36}
+
+\p{\em{Exercises:}}
+
+\ul{
+\li{#{P = \lbrace 1 \dots 1\rbrace } gives the simple parity check code.}
+\li{#{P = \lbrace 1010101, 0110011, 0001111\rbrace } gives Hamming’s #{[7, 16, 3]}-code.}
+\li{In \ref{CC1Q}, show #{C^+} and #{C^-} are always linear if #{C} is linear.}
+\li{When is #{C'} linear?}
+}
+
+\transclude{CC37}
+
+\transclude{CC38}
+
+\p{This is a parity check code, so it is linear by \ref{CC37}. \em{Warning:} #{C \cap C^\perp} can be #{\ne \lbrace 0\rbrace }.}
+
+\transclude{CC39}
+
+\transclude{CC3A}
+
+\transclude{CC3B}
+
+\p{The codewords in #{C} can be viewed as}
+
+\ul{
+\li{linear combinations of the rows of #{G};}
+\li{linear dependence relations between the columns of #{H}, i.e. #{C = \lbrace x \in \mathbb{F}_2^n : Hx = 0\rbrace }.}
+}
+
+\p{\strong{Syndrome decoding}}
+
+\transclude{CC3C}
+
+\p{If we receive #{x = c + z}, where #{c} is a codeword and #{z} is the error pattern, then #{Hx = Hc + Hz = Hz}. If #{C} is #{e}-error correcting we precompute #{Hz} for all #{z} with #{w(z) \le e}. On receiving #{x \in \mathbb{F}_2^n} we look for #{Hx} in our list. If successful, #{Hx = Hz}, so #{H(x - z) = 0}, and we decode #{x} as #{c = x - z \in C}, with #{d(x, c) = w(z) \le e}.}
+
+\p{\em{Exercise:} try this in \ref{CC18}(3) for Hamming’s #{(7, 4)}-code (where #{e = 1}).}
+
+\transclude{CC3D}
+
+\transclude{CC3E}
+
+\transclude{CC3F}
+
+\transclude{CC3G}

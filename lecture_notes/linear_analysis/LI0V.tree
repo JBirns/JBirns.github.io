@@ -1,0 +1,9 @@
+\title{Isomorphism of normed spaces}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For normed spaces #{X, Y}, an \em{isomorphism} is a linear homeomorphism from #{X} to #{Y}.}
+
+\p{So a bijective linear #{T : X \to Y} is an isomorphism #{\iff} #{T, T^{-1}} are continuous #{\iff} #{\exists c, d > 0} with #{c\Vert x\Vert  \le \Vert Tx\Vert  \le d\Vert x\Vert } for all #{x \in X}.}

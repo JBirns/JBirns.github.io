@@ -1,0 +1,7 @@
+\title{Products of sequences in the 1-norm and the infinity-norm}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{x \in \ell_1} and #{y \in \ell_\infty}, note that #{(x_n y_n) \in \ell_1}, with #{\Vert (x_n y_n)\Vert _1 \le \Vert x\Vert _1 \Vert y\Vert _\infty}.}

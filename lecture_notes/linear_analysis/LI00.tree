@@ -1,0 +1,28 @@
+\title{Linear Analysis | Imre Leader}
+\taxon{Lecture notes}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{These notes are based on lectures given by Professor [Imre Leader](https://www.dpmms.cam.ac.uk/person/ibl10) in Michaelmas 2023 and are not endorsed by him. This course is self-contained including the [examples sheets](https://www.dpmms.cam.ac.uk/study/II/LinearAnalysis/2023-2024/).}
+
+
+\p{Books:}
+
+\ul{
+\li{Bollobás, \em{Linear Analysis}: the book of the course (not Chapter 1).}
+\li{Jameson, \em{Topology and Normed Spaces}: clear and good for Analysis and Topology revision.}
+\li{Rudin, \em{Real and Complex Analysis}: high-powered; includes measure theory.}
+}
+
+\p{Prerequisites: [Linear Algebra](LA00), [Analysis and Topology](AT00).}
+
+\p{Course Chapters}
+
+\ol{
+    \li{[[LI02]]}
+    \li{[[LI1Q]]}
+    \li{[[LI2A]]}
+    \li{[[LI33]]}
+    \li{[[LI4B]]}
+}

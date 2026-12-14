@@ -1,0 +1,11 @@
+\title{Hilbert spaces are self-dual}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{H} be a Hilbert space. Then the map #{\theta : H \to H^*}, #{y \mapsto \theta_y}, is an isometric conjugate-linear isomorphism from #{H} to #{H^*}. (“#{H^* = H}”, or “#{H} is self-dual”.)}
+
+\proof{
+\p{We have #{\Vert \theta_y\Vert  = \Vert y\Vert } for all #{y}, so #{\theta} is isometric (#{\Rightarrow} injective). Also #{\theta} is surjective by the Riesz representation theorem. And #{\theta_{\lambda y + \mu z} = \overline{\lambda}\theta_y + \overline{\mu}\theta_z}, so #{\theta} is a conjugate-linear isomorphism.}
+}

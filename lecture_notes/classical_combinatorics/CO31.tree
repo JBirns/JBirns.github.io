@@ -1,0 +1,28 @@
+\title{Examples II}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\em{If an exercise has a typo or is wrong, correct it and then solve it.}}
+
+\transclude{CO32}
+
+\p{In the exercises concerning subsets of #{\mathbb{R}^n}, feel free to ignore the topological difficulties. You may replace the Lebesgue measure #{\lambda} by vol.}
+
+\transclude{CO33}
+
+\transclude{CO34}
+
+\transclude{CO35}
+
+\transclude{CO36}
+
+\transclude{CO37}
+
+\transclude{CO38}
+
+\transclude{CO39}
+
+\transclude{CO3A}
+
+\transclude{CO3B}

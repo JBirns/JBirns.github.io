@@ -1,0 +1,13 @@
+\title{Average and maximum error rates}
+\taxon{Proposition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We can replace #{e} by #{\hat{e}} in \ref{CC2W}.}
+
+\proof{
+\p{Pick a rate #{R'} with #{R < R' < 1 - H(p)}. \ref{CC2W} constructs a sequence of codes #{(C_n')_{n \ge 1}}, with #{C_n'} of length #{n} and size #{\lfloor 2^{nR'} \rfloor}, with #{e(C_n') \to 0} as #{n \to \infty}. Order the codewords of #{C_n'} by #{\mathbb{P}(\text{error} \mid c \text{ sent})} and delete the worst half to give a code #{C_n} with #{\hat{e}(C_n) \le 2e(C_n')}. So #{\hat{e}(C_n) \to 0} as #{n \to \infty}.}
+
+\p{#{C_n} has size #{\lfloor \frac{2^{nR'}}{2} \rfloor = \lfloor 2^{nR' - 1} \rfloor}. But #{2^{nR' - 1} = 2^{n(R' - \frac1n)} \ge 2^{nR}} for large enough #{n}. So we can replace #{C_n} by a code of smaller size #{\lfloor 2^{nR} \rfloor} and still get #{\hat{e}(C_n) \to 0} as #{n \to \infty} and #{\rho(C_n) \to R}.}
+}

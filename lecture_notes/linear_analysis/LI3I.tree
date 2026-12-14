@@ -1,0 +1,17 @@
+\title{Riesz representation theorem}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{H} be a Hilbert space and #{f \in H^*}. Then #{\exists y \in H} s.t. #{f = \theta_y}.}
+
+\proof{
+\p{Without loss of generality #{f \ne 0}, and let #{E = \ker f}. So #{E} is a proper closed subspace of #{H}. We have #{E^\perp \ne \lbrace 0\rbrace } because #{H = E \oplus E^\perp}.}
+
+\p{Also #{\dim E^\perp < 2}, because for all #{x, y \in E^\perp} we have #{f(\lambda x + \mu y) = 0} for some #{\lambda, \mu \in \mathbb{C}} not both #{0}, and then #{\lambda x + \mu y \in E \cap E^\perp = \lbrace 0\rbrace }.}
+
+\p{Then #{E^\perp = \langle y \rangle} for some #{y} (with #{f(y) \ne 0}). We may assume #{f(y) = \Vert y\Vert ^2} by scaling #{y}.}
+
+\p{Now for any #{x \in H}, write #{x = z + \lambda y}, #{z \in E}, #{\lambda \in \mathbb{C}}. So #{f(x) = f(z + \lambda y) = \lambda f(y) = \lambda\Vert y\Vert ^2}, and #{\theta_y(x) = (z + \lambda y, y) = \lambda\Vert y\Vert ^2}.}
+}

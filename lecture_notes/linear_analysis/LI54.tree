@@ -1,0 +1,12 @@
+\title{Examples of invariant subspaces}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{\lbrace 0\rbrace } is always invariant.}
+\li{If #{x} is an eigenvector of #{T}, eigenvalue #{\lambda}, then #{Tx = \lambda x}, so #{\langle x \rangle} is invariant.}
+\li{For any eigenvalue #{\lambda}, the eigenspace #{E_\lambda = \lbrace x : Tx = \lambda x\rbrace } is invariant, and is closed (as it is #{\ker(T - \lambda I)}).}
+\li{#{T = } right shift on #{\ell_2}. Then #{T} has no eigenvalues. But #{\overline{\langle e_2, e_3, \dots \rangle}} is a closed invariant subspace.}
+}

@@ -1,0 +1,12 @@
+\title{Generator and parity check matrices}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{C} be an #{(n, k)}-code.}
+
+\ol{
+\li{A \em{generator matrix} #{G} for #{C} is a #{k \times n} matrix with rows a basis of #{C}.}
+\li{A \em{parity check matrix} #{H} for #{C} is a generator matrix for the dual. It is an #{(n - k) \times n} matrix.}
+}

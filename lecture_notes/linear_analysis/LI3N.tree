@@ -1,0 +1,17 @@
+\title{Gram–Schmidt process}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(x_n)} be a linearly independent sequence in an inner product space #{X}. Then there is an ONS #{(e_n)} s.t. #{\langle e_1, \dots, e_n \rangle = \langle x_1, \dots, x_n \rangle} for all #{n}.}
+
+\proof{
+\p{Let #{e_1 = \frac{x_1}{\Vert x_1\Vert }}, so #{\langle e_1 \rangle = \langle x_1 \rangle}. Let #{e_2' = x_2 - (x_2, e_1) e_1}, so #{e_2' \perp e_1}, and #{e_2' \ne 0} as the #{x_i} are independent. Then let #{e_2 = \frac{e_2'}{\Vert e_2'\Vert }}, and we have #{\langle e_1, e_2 \rangle = \langle x_1, x_2 \rangle}.}
+
+\p{We continue this process: having chosen #{e_1, \dots, e_{n-1}}, let}
+
+##{e_n' = x_n - (x_n, e_1) e_1 - \dots - (x_n, e_{n-1}) e_{n-1}}
+
+\p{and then set #{e_n = \frac{e_n'}{\Vert e_n'\Vert }}.}
+}

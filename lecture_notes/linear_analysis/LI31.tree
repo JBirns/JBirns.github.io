@@ -1,0 +1,21 @@
+\title{Complex Stone–Weierstrass}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{K} be compact Hausdorff and #{A \subset C_{\mathbb{C}}(K)} a subalgebra s.t.}
+
+\ol{
+\li{#{A} contains the constants;}
+\li{#{A} separates the points of #{K};}
+\li{#{f \in A \Rightarrow \overline{f} \in A}.}
+}
+
+\p{Then #{A} is dense in #{C_{\mathbb{C}}(K)}.}
+
+\proof{
+\p{Let #{B = \lbrace f \in A : f(x) \in \mathbb{R} \; \forall x \in K\rbrace }. Note that #{f \in A \Rightarrow \operatorname{Re}(f), \operatorname{Im}(f) \in B} (as #{\operatorname{Re}(z) = \frac{z + \overline{z}}{2}} and #{\operatorname{Im}(z) = \frac{z - \overline{z}}{2i}}).}
+
+\p{So #{B} is a subalgebra of #{C(K)} that contains the constants and separates the points (if #{f(x) \ne f(y)} then the real or imaginary part of #{f} separates #{x, y}), so #{B \subset C(K)} has #{\overline{B} = C(K)} by Stone–Weierstrass. So for all #{f \in C_{\mathbb{C}}(K)}: #{\operatorname{Re}(f), \operatorname{Im}(f) \in \overline{B}}, so certainly #{\in \overline{A}}. Whence #{f = \operatorname{Re}(f) + i\operatorname{Im}(f) \in \overline{A}}.}
+}

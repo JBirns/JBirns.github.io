@@ -1,0 +1,7 @@
+\title{Copying attack}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{I keep sending #{(Z_1, Z_2)}. This is defeated by timestamping.}

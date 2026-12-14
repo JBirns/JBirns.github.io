@@ -1,0 +1,11 @@
+\title{Inversion theorem}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X, Y} be Banach and #{T \in \mathcal{L}(X, Y)}. Then #{T} bijective #{\Rightarrow} #{T^{-1}} continuous (so #{T} is an isomorphism).}
+
+\proof{
+\p{The OMT gives that #{\exists k} s.t. for all #{y \in Y} we have #{\Vert T^{-1}y\Vert  \le k\Vert y\Vert }.}
+}

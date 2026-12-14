@@ -1,0 +1,36 @@
+\title{Noisy channels and Hamming’s code}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\transclude{CC12}
+
+\p{We use an #{[n, m]}-code to send one of #{m} messages through a [binary symmetric channel](CC05), making #{n} uses of the channel. Note #{1 \le m \le 2^n}, so #{0 \le \frac1n \log m \le 1}.}
+
+\transclude{CC13}
+
+\transclude{CC14}
+
+\transclude{CC15}
+
+\p{The hypothesis of (1) is reasonable if we first carry out noiseless coding. Hypothesis of (2): if #{p = \frac12} the channel is called \em{useless} (everything is noise); if #{p = 0} or #{1}, it is called \em{lossless}.}
+
+\p{We choose to use minimum distance decoding henceforth.}
+
+\transclude{CC16}
+
+\p{We aim to detect or even correct errors.}
+
+\transclude{CC17}
+
+\transclude{CC18}
+
+\transclude{CC19}
+
+\transclude{CC1A}
+
+\transclude{CC1B}
+
+\transclude{CC1C}
+
+\transclude{CC1D}

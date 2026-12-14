@@ -1,0 +1,18 @@
+\title{A Shannon–Fano code}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{a = 2}, #{m = 5}:}
+
+##{\begin{array}{c|c|c|c}
+i & p_i & \lceil -\log_2 p_i \rceil & \text{codeword} \\ \hline
+1 & 0.4 & 2 & 00 \\
+2 & 0.2 & 3 & 010 \\
+3 & 0.2 & 3 & 011 \\
+4 & 0.1 & 4 & 1000 \\
+5 & 0.1 & 4 & 1001
+\end{array}}
+
+\p{(For #{i = 2}, anything of length #{3} not beginning with #{00} would do.) Then #{\mathbb{E} S = \sum p_i \ell_i = 2.8}, while #{H(X) \approx 2.12}. This is not optimal: we could reduce word lengths by #{1000 \mapsto 100}, #{1001 \mapsto 101}.}

@@ -1,0 +1,29 @@
+\title{Arzelà–Ascoli theorem}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{K} be a compact Hausdorff space and #{S \subset C(K)}. Then #{S} is compact #{\iff} #{S} is closed, bounded and equicontinuous.}
+
+\proof{
+\p{(#{\Rightarrow}) Certainly #{S} is closed and bounded as #{S} is compact. In fact, we know #{S} is totally bounded.}
+
+\p{Now, given #{\varepsilon > 0} and #{x \in K}, we have #{S \subset B(f_1, \varepsilon) \cup \dots \cup B(f_n, \varepsilon)} for some #{f_1, \dots, f_n \in S}. Now each #{f_i} is continuous at #{x}, so there is an open #{U_i \ni x} s.t. for all #{y \in U_i} we have #{|f_i(y) - f_i(x)| < \varepsilon}. Let #{U = U_1 \cap \dots \cap U_n}; then #{U} is open and #{x \in U}. For any #{f \in S}, we have #{\Vert f - f_i\Vert _\infty < \varepsilon} for some #{1 \le i \le n}. Hence for all #{y \in U},}
+
+##{|f(y) - f(x)| \le |f(y) - f_i(y)| + |f_i(y) - f_i(x)| + |f_i(x) - f(x)| < 3\varepsilon.}
+
+\p{Hence #{S} is equicontinuous, as desired.}
+
+\p{(#{\Leftarrow}) We will show that #{S} is totally bounded. We have that #{S} is complete as it is closed in the complete space #{C(K)}.}
+
+\p{Given #{\varepsilon > 0}, for each #{x \in K} we have #{S} equicontinuous at #{x}, so there is an open #{U_x \ni x} s.t. for all #{y \in U_x} and #{f \in S} we have #{|f(y) - f(x)| < \varepsilon}. The open sets #{U_x} (#{x \in K}) cover #{K}, so there is a finite subcover, say #{K = U_{x_1} \cup \dots \cup U_{x_n}} (since #{K} is compact).}
+
+\p{For each #{f \in S}, let #{\hat{f} = (f(x_1), \dots, f(x_n)) \in \mathbb{R}^n}, equipped with, say, #{\Vert \cdot\Vert _\infty}. Now define #{\hat{S} = \lbrace \hat{f} : f \in S\rbrace }. Then #{\hat{S}} is bounded as #{S} is bounded, so #{\hat{S}} is totally bounded as it is a bounded subset of #{\mathbb{R}^n}, a finite-dimensional space. Suppose #{\hat{S} \subset B(\hat{f_1}, \varepsilon) \cup \dots \cup B(\hat{f_r}, \varepsilon)} for some #{\hat{f_1}, \dots, \hat{f_r} \in \hat{S}}.}
+
+\p{Then #{S \subset B(f_1, 4\varepsilon) \cup \dots \cup B(f_r, 4\varepsilon)}. Indeed, given #{f \in S}, #{\exists f_i} with #{\hat{f} \in B(\hat{f_i}, \varepsilon)}, i.e. #{|f(x_j) - f_i(x_j)| < \varepsilon} for all #{1 \le j \le n}. So for all #{x \in K}, #{\exists x_j} with #{x \in U_{x_j}}, whence}
+
+##{|f(x) - f_i(x)| \le |f(x) - f(x_j)| + |f(x_j) - f_i(x_j)| + |f_i(x_j) - f_i(x)| < 3\varepsilon.}
+
+\p{Thus #{\Vert f - f_i\Vert  \le 3\varepsilon}, so #{f \in B(f_i, 4\varepsilon)}. Thus #{S} is totally bounded.}
+}

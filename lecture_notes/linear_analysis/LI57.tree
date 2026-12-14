@@ -1,0 +1,11 @@
+\title{Finite-dimensional spectral theorem}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{T} be a Hermitian operator on an #{n}-dimensional Hilbert space #{H}. Then #{H} has an ONB #{e_1, \dots, e_n} of eigenvectors of #{T}.}
+
+\proof{
+\p{Without loss of generality #{H \ne \lbrace 0\rbrace }. Pick an eigenvector #{e_1} for #{T} (of norm #{1}). Then #{T} acts on #{\langle e_1 \rangle}, so #{T} acts on #{\langle e_1 \rangle^\perp}. But #{T|_{\langle e_1 \rangle^\perp}} is Hermitian. So by induction, there is an ONB #{e_2, \dots, e_n} for #{\langle e_1 \rangle^\perp} consisting of eigenvectors of #{T}.}
+}

@@ -1,0 +1,7 @@
+\title{Joint conditional entropy}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{H(X, Y \mid Z)} is the entropy of “#{X} and #{Y}” given #{Z}, \em{not} the entropy of #{X} and “#{Y \mid Z}”.}

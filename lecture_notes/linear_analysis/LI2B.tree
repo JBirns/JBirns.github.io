@@ -1,0 +1,7 @@
+\title{Normal space}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Say a Hausdorff space #{X} is \em{normal} if any two disjoint closed sets can be separated by open sets, i.e. for all #{A, B \subset X} closed with #{A \cap B = \emptyset}, #{\exists} open #{U \supset A}, #{V \supset B} with #{U \cap V = \emptyset}.}

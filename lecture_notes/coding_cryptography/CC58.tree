@@ -1,0 +1,16 @@
+\title{Factoring from a multiple of the totient}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{If #{x \in X}, there exists #{0 \le t < a} s.t. #{(x^{2^t b} - 1, N)} is a non-trivial factor of #{N}.}
+\li{#{|X| \ge \frac12 |(\mathbb{Z}/N\mathbb{Z})^\times| = \frac12 \phi(N)}.}
+}
+
+\proof{
+\p{(1) By Fermat–Euler, #{x^{\phi(N)} \equiv 1 \pmod N}, so #{x^m \equiv 1 \pmod N}. But #{m = 2^a b}, so putting #{y = x^b \bmod N} we get #{y^{2^a} \equiv 1 \pmod N}, so #{O_p(y)} and #{O_q(y)} are powers of #{2}. We’re given that #{O_p(y) \ne O_q(y)}, so without loss of generality #{O_p(y) < O_q(y)}. Say #{O_p(y) = 2^t}, so #{0 \le t < a}. So #{y^{2^t} \equiv 1 \pmod p} but #{y^{2^t} \not\equiv 1 \pmod q}. So #{\gcd(y^{2^t} - 1, N) = p}, as required.}
+
+\p{(2) See Carne: an application of the CRT.}
+}

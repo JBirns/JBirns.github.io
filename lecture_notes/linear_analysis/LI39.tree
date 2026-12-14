@@ -1,0 +1,17 @@
+\title{Polarisation identities}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be an inner product space and #{x, y \in X}. Then, in the real case,}
+
+##{(x, y) = \tfrac12 \left( \Vert x + y\Vert ^2 - \Vert x\Vert ^2 - \Vert y\Vert ^2 \right),}
+
+\p{and in the complex case,}
+
+##{(x, y) = \tfrac14 \left( \Vert x + y\Vert ^2 - \Vert x - y\Vert ^2 + i\Vert x + iy\Vert ^2 - i\Vert x - iy\Vert ^2 \right).}
+
+\proof{
+\p{Real case: #{\Vert x + y\Vert ^2 = (x + y, x + y) = \Vert x\Vert ^2 + \Vert y\Vert ^2 + 2(x, y)}. The complex case is similar.}
+}

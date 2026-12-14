@@ -1,0 +1,7 @@
+\title{Homomorphism attack}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A bank sends messages of the form #{(M_1, M_2)}, where #{M_1} is the client’s name and #{M_2} the amount to be transferred to #{M_1}’s account. Messages are encoded using RSA as #{(Z_1, Z_2) \equiv (M_1^e \bmod N, M_2^e \bmod N)}. I transfer £100 to my account, observe the encrypted message #{(Z_1, Z_2)} and send #{(Z_1, Z_2^3)} to the bank. I become a millionaire without breaking RSA.}

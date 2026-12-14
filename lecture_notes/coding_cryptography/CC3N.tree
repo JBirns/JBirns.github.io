@@ -1,0 +1,11 @@
+\title{Bar product}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{C_1, C_2} be linear codes of length #{n} with #{C_2 \subseteq C_1}. The \em{bar product} is}
+
+##{C_1 \mid C_2 = \lbrace (x \mid x + y) : x \in C_1, y \in C_2\rbrace .}
+
+\p{It is a linear code of length #{2n}.}

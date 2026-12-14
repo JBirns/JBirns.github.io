@@ -1,0 +1,17 @@
+\title{Vandermonde determinant}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+##{\begin{vmatrix}
+1 & 1 & \cdots & 1 \\
+x_1 & x_2 & \cdots & x_n \\
+x_1^2 & x_2^2 & \cdots & x_n^2 \\
+\vdots & \vdots & & \vdots \\
+x_1^{n-1} & x_2^{n-1} & \cdots & x_n^{n-1}
+\end{vmatrix} = \prod_{1 \le j < i \le n} (x_i - x_j).}
+
+\proof{
+\p{Numbers and Sets, example sheet 1.}
+}

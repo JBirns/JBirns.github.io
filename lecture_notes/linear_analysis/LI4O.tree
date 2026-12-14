@@ -1,0 +1,7 @@
+\title{Approximate eigenvalues}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In (2) above, #{0} is an approximate eigenvalue of #{T} but not an eigenvalue. For #{T} the right shift on #{\ell_2}, #{0 \in \sigma(T)} but #{0} is not an approximate eigenvalue as #{\Vert Tx\Vert  = \Vert x\Vert } for all #{x}.}

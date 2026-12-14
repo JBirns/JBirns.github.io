@@ -1,0 +1,17 @@
+\title{Spectral theorem for compact Hermitian operators, general case}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{H} be a Hilbert space and #{T \in \mathcal{L}(H)} compact Hermitian. Then there exist a closed #{Y \subset H}, an ONB #{(e_n)} for #{Y} and #{\lambda_1, \lambda_2, \dots \in \mathbb{C}} s.t.}
+
+##{T\left( \sum x_n e_n + z \right) = \sum \lambda_n x_n e_n}
+
+\p{whenever #{\sum x_n e_n \in Y}, #{z \in Y^\perp}.}
+
+\proof{
+\p{For each eigenvalue #{\lambda \ne 0} (there exist only countably many), we have the eigenspace #{E(\lambda)}, finite-dimensional. Pick an ONB for each #{E(\lambda)} and let #{(e_n)} be their union. Then #{(e_n)} is an ONB for #{\overline{\langle E(\lambda) : \lambda \text{ eigenvalue}, \lambda \ne 0 \rangle} = Y}, say. (Not #{E(0)}, as this could be non-separable.)}
+
+\p{Then, as before, #{T} acts on #{Y^\perp}, with #{T|_{Y^\perp}} having no non-zero eigenvalues, whence #{r(T|_{Y^\perp}) = 0}, so that #{T|_{Y^\perp} = 0}.}
+}

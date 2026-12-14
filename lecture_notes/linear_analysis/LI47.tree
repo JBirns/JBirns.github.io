@@ -1,0 +1,9 @@
+\title{Hermitian operator}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Say #{T \in \mathcal{L}(H)} (#{H} a Hilbert space) is \em{Hermitian} or \em{self-adjoint} if #{T^* = T} (equivalently #{(Tx, y) = (x, Ty)} for all #{x, y \in H}).}
+
+\p{So if #{T} has matrix #{A} with respect to an ONB #{(e_n)} then #{T} is Hermitian #{\iff} #{\overline{A}^T = A}.}

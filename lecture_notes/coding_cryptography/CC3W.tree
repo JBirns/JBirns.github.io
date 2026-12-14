@@ -1,0 +1,13 @@
+\title{Basis of a cyclic code}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{C} be a cyclic code of length #{n} with generator polynomial #{g(X) = a_0 + \dots + a_k X^k} (#{a_k \ne 0}). Then #{C} has basis #{\lbrace g(X), Xg(X), \dots, X^{n-k-1} g(X)\rbrace }. In particular, the rank of #{C} is #{n - k}.}
+
+\proof{
+\p{\em{Linear independence:} suppose #{f \cdot g \equiv 0 \pmod{X^n - 1}} for some #{f \in \mathbb{F}_2[X]} with #{\deg f < n - k}. Then #{\deg fg < n}, so #{f \cdot g = 0}, so #{f = 0}, i.e. every dependence relation is trivial.}
+
+\p{\em{Spanning:} let #{p \in \mathbb{F}_2[X]} represent a codeword; without loss of generality #{\deg p < n}. Since #{g} is a generator polynomial, #{g \mid p}, i.e. #{p = fg} for some #{f \in \mathbb{F}_2[X]}. But #{\deg f = \deg p - \deg g < n - k}, so #{p(X)} lies in the span of #{g, Xg, \dots, X^{n-k-1} g}.}
+}

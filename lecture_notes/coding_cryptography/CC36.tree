@@ -1,0 +1,7 @@
+\title{Parity check code}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{P \subseteq \mathbb{F}_2^n}. Then the \em{parity check code} defined by #{P} is the code #{C = \lbrace x \in \mathbb{F}_2^n : p \cdot x = 0 \; \forall p \in P\rbrace }.}

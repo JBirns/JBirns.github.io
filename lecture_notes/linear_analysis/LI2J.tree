@@ -1,0 +1,11 @@
+\title{Further remarks on Tietze}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{\p{After finding #{g_1}, we could also finish the proof by Riesz’s lemma and the OML: by Riesz the restriction map #{R} has dense image, and also each function in the image of #{R} is the image of some function of the same norm, so we can apply the OML to show #{R} is surjective.}
+\p{[How is Riesz used? #{R} is the restriction of #{C(X)} to #{Y} and we want to show the image is #{C(Y)}. Suppose not; then by Riesz we have #{g} (without loss of generality #{\Vert g\Vert  \le 1}) that is #{1 - \varepsilon} away from #{\operatorname{Im} R}. This contradicts the fact that we constructed a function on #{C(X)} that is within #{\frac23} of #{g}.]}}
+\li{Do we need #{f} bounded? (Exercise.)}
+}

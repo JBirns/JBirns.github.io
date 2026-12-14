@@ -1,0 +1,17 @@
+\title{Norms on finite-dimensional spaces are equivalent}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{V} be a finite-dimensional vector space. Then all norms on #{V} are equivalent.}
+
+\proof{
+\p{Without loss of generality #{V = \mathbb{R}^n}. We show that any norm #{\Vert \cdot\Vert } on #{\mathbb{R}^n} is equivalent to the #{2}-norm #{\Vert \cdot\Vert _2}. For all #{x}:}
+
+##{\Vert x\Vert  = \left\Vert  \sum_i x_i e_i \right\Vert  \le \sum |x_i| \Vert e_i\Vert  \le n \Vert x\Vert _2 \max_{1 \le i \le n} \Vert e_i\Vert .}
+
+\p{So #{\Vert x\Vert  \le c\Vert x\Vert _2} for all #{x}, where #{c = n \max_i \Vert e_i\Vert }. (#{*})}
+
+\p{Consider #{f : x \mapsto \Vert x\Vert } on #{S = \lbrace x : \Vert x\Vert _2 = 1\rbrace } with the usual topology. Then #{f} is continuous by (#{*}), and #{S} is compact (closed and bounded). Also #{f(x) > 0} for all #{x \in S}. Thus #{\exists \delta > 0} s.t. #{f(x) \ge \delta} for all #{x \in S}, so #{\Vert x\Vert  \ge \delta \Vert x\Vert _2} for all #{x \in \mathbb{R}^n}.}
+}

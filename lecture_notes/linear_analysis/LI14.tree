@@ -1,0 +1,14 @@
+\title{Other duals}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{The same (but easier) argument shows #{\ell_1^* = \ell_\infty} and #{c_0^* = \ell_1}, always using that #{\langle e_1, e_2, \dots \rangle} is dense.}
+\li{It does \em{not} show #{\ell_\infty^* = \ell_1}, as #{\langle e_1, e_2, \dots \rangle} is not dense in #{\ell_\infty}.}
+}
+
+\p{Can we have an infinite-dimensional #{X} with #{X^* = \lbrace 0\rbrace }? No, by the “Hahn–Banach theorem”.}
+
+\p{Hence: #{\ell_p} is complete! (It is isometrically isomorphic to a dual space, which is complete by \ref{LI12}.)}

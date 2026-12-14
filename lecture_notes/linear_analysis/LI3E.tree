@@ -1,0 +1,7 @@
+\title{Closed convex sets}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The same proof would work for #{S} merely closed and convex.}

@@ -1,0 +1,13 @@
+\title{Breaking Rabin is as hard as factoring}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Breaking the Rabin cryptosystem is essentially as difficult as factoring #{N}.}
+
+\proof{
+\p{We have already seen that factoring #{N} allows us to decrypt messages.}
+
+\p{Conversely, suppose we have an algorithm for computing square roots mod #{N}. Pick #{x \bmod N} at random. Use the algorithm to find #{y} s.t. #{x^2 \equiv y^2 \pmod N}. With probability #{\frac12}, #{x \not\equiv \pm y \pmod N}. Then #{(N, x - y)} is a non-trivial factor of #{N}. If this fails, start again with a different #{x}. After #{r} trials, #{\mathbb{P}(\text{failure}) \le (\frac12)^r}, which becomes arbitrarily small.}
+}

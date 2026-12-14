@@ -1,0 +1,11 @@
+\title{Remarks on Reed–Muller codes}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{One could define #{RM(d, 0)} and #{RM(d, d)} and then define #{RM(d, r)} recursively as a bar product.}
+\li{#{RM(5, 1)} was used by NASA for the Mariner 9 mission to Mars.}
+\li{There is a decoding procedure using “successive majority verdicts” in [GP, pp. 165–167].}
+}

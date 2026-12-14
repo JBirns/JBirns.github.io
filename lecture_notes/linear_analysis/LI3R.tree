@@ -1,0 +1,13 @@
+\title{Convergence of orthonormal series}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{(e_n)} be an ONS in a Hilbert space #{H}. Then #{\sum_1^\infty \lambda_n e_n} converges #{\iff} #{(\lambda_n) \in \ell_2}.}
+
+\proof{
+\p{(#{\Rightarrow}) #{\left\Vert  \sum_1^N \lambda_n e_n \right\Vert ^2 \to \left\Vert  \sum_1^\infty \lambda_n e_n \right\Vert ^2}, i.e. #{\sum_1^N |\lambda_n|^2 \to} some limit, i.e. #{(\lambda_n) \in \ell_2}.}
+
+\p{(#{\Leftarrow}) We have #{\left\Vert  \sum_N^M \lambda_n e_n \right\Vert ^2 = \sum_N^M |\lambda_n|^2 \to 0} as #{\min(M, N) \to \infty} since #{(\lambda_n) \in \ell_2}. So the sequence of partial sums of #{\sum \lambda_n e_n} is Cauchy, and since #{H} is a Hilbert space it converges.}
+}

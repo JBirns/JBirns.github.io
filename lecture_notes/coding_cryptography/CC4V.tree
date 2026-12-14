@@ -1,0 +1,11 @@
+\title{Feedback shift registers are eventually periodic}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{x_0, x_1, \dots} be a stream produced by an FSR of some length #{d}. Then there exist #{M, N \le 2^d} s.t. #{x_{N+r} = x_r} for all #{r \ge M}.}
+
+\proof{
+\p{As in \ref{CC4D}, let the register be #{f : \mathbb{F}_2^d \to \mathbb{F}_2^d}. Let #{v_i = (x_i, x_{i+1}, \dots, x_{i+d-1})}. Then #{v_{i+1} = f(v_i)}, and since #{|\mathbb{F}_2^d| = 2^d}, the #{v_0, v_1, \dots, v_{2^d}} cannot all be distinct, so there exist #{0 \le a < b \le 2^d} s.t. #{v_a = v_b}. Let #{M = a}, #{N = b - a}. So #{v_M = v_{M+N}}. So #{v_r = v_{r+N}} for all #{r \ge M}, by induction, applying #{f}.}
+}

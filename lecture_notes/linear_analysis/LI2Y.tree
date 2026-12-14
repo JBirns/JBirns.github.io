@@ -1,0 +1,7 @@
+\title{Weaker hypotheses}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We could replace (1) and (2) by: for all distinct #{x, y \in K}, #{\exists f \in A} s.t. #{f(x), f(y) \ne 0} and #{f(x) \ne f(y)}. [As then look at #{f}, #{f^2}.]}

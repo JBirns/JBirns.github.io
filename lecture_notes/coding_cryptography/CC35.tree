@@ -1,0 +1,13 @@
+\title{Minimum distance of a linear code}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The minimum distance of a linear code equals the minimum weight of all non-zero codewords.}
+
+\proof{
+\p{If #{x, y \in C}, then #{d(x, y) = d(x + y, 0) = w(x + y)}. So, noting that #{x} is distinct from #{y} iff #{x + y \ne 0},}
+
+##{d(C) = \min\lbrace d(x, y) : x, y \in C, x \ne y\rbrace  = \min\lbrace w(c) : c \in C, c \ne 0\rbrace .}
+}

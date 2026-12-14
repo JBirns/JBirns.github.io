@@ -1,0 +1,140 @@
+\title{Hilbert spaces}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\transclude{LI34}
+
+\p{Note (1) and (2) #{\Rightarrow} #{(\cdot, \cdot)} is conjugate-linear in the second coordinate, i.e. #{(x, \lambda y + \mu z) = \overline{\lambda}(x, y) + \overline{\mu}(x, z)}.}
+
+\p{We write #{\Vert x\Vert } for #{(x, x)^{1/2}} (we’ll soon see it is a norm).}
+
+\transclude{LI35}
+
+\transclude{LI36}
+
+\transclude{LI37}
+
+\p{Hence we can talk of norms, continuity, convergence, etc.}
+
+\p{Note that, from Cauchy–Schwarz, the inner product is continuous, i.e. if #{x_n \to x} and #{y_n \to y} then #{(x_n, y_n) \to (x, y)}. Indeed,}
+
+##{(x, y) - (x_n, y_n) = (x, y - y_n) + (x - x_n, y_n) \to 0}
+
+\p{by Cauchy–Schwarz (as #{(y_n)} is bounded).}
+
+\transclude{LI38}
+
+\transclude{LI39}
+
+\p{Thus the norm determines the inner product. So we can talk about a normed space “being an inner product space”, meaning that there exists an inner product giving that norm (the inner product is then unique).}
+
+\transclude{LI3A}
+
+\p{It turns out that the parallelogram law characterises inner product spaces: if a normed space #{X} satisfies the parallelogram law, then define #{(x, y)} by the polarisation identity and check that #{(\cdot, \cdot)} is an inner product giving the original norm (see example sheet 3).}
+
+\p{So a normed space #{X} is an inner product space #{\iff} each #{2}-dimensional subspace is an inner product space.}
+
+\transclude{LI3B}
+
+\transclude{LI3C}
+
+\p{Recall that in a normed space, the distance from a point #{x} to a closed set #{S} need not be attained, even in #{\ell_2}: e.g. #{x = 0}, #{S = \lbrace (1 + \frac1n) e_n : n = 1, 2, 3, \dots\rbrace }. However:}
+
+\transclude{LI3D}
+
+\transclude{LI3E}
+
+\transclude{LI3F}
+
+\p{Note that #{S \subset T \Rightarrow T^\perp \subset S^\perp}.}
+
+\transclude{LI3G}
+
+\p{Note: for any #{S \subset X} (#{X} an inner product space) we have #{S \subset (S^\perp)^\perp}, since #{x \in S \Rightarrow (x, y) = 0} for all #{y \in S^\perp}.}
+
+\transclude{LI3H}
+
+\p{For a Hilbert space #{H} and fixed #{y \in H}, define #{\theta_y : H \to \mathbb{C}}, #{x \mapsto (x, y)}. Then #{\theta_y} is linear (not conjugate-linear), and continuous because #{|\theta_y(x)| = |(x, y)| \le \Vert x\Vert  \Vert y\Vert }. So #{\Vert \theta_y\Vert  \le \Vert y\Vert }. In fact #{\Vert \theta_y\Vert  = \Vert y\Vert } since #{\theta_y(y) = \Vert y\Vert ^2}.}
+
+\p{We now generalise “#{\ell_2^* = \ell_2}”:}
+
+\transclude{LI3I}
+
+\transclude{LI3J}
+
+\p{\strong{Orthonormal bases}}
+
+\transclude{LI3K}
+
+\transclude{LI3L}
+
+\transclude{LI3M}
+
+\transclude{LI3N}
+
+\transclude{LI3O}
+
+\transclude{LI3P}
+
+\transclude{LI3Q}
+
+\p{Note: by the polarisation identity, any isometric isomorphism also preserves #{(\cdot, \cdot)}.}
+
+\transclude{LI3R}
+
+\transclude{LI3S}
+
+\transclude{LI3T}
+
+\p{Now our aim is to show that every separable Hilbert space is isometrically isomorphic to #{\ell_2}. We can try to do this by showing that for an ONB #{(e_n)}, we have #{x = \sum (x, e_n) e_n}.}
+
+\p{Note that there is no such result in a general Banach space: in #{(C[0, 1], \Vert \cdot\Vert _\infty)}, we have that #{1, t, t^2, \dots} have dense linear span, but #{|t - \frac12|} is not of the form #{\sum_{n \in \mathbb{N}} c_n t^n} (as it is not differentiable).}
+
+\transclude{LI3U}
+
+\p{Note: this is trivial if we knew #{x = \sum (x, e_n) e_n}.}
+
+\transclude{LI3V}
+
+\p{Note: hence #{\Vert x\Vert ^2 = \sum |(x, e_n)|^2} and #{(x, y) = \sum (x, e_n) \overline{(y, e_n)}} for all #{x, y \in H}. These two facts are known as \em{Parseval’s identities}.}
+
+\transclude{LI3W}
+
+\transclude{LI3X}
+
+\transclude{LI3Y}
+
+\p{\strong{Matrices of linear maps}}
+
+\p{Let #{H} be a Hilbert space. We want to understand \em{operators on #{H}}, meaning elements of #{\mathcal{L}(H) = \mathcal{L}(H, H)}.}
+
+\transclude{LI3Z}
+
+\p{Here #{Te_j = \sum_i a_{ij} e_i}: the #{j}th column #{C^{(j)}} of #{A} is the coordinates of #{Te_j}.}
+
+\p{So the matrix #{A} of #{T} determines #{T} (since knowing #{T} on #{e_1, e_2, \dots} tells us #{T} on #{\langle e_1, e_2, \dots \rangle} and so on #{\overline{\langle e_1, e_2, \dots \rangle} = H}, as #{T} is continuous).}
+
+\transclude{LI40}
+
+\transclude{LI41}
+
+\p{\strong{Adjoints}}
+
+\transclude{LI42}
+
+\transclude{LI43}
+
+\transclude{LI44}
+
+\transclude{LI45}
+
+\transclude{LI46}
+
+\transclude{LI47}
+
+\transclude{LI48}
+
+\transclude{LI49}
+
+\transclude{LI4A}

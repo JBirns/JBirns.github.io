@@ -1,0 +1,30 @@
+\title{Normed spaces of continuous functions}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\strong{(9)} #{C[0, 1] = \lbrace f : [0, 1] \to \mathbb{R} : f \text{ continuous}\rbrace }, with #{\Vert f\Vert _\infty = \sup_x |f(x)|}. This is complete by the GPUC and the fact that a uniform limit of continuous functions is continuous.}
+\li{\strong{(10)} #{C(K)}, where #{K} is compact and Hausdorff, with #{\Vert f\Vert _\infty = \sup_{x \in K} |f(x)|} (or #{C_{\mathbb{C}}(K)}: complex-valued continuous functions).}
+\li{\p{\strong{(11)} #{C[0, 1]} with #{\Vert f\Vert _1 = \int_0^1 |f| \, dx}. This is \em{incomplete} (approximate #{\chi_{[1/2, 1]}} by continuous functions).}
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=1.2]
+\draw (-0.5, 0) -- (2.5, 0);
+\draw (0, -0.3) -- (0, 1.3);
+\draw[thick] (0, 0) -- (1, 0);
+\draw[thick] (1, 1) -- (2, 1);
+\fill (1, 1) circle (0.05);
+\draw[fill=white] (1, 0) circle (0.05);
+\draw[red, domain=0:2, samples=60] plot (\x, {0.5+0.5*tanh(6*(\x-1))});
+\end{tikzpicture}}
+\p{Or, for any #{1 \le p < \infty}, #{\Vert f\Vert _p = \left( \int_0^1 |f|^p \right)^{1/p}} is again incomplete. (The triangle inequality is as for Minkowski.)}
+\p{[Measure theory note: #{L_p = \lbrace f : [0, 1] \to \mathbb{R} : f \text{ Lebesgue measurable}, \Vert f\Vert _p < \infty\rbrace } is complete.]}}
+\li{\p{\strong{(12)} #{C^1[0, 1] = \lbrace f \in C[0, 1] : f \text{ is continuously differentiable}\rbrace }, with #{\Vert f\Vert _\infty}. This is \em{incomplete} (approximate #{|\frac12 - x|}).}
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=2]
+\draw (-0.2, 0) -- (1.2, 0);
+\draw (0, -0.1) -- (0, 0.7);
+\draw[thick] (0, 0.5) -- (0.5, 0) -- (1, 0.5);
+\draw[red, domain=0:1, samples=60] plot (\x, {sqrt((\x-0.5)*(\x-0.5)+0.01)});
+\end{tikzpicture}}
+\p{However, it is complete with the norm #{\Vert f\Vert  = \Vert f\Vert _\infty + \Vert f'\Vert _\infty} (exercise).}}
+}

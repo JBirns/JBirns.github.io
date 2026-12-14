@@ -1,0 +1,16 @@
+\title{Properties of optimal codes}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose letters #{\mu_1, \dots, \mu_m} in #{\mathcal{A}} are sent with probabilities #{p_1, \dots, p_m}. Let #{c} be an optimal prefix-free code with word lengths #{\ell_1, \dots, \ell_m}. Then}
+
+\ol{
+\li{if #{p_i > p_j} then #{\ell_i \le \ell_j};}
+\li{among all codewords of maximal length, there exist two that differ only in the last digit.}
+}
+
+\proof{
+\p{Otherwise we can modify #{c} by (1) swapping the #{i}th and #{j}th codewords, or (2) deleting the last letter of each codeword of maximal length. The modified code is still prefix-free but has shorter #{\mathbb{E} S}, contradicting optimality of #{c}.}
+}

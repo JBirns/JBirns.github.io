@@ -1,0 +1,7 @@
+\title{Hamming code}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{d \ge 1} and let #{n = 2^d - 1}. Let #{H = H_d} be the #{d \times n} matrix whose columns are the non-zero elements of #{\mathbb{F}_2^d}. The \em{Hamming #{(n, n - d)}-linear code} is the (linear) code with parity check matrix #{H}. [The original code is #{d = 3}.] This is only defined up to equivalence.}

@@ -1,0 +1,14 @@
+\title{Basic definitions}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\transclude{CC04}
+
+\transclude{CC05}
+
+\transclude{CC06}
+
+\transclude{CC07}
+
+\p{We’ll see in \ref{CC29} that a BSC with #{p < \frac14} has non-zero capacity.}

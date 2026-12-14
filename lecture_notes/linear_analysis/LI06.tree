@@ -1,0 +1,7 @@
+\title{Unit balls determine norms}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In fact any set #{B \subset \mathbb{R}^n} that is closed, bounded, convex, symmetric (#{x \in B \Rightarrow -x \in B}) and a neighbourhood of #{0} does define a norm, by defining #{\Vert x\Vert  = \inf\lbrace t > 0 : x \in tB\rbrace }, and #{B} is then the unit ball of that norm.}

@@ -1,0 +1,12 @@
+\title{Error detecting and correcting}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A code #{C} is}
+
+\ul{
+\li{\em{#{d}-error detecting} if changing up to #{d} digits in each codeword can never produce another codeword;}
+\li{\em{#{e}-error correcting} if, knowing that #{x \in \lbrace 0, 1\rbrace ^n} differs from a codeword in at most #{e} places, we can deduce the codeword.}
+}

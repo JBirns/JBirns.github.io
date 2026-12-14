@@ -1,0 +1,7 @@
+\title{Decipherable versus prefix-free codes}
+\taxon{Corollary}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A decipherable code with prescribed word lengths exists iff a prefix-free code with the same word lengths exists.}

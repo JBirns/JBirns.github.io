@@ -1,0 +1,7 @@
+\title{Completions}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\ref{LI3V} also holds in just an inner product space #{X}, as we can always embed #{X} into a Hilbert space #{\tilde{X}}, the \em{completion} of #{X}, in which #{X} is dense; e.g. #{L_2[0, 2\pi]} from #{C[0, 2\pi]}.}

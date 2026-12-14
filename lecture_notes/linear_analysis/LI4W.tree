@@ -1,0 +1,19 @@
+\title{Remarks on non-emptiness of the spectrum}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{Hence every #{T \in \mathcal{L}(H)} has an approximate eigenvalue (#{\partial\sigma(T) \subset \sigma_{ap}(T)}, and #{\partial\sigma(T) \ne \emptyset} as #{\sigma(T)} is non-empty and compact).}
+\li{For #{T \in \mathcal{L}(X)} (as opposed to #{\mathcal{L}(H)}) we’d consider #{\phi(R(\lambda)x)}, for any fixed #{x \in X}, #{\phi \in X^*}. We’d get #{\phi(R(\lambda)x) = 0} for all #{x, \phi}, and so the Hahn–Banach theorem [NVE: for all #{y \in X}, #{y \ne 0}, #{\exists \phi \in X^*} s.t. #{\phi(y) \ne 0}] would tell us that #{R(\lambda)x = 0} for all #{x}, a contradiction.}
+\li{We can phrase the above proof in terms of “#{\mathcal{L}(H)}-valued analytic functions”: we would call #{g : \mathbb{C} \to \mathcal{L}(H)} \em{analytic} if for all #{\lambda \in \mathbb{C}} #{\exists S \in \mathcal{L}(H)} s.t. #{\frac{g(\lambda) - g(\mu)}{\lambda - \mu} \to S} as #{\mu \to \lambda}. We proved a Liouville-type theorem for such functions: if #{g} is analytic and #{g(\lambda) \to 0} as #{|\lambda| \to \infty}, then #{g \equiv 0}.}
+\li{\p{We know #{R(\lambda) = -\sum_{n=0}^\infty \frac{T^n}{\lambda^{n+1}}} for all #{|\lambda| > \Vert T\Vert }. By considering #{\mathcal{L}(H)}-valued analytic functions, it follows that this Laurent series converges for all #{|\lambda| > r(T)}. But that Laurent series has radius of convergence given by #{\limsup \Vert T^n\Vert ^{1/n}}, so #{r(T) \ge \limsup \Vert T^n\Vert ^{1/n}}. But we know #{r(T) \le \inf \Vert T^n\Vert ^{1/n}} (from the SMT).}
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-2,0) -- (2,0); \draw[->] (0,-1.8) -- (0,1.8);
+\draw[dashed] (0,0) circle (1.0); \draw (0,0) circle (1.5);
+\draw[thick] plot[smooth cycle] coordinates {(-0.6,0.3) (-0.2,0.9) (0.6,0.7) (0.9,0.1) (0.3,-0.6) (-0.5,-0.5)};
+\node at (0.15,0.1) {$\sigma$};
+\end{tikzpicture}}
+\p{Conclusion: #{r(T) = \lim_{n \to \infty} \Vert T^n\Vert ^{1/n}}, the “spectral radius formula”.}}
+}

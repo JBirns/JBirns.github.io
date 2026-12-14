@@ -1,0 +1,7 @@
+\title{Tietze extension theorem}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be normal, #{Y \subset X} closed, and #{f : Y \to \mathbb{R}} a bounded continuous function. Then #{f} extends to a continuous #{g : X \to \mathbb{R}} (i.e. #{g|_Y = f}) with #{\Vert g\Vert _\infty = \Vert f\Vert _\infty}.}

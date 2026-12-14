@@ -1,0 +1,61 @@
+\title{Introduction and examples}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We want to modify a message s.t. it becomes unintelligible to an enemy #{E}. Certain secret information is shared by #{A, B}, called the \em{key} (from #{\mathcal{K}}). The unencrypted message is called \em{plaintext} (from #{\mathcal{M}}). The encrypted message is called \em{ciphertext} (from #{\mathcal{C}}). A \em{cryptosystem} (cipher) consists of sets #{(\mathcal{K}, \mathcal{M}, \mathcal{C})} with functions}
+
+##{e : \mathcal{M} \times \mathcal{K} \to \mathcal{C} \; (\text{``encryption''}), \qquad d : \mathcal{C} \times \mathcal{K} \to \mathcal{M} \; (\text{``decryption''}),}
+
+\p{s.t. #{d(e(m, k), k) = m} for all #{m \in \mathcal{M}}, #{k \in \mathcal{K}}.}
+
+\transclude{CC4M}
+
+\p{\strong{Breaking a cryptosystem}}
+
+\p{#{E} might know the functions #{e, d} and the probability distributions on #{\mathcal{M}, \mathcal{K}}, but \em{not} the key. #{E} seeks to recover the plaintext from the ciphertext. There are three possible attacks:}
+
+\ol{
+\li{\em{Ciphertext only:} #{E} only knows some piece of ciphertext.}
+\li{\em{Known plaintext:} #{E} knows a considerable length of plaintext and matching ciphertext, and seeks the key (knows #{m}, #{e(m, k)} but not #{k}).}
+\li{\em{Chosen plaintext:} #{E} may acquire the ciphertext for any message she chooses (i.e. she can generate #{e(m, k)} for all #{m}).}
+}
+
+\transclude{CC4N}
+
+\p{Consider a cryptosystem #{(\mathcal{M}, \mathcal{K}, \mathcal{C})}. Model the key and the messages as independent random variables #{K, M} taking values in #{\mathcal{K}, \mathcal{M}} respectively. Also #{C = e(M, K) \in \mathcal{C}}.}
+
+\transclude{CC4O}
+
+\transclude{CC4P}
+
+\transclude{CC4Q}
+
+\transclude{CC4R}
+
+\p{Let #{\mathcal{M} = \mathcal{C} = \mathcal{A}}, say. Send #{n} messages #{M^{(n)} = (M_1, \dots, M_n)} encrypted as #{C^{(n)} = (C_1, \dots, C_n)} using the same key.}
+
+\transclude{CC4S}
+
+\p{Now}
+
+##{\begin{aligned}
+H(K \mid C^{(n)}) &= H(K, C^{(n)}) - H(C^{(n)}) = H(K, M^{(n)}, C^{(n)}) - H(C^{(n)}) \\
+&= H(K, M^{(n)}) - H(C^{(n)}) = H(K) + H(M^{(n)}) - H(C^{(n)})
+\end{aligned}}
+
+\p{as #{K} and #{M^{(n)}} are independent. We assume:}
+
+\ul{
+\li{all keys are equally likely (#{\Rightarrow H(K) = \log |\mathcal{K}|});}
+\li{#{H(M^{(n)}) \approx nH} for some constant #{H}, for sufficiently large #{n};}
+\li{all sequences of ciphertext are equally likely (#{\Rightarrow H(C^{(n)}) = n \log |\mathcal{A}|}).}
+}
+
+\p{So}
+
+##{H(K \mid C^{(n)}) = \log |\mathcal{K}| + nH - n \log |\mathcal{A}| \ge 0 \iff n \le U = \frac{\log |\mathcal{K}|}{\log |\mathcal{A}| - H} = \frac{\log |\mathcal{K}|}{R \log |\mathcal{A}|},}
+
+\p{where #{U} is the unicity distance and #{R = 1 - \frac{H}{\log |\mathcal{A}|}} is the \em{redundancy}.}
+
+\p{Recall #{0 \le H \le \log |\mathcal{A}|}. To make the unicity distance as large as possible, we can make #{|\mathcal{K}|} large or use a message source with little redundancy.}

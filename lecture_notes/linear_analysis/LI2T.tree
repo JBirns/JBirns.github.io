@@ -1,0 +1,14 @@
+\title{Examples of sublattices}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{In #{C[0, 1]}:}
+
+\ol{
+\li{#{\lbrace f : f(x) \ge 0 \; \forall x\rbrace } is a sublattice;}
+\li{#{\lbrace f : \Vert f\Vert  \le 1\rbrace } is a sublattice;}
+\li{#{\lbrace f : f(x) = 0\rbrace }, #{x} fixed, is a sublattice;}
+\li{#{\lbrace f : f \text{ a polynomial}\rbrace } is \em{not} a sublattice.}
+}

@@ -1,0 +1,39 @@
+\title{Compact operators form a closed subspace}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X, Y} be normed with #{Y} complete. Then the compact operators from #{X} to #{Y} form a \em{closed} subspace of #{\mathcal{L}(X, Y)}.}
+
+\proof{
+\p{We need to show:}
+
+\ol{
+\li{#{S, T} compact #{\Rightarrow} #{S + T} compact (clearly #{\lambda T} is compact if #{T} is);}
+\li{#{T_n \to T}, #{T_n} compact #{\Rightarrow} #{T} compact.}
+}
+
+\p{(1) Given #{(x_n)} bounded in #{X}: we have a subsequence #{(x_{n_i})} s.t. #{(Sx_{n_i}) \to y}, say, and #{(x_{n_i})} has a subsequence #{(x_{m_i})} s.t. #{T(x_{m_i}) \to z}, say. Then #{(S + T)(x_{m_i}) = S(x_{m_i}) + T(x_{m_i}) \to y + z}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[thick] plot[smooth cycle] coordinates {(0,0) (1.0,0.5) (2,0.2) (1.8,-0.6) (0.6,-0.7)};
+\node at (1.0,-0.05) {$T B_X$};
+\draw[dashed] plot[smooth cycle] coordinates {(0.3,0.25) (1.4,0.8) (2.4,0.5) (2.1,-0.3) (0.9,-0.4)};
+\node at (2.9,0.7) {$T_n B_X$};
+\foreach \c in {(0.5,0.25),(1.2,0.55),(1.9,0.5),(2.2,0.05),(1.5,-0.25),(0.9,-0.2)} \draw[red] \c circle (0.3);
+\end{tikzpicture}}
+
+\p{(2) Given #{\varepsilon > 0}, choose #{n} with #{\Vert T_n - T\Vert  < \varepsilon}. As #{T_n(B_X)} is totally bounded, we have}
+
+##{T_n(B_X) \subset \bigcup_{i=1}^k B(T_n x_i, \varepsilon)}
+
+\p{for some #{x_1, \dots, x_k \in B_X} (open balls of radius #{\varepsilon} about the #{T_n x_i}; strictly we may need radius #{2\varepsilon} to centre the balls in #{T_n(B_X)}, which changes nothing). Hence}
+
+##{\begin{aligned}
+T(B_X) &\subset \bigcup_{i=1}^k B(T_n x_i, 2\varepsilon) && (\text{as } \Vert T - T_n\Vert  < \varepsilon) \\
+&\subset \bigcup_{i=1}^k B(Tx_i, 3\varepsilon) && (\text{as } \Vert T - T_n\Vert  < \varepsilon).
+\end{aligned}}
+
+\p{Thus #{T(B_X)} is totally bounded, so #{T} is compact as #{Y} is complete.}
+}

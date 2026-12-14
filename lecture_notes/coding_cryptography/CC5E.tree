@@ -1,0 +1,85 @@
+\title{Signatures and authentication}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider a message #{m} sent by #{A} to #{B}. Possible considerations:}
+
+\ul{
+\li{\em{secrecy:} #{A, B} can be sure no third party can read the message;}
+\li{\em{integrity:} #{A, B} can be sure no third party can alter the message;}
+\li{\em{authenticity:} #{B} can be sure #{A} sent #{m};}
+\li{\em{non-repudiation:} #{B} can prove to a third party that #{A} sent #{m}.}
+}
+
+\transclude{CC5F}
+
+\p{Signature schemes preserve integrity and non-repudiation. They also prevent tampering:}
+
+\transclude{CC5G}
+
+\transclude{CC5H}
+
+\transclude{CC5I}
+
+\p{Note we are concerned about the “signature of the message”, not of the sender.}
+
+\p{\strong{Signatures using RSA}}
+
+\p{#{A} has private key #{(N, d)} and public key #{(N, e)}. Alice signs #{m} as #{(m, s)} with #{s = m^d \bmod N}. The signature is verified by checking #{s^e \equiv m \pmod N}.}
+
+\p{Problems:}
+
+\ol{
+\li{The homomorphism attack still works.}
+\li{Existential forgery: anyone can produce validly signed messages of the form #{(s^e \bmod N, s)} after choosing #{s} first. Hopefully these messages are not meaningful.}
+}
+
+\p{Solutions:}
+
+\ol{
+\li{Use a better signature scheme; see later.}
+\li{Rather than signing the message #{m}, we sign #{h(m)}, where #{h} is a \em{hash function} #{h : \mathcal{M} \to \lbrace 1, 2, \dots, N - 1\rbrace }, a publicly known function for which it is difficult to find pairs #{x, x' \in \mathcal{M}}, #{x \ne x'}, with #{h(x) = h(x')} (a “collision” or “impact”).}
+\li{See Carne 20.2 for an example of the MD5 sum.}
+}
+
+\p{\strong{The Elgamal signature scheme}}
+
+\p{#{A} chooses a very large prime #{p}, some random integer #{u} (#{1 < u < p}), and #{g} a primitive element mod #{p}.}
+
+\ul{
+\li{\em{Public key:} #{p}, #{g}, #{y \equiv g^u \pmod p}.}
+\li{\em{Private key:} #{u}.}
+}
+
+\p{To send a message #{m} (#{\in \mathbb{N}}), #{0 < m < p}: #{A} randomly chooses #{k} (#{1 \le k \le p - 2}) coprime to #{p - 1}, and computes #{r, s} with #{1 \le r \le p - 1}, #{1 \le s \le p - 2}, satisfying}
+
+##{\begin{aligned}
+r &\equiv g^k \pmod p, \qquad (1) \\
+m &\equiv ur + ks \pmod{p - 1} \qquad (2)
+\end{aligned}}
+
+\p{(a hash function #{h(m)} could be used in place of #{m}). [#{(k, p - 1) = 1}, so #{k} has an inverse mod #{p - 1}, so we can solve for #{s \equiv \frac{m - ur}{k} \pmod{p - 1}}.]}
+
+\p{#{A} signs #{m} with signature #{(r, s)}. Now}
+
+##{g^m \equiv g^{ur + ks} \equiv (g^u)^r (g^k)^s \equiv y^r r^s \pmod p}
+
+\p{by (2) and (1). #{B} accepts the signature if #{g^m \equiv y^r r^s \pmod p}.}
+
+\p{How to forge a signature? Obvious attacks involve solving the DLP (find #{u} from #{y \equiv g^u \bmod p}, or #{k} from #{g^k}).}
+
+\p{\strong{Choice of #{k}}}
+
+\transclude{CC5J}
+
+\p{It is vital that #{A} chooses a new #{k} to sign each message. Otherwise, suppose #{m_1, m_2} have signatures #{(r, s_1), (r, s_2)}:}
+
+##{\left.\begin{aligned}
+m_1 &\equiv ur + ks_1 \pmod{p - 1} \\
+m_2 &\equiv ur + ks_2 \pmod{p - 1}
+\end{aligned}\right\rbrace  \qquad (5)}
+
+\p{so #{m_1 - m_2 \equiv k(s_1 - s_2) \pmod{p - 1}}. By \ref{CC5J} this congruence has #{d = \gcd(s_1 - s_2, p - 1)} solutions for #{k}. If #{d} is small, run through all possibilities for #{k} and see which of them satisfy #{r \equiv g^k \pmod p}. Now similarly, use (5) to solve for #{u}. This is #{A}’s private key, so #{E} can sign messages.}
+
+\transclude{CC5K}

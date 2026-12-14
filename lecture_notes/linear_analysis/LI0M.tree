@@ -1,0 +1,7 @@
+\title{Separable}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Say a topological space #{X} is \em{separable} if it has a countable dense subset.}

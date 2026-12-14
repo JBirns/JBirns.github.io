@@ -1,0 +1,20 @@
+\title{Examples of Hermitian operators}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{I} is Hermitian.}
+\li{#{T : \ell_2 \to \ell_2}, #{\sum x_n e_n \mapsto \sum \lambda_n x_n e_n}, where #{(\lambda_n)} is bounded. Then #{T} is Hermitian #{\iff} all #{\lambda_n} are real.}
+\li{\p{Let #{F} be a closed subspace of #{H}, so #{H = F \oplus F^\perp}. The \em{projection onto #{F}} or \em{orthogonal projection onto #{F}} is the map #{T : H \to H} given by #{T(x + y) = x}, where #{x \in F}, #{y \in F^\perp}.}
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (-0.5,-1) -- (1.5,1.5); \node[right] at (1.5,1.5) {$F$};
+\fill (0.3,0) circle (0.03) node[right] {$0$};
+\fill (-0.8,1.2) circle (0.04) node[left] {$x + y$};
+\fill (0.6,0.38) circle (0.04) node[right] {$x$};
+\draw[dashed, ->] (-0.8,1.2) -- (0.55,0.4);
+\end{tikzpicture}}
+\p{Certainly #{T \in \mathcal{L}(H)} (#{\Vert x\Vert  \le \Vert x + y\Vert }). In fact #{T} is Hermitian. Indeed, for all #{x, x' \in F} and #{y, y' \in F^\perp},}
+##{(T(x + y), x' + y') = (x, x' + y') = (x, x'), \qquad (x + y, T(x' + y')) = (x + y, x') = (x, x').}}
+}

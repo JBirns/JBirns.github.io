@@ -1,0 +1,42 @@
+\title{Properties of adjoints}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{H} be a Hilbert space and #{S, T \in \mathcal{L}(H)}. Then}
+
+\ol{
+\li{#{(\lambda S + \mu T)^* = \overline{\lambda} S^* + \overline{\mu} T^*} for all #{\lambda, \mu \in \mathbb{C}};}
+\li{#{(ST)^* = T^*S^*};}
+\li{#{(T^*)^* = T};}
+\li{#{\Vert T^*\Vert  = \Vert T\Vert };}
+\li{#{\Vert T^*T\Vert  = \Vert T\Vert ^2}.}
+}
+
+\p{(Note: it is false that #{\Vert T^2\Vert  = \Vert T\Vert ^2} for general #{T}, e.g. #{e_1 \mapsto e_2 \mapsto 0} on #{\ell_2}.)}
+
+\proof{
+\p{(1)}
+
+##{\begin{aligned}
+((\lambda S + \mu T)x, y) &= \lambda(Sx, y) + \mu(Tx, y) \\
+&= \lambda(x, S^*y) + \mu(x, T^*y) \\
+&= (x, \overline{\lambda} S^*y) + (x, \overline{\mu} T^*y) \\
+&= (x, \overline{\lambda} S^*y + \overline{\mu} T^*y).
+\end{aligned}}
+
+\p{So #{(\lambda S + \mu T)^*y = (\overline{\lambda} S^* + \overline{\mu} T^*)y} (any #{y}).}
+
+\p{(2) #{(STx, y) = (Tx, S^*y) = (x, T^*S^*y)} for all #{x \in H}. So #{(ST)^*y = T^*S^*y} (any #{y}).}
+
+\p{(3) #{(T^*x, y) = \overline{(y, T^*x)} = \overline{(Ty, x)} = (x, Ty)} for all #{x \in H}. So #{(T^*)^*y = Ty} (any #{y}).}
+
+\p{(4) We have #{\Vert T^*\Vert  \le \Vert T\Vert }. But this also says #{\Vert (T^*)^*\Vert  \le \Vert T^*\Vert }, i.e. #{\Vert T\Vert  \le \Vert T^*\Vert }.}
+
+\p{(5) Certainly #{\Vert T^*T\Vert  \le \Vert T^*\Vert  \Vert T\Vert  = \Vert T\Vert ^2}. Also for all #{x}:}
+
+##{\Vert Tx\Vert ^2 = (Tx, Tx) = (x, T^*Tx) \le \Vert x\Vert  \Vert T^*T\Vert  \Vert x\Vert ,}
+
+\p{i.e. #{\Vert Tx\Vert  \le \Vert x\Vert  \Vert T^*T\Vert ^{1/2}}. So #{\Vert T\Vert  \le \Vert T^*T\Vert ^{1/2}}.}
+}

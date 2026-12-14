@@ -1,0 +1,15 @@
+\title{Diffie–Hellman key exchange}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{A, B} wish to agree on a secret key #{k}. Given a large prime #{p} and #{g} a primitive root mod #{p}:}
+
+\ul{
+\li{#{A} chooses #{\alpha} and sends #{g^\alpha \bmod p} to #{B};}
+\li{#{B} chooses #{\beta} and sends #{g^\beta \bmod p} to #{A};}
+\li{both parties compute #{k = g^{\alpha\beta}} and use this as their secret key.}
+}
+
+\p{#{E} must find #{g^{\alpha\beta}} from #{g, g^\alpha, g^\beta}.}

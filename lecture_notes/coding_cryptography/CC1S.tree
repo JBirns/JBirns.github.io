@@ -1,0 +1,11 @@
+\title{Punctured code}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Fix #{1 \le i \le n}. Deleting the #{i}th digit from each codeword gives the \em{punctured code}}
+
+##{C^- = \lbrace (c_1, \dots, c_{i-1}, c_{i+1}, \dots, c_n) : (c_1, \dots, c_n) \in C\rbrace .}
+
+\p{If #{d \ge 2}, then it is an #{[n - 1, m, d']}-code, where #{d - 1 \le d' \le d}.}

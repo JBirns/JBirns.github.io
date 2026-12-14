@@ -1,0 +1,9 @@
+\title{Defining set}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The cyclic code of length #{n} with \em{defining set} #{A \subseteq \mu_n(K)} is}
+
+##{C = \lbrace f(X) \bmod (X^n - 1) : f(X) \in \mathbb{F}_2[X], f(a) = 0 \; \forall a \in A\rbrace .}

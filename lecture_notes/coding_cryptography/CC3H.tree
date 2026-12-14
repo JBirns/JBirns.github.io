@@ -1,0 +1,39 @@
+\title{Examples of codes}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{\strong{Hamming codes}}
+
+\transclude{CC3I}
+
+\transclude{CC3J}
+
+\p{\strong{Reed–Muller codes}}
+
+\p{Take #{X = \lbrace p_1, \dots, p_n\rbrace }, a set of size #{n}. There is a correspondence between #{\mathcal{P}(X)} and #{\mathbb{F}_2^n}:}
+
+##{\mathcal{P}(X) \longrightarrow \lbrace f : X \to \mathbb{F}_2\rbrace  \longrightarrow \mathbb{F}_2^n, \qquad A \mapsto \mathbf{1}_A, \qquad f \mapsto (f(p_1), \dots, f(p_n)).}
+
+\p{Under this correspondence:}
+
+\ul{
+\li{symmetric difference #{A \triangle B = (A \cup B) \setminus (A \cap B) = (A \setminus B) \cup (B \setminus A)} corresponds to vector addition #{x + y = (x_1 + y_1, \dots, x_n + y_n)};}
+\li{intersection #{A \cap B} corresponds to the wedge product #{x \wedge y = (x_1 y_1, \dots, x_n y_n)}.}
+}
+
+\p{Take #{X = \mathbb{F}_2^d}, so #{n = |X| = 2^d}. Let #{v_0 = \mathbf{1}_X = (1, \dots, 1)}. Let #{v_i = \mathbf{1}_{H_i}}, where #{H_i = \lbrace p \in X : p_i = 0\rbrace } (#{1 \le i \le d}), the \em{coordinate hyperplane}.}
+
+\transclude{CC3K}
+
+\transclude{CC3L}
+
+\transclude{CC3M}
+
+\transclude{CC3N}
+
+\transclude{CC3O}
+
+\transclude{CC3P}
+
+\transclude{CC3Q}

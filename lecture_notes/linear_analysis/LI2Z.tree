@@ -1,0 +1,15 @@
+\title{Consequences of Stone–Weierstrass}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{Polynomials are dense in #{C[0, 1]}.}
+\li{For compact #{K \subset \mathbb{R}^n}, the polynomials (in #{n} variables) are dense in #{C(K)}.}
+\li{\p{Thus for all #{f \in C([0, 1]^2)} we have}
+##{\int_0^1 \int_0^1 f(x, y) \, dx \, dy = \int_0^1 \int_0^1 f(x, y) \, dy \, dx}
+\p{(a.k.a. Fubini’s theorem, but trivial for us), because it is true for all polynomials and polynomials are dense.}}
+\li{For #{K, L} compact Hausdorff, functions of the form #{(x, y) \mapsto \sum_1^n f_i(x) g_i(y)} (#{f_i \in C(K)}, #{g_i \in C(L)}) are dense in #{C(K \times L)}.}
+\li{{[Measure theory]} Polynomials are dense in #{(C[0, 1], \Vert \cdot\Vert _\infty)}, hence certainly in #{(C[0, 1], \Vert \cdot\Vert _p)}. But #{C[0, 1]} is dense in #{L_p[0, 1]}, hence polynomials are dense in #{L_p[0, 1]}.}
+}

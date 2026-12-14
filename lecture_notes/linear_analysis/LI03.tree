@@ -1,0 +1,13 @@
+\title{Normed space}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A \em{normed space} is a pair #{(X, \Vert \cdot\Vert )}, where #{X} is a real or complex vector space and #{\Vert \cdot\Vert } is a \em{norm} on #{X}, meaning a function from #{X} to #{\mathbb{R}_+} s.t.}
+
+\ol{
+\li{#{\Vert x\Vert  = 0 \iff x = 0}, #{\forall x \in X};}
+\li{#{\Vert \lambda x\Vert  = |\lambda| \Vert x\Vert } for all scalars #{\lambda} and #{x \in X};}
+\li{#{\Vert x + y\Vert  \le \Vert x\Vert  + \Vert y\Vert } for all #{x, y \in X} (the triangle inequality).}
+}

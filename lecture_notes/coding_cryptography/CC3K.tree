@@ -1,0 +1,7 @@
+\title{Reed–Muller code}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{0 \le r \le d}. The \em{Reed–Muller code} #{RM(d, r)} of length #{2^d} is the linear code spanned by #{v_0} and all wedge products of #{r} or fewer of the #{v_i}. By convention, the empty wedge product is #{v_0}.}

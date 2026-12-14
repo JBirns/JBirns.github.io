@@ -1,0 +1,7 @@
+\title{Choosing how to compute mutual information}
+\taxon{Remark}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We can choose #{H(Y) - H(Y \mid X)} or vice versa. Often one is easier.}

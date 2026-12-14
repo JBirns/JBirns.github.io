@@ -1,0 +1,12 @@
+\title{BCH codes of length seven}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{\p{#{n = 7}: #{X^7 - 1 = (X - 1)(X^3 + X + 1)(X^3 + X^2 + 1)} in #{\mathbb{F}_2[X]}. Let #{g(X) = X^3 + X + 1}. Take #{h(X) = (X - 1)(X^3 + X^2 + 1) = X^4 + X^2 + X + 1}. The parity check matrix is}
+##{H = \begin{pmatrix} 1 & 0 & 1 & 1 & 1 & 0 & 0 \\ 0 & 1 & 0 & 1 & 1 & 1 & 0 \\ 0 & 0 & 1 & 0 & 1 & 1 & 1 \end{pmatrix},}
+\p{whose columns are #{\mathbb{F}_2^3 \setminus \lbrace 0\rbrace }: the Hamming #{(7, 4)}-code.}}
+\li{Let #{K = \operatorname{Spl}(X^7 - 1)}, e.g. #{K = \mathbb{F}_{2^3}}. Let #{\beta \in K} be a root of #{g(X)}. So #{\beta} is a primitive #{7}th root of unity. Note #{\beta^3 = \beta + 1}. Also #{\beta^6 = (\beta + 1)^2 = \beta^2 + 1}, so #{g(\beta^2) = 0}. So the BCH code #{C} defined by #{A = \lbrace \beta, \beta^2\rbrace } has generator polynomial #{g(X)}. So it is Hamming’s #{(7, 4)}-code again, by (1). By \ref{CC47}, #{d(C) \ge 3} (already known).}
+}

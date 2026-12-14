@@ -1,0 +1,7 @@
+\title{Spectrum of the shifts on the 2-sequence space}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{On #{\ell_2}, we have #{\sigma(\text{left shift}) = \Delta}, so #{\sigma(\text{right shift}) = \Delta}. (This is for #{\ell_2}, not #{\ell_p} in general like shown in the last lecture.)}

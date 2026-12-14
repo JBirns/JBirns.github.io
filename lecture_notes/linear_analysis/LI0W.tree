@@ -1,0 +1,7 @@
+\title{Isometric isomorphism}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{T} is a bijective linear map with #{\Vert Tx\Vert  = \Vert x\Vert } for all #{x}, say #{T} is an \em{isometric isomorphism}.}

@@ -1,0 +1,28 @@
+\title{Baire category theorem}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a (non-empty) complete metric space and let #{O_1, O_2, \dots} be dense open sets. Then #{\bigcap_{n=1}^\infty O_n \ne \emptyset}.}
+
+\proof{
+\p{Write #{B(x, \varepsilon) = \lbrace y : d(x, y) < \varepsilon\rbrace } (“open ball”) and #{\overline{B}(x, \varepsilon) = \lbrace y : d(x, y) \le \varepsilon\rbrace } (“closed ball”).}
+
+\p{#{O_1 \ne \emptyset}, so #{\exists \overline{B}(x_1, \varepsilon_1) \subset O_1} for some #{x_1 \in X}, #{\varepsilon_1 < 1}.}
+
+\p{Now, #{O_2} meets #{B(x_1, \varepsilon_1)} since #{O_2} is dense, so #{\exists \overline{B}(x_2, \varepsilon_2) \subset B(x_1, \varepsilon_1)} with #{\overline{B}(x_2, \varepsilon_2) \subset O_2} and #{\varepsilon_2 < \frac12}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw plot[smooth cycle] coordinates {(-1.8,0) (-1,1.5) (1.2,1.6) (2,0) (0.8,-1.4) (-1.2,-1.3)};
+\node at (1.8,1.4) {$O_1$};
+\draw (0,0) circle (1.1); \node at (0.75,0.95) {$B_1$};
+\draw (0.2,-0.1) circle (0.55); \node at (0.55,0.4) {$B_2$};
+\draw (0.3,-0.15) circle (0.25);
+\fill (0.32,-0.16) circle (0.03);
+\end{tikzpicture}}
+
+\p{Keep going: we obtain #{\overline{B}(x_1, \varepsilon_1) \supset \overline{B}(x_2, \varepsilon_2) \supset \dots} with #{\varepsilon_n \to 0} and #{\overline{B}(x_n, \varepsilon_n) \subset O_n}.}
+
+\p{Note that #{(x_n)} is Cauchy. Indeed for all #{n, m \ge N} we have #{x_n, x_m \in \overline{B}(x_N, \varepsilon_N)}, so #{d(x_n, x_m) \le 2\varepsilon_N}. Say #{x_n \to x}. Then for all #{n}, #{x \in \overline{B}(x_n, \varepsilon_n)} because #{x_m \in \overline{B}(x_n, \varepsilon_n)} for all #{m > n} and #{\overline{B}(x_n, \varepsilon_n)} is closed. In particular, #{x \in O_n} for all #{n}.}
+}

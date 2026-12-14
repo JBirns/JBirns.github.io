@@ -1,0 +1,13 @@
+\title{Inner product}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a real or complex vector space. An \em{inner product} on #{X} is a function #{(\cdot, \cdot)} from #{X^2} to the scalars (#{\mathbb{R}} or #{\mathbb{C}}) s.t.}
+
+\ol{
+\li{for all #{x, y, z \in X} and all scalars #{\lambda, \mu}: #{(\lambda x + \mu y, z) = \lambda(x, z) + \mu(y, z)} (“linear in the first coordinate”);}
+\li{for all #{x, y \in X}: #{(x, y) = \overline{(y, x)}} (“symmetric/conjugate-symmetric”);}
+\li{for all #{x \in X}: #{(x, x) \ge 0}, with #{(x, x) = 0 \iff x = 0}.}
+}

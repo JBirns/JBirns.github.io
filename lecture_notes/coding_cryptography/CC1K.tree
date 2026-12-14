@@ -1,0 +1,11 @@
+\title{Monotonicity of the maximum code size}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{A(n, d + 1) \le A(n, d)}.}
+
+\proof{
+\p{Let #{m = A(n, d + 1)} and pick #{C} with parameters #{[n, m, d + 1]}. Let #{c_1, c_2 \in C} with distance #{d + 1}. Let #{c_1'} differ from #{c_1} in exactly one of the places where #{c_1} and #{c_2} differ. We have #{d(c_1', c_2) = d}. If #{c \in C \setminus \lbrace c_1\rbrace }, then #{d(c, c_1) \le d(c, c_1') + d(c_1', c_1)}, so #{d + 1 \le d(c, c_1') + 1}, so #{d(c, c_1') \ge d}. Replacing #{c_1} by #{c_1'} gives an #{[n, m, d]}-code. Hence #{m \le A(n, d)}.}
+}

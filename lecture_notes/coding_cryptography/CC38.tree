@@ -1,0 +1,7 @@
+\title{Dual code}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{C \subseteq \mathbb{F}_2^n} be a linear code. The \em{dual code} is #{C^\perp = \lbrace x \in \mathbb{F}_2^n : x \cdot y = 0 \; \forall y \in C\rbrace }.}

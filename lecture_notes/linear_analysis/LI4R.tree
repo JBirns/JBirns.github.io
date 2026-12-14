@@ -1,0 +1,9 @@
+\title{Spectrum of the right shift}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{T} be the right shift on #{\ell_2}. We know #{\sigma(T) \subset \Delta = \lbrace z \in \mathbb{C} : |z| \le 1\rbrace }. We have #{\Vert Tx\Vert  = \Vert x\Vert } for all #{x}, so for #{|\lambda| < 1} we have #{\Vert (T - \lambda I)x\Vert  \ge (1 - |\lambda|)\Vert x\Vert }. So #{\lambda} is not an approximate eigenvalue. Hence #{\partial\sigma(T) \subset \mathbb{T} = \lbrace z : |z| = 1\rbrace }.}
+
+\p{Hence we must have either #{\operatorname{int}\Delta \subset \sigma(T)} or #{\operatorname{int}\Delta \cap \sigma(T) = \emptyset} (else there would be #{\lambda \in \partial\sigma(T)} with #{|\lambda| < 1}, as #{\operatorname{int}\Delta} is connected). But #{0 \in \sigma(T)} (as #{T} is not invertible), so #{\operatorname{int}\Delta \subset \sigma(T)}. So in fact #{\sigma(T) = \Delta} (as #{\sigma(T)} is closed).}

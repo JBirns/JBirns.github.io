@@ -1,0 +1,7 @@
+\title{Signature}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A message #{m} is signed as #{(m, s)}, where #{s} is a function of #{m} and the private key #{k}, i.e. #{s = s(m, k)}. #{B} checks the signature using #{A}’s public key. The \em{signature} (or \em{trapdoor}) function #{s : \mathcal{M} \times \mathcal{K} \to \mathcal{S}} is designed s.t. no-one without knowledge of the private key can sign messages, yet anyone can check the signature is valid.}

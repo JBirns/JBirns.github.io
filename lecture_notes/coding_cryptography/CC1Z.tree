@@ -1,0 +1,11 @@
+\title{Entropy of a Bernoulli source}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1, X_2, \dots} be a Bernoulli source. Then #{p(X_1), p(X_2), \dots} are IID random variables and #{p(X_1, \dots, X_n) = p(X_1) \cdots p(X_n)} since the #{X_i} are IID. So}
+
+##{-\frac1n \log p(X_1, \dots, X_n) = -\frac1n \sum_{i=1}^n \log p(X_i) \xrightarrow{\mathbb{P}} \mathbb{E}[-\log p(X_1)] = H(X_1)}
+
+\p{as #{n \to \infty}.}

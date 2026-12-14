@@ -1,0 +1,11 @@
+\title{Selecting between two streams}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Three streams #{(x_n), (y_n), (z_n)} are produced by LFSRs. Define}
+
+##{k_n = \begin{cases} x_n, & z_n = 0, \\ y_n, & z_n = 1. \end{cases}}
+
+\p{To apply \ref{CC4X}, write #{k_n = x_n + z_n(x_n + y_n)} and deduce that #{k_n} is the output from an LFSR.}

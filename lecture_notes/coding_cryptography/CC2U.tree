@@ -1,0 +1,25 @@
+\title{Capacity of the extension}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The #{n}th extension of a DMC with information capacity #{C} has information capacity #{nC}.}
+
+\proof{
+\p{Take random variable input #{X_1, \dots, X_n} producing random variable output #{Y_1, \dots, Y_n}. Since the channel is memoryless,}
+
+##{H(Y_1, \dots, Y_n \mid X_1, \dots, X_n) = \sum_{i=1}^n H(Y_i \mid X_1, \dots, X_n) = \sum_{i=1}^n H(Y_i \mid X_i)}
+
+\p{(consider \ref{CC03}). So}
+
+##{\begin{aligned}
+I(X_1, \dots, X_n; Y_1, \dots, Y_n) &= H(Y_1, \dots, Y_n) - H(Y_1, \dots, Y_n \mid X_1, \dots, X_n) \\
+&= H(Y_1, \dots, Y_n) - \sum_{i=1}^n H(Y_i \mid X_i) \\
+&\le \sum_{i=1}^n H(Y_i) - \sum_{i=1}^n H(Y_i \mid X_i) = \sum_{i=1}^n I(X_i; Y_i) \le nC.
+\end{aligned}}
+
+\p{To finish, we must find #{X_1, \dots, X_n} giving equality. Equality is attained by taking #{X_1, \dots, X_n} independent, each with the same distribution s.t. #{I(X_i; Y_i) = C}. Indeed, if #{X_1, \dots, X_n} are independent then #{Y_1, \dots, Y_n} are independent, so #{H(Y_1, \dots, Y_n) = \sum_{i=1}^n H(Y_i)} and we have equality. So}
+
+##{\max_{X_1, \dots, X_n} I(X_1, \dots, X_n; Y_1, \dots, Y_n) = nC.}
+}

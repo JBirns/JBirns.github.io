@@ -1,0 +1,29 @@
+\title{Integral operators}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{g \in C([0, 1]^2)} be fixed. Given #{f \in C[0, 1]}, define #{T(f) \in C[0, 1]} by}
+
+##{T(f)(x) = \int_0^1 g(x, t) f(t) \, dt,}
+
+\p{e.g. #{T(f)(x) = \int_0^1 e^{-xt} f(t) \, dt}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) rectangle (2,2); \node at (-0.3,1) {$g$};
+\draw[dashed] (1.0,0) -- (1.0,2); \draw[dashed] (1.2,0) -- (1.2,2);
+\node[below] at (1.0,0) {$x$}; \node[below] at (1.25,0) {$x'$};
+\end{tikzpicture}}
+
+\p{Note that #{T(f)} is continuous. Indeed, #{g} is uniformly continuous, so given #{\varepsilon > 0}, #{\exists \delta > 0} s.t. #{|x - x'| < \delta \Rightarrow |g(x, t) - g(x', t)| < \varepsilon} for all #{t}. So}
+
+##{|T(f)(x) - T(f)(x')| \le \int_0^1 |g(x, t) - g(x', t)| |f(t)| \, dt \le \varepsilon \Vert f\Vert . \qquad (*)}
+
+\p{The mapping #{T : C[0, 1] \to C[0, 1]} is linear and continuous. Indeed, #{|T(f)(x)| \le \Vert g\Vert  \Vert f\Vert } for all #{x}, by the definition. So #{\Vert T(f)\Vert  \le \Vert g\Vert  \Vert f\Vert }, thus #{T} is continuous, and #{\Vert T\Vert  \le \Vert g\Vert }.}
+
+\p{#{T} is called the \em{integral operator with kernel #{g}}.}
+
+\p{We claim that #{T} is always a \em{compact} operator. Indeed, we need the image of the unit ball to be equicontinuous (as it is bounded, we would then get that it is totally bounded, as required). But by (#{*}), given #{f} with #{\Vert f\Vert  \le 1}, and #{\varepsilon > 0}: #{|x - x'| < \delta \Rightarrow |T(f)(x) - T(f)(x')| < \varepsilon}, so the image is equicontinuous at #{x} (we can take the #{\delta}-neighbourhood of #{x}).}
+
+\p{In fact, this even shows that #{T : (C[0, 1], \Vert \cdot\Vert _1) \to (C[0, 1], \Vert \cdot\Vert _\infty)} is compact (the left-hand space has a bigger unit ball).}

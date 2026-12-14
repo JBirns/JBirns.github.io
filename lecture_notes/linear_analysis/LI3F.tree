@@ -1,0 +1,9 @@
+\title{Orthogonal complement}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For an inner product space #{X} and #{x \in X}, write #{x^\perp} for #{\lbrace y \in X : (x, y) = 0\rbrace }. So #{x^\perp} is a closed subspace of #{X}.}
+
+\p{For #{S \subset X}, write #{S^\perp = \lbrace y : (x, y) = 0 \; \forall x \in S\rbrace }. So #{S^\perp = \bigcap_{x \in S} x^\perp}, also a closed subspace of #{X}.}

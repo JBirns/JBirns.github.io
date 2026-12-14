@@ -1,0 +1,7 @@
+\title{Comparison with measure theory}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Measure theory would give the #{f_n} uniformly bounded on a set of measure #{> 1 - \varepsilon}, for all #{\varepsilon}. This is different.}

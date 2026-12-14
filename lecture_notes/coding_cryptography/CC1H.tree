@@ -1,0 +1,10 @@
+\title{Perfect codes}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{Hamming’s code is (#{e = 1})-error correcting and #{\frac{2^n}{V(n, e)} = \frac{2^7}{V(7, 1)} = \frac{2^7}{1 + 7} = 2^4 = |C|}.}
+\li{The binary repetition code of length #{n} (#{n} odd) is perfect (example sheet 2).}
+}

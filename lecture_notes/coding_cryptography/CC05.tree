@@ -1,0 +1,15 @@
+\title{Binary symmetric and erasure channels}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{binary symmetric channel} (BSC) with \em{error probability} #{p \in (0, 1)} has #{\mathcal{A} = \mathcal{B} = \lbrace 0, 1\rbrace }. The channel matrix is}
+
+##{\begin{pmatrix} 1 - p & p \\ p & 1 - p \end{pmatrix}.}
+
+\p{A symbol is transmitted correctly with probability #{1 - p}. Usually we assume #{p < \frac12} (why? Otherwise interchange #{0} and #{1}).}
+
+\p{The \em{binary erasure channel} (BEC) has #{\mathcal{A} = \lbrace 0, 1\rbrace } and #{\mathcal{B} = \lbrace 0, 1, \ast\rbrace }. The channel matrix is}
+
+##{\begin{pmatrix} 1 - p & 0 & p \\ 0 & 1 - p & p \end{pmatrix}.}

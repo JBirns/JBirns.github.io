@@ -1,0 +1,13 @@
+\title{Feedback shift register}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A (general) \em{feedback shift register} (FSR) is a map #{f : \mathbb{F}_2^d \to \mathbb{F}_2^d} given by}
+
+##{f(x_0, x_1, \dots, x_{d-1}) = (x_1, x_2, \dots, x_{d-1}, C(x_0, \dots, x_{d-1})),}
+
+\p{where #{C : \mathbb{F}_2^d \to \mathbb{F}_2}. We say the register has \em{length} #{d}.}
+
+\p{The \em{stream} associated with an \em{initial fill} #{(y_0, \dots, y_{d-1})} is the sequence #{y_0, y_1, \dots, y_n, \dots} with #{y_n = C(y_{n-d}, y_{n-d+1}, \dots, y_{n-1})} for all #{n \ge d}.}

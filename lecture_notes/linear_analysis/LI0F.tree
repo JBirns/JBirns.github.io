@@ -1,0 +1,7 @@
+\title{Conjugate index}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For #{1 < p < \infty}, the \em{conjugate index} is the #{1 < q < \infty} s.t. #{\frac1p + \frac1q = 1}. E.g. the conjugate index of #{2} is #{2}.}

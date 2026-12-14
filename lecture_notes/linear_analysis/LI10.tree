@@ -1,0 +1,11 @@
+\title{Inequivalent norms}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{C[0, 1]} is complete with #{\Vert \cdot\Vert _\infty} (#{\sup |f|}) and incomplete with #{\Vert \cdot\Vert _1} (#{\int |f|}). Hence these norms are inequivalent.}
+\li{On #{F} (the space of finite sequences), #{\Vert \cdot\Vert _1} and #{\Vert \cdot\Vert _2} are inequivalent: e.g. #{x = (1, 1, \dots, 1, 0, \dots)} (#{n} ones) has #{\Vert x\Vert _1 = n}, #{\Vert x\Vert _2 = \sqrt{n}}.}
+\li{The identity #{T : (C[0, 1], \Vert \cdot\Vert _\infty) \to (C[0, 1], \Vert \cdot\Vert _1)} is a linear bijection and continuous, but #{T^{-1}} is not continuous.}
+}

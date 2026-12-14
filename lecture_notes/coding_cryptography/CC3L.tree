@@ -1,0 +1,30 @@
+\title{Reed–Muller codes of length eight}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{d = 3}, #{X = \mathbb{F}_2^3 = \lbrace p_1, \dots, p_8\rbrace } in binary number order:}
+
+##{\begin{array}{c|cccccccc}
+X & 000 & 001 & 010 & 011 & 100 & 101 & 110 & 111 \\ \hline
+v_0 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\
+v_1 & 1 & 1 & 1 & 1 & 0 & 0 & 0 & 0 \\
+v_2 & 1 & 1 & 0 & 0 & 1 & 1 & 0 & 0 \\
+v_3 & 1 & 0 & 1 & 0 & 1 & 0 & 1 & 0 \\
+v_1 \wedge v_2 & 1 & 1 & 0 & 0 & 0 & 0 & 0 & 0 \\
+v_2 \wedge v_3 & 1 & 0 & 0 & 0 & 1 & 0 & 0 & 0 \\
+v_1 \wedge v_3 & 1 & 0 & 1 & 0 & 0 & 0 & 0 & 0 \\
+v_1 \wedge v_2 \wedge v_3 & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0
+\end{array}}
+
+\p{(So #{v_1 = \mathbf{1}_{H_1}}, etc.)}
+
+\p{\em{Exercises:}}
+
+\ul{
+\li{#{RM(3, 0)} is spanned by #{v_0}: a repetition code of length #{8}.}
+\li{#{RM(3, 1)}, spanned by #{v_0, v_1, v_2, v_3}, is equivalent to the parity check extension of Hamming’s #{(7, 4)}-code.}
+\li{#{RM(3, 2)} is an #{(8, 7)}-code, actually the simple parity check code of length #{8}.}
+\li{#{RM(3, 3) = \mathbb{F}_2^8}, the trivial code.}
+}

@@ -1,0 +1,11 @@
+\title{Zero is an approximate eigenvalue}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be an infinite-dimensional Banach space and #{T \in \mathcal{L}(X)} compact. Then #{0} is an approximate eigenvalue of #{T}.}
+
+\proof{
+\p{#{\dim X = \infty}, so there is #{(x_n)} in #{X} with #{\Vert x_n\Vert  = 1} and #{\Vert x_n - x_m\Vert  \ge 1} for all #{n \ne m}. Then there is a subsequence #{(x_{n_i})} with #{(Tx_{n_i})} convergent. So #{T(x_{n_i} - x_{n_{i+1}}) \to 0}, with #{1 \le \Vert x_{n_i} - x_{n_{i+1}}\Vert  \le 2}. So #{0 \in \sigma_{ap}(T)}.}
+}

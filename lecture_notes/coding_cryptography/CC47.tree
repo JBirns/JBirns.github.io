@@ -1,0 +1,20 @@
+\title{BCH bound}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A BCH code #{C} with design distance #{\delta} has #{d(C) \ge \delta}.}
+
+\proof{
+\p{Consider the #{(\delta - 1) \times n} matrix}
+
+##{H = \begin{pmatrix}
+1 & \alpha & \alpha^2 & \cdots & \alpha^{n-1} \\
+1 & \alpha^2 & \alpha^4 & \cdots & \alpha^{2(n-1)} \\
+\vdots & \vdots & \vdots & & \vdots \\
+1 & \alpha^{\delta - 1} & \alpha^{2(\delta - 1)} & \cdots & \alpha^{(\delta - 1)(n-1)}
+\end{pmatrix}.}
+
+\p{By the Vandermonde result (\ref{CC48}), any #{\delta - 1} columns are linearly independent. But any codeword of #{C} is a dependence relation between the columns of #{H}. Hence any non-zero codeword has weight #{\ge \delta}. Hence #{d(C) \ge \delta}.}
+}

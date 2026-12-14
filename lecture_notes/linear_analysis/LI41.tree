@@ -1,0 +1,11 @@
+\title{Not every matrix gives an operator}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{\em{Warning:} not every matrix corresponds to an operator #{T \in \mathcal{L}(H)}. Even if we insist each column #{C^{(i)} \in \ell_2} with #{\Vert C^{(i)}\Vert  \le 1}, it can still fail, e.g. the matrix whose first row is all #{1}s and whose other entries are all #{0}.}
+
+\p{Indeed, if #{T \in \mathcal{L}(\ell_2)} has this matrix then #{T(e_n) = e_1} for all #{n}. Then #{T(e_1 + \dots + e_n) = ne_1}. But #{\Vert e_1 + \dots + e_n\Vert  = \sqrt n} and #{\Vert ne_1\Vert  = n}, a contradiction since #{T} is bounded.}
+
+\p{We can only say: #{A} corresponds to an operator #{\iff} #{\exists K > 0} s.t. #{\left\Vert  \sum \lambda_i C^{(i)} \right\Vert  \le K\Vert \lambda\Vert _2} for all (finitely supported) #{\lambda \in \ell_2}.}

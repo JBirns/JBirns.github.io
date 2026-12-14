@@ -1,0 +1,7 @@
+\title{Minimum distance}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{minimum distance} of a code is the minimum value of #{d(c_1, c_2)} for #{c_1 \ne c_2} codewords.}

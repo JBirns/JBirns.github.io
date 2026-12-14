@@ -1,0 +1,11 @@
+\title{Hölder’s inequality}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{x \in \ell_p}, #{y \in \ell_q}, where #{1 < p, q < \infty} and #{\frac1p + \frac1q = 1}. Then #{(x_n y_n) \in \ell_1} and #{\Vert (x_n y_n)\Vert _1 \le \Vert x\Vert _p \Vert y\Vert _q}.}
+
+\proof{
+\p{Without loss of generality #{x, y \ne 0}, so by scaling assume #{\Vert x\Vert _p = \Vert y\Vert _q = 1}. By \ref{LI0G}, #{|x_n y_n| \le \frac{|x_n|^p}{p} + \frac{|y_n|^q}{q}}. Summing, #{\sum_1^\infty |x_n y_n| \le \frac1p + \frac1q = 1}.}
+}

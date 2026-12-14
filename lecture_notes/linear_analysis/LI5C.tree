@@ -1,0 +1,13 @@
+\title{Spectral theorem for compact operators}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be Banach and #{T \in \mathcal{L}(X)} compact. Then}
+
+\ol{
+\li{#{\sigma(T)} is finite or #{\sigma(T) = \lbrace \lambda_1, \lambda_2, \dots\rbrace  \cup \lbrace 0\rbrace }, where #{\lambda_n \to 0};}
+\li{#{\lambda \in \sigma(T)}, #{\lambda \ne 0} #{\Rightarrow} #{\lambda} is an eigenvalue of #{T};}
+\li{#{\lambda \in \sigma(T)}, #{\lambda \ne 0} #{\Rightarrow} #{\dim E(\lambda) < \infty}.}
+}

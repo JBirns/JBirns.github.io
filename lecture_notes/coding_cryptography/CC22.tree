@@ -1,0 +1,15 @@
+\title{Upper bound on the information rate}
+\taxon{Proposition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The information rate #{H} of a Bernoulli source #{X_1, X_2, \dots} is at most #{H(X_1)}.}
+
+\proof{
+\p{Apply \ref{CC21} to #{Y_1, Y_2, \dots} and obtain}
+
+##{NH < H(Y_1) + 1 = H(X_1, \dots, X_N) + 1 = \sum_{i=1}^N H(X_i) + 1 = NH(X_1) + 1}
+
+\p{(by \ref{CC0Z}, as the #{X_i} are independent). Hence #{H < H(X_1) + \frac1N}. But #{N \ge 1} is arbitrary, so #{H \le H(X_1)}.}
+}

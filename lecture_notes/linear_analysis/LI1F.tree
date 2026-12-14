@@ -1,0 +1,7 @@
+\title{Compact operator}
+\taxon{Definition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For #{X, Y} normed, a linear #{T : X \to Y} is \em{compact} if #{\overline{T(B_X)}} is compact (where #{B_X = B(X)}). (“#{T} is small”.)}

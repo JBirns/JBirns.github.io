@@ -1,0 +1,12 @@
+\title{Sequence spaces}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{\strong{(5)} #{\ell_1}: #{X = \lbrace x \in S : \sum |x_n| < \infty\rbrace }, #{\Vert x\Vert _1 = \sum |x_n|}. E.g. #{(1, \frac12, \frac13, \dots) \notin \ell_1}, but #{(1, \frac14, \frac19, \dots) \in \ell_1}. Triangle inequality: #{|x_n + y_n| \le |x_n| + |y_n|} for all #{n}, so #{\sum_1^k |x_n + y_n| \le \sum_1^k |x_n| + \sum_1^k |y_n|}; let #{k \to \infty}.}
+\li{\strong{(6)} For #{1 \le p < \infty}, #{\ell_p}: #{X = \lbrace x \in S : \sum |x_n|^p < \infty\rbrace }, #{\Vert x\Vert _p = \left( \sum |x_n|^p \right)^{1/p}}. The triangle inequality is by Minkowski.}
+\li{\strong{(7)} #{\ell_\infty}: #{X = \lbrace x \in S : x \text{ bounded}\rbrace }, #{\Vert x\Vert _\infty = \sup |x_n|}.}
+\li{\strong{(8)} #{c_0}: #{X = \lbrace x \in S : x_n \to 0\rbrace }, #{\Vert x\Vert _\infty} as before.}
+}

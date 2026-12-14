@@ -1,0 +1,7 @@
+\title{Rank of a linear code}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{rank} of #{C} is its dimension as an #{\mathbb{F}_2}-vector subspace. A linear code of length #{n} and rank #{k} is an \em{#{(n, k)}-code}. If the minimum distance is #{d}, it is an \em{#{(n, k, d)}-code}.}

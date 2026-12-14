@@ -1,0 +1,11 @@
+\title{Infinite-dimensional unit balls are not compact}
+\taxon{Corollary}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be an infinite-dimensional normed space. Then #{B(X)} is not compact.}
+
+\proof{
+\p{We find #{x_1, x_2, \dots \in B(X)} with #{\Vert x_n - x_m\Vert  \ge 1} for all #{n \ne m}. Having chosen #{x_1, \dots, x_n} inductively, put #{Y = \langle x_1, \dots, x_n \rangle} (closed by \ref{LI18}) and #{X' = \langle x_1, x_2, \dots, x_n, x \rangle} for some #{x \notin Y}. By Riesz (2) applied in #{X'}, #{\exists x_{n+1} \in X'} of norm #{1} with #{d(x_{n+1}, Y) \ge 1}. Then #{(x_n)} has no convergent subsequence.}
+}

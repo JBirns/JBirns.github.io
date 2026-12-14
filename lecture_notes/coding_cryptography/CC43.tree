@@ -1,0 +1,7 @@
+\title{Existence and uniqueness of finite fields}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{q = p^\alpha} is a prime power, #{\alpha \ge 1}. Then there exists a field #{\mathbb{F}_q} of order #{q}, and it is unique up to isomorphism. [Warning: #{\mathbb{F}_q \not\cong \mathbb{Z}/q\mathbb{Z}} if #{\alpha > 1}.]}

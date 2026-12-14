@@ -1,0 +1,7 @@
+\title{Eigenvectors of Hermitian operators are orthogonal}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Here eigenvectors for distinct eigenvalues (#{T} Hermitian) are orthogonal. Indeed, let #{\lambda \ne \mu} be eigenvalues, with eigenvectors #{x, y} respectively. Then #{(Tx, y) = (\lambda x, y) = \lambda(x, y)} and #{(x, Ty) = (x, \mu y) = \overline{\mu}(x, y) = \mu(x, y)}. So #{\lambda(x, y) = \mu(x, y)} #{\Rightarrow} #{(x, y) = 0}.}

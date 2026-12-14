@@ -1,0 +1,16 @@
+\title{Shamir’s padlock example}
+\taxon{Example}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\mathcal{A} = \mathbb{F}_p}.}
+
+\ul{
+\li{Alice chooses #{a \in \mathbb{Z}_{p-1}} (coprime to #{p - 1}), and finds #{a'} s.t. #{aa' \equiv 1 \pmod{p - 1}}.}
+\li{Bob chooses #{b \in \mathbb{Z}_{p-1}} (coprime to #{p - 1}), and finds #{b'} s.t. #{bb' \equiv 1 \pmod{p - 1}}.}
+\li{\p{Message #{m \in \mathbb{F}_p}:}
+##{m \overset{A}{\longmapsto} c \equiv m^a \overset{B}{\longmapsto} d \equiv c^b \overset{A}{\longmapsto} e \equiv d^{a'} \overset{B}{\longmapsto} e^{b'} \pmod p.}}
+}
+
+\p{By FLT, #{e^{b'} \equiv d^{a'b'} \equiv c^{ba'b'} \equiv c^{a'} \equiv m^{aa'} \equiv m \pmod p}.}

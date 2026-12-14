@@ -1,0 +1,17 @@
+\title{Chain rule for entropy}
+\taxon{Lemma}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{H(X, Y) = H(X \mid Y) + H(Y)}.}
+
+\proof{
+##{\begin{aligned}
+H(X \mid Y) &= -\sum_{y \in \mathcal{B}} \sum_{x \in \mathcal{A}} \mathbb{P}(X = x \mid Y = y) \mathbb{P}(Y = y) \log \mathbb{P}(X = x \mid Y = y) \\
+&= -\sum_{y \in \mathcal{B}} \sum_{x \in \mathcal{A}} \mathbb{P}(X = x, Y = y) \log\left( \frac{\mathbb{P}(X = x, Y = y)}{\mathbb{P}(Y = y)} \right) \\
+&= -\sum_{y \in \mathcal{B}} \sum_{x \in \mathcal{A}} \mathbb{P}(X = x, Y = y) \left[ \log \mathbb{P}(X = x, Y = y) - \log \mathbb{P}(Y = y) \right] \\
+&= -\sum_{y \in \mathcal{B}} \sum_{x \in \mathcal{A}} \mathbb{P}(X = x, Y = y) \log \mathbb{P}(X = x, Y = y) + \sum_{y \in \mathcal{B}} \mathbb{P}(Y = y) \log \mathbb{P}(Y = y) \\
+&= H(X, Y) - H(Y).
+\end{aligned}}
+}

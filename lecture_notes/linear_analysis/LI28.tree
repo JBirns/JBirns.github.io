@@ -1,0 +1,15 @@
+\title{Closed graph theorem}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X, Y} be Banach and #{T : X \to Y} linear. Then #{T} is continuous #{\iff} #{T} has a closed graph.}
+
+\proof{
+\p{(#{\Rightarrow}) Trivial.}
+
+\p{(#{\Leftarrow}) Give #{X \times Y} the #{1}-norm: #{\Vert (x, y)\Vert  = \Vert x\Vert _X + \Vert y\Vert _Y}. Then #{X \times Y} is Banach, and #{\operatorname{Graph}(T)} is closed, so #{\operatorname{Graph}(T)} is Banach.}
+
+\p{We have #{S : X \to \operatorname{Graph}(T)}, #{x \mapsto (x, T(x))}. We want #{S} continuous (since then #{x \mapsto T(x)} is continuous). Now, #{S} is linear and bijective, and #{S^{-1}} is continuous since #{\Vert x\Vert _X \le \Vert x\Vert _X + \Vert T(x)\Vert _Y}. Hence by the inversion theorem (applied to #{S^{-1}}), #{S} is continuous.}
+}

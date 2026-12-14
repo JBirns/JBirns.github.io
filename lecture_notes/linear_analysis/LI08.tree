@@ -1,0 +1,7 @@
+\title{The p-norm on Euclidean space}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For #{1 \le p < \infty}, #{\ell_p^n}: #{X = \mathbb{R}^n}, with norm #{\Vert x\Vert _p = \left( \sum |x_i|^p \right)^{1/p}}. (The triangle inequality is “Minkowski’s inequality”.)}

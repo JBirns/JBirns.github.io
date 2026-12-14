@@ -1,0 +1,9 @@
+\title{Asymptotic equipartition property}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A source #{X_1, X_2, \dots} satisfies the \em{asymptotic equipartition property} (AEP) for a constant #{H \ge 0} if}
+
+##{-\frac1n \log p(X_1, \dots, X_n) \xrightarrow{\mathbb{P}} H \quad \text{as } n \to \infty.}

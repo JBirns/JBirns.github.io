@@ -1,0 +1,137 @@
+\title{The Baire category theorem and its applications}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Moral: “complete spaces are \em{very} nice”.}
+
+\p{Looking at dense open sets, e.g. in #{\mathbb{R}}: #{\mathbb{R} \setminus \lbrace 0\rbrace }, or #{\mathbb{R} \setminus \lbrace 1, \frac12, \frac13, \frac14, \dots, 0\rbrace }.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-0.5,0) -- (4.5,0); \node[right] at (4.5,0) {$\mathbb{R}$};
+\foreach \x in {4,2,1.333,1,0.8,0.667} \draw[fill=white] (\x,0) circle (0.05);
+\draw[fill=white] (0,0) circle (0.05); \node[below] at (0,-0.05) {$0$}; \node[below] at (4,-0.05) {$1$};
+\end{tikzpicture}}
+
+\transclude{LI1R}
+
+\transclude{LI1S}
+
+\p{Note: #{O} is dense open #{\iff} #{O^c} is closed and contains no open ball (#{O^c} has empty interior).}
+
+\transclude{LI1T}
+
+\transclude{LI1U}
+
+\transclude{LI1V}
+
+\transclude{LI1W}
+
+\transclude{LI1X}
+
+\p{So Theorem #{1''} says: if #{X} is complete, then #{X} is not meagre in #{X}. So think of “meagre” as “small”.}
+
+\transclude{LI1Y}
+
+\p{A typical “anti-pathology” application:}
+
+\transclude{LI1Z}
+
+\transclude{LI20}
+
+\transclude{LI21}
+
+\p{(“Pointwise bounded #{\Rightarrow} uniformly bounded”.)}
+
+\p{We know that #{T_n \to T} pointwise #{\not\Rightarrow} #{T_n \to T} in norm (e.g. #{T_n \in \ell_1^*} given by #{T_n(x) = x_n}; then #{T_n x \to 0} for all #{x} but #{T_n \not\to 0} as #{\Vert T_n\Vert  = 1} for all #{n}). Also on #{[0, 1]} a pointwise limit of continuous functions need not be continuous (e.g. approach a step function).}
+
+\transclude{LI22}
+
+\p{\strong{The open mapping theorem}}
+
+\p{Recall that the open mapping lemma says: for #{T \in \mathcal{L}(X, Y)} with #{X} Banach, #{\overline{T(B_X)} \supset B_Y} #{\Rightarrow} #{T} is an open mapping, i.e. #{\exists k} s.t. #{\forall y \in Y}, #{\exists x \in X} with #{Tx = y} and #{\Vert x\Vert  \le k\Vert y\Vert }.}
+
+\transclude{LI23}
+
+\transclude{LI24}
+
+\transclude{LI25}
+
+\transclude{LI26}
+
+\transclude{LI27}
+
+\p{\strong{The closed graph theorem}}
+
+\p{For #{X, Y} metric and #{f : X \to Y}, the \em{graph} of #{f} is}
+
+##{\operatorname{Graph}(f) = \lbrace (x, y) \in X \times Y : y = f(x)\rbrace .}
+
+\p{If #{f} is continuous, then certainly #{\operatorname{Graph}(f)} is closed. Indeed, suppose #{(x_n, f(x_n)) \to (x, y)}, some #{(x, y) \in X \times Y}. Then #{x_n \to x} and #{f(x_n) \to y}. But #{f} is continuous so #{f(x_n) \to f(x)}, thus #{y = f(x)}, i.e. #{(x, y) \in \operatorname{Graph}(f)}.}
+
+\p{The converse is false, e.g. #{f : \mathbb{R} \to \mathbb{R}},}
+
+##{x \mapsto \begin{cases} 1/x, & x \ne 0, \\ 0, & x = 0. \end{cases}}
+
+\p{But…}
+
+\transclude{LI28}
+
+\p{For linear #{T : X \to Y}:}
+
+##{\begin{aligned}
+T \text{ has closed graph} &\iff \text{if } (x_n, T(x_n)) \to (x, y), \text{ then } y = Tx \\
+&\iff \text{if } x_n \to x \text{ and } Tx_n \to y \text{ then } y = Tx \\
+&\iff \text{if } x_n \to 0 \text{ and } Tx_n \to y \text{ then } y = 0.
+\end{aligned}}
+
+\p{So, usually to show #{T} continuous we show #{x_n \to 0 \Rightarrow Tx_n \to 0}. But the CGT says that to show #{T} is continuous, it is enough to show #{x_n \to 0}, #{Tx_n \to y} #{\Rightarrow} #{y = 0}.}
+
+\transclude{LI29}
+
+\p{\strong{A continuous nowhere differentiable function}}
+
+\p{A typical “counterexample” application of Baire: existence of a continuous nowhere differentiable function.}
+
+\p{Suppose #{f \in C[0, 1]} is differentiable at #{x}. Then #{\frac{f(x + t) - f(x)}{t}} tends to a limit as #{t \to 0}. So #{\frac{f(x + t) - f(x)}{t}} is bounded (over all #{t \ne 0}, #{x + t \in [0, 1]}), so #{\left| \frac{f(x + t) - f(x)}{t} \right| \le n} for all #{t \ne 0}, #{x + t \in [0, 1]}, for some #{n}.}
+
+\p{Let #{E_n} be the set of all functions #{f} in #{C[0, 1]} s.t. #{\exists x \in [0, 1]} s.t.}
+
+##{\left| \frac{f(x + t) - f(x)}{t} \right| \le n \quad \forall t : t \ne 0, \; x + t \in [0, 1].}
+
+\p{Note: #{f} differentiable at some #{x} #{\Rightarrow} #{f \in E_n} for some #{n}. We’ll show each #{E_n} is closed and nowhere dense. Then we are done, as #{\bigcup_{n=1}^\infty E_n \ne C[0, 1]} by Baire (so the functions differentiable anywhere form a small, i.e. meagre, set).}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (0,0) -- (3.2,0); \draw[->] (0,0) -- (0,1.6);
+\draw[thick, domain=0:3, samples=60] plot (\x, {0.7+0.3*sin(150*\x)+0.1*\x});
+\draw[red, domain=0:3, samples=60] plot (\x, {0.75+0.3*sin(150*\x)+0.1*\x+0.06*sin(800*\x)});
+\node[right] at (3,1.0) {$f$}; \node[right, red] at (3,1.35) {$f_i$};
+\end{tikzpicture}}
+
+\p{\em{#{E_n} closed:} suppose #{f_1, f_2, \dots \in E_n} with #{f_i \to f} uniformly. For each #{i}, we have #{x_i \in [0, 1]} s.t.}
+
+##{\left| \frac{f_i(x_i + t) - f_i(x_i)}{t} \right| \le n \quad \forall t : t \ne 0, \; x_i + t \in [0, 1].}
+
+\p{Without loss of generality (passing to a subsequence) #{x_i \to x} for some #{x \in [0, 1]}. Now for each #{t} (with #{x + t \in (0, 1)}) we have #{f_i(x_i + t) - f_i(x_i) \to f(x + t) - f(x)}, because}
+
+##{f_i(x_i) - f(x) = \underbrace{f_i(x_i) - f(x_i)}_{\to 0} + \underbrace{f(x_i) - f(x)}_{\to 0}}
+
+\p{(and similarly at #{x_i + t}). So #{\left| \frac{f(x + t) - f(x)}{t} \right| \le n} for all #{t} s.t. #{t \ne 0}, #{t + x \in (0, 1)}, and hence by continuity for all #{t \ne 0} with #{x + t \in [0, 1]}. So #{f \in E_n}.}
+
+\p{\em{#{E_n} nowhere dense:} we’ll show that for all #{f \in C[0, 1]} and #{\varepsilon > 0}, #{\exists g} with #{\Vert g\Vert  \le 4\varepsilon} s.t. #{f + g \notin E_n}. Then no ball #{B(f, 5\varepsilon)} is contained in #{E_n}, which (as #{E_n} is closed) shows #{E_n} is nowhere dense.}
+
+\p{We have #{f} uniformly continuous, so #{\exists \delta > 0} s.t. #{|x - y| < \delta \Rightarrow |f(x) - f(y)| < \varepsilon}. Look at #{f + g} where #{g} is a sawtooth function of height #{4\varepsilon} and period #{w}, where we choose #{w < \delta}, #{w < \frac{\varepsilon}{n}}:}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[xscale=0.5, yscale=0.6]
+\draw (0, 0) -- (0, 1) -- (1, 0) -- (2, 1) -- (3, 0) -- (4, 1) -- (5, 0) -- (6, 1) -- (7, 0) -- (8, 1);
+\draw[<->] (8.6, 0) -- (8.6, 1);
+\node[right] at (8.7, 0.5) {$4\varepsilon$};
+\draw[<->] (2, -0.4) -- (4, -0.4);
+\node[below] at (3, -0.4) {$w$};
+\end{tikzpicture}}
+
+\p{So for all #{x} there is #{y} s.t. #{|x - y| < \delta}, #{|x - y| \le w} and #{|g(x) - g(y)| \ge 2\varepsilon}, whence #{|(f + g)(x) - (f + g)(y)| > \varepsilon}. So}
+
+##{\left| \frac{(f + g)(y) - (f + g)(x)}{y - x} \right| > \frac{\varepsilon}{w} > n.}
+
+\p{\em{Or, directly:} let #{f} be a sum of sawtooth functions, the #{n}th of height #{\varepsilon_n} and period #{\delta_n}, where #{\delta_n \to 0}, #{\varepsilon_n \to 0} (fast), #{\sum \varepsilon_n < \infty} and #{\frac{\varepsilon_n}{\delta_n} \to \infty} (fast).}

@@ -1,0 +1,33 @@
+\title{Non-emptiness of the spectrum}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{H} be a (non-zero) Hilbert space and #{T \in \mathcal{L}(H)}. Then #{\sigma(T) \ne \emptyset}.}
+
+\proof{
+\p{Suppose #{\sigma(T) = \emptyset}. So #{R(\lambda) = (T - \lambda I)^{-1}} is defined for all #{\lambda \in \mathbb{C}}, and continuous. Also #{\Vert R(\lambda)\Vert  \to 0} as #{|\lambda| \to \infty}, since #{R(\lambda) = -\sum_{n=0}^\infty \frac{T^n}{\lambda^{n+1}}} for all #{\lambda} with #{|\lambda| > \Vert T\Vert } (or directly).}
+
+\p{For #{\lambda, \mu \in \mathbb{C}}:}
+
+##{\begin{aligned}
+R(\lambda) - R(\mu) &= (T - \lambda)^{-1} - (T - \mu)^{-1} \\
+&= (T - \lambda)^{-1} \left( (T - \mu) - (T - \lambda) \right) (T - \mu)^{-1} \\
+&= (\lambda - \mu) R(\lambda) R(\mu).
+\end{aligned}}
+
+\p{So}
+
+##{\frac{R(\lambda) - R(\mu)}{\lambda - \mu} = R(\lambda) R(\mu) \to R(\lambda)^2 \quad \text{as } \mu \to \lambda}
+
+\p{(as #{R} is continuous). (This looks good in a Liouville-ish way.)}
+
+\p{For #{x, y \in H}, define #{f : \mathbb{C} \to \mathbb{C}}, #{\lambda \mapsto (R(\lambda)x, y)}. Then #{f(\lambda) \to 0} as #{|\lambda| \to \infty} (as #{|f(\lambda)| \le \Vert R(\lambda)\Vert  \Vert x\Vert  \Vert y\Vert } and #{\Vert R(\lambda)\Vert  \to 0}). Also}
+
+##{\frac{f(\lambda) - f(\mu)}{\lambda - \mu} = \frac{(R(\lambda)x, y) - (R(\mu)x, y)}{\lambda - \mu} = (R(\lambda)R(\mu)x, y) \to (R(\lambda)^2 x, y) \quad \text{as } \mu \to \lambda.}
+
+\p{So #{f} is analytic, defined on #{\mathbb{C}}, and #{\to 0} as #{|\lambda| \to \infty}, whence #{f \equiv 0} by Liouville’s theorem.}
+
+\p{Thus #{(R(\lambda)x, y) = 0} for all #{x, y}. So #{R(\lambda)x = 0} for all #{x}, so #{R(\lambda) = 0}, a contradiction as #{R(\lambda)} is invertible (and #{H \ne \lbrace 0\rbrace }).}
+}

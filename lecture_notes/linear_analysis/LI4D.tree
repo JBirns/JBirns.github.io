@@ -1,0 +1,11 @@
+\title{Perturbations of the identity}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a Banach space and #{T \in \mathcal{L}(X)} with #{\Vert T\Vert  < 1}. Then #{I - T} is invertible, with #{(I - T)^{-1} = \sum_{n=0}^\infty T^n}.}
+
+\proof{
+\p{We have #{(I - T) \sum_{n=0}^k T^n = I - T^{k+1}}. So #{(I - T) \sum_{n=0}^\infty T^n = I} (as #{\Vert T^{k+1}\Vert  \le \Vert T\Vert ^{k+1} \to 0}). And #{\left( \sum_{n=0}^k T^n \right) (I - T) = I - T^{k+1}} as well.}
+}

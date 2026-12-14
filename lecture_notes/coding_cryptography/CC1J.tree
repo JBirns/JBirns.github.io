@@ -1,0 +1,7 @@
+\title{Maximum size of a code}
+\taxon{Definition}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{A(n, d) = \max\lbrace m : \exists \text{ an } [n, m, d]\text{-code}\rbrace }.}

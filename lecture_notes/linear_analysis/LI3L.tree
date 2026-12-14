@@ -1,0 +1,12 @@
+\title{Examples of orthonormal sequences}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{In #{\ell_2}: #{e_1, e_2, \dots} is an ONB.}
+\li{In #{\ell_2}: #{(e_{2n})_{n=1}^\infty} is an ONS but not an ONB.}
+\li{\p{In #{C_{\mathbb{C}}[0, 2\pi]} with #{(f, g) = \frac{1}{2\pi} \int_0^{2\pi} f\overline{g}}: the functions #{(\theta \mapsto e^{in\theta})_{n=-\infty}^\infty} (“the trigonometric polynomials”) form an ONB.}
+\p{Indeed, they have dense linear span in #{(\lbrace f \in C_{\mathbb{C}}[0, 2\pi] : f(0) = f(2\pi)\rbrace , \Vert \cdot\Vert _\infty)} (by Stone–Weierstrass), so they have dense linear span in #{(\lbrace f \in C_{\mathbb{C}}[0, 2\pi] : f(0) = f(2\pi)\rbrace , \Vert \cdot\Vert _2)}, and so dense linear span in #{C_{\mathbb{C}}[0, 2\pi]} (which is the #{\Vert \cdot\Vert _2}-closure of that subspace).}}
+}

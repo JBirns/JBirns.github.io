@@ -1,0 +1,7 @@
+\title{Weak law of large numbers}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1, X_2, \dots} be IID real-valued random variables with finite #{\mathbb{E} X}. Then the average #{\frac1n \sum_{i=1}^n X_i \xrightarrow{\mathbb{P}} \mathbb{E} X} as #{n \to \infty}.}

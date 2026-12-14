@@ -1,0 +1,159 @@
+\title{Spaces of continuous functions}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We study #{C(K)}, for #{K} compact Hausdorff. These are not all given by a metric. (In a metric space, every #{x} has a countable base of neighbourhoods.)}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\fill (0,0) circle (0.04) node[right] {$x$};
+\foreach \r in {0.3,0.55,0.8} \draw (0,0) circle (\r);
+\end{tikzpicture}}
+
+\p{We’ll look at:}
+
+\ol{
+\li{existence of continuous functions, e.g. does there exist a non-constant #{f \in C(K)}?}
+\li{which subsets of #{C(K)} are compact?}
+\li{which subspaces of #{C(K)} are dense?}
+}
+
+\p{A good example is #{C[0, 1]}. (1) is trivial for #{C[0, 1]}, and some results are easy if #{K} is a metric space.}
+
+\p{\strong{Existence of continuous functions}}
+
+\p{If #{X} is metric, there are many continuous functions to #{\mathbb{R}}, e.g. #{x \mapsto d(x, x_0)} (#{x_0} fixed), or #{x \mapsto d(x, A)} where #{A \subset X} is closed.}
+
+\p{What if our space #{K} is compact Hausdorff?}
+
+\transclude{LI2B}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) ellipse (2.2 and 1.4); \node at (1.9,1.3) {$X$};
+\draw (-0.9,0.1) circle (0.45); \node at (-0.9,0.1) {$A$};
+\draw (0.9,-0.1) circle (0.45); \node at (0.9,-0.1) {$B$};
+\draw[dashed] (-0.9,0.1) circle (0.75); \node at (-0.9,-0.85) {$U$};
+\draw[dashed] (0.9,-0.1) circle (0.75); \node at (0.9,-1.05) {$V$};
+\end{tikzpicture}}
+
+\p{E.g. any metric space is normal: let #{U = \lbrace x : d(x, A) < d(x, B)\rbrace }, #{V = \lbrace x : d(x, B) < d(x, A)\rbrace }.}
+
+\transclude{LI2C}
+
+\transclude{LI2D}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) circle (0.4); \node at (0,0) {$A$};
+\draw[dashed] (0,0) circle (0.75); \node at (0.55,0.75) {$U$};
+\draw[dashed] (0,0) circle (1.1); \node at (1.0,1.0) {$V$};
+\end{tikzpicture}}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) ellipse (2 and 1.2); \node at (1.9,1.1) {$X$};
+\draw (-0.8,0) circle (0.45); \node at (-0.8,0) {$A$}; \node at (-0.8,-0.65) {$f = 0$};
+\draw (0.8,0) circle (0.45); \node at (0.8,0) {$B$}; \node at (0.8,-0.65) {$f = 1$};
+\end{tikzpicture}}
+
+\p{We’d like to know: for all disjoint closed sets #{A, B} in #{X}, does there exist a continuous #{f : X \to \mathbb{R}} s.t. #{f|_A = 0}, #{f|_B = 1}?}
+
+\p{This is a stronger separation property than “normal”, i.e. it implies normal: given such an #{f}, put #{U = \lbrace x \in X : f(x) < \frac12\rbrace }, #{V = \lbrace x \in X : f(x) > \frac12\rbrace }.}
+
+\p{It is certainly true if #{X} is metric: let #{f(x) = \frac{d(x, A)}{d(x, A) + d(x, B)}}.}
+
+\transclude{LI2E}
+
+\transclude{LI2F}
+
+\transclude{LI2G}
+
+\transclude{LI2H}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\begin{scope}
+\draw (0,0) ellipse (1.6 and 1); \node at (1.5,0.95) {$X$};
+\draw (-0.6,0) circle (0.35); \node at (-0.6,0) {$0$};
+\draw (0.6,0) circle (0.35); \node at (0.6,0) {$1$};
+\end{scope}
+\draw[->] (2,0) -- node[above] {\small more generally} (3.6,0);
+\begin{scope}[xshift=5.4cm]
+\draw (0,0) ellipse (1.6 and 1); \node at (1.5,0.95) {$X$};
+\draw (0,0) circle (0.55); \node at (0,0) {$f$}; \node at (0,-0.75) {$Y$};
+\end{scope}
+\end{tikzpicture}}
+
+\transclude{LI2I}
+
+\transclude{LI2J}
+
+\p{\strong{Compactness in C(K)}}
+
+\p{We know that #{S \subset C(K)} closed and bounded does not necessarily mean that #{S} is compact (e.g. in #{C[0, 1]}, a sequence of functions bounded by #{1} but forming ever thinner spikes is bounded but has no convergent subsequence).}
+
+\p{Question: what else do we need to ensure compactness?}
+
+\transclude{LI2K}
+
+\transclude{LI2L}
+
+\transclude{LI2M}
+
+\transclude{LI2N}
+
+\p{Arzelà–Ascoli is often useful in showing that operators to #{C(K)} are compact.}
+
+\transclude{LI2O}
+
+\p{\strong{Density in C(K)}}
+
+\transclude{LI2P}
+
+\transclude{LI2Q}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (0,0) ellipse (1.4 and 0.9); \node at (1.35,0.8) {$K$};
+\fill (-0.4,0.3) circle (0.04) node[right] {$x$};
+\fill (0.5,-0.2) circle (0.04) node[right] {$y$};
+\end{tikzpicture}}
+
+\p{Aim: under some very mild conditions, subalgebras are dense.}
+
+\transclude{LI2R}
+
+\p{Note that #{f \vee g, f \wedge g \in C(K)}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (0,0) -- (4,0); \draw[->] (0,0) -- (0,2);
+\draw[thick, domain=0:3.6, samples=60] plot (\x, {1+0.5*sin(100*\x)}); \node[right] at (3.6,{1+0.5*sin(360)}) {$f$};
+\draw[thick, dashed, domain=0:3.6, samples=60] plot (\x, {0.6+0.2*\x}); \node[right] at (3.6,1.32) {$g$};
+\draw[red, very thick, domain=0:3.6, samples=120] plot (\x, {max(1+0.5*sin(100*\x),0.6+0.2*\x)});
+\node[red] at (1.0,1.9) {$f \vee g$};
+\end{tikzpicture}}
+
+\transclude{LI2S}
+
+\transclude{LI2T}
+
+\transclude{LI2U}
+
+\transclude{LI2V}
+
+\p{Note: without loss of generality the polynomial approximating #{|x|} has no constant term. Suppose #{||x| - P(x)| < \varepsilon} for all #{x \in [-1, 1]}. Then #{|P(0)| < \varepsilon}, so put #{Q(x) = P(x) - P(0)}, and we have #{||x| - Q(x)| < 2\varepsilon}.}
+
+\transclude{LI2W}
+
+\transclude{LI2X}
+
+\transclude{LI2Y}
+
+\transclude{LI2Z}
+
+\transclude{LI30}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw[->] (-1.6,0) -- (1.6,0); \draw[->] (0,-1.4) -- (0,1.4);
+\draw (0,0) circle (1); \node at (1.1,1.0) {$\Delta$}; \node at (1.6,1.3) {$\mathbb{C}$};
+\end{tikzpicture}}
+
+\transclude{LI31}
+
+\transclude{LI32}

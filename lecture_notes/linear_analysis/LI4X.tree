@@ -1,0 +1,11 @@
+\title{Spectrum of the adjoint}
+\taxon{Proposition}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{H} be Hilbert and #{T \in \mathcal{L}(H)}. Then #{\sigma(T^*) = \overline{\sigma(T)} = \lbrace \overline{\lambda} : \lambda \in \sigma(T)\rbrace }.}
+
+\proof{
+\p{We have #{T} invertible #{\iff} #{T^*} invertible. Indeed, #{ST = TS = I} #{\Rightarrow} #{T^*S^* = S^*T^* = I} (and conversely, as #{(T^*)^* = T}). So for all #{\lambda \in \mathbb{C}}: #{T - \lambda I} invertible #{\iff} #{(T - \lambda I)^* = T^* - \overline{\lambda} I} invertible.}
+}

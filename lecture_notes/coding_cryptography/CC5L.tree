@@ -1,0 +1,22 @@
+\title{Bit commitment}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{A} sends a message to #{B} s.t.}
+
+\ul{
+\li{#{B} cannot read the message until Alice sends more information;}
+\li{#{B} can be sure that #{A} cannot change the message.}
+}
+
+\p{Examples: coin tossing when #{A} and #{B} are in different rooms; multiparty voting.}
+
+\p{Two solutions:}
+
+\ol{
+\li{Using any public key cryptosystem, e.g. RSA: #{B} cannot read the message until #{A} sends the private key.}
+\li{\p{Using coding theory: #{A} and #{B} are connected by a noisy channel, a BSC with error probability #{p}, and by a clear channel. #{B} chooses a linear code #{C} of length #{n}, with suitable minimum weight #{d}. #{A} chooses a linear map #{\phi : C \to \mathbb{F}_2}. To send #{m \in \lbrace 0, 1\rbrace }, #{A} chooses #{c \in C} s.t. #{\phi(c) = m} and sends #{c} to #{B} via the BSC. #{B} receives #{r = c + e}, with #{d(r, c) = w(e) \approx np}. Assume the variance of the BSC is small. Later #{A} sends #{c} via the clear channel and #{B} checks #{d(r, c) \approx np}.}
+\p{Why can #{B} not read #{m}? #{C} is chosen s.t. #{d \ll np}.}
+\p{Why can’t #{A} change her choice? She wants to substitute #{c' \in C} for #{c}. She knows #{d(r, c) \approx np} but not #{r}. The only safe option is to choose #{c'} close to #{c} s.t. #{d(r, c') \approx np}. But #{d} is large enough as #{c' \in C}. So #{c' = c} is then forced.}}
+}

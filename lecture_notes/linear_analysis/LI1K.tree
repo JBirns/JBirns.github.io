@@ -1,0 +1,13 @@
+\title{A compact operator not of finite rank}
+\taxon{Example}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X = \ell_p} (#{1 \le p \le \infty}), and let #{P_n} be the projection onto the #{n}th coordinate: #{P_n(x) = (0, 0, \dots, 0, x_n, 0, \dots)}. Then #{P_n} is of finite rank, so compact, and #{\Vert P_n\Vert  = 1}.}
+
+\p{Let #{P = \sum_{n=1}^\infty \frac{1}{n^2} P_n} (this converges as the partial sums are Cauchy, or because absolutely convergent series converge in a Banach space, by example sheet 1). So}
+
+##{Px = \left( x_1, \frac{x_2}{4}, \frac{x_3}{9}, \dots \right).}
+
+\p{So #{P} is a compact operator (a limit of finite-rank operators, but not of finite rank).}

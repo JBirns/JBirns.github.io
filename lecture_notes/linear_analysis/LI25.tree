@@ -1,0 +1,7 @@
+\title{First isomorphism theorem for Banach spaces}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{X, Y} are Banach and #{T \in \mathcal{L}(X, Y)} is surjective, then the inversion theorem tells us that #{\tilde{T} : X/\ker T \to Y} is an isomorphism.}

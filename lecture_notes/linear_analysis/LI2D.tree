@@ -1,0 +1,7 @@
+\title{Normality via closures}
+\taxon{Remark}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{X} is normal #{\iff} for all closed #{A} and open #{V \supset A}, #{\exists} open #{U} with #{A \subset U}, #{\overline{U} \subset V} (by taking complements).}

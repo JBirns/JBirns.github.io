@@ -1,0 +1,40 @@
+\title{Urysohn’s lemma}
+\taxon{Theorem}
+\date{2023-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be normal and #{A, B} disjoint closed subsets of #{X}. Then there is a continuous #{f : X \to \mathbb{R}} s.t. #{f|_A = 0} and #{f|_B = 1}.}
+
+\proof{
+\p{Let #{V = B^c}. We have #{A} closed and #{A \subset V} open. So there is an open #{O_{1/2}} with #{A \subset O_{1/2}} and #{\overline{O_{1/2}} \subset V}.}
+
+\p{We have #{\overline{O_{1/2}}} closed and #{\subset V}. So there is an open #{O_{3/4}} with #{\overline{O_{1/2}} \subset O_{3/4}} and #{\overline{O_{3/4}} \subset V}; and, since #{A \subset O_{1/2}}, there is an open #{O_{1/4}} with #{A \subset O_{1/4}} and #{\overline{O_{1/4}} \subset O_{1/2}}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}
+\draw (-3,-1.8) rectangle (3,1.8); \node at (2.7,1.5) {$X$};
+\draw[dashed] (0,0) ellipse (2.6 and 1.5); \node at (2.45,0) {$V$};
+\draw (0,0) circle (0.3); \node at (0,0) {$A$};
+\draw[dashed] (0,0) ellipse (0.7 and 0.5); \node[fill=white, inner sep=1pt] at (0,0.5) {\scriptsize $O_{1/4}$};
+\draw[dashed] (0,0) ellipse (1.25 and 0.85); \node[fill=white, inner sep=1pt] at (0,0.85) {\scriptsize $O_{1/2}$};
+\draw[dashed] (0,0) ellipse (1.9 and 1.2); \node[fill=white, inner sep=1pt] at (0,1.2) {\scriptsize $O_{3/4}$};
+\end{tikzpicture}}
+
+\p{Keep going: we obtain open sets #{O_q}, for each dyadic #{q \in (0, 1)} (i.e. #{q = M/2^n}, some #{M, n \in \mathbb{Z}}), s.t. #{\overline{O_q} \subset O_r} for all #{q < r}, and #{A \subset O_q}, #{\overline{O_q} \subset V} for all #{q}. Also, let #{O_1 = X}.}
+
+\p{Define #{f : X \to \mathbb{R}} by #{f(x) = \inf\lbrace q : x \in O_q\rbrace }. So #{f = 0} on #{A} and #{f = 1} on #{B}.}
+
+\p{To show #{f} is continuous, it is enough to show #{\lbrace x : f(x) < a\rbrace } and #{\lbrace x : f(x) > a\rbrace } are open for all #{a}, because then the inverse image of any #{(a, b)} is open (an intersection of two open sets), whence the inverse image of any open set is open.}
+
+\p{\em{#{\lbrace x : f(x) < a\rbrace } open:} #{f(x) < a \iff x \in O_q} for some #{q < a \iff x \in \bigcup_{q < a} O_q}.}
+
+\p{\em{#{\lbrace x : f(x) > a\rbrace } open:}}
+
+##{\begin{aligned}
+f(x) > a &\iff \exists q > a \text{ with } x \notin O_q \\
+&\iff \exists r > a \text{ with } x \notin \overline{O_r} \\
+&\iff x \in \bigcup_{r > a} \left( \overline{O_r} \right)^c,
+\end{aligned}}
+
+\p{a union of open sets.}
+}

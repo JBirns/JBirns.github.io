@@ -1,0 +1,7 @@
+\title{The multiplicative group is cyclic}
+\taxon{Theorem}
+\date{2024-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The multiplicative group #{\mathbb{F}_q^\times = \mathbb{F}_q \setminus \lbrace 0\rbrace } is cyclic, i.e. there is #{\beta \in \mathbb{F}_q} s.t. #{\mathbb{F}_q^\times = \langle \beta \rangle \cong C_{q-1}}. #{\beta} is called a \em{primitive element}.}
