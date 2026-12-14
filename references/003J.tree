@@ -1,0 +1,21 @@
+\title{Minimal permutation representations of finite simple exceptional groups of types #{G_2} and #{F_4}}
+\taxon{Reference}
+\date{1996}
+\author/literal{A. V. Vasilyev}
+\meta{journal}{Algebra and Logic}
+\meta{volume}{35}
+\meta{number}{6}
+\meta{pages}{371–383}
+
+\meta{bibtex}{\startverb
+@article{vasilyev1996minimal_GF,
+  title     = {Minimal permutation representations of finite simple exceptional groups of types {$G_2$} and {$F_4$}},
+  author    = {Vasilyev, A. V.},
+  journal   = {Algebra and Logic},
+  volume    = {35},
+  number    = {6},
+  pages     = {371--383},
+  year      = {1996},
+  publisher = {Springer},
+}
+\stopverb}

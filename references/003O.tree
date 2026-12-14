@@ -1,0 +1,21 @@
+\title{Low rank representations and graphs for sporadic groups}
+\taxon{Reference}
+\date{1996}
+\author/literal{Cheryl E Praeger}
+\author/literal{Leonard H Soicher}
+\meta{series}{Australian Mathematical Society Lecture Series}
+\meta{number}{8}
+\meta{publisher}{Cambridge University Press}
+\meta{doi}{10.1017/CBO9780511526039}
+
+\meta{bibtex}{\startverb
+@book{praeger1996low,
+  title     = {Low rank representations and graphs for sporadic groups},
+  author    = {Praeger, Cheryl E and Soicher, Leonard H},
+  number    = {8},
+  year      = {1996},
+  publisher = {Cambridge University Press},
+  series    = {Australian Mathematical Society Lecture Series},
+  doi       = {10.1017/CBO9780511526039},
+}
+\stopverb}

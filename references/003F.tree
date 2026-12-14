@@ -1,0 +1,23 @@
+\title{Some theorems on abstract graphs}
+\taxon{Reference}
+\date{1952}
+\author/literal{Gabriel Andrew Dirac}
+\meta{journal}{Proceedings of the London Mathematical Society}
+\meta{volume}{s3-2}
+\meta{number}{1}
+\meta{pages}{69–81}
+\meta{doi}{10.1112/plms/s3-2.1.69}
+
+\meta{bibtex}{\startverb
+@article{dirac1952some,
+  title     = {Some theorems on abstract graphs},
+  author    = {Dirac, Gabriel Andrew},
+  journal   = {Proceedings of the London Mathematical Society},
+  volume    = {s3-2},
+  number    = {1},
+  pages     = {69--81},
+  year      = {1952},
+  publisher = {Oxford University Press},
+  doi       = {10.1112/plms/s3-2.1.69},
+}
+\stopverb}

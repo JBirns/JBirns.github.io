@@ -1,0 +1,23 @@
+\title{Sequencings and starters}
+\taxon{Reference}
+\date{1976}
+\author/literal{Bruce A. Anderson}
+\meta{journal}{Pacific Journal of Mathematics}
+\meta{volume}{64}
+\meta{number}{1}
+\meta{pages}{17–24}
+\meta{doi}{10.2140/pjm.1976.64.17}
+
+\meta{bibtex}{\startverb
+@article{anderson1976sequencings,
+  title     = {Sequencings and starters},
+  author    = {Anderson, Bruce A.},
+  journal   = {Pacific Journal of Mathematics},
+  volume    = {64},
+  number    = {1},
+  pages     = {17--24},
+  year      = {1976},
+  publisher = {Mathematical Sciences Publishers},
+  doi       = {10.2140/pjm.1976.64.17},
+}
+\stopverb}

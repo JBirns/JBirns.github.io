@@ -1,0 +1,23 @@
+\title{ATLAS of Finite Group Representations – Version 3}
+\taxon{Reference}
+\author/literal{Robert A. Wilson}
+\author/literal{Peter Walsh}
+\author/literal{Jonathan Tripp}
+\author/literal{Ibrahim Suleiman}
+\author/literal{Richard A. Parker}
+\author/literal{Simon P. Norton}
+\author/literal{Simon Nickerson}
+\author/literal{Steve Linton}
+\author/literal{John Bray}
+\author/literal{Rachel Abbott}
+\meta{note}{Accessed 2026-10-14}
+\meta{external}{https://brauer.maths.qmul.ac.uk/Atlas/v3/}
+
+\meta{bibtex}{\startverb
+@misc{AtlasV3,
+  author       = {Wilson, Robert A. and Walsh, Peter and Tripp, Jonathan and Suleiman, Ibrahim and Parker, Richard A. and Norton, Simon P. and Nickerson, Simon and Linton, Steve and Bray, John and Abbott, Rachel},
+  title        = {{ATLAS} of Finite Group Representations -- Version 3},
+  howpublished = {\url{https://brauer.maths.qmul.ac.uk/Atlas/v3/}},
+  note         = {Accessed 2026-10-14},
+}
+\stopverb}

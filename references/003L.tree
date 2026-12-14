@@ -1,0 +1,24 @@
+\title{The finite primitive permutation groups of rank three}
+\taxon{Reference}
+\date{1986}
+\author/literal{Martin W Liebeck}
+\author/literal{Jan Saxl}
+\meta{journal}{Bulletin of the London Mathematical Society}
+\meta{volume}{18}
+\meta{number}{2}
+\meta{pages}{165–172}
+\meta{doi}{10.1112/blms/18.2.165}
+
+\meta{bibtex}{\startverb
+@article{liebeck1986finite,
+  title     = {The finite primitive permutation groups of rank three},
+  author    = {Liebeck, Martin W and Saxl, Jan},
+  journal   = {Bulletin of the London Mathematical Society},
+  volume    = {18},
+  number    = {2},
+  pages     = {165--172},
+  year      = {1986},
+  publisher = {Wiley Online Library},
+  doi       = {10.1112/blms/18.2.165},
+}
+\stopverb}

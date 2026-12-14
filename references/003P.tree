@@ -1,0 +1,18 @@
+\title{MFER: Character Tables of Multiplicity-Free Endomorphism Rings}
+\taxon{Reference}
+\date{2009}
+\author/literal{Thomas Breuer}
+\author/literal{Ines Höhler}
+\author/literal{Jürgen Müller}
+\meta{note}{Online data tables; accessed 2026-10-14}
+\meta{external}{https://www.math.rwth-aachen.de/~mfer/data/}
+
+\meta{bibtex}{\startverb
+@misc{MFERdata,
+  author       = {Breuer, Thomas and H{\"o}hler, Ines and M{\"u}ller, J{\"u}rgen},
+  title        = {{MFER}: Character Tables of Multiplicity-Free Endomorphism Rings},
+  year         = {2009},
+  howpublished = {\url{https://www.math.rwth-aachen.de/~mfer/data/}},
+  note         = {Online data tables; accessed 2026-10-14},
+}
+\stopverb}

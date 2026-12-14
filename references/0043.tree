@@ -1,0 +1,25 @@
+\title{Strongly Regular Graphs}
+\taxon{Reference}
+\date{2022}
+\author/literal{Andries E. Brouwer}
+\author/literal{Hendrik Van Maldeghem}
+\meta{series}{Encyclopedia of Mathematics and its Applications}
+\meta{volume}{182}
+\meta{publisher}{Cambridge University Press}
+\meta{address}{Cambridge}
+\meta{isbn}{978-1-316-51203-6}
+\meta{doi}{10.1017/9781009057226}
+
+\meta{bibtex}{\startverb
+@book{brouwer2022strongly,
+  author    = {Brouwer, Andries E. and Van Maldeghem, Hendrik},
+  title     = {Strongly Regular Graphs},
+  series    = {Encyclopedia of Mathematics and its Applications},
+  volume    = {182},
+  publisher = {Cambridge University Press},
+  address   = {Cambridge},
+  year      = {2022},
+  isbn      = {978-1-316-51203-6},
+  doi       = {10.1017/9781009057226},
+}
+\stopverb}

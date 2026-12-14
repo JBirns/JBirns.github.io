@@ -1,0 +1,46 @@
+\title{Lean formalization of the classification of finite simple groups}
+\taxon{Reference}
+\date{2026}
+\author/literal{Dean Cureton}
+\author/literal{Vasily Ilin}
+\author/literal{Bhavik Mehta}
+\author/literal{Niels Voss}
+\author/literal{Rafael Cabral}
+\author/literal{Colin Defant}
+\author/literal{Erik Gregory}
+\author/literal{Aaron Hill}
+\author/literal{Letong Hong}
+\author/literal{Qinheping Hu}
+\author/literal{Dustin Jamner}
+\author/literal{Albert Jiang}
+\author/literal{Tadeusz Jordan}
+\author/literal{Andranik Kurghinyan}
+\author/literal{Kenny Lau}
+\author/literal{Jonathan Laurent}
+\author/literal{David Liang}
+\author/literal{Jannis Limperg}
+\author/literal{Simon Mahns}
+\author/literal{Brian Nugent}
+\author/literal{Connor Olson}
+\author/literal{Ken Ono}
+\author/literal{Eric Paul}
+\author/literal{Dhruv Rajan}
+\author/literal{Karun Ram}
+\author/literal{Charlie Ray}
+\author/literal{Ho Chung Siu}
+\author/literal{Ashvin A. Swaminathan}
+\author/literal{Jesse Thorner}
+\author/literal{Aleksey Tsaplin}
+\author/literal{Chenkai Wang}
+\meta{note}{Interactive proof map at https://cfsg.axiommath.ai}
+\meta{external}{https://github.com/AxiomMath/CFSG}
+
+\meta{bibtex}{\startverb
+@misc{axiom-cfsg,
+  author       = {Cureton, Dean and Ilin, Vasily and Mehta, Bhavik and Voss, Niels and Cabral, Rafael and Defant, Colin and Gregory, Erik and Hill, Aaron and Hong, Letong and Hu, Qinheping and Jamner, Dustin and Jiang, Albert and Jordan, Tadeusz and Kurghinyan, Andranik and Lau, Kenny and Laurent, Jonathan and Liang, David and Limperg, Jannis and Mahns, Simon and Nugent, Brian and Olson, Connor and Ono, Ken and Paul, Eric and Rajan, Dhruv and Ram, Karun and Ray, Charlie and Siu, Ho Chung and Swaminathan, Ashvin A. and Thorner, Jesse and Tsaplin, Aleksey and Wang, Chenkai},
+  title        = {Lean formalization of the classification of finite simple groups},
+  year         = {2026},
+  howpublished = {\url{https://github.com/AxiomMath/CFSG}},
+  note         = {Interactive proof map at \url{https://cfsg.axiommath.ai}},
+}
+\stopverb}

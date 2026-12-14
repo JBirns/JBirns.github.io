@@ -1,0 +1,22 @@
+\title{#{D_4}-type subgroups of #{F_4(q)}}
+\taxon{Reference}
+\date{2025}
+\author/literal{Ross Lawther}
+\meta{journal}{Pacific Journal of Mathematics}
+\meta{volume}{336}
+\meta{number}{1–2}
+\meta{pages}{249–337}
+\meta{doi}{10.2140/pjm.2025.336.249}
+
+\meta{bibtex}{\startverb
+@article{lawther2025d4,
+  title   = {{$D_4$}-type subgroups of {$F_4(q)$}},
+  author  = {Lawther, Ross},
+  journal = {Pacific Journal of Mathematics},
+  volume  = {336},
+  number  = {1--2},
+  pages   = {249--337},
+  year    = {2025},
+  doi     = {10.2140/pjm.2025.336.249},
+}
+\stopverb}

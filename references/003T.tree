@@ -1,0 +1,18 @@
+\title{Cayley color groups and Hamilton lines}
+\taxon{Reference}
+\date{1959}
+\author/literal{E Rapaport-Strasser}
+\meta{journal}{Scripta Math}
+\meta{volume}{24}
+\meta{pages}{51–58}
+
+\meta{bibtex}{\startverb
+@article{rapaport1959cayley,
+  title   = {Cayley color groups and {Hamilton} lines},
+  author  = {Rapaport-Strasser, E},
+  journal = {Scripta Math},
+  volume  = {24},
+  pages   = {51--58},
+  year    = {1959},
+}
+\stopverb}

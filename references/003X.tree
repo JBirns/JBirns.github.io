@@ -1,0 +1,22 @@
+\title{On solvable factors of almost simple groups}
+\taxon{Reference}
+\date{2021}
+\author/literal{Timothy C Burness}
+\author/literal{Cai Heng Li}
+\meta{journal}{Advances in Mathematics}
+\meta{volume}{377}
+\meta{pages}{107499}
+\meta{doi}{10.1016/j.aim.2020.107499}
+
+\meta{bibtex}{\startverb
+@article{burness2021solvable,
+  title     = {On solvable factors of almost simple groups},
+  author    = {Burness, Timothy C and Li, Cai Heng},
+  journal   = {Advances in Mathematics},
+  volume    = {377},
+  pages     = {107499},
+  year      = {2021},
+  publisher = {Elsevier},
+  doi       = {10.1016/j.aim.2020.107499},
+}
+\stopverb}

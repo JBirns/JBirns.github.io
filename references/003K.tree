@@ -1,0 +1,21 @@
+\title{Minimal permutation representations of finite simple exceptional groups of types #{E_6}, #{E_7}, and #{E_8}}
+\taxon{Reference}
+\date{1997}
+\author/literal{A. V. Vasilyev}
+\meta{journal}{Algebra and Logic}
+\meta{volume}{36}
+\meta{number}{5}
+\meta{pages}{302–310}
+
+\meta{bibtex}{\startverb
+@article{vasilyev1997minimal_E,
+  title     = {Minimal permutation representations of finite simple exceptional groups of types {$E_6$}, {$E_7$}, and {$E_8$}},
+  author    = {Vasilyev, A. V.},
+  journal   = {Algebra and Logic},
+  volume    = {36},
+  number    = {5},
+  pages     = {302--310},
+  year      = {1997},
+  publisher = {Springer},
+}
+\stopverb}

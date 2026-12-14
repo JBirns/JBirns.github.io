@@ -1,0 +1,22 @@
+\title{Sequenceable Groups and Related Topics}
+\taxon{Reference}
+\date{2002}
+\author/literal{M. A. Ollis}
+\meta{journal}{The Electronic Journal of Combinatorics}
+\meta{number}{DS10}
+\meta{doi}{10.37236/30}
+\meta{note}{Dynamic Survey, version of 14 February 2025}
+\meta{external}{https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS10}
+
+\meta{bibtex}{\startverb
+@article{Ollis_2002,
+  author  = {Ollis, M. A.},
+  title   = {Sequenceable Groups and Related Topics},
+  journal = {The Electronic Journal of Combinatorics},
+  number  = {DS10},
+  year    = {2002},
+  doi     = {10.37236/30},
+  url     = {https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS10},
+  note    = {Dynamic Survey, version of 14 February 2025},
+}
+\stopverb}

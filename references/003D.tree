@@ -1,0 +1,23 @@
+\title{Algebraic Graph Theory}
+\taxon{Reference}
+\date{2001}
+\author/literal{Chris Godsil}
+\author/literal{Gordon Royle}
+\meta{series}{Graduate Texts in Mathematics}
+\meta{volume}{207}
+\meta{publisher}{Springer}
+\meta{address}{New York}
+\meta{doi}{10.1007/978-1-4613-0163-9}
+
+\meta{bibtex}{\startverb
+@book{godsil2001algebraic,
+  title     = {Algebraic Graph Theory},
+  author    = {Godsil, Chris and Royle, Gordon},
+  series    = {Graduate Texts in Mathematics},
+  volume    = {207},
+  publisher = {Springer},
+  address   = {New York},
+  year      = {2001},
+  doi       = {10.1007/978-1-4613-0163-9},
+}
+\stopverb}

@@ -1,0 +1,23 @@
+\title{Finite subgroups of algebraic groups}
+\taxon{Reference}
+\date{2011}
+\author/literal{Michael Larsen}
+\author/literal{Richard Pink}
+\meta{journal}{Journal of the American Mathematical Society}
+\meta{volume}{24}
+\meta{number}{4}
+\meta{pages}{1105–1158}
+\meta{doi}{10.1090/S0894-0347-2011-00695-4}
+
+\meta{bibtex}{\startverb
+@article{larsen2011finite,
+  title   = {Finite subgroups of algebraic groups},
+  author  = {Larsen, Michael and Pink, Richard},
+  journal = {Journal of the American Mathematical Society},
+  volume  = {24},
+  number  = {4},
+  pages   = {1105--1158},
+  year    = {2011},
+  doi     = {10.1090/S0894-0347-2011-00695-4},
+}
+\stopverb}

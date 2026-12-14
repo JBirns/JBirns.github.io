@@ -1,0 +1,24 @@
+\title{Hamiltonian paths in Cayley graphs}
+\taxon{Reference}
+\date{2009}
+\author/literal{Igor Pak}
+\author/literal{Radoš Radoičić}
+\meta{journal}{Discrete Mathematics}
+\meta{volume}{309}
+\meta{number}{17}
+\meta{pages}{5501–5508}
+\meta{doi}{10.1016/j.disc.2009.02.018}
+
+\meta{bibtex}{\startverb
+@article{pak2009hamiltonian,
+  title     = {Hamiltonian paths in {Cayley} graphs},
+  author    = {Pak, Igor and Radoi{\v{c}}i{\'c}, Rado{\v{s}}},
+  journal   = {Discrete Mathematics},
+  volume    = {309},
+  number    = {17},
+  pages     = {5501--5508},
+  year      = {2009},
+  publisher = {Elsevier},
+  doi       = {10.1016/j.disc.2009.02.018},
+}
+\stopverb}

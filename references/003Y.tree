@@ -1,0 +1,21 @@
+\title{Factorizations of almost simple groups with a solvable factor, and Cayley graphs of solvable groups}
+\taxon{Reference}
+\date{2022}
+\author/literal{Cai Heng Li}
+\author/literal{Binzhou Xia}
+\meta{volume}{279}
+\meta{number}{1375}
+\meta{publisher}{American Mathematical Society}
+\meta{doi}{10.1090/memo/1375}
+
+\meta{bibtex}{\startverb
+@book{li2022factorizations,
+  title     = {Factorizations of almost simple groups with a solvable factor, and {Cayley} graphs of solvable groups},
+  author    = {Li, Cai Heng and Xia, Binzhou},
+  volume    = {279},
+  number    = {1375},
+  year      = {2022},
+  publisher = {American Mathematical Society},
+  doi       = {10.1090/memo/1375},
+}
+\stopverb}

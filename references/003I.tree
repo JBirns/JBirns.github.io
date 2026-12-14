@@ -1,0 +1,24 @@
+\title{Rank 3 permutation modules of the finite classical groups}
+\taxon{Reference}
+\date{2005}
+\author/literal{Peter Sin}
+\author/literal{Pham Huu Tiep}
+\meta{journal}{Journal of Algebra}
+\meta{volume}{291}
+\meta{number}{2}
+\meta{pages}{551–606}
+\meta{doi}{10.1016/j.jalgebra.2005.02.005}
+
+\meta{bibtex}{\startverb
+@article{sin2005rank,
+  title     = {Rank 3 permutation modules of the finite classical groups},
+  author    = {Sin, Peter and Tiep, Pham Huu},
+  journal   = {Journal of Algebra},
+  volume    = {291},
+  number    = {2},
+  pages     = {551--606},
+  year      = {2005},
+  publisher = {Elsevier},
+  doi       = {10.1016/j.jalgebra.2005.02.005},
+}
+\stopverb}

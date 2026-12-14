@@ -1,0 +1,23 @@
+\title{Reduction of the Hall–Paige conjecture to sporadic simple groups}
+\taxon{Reference}
+\date{2009}
+\author/literal{Stewart Wilcox}
+\meta{journal}{Journal of Algebra}
+\meta{volume}{321}
+\meta{number}{5}
+\meta{pages}{1407–1428}
+\meta{doi}{10.1016/j.jalgebra.2008.11.033}
+
+\meta{bibtex}{\startverb
+@article{wilcox2009reduction,
+  title     = {Reduction of the {Hall--Paige} conjecture to sporadic simple groups},
+  author    = {Wilcox, Stewart},
+  journal   = {Journal of Algebra},
+  volume    = {321},
+  number    = {5},
+  pages     = {1407--1428},
+  year      = {2009},
+  publisher = {Elsevier},
+  doi       = {10.1016/j.jalgebra.2008.11.033},
+}
+\stopverb}

@@ -1,0 +1,22 @@
+\title{Sequences in groups with distinct partial products}
+\taxon{Reference}
+\date{1961}
+\author/literal{Basil Gordon}
+\meta{journal}{Pacific Journal of Mathematics}
+\meta{volume}{11}
+\meta{number}{4}
+\meta{pages}{1309–1313}
+\meta{doi}{10.2140/pjm.1961.11.1309}
+
+\meta{bibtex}{\startverb
+@article{gordon1961sequences,
+  author  = {Gordon, Basil},
+  title   = {Sequences in groups with distinct partial products},
+  journal = {Pacific Journal of Mathematics},
+  volume  = {11},
+  number  = {4},
+  pages   = {1309--1313},
+  year    = {1961},
+  doi     = {10.2140/pjm.1961.11.1309},
+}
+\stopverb}

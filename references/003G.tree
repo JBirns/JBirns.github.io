@@ -1,0 +1,23 @@
+\title{Solvability of groups of odd order}
+\taxon{Reference}
+\date{1963}
+\author/literal{Walter Feit}
+\author/literal{John G. Thompson}
+\meta{journal}{Pacific Journal of Mathematics}
+\meta{volume}{13}
+\meta{number}{3}
+\meta{pages}{775–1029}
+\meta{doi}{10.2140/pjm.1963.13.775}
+
+\meta{bibtex}{\startverb
+@article{feit1962solvability,
+  author  = {Feit, Walter and Thompson, John G.},
+  title   = {Solvability of groups of odd order},
+  journal = {Pacific Journal of Mathematics},
+  volume  = {13},
+  number  = {3},
+  pages   = {775--1029},
+  year    = {1963},
+  doi     = {10.2140/pjm.1963.13.775},
+}
+\stopverb}

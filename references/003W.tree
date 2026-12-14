@@ -1,0 +1,24 @@
+\title{On fixed-point-free involutions in actions of finite exceptional groups of Lie type}
+\taxon{Reference}
+\date{2025}
+\author/literal{Timothy C Burness}
+\author/literal{Mikko Korhonen}
+\meta{journal}{Journal of the London Mathematical Society}
+\meta{volume}{112}
+\meta{number}{3}
+\meta{pages}{e70263}
+\meta{doi}{10.1112/jlms.70263}
+
+\meta{bibtex}{\startverb
+@article{burness2025fixed,
+  title     = {On fixed-point-free involutions in actions of finite exceptional groups of Lie type},
+  author    = {Burness, Timothy C and Korhonen, Mikko},
+  journal   = {Journal of the London Mathematical Society},
+  volume    = {112},
+  number    = {3},
+  pages     = {e70263},
+  year      = {2025},
+  publisher = {Wiley Online Library},
+  doi       = {10.1112/jlms.70263},
+}
+\stopverb}

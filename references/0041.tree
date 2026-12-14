@@ -1,0 +1,17 @@
+\title{A CFSG-free analysis of Babai's quasipolynomial GI algorithm}
+\taxon{Reference}
+\date{2016}
+\author/literal{László Pyber}
+\meta{doi}{10.48550/arXiv.1605.08266}
+\meta{note}{arXiv:1605.08266}
+
+\meta{bibtex}{\startverb
+@misc{pyber2016cfsg,
+  author       = {Pyber, L{\'a}szl{\'o}},
+  title        = {A {CFSG}-free analysis of {Babai}'s quasipolynomial {GI} algorithm},
+  year         = {2016},
+  note         = {arXiv:1605.08266},
+  primaryclass = {math.GR},
+  doi          = {10.48550/arXiv.1605.08266},
+}
+\stopverb}

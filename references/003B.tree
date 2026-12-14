@@ -1,0 +1,17 @@
+\title{Problem 125}
+\taxon{Reference}
+\date{2020}
+\author/literal{Peter Kagey}
+\meta{note}{Accessed 2024-10-06}
+\meta{external}{https://peterkagey.com/open-problem-collection/}
+
+\meta{bibtex}{\startverb
+@misc{Kagey_2020,
+  note         = {Accessed 2024-10-06},
+  author       = {Kagey, Peter},
+  year         = {2020},
+  month        = {Jun},
+  title        = {Problem 125},
+  howpublished = {\url{https://peterkagey.com/open-problem-collection/}},
+}
+\stopverb}
