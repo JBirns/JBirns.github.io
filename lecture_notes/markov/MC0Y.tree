@@ -1,0 +1,11 @@
+\title{Recurrence and transience}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A state #{i} is called \em{recurrent} if #{\mathbb{P}_i(X_n = i \text{ for infinitely many } n) = 1}, i.e. #{\mathbb{P}_i(V_i = \infty) = 1}. A state #{i} is called \em{transient} if #{\mathbb{P}_i(X_n = i \text{ for infinitely many } n) = 0}, i.e. #{\mathbb{P}_i(V_i = \infty) = 0}. Here}
+
+##{V_i = \sum_{\ell=0}^\infty \mathbf{1}(X_\ell = i)}
+
+\p{is the total number of visits to #{i}.}

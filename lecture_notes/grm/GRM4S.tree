@@ -1,0 +1,10 @@
+\title{Algebraic numbers and integers}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{\alpha \in \mathbb{C}} is an \em{algebraic number} if there exists a non-zero #{f \in \mathbb{Q}[X]} with #{f(\alpha) = 0}.}
+\li{#{\alpha \in \mathbb{C}} is an \em{algebraic integer} if there exists a monic #{f \in \mathbb{Z}[X]} with #{f(\alpha) = 0}.}
+}

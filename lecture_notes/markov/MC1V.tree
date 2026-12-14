@@ -1,0 +1,30 @@
+\title{The time-reversed chain}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{P} be irreducible with invariant distribution #{\pi}. Fix #{N \in \mathbb{N}} and let #{X_0 \sim \pi}. Define #{Y_n = X_{N-n}} for #{0 \le n \le N}. Then #{(Y_n)_{0 \le n \le N}} is a Markov chain with transition matrix}
+
+##{\hat P(x, y) = \frac{\pi(y)}{\pi(x)} P(y, x)}
+
+\p{and invariant distribution #{\pi}.}
+
+\proof{
+\p{#{\hat P} is a transition matrix:}
+
+##{\sum_y \hat P(x, y) = \sum_y \frac{\pi(y)}{\pi(x)} P(y, x) = \frac{\pi(x)}{\pi(x)} = 1.}
+
+\p{Let #{y_0, \dots, y_N \in I}. Then}
+
+##{\begin{aligned}
+\mathbb{P}(Y_0 = y_0, \dots, Y_N = y_N) &= \mathbb{P}(X_N = y_0, \dots, X_0 = y_N) = \mathbb{P}(X_0 = y_N, \dots, X_N = y_0) \\
+&= \pi(y_N) P(y_N, y_{N-1}) \cdots P(y_1, y_0) \quad \text{since $X$ is a Markov chain} \\
+&= \pi(y_{N-1}) \hat P(y_{N-1}, y_N) P(y_{N-1}, y_{N-2}) \cdots P(y_1, y_0) \\
+&= \dots = \pi(y_0) \hat P(y_0, y_1) \cdots \hat P(y_{N-1}, y_N).
+\end{aligned}}
+
+\p{So #{Y} is Markov#{(\pi, \hat P)}. To check that #{\hat P} has invariant distribution #{\pi}, we need #{\pi \hat P = \pi}:}
+
+##{\sum_x \pi(x) \hat P(x, y) = \sum_x \pi(x) \frac{\pi(y)}{\pi(x)} P(y, x) = \pi(y).}
+}

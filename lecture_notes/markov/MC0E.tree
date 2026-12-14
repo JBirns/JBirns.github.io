@@ -1,0 +1,16 @@
+\title{A general method for computing #{P^n}}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Find the eigenvalues of #{P}. Let #{P} be a #{k \times k} stochastic matrix and let #{\lambda_1, \dots, \lambda_k} be the eigenvalues of #{P}.}
+
+\ul{
+\li{\p{If #{\lambda_1, \dots, \lambda_k} are all distinct, then #{P} is diagonalisable: #{P = UDU^{-1}} with #{D = \operatorname{diag}(\lambda_1, \dots, \lambda_k)}, so}
+##{P^n = UDU^{-1} UDU^{-1} \cdots UDU^{-1} = UD^nU^{-1} = U \operatorname{diag}(\lambda_1^n, \dots, \lambda_k^n) U^{-1}.}
+\p{Hence #{P_{11}(n) = \alpha_1 \lambda_1^n + \alpha_2 \lambda_2^n + \dots + \alpha_k \lambda_k^n}. Using #{P_{11}(0) = 1}, plug in small values of #{n} and solve to find the #{\alpha_i}. We don’t need to find the whole change of basis matrix if we just want one entry, as here.}
+\p{If one of the eigenvalues is complex, say #{\lambda_{k-1}}, then its conjugate is also an eigenvalue, say #{\lambda_k = \bar\lambda_{k-1}}. Writing #{\lambda_{k-1} = re^{i\theta} = r\cos\theta + ir\sin\theta} and #{\lambda_k = r\cos\theta - ir\sin\theta}, it becomes easier (just for calculation) to write the general form as}
+##{P_{11}(n) = \alpha_1 \lambda_1^n + \dots + \alpha_{k-2} \lambda_{k-2}^n + \alpha_{k-1} r^n \cos(n\theta) + \alpha_k r^n \sin(n\theta).}}
+\li{If the #{\lambda_i} are not all distinct, say #{\lambda} appears with multiplicity #{2}, then we also include the term #{(\alpha n + \beta)\lambda^n} in the expression for #{P_{11}(n)}. (You see this as a result of Jordan normal form.)}
+}

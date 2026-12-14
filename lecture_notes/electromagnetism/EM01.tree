@@ -1,0 +1,90 @@
+\title{Introduction}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{\strong{Charges and currents}}
+
+\p{Electric charge is a physical property of elementary particles. It is}
+
+\ul{
+\li{positive, negative or zero;}
+\li{quantised (an integer multiple of the \em{elementary charge} #{e});}
+\li{conserved (even if particles are created or destroyed).}
+}
+
+\p{By convention, the electron has charge #{-e}, the proton #{+e}, and the neutron #{0}.}
+
+\p{On macroscopic scales, the number of particles is so large that charge can be considered to have a continuous \em{electric charge density} #{\rho(\mathbf{x}, t)}. The total charge in a volume #{V} is}
+
+##{Q = \int_V \rho \, \mathrm{d}V.}
+
+\p{The \em{electric current density} #{\mathbf{J}(\mathbf{x}, t)} is the flux of electric charge per unit area. The current flowing through a surface #{S} is the flux integral}
+
+##{I = \int_S \mathbf{J} \cdot \mathrm{d}\mathbf{S} = \int_S \mathbf{J} \cdot \hat{\mathbf{n}} \, \mathrm{d}S.}
+
+\p{Consider a time-independent volume #{V} with boundary #{S}. Since charge is conserved, #{\frac{\mathrm{d}Q}{\mathrm{d}t} = -I} (since #{\hat{\mathbf{n}}} points outwards), so}
+
+##{\frac{\mathrm{d}}{\mathrm{d}t} \int_V \rho \, \mathrm{d}V + \int_S \mathbf{J} \cdot \mathrm{d}\mathbf{S} = 0 \implies \int_V \left( \frac{\partial \rho}{\partial t} + \nabla \cdot \mathbf{J} \right) \mathrm{d}V = 0.}
+
+\p{Since this is true for any #{V},}
+
+##{\frac{\partial \rho}{\partial t} + \nabla \cdot \mathbf{J} = 0. \qquad (1)}
+
+\p{This is the \em{equation of charge conservation}, and has the typical form of a conservation law.}
+
+\p{The discrete charge distribution of a single particle of charge #{q_i} and position vector #{\mathbf{x}_i(t)} is}
+
+##{\rho = q_i \delta(\mathbf{x} - \mathbf{x}_i(t)), \qquad \mathbf{J} = q_i \dot{\mathbf{x}}_i \delta(\mathbf{x} - \mathbf{x}_i(t)).}
+
+\p{For #{N} particles it is}
+
+##{\rho = \sum_{i=1}^N q_i \delta(\mathbf{x} - \mathbf{x}_i(t)), \qquad \mathbf{J} = \sum_{i=1}^N q_i \dot{\mathbf{x}}_i \delta(\mathbf{x} - \mathbf{x}_i(t)).}
+
+\p{\em{Exercise:} verify that these satisfy equation (1).}
+
+\p{\strong{Fields and forces}}
+
+\p{Electromagnetism is a \em{field theory}. Charged particles interact not directly but by generating fields around them that are experienced by other charged particles. In general we have two time-dependent vector fields: the \em{electric field} #{\mathbf{E}(\mathbf{x}, t)} and the \em{magnetic field} #{\mathbf{B}(\mathbf{x}, t)}.}
+
+\p{Recall from IA Dynamics and Relativity that the \em{Lorentz force} on a particle of charge #{q} and velocity #{\mathbf{v}} is}
+
+##{\mathbf{F} = q(\mathbf{E} + \mathbf{v} \times \mathbf{B}).}
+
+\p{\strong{Maxwell’s equations}}
+
+\p{In this course we will explore some consequences of \em{Maxwell’s equations}:}
+
+##{\begin{aligned}
+\nabla \cdot \mathbf{E} &= \frac{\rho}{\varepsilon_0}, \qquad (M1) \\
+\nabla \cdot \mathbf{B} &= 0, \qquad (M2) \\
+\nabla \times \mathbf{E} &= -\frac{\partial \mathbf{B}}{\partial t}, \qquad (M3) \\
+\nabla \times \mathbf{B} &= \mu_0 \left( \mathbf{J} + \varepsilon_0 \frac{\partial \mathbf{E}}{\partial t} \right). \qquad (M4)
+\end{aligned}}
+
+\p{Some properties:}
+
+\ul{
+\li{They are coupled linear PDEs in space and time.}
+\li{They involve two positive constants: #{\varepsilon_0} (the vacuum permittivity) and #{\mu_0} (the vacuum permeability).}
+\li{Charges (#{\rho}) and currents (#{\mathbf{J}}) are the sources of the electromagnetic fields.}
+\li{Each equation has an equivalent integral form (see later), related via the divergence theorem or Stokes’ theorem.}
+\li{These are the vacuum equations that apply on microscopic scales (or in a vacuum). A related macroscopic version applies in media, e.g. air (see Part II Electrodynamics).}
+\li{\p{The equations are consistent with each other and with charge conservation. For example, #{\nabla \cdot}(M3) agrees with #{\frac{\partial}{\partial t}}(M2):}
+##{\nabla \cdot (\nabla \times \mathbf{E}) = 0 = -\frac{\partial (\nabla \cdot \mathbf{B})}{\partial t},}
+\p{and}
+##{\frac{\partial \rho}{\partial t} + \nabla \cdot \mathbf{J} = \frac{\partial}{\partial t} (\varepsilon_0 \nabla \cdot \mathbf{E}) + \nabla \cdot \left( -\varepsilon_0 \frac{\partial \mathbf{E}}{\partial t} + \frac{1}{\mu_0} \nabla \times \mathbf{B} \right) = 0,}
+\p{since #{\nabla \cdot (\nabla \times \mathbf{B}) = 0}.}}
+}
+
+\p{\strong{Units}}
+
+\p{The SI unit of electric charge is the coulomb (C). The elementary charge is (exactly) #{e = 1.602176634 \times 10^{-19}\,\mathrm{C}}. The SI unit of electric current is the ampere (A), equal to #{1\,\mathrm{C\,s^{-1}}}. The SI base units needed in electromagnetism are the second (s), metre (m), kilogram (kg) and ampere (A).}
+
+\p{From the Lorentz force law we see that the units of #{\mathbf{E}} and #{\mathbf{B}} must be #{\mathrm{kg\,m\,s^{-3}\,A^{-1}}} and #{\mathrm{kg\,s^{-2}\,A^{-1}}} (also known as the tesla, T). From Maxwell’s equations we can work out the units of #{\varepsilon_0} and #{\mu_0}. Experimentally determined values are}
+
+##{\varepsilon_0 = 8.854\ldots \times 10^{-12}\,\mathrm{kg^{-1}\,m^{-3}\,s^4\,A^2}, \qquad \mu_0 = 1.256\ldots \times 10^{-6}\,\mathrm{kg\,m\,s^{-2}\,A^{-2}} \approx 4\pi \times 10^{-7}\,\mathrm{kg\,m\,s^{-2}\,A^{-2}}.}
+
+\p{The speed of light is (exactly)}
+
+##{c = \frac{1}{\sqrt{\mu_0 \varepsilon_0}} = 299792458\,\mathrm{m\,s^{-1}} \approx 3 \times 10^8\,\mathrm{m\,s^{-1}}.}

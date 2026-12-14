@@ -1,0 +1,11 @@
+\title{Finite integral domains are fields}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Any finite integral domain is a field.}
+
+\proof{
+\p{Let #{R} be a finite integral domain, and let #{0 \ne a \in R}. Consider #{\phi : R \to R}, #{x \mapsto ax}. If #{\phi(x) = \phi(y)}, i.e. #{ax = ay}, then #{a(x - y) = 0}, so #{x - y = 0} since #{R} is an integral domain, i.e. #{x = y}. Thus #{\phi} is injective, and hence surjective since #{R} is finite. So there exists #{b \in R} such that #{ab = 1}, i.e. #{a} is a unit. Thus #{R} is a field.}
+}

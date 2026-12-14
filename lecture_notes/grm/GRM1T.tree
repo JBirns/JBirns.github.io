@@ -1,0 +1,11 @@
+\title{#{PGL_2(\mathbb{Z}/p\mathbb{Z})} acts faithfully on the projective line}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The permutation representation #{PGL_2(\mathbb{Z}/p\mathbb{Z}) \to S_{p+1}} is injective (in fact an isomorphism if #{p} is #{2} or #{3}).}
+
+\proof{
+\p{Suppose #{\frac{az + b}{cz + d} = z} for all #{z \in \mathbb{Z}/p\mathbb{Z} \cup \lbrace \infty\rbrace }. Setting #{z = 0} gives #{b = 0}; setting #{z = \infty} gives #{c = 0}; setting #{z = 1} gives #{a = d}. So #{\begin{pmatrix} a & b \\ c & d \end{pmatrix}} is a scalar matrix, and the kernel is trivial in #{PGL_2(\mathbb{Z}/p\mathbb{Z})}.}
+}

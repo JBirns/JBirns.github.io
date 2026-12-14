@@ -1,0 +1,11 @@
+\title{Finite abelian groups have an element of maximal order}
+\taxon{Corollary}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Every finite abelian group contains an element whose order is the exponent of the group.}
+
+\proof{
+\p{If #{G \cong C_{d_1} \times \dots \times C_{d_t}} with #{d_1 \mid \dots \mid d_t} by \ref{GRM21}, then every #{g \in G} has order dividing #{d_t}, and if #{h \in C_{d_t}} is a generator then #{(1, 1, \dots, 1, h) \in G} has order #{d_t}. Thus #{G} has exponent #{d_t}.}
+}

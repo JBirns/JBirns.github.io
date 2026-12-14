@@ -1,0 +1,27 @@
+\title{Diagonal projections of the walk on #{\mathbb{Z}^2}}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{(X_n^+)} and #{(X_n^-)} are two independent simple random walks on #{\frac{\mathbb{Z}}{\sqrt2}}.}
+
+\proof{
+\p{Let #{(\xi_i)} be an IID sequence with}
+
+##{\mathbb{P}(\xi_1 = (0, 1)) = \mathbb{P}(\xi_1 = (1, 0)) = \mathbb{P}(\xi_1 = (0, -1)) = \mathbb{P}(\xi_1 = (-1, 0)) = \tfrac14,}
+
+\p{so that #{X_n = \sum_{i=1}^n \xi_i}. Writing #{\xi_i = (\xi_i^1, \xi_i^2)},}
+
+##{f(X_n) = \Bigl(\sum_{i=1}^n \frac{\xi_i^1 + \xi_i^2}{\sqrt2}, \sum_{i=1}^n \frac{\xi_i^1 - \xi_i^2}{\sqrt2}\Bigr) = (X_n^+, X_n^-).}
+
+\p{So #{(X_n^+)} is a SRW on #{\frac{\mathbb{Z}}{\sqrt2}}, and so is #{(X_n^-)}. For independence, it is enough to check that #{\xi_i^1 + \xi_i^2} is independent of #{\xi_i^1 - \xi_i^2} for all #{i}. For example,}
+
+##{\mathbb{P}(\xi_i^1 + \xi_i^2 = 1, \xi_i^1 - \xi_i^2 = -1) = \mathbb{P}(\xi_i = (0, 1)) = \tfrac14,}
+
+\p{while #{\mathbb{P}(\xi_i^1 + \xi_i^2 = 1) = \frac12} and #{\mathbb{P}(\xi_i^1 - \xi_i^2 = -1) = \frac12}, so}
+
+##{\mathbb{P}(\xi_i^1 + \xi_i^2 = 1, \xi_i^1 - \xi_i^2 = -1) = \mathbb{P}(\xi_i^1 + \xi_i^2 = 1) \, \mathbb{P}(\xi_i^1 - \xi_i^2 = -1).}
+
+\p{The same is true for all possible events. So #{(X_n^+) \perp (X_n^-)}.}
+}

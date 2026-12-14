@@ -1,0 +1,7 @@
+\title{Permutation representation}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We say #{\phi : G \to \operatorname{Sym}(X)} is a \em{permutation representation} of #{G}.}

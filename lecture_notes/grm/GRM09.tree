@@ -1,0 +1,9 @@
+\title{Direct product}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{(direct) product} of groups #{G} and #{H} is the set #{G \times H} with operation}
+
+##{(g_1, h_1) \cdot (g_2, h_2) = (g_1 g_2, h_1 h_2).}

@@ -1,0 +1,13 @@
+\title{Similarity of #{2 \times 2} matrices}
+\taxon{Corollary}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{A, B \in GL_2(F)} be non-scalar. Then #{A} and #{B} are similar (#{=} conjugate) if and only if they have the same characteristic polynomial.}
+
+\proof{
+\p{(#{\Rightarrow}) Linear algebra.}
+
+\p{(#{\Leftarrow}) By \ref{GRM6O}, #{A} and #{B} are both similar to #{C(f)}, where #{f} is the common characteristic polynomial.}
+}

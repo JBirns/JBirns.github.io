@@ -1,0 +1,7 @@
+\title{Permutation group}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A group #{G} is a \em{permutation group of degree #{n}} if #{G \le \operatorname{Sym}(X)} with #{|X| = n}.}

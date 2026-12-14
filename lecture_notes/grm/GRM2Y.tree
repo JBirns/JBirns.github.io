@@ -1,0 +1,17 @@
+\title{Third isomorphism theorem for rings}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{I \trianglelefteq R} and #{J \trianglelefteq R} with #{I \subseteq J}. Then #{J/I \trianglelefteq R/I} and}
+
+##{\frac{R/I}{J/I} \cong \frac{R}{J}.}
+
+\proof{
+\p{Consider #{\phi : R/I \to R/J}, #{r + I \mapsto r + J}. This is a surjective group homomorphism under #{+}, well defined since #{I \subseteq J}. Also}
+
+##{\phi\bigl((r_1 + I)(r_2 + I)\bigr) = \phi(r_1 r_2 + I) = r_1 r_2 + J = (r_1 + J)(r_2 + J) = \phi(r_1 + I) \phi(r_2 + I)}
+
+\p{and #{\phi(1_{R/I}) = \phi(1_R + I) = 1_R + J = 1_{R/J}}. Then #{\ker(\phi) = \lbrace r + I : r \in J\rbrace  = J/I \trianglelefteq R/I}. Applying the first isomorphism theorem gives #{\dfrac{R/I}{J/I} \cong R/J}.}
+}

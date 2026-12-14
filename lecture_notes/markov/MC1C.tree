@@ -1,0 +1,18 @@
+\title{A symmetric two-state chain}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{P = \begin{pmatrix} \frac12 & \frac12 \\ \frac12 & \frac12 \end{pmatrix}}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\node[circle, draw, inner sep=2pt] (a) at (0,0) {$1$};
+\node[circle, draw, inner sep=2pt] (b) at (3,0) {$2$};
+\draw[->] (a) to[bend left=30] node[above] {$\frac12$} (b);
+\draw[->] (b) to[bend left=30] node[below] {$\frac12$} (a);
+\draw[->] (a) to[loop left] node[left] {$\frac12$} (a);
+\draw[->] (b) to[loop right] node[right] {$\frac12$} (b);
+\end{tikzpicture}}
+
+\p{Then #{P_{11}(n) \to \frac12} as #{n \to \infty}, so the distribution of the Markov chain converges to #{(\frac12, \frac12)}.}

@@ -1,0 +1,7 @@
+\title{Communicating states}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be a Markov chain with transition matrix #{P} on #{I}, and let #{x, y \in I}. We say #{x} \em{leads to} #{y}, written #{x \to y}, if #{\mathbb{P}_x(X_n = y \text{ for some } n \ge 0) > 0}. We say that #{x} and #{y} \em{communicate}, written #{x \leftrightarrow y}, if both #{x \to y} and #{y \to x}.}

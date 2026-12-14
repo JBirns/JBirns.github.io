@@ -1,0 +1,7 @@
+\title{The finite case}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The special case where #{G} is finite (so #{r = 0}) was quoted as \ref{GRM21}.}

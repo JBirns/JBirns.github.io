@@ -1,0 +1,37 @@
+\title{Field of fractions}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{R} be an integral domain. There exists a field #{F} such that}
+
+\ol{
+\li{#{R \le F};}
+\li{every element of #{F} can be written in the form #{ab^{-1}} where #{a, b \in R}, #{b \ne 0}.}
+}
+
+\p{#{F} is called the \em{field of fractions} of #{R}.}
+
+\proof{
+\p{Consider the set #{S = \lbrace (a, b) : a, b \in R, b \ne 0\rbrace } and the equivalence relation on #{S} given by}
+
+##{(a, b) \sim (c, d) \iff ad - bc = 0.}
+
+\p{This is clearly reflexive and symmetric. For transitivity, if #{(a, b) \sim (c, d) \sim (e, f)}, then}
+
+##{(ad)f = (bc)f = b(cf) = b(de) \implies d(af - be) = 0.}
+
+\p{Since #{R} is an integral domain and #{d \ne 0}, this gives #{af - be = 0}, i.e. #{(a, b) \sim (e, f)}.}
+
+\p{Let #{F = S/{\sim}} and write #{\frac ab} for #{[(a, b)]}. Define}
+
+##{\frac ab + \frac cd = \frac{ad + bc}{bd}, \qquad \frac ab \cdot \frac cd = \frac{ac}{bd}.}
+
+\p{It can be checked that these operations are well defined and make #{F} into a ring with #{0_F = \frac{0_R}{1_R}} and #{1_F = \frac{1_R}{1_R}}. If #{\frac ab \ne 0_F}, then #{a \ne 0_R} and #{\frac ab \cdot \frac ba = \frac{ab}{ba} = \frac{1_R}{1_R} = 1_F}. So #{F} is a field, and}
+
+\ol{
+\li{we identify #{R} with the subring #{\lbrace \frac{r}{1_R} : r \in R\rbrace  \le F};}
+\li{#{\frac ab = a \cdot b^{-1}}.}
+}
+}

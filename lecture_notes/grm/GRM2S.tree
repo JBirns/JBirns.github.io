@@ -1,0 +1,7 @@
+\title{Principal ideal}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{I \trianglelefteq R}. We say #{I} is \em{principal} if #{I = (a)} for some #{a \in R}.}

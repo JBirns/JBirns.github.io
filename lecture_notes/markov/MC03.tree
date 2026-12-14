@@ -1,0 +1,48 @@
+\title{Definitions and basic properties}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Notation: #{I} is the \em{state space}, either finite or countable, and #{(\Omega, \mathcal{F}, \mathbb{P})} is a probability space.}
+
+\transclude{MC04}
+
+\transclude{MC05}
+
+\transclude{MC06}
+
+\p{Notation: #{P(x, y) = P_{xy} = p(x, y)}.}
+
+\p{We can draw a diagram (a directed graph) of a Markov chain: put a directed edge from #{x} to #{y} if #{P(x, y) > 0}, and write the probability on top of the arrow.}
+
+\transclude{MC07}
+
+\transclude{MC08}
+
+\transclude{MC09}
+
+\transclude{MC0A}
+
+\p{Recall that #{X \sim \text{Markov}(\lambda, P)} means #{X_0 \sim \lambda} and #{P} is the transition matrix, #{\mathbb{P}(X_1 = y \mid X_0 = x) = P(x, y)}.}
+
+\transclude{MC0B}
+
+\p{The important thing to remember from the proof: the past is independent of the future given the present.}
+
+\p{If #{X \sim \text{Markov}(\lambda, P)}, then}
+
+##{\mathbb{P}(X_n = x) = \sum_{x_0, \dots, x_{n-1}} \mathbb{P}(X_0 = x_0, \dots, X_{n-1} = x_{n-1}, X_n = x) = \sum_{x_0, \dots, x_{n-1}} \lambda(x_0) P(x_0, x_1) \cdots P(x_{n-1}, x) = (\lambda P^n)_x.}
+
+\p{Here #{\lambda} is a distribution, so we can view it as a row vector #{(\lambda(x_0), \lambda(x_1), \dots)}; we multiply it by #{P^n} and look at the element in the position of #{x}.}
+
+\p{We also use the convention #{P^0 = I}. What about #{\mathbb{P}(X_{n+m} = y \mid X_m = x)}? Conditional on #{X_m = x}, #{(X_{m+n})_{n \ge 0}} is Markov#{(\delta_x, P)}, so}
+
+##{\mathbb{P}(X_{n+m} = y \mid X_m = x) = (\delta_x P^n)_y = (P^n)_{xy}.}
+
+\transclude{MC0C}
+
+\transclude{MC0D}
+
+\transclude{MC0E}
+
+\transclude{MC0F}

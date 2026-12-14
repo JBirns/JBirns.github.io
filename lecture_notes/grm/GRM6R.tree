@@ -1,0 +1,11 @@
+\title{Examples of annihilators}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{If #{I \trianglelefteq R}, then #{\operatorname{Ann}_R(R/I) = I}.}
+\li{If #{A} is a finite abelian group, then #{\operatorname{Ann}_{\mathbb{Z}}(A) = (e)}, where #{e} is the exponent of #{A}.}
+\li{If #{V_\alpha} is as above, then #{\operatorname{Ann}_{F[X]}(V_\alpha) = (\text{minimal polynomial of } \alpha)}.}
+}

@@ -1,0 +1,15 @@
+\title{Long parallel wires}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider two infinitely long, parallel, thin wires separated by a distance #{r}, and use cylindrical polars centred on wire #{2}. We have #{\mathbf{B}_2 = \frac{\mu_0 I_2}{2\pi r} \mathbf{e}_\phi}, and}
+
+##{\mathbf{F}_{12} = I_1 \int_{-\infty}^\infty \mathrm{d}z \, \mathbf{e}_z \times \mathbf{B}_2.}
+
+\p{The total force is infinite. The force per unit length is}
+
+##{I_1 \mathbf{e}_z \times \mathbf{B}_2 = -\frac{\mu_0 I_1 I_2}{2\pi r} \mathbf{e}_r.}
+
+\p{This is directed towards wire #{2} if #{I_1 I_2 > 0}. So the force is attractive if the currents are aligned and repulsive otherwise.}

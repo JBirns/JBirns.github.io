@@ -1,0 +1,28 @@
+\title{Simple random walk on #{\mathbb{Z}_+}}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw (-0.5,0) -- (7.5,0);
+\fill (0,0) circle (0.05) node[below] {$0$};
+\fill (1.5,0) circle (0.05) node[below] {$1$};
+\fill (4,0) circle (0.05) node[below] {$i-1$};
+\fill (5.5,0) circle (0.05) node[below] {$i$};
+\fill (7,0) circle (0.05) node[below] {$i+1$};
+\draw[->] (0,0.1) to[bend left=50] node[above] {$1$} (1.5,0.1);
+\draw[->] (5.5,0.1) to[bend right=50] node[above] {$q$} (4,0.1);
+\draw[->] (5.5,0.1) to[bend left=50] node[above] {$p$} (7,0.1);
+\end{tikzpicture}}
+
+\p{Let #{P(0, 1) = 1} and #{P(i, i+1) = p = 1 - P(i, i-1) = 1 - q} for all #{i \ge 1}. Let #{h_i = \mathbb{P}_i(T_0 < \infty)}. Then #{h_0 = 1} and #{h_i = p h_{i+1} + q h_{i-1}} for #{i \ge 1}.}
+
+\p{If #{p \ne q}, then #{h_i = a + b (q/p)^i}. Since #{h_0 = 1}, #{a + b = 1}, so #{h_i = a + (1 - a)(q/p)^i}.}
+
+\ul{
+\li{Assume #{q > p}. To get a non-negative solution we need #{a = 1}, so #{h_i = 1} for all #{i \ge 1}.}
+\li{Assume #{p > q}. Minimality requires #{a = 0}, so #{h_i = (q/p)^i} for all #{i \ge 1}.}
+}
+
+\p{If #{p = q = \frac12}, the general solution is #{h_i = a + bi}. Since #{h_0 = 1}, #{a = 1}; for non-negativity and minimality we need to take #{b = 0}. So #{h_i = 1} for all #{i \ge 1}.}

@@ -1,0 +1,7 @@
+\title{Measure}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A \em{measure} is an assignment of non-negative numbers to the states of a Markov chain.}

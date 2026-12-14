@@ -1,0 +1,19 @@
+\title{Order of #{PSL_2(\mathbb{Z}/p\mathbb{Z})}}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{p} is an odd prime then}
+
+##{|PSL_2(\mathbb{Z}/p\mathbb{Z})| = \frac{p(p-1)(p+1)}{2}.}
+
+\proof{
+\p{By \ref{GRM1S}, #{|GL_2(\mathbb{Z}/p\mathbb{Z})| = p(p-1)(p^2-1)}. The group homomorphism #{\det : GL_2(\mathbb{Z}/p\mathbb{Z}) \to (\mathbb{Z}/p\mathbb{Z})^\times} is surjective, e.g. #{\begin{pmatrix} a & 0 \\ 0 & 1 \end{pmatrix} \mapsto a}. Therefore}
+
+##{|SL_2(\mathbb{Z}/p\mathbb{Z})| = \frac{|GL_2(\mathbb{Z}/p\mathbb{Z})|}{p - 1} = p(p-1)(p+1).}
+
+\p{If #{\begin{pmatrix} \lambda & 0 \\ 0 & \lambda \end{pmatrix} \in SL_2(\mathbb{Z}/p\mathbb{Z})} then #{\lambda^2 \equiv 1 \pmod p}, so #{p \mid (\lambda - 1)(\lambda + 1)}, so #{\lambda \equiv \pm 1 \pmod p}. Thus #{Z \cap SL_2(\mathbb{Z}/p\mathbb{Z}) = \lbrace \pm I\rbrace }, and these are distinct since #{p \ne 2}. Thus}
+
+##{|PSL_2(\mathbb{Z}/p\mathbb{Z})| = \tfrac12 |SL_2(\mathbb{Z}/p\mathbb{Z})| = \frac{p(p-1)(p+1)}{2}.}
+}

@@ -1,0 +1,11 @@
+\title{Finitely generated torsion-free modules are free}
+\taxon{Corollary}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{R} be a ED. Then any finitely generated, torsion-free #{R}-module is free.}
+
+\proof{
+\p{#{M} is torsion-free, so it has no submodules of the form #{R/(d)} with #{d \ne 0} a non-unit. Thus #{M \cong R^m} for some #{m}.}
+}

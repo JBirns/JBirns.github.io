@@ -1,0 +1,20 @@
+\title{Recurrence and transience via return probabilities}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{If #{f_i = 1}, then #{i} is recurrent and #{\sum_{n \ge 0} P_{ii}(n) = \infty}.}
+\li{If #{f_i < 1}, then #{i} is transient and #{\sum_{n \ge 0} P_{ii}(n) < \infty}.}
+}
+
+\proof{
+\p{We have}
+
+##{\mathbb{E}_i[V_i] = \mathbb{E}_i\Bigl[\sum_{\ell=0}^\infty \mathbf{1}(X_\ell = i)\Bigr] = \sum_{\ell=0}^\infty P_{ii}(\ell).}
+
+\p{(1) If #{f_i = 1} then #{\mathbb{P}_i(V_i = \infty) = 1} by \ref{MC10}, so #{i} is recurrent. Then #{\mathbb{E}_i[V_i] = \infty}, so #{\sum_n P_{ii}(n) = \infty}.}
+
+\p{(2) If #{f_i < 1}, then \ref{MC10} gives #{\mathbb{E}_i[V_i] = \frac{1}{1 - f_i} < \infty}, so #{\sum_n P_{ii}(n) < \infty}. Hence #{\mathbb{P}_i(V_i < \infty) = 1}, and #{i} is transient.}
+}

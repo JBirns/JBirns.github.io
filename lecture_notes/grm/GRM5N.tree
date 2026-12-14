@@ -1,0 +1,11 @@
+\title{Quotients of finitely generated modules}
+\taxon{Corollary}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{N \le M} be an #{R}-submodule. If #{M} is finitely generated, then #{M/N} is finitely generated.}
+
+\proof{
+\p{Let #{f : R^n \to M} be a surjective #{R}-module homomorphism. Then #{R^n \xrightarrow{f} M \to M/N}, #{m \mapsto m + N}, is a surjective #{R}-module homomorphism.}
+}

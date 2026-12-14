@@ -1,0 +1,66 @@
+\title{Convergence theorem}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{P} be irreducible and aperiodic with invariant distribution #{\pi}, and let #{X \sim \text{Markov}(\lambda, P)}. Then for all #{y},}
+
+##{\mathbb{P}(X_n = y) \to \pi(y) \quad \text{as } n \to \infty.}
+
+\p{In particular (taking #{\lambda = \delta_x}), for all #{x} and #{y}, #{P^n(x, y) \to \pi(y)} as #{n \to \infty}.}
+
+\proof{
+\p{\em{Proof (coupling of Markov chains).} Let #{(Y_n)_{n \ge 0} \sim \text{Markov}(\pi, P)}, independent of #{X}. The idea is to run the two chains until they meet at a time #{T}, and then let #{X} follow #{Y}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw[->] (0,0) -- (7,0) node[right] {time};
+\draw[->] (0,0) -- (0,3);
+\draw[thick] plot coordinates {(0,2.6) (0.4,2.1) (0.8,2.3) (1.2,1.8) (1.6,1.9) (2,1.5) (2.4,1.6) (2.8,1.3) (3.2,1.25)};
+\draw[thick, gray] plot coordinates {(0,0.8) (0.4,1) (0.8,0.9) (1.2,1.1) (1.6,1.0) (2,1.2) (2.4,1.1) (2.8,1.3) (3.2,1.25)};
+\draw[thick, dashed] plot coordinates {(3.2,1.25) (3.6,1.4) (4,1.2) (4.4,1.35) (4.8,1.15) (5.2,1.3) (5.6,1.2) (6,1.4) (6.4,1.3)};
+\node[left] at (0,2.6) {$X$};
+\node[left] at (0,0.8) {$Y$};
+\node[above] at (6.4,1.4) {$Z$};
+\draw[dotted] (2.8,1.3) -- (2.8,0) node[below] {$T$};
+\end{tikzpicture}}
+
+\p{Consider #{((X_n, Y_n))_{n \ge 0} \sim \text{Markov}(\lambda \times \pi, \tilde P)}, where #{\tilde P((x, y), (x', y')) = P(x, x') P(y, y')}.}
+
+\p{\em{Claim: #{\tilde P} is irreducible.} Since #{P} is irreducible, there exist #{\ell, m} such that #{P^\ell(x, x') > 0} and #{P^m(y, y') > 0}. Then for all #{n} sufficiently large,}
+
+##{P^n(x, x') \ge \underbrace{P^\ell(x, x')}_{> 0} P^{n - \ell}(x', x') > 0, \qquad P^n(y, y') \ge \underbrace{P^m(y, y')}_{> 0} P^{n - m}(y', y') > 0,}
+
+\p{by aperiodicity of #{P} (\ref{MC25}). Hence #{\tilde P^n((x, y), (x', y')) = P^n(x, x') P^n(y, y') > 0} for sufficiently large #{n}.}
+
+\p{#{\tilde P} has invariant distribution #{\tilde\pi(x, y) = \pi(x) \pi(y)}, so #{\tilde P} is positive recurrent (\ref{MC1O}). Fix #{a \in I} and define #{T = \inf\lbrace n \ge 1 : (X_n, Y_n) = (a, a)\rbrace }. Then #{T} is a stopping time for #{(X, Y)}, and since #{\tilde P} is positive recurrent (and irreducible), #{\mathbb{P}(T < \infty) = 1} by \ref{MC16}.}
+
+\p{Consider the process}
+
+##{Z_n = \begin{cases} X_n & \text{if } n < T, \\ Y_n & \text{if } n \ge T. \end{cases}}
+
+\p{\em{Claim: #{Z \sim \text{Markov}(\lambda, P)}.} We have #{\mathbb{P}(Z_0 = x) = \mathbb{P}(X_0 = x) = \lambda(x)} since #{T > 0}. Let #{A = \lbrace Z_{n-1} = z_{n-1}, \dots, Z_0 = z_0\rbrace }. We need to show #{\mathbb{P}(Z_{n+1} = y \mid Z_n = x, A) = P(x, y)}. Now}
+
+##{\mathbb{P}(Z_{n+1} = y \mid Z_n = x, A) = \mathbb{P}(Z_{n+1} = y, T > n \mid Z_n = x, A) + \mathbb{P}(Z_{n+1} = y, T \le n \mid Z_n = x, A),}
+
+\p{and}
+
+##{\mathbb{P}(Z_{n+1} = y, T > n \mid Z_n = x, A) = \mathbb{P}(X_{n+1} = y \mid T > n, Z_n = x, A) \, \mathbb{P}(T > n \mid Z_n = x, A) = P(x, y) \, \mathbb{P}(T > n \mid Z_n = x, A),}
+
+\p{since #{\lbrace T > n\rbrace  = \lbrace T \le n\rbrace ^c} only depends on #{(X_0, Y_0), \dots, (X_n, Y_n)}, as #{T} is a stopping time, using the strong Markov property. Similarly}
+
+##{\mathbb{P}(Z_{n+1} = y, T \le n \mid Z_n = x, A) = P(x, y) \, \mathbb{P}(T \le n \mid Z_n = x, A).}
+
+\p{So #{\mathbb{P}(Z_{n+1} = y \mid Z_n = x, A) = P(x, y)} by the law of total probability. Thus #{(Z_n)_{n \ge 0}} has the same law as #{(X_n)_{n \ge 0}}.}
+
+\p{We want to show #{|\mathbb{P}(X_n = y) - \pi(y)| \to 0} as #{n \to \infty}. But #{Y} is stationary, so #{\mathbb{P}(Y_n = y) = \pi(y)} for all #{n}. Then}
+
+##{\begin{aligned}
+|\mathbb{P}(X_n = y) - \mathbb{P}(Y_n = y)| &= |\mathbb{P}(Z_n = y) - \mathbb{P}(Y_n = y)| \\
+&= |\mathbb{P}(Z_n = y, n < T) + \mathbb{P}(Z_n = y, n \ge T) - \mathbb{P}(Y_n = y)| \\
+&= |\mathbb{P}(X_n = y, n < T) + \mathbb{P}(Y_n = y, n \ge T) - \mathbb{P}(Y_n = y)| \\
+&= |\mathbb{P}(X_n = y, n < T) - \mathbb{P}(Y_n = y, n < T)| \le \mathbb{P}(T > n).
+\end{aligned}}
+
+\p{Taking #{n \to \infty}, we get #{\mathbb{P}(T > n) \to 0} because #{\mathbb{P}(T < \infty) = 1}.}
+}

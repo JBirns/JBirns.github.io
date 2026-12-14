@@ -1,0 +1,10 @@
+\title{Non-Noetherian rings}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{R = \mathbb{Z}[X_1, X_2, \dots] = \bigcup_{n \ge 1} \mathbb{Z}[X_1, \dots, X_n]}, i.e. polynomials in countably many variables. Then #{(X_1) \subsetneq (X_1, X_2) \subsetneq (X_1, X_2, X_3) \subsetneq \cdots} is an infinite ascending chain.}
+\li{#{R = \lbrace f \in \mathbb{Q}[X] : f(0) \in \mathbb{Z}\rbrace  \le \mathbb{Q}[X]}. Then #{(X) \subsetneq (\frac12 X) \subsetneq (\frac14 X) \subsetneq (\frac18 X) \subsetneq \cdots}, where the inclusions are strict since #{2 \in R} is not a unit.}
+}

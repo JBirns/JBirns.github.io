@@ -1,0 +1,231 @@
+\title{Electromagnetism and relativity}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{\strong{Review of special relativity}}
+
+\p{\strong{Lorentz transformations}}
+
+\p{In special relativity, we use spacetime coordinates}
+
+##{X^\mu = (ct, x, y, z) = (ct, \mathbf{x})}
+
+\p{(where #{c} is the speed of light) to describe time and position in an inertial frame #{S}. Greek indices such as #{\mu} and #{\nu} run from #{0} to #{3} to cover the dimensions of spacetime. Roman indices such as #{i} and #{j} run from #{1} to #{3} to cover the dimensions of space.}
+
+\p{#{X} is the \em{position four-vector}. Under a \em{Lorentz transformation} (LT) from #{S} to another inertial frame #{S'}, it transforms according to}
+
+##{X' = \Lambda X, \qquad (1)}
+
+\p{where #{\Lambda} is the #{4 \times 4} Lorentz transformation matrix. In index notation, #{X'^\mu = \Lambda^\mu{}_\nu X^\nu}, where the summation convention implies a sum from #{0} to #{3} over the repeated index #{\nu}. We have #{\frac{\partial X'^\mu}{\partial X^\nu} = \Lambda^\mu{}_\nu}.}
+
+\transclude{EM11}
+
+\p{A more general Lorentz transformation may combine a boost with spatial isometries (rotations and reflections).}
+
+\p{\strong{Four-vectors}}
+
+\p{A \em{four-vector} #{V} transforms as (1) under a Lorentz transformation: #{V' = \Lambda V}. The inner product of two four-vectors #{V} and #{W} is}
+
+##{V \cdot W = \eta_{\mu\nu} V^\mu W^\nu,}
+
+\p{where #{\eta_{\mu\nu}} is the \em{Minkowski metric tensor}. This is isotropic, having the same components}
+
+##{\eta_{\mu\nu} = \begin{pmatrix} -1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \end{pmatrix} = \operatorname{diag}(-1, 1, 1, 1)}
+
+\p{in any inertial frame. Thus}
+
+##{V \cdot W = -V^0W^0 + V^1W^1 + V^2W^2 + V^3W^3.}
+
+\p{The inner product is invariant under a Lorentz transformation:}
+
+##{V' \cdot W' = \eta_{\mu\nu} V'^\mu W'^\nu = \eta_{\mu\nu} \Lambda^\mu{}_\rho V^\rho \Lambda^\nu{}_\sigma W^\sigma = \eta_{\rho\sigma} V^\rho W^\sigma = V \cdot W,}
+
+\p{because a Lorentz transformation matrix satisfies #{\eta_{\mu\nu} \Lambda^\mu{}_\rho \Lambda^\nu{}_\sigma = \eta_{\rho\sigma}}, or in matrix notation #{\Lambda^T \eta \Lambda = \eta}, which implies #{\det(\Lambda) = \pm 1}.}
+
+\p{The \em{square} of a four-vector #{V},}
+
+##{V \cdot V = \eta_{\mu\nu} V^\mu V^\nu = -V^0V^0 + V^iV^i = -(V^0)^2 + (V^1)^2 + (V^2)^2 + (V^3)^2,}
+
+\p{is also Lorentz invariant. #{V} is \em{timelike} if #{V \cdot V < 0}, \em{spacelike} if #{V \cdot V > 0}, and \em{null} (or \em{lightlike}) if #{V \cdot V = 0}.}
+
+\p{An important example is the invariant \em{spacetime interval} between two events,}
+
+##{\Delta s^2 = \Delta X \cdot \Delta X = -c^2\Delta t^2 + \Delta x^2 + \Delta y^2 + \Delta z^2.}
+
+\p{This is also used in differential form, #{\mathrm{d}s^2 = \mathrm{d}X \cdot \mathrm{d}X = -c^2\mathrm{d}t^2 + \mathrm{d}x^2 + \mathrm{d}y^2 + \mathrm{d}z^2}.}
+
+\p{\strong{Proper time and four-velocity}}
+
+\p{A particle traces out a curve in spacetime, called its \em{world line}. Let the world line in #{S} be #{X^\mu(\lambda)}, parametrised by the real variable #{\lambda}. Then #{V^\mu = \frac{\mathrm{d}X^\mu}{\mathrm{d}\lambda}} is a four-vector. The curve is timelike if #{V^\mu} is timelike, etc., and this property is independent of how the curve is parametrised.}
+
+\p{Massive particles travel slower than light and have timelike world lines. We can use the \em{proper time} #{\tau} (the time experienced by the particle) to parametrise the world line (analogous to arc length in Euclidean space). #{\tau(\lambda)} can be defined by}
+
+##{c\frac{\mathrm{d}\tau}{\mathrm{d}\lambda} = \sqrt{-V \cdot V} \implies \tau = \frac1c \int \sqrt{-\eta_{\mu\nu} \frac{\mathrm{d}X^\mu}{\mathrm{d}\lambda} \frac{\mathrm{d}X^\nu}{\mathrm{d}\lambda}} \, \mathrm{d}\lambda}
+
+\p{(with an arbitrary additive constant). By the chain rule, the right-hand side, and therefore #{\tau}, is invariant under a reparametrisation #{\lambda \mapsto \tilde\lambda(\lambda)}. The differential form is #{c^2\mathrm{d}\tau^2 = -\mathrm{d}X \cdot \mathrm{d}X = -\mathrm{d}s^2 > 0}.}
+
+\p{The \em{four-velocity} of a massive particle is}
+
+##{U = \frac{\mathrm{d}X}{\mathrm{d}\tau},}
+
+\p{and satisfies #{U \cdot U = -c^2} (which is indeed Lorentz invariant). Since #{X^\mu = (ct, \mathbf{x})},}
+
+##{U^\mu = \frac{\mathrm{d}t}{\mathrm{d}\tau}(c, \mathbf{u}),}
+
+\p{where #{\mathbf{u} = \frac{\mathrm{d}\mathbf{x}}{\mathrm{d}t}} is the three-velocity. Thus #{U \cdot U = \left(\frac{\mathrm{d}t}{\mathrm{d}\tau}\right)^2 (-c^2 + |\mathbf{u}|^2)}, from which}
+
+##{\frac{\mathrm{d}t}{\mathrm{d}\tau} = \frac{1}{\sqrt{1 - |\mathbf{u}|^2/c^2}} = \gamma_u.}
+
+\p{Thus #{U^\mu = \gamma_u(c, \mathbf{u})}.}
+
+\p{The \em{four-momentum} of a massive particle with rest mass #{m > 0} is}
+
+##{P^\mu = mU^\mu = m\gamma_u(c, \mathbf{u}) = \left( \frac Ec, \mathbf{p} \right),}
+
+\p{where #{E} is the energy and #{\mathbf{p}} is the three-momentum. Its square is}
+
+##{P \cdot P = -\left(\frac Ec\right)^2 + |\mathbf{p}|^2 = -m^2c^2,}
+
+\p{consistent with the relation #{E = \sqrt{m^2c^4 + |\mathbf{p}|^2c^2}} between energy and momentum.}
+
+\p{In the Newtonian limit #{|\mathbf{u}|^2 \ll c^2}, we have #{\mathbf{p} = m\gamma_u \mathbf{u} \approx m\mathbf{u}} and}
+
+##{E = m\gamma_u c^2 \approx m\left(1 + \frac12 \frac{|\mathbf{u}|^2}{c^2}\right)c^2 = mc^2 + \frac12 m|\mathbf{u}|^2.}
+
+\p{In the rest frame of the particle, #{\mathbf{u} = \mathbf{0}} and #{E = mc^2}, which is the \em{rest energy}. Massless particles such as photons travel at the speed of light (in any inertial frame) and have null world lines. They have #{E = |\mathbf{p}|c}.}
+
+\p{\strong{Covectors and tensors}}
+
+\p{Let #{Y_\mu = \frac{\partial f}{\partial X^\mu}} be the derivative of a scalar field #{f(X)} on spacetime. How does this transform under a Lorentz transformation? By the chain rule,}
+
+##{\frac{\partial f}{\partial X'^\mu} = \frac{\partial X^\nu}{\partial X'^\mu} \frac{\partial f}{\partial X^\nu}, \qquad \text{i.e.} \qquad Y'_\mu = (\Lambda^{-1})^\nu{}_\mu Y_\nu, \qquad (2)}
+
+\p{where #{(\Lambda^{-1})^\nu{}_\mu = \frac{\partial X^\nu}{\partial X'^\mu}} is the inverse Lorentz transformation matrix, satisfying}
+
+##{\Lambda^\mu{}_\nu (\Lambda^{-1})^\nu{}_\rho = \frac{\partial X'^\mu}{\partial X^\nu} \frac{\partial X^\nu}{\partial X'^\rho} = \frac{\partial X'^\mu}{\partial X'^\rho} = \delta^\mu_\rho.}
+
+\p{The derivative is an example of a \em{covector}. Generally, a covector transforms as (2): #{Y' = \Lambda^{-1} Y} (acting on the lower index).}
+
+\transclude{EM12}
+
+\p{A #{(1, 0)} tensor is a (four-)vector, a #{(0, 1)} tensor is a covector, and a #{(0, 0)} tensor is a \em{scalar} (a Lorentz invariant). It is straightforward to show the following.}
+
+\ul{
+\li{A linear combination of #{(r, s)} tensors is also an #{(r, s)} tensor, e.g. #{A^{\mu\nu}{}_{\rho\sigma} = aB^{\mu\nu}{}_{\rho\sigma} + bC^{\mu\nu}{}_{\rho\sigma}} where #{a} and #{b} are scalars. The free indices must match.}
+\li{The \em{outer product} of tensors of type #{(r_1, s_1)} and #{(r_2, s_2)} is a tensor of type #{(r_1 + r_2, s_1 + s_2)}, e.g. #{A^{\mu\nu}{}_{\rho\sigma} = B^{\mu\nu} C_{\rho\sigma}}.}
+\li{The \em{derivative} of a tensor field of type #{(r, s)} is a tensor field of type #{(r, s + 1)}, e.g. #{A_\mu{}^{\nu\rho}{}_\sigma = \partial_\mu B^{\nu\rho}{}_\sigma}, where #{\partial_\mu = \frac{\partial}{\partial X^\mu}}.}
+\li{The \em{contraction} of an #{(r, s)} tensor (with #{r, s > 0}) on a pair of its indices is an #{(r - 1, s - 1)} tensor, e.g. #{A^\mu{}_\rho = B^{\mu\nu}{}_{\rho\nu}}. This works only if the pair consists of one “up” and one “down” index.}
+}
+
+\p{The summation convention on spacetime requires the repeated Greek index to appear once up and once down. Note that, e.g., #{\sum_{\mu=0}^3 X^\mu X^\mu = c^2t^2 + |\mathbf{x}|^2} is not a scalar (Lorentz invariant), unlike #{X \cdot X = -c^2t^2 + |\mathbf{x}|^2}.}
+
+\p{A tensor is \em{isotropic} if its components are the same in every inertial frame. The metric tensor #{\eta_{\mu\nu} = \operatorname{diag}(-1, 1, 1, 1)} is an isotropic #{(0, 2)} tensor, and its inverse #{\eta^{\mu\nu} = \operatorname{diag}(-1, 1, 1, 1)} is an isotropic #{(2, 0)} tensor (exercise). The Kronecker delta symbol #{\delta^\mu_\nu = \operatorname{diag}(1, 1, 1, 1)} is an isotropic #{(1, 1)} tensor (exercise). The Levi-Civita epsilon symbol}
+
+##{\varepsilon_{\mu\nu\rho\sigma} = \begin{cases} +1 & \text{if } (\mu, \nu, \rho, \sigma) \text{ is an even permutation of } (0, 1, 2, 3), \\ -1 & \text{if it is an odd permutation}, \\ 0 & \text{otherwise}, \end{cases}}
+
+\p{is an isotropic \em{pseudo-tensor} of type #{(0, 4)} (Example Sheet 3, Question 5). A pseudo-tensor of type #{(r, s)} satisfies the same transformation law as a tensor but with an extra factor of #{\det(\Lambda) = \pm 1}.}
+
+\p{The Lorentz transformation matrix #{\Lambda} is \em{not} a tensor. A \em{tensor equation} is one in which every term is a tensor of the same type and transforms identically under a Lorentz transformation. Such an equation is said to be \em{covariant} and is valid in any inertial frame.}
+
+\p{\strong{Vector calculus in spacetime}}
+
+\p{The spacetime derivative of a scalar field #{f(X)} is the covector field}
+
+##{\partial_\mu f = (\partial_0 f, \partial_i f) = \left( \frac1c \frac{\partial f}{\partial t}, \nabla f \right).}
+
+\p{The spacetime divergence of a (four-)vector field #{V(X) = (V^0, \mathbf{V})} is a scalar field,}
+
+##{\partial_\mu V^\mu = \partial_0 V^0 + \partial_i V^i = \frac1c \frac{\partial V^0}{\partial t} + \nabla \cdot \mathbf{V}.}
+
+\p{In #{\mathbb{R}^3} the curl involves the antisymmetric part of the derivative of a vector field. The spacetime equivalent is the antisymmetric derivative of a covector field #{Y(X)}, a tensor field of type #{(0, 2)}: #{\partial_\mu Y_\nu - \partial_\nu Y_\mu}.}
+
+\p{The generalisation of the Laplacian #{\nabla^2} is the \em{d’Alembertian}, a scalar differential operator}
+
+##{\Box = \eta^{\mu\nu} \partial_\mu \partial_\nu = -\partial_0\partial_0 + \partial_i\partial_i = -\frac{1}{c^2} \frac{\partial^2}{\partial t^2} + \nabla^2.}
+
+\p{The wave equation for a scalar field #{f(X)} is #{\Box f = 0}. This is a scalar equation only for waves that travel at #{c}.}
+
+\p{\strong{Raising and lowering}}
+
+\p{The metric tensor provides an isomorphism between vectors (#{V^\mu}) and covectors (#{V_\mu}):}
+
+##{V^\mu = \eta^{\mu\nu} V_\nu, \qquad V_\mu = \eta_{\mu\nu} V^\nu.}
+
+\p{These operations are known as \em{raising} and \em{lowering} indices. Raising or lowering simply changes the sign of the #{0} (time) component, while leaving the spatial components unchanged. So raising or lowering a Roman index changes nothing. For example, for the four-velocity #{U^\mu = \gamma_u(c, \mathbf{u})} and #{U_\mu = \gamma_u(-c, \mathbf{u})}, and for the derivative}
+
+##{\partial_\mu f = \left( \frac1c \frac{\partial f}{\partial t}, \nabla f \right), \qquad \partial^\mu f = \left( -\frac1c \frac{\partial f}{\partial t}, \nabla f \right).}
+
+\p{The inner product of two four-vectors can be written variously as}
+
+##{V \cdot W = \eta_{\mu\nu} V^\mu W^\nu = V^\mu W_\mu = V_\mu W^\mu = \eta^{\mu\nu} V_\mu W_\nu.}
+
+\p{Raising and lowering can be applied to any tensor index, e.g. #{T_\mu{}^\nu = \eta_{\mu\rho} T^{\rho\nu}} and #{T^\mu{}_\nu = \eta_{\nu\rho} T^{\mu\rho}}.}
+
+\p{\em{Exercise:} show that #{\eta^\mu{}_\nu = \delta^\mu_\nu}.}
+
+\p{A tensor may be \em{symmetric} or \em{antisymmetric} on a pair of its indices if they are both “down” or both “up”. \em{Exercise:} show this property is preserved if both indices are raised or lowered.}
+
+\p{\strong{Charge conservation}}
+
+\p{The equation of charge conservation, #{\frac{\partial \rho}{\partial t} + \nabla \cdot \mathbf{J} = 0}, can be written in the form of a spacetime divergence,}
+
+##{\partial_\mu J^\mu = 0, \qquad (1)}
+
+\p{by defining the \em{charge-current density four-vector} (or \em{four-current density})}
+
+##{J^\mu = (\rho c, \mathbf{J}).}
+
+\p{Equation (1) is a scalar (Lorentz invariant) equation, valid in any inertial frame.}
+
+\transclude{EM13}
+
+\transclude{EM14}
+
+\p{\strong{The electromagnetic tensor}}
+
+\p{The relativistic equation of motion for a massive particle is}
+
+##{\frac{\mathrm{d}P^\mu}{\mathrm{d}\tau} = f^\mu, \qquad (2)}
+
+\p{where #{\tau} is proper time and #{f^\mu} is the \em{four-force}. Since #{P \cdot P = -m^2c^2}, #{f^\mu} must satisfy #{f \cdot P = 0}. In detail,}
+
+##{\frac{\mathrm{d}}{\mathrm{d}\tau}(\eta_{\mu\nu} P^\mu P^\nu) = \eta_{\mu\nu}\left( \frac{\mathrm{d}P^\mu}{\mathrm{d}\tau} P^\nu + P^\mu \frac{\mathrm{d}P^\nu}{\mathrm{d}\tau} \right) = \eta_{\mu\nu}(f^\mu P^\nu + P^\mu f^\nu) = 2\eta_{\mu\nu} f^\mu P^\nu = 2f_\mu P^\mu = 0.}
+
+\p{How can we express the Lorentz force as a four-vector (or covector)? (All known charged particles are massive.) It should be proportional to #{q} and linear in #{U^\mu}. Assume}
+
+##{f_\mu = qF_{\mu\nu} U^\nu \qquad (3)}
+
+\p{for some #{(0, 2)} tensor #{F_{\mu\nu}}. Then #{f \cdot P = 0 \iff qmF_{\mu\nu} U^\mu U^\nu = 0}, and this is satisfied for all #{U} if #{F_{\mu\nu}} is antisymmetric. The spatial components of (3) are}
+
+##{f_i = q(F_{i0} U^0 + F_{ij} U^j) = \gamma_u q(F_{i0} c + F_{ij} u_j).}
+
+\p{For this to agree with #{\gamma_u q(E_i + \varepsilon_{ijk} u_j B_k)} (the factor #{\gamma_u} comes from converting #{\frac{\mathrm{d}}{\mathrm{d}t}} into #{\frac{\mathrm{d}}{\mathrm{d}\tau}}), we require}
+
+##{F_{i0} = \frac{E_i}{c}, \qquad F_{ij} = \varepsilon_{ijk} B_k.}
+
+\p{By antisymmetry, #{F_{00} = 0} and #{F_{0i} = -E_i/c}. Thus}
+
+##{F_{\mu\nu} = \begin{pmatrix} 0 & -E_x/c & -E_y/c & -E_z/c \\ E_x/c & 0 & B_z & -B_y \\ E_y/c & -B_z & 0 & B_x \\ E_z/c & B_y & -B_x & 0 \end{pmatrix}}
+
+\p{is the \em{electromagnetic (field) tensor}.}
+
+\p{Note: neither #{\mathbf{E}} nor #{\mathbf{B}} is the spatial part of a four-vector. However, for a particle with four-velocity #{U}, #{F_{\mu\nu} U^\nu} is a four-vector that equals #{(0, \mathbf{E})} in the particle’s rest frame.}
+
+\p{By construction, the spatial components of (2) give the relativistic equation of motion}
+
+##{\frac{\mathrm{d}\mathbf{p}}{\mathrm{d}\tau} = \gamma_u q(\mathbf{E} + \mathbf{u} \times \mathbf{B}),}
+
+\p{where #{\mathbf{p} = \gamma_u m\mathbf{u}} is the relativistic three-momentum. Equivalently,}
+
+##{\frac{\mathrm{d}\mathbf{p}}{\mathrm{d}t} = q(\mathbf{E} + \mathbf{u} \times \mathbf{B}) = \mathbf{F},}
+
+\p{the three-force, which is familiar. The time component of (2) is}
+
+##{\frac{\mathrm{d}P^0}{\mathrm{d}\tau} = f^0 = -f_0 = -qF_{0i} U^i = q\frac{E_i}{c} \gamma_u u_i,}
+
+\p{equivalent to}
+
+##{\frac{\mathrm{d}E}{\mathrm{d}\tau} = q\gamma_u \mathbf{E} \cdot \mathbf{u}, \qquad \text{or} \qquad \frac{\mathrm{d}E}{\mathrm{d}t} = q\mathbf{E} \cdot \mathbf{u} = \mathbf{F} \cdot \mathbf{u},}
+
+\p{which is also familiar (here #{E} on the left is the particle’s energy).}

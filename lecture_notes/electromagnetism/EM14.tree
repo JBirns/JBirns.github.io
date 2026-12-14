@@ -1,0 +1,26 @@
+\title{A current-carrying wire in a moving frame}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose that in #{S} we have a wire in which particles of charge #{+q} and number density #{n_+} move along the wire with three-velocity #{(u, 0, 0)}, and particles of charge #{-q} and number density #{n_- = n_+} move with three-velocity #{(-u, 0, 0)}. The net charge density is #{\rho = n_+q - n_-q = 0} and the net current density is}
+
+##{\mathbf{J} = n_+q(u, 0, 0) - n_-q(-u, 0, 0) = (2n_+qu, 0, 0).}
+
+\p{The wire is uncharged but carries a current. So #{\mathbf{E} = 0} and #{\mathbf{B} \ne 0}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw (0,0.8) -- (6,0.8);
+\draw (0,-0.8) -- (6,-0.8);
+\draw (0,0) ellipse (0.25 and 0.8);
+\draw (6,0.8) arc (90:-90:0.25 and 0.8);
+\node[blue] at (1.5,0.4) {$+$}; \draw[blue,->] (1.7,0.4) -- (2.3,0.4);
+\node[blue] at (3,-0.2) {$+$}; \draw[blue,->] (3.2,-0.2) -- (3.8,-0.2);
+\node[blue] at (5,0.1) {$+$}; \draw[blue,->] (5.2,0.1) -- (5.8,0.1);
+\node[red] at (4,0.4) {$-$}; \draw[red,->] (3.8,0.4) -- (3.2,0.4);
+\node[red] at (2,-0.5) {$-$}; \draw[red,->] (1.8,-0.5) -- (1.2,-0.5);
+\node[red] at (2.8,0.1) {$-$}; \draw[red,->] (2.6,0.1) -- (2,0.1);
+\end{tikzpicture}}
+
+\p{In #{S'}, the positive and negative particles have different #{x}-velocities #{\frac{\pm u - v}{1 \mp uv/c^2}}, and therefore different charge densities because of length contraction. The wire has a net charge and therefore #{\mathbf{E}' \ne 0}. So a magnetic field in one frame can produce an electric field in another (and vice versa).}

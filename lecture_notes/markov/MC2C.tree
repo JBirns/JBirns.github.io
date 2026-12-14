@@ -1,0 +1,20 @@
+\title{Poisson process}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The simplest example of a continuous time Markov chain is the Poisson process. Let #{S_1, S_2, \dots} be IID #{\sim \operatorname{Exp}(\lambda)}, let #{J_i = \sum_{j=1}^i S_j} (with #{J_0 = 0}), and set #{X_t = i} if #{J_i \le t < J_{i+1}}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw[->] (0,0) -- (7,0);
+\fill (0,0) circle (0.05) node[below] {$0$};
+\draw (1.5,-0.1) -- (1.5,0.1) node[above] {$J_1$};
+\draw (3,-0.1) -- (3,0.1) node[above] {$J_2$};
+\draw (5.5,-0.1) -- (5.5,0.1) node[above] {$J_3$};
+\draw (4.3,-0.1) -- (4.3,0.1);
+\node[below] at (4.3,-0.1) {$t$};
+\draw[<->] (1.5,-0.4) -- node[below] {$S_2$} (3,-0.4);
+\end{tikzpicture}}
+
+\p{Here #{X_t = 2}, since #{J_2 \le t < J_3}.}

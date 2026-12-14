@@ -1,0 +1,11 @@
+\title{Detailed balance implies invariance}
+\taxon{Lemma}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\mu} be a distribution satisfying #{\mu(x) P(x, y) = \mu(y) P(y, x)} for all #{x, y}. Then #{\mu} is an invariant distribution.}
+
+\proof{
+\p{#{\sum_x \mu(x) P(x, y) = \sum_x \mu(y) P(y, x) = \mu(y)}, so #{\mu = \mu P}.}
+}

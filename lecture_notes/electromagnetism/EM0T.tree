@@ -1,0 +1,19 @@
+\title{Faraday’s law for a static circuit}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider a closed curve #{C} that is the boundary of a time-independent open surface #{S}. Then}
+
+##{\mathcal{E} = -\frac{\mathrm{d}\mathcal{F}}{\mathrm{d}t},}
+
+\p{where #{\mathcal{E} = \oint_C \mathbf{E} \cdot \mathrm{d}\mathbf{x}} is the \em{electromotive force} (emf) around #{C} and #{\mathcal{F} = \int_S \mathbf{B} \cdot \mathrm{d}\mathbf{S}} is the \em{magnetic flux} through #{S}.}
+
+\proof{
+\p{Integrate (M3) over #{S} and use Stokes’ theorem:}
+
+##{\oint_C \mathbf{E} \cdot \mathrm{d}\mathbf{x} = \int_S -\frac{\partial \mathbf{B}}{\partial t} \cdot \mathrm{d}\mathbf{S} = -\frac{\mathrm{d}}{\mathrm{d}t} \int_S \mathbf{B} \cdot \mathrm{d}\mathbf{S},}
+
+\p{since #{S} is time-independent.}
+}

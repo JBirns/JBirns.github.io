@@ -1,0 +1,11 @@
+\title{Projective linear groups}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{projective general linear group} is #{PGL_n(F) = GL_n(F)/Z} and the \em{projective special linear group} is}
+
+##{PSL_n(F) = \frac{SL_n(F)}{Z \cap SL_n(F)} \cong \frac{Z \cdot SL_n(F)}{Z}}
+
+\p{by the second isomorphism theorem.}

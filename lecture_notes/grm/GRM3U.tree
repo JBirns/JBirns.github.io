@@ -1,0 +1,12 @@
+\title{Euclidean domain}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An integral domain is called a \em{Euclidean domain} (ED) if there is a function #{\phi : R \setminus \lbrace 0\rbrace  \to \mathbb{Z}_{\ge 0}} (a \em{Euclidean function}) such that:}
+
+\ol{
+\li{if #{a \mid b} then #{\phi(a) \le \phi(b)};}
+\li{if #{a, b \in R} with #{b \ne 0}, there exist #{q, r \in R} with #{a = bq + r} and either #{r = 0} or #{\phi(r) < \phi(b)}.}
+}

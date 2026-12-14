@@ -1,0 +1,7 @@
+\title{Characteristic of an integral domain}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{\operatorname{char}(R) = n} then #{\mathbb{Z}/n\mathbb{Z} \le R} (up to isomorphism). So if #{R} is an integral domain then #{\mathbb{Z}/n\mathbb{Z}} is an integral domain, so #{n\mathbb{Z} \trianglelefteq \mathbb{Z}} is a prime ideal, i.e. #{n = 0} or #{n = p} is prime. In particular, a field either has characteristic #{0} (and so contains #{\mathbb{Q}}) or has characteristic #{p} (and contains #{\mathbb{F}_p \cong \mathbb{Z}/p\mathbb{Z}}).}

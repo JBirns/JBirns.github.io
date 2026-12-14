@@ -1,0 +1,45 @@
+\title{Sylow theorems}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{G} be a finite group of order #{p^a m}, where #{p} is a prime with #{p \nmid m}. Then}
+
+\ol{
+\li{the set #{\operatorname{Syl}_p(G) = \lbrace P \le G : |P| = p^a\rbrace } of \em{Sylow #{p}-subgroups} is non-empty;}
+\li{all elements of #{\operatorname{Syl}_p(G)} are conjugate;}
+\li{#{n_p := |\operatorname{Syl}_p(G)|} satisfies #{n_p \equiv 1 \pmod p} and #{n_p \mid |G|} (and so #{n_p \mid m}).}
+}
+
+\proof{
+\p{Let #{|G| = p^a m}, with #{p} prime and #{p \nmid m}.}
+
+\p{(1) Let #{\Omega} be the set of all subsets of #{G} of size #{p^a}. Then}
+
+##{|\Omega| = \binom{p^a m}{p^a} = \frac{p^a m}{p^a} \cdot \frac{p^a m - 1}{p^a - 1} \cdots \frac{p^a m - p^a + 1}{1}.}
+
+\p{For #{0 \le k < p^a}, the numbers #{p^a m - k} and #{p^a - k} are divisible by the same power of #{p}. Therefore #{|\Omega|} is coprime to #{p}. (#{\dagger})}
+
+\p{Let #{G} act on #{\Omega} by left multiplication, i.e. for #{g \in G} and #{X \in \Omega}, #{g * X = \lbrace gx : x \in X\rbrace  \in \Omega}. For any #{X \in \Omega} we have #{|G_X| \, |\operatorname{orb}_G(X)| = |G| = p^a m}. By (#{\dagger}), since the orbits partition #{\Omega}, there exists #{X} such that #{|\operatorname{orb}_G(X)|} is coprime to #{p}. Thus}
+
+##{p^a \mid |G_X|. \qquad (a)}
+
+\p{On the other hand, if #{g \in G} and #{x \in X}, then #{g \in (gx^{-1}) * X} and hence}
+
+##{G = \bigcup_{g \in G} g * X = \bigcup_{Y \in \operatorname{orb}_G(X)} Y,}
+
+\p{so #{|G| \le |\operatorname{orb}_G(X)| \, |X|}, and so}
+
+##{|G_X| = \frac{|G|}{|\operatorname{orb}_G(X)|} \le |X| = p^a. \qquad (b)}
+
+\p{Then (a) and (b) give #{|G_X| = p^a}, i.e. #{G_X \in \operatorname{Syl}_p(G)}.}
+
+\p{(2) We prove a stronger result, \ref{GRM1P} below.}
+
+\p{(3) Let #{G} act on #{\operatorname{Syl}_p(G)} by conjugation. By Sylow (2), the action is transitive. Then the orbit–stabiliser theorem implies #{n_p = |\operatorname{Syl}_p(G)|} divides #{|G|}.}
+
+\p{Now let #{P \in \operatorname{Syl}_p(G)}. Then #{P} acts on #{\operatorname{Syl}_p(G)} by conjugation. The orbits have size dividing #{|P| = p^a}, so their sizes are either #{1} or a multiple of #{p}. To show #{n_p \equiv 1 \pmod p}, it suffices to show that #{\lbrace P\rbrace } is the unique orbit of size #{1}.}
+
+\p{If #{\lbrace Q\rbrace } is an orbit of size #{1}, then #{P} normalises #{Q}, i.e. #{P \le N_G(Q)}; also #{Q \le N_G(Q)}. Now #{P} and #{Q} are Sylow #{p}-subgroups of #{N_G(Q)}. Hence by (2) they are conjugate in #{N_G(Q)}, and hence equal since #{Q \trianglelefteq N_G(Q)}. Thus #{\lbrace P\rbrace } is the unique orbit of size #{1}.}
+}

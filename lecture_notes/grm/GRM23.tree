@@ -1,0 +1,10 @@
+\title{Abelian groups of orders #{8} and #{12}}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{The abelian groups of order #{8} are #{C_8}, #{C_2 \times C_4}, #{C_2 \times C_2 \times C_2}.}
+\li{The abelian groups of order #{12} are #{C_2 \times C_2 \times C_3 \cong C_2 \times C_6} and #{C_4 \times C_3 \cong C_{12}}; the first forms come from \ref{GRM20} and the second from \ref{GRM21}.}
+}

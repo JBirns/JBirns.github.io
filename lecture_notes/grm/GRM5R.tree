@@ -1,0 +1,13 @@
+\title{Torsion}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{M} be an #{R}-module.}
+
+\ol{
+\li{An element #{m \in M} is \em{torsion} if there exists #{0 \ne r \in R} with #{r \cdot m = 0}.}
+\li{#{M} is a \em{torsion module} if every #{m \in M} is torsion.}
+\li{#{M} is \em{torsion-free} if every #{0 \ne m \in M} is not torsion.}
+}

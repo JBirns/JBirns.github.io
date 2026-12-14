@@ -1,0 +1,18 @@
+\title{Comparison of classes of integral domains}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We have ED #{\implies} PID #{\implies} UFD #{\implies} integral domain, and the implications are strict:}
+
+##{\begin{array}{l|cccc}
+ & \text{ED} & \text{PID} & \text{UFD} & \text{integral domain} \\ \hline
+\mathbb{Z}/4\mathbb{Z} & \times & \times & \times & \times \\
+\mathbb{Z}[\sqrt{-5}] & \times & \times & \times & \text{✓} \\
+\mathbb{Z}[X] & \times & \times & \text{✓} & \text{✓} \\
+\mathbb{Z}\bigl[\frac{1 + \sqrt{-19}}{2}\bigr] & \times & \text{✓} & \text{✓} & \text{✓} \\
+\mathbb{Z}[i] & \text{✓} & \text{✓} & \text{✓} & \text{✓}
+\end{array}}
+
+\p{That #{\mathbb{Z}[X]} is a UFD is proved in the next section; the example #{\mathbb{Z}[\frac{1 + \sqrt{-19}}{2}]} is studied in Part II Number Fields.}

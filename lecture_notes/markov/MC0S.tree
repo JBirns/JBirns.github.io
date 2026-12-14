@@ -1,0 +1,14 @@
+\title{The strong Markov property}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Recall the simple Markov property: if #{X \sim \text{Markov}(\lambda, P)}, #{m \in \mathbb{N}} and #{i \in I}, then conditional on #{X_m = i}, #{(X_{m+n})_{n \ge 0}} is Markov#{(\delta_i, P)} and is independent of #{X_0, \dots, X_m}. The past is independent of the future given the present.}
+
+\transclude{MC0T}
+
+\transclude{MC0U}
+
+\transclude{MC0V}
+
+\transclude{MC0W}

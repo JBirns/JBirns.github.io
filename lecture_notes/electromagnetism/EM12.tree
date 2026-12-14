@@ -1,0 +1,11 @@
+\title{Tensor}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A (four-)\em{tensor of type #{(r, s)}} is an object whose #{4^{r+s}} components transform as}
+
+##{T'^{\mu_1 \dots \mu_r}{}_{\nu_1 \dots \nu_s} = \Lambda^{\mu_1}{}_{\rho_1} \cdots \Lambda^{\mu_r}{}_{\rho_r} (\Lambda^{-1})^{\sigma_1}{}_{\nu_1} \cdots (\Lambda^{-1})^{\sigma_s}{}_{\nu_s} T^{\rho_1 \dots \rho_r}{}_{\sigma_1 \dots \sigma_s}}
+
+\p{under a Lorentz transformation. (Any ordering of the up and down indices is possible, e.g. #{A_\mu{}^\nu} or #{B^\mu{}_{\nu\rho}{}^\sigma}.) Each “up” index transforms like a vector, and each “down” index like a covector.}

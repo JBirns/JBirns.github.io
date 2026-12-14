@@ -1,0 +1,27 @@
+\title{Resistance of a wire}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider a straight wire of length #{L} in the direction of the unit vector #{\mathbf{n}}, with uniform cross-sectional area #{A} and conductivity #{\sigma}. If the electric field is #{\mathbf{E} = E\mathbf{n}} where #{E = \text{const}}, then #{\mathbf{J} = \sigma E\mathbf{n}} and the total current is #{I = \sigma EA}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw (-0.7,-1.5) -- (-0.7,1.5);
+\draw (0.7,-1.5) -- (0.7,1.5);
+\draw (0,1.5) ellipse (0.7 and 0.2) node {$A$};
+\draw[dashed] (0,-1.5) ellipse (0.7 and 0.2);
+\node at (0,0) {$\sigma$};
+\draw[->] (-1.2,-0.3) -- (-1.2,0.5) node[above] {$\mathbf{n}$};
+\draw[<->] (1.2,-1.5) -- node[right] {$L$} (1.2,1.5);
+\end{tikzpicture}}
+
+\p{The potential difference (voltage) along the wire is}
+
+##{V = \int \mathbf{E} \cdot \mathrm{d}\mathbf{x} = EL = \frac{IL}{\sigma A},}
+
+\p{so}
+
+##{V = IR, \qquad \text{where } R = \frac{L}{\sigma A}}
+
+\p{is the \em{resistance} of the wire.}

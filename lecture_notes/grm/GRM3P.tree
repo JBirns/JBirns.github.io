@@ -1,0 +1,28 @@
+\title{Irreducible does not imply prime}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let}
+
+##{R = \mathbb{Z}[\sqrt{-5}] = \lbrace a + b\sqrt{-5} : a, b \in \mathbb{Z}\rbrace  \le \mathbb{C}, \qquad R \cong \mathbb{Z}[X]/(X^2 + 5).}
+
+\p{#{R} is a subring of #{\mathbb{C}}, so is an integral domain. Define a function #{N : R \to \mathbb{Z}_{\ge 0}}, #{a + b\sqrt{-5} \mapsto a^2 + 5b^2}, “the norm”. Note that #{N(z_1 z_2) = N(z_1) N(z_2)}.}
+
+\p{\em{Claim: #{R^\times = \lbrace \pm 1\rbrace }.} If #{r \in R^\times}, i.e. #{rs = 1} for some #{s \in R}, then #{N(r) N(s) = N(1) = 1}, so #{N(r) = 1}. But the only integer solutions to #{a^2 + 5b^2 = 1} are #{(a, b) = (1, 0), (-1, 0)}.}
+
+\p{\em{Claim: #{2 \in R} is irreducible.} Suppose #{2 = rs} with #{r, s \in R}. Then #{4 = N(2) = N(r) N(s)}. Since #{a^2 + 5b^2 = 2} has no integer solutions, #{R} has no elements of norm #{2}. Thus #{N(r) = 1} and #{N(s) = 4} (or vice versa). But #{N(r) = 1 \implies r} is a unit (e.g. #{r \bar r = 1}).}
+
+\p{Similarly #{3}, #{1 + \sqrt{-5}} and #{1 - \sqrt{-5}} are irreducible (as there are no elements of norm #{3}).}
+
+\p{Now #{(1 + \sqrt{-5})(1 - \sqrt{-5}) = 6 = 2 \cdot 3}. Thus #{2 \mid (1 + \sqrt{-5})(1 - \sqrt{-5})}, but #{2 \nmid 1 + \sqrt{-5}} and #{2 \nmid 1 - \sqrt{-5}} (check by taking norms: #{4 \nmid 6}). Thus #{2} is not prime in #{R}.}
+
+\p{Takeaways:}
+
+\ol{
+\li{irreducible #{\not\Rightarrow} prime;}
+\li{#{2 \cdot 3 = (1 + \sqrt{-5})(1 - \sqrt{-5})} gives two different factorisations into irreducibles.}
+}
+
+\p{Since #{R^\times = \lbrace \pm 1\rbrace }, the irreducibles in (2) are not associates.}

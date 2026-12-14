@@ -1,0 +1,7 @@
+\title{Subgroup}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A subset #{H \subseteq G} is a \em{subgroup}, written #{H \le G}, if #{h \cdot h' \in H} for all #{h, h' \in H} and #{(H, \cdot)} is a group.}

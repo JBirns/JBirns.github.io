@@ -1,0 +1,7 @@
+\title{Prime ideal}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An ideal #{I \trianglelefteq R} is \em{prime} if #{I \ne R} and whenever #{a, b \in R} with #{ab \in I}, we have #{a \in I} or #{b \in I}.}

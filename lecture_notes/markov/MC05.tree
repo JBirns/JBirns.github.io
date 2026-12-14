@@ -1,0 +1,11 @@
+\title{Transition matrix}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Define #{P(x, y) = \mathbb{P}(X_1 = y \mid X_0 = x)} for #{x, y \in I}. #{P} is called the \em{transition matrix} of the Markov chain. We have}
+
+##{\sum_{y \in I} P(x, y) = \sum_{y \in I} \mathbb{P}(X_1 = y \mid X_0 = x) = 1}
+
+\p{by the law of total probability. A matrix with this property (and non-negative entries) is called a \em{stochastic matrix}.}

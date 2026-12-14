@@ -1,0 +1,23 @@
+\title{Parallel plate capacitor}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider two infinite parallel plates separated by #{d}. Let the plate surfaces at #{z = 0, d} have surface charge densities #{\pm\sigma}. Then #{\mathbf{E} = E\mathbf{e}_z} with #{E = \sigma /\varepsilon_0 = \text{const}} for #{0 < z < d} (and #{\mathbf{E} = 0} elsewhere). So #{\Phi = -Ez + \text{const}} and #{V = Ed}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw[thick] (0,0) -- (5,0) node[right] {$z = 0$};
+\draw[thick] (0,1.6) -- (5,1.6) node[right] {$z = d$};
+\node[left] at (0,0) {$+\sigma$};
+\node[left] at (0,1.6) {$-\sigma$};
+\foreach \xx in {1,2,3,4} \draw[->] (\xx,0.2) -- (\xx,1.4);
+\end{tikzpicture}}
+
+\p{The same solution holds approximately for parallel plates of area #{A \gg d^2} if end effects are neglected. So}
+
+##{C = \frac QV \approx \frac{\sigma A}{Ed} \approx \frac{\varepsilon_0 A}{d}.}
+
+\p{The electrostatic energy stored in the capacitor is}
+
+##{U = \int \frac{\varepsilon_0 |\mathbf{E}|^2}{2} \, \mathrm{d}V \approx \frac{\varepsilon_0 |\mathbf{E}|^2}{2} Ad \approx \frac12 CV^2.}

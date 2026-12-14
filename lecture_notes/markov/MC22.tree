@@ -1,0 +1,18 @@
+\title{Convergence to equilibrium}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Recall \ref{MC1F}: if #{I} is finite and there is #{i \in I} such that #{P_{ij}(n) \to \pi(j)} as #{n \to \infty}, then #{\pi} is invariant. Suppose #{P} has an invariant distribution #{\pi}. Under what conditions do we have convergence to #{\pi}?}
+
+\transclude{MC23}
+
+\transclude{MC24}
+
+\transclude{MC25}
+
+\transclude{MC26}
+
+\transclude{MC27}
+
+\transclude{MC28}

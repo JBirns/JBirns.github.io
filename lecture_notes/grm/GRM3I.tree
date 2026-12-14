@@ -1,0 +1,11 @@
+\title{Prime ideals and integral domains}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{I \trianglelefteq R} be an ideal. Then #{I} is prime if and only if #{R/I} is an integral domain.}
+
+\proof{
+\p{#{I} is prime #{\iff} whenever #{a, b \in R} with #{ab \in I}, then #{a \in I} or #{b \in I} #{\iff} whenever #{a + I, b + I \in R/I} with #{(a + I)(b + I) = 0 + I}, we have #{a + I = 0 + I} or #{b + I = 0 + I} #{\iff} #{R/I} is an integral domain.}
+}

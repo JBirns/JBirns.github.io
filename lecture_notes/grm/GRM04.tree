@@ -1,0 +1,13 @@
+\title{Group}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A \em{group} is a pair #{(G, \cdot)} where #{G} is a set and #{\cdot : G \times G \to G} is a binary operation satisfying}
+
+\ol{
+\li{(associativity) #{a \cdot (b \cdot c) = (a \cdot b) \cdot c} for all #{a, b, c \in G};}
+\li{(identity) there exists #{e \in G} such that #{eg = ge = g} for all #{g \in G};}
+\li{(inverses) for all #{g \in G} there exists #{g^{-1} \in G} such that #{gg^{-1} = g^{-1}g = e}.}
+}

@@ -1,0 +1,7 @@
+\title{Cosets and index}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{H \le G}. The \em{left cosets} of #{H} in #{G} are the sets #{gH := \lbrace gh : h \in H\rbrace } for #{g \in G}. These partition #{G}, and each has the same cardinality as #{H}. The number of left cosets of #{H} in #{G} is the \em{index} of #{H} in #{G}, written #{[G : H]}.}

@@ -1,0 +1,25 @@
+\title{Reflection from a conductor}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose a perfect conductor occupies the half-space #{x > 0}. An incident wave approaching #{x = 0} in the #{+x} direction has the form}
+
+##{\mathbf{E}_{\mathrm{inc}} = \operatorname{Re}\bigl( E_0 e^{i(kx - \omega t)} \mathbf{e}_y \bigr),}
+
+\p{where we take #{k > 0}, #{\omega = ck > 0} and #{E_0 \in \mathbb{R}}. Inside the conductor, we have #{\mathbf{E} = 0}. Since the tangential components of #{\mathbf{E}} are continuous at the interface (#{[\mathbf{n} \times \mathbf{E}] = 0}), we require #{E_y = 0} at #{x = 0}. This can be satisfied by adding a reflected wave}
+
+##{\mathbf{E}_{\mathrm{ref}} = \operatorname{Re}\bigl( -E_0 e^{i(-kx - \omega t)} \mathbf{e}_y \bigr),}
+
+\p{propagating in the #{-x} direction. The combined solution is}
+
+##{\mathbf{E} = \mathbf{E}_{\mathrm{inc}} + \mathbf{E}_{\mathrm{ref}} = \operatorname{Re}\bigl( 2iE_0 \sin(kx) e^{-i\omega t} \mathbf{e}_y \bigr) = 2E_0 \sin(kx) \sin(\omega t) \mathbf{e}_y,}
+
+\p{which is a \em{standing wave}. The corresponding magnetic field is}
+
+##{\mathbf{B} = \operatorname{Re}\left( \frac{E_0}{c} e^{i(kx - \omega t)} \mathbf{e}_z \right) + \operatorname{Re}\left( \frac{E_0}{c} e^{i(-kx - \omega t)} \mathbf{e}_z \right) = \operatorname{Re}\left( \frac{2E_0}{c} \cos(kx) e^{-i\omega t} \mathbf{e}_z \right) = \frac{2E_0}{c} \cos(kx) \cos(\omega t) \mathbf{e}_z.}
+
+\p{Inside the conductor, #{\mathbf{B} = 0} (since #{\frac{\partial \mathbf{B}}{\partial t} = -\nabla \times \mathbf{E}} and #{\mathbf{B}} is harmonic in time). So there is a tangential discontinuity in #{\mathbf{B}}, and a surface current}
+
+##{\mathbf{K} = \frac{1}{\mu_0} [\mathbf{n} \times \mathbf{B}] = \frac{2E_0}{\mu_0 c} \cos(\omega t) \mathbf{e}_y.}

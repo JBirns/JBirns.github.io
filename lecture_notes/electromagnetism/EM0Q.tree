@@ -1,0 +1,23 @@
+\title{Force between thin wires}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider two or more thin wires with currents #{I_i} along curves #{C_i}. The total magnetic field is #{\mathbf{B} = \sum_i \mathbf{B}_i}, where}
+
+##{\mathbf{B}_i(\mathbf{x}) = \frac{\mu_0 I_i}{4\pi} \int_{C_i} \frac{\mathrm{d}\mathbf{x}_i \times (\mathbf{x} - \mathbf{x}_i)}{|\mathbf{x} - \mathbf{x}_i|^3}}
+
+\p{is the magnetic field due to wire #{i}. The current density is #{\mathbf{J} = \sum_i \mathbf{J}_i}, where #{\mathbf{J}_i(\mathbf{x}) = I_i \int_{C_i} \delta(\mathbf{x} - \mathbf{x}_i) \, \mathrm{d}\mathbf{x}_i}. The total magnetic force acting on a volume #{V} is #{\mathbf{F} = \int_V \mathbf{J} \times \mathbf{B} \, \mathrm{d}V}. The force acting on wire #{i} is}
+
+##{\mathbf{F}_i = \int \mathbf{J}_i(\mathbf{x}) \times \mathbf{B}(\mathbf{x}) \, \mathrm{d}^3\mathbf{x} = I_i \int_{C_i} \mathrm{d}\mathbf{x}_i \times \mathbf{B}(\mathbf{x}_i).}
+
+\p{Since #{\mathbf{B} = \sum_j \mathbf{B}_j}, we have #{\mathbf{F}_i = \sum_j \mathbf{F}_{ij}}, where}
+
+##{\mathbf{F}_{ij} = I_i \int_{C_i} \mathrm{d}\mathbf{x}_i \times \mathbf{B}_j(\mathbf{x}_i)}
+
+\p{is the force on wire #{i} due to wire #{j}. Using the Biot–Savart law,}
+
+##{\mathbf{F}_{ij} = \frac{\mu_0 I_i I_j}{4\pi} \int_{C_i} \int_{C_j} \frac{\mathrm{d}\mathbf{x}_i \times (\mathrm{d}\mathbf{x}_j \times (\mathbf{x}_i - \mathbf{x}_j))}{|\mathbf{x}_i - \mathbf{x}_j|^3}.}
+
+\p{This can be rewritten (Example Sheet 2, Question 4) in a manifestly antisymmetric way that shows that #{\mathbf{F}_{ji} = -\mathbf{F}_{ij}}, as expected from Newton’s third law. The self-force #{\mathbf{F}_{ii}} vanishes, although the thin-wire integral is singular, and it is better to treat the case of thick wires.}

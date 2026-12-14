@@ -1,0 +1,7 @@
+\title{Examples of permutation groups}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{S_n = \operatorname{Sym}(\lbrace 1, \dots, n\rbrace )} is a permutation group of degree #{n}, as is #{A_n \le S_n}. The dihedral group #{D_{2n}} (the symmetries of a regular #{n}-gon) is a subgroup of #{\operatorname{Sym}(\lbrace \text{vertices of the } n\text{-gon}\rbrace )}.}

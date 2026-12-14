@@ -1,0 +1,13 @@
+\title{UFDs are characterised by primes}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{R} be an integral domain satisfying (1) in the definition of a UFD. Then #{R} is a UFD if and only if every irreducible element is prime.}
+
+\proof{
+\p{(#{\Rightarrow}) Suppose #{p \in R} is irreducible, and #{p \mid ab}. Then #{ab = pc} for some #{c \in R}. Writing #{a}, #{b}, #{c} as products of irreducibles, it follows from (2) that #{p \mid a} or #{p \mid b}. Thus #{p} is prime.}
+
+\p{(#{\Leftarrow}) Suppose #{p_1 \cdots p_m = q_1 \cdots q_n} with each #{p_i} and #{q_i} irreducible. Since #{p_1} is prime and #{p_1 \mid q_1 \cdots q_n}, we have #{p_1 \mid q_i} for some #{i}. Upon reordering, we may assume #{p_1 \mid q_1}, i.e. #{q_1 = u p_1} for some #{u \in R}. But #{q_1} is irreducible and #{p_1} is not a unit (since it is irreducible), so #{u} is a unit. Thus #{p_1} and #{q_1} are associates. Cancelling #{p_1} gives #{p_2 \cdots p_m = (u q_2) \cdots q_n}. The result then follows by induction.}
+}

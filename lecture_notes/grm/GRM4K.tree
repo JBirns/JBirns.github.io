@@ -1,0 +1,13 @@
+\title{Applications of Eisenstein’s criterion}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{Let #{f(X) = X^3 + 2X + 5 \in \mathbb{Z}[X]}. If #{f} is reducible in #{\mathbb{Z}[X]}, then #{f(X) = (X + a)(X^2 + bX + c)} with #{a, b, c \in \mathbb{Z}}. Then #{ac = 5}. But #{\pm 1, \pm 5} are not roots of #{f}, a contradiction. By Gauss’ lemma, #{f} is irreducible in #{\mathbb{Q}[X]}. Thus #{\mathbb{Q}[X]/(f)} is a field (\ref{GRM3S}).}
+\li{Let #{p \in \mathbb{Z}} be prime. Eisenstein’s criterion implies #{X^n - p} is irreducible in #{\mathbb{Z}[X]}, hence irreducible in #{\mathbb{Q}[X]} by Gauss’ lemma.}
+\li{\p{Let #{f(X) = X^{p-1} + X^{p-2} + \dots + X + 1 \in \mathbb{Z}[X]}. Eisenstein’s criterion does not apply to #{f} directly. But note that #{f(X) = \frac{X^p - 1}{X - 1}}. Substituting #{Y = X - 1} gives}
+##{f(Y + 1) = \frac{(Y + 1)^p - 1}{(Y + 1) - 1} = Y^{p-1} + \binom p1 Y^{p-2} + \dots + \binom p{p-2} Y + \binom p{p-1}.}
+\p{Now #{p \mid \binom pi} for all #{1 \le i \le p - 1}, and #{p^2 \nmid \binom p{p-1} = p}. Thus #{f(Y + 1)} is irreducible in #{\mathbb{Z}[Y]}, and so #{f(X)} is irreducible in #{\mathbb{Z}[X]}, since if #{f(X) = g(X) h(X)} then #{f(Y + 1) = g(Y + 1) h(Y + 1)}.}}
+}

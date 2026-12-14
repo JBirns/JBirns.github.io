@@ -1,0 +1,15 @@
+\title{Invariant distributions are preserved}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\pi} be invariant and #{X_0 \sim \pi}. Then #{X_n \sim \pi} for all #{n}.}
+
+\proof{
+\p{The case #{n = 0} is clear. Inductively,}
+
+##{\mathbb{P}(X_{n+1} = j) = \sum_i \mathbb{P}(X_{n+1} = j, X_n = i) = \sum_i \mathbb{P}(X_{n+1} = j \mid X_n = i) \, \mathbb{P}(X_n = i) = \sum_i P(i, j) \pi(i) = \pi(j),}
+
+\p{since #{\pi = \pi P}.}
+}

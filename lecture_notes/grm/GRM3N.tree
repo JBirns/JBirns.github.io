@@ -1,0 +1,13 @@
+\title{Principal prime ideals}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{(r) \trianglelefteq R} is a prime ideal if and only if #{r = 0} or #{r} is prime.}
+
+\proof{
+\p{(#{\Rightarrow}) Suppose #{(r)} is prime and #{r \ne 0}. Since prime ideals are proper, #{(r) \ne R}, so #{r \notin R^\times}. If #{r \mid ab} then #{ab \in (r)}, so #{a \in (r)} or #{b \in (r)}, so #{r \mid a} or #{r \mid b}, i.e. #{r} is prime.}
+
+\p{(#{\Leftarrow}) #{\lbrace 0\rbrace  \trianglelefteq R} is a prime ideal since #{R} is an integral domain. Let #{r \in R} be a prime. If #{ab \in (r)}, then #{r \mid ab}, so #{r \mid a} or #{r \mid b}, so #{a \in (r)} or #{b \in (r)}, i.e. #{(r)} is a prime ideal.}
+}

@@ -1,0 +1,7 @@
+\title{Simple group}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A group #{G} is \em{simple} if #{1} and #{G} are its only normal subgroups.}

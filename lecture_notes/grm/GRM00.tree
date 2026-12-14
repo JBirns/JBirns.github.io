@@ -1,0 +1,16 @@
+\title{Groups, Rings and Modules | Rong Zhou}
+\taxon{Lecture notes}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{These notes are based on lectures given by Professor [Rong Zhou](https://www.dpmms.cam.ac.uk/~rz240/) in Lent 2023 and are not endorsed by him. This course is self-contained including the [examples sheets](https://www.dpmms.cam.ac.uk/study/IB/GroupsRings+Modules/2022-2023/).}
+
+\p{Prerequisites: [IA Groups](GP00)}
+
+\p{Course Chapters:
+\ol{
+\li{\em{[Groups](GRM02)} — continuing from IA, focusing on simple groups, #{p}-groups and #{p}-subgroups. The main result in this part of the course will be the Sylow theorems.}
+\li{\em{[Rings](GRM27)} — sets where we can add, subtract and multiply, e.g. #{\mathbb{Z}} or #{\mathbb{C}[X]}; rings of integers such as #{\mathbb{Z}[i]}, #{\mathbb{Z}[\sqrt{2}]} (more in Part II Number Fields); polynomial rings (Part II Algebraic Geometry). A ring where we can divide is a \em{field}, e.g. #{\mathbb{Q}}, #{\mathbb{R}}, #{\mathbb{C}} or #{\mathbb{Z}/p\mathbb{Z}} for #{p} prime.}
+\li{\em{[Modules](GRM57)} — the analogue of vector spaces where the scalars belong to a ring instead of a field. We will classify modules over certain nice rings. This allows us to prove Jordan normal form and to classify finite abelian groups.}
+}}

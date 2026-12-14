@@ -1,0 +1,7 @@
+\title{Examples of torsion}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The torsion elements in a #{\mathbb{Z}}-module (#{=} abelian group) are the elements of finite order. Any #{F}-module (#{=} vector space) is torsion-free.}

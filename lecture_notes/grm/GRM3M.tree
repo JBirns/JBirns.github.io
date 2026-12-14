@@ -1,0 +1,13 @@
+\title{Units, divisibility, associates, irreducibles and primes}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{a \in R} is a \em{unit} if there exists #{b \in R} such that #{ab = 1} (equivalently, #{(a) = R}). We write #{R^\times} for the units in #{R}.}
+\li{#{a \in R} \em{divides} #{b \in R}, written #{a \mid b}, if there exists #{c \in R} such that #{b = ac} (equivalently, #{(b) \subseteq (a)}).}
+\li{#{a, b \in R} are \em{associates} if #{a = bc} for some unit #{c \in R^\times} (equivalently, #{(a) = (b)}).}
+\li{#{r \in R} is \em{irreducible} if #{r \ne 0}, #{r} is not a unit, and #{r = ab \implies a} or #{b} is a unit.}
+\li{#{r \in R} is \em{prime} if #{r \ne 0}, #{r} is not a unit, and #{r \mid ab \implies r \mid a} or #{r \mid b}.}
+}

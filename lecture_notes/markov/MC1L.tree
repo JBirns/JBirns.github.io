@@ -1,0 +1,33 @@
+\title{Minimality of excursion measures}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{P} is irreducible and #{\lambda} is an invariant measure (#{\lambda = \lambda P}) satisfying #{\lambda_k = 1}, then #{\lambda \ge \nu_k} (i.e. #{\lambda_i \ge \nu_k(i)} for all #{i}). If #{P} is also recurrent, then #{\lambda = \nu_k}.}
+
+\proof{
+\p{We have #{\lambda_i \ge 0} for all #{i}. For #{i \ne k},}
+
+##{\begin{aligned}
+\lambda_i &= \sum_j \lambda_j P(j, i) = P(k, i) + \sum_{j_1 \ne k} P(j_1, i) \lambda_{j_1} \\
+&= P(k, i) + \sum_{j_1 \ne k} P(k, j_1) P(j_1, i) + \sum_{j_1, j_2 \ne k} P(j_2, j_1) P(j_1, i) \lambda_{j_2} \\
+&= P(k, i) + \sum_{j_1 \ne k} P(k, j_1) P(j_1, i) + \dots + \sum_{j_1, \dots, j_{n-1} \ne k} P(k, j_{n-1}) \cdots P(j_1, i) + \underbrace{\sum_{j_1, \dots, j_n \ne k} P(k, j_n) \cdots P(j_1, i) \lambda_{j_n}}_{\ge 0}.
+\end{aligned}}
+
+\p{So}
+
+##{\lambda_i \ge \mathbb{P}_k(X_1 = i, T_k \ge 1) + \mathbb{P}_k(X_2 = i, T_k \ge 2) + \dots + \mathbb{P}_k(X_n = i, T_k \ge n),}
+
+\p{i.e.}
+
+##{\lambda_i \ge \mathbb{E}_k\Bigl[\sum_{\ell=1}^n \mathbf{1}(X_\ell = i, T_k \ge \ell)\Bigr] = \mathbb{E}_k\Bigl[\sum_{\ell=0}^{n} \mathbf{1}(X_\ell = i, \ell \le T_k - 1)\Bigr] \xrightarrow{n \to \infty} \sum_{\ell=0}^\infty \mathbb{E}_k\bigl[\mathbf{1}(X_\ell = i, \ell \le T_k - 1)\bigr] = \nu_k(i)}
+
+\p{(for #{i \ne k}, the terms #{\ell = 0} and #{\ell = T_k} do not contribute). So #{\lambda_i \ge \nu_k(i)} for all #{i}.}
+
+\p{If #{P} is recurrent, then #{\nu_k} is an invariant measure with #{\nu_k(k) = 1} by \ref{MC1K}. Then #{\mu_i = \lambda_i - \nu_k(i)} defines an invariant measure, with #{\mu_i \ge 0} for all #{i}. We need to show #{\mu_i = 0} for all #{i}. We have}
+
+##{0 = \mu_k = \sum_j \mu_j P^m(j, k) \quad \forall m,}
+
+\p{so #{\mu_k \ge \mu_i P^m(i, k)}. Taking #{m} such that #{P^m(i, k) > 0} (by irreducibility) gives #{\mu_i = 0}.}
+}

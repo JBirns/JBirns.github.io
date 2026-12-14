@@ -1,0 +1,11 @@
+\title{Divisibility by primitive polynomials}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f, g \in R[X]} with #{g} primitive. If #{g \mid f} in #{F[X]}, then #{g \mid f} in #{R[X]}.}
+
+\proof{
+\p{Let #{f = gh} for some #{h \in F[X]}. Let #{a \in R} be such that #{ah \in R[X]} (“clearing denominators”), and write #{ah = c(ah) h_0} with #{h_0} primitive. Then #{af = c(ah) h_0 g}, where #{h_0 g} is primitive by \ref{GRM4B}. Taking contents, we find that #{a \mid c(ah)}. Thus #{h \in R[X]} and #{g \mid f} in #{R[X]}.}
+}

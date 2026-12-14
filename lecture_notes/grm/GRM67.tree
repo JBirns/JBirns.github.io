@@ -1,0 +1,21 @@
+\title{Fitting ideals are invariant under equivalence}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{A} and #{B} are equivalent matrices, then #{\operatorname{Fit}_k(A) = \operatorname{Fit}_k(B)} for all #{k}.}
+
+\proof{
+\p{We show that (ER1)–(ER3) don’t change #{\operatorname{Fit}_k(A)} (the same proof works for (EC1)–(EC3)).}
+
+\p{(ER1): Add #{\lambda} times the #{j}th row to the #{i}th row, so #{A} becomes #{A'}, whose #{i}th row is #{(a_{i1} + \lambda a_{j1}, \dots, a_{in} + \lambda a_{jn})} and whose other rows agree with those of #{A}. Let #{C} be a #{k \times k} submatrix of #{A} and #{C'} the corresponding submatrix of #{A'}.}
+
+\ul{
+\li{If we did not choose the #{i}th row, then #{C = C'}, so #{\det C = \det C'}.}
+\li{If we chose both rows #{i} and #{j}, then #{C} and #{C'} differ by a row operation, so #{\det C = \det C'}.}
+\li{If we chose the #{i}th row but not the #{j}th row, then by expanding along the #{i}th row, #{\det(C') = \det(C) \pm \lambda \det(D)}, where #{D} is another #{k \times k} submatrix of #{A} (choosing the #{j}th row instead of the #{i}th row). Thus #{\det(C') \in \operatorname{Fit}_k(A)}.}
+}
+
+\p{Hence #{\operatorname{Fit}_k(A') \subseteq \operatorname{Fit}_k(A)}. Since (ER1) is reversible, we get #{\operatorname{Fit}_k(A) \subseteq \operatorname{Fit}_k(A')}, and hence equality. (ER2) and (ER3) are similar but easier.}
+}

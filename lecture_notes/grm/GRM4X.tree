@@ -1,0 +1,11 @@
+\title{Rational algebraic integers are integers}
+\taxon{Corollary}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{\alpha} is an algebraic integer and #{\alpha \in \mathbb{Q}}, then #{\alpha \in \mathbb{Z}}.}
+
+\proof{
+\p{Let #{\alpha} be an algebraic integer. Then its minimal polynomial has coefficients in #{\mathbb{Z}}. If #{\alpha \in \mathbb{Q}}, then its minimal polynomial is #{X - \alpha}, and so #{\alpha \in \mathbb{Z}}.}
+}

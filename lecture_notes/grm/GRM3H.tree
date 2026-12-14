@@ -1,0 +1,7 @@
+\title{Prime ideals of #{\mathbb{Z}}}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The ideal #{n\mathbb{Z} \trianglelefteq \mathbb{Z}} is a prime ideal if and only if #{n = 0} or #{n = p} is a prime number. If #{ab \in p\mathbb{Z}}, then #{p \mid ab}, so #{p \mid a} or #{p \mid b}, so #{a \in p\mathbb{Z}} or #{b \in p\mathbb{Z}}. Conversely, if #{n = uv} with #{u, v > 1}, then #{uv \in n\mathbb{Z}} but #{u \notin n\mathbb{Z}}, #{v \notin n\mathbb{Z}}.}

@@ -1,0 +1,15 @@
+\title{Composition series}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{G} is a finite group, then #{G} has a \em{composition series}}
+
+##{1 = G_0 \trianglelefteq G_1 \trianglelefteq \dots \trianglelefteq G_{m-1} \trianglelefteq G_m = G}
+
+\p{with each quotient #{G_i / G_{i-1}} simple. (Warning: #{G_i} need not be normal in #{G}.)}
+
+\proof{
+\p{Induct on #{|G|}. If #{|G| = 1} then trivially #{G = 1}. If #{|G| > 1}, let #{G_{m-1}} be a normal subgroup of largest possible order #{\ne |G|}. Then #{G/G_{m-1}} is simple by the [correspondence theorem](GRM0M). Apply induction to #{G_{m-1}}.}
+}

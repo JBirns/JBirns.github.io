@@ -1,0 +1,19 @@
+\title{Recurrence and transience are class properties}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{x \leftrightarrow y}. Then they are either both recurrent or both transient.}
+
+\proof{
+\p{If #{x} is recurrent, we will show that #{y} is also recurrent (this suffices). Since #{x \leftrightarrow y}, there exist #{m, r \ge 0} such that #{P_{xy}(m) > 0} and #{P_{yx}(r) > 0}. Then}
+
+##{P_{yy}(n + m + r) \ge \underbrace{P_{yx}(r)}_{> 0} P_{xx}(n) \underbrace{P_{xy}(m)}_{> 0},}
+
+\p{so}
+
+##{\sum_{n \ge 0} P_{yy}(n + m + r) \ge P_{yx}(r) P_{xy}(m) \underbrace{\sum_{n \ge 0} P_{xx}(n)}_{= \infty},}
+
+\p{and #{y} is also recurrent by \ref{MC11}.}
+}

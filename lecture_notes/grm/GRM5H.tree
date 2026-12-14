@@ -1,0 +1,15 @@
+\title{First isomorphism theorem for modules}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f : M \to N} be an #{R}-module homomorphism. Then}
+
+##{\ker(f) := \lbrace m \in M : f(m) = 0\rbrace  \le M, \qquad \operatorname{Im}(f) := \lbrace f(m) \in N : m \in M\rbrace  \le N,}
+
+\p{and #{M/\ker(f) \cong \operatorname{Im}(f)}.}
+
+\proof{
+\p{Similar to before.}
+}

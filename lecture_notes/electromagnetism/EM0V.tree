@@ -1,0 +1,11 @@
+\title{Inductance}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If a current #{I} around a circuit #{C} generates a magnetic field with flux #{\mathcal{F}}, then the \em{inductance} of the circuit is}
+
+##{L = \frac{\mathcal{F}}{I},}
+
+\p{which depends only on the geometry.}

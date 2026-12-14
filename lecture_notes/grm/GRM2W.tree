@@ -1,0 +1,31 @@
+\title{Second isomorphism theorem for rings}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{R \le S} and #{J \trianglelefteq S}. Then}
+
+\ol{
+\li{#{R \cap J \trianglelefteq R};}
+\li{#{R + J = \lbrace r + a : r \in R, a \in J\rbrace  \le S};}
+\li{#{\dfrac{R}{R \cap J} \cong \dfrac{R + J}{J} \le \dfrac{S}{J}}.}
+}
+
+\proof{
+\p{By the second isomorphism theorem for groups, #{R + J} is a subgroup of #{(S, +)}, and we have #{1_S = 1_S + 0_S \in R + J}, with #{1_S \in R} and #{0_S \in J}. If #{r_1, r_2 \in R} and #{a_1, a_2 \in J}, then}
+
+##{(r_1 + a_1)(r_2 + a_2) = \underbrace{r_1 r_2}_{\in R} + \underbrace{r_1 a_2 + r_2 a_1 + a_1 a_2}_{\in J} \in R + J.}
+
+\p{Thus #{R + J \le S}.}
+
+\p{Let #{\phi : R \to S/J}, #{r \mapsto r + J}. This is the composite of the inclusion #{R \subseteq S} and the quotient map #{S \to S/J}, and hence #{\phi} is a ring homomorphism. We have}
+
+##{\ker(\phi) = \lbrace r \in R : r + J = J\rbrace  = \lbrace r \in R : r \in J\rbrace  = R \cap J,}
+
+\p{so #{R \cap J \trianglelefteq R} by the first isomorphism theorem, and}
+
+##{\operatorname{Im}(\phi) = \lbrace r + J : r \in R\rbrace  = \frac{R + J}{J} \le \frac{S}{J}.}
+
+\p{Applying the first isomorphism theorem gives #{\dfrac{R}{R \cap J} \cong \dfrac{R + J}{J}}.}
+}

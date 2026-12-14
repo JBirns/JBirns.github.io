@@ -1,0 +1,11 @@
+\title{Expected time spent in an excursion}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For #{k \in I}, let #{T_k = \inf\lbrace n \ge 1 : X_n = k\rbrace } be the first return time to #{k}. For all #{i \in I} define}
+
+##{\nu_k(i) = \mathbb{E}_k\Bigl[\sum_{\ell=0}^{T_k - 1} \mathbf{1}(X_\ell = i)\Bigr].}
+
+\p{So #{\nu_k(i)} is the expected number of visits to #{i} during an excursion from #{k}, and #{\nu_k} is a measure on #{I}.}

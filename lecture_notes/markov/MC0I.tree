@@ -1,0 +1,19 @@
+\title{Characterisations of leading to}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The following are equivalent:}
+
+\ol{
+\li{#{x \to y};}
+\li{there exists a sequence #{x = x_0, x_1, \dots, x_k = y} such that #{P(x_0, x_1) \cdots P(x_{k-1}, x_k) > 0};}
+\li{there exists #{n \ge 0} such that #{P_{xy}(n) > 0}.}
+}
+
+\proof{
+\p{(1) #{\Leftrightarrow} (3): We have #{\lbrace X_n = y \text{ for some } n \ge 0\rbrace  = \bigcup_{n \ge 0} \lbrace X_n = y\rbrace }. If #{x \to y}, then there exists #{n \ge 0} such that #{\mathbb{P}_x(X_n = y) > 0}. Conversely, if there exists #{n \ge 0} such that #{\mathbb{P}_x(X_n = y) > 0}, then #{x \to y}.}
+
+\p{(2) #{\Leftrightarrow} (3): #{\mathbb{P}_x(X_n = y) = \sum_{x_1, \dots, x_{n-1}} P(x, x_1) P(x_1, x_2) \cdots P(x_{n-1}, y)}.}
+}

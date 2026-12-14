@@ -1,0 +1,22 @@
+\title{Long straight wire via Biot–Savart}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We check that (3) gives the same result as Ampère’s law for a long straight thin wire along the #{z}-axis of cylindrical polars.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw[->] (0,-1.5) -- (0,2.5) node[left] {$I$};
+\fill (0,0) circle (0.04) node[left] {$0$};
+\draw (0,0) -- node[below] {$r$} (2,0);
+\fill (2,0) circle (0.05) node[right] {$P$};
+\draw (0,1.6) -- (2,0);
+\node[left] at (0,1.6) {$z'$};
+\end{tikzpicture}}
+
+\p{We have #{\mathbf{x} = r\mathbf{e}_r} (taking #{z = 0} without loss of generality) and #{\mathbf{x}' = z'\mathbf{e}_z}, so #{\mathbf{x} - \mathbf{x}' = r\mathbf{e}_r - z'\mathbf{e}_z} and #{\mathrm{d}\mathbf{x}' = \mathrm{d}z' \, \mathbf{e}_z}, giving}
+
+##{\mathbf{B}(\mathbf{x}) = \frac{\mu_0 I \mathbf{e}_\phi}{4\pi} \int_{-\infty}^\infty \frac{r \, \mathrm{d}z'}{(r^2 + z'^2)^{3/2}} = \frac{\mu_0 I}{4\pi} \mathbf{e}_\phi \left[ \frac{z'}{r(r^2 + z'^2)^{1/2}} \right]_{-\infty}^\infty = \frac{\mu_0 I}{2\pi r} \mathbf{e}_\phi,}
+
+\p{as expected from Ampère’s law.}

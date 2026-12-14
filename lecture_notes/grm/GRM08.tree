@@ -1,0 +1,14 @@
+\title{Examples of groups}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{The additive groups #{(\mathbb{Z}, +) \le (\mathbb{Q}, +) \le (\mathbb{R}, +)}.}
+\li{Cyclic and dihedral groups: #{C_n} is the cyclic group of order #{n}, and #{C_n \le D_{2n}}, the group of symmetries of a regular #{n}-gon.}
+\li{Abelian groups: those #{(G, \cdot)} such that #{a \cdot b = b \cdot a} for all #{a, b \in G}.}
+\li{Symmetric and alternating groups: #{S_n} is the group of all permutations of #{\lbrace 1, \dots, n\rbrace }, and #{A_n \le S_n} is the subgroup consisting of even permutations.}
+\li{The quaternion group #{Q_8 = \lbrace \pm 1, \pm i, \pm j, \pm k\rbrace } with #{ij = k}, #{ji = -k}, #{i^2 = j^2 = k^2 = -1}, …}
+\li{General and special linear groups: #{GL_n(\mathbb{R})} is the group of #{n \times n} matrices over #{\mathbb{R}} with nonzero determinant, where #{\cdot} is matrix multiplication, and #{SL_n(\mathbb{R}) \le GL_n(\mathbb{R})} is the subgroup where #{\det = 1}.}
+}

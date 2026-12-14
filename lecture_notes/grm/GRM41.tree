@@ -1,0 +1,12 @@
+\title{Unique factorisation domain}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An integral domain is a \em{unique factorisation domain} (UFD) if}
+
+\ol{
+\li{every non-zero, non-unit element is a product of irreducibles;}
+\li{if #{p_1 \cdots p_m = q_1 \cdots q_n} where the #{p_i, q_i} are irreducibles, then #{m = n} and we can reorder so that #{p_i} is an associate of #{q_i} for all #{i = 1, \dots, n}.}
+}

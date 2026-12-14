@@ -1,0 +1,7 @@
+\title{Uniqueness of the decompositions}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The integers #{n_1, \dots, n_k} in \ref{GRM20} (up to order) and #{d_1, \dots, d_t} in \ref{GRM21} (assuming #{d_1 > 1}) are uniquely determined by the group #{G}. The proof (sketch) works by counting the number of elements of #{G} of each prime power order.}

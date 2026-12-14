@@ -1,0 +1,7 @@
+\title{Characteristic}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We call #{n} (above) the \em{characteristic} of #{R}. For example, #{\mathbb{Z}}, #{\mathbb{Q}}, #{\mathbb{R}} and #{\mathbb{C}} have characteristic #{0}, and #{\mathbb{Z}/p\mathbb{Z}} and #{\mathbb{Z}/p\mathbb{Z}[X]} have characteristic #{p}.}

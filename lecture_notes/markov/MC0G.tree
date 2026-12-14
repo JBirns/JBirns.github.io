@@ -1,0 +1,30 @@
+\title{Class structure and hitting times}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\transclude{MC0H}
+
+\transclude{MC0I}
+
+\transclude{MC0J}
+
+\transclude{MC0K}
+
+\transclude{MC0L}
+
+\transclude{MC0M}
+
+\transclude{MC0N}
+
+\transclude{MC0O}
+
+\transclude{MC0P}
+
+\transclude{MC0Q}
+
+\p{\strong{Mean hitting times}}
+
+\p{Recall that for #{A \subseteq I}, #{T_A = \inf\lbrace n \ge 0 : X_n \in A\rbrace } and #{k_i^A = \mathbb{E}_i[T_A]}.}
+
+\transclude{MC0R}

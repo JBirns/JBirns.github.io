@@ -1,0 +1,11 @@
+\title{Prime power decomposition of finite abelian groups}
+\taxon{Corollary}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{G} be a finite abelian group. Then #{G \cong C_{n_1} \times \dots \times C_{n_k}} where each #{n_i} is a prime power.}
+
+\proof{
+\p{If #{n = p_1^{a_1} \cdots p_r^{a_r}} with the #{p_i} distinct primes, then \ref{GRM1Z} shows #{C_n \cong C_{p_1^{a_1}} \times \dots \times C_{p_r^{a_r}}}. Writing each of the cyclic groups in \ref{GRM1Y} in this way gives the result.}
+}

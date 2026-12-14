@@ -1,0 +1,22 @@
+\title{Time reversibility}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\transclude{MC1V}
+
+\transclude{MC1W}
+
+\transclude{MC1X}
+
+\transclude{MC1Y}
+
+\transclude{MC1Z}
+
+\transclude{MC20}
+
+\p{When looking for an invariant distribution, we should first look for a solution to the detailed balance equations. If a distribution that solves them exists, then it is an invariant distribution.}
+
+\p{\em{Warning:} if no solution to the detailed balance equations exists, then if there exists an invariant distribution, it means the chain is not reversible — not that there is no invariant distribution.}
+
+\transclude{MC21}

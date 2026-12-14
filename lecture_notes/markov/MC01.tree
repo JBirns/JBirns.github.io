@@ -1,0 +1,18 @@
+\title{Introduction}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Markov chains are random processes (sequences of random variables) that retain no memory of the past: the past and the future are independent given the present.}
+
+\p{History:}
+
+\ul{
+\li{Markov introduced them in 1906 (Poisson processes and branching processes existed before). His motivation was to extend the law of large numbers to the non-IID setting.}
+\li{Kolmogorov in 1930 developed the theory of continuous time Markov processes.}
+\li{Brownian motion is a fundamental object in modern probability theory.}
+}
+
+\p{Why are we interested in Markov chains? They are the simplest mathematical models for various random phenomena that evolve in time. They are simple in the sense that they are amenable to analysis, with tools from probability, analysis, combinatorics, etc. Applications include population growth, mathematical genetics, queueing networks, Monte Carlo simulation, …}
+
+\transclude{MC02}

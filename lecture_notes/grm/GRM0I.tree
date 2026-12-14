@@ -1,0 +1,7 @@
+\title{Isomorphism}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An \em{isomorphism} of groups is a group homomorphism that is also a bijection. We say #{G} and #{H} are \em{isomorphic}, written #{G \cong H}, if there exists an isomorphism #{\phi : G \to H}.}

@@ -1,0 +1,7 @@
+\title{Ratios of an invariant distribution}
+\taxon{Corollary}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{P} is irreducible and #{\pi} is an invariant distribution, then for all #{x, y}, #{\nu_x(y) = \frac{\pi(y)}{\pi(x)}}.}

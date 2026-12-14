@@ -1,0 +1,13 @@
+\title{PIDs are UFDs}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{R} is a PID, then it is a UFD (i.e. PID #{\implies} UFD).}
+
+\proof{
+\p{(1) Let #{0 \ne x \in R} be a non-unit. Suppose #{x} is not a product of irreducibles. Then #{x} is not irreducible, so we can write #{x = x_1 y_1} where #{x_1, y_1} are not units. Then either #{x_1} or #{y_1} is also not a product of irreducibles, say #{x_1}. We have #{(x) \subseteq (x_1)}, and the inclusion is strict since #{y_1} is not a unit. Now write #{x_1 = x_2 y_2} where #{x_2, y_2} are not units. Repeating this procedure, we get #{(x) \subsetneq (x_1) \subsetneq (x_2) \subsetneq \cdots}, contradicting \ref{GRM43}.}
+
+\p{(2) By \ref{GRM42}, it suffices to show irreducibles are primes. Conclude by \ref{GRM3R}.}
+}

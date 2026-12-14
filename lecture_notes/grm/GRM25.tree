@@ -1,0 +1,7 @@
+\title{The exponent of #{A_4}}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{A_4} has exponent #{6}.}

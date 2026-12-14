@@ -1,0 +1,28 @@
+\title{Finite abelian groups}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Later we will prove:}
+
+\transclude{GRM1Y}
+
+\p{However, it may be possible to write the same group as a product of cyclic groups in more than one way.}
+
+\transclude{GRM1Z}
+
+\transclude{GRM20}
+
+\p{In fact, when we prove \ref{GRM1Y} we will prove the following refinement.}
+
+\transclude{GRM21}
+
+\transclude{GRM22}
+
+\transclude{GRM23}
+
+\transclude{GRM24}
+
+\transclude{GRM25}
+
+\transclude{GRM26}

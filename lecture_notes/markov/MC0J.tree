@@ -1,0 +1,11 @@
+\title{Communication is an equivalence relation}
+\taxon{Corollary}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{\leftrightarrow} defines an equivalence relation on #{I}.}
+
+\proof{
+\p{#{x \leftrightarrow x} because #{P_{xx}(0) = 1}, so (3) holds. Now suppose #{x \leftrightarrow y} and #{y \leftrightarrow z}. Then by (2), #{x \leftrightarrow z}. Symmetry is trivial by the definition of #{\leftrightarrow}.}
+}

@@ -1,0 +1,11 @@
+\title{Communicating classes}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The equivalence classes induced by #{\leftrightarrow} on #{I} are called \em{communicating classes}. We say that a class #{C} is \em{closed} if whenever #{x \in C} and #{x \to y}, then #{y \in C}.}
+
+\p{A transition matrix #{P} is called \em{irreducible} if it has a single communicating class; in other words, #{x \leftrightarrow y} for all #{x, y \in I}.}
+
+\p{A state #{x} is called \em{absorbing} if #{\lbrace x\rbrace } is a closed class. Equivalently, if the Markov chain starts at #{x}, it stays at #{x} forever.}

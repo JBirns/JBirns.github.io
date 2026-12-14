@@ -1,0 +1,13 @@
+\title{Gauss’ lemma}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f \in R[X]} be primitive. Then #{f} irreducible in #{R[X]} #{\implies} #{f} irreducible in #{F[X]}.}
+
+\proof{
+\p{Since #{f \in R[X]} is irreducible and primitive, we have #{\deg(f) > 0}, and so #{f} is not a unit in #{F[X]}. Suppose #{f} is not irreducible in #{F[X]}, say #{f = gh} where #{g, h \in F[X]} with #{\deg(g), \deg(h) > 0}.}
+
+\p{Let #{\lambda \in F^\times} be such that #{\lambda^{-1} g \in R[X]} is primitive (e.g. let #{0 \ne b \in R} be such that #{bg \in R[X]}; then #{bg = c(bg) g_0} with #{g_0} primitive, so we can take #{\lambda = \frac{c(bg)}{b} \in F^\times}). Upon replacing #{g} by #{\lambda^{-1} g} and #{h} by #{\lambda h}, we may assume #{g \in R[X]} is primitive. Then \ref{GRM4D} implies #{h(X) \in R[X]}, and so #{f = gh} in #{R[X]} with #{\deg(g), \deg(h) > 0}, a contradiction.}
+}

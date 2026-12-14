@@ -1,0 +1,19 @@
+\title{Hilbert’s basis theorem}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{R} is a Noetherian ring, then #{R[X]} is Noetherian.}
+
+\proof{
+\p{Assume #{J \trianglelefteq R[X]} is not finitely generated. Choose #{f_1 \in J} of minimal degree; then #{(f_1) \subsetneq J}. Choose #{f_2 \in J \setminus (f_1)} of minimal degree; then #{(f_1, f_2) \subsetneq J}. Choose #{f_3 \in J \setminus (f_1, f_2)} of minimal degree, and so on. We obtain a sequence #{f_1, f_2, \dots} with #{\deg f_i \le \deg f_{i+1}}.}
+
+\p{Set #{a_i} to be the leading coefficient of #{f_i}. We obtain a chain of ideals #{(a_1) \subseteq (a_1, a_2) \subseteq (a_1, a_2, a_3) \subseteq \cdots} in #{R}. Since #{R} is Noetherian, there exists #{m \in \mathbb{N}} such that #{a_{m+1} \in (a_1, \dots, a_m)}. Let #{a_{m+1} = \sum_{i=1}^m \lambda_i a_i} with #{\lambda_i \in R}, and set}
+
+##{g = \sum_{i=1}^m \lambda_i f_i X^{\deg f_{m+1} - \deg f_i} \in (f_1, \dots, f_m).}
+
+\p{Then #{\deg f_{m+1} = \deg g} and they have the same leading coefficient #{a_{m+1}}. Then #{f_{m+1} - g \in J} and #{\deg(f_{m+1} - g) < \deg f_{m+1}}, so #{f_{m+1} - g \in (f_1, \dots, f_m)} by minimality of the degree of #{f_{m+1}}. Hence #{f_{m+1} \in (f_1, \dots, f_m)}, a contradiction.}
+
+\p{Thus #{J} is finitely generated, and so #{R[X]} is Noetherian by \ref{GRM4Z}.}
+}

@@ -1,0 +1,11 @@
+\title{Polynomial ring}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{R} be a ring. A \em{polynomial} #{f} over #{R} is an expression #{f = a_0 + a_1 X + \dots + a_n X^n} with #{a_i \in R}, where #{X} is just a formal symbol. The \em{degree} of #{f} is the largest #{n \in \mathbb{N}} such that #{a_n \ne 0}. We write #{R[X]} for the set of all polynomials over #{R}. If #{g = b_0 + b_1 X + \dots + b_m X^m} is another polynomial, set}
+
+##{f + g = \sum_i (a_i + b_i) X^i, \qquad f \cdot g = \sum_i \Bigl( \sum_{j=0}^i a_j b_{i-j} \Bigr) X^i.}
+
+\p{Then #{R[X]} is a ring with identities #{0} and #{1} the constants. We identify #{R} with the subring of #{R[X]} of constant polynomials (i.e. #{\sum a_i X^i} with #{a_i = 0} for all #{i \ge 1}).}

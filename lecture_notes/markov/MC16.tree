@@ -1,0 +1,26 @@
+\title{Irreducible recurrent chains hit every state}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{P} is irreducible and recurrent, then for all #{x, y}, #{\mathbb{P}_x(T_y < \infty) = 1}.}
+
+\proof{
+\p{We have}
+
+##{\begin{aligned}
+\mathbb{P}_x(X_n = y \text{ for infinitely many } n) &= \mathbb{P}_x(T_y < \infty, X_n = y \text{ for infinitely many } n \ge T_y) \\
+&= \mathbb{P}_x(X_n = y \text{ for infinitely many } n \ge T_y \mid T_y < \infty) \, \mathbb{P}_x(T_y < \infty).
+\end{aligned}}
+
+\p{The strong Markov property at #{T_y} gives that this equals}
+
+##{\underbrace{\mathbb{P}_y(X_n = y \text{ for infinitely many } n)}_{= 1 \text{ since recurrent}} \, \mathbb{P}_x(T_y < \infty) = \mathbb{P}_x(T_y < \infty).}
+
+\p{Suppose #{\mathbb{P}_x(T_y < \infty) < 1}, i.e. #{\mathbb{P}_x(T_y = \infty) > 0}. Choose #{m} with #{P_{yx}(m) > 0}, and let #{\tilde T_y = \inf\lbrace n \ge m : X_n = y\rbrace }. Then}
+
+##{\mathbb{P}_y(V_y < \infty) \ge \mathbb{P}_y(X_m = x, \tilde T_y = \infty) = \mathbb{P}_y(\tilde T_y = \infty \mid X_m = x) \, \mathbb{P}_y(X_m = x) = \mathbb{P}_x(T_y = \infty) \, P_{yx}(m) > 0}
+
+\p{by the simple Markov property. So #{y} is transient, a contradiction.}
+}

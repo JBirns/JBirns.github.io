@@ -1,0 +1,11 @@
+\title{Kernels, orbits and stabilisers of actions}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{\ker \phi = \bigcap_{x \in X} G_x} is called the \em{kernel} of the group action.}
+\li{The orbits partition #{X}. We say the action is \em{transitive} if there is only one orbit.}
+\li{#{G_{g * x} = g G_x g^{-1}}, so if #{x, y \in X} belong to the same orbit, i.e. #{g * x = y}, then their stabilisers are conjugate.}
+}

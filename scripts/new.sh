@@ -3,6 +3,7 @@
 #
 #   ./scripts/new.sh "Title of the note"              # an ordinary note
 #   ./scripts/new.sh "Compact sets" Definition        # with a taxon (Definition, Theorem, Lemma, ...)
+#   DIR=lecture_notes/galois ./scripts/new.sh "Title" # in another folder (make new ... DIR=...)
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -36,7 +37,7 @@ text = open("forest.toml", encoding="utf-8").read()
 m = re.search(r"^\s*trees\s*=\s*\[(.*?)\]", text, re.S | re.M)
 folders = re.findall(r'"([^"]*)"', m.group(1)) if m else ["trees"]
 used = set()
-for folder in folders + ["drafts"]:
+for folder in folders + ["drafts"] + ([os.environ["DIR"]] if os.environ.get("DIR") else []):
     for dirpath, _, files in os.walk(folder):
         for f in files:
             if f.endswith(".tree"):
@@ -72,7 +73,24 @@ else
 fi
 
 ADDR="$pat$id"
-FILE="trees/$ADDR.tree"
+
+# Folder for the new file: DIR=... if given (e.g. `make new TITLE="x" DIR=lecture_notes/galois`), else trees/.
+DEST="${DIR:-trees}"
+DEST="${DEST%/}"
+mkdir -p "$DEST"
+if ! python3 - "$DEST" <<'PY'
+import os, re, sys
+dest = os.path.normpath(sys.argv[1])
+text = open("forest.toml", encoding="utf-8").read()
+m = re.search(r"^\s*trees\s*=\s*\[(.*?)\]", text, re.S | re.M)
+folders = [os.path.normpath(f) for f in re.findall(r'"([^"]*)"', m.group(1))] if m else ["trees"]
+sys.exit(0 if any(dest == f or dest.startswith(f + os.sep) for f in folders) else 1)
+PY
+then
+  echo "Warning: $DEST is not inside any folder listed under trees = [...] in forest.toml," >&2
+  echo "         so Forester will not see this tree until you add the folder there." >&2
+fi
+FILE="$DEST/$ADDR.tree"
 
 {
   printf '\\title{%s}\n' "$TITLE"

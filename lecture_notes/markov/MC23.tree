@@ -1,0 +1,7 @@
+\title{Periodicity prevents convergence}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{On #{\lbrace 0, 1, \dots, n\rbrace }, let the chain move right with probability #{p = \frac23} and left with probability #{q = \frac13} (reflected at the ends, moving #{0 \to 1} and #{n \to n-1} with probability #{1}). This is irreducible. But if #{m} is odd, then #{P^m(0, 0) = 0}, so #{P^m(0, 0)} does not converge.}

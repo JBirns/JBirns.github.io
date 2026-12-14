@@ -1,0 +1,7 @@
+\title{Independence}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{m_1, \dots, m_n \in M}. Then the set #{\lbrace m_1, \dots, m_n\rbrace } is \em{independent} if #{\sum_{i=1}^n r_i m_i = 0 \implies r_1 = \dots = r_n = 0}.}

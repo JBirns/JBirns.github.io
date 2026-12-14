@@ -1,0 +1,33 @@
+\title{Cylindrical symmetry}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider a cylindrically symmetric charge distribution #{\rho(r)} in cylindrical polar coordinates, with total charge #{\lambda} per unit length contained within an outer radius #{R}. To have cylindrical symmetry, #{\mathbf{E} = E(r) \mathbf{e}_r} (which will satisfy (M3#{'}) as required). To find #{E(r)}, apply Gauss’s law to a cylinder of radius #{r} and arbitrary length #{L}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[every node/.style={font=\small}]
+\draw[blue] (-0.6,-1.8) -- (-0.6,1.8);
+\draw[blue] (0.6,-1.8) -- (0.6,1.8);
+\draw[blue] (0,1.8) ellipse (0.6 and 0.15);
+\draw[blue] (0,-1.8) ellipse (0.6 and 0.15);
+\node[blue] at (0,0) {$\lambda$};
+\draw[blue] (0,-0.5) -- node[below] {$R$} (0.6,-0.5);
+\draw[red] (-1.6,-1) -- (-1.6,1);
+\draw[red] (1.6,-1) -- (1.6,1);
+\draw[red] (0,1) ellipse (1.6 and 0.3);
+\draw[red] (0,-1) ellipse (1.6 and 0.3);
+\draw[red] (0,0.6) -- node[above] {$r$} (1.6,0.6);
+\draw[red, <->] (-1.9,-1) -- node[left] {$L$} (-1.9,1);
+\node[red] at (2,0) {$S$};
+\end{tikzpicture}}
+
+\p{If #{r > R}, then}
+
+##{\int_S \mathbf{E} \cdot \mathrm{d}\mathbf{S} = E(r) \int_S \mathbf{e}_r \cdot \mathrm{d}\mathbf{S} = E(r) \int_{S \text{ (curved part)}} \mathrm{d}S = E(r) \cdot 2\pi r L = \frac{\lambda L}{\varepsilon_0}.}
+
+\p{Thus}
+
+##{\mathbf{E} = \frac{\lambda}{2\pi\varepsilon_0 r} \mathbf{e}_r.}
+
+\p{In the limit #{R \to 0} we obtain the electric field of a \em{line charge} #{\lambda} per unit length, corresponding to #{\rho = \lambda\delta(x)\delta(y)}.}

@@ -1,0 +1,12 @@
+\title{Group action}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An \em{action} of a group #{G} on a set #{X} is a function #{* : G \times X \to X} satisfying}
+
+\ol{
+\li{#{e * x = x} for all #{x \in X};}
+\li{#{(g_1 g_2) * x = g_1 * (g_2 * x)} for all #{g_1, g_2 \in G} and #{x \in X}.}
+}

@@ -1,0 +1,7 @@
+\title{Maximal ideal}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An ideal #{I \trianglelefteq R} is \em{maximal} if #{I \ne R} and if #{I \subseteq J \trianglelefteq R} then #{J = I} or #{J = R}.}

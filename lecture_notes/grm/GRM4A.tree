@@ -1,0 +1,7 @@
+\title{Content and primitive polynomials}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{content} of #{f = a_n X^n + \dots + a_1 X + a_0 \in R[X]} is #{c(f) = \gcd(a_0, \dots, a_n)} (well defined up to multiplication by a unit). We say #{f} is \em{primitive} if #{c(f)} is a unit.}

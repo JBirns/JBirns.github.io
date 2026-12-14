@@ -1,0 +1,49 @@
+\title{Hitting probabilities solve a linear system}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{A \subseteq I}. The vector #{(h_i^A : i \in I)} is a solution to the linear system}
+
+##{h_i^A = \begin{cases} 1 & \text{if } i \in A, \\ \sum_j P(i, j) h_j^A & \text{if } i \notin A. \end{cases}}
+
+\p{Moreover, #{(h_i^A)} is the minimal non-negative solution to this system: if #{(x_i)} is another non-negative solution, then #{h_i^A \le x_i} for all #{i}.}
+
+\proof{
+\p{Clearly, if #{i \in A}, then #{h_i^A = 1}. Assume #{i \notin A}. Then #{h_i^A = \mathbb{P}_i(T_A < \infty)}, and}
+
+##{\lbrace T_A < \infty\rbrace  = \bigcup_{n=0}^\infty \lbrace T_A = n\rbrace  = \bigcup_{n=0}^\infty \lbrace X_0 \notin A, X_1 \notin A, \dots, X_{n-1} \notin A, X_n \in A\rbrace .}
+
+\p{Since we already know #{i \notin A},}
+
+##{\mathbb{P}_i(T_A < \infty) = \sum_{n=1}^\infty \mathbb{P}_i(X_1 \notin A, \dots, X_{n-1} \notin A, X_n \in A) = \mathbb{P}_i(X_1 \in A) + \sum_{n=2}^\infty \mathbb{P}_i(X_1 \notin A, \dots, X_{n-1} \notin A, X_n \in A). \qquad (*)}
+
+\p{Now}
+
+##{\begin{aligned}
+\mathbb{P}_i(X_1 \notin A, \dots, X_{n-1} \notin A, X_n \in A) &= \sum_{j \notin A} \mathbb{P}_i(X_1 = j, X_2 \notin A, \dots, X_{n-1} \notin A, X_n \in A) \\
+&= \sum_{j \notin A} \mathbb{P}(X_2 \notin A, \dots, X_{n-1} \notin A, X_n \in A \mid X_0 = i, X_1 = j) \, P(i, j) \\
+&= \sum_{j \notin A} P(i, j) \, \mathbb{P}_j(X_1 \notin A, \dots, X_{n-2} \notin A, X_{n-1} \in A),
+\end{aligned}}
+
+\p{by the Markov property, shifting time by #{1}. Plugging into (#{*}),}
+
+##{h_i^A = \mathbb{P}_i(X_1 \in A) + \sum_{n=1}^\infty \sum_{j \notin A} P(i, j) \, \mathbb{P}_j(X_1 \notin A, \dots, X_n \in A) = \sum_{j \in A} P(i, j) h_j^A + \sum_{j \notin A} P(i, j) h_j^A,}
+
+\p{using #{h_j^A = 1} for #{j \in A}. Hence #{h_i^A = \sum_j P(i, j) h_j^A}.}
+
+\p{Now we prove minimality. Let #{(x_i)} be another non-negative solution. We need to show #{h_i^A \le x_i} for all #{i}. For #{i \notin A}, #{x_i = \sum_j P(i, j) x_j}, so}
+
+##{\begin{aligned}
+x_i &= \sum_{j \in A} P(i, j) + \sum_{j \notin A} P(i, j) x_j \\
+&= \sum_{j \in A} P(i, j) + \sum_{j \notin A} \sum_{k \in A} P(i, j) P(j, k) + \sum_{j \notin A} \sum_{k \notin A} P(i, j) P(j, k) x_k \\
+&= \mathbb{P}_i(X_1 \in A) + \mathbb{P}_i(X_1 \notin A, X_2 \in A) + \sum_{j \notin A} \sum_{k \notin A} P(i, j) P(j, k) x_k.
+\end{aligned}}
+
+\p{Iterating gives}
+
+##{x_i \ge \mathbb{P}_i(X_1 \in A) + \mathbb{P}_i(X_1 \notin A, X_2 \in A) + \dots + \mathbb{P}_i(X_1 \notin A, \dots, X_{n-1} \notin A, X_n \in A),}
+
+\p{since #{x_k \ge 0}. So #{x_i \ge \mathbb{P}_i(T_A \le n)} for all #{n \in \mathbb{N}}. Since #{\lbrace T_A \le n\rbrace  \uparrow \bigcup_n \lbrace T_A \le n\rbrace  = \lbrace T_A < \infty\rbrace }, we have #{\mathbb{P}_i(T_A \le n) \uparrow \mathbb{P}_i(T_A < \infty)}, so #{x_i \ge \mathbb{P}_i(T_A < \infty) = h_i^A}.}
+}

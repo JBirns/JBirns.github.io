@@ -1,0 +1,13 @@
+\title{Examples of Euclidean domains}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{If #{F} is a field, then #{F[X]} is a ED with Euclidean function #{\phi(f) = \deg f} for #{f \in F[X]} (\ref{GRM2H} gives this).}
+\li{\p{#{R = \mathbb{Z}[i]} is a ED with Euclidean function #{\phi(a + ib) = N(a + ib) = |a + ib|^2 = a^2 + b^2}. Since #{N(z_1) N(z_2) = N(z_1 z_2)}, property (1) holds. For property (2), let #{z_1, z_2 \in \mathbb{Z}[i]} with #{z_2 \ne 0}. Consider #{\frac{z_1}{z_2} \in \mathbb{C}}. This has distance less than #{1} from the nearest element of #{\mathbb{Z}[i]}, i.e. there exists #{q \in \mathbb{Z}[i]} such that #{\bigl|\frac{z_1}{z_2} - q\bigr| < 1}. Set #{r = z_1 - z_2 q \in \mathbb{Z}[i]}. Then #{z_1 = z_2 q + r} and}
+##{\phi(r) = |r|^2 = |z_1 - z_2 q|^2 < |z_2|^2 = \phi(z_2).}}
+}
+
+\p{Thus \ref{GRM3V} implies that #{\mathbb{Z}[i]} and #{F[X]} (for #{F} a field) are PIDs.}

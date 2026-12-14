@@ -1,0 +1,19 @@
+\title{Finite closed classes are recurrent}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A finite closed class is recurrent.}
+
+\proof{
+\p{Let #{x \in C}. Since #{C} is finite and closed, by the pigeonhole principle there exists #{y \in C} such that #{\mathbb{P}_x(X_n = y \text{ for infinitely many } n) > 0}. Since #{y \to x}, there is #{m} with #{P_{yx}(m) > 0}, and}
+
+##{\begin{aligned}
+\mathbb{P}_y(X_n = y \text{ for infinitely many } n) &\ge \mathbb{P}_y(X_m = x, X_n = y \text{ for infinitely many } n \ge m) \\
+&= \mathbb{P}_y(X_n = y \text{ for infinitely many } n \ge m \mid X_m = x) \, \mathbb{P}_y(X_m = x) \\
+&= \mathbb{P}_x(X_n = y \text{ for infinitely many } n) \, P_{yx}(m) > 0.
+\end{aligned}}
+
+\p{So #{\mathbb{P}_y(X_n = y \text{ for infinitely many } n) > 0}, hence #{y} is not transient, so #{y} is recurrent by \ref{MC10} and \ref{MC11}, and therefore so is the class #{C}.}
+}

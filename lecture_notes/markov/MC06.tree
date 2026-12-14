@@ -1,0 +1,12 @@
+\title{Markov#{(\lambda, P)}}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{(X_n)_{n \ge 0}} with values in #{I} is called \em{Markov#{(\lambda, P)}} if #{X_0 \sim \lambda} and #{(X_n)_{n \ge 0}} is a Markov chain with transition matrix #{P}, i.e.}
+
+\ol{
+\li{#{\mathbb{P}(X_0 = x) = \lambda(x)} for all #{x \in I};}
+\li{#{\mathbb{P}(X_{n+1} = x_{n+1} \mid X_n = x_n, \dots, X_0 = x_0) = P(x_n, x_{n+1})} for all #{n} and #{x_0, \dots, x_{n+1}}.}
+}

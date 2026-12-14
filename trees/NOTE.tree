@@ -17,15 +17,10 @@
 \transclude{\othernotes}
 
 \subtree{
-    \title{Courses for which I intend to (eventually) create notes}
+    \title{Courses for which I intend to create notes}
     \ul{
-        \li{IB Markov Chains}
-        \li{IB Quantum Mechanics}
-        \li{IB Electromagnetism}
+   %     \li{IB Electromagnetism}
         \li{IB Statistics}
-        \li{IB Groups, Rings and Modules}
         \li{IB Variational Principles}
-%        \li{II Linear Analysis}
-%        \li{II Coding and Cryptography}
     }
 }

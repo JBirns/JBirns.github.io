@@ -1,0 +1,13 @@
+\title{Irreducibles generate maximal ideals in a PID}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{R} be a PID and #{0 \ne r \in R}. Then #{r} is irreducible if and only if #{(r)} is a maximal ideal.}
+
+\proof{
+\p{(#{\Rightarrow}) #{r \notin R^\times}, so #{(r) \ne R}. Suppose #{(r) \subseteq J \subseteq R}. Since #{R} is a PID, #{J = (a)} for some #{a \in R}, so #{r = ab} for some #{b \in R}. Since #{r} is irreducible, either #{a \in R^\times}, so #{J = R}, or #{b \in R^\times}, so #{(r) = J}. Therefore #{(r)} is maximal.}
+
+\p{(#{\Leftarrow}) #{(r) \ne R} so #{r \notin R^\times}. Suppose #{r = ab}. Then #{(r) \subseteq (a) \subseteq R}. Since #{(r)} is maximal, either #{(a) = (r)}, so #{b} is a unit, or #{(a) = R}, so #{a} is a unit. Thus #{r} is irreducible.}
+}

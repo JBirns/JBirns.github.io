@@ -1,0 +1,7 @@
+\title{Field}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A \em{field} is a ring with #{0 \ne 1} such that every non-zero element is a unit, e.g. #{\mathbb{Q}} or #{\mathbb{Z}/p\mathbb{Z}}.}

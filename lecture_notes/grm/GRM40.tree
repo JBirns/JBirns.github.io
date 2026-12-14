@@ -1,0 +1,11 @@
+\title{#{\mathbb{Z}[X]} is not a PID}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider #{I = (2, X) \trianglelefteq \mathbb{Z}[X]}. Then}
+
+##{I = \lbrace 2 f_1(X) + X f_2(X) : f_1, f_2 \in \mathbb{Z}[X]\rbrace  = \lbrace f \in \mathbb{Z}[X] : f(0) \text{ is even}\rbrace .}
+
+\p{Suppose #{I = (f)} for some #{f \in \mathbb{Z}[X]}. Then #{2 = fg} for some #{g \in \mathbb{Z}[X]}. Thus #{\deg(f) = \deg(g) = 0} and #{f \in \mathbb{Z}}, so #{f = \pm 1} or #{\pm 2}. Then #{I = \mathbb{Z}[X]}, which is impossible since #{1 \notin I}, or #{I = 2\mathbb{Z}[X]}, which is impossible since #{X \in I}.}

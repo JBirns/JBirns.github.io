@@ -1,0 +1,15 @@
+\title{Reflected simple symmetric random walk}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{P(0, 1) = 1} and #{P(i, i+1) = P(i, i-1) = \frac12} for #{i \ge 1}, and #{T_0 = \inf\lbrace n \ge 0 : X_n = 0\rbrace }. Let #{h_i = \mathbb{P}_i(T_0 < \infty)}, so #{h_0 = 1} and #{h_1 = \frac12 + \frac12 h_2}. Now}
+
+##{h_2 = \mathbb{P}_2(T_0 < \infty) = \mathbb{P}_2(T_1 < \infty, T_0 < \infty) = \mathbb{P}_2(T_0 < \infty \mid T_1 < \infty) \, \mathbb{P}_2(T_1 < \infty),}
+
+\p{and #{\mathbb{P}_2(T_1 < \infty) = h_1} by translation invariance. Conditional on #{T_1 < \infty} (so #{X_{T_1} = 1}), by the strong Markov property #{(X_{T_1 + n})_{n \ge 0}} is Markov#{(\delta_1, P)}. So under the conditioning we can express #{T_0 = T_1 + \tilde T_0}, where #{\tilde T_0} is independent of #{T_1} and has the same law as #{T_0} under #{\mathbb{P}_1}, since #{(X_{T_1 + n}) \perp (X_0, \dots, X_{T_1})}. That is,}
+
+##{\mathbb{P}_2(T_0 < \infty \mid T_1 < \infty) = \mathbb{P}_2(\tilde T_0 + T_1 < \infty \mid T_1 < \infty) = \mathbb{P}_1(T_0 < \infty) = h_1.}
+
+\p{So #{h_2 = h_1^2}, and #{h_1 = \frac12 + \frac12 h_1^2}, which gives #{h_1 = 1}. Then by induction #{h_i = 1} for all #{i \in \mathbb{N}}.}

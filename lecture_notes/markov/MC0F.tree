@@ -1,0 +1,28 @@
+\title{A three-state chain with complex eigenvalues}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{P = \begin{pmatrix} 0 & 1 & 0 \\ 0 & \frac12 & \frac12 \\ \frac12 & 0 & \frac12 \end{pmatrix}}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\node[circle, draw, inner sep=2pt] (a) at (0,0) {$1$};
+\node[circle, draw, inner sep=2pt] (b) at (2.5,2) {$2$};
+\node[circle, draw, inner sep=2pt] (c) at (5,0) {$3$};
+\draw[->] (a) -- node[above left] {$1$} (b);
+\draw[->] (b) -- node[above right] {$\frac12$} (c);
+\draw[->] (c) -- node[below] {$\frac12$} (a);
+\draw[->] (b) to[loop above] node[above] {$\frac12$} (b);
+\draw[->] (c) to[loop right] node[right] {$\frac12$} (c);
+\end{tikzpicture}}
+
+\p{The eigenvalues are #{1, \frac i2, -\frac i2}, so}
+
+##{P_{11}(n) = \alpha_1 + \alpha_2 \left(\tfrac12\right)^n \cos\left(\tfrac{n\pi}2\right) + \alpha_3 \left(\tfrac12\right)^n \sin\left(\tfrac{n\pi}2\right).}
+
+\p{Using #{P_{11}(0) = 1}, #{P_{11}(1) = 0} and #{P_{11}(2) = 0}, we get}
+
+##{P_{11}(n) = \frac15 + \left(\frac12\right)^n \left(\frac45 \cos\left(\frac{n\pi}2\right) - \frac25 \sin\left(\frac{n\pi}2\right)\right).}
+
+\p{So as #{n \to \infty}, we are at state #{1} with probability #{\frac15}.}

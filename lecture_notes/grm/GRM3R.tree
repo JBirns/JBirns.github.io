@@ -1,0 +1,11 @@
+\title{Irreducibles are prime in a PID}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{R} be a PID. Then every irreducible element of #{R} is prime.}
+
+\proof{
+\p{Let #{r \in R} be irreducible with #{r \mid ab}, and assume #{r \nmid a}. Since #{R} is a PID, #{(a, r) = (d)} for some #{d \in R}. In particular #{r = cd} for some #{c \in R}. Since #{r} is irreducible, either #{c} or #{d} is a unit. If #{c} is a unit, then #{(a, r) = (r)}, so #{r \mid a}, a contradiction. If #{d} is a unit, then #{(a, r) = R}, so there exist #{s, t \in R} such that #{sa + tr = 1}. Then #{b = sab + trb}, and since #{r \mid ab} we have #{r \mid b}. Thus #{r} is prime.}
+}

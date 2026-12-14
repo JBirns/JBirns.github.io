@@ -1,0 +1,7 @@
+\title{Exponent}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{exponent} of a group #{G} is the least integer #{n \ge 1} such that #{g^n = 1} for all #{g \in G}, i.e. the lowest common multiple of the orders of the elements of #{G}.}

@@ -1,0 +1,78 @@
+\title{The structure theorem and applications}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Until further notice, #{R} is a Euclidean domain with Euclidean function #{\phi : R \setminus \lbrace 0\rbrace  \to \mathbb{Z}_{\ge 0}}. Let #{A} be an #{m \times n} matrix with entries in #{R}.}
+
+\transclude{GRM63}
+
+\transclude{GRM64}
+
+\transclude{GRM65}
+
+\p{For uniqueness of invariant factors, we introduce minors.}
+
+\transclude{GRM66}
+
+\transclude{GRM67}
+
+\p{Now if #{A} has Smith normal form #{\operatorname{diag}(d_1, \dots, d_t, 0, \dots, 0)} with #{d_1 \mid \dots \mid d_t}, then}
+
+##{\operatorname{Fit}_k(A) = (d_1 d_2 \cdots d_k) \trianglelefteq R, \quad k = 1, \dots, t.}
+
+\p{Thus #{d_1 \cdots d_k} (up to associates) depends only on #{A}. Cancelling out shows each #{d_i} (up to associates) depends only on #{A}. This proves the uniqueness in \ref{GRM65}.}
+
+\transclude{GRM68}
+
+\p{We will use Smith normal form to prove the structure theorem. First, some preparation.}
+
+\transclude{GRM69}
+
+\transclude{GRM6A}
+
+\transclude{GRM6B}
+
+\transclude{GRM6C}
+
+\transclude{GRM6D}
+
+\transclude{GRM6E}
+
+\transclude{GRM6F}
+
+\p{More generally:}
+
+\transclude{GRM6G}
+
+\transclude{GRM6H}
+
+\p{In \ref{GRM1X} we saw that any finite abelian group can be written as a product of groups #{C_{p^n}} where #{p} is prime. To generalise this we need the following.}
+
+\transclude{GRM6I}
+
+\transclude{GRM6J}
+
+\p{Let #{V} be a vector space over a field #{F}. Let #{\alpha : V \to V} be a linear map and let #{V_\alpha} denote the #{F[X]}-module #{V} where #{F[X] \times V \to V} is given by #{(f(X), v) \mapsto f(\alpha)(v)}.}
+
+\transclude{GRM6K}
+
+\transclude{GRM6L}
+
+\transclude{GRM6M}
+
+\transclude{GRM6N}
+
+\transclude{GRM6O}
+
+\transclude{GRM6P}
+
+\transclude{GRM6Q}
+
+\transclude{GRM6R}
+
+\transclude{GRM6S}
+
+\transclude{GRM6T}
+
+\transclude{GRM6U}

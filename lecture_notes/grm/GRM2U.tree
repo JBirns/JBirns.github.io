@@ -1,0 +1,23 @@
+\title{Examples of quotient rings}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{n\mathbb{Z} \trianglelefteq \mathbb{Z}}, with quotient ring #{\mathbb{Z}/n\mathbb{Z}}, which has elements #{0 + n\mathbb{Z}, 1 + n\mathbb{Z}, \dots, (n-1) + n\mathbb{Z}}. (Addition and multiplication are carried out mod #{n}.)}
+\li{\p{Consider #{(X) \trianglelefteq \mathbb{C}[X]}, the complex polynomials with zero constant term. If #{f(X) = a_n X^n + \dots + a_1 X + a_0} with #{a_i \in \mathbb{C}}, then #{f(X) + (X) = a_0 + (X)}. There is a bijection}
+##{\mathbb{C}[X]/(X) \to \mathbb{C}, \quad f(X) + (X) \mapsto f(0),}
+\p{with inverse #{a \mapsto a + (X)}. These maps are ring homomorphisms. Thus #{\mathbb{C}[X]/(X) \cong \mathbb{C}}.}}
+\li{\p{Consider #{(X^2 + 1) \trianglelefteq \mathbb{R}[X]}, so #{\mathbb{R}[X]/(X^2+1) = \lbrace f(X) + (X^2+1) : f(X) \in \mathbb{R}[X]\rbrace }. By \ref{GRM2H}, #{f(X) = g(X)(X^2 + 1) + r(X)} with #{\deg r < 2}, i.e. #{r(X) = a + bX} with #{a, b \in \mathbb{R}}. Thus}
+##{\frac{\mathbb{R}[X]}{(X^2+1)} = \lbrace a + bX + (X^2+1) : a, b \in \mathbb{R}\rbrace .}
+\p{If #{a + bX + (X^2+1) = a' + b'X + (X^2+1)} then #{(a - a') + (b - b')X = g(X)(X^2+1)} for some #{g(X) \in \mathbb{R}[X]}. Comparing degrees, we see #{g(X) = 0}, and #{a = a'}, #{b = b'}. Consider the bijection}
+##{\phi : \frac{\mathbb{R}[X]}{(X^2+1)} \to \mathbb{C}, \quad a + bX + (X^2+1) \mapsto a + bi.}
+\p{We show #{\phi} is a ring homomorphism. It preserves addition and maps #{1 + (X^2+1)} to #{1}. Moreover,}
+##{\begin{aligned}
+&\phi\bigl((a + bX + (X^2+1))(c + dX + (X^2+1))\bigr) = \phi\bigl((a + bX)(c + dX) + (X^2+1)\bigr) \\
+&\quad = \phi\bigl(ac + (ad + bc)X + bd(X^2+1) - bd + (X^2+1)\bigr) = ac - bd + (ad + bc)i \\
+&\quad = (a + bi)(c + di) = \phi\bigl(a + bX + (X^2+1)\bigr) \phi\bigl(c + dX + (X^2+1)\bigr).
+\end{aligned}}
+\p{Thus #{\mathbb{R}[X]/(X^2+1) \cong \mathbb{C}}.}}
+}

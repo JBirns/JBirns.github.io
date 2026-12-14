@@ -1,0 +1,21 @@
+\title{Primes that split in #{\mathbb{Z}[i]}}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p \in \mathbb{Z}} be a prime number. Then the following are equivalent:}
+
+\ol{
+\li{#{p} is not prime in #{\mathbb{Z}[i]};}
+\li{#{p = a^2 + b^2} for some #{a, b \in \mathbb{Z}};}
+\li{#{p = 2} or #{p \equiv 1 \pmod 4}.}
+}
+
+\proof{
+\p{(1) #{\Rightarrow} (2): Let #{p = xy} with #{x, y \in \mathbb{Z}[i]} not units. Then #{p^2 = N(p) = N(x) N(y)} with #{N(x), N(y) > 1}. Thus #{N(x) = N(y) = p}. Writing #{x = a + ib} gives #{p = N(x) = a^2 + b^2}.}
+
+\p{(2) #{\Rightarrow} (3): The squares modulo #{4} are #{0} and #{1}. Thus if #{p = a^2 + b^2}, then #{p \not\equiv 3 \pmod 4}.}
+
+\p{(3) #{\Rightarrow} (1): We have already seen that #{2} is not prime in #{\mathbb{Z}[i]}. Assume #{p \equiv 1 \pmod 4}. By \ref{GRM38}, #{(\mathbb{Z}/p\mathbb{Z})^\times} is cyclic of order #{p - 1}. Then #{(\mathbb{Z}/p\mathbb{Z})^\times} contains an element of order #{4}, i.e. there exists #{x \in \mathbb{Z}} with #{x^4 \equiv 1 \pmod p} but #{x^2 \not\equiv 1 \pmod p}. Thus #{x^2 \equiv -1 \pmod p}. Now #{p \mid x^2 + 1 = (x + i)(x - i)}, but #{p \nmid x + i} and #{p \nmid x - i}. Thus #{p} is not prime.}
+}

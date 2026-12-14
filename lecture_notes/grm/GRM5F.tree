@@ -1,0 +1,7 @@
+\title{Quotient module}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{N \le M} is an #{R}-submodule, the \em{quotient} #{M/N} is the quotient of groups under #{+}, with #{r \cdot (m + N) = rm + N}. This is well defined, and makes #{M/N} an #{R}-module.}

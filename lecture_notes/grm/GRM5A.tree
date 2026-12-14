@@ -1,0 +1,7 @@
+\title{Closure for modules}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Don’t forget closure when checking that #{+} and #{\cdot} are well defined.}

@@ -1,0 +1,7 @@
+\title{Maximal ideals are prime}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{\ref{GRM3F} and \ref{GRM3I} show that #{I} maximal #{\implies} #{I} prime.}

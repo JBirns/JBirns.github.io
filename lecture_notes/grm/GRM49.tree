@@ -1,0 +1,18 @@
+\title{Polynomial rings over UFDs are UFDs}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{R} is a UFD then #{R[X]} is a UFD.}
+
+\proof{
+\p{(1) Let #{f \in R[X]}. Write #{f = c(f) f_0} with #{f_0 \in R[X]} primitive. Since #{R} is a UFD, #{c(f)} is a product of irreducibles in #{R} (which are irreducible in #{R[X]}). If #{f_0} is not irreducible, say #{f_0 = gh}, then #{\deg(g), \deg(h) > 0} since #{f_0} is primitive, and #{g, h} are primitive. By induction on degree, #{f_0} is a product of irreducibles in #{R[X]}. This establishes (1) in the definition of a UFD.}
+
+\p{(2) By \ref{GRM42}, it suffices to show that if #{f \in R[X]} is irreducible, then it is prime. Write #{f = c(f) f_0} with #{f_0 \in R[X]} primitive. Then #{f} irreducible implies #{f} is constant or primitive.}
+
+\ul{
+\li{Case #{f} constant: #{f} irreducible in #{R[X]} #{\implies} #{f} irreducible in #{R} #{\implies} #{f} prime in #{R} (since #{R} is a UFD) #{\implies} #{f} prime in #{R[X]} by \ref{GRM4C}.}
+\li{Case #{f} primitive: #{f} irreducible in #{R[X]} #{\implies} #{f} irreducible in #{F[X]} by Gauss’ lemma #{\implies} #{f} prime in #{F[X]} since #{F[X]} is a UFD #{\implies} #{f} prime in #{R[X]} by \ref{GRM4G}.}
+}
+}

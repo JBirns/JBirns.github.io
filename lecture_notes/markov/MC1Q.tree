@@ -1,0 +1,7 @@
+\title{SRW on #{\mathbb{Z}} is null recurrent}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider SRW on #{\mathbb{Z}}, #{P(x, x+1) = P(x, x-1) = \frac12}. #{P} is recurrent (#{d = 1}). Is there an invariant distribution? We need #{\pi = \pi P}, i.e. #{\pi_i = \frac12 \pi_{i-1} + \frac12 \pi_{i+1}}. Now #{\pi_i = 1} for all #{i} satisfies #{\pi = \pi P}. Since #{P} is recurrent, all invariant measures have to be multiples of #{\pi_i = 1}. So there is no invariant distribution, and the walk is not positive recurrent.}

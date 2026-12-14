@@ -1,0 +1,11 @@
+\title{Capacitor and capacitance}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A simple \em{capacitor} consists of two separated conductors carrying equal and opposite charges #{\pm Q}. If the potential difference between the two conductors is #{V}, then the \em{capacitance} is}
+
+##{C = \frac QV,}
+
+\p{and depends only on the geometry, because #{\Phi} depends linearly on #{Q}.}

@@ -1,0 +1,10 @@
+\title{Examples of submodules}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{A subset of #{R} is an #{R}-submodule precisely when it is an ideal.}
+\li{When #{R = F} is a field, modules are vector spaces and submodules are vector subspaces.}
+}

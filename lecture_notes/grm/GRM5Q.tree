@@ -1,0 +1,13 @@
+\title{Submodules of cyclic modules}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{R} be an integral domain. Every submodule of a cyclic #{R}-module is cyclic if and only if #{R} is a PID.}
+
+\proof{
+\p{(#{\Rightarrow}) #{R} is a cyclic #{R}-module, and saying its submodules are cyclic precisely means that every ideal is principal.}
+
+\p{(#{\Leftarrow}) If #{M} is a cyclic #{R}-module, then #{M \cong R/I} for some #{I \trianglelefteq R} by \ref{GRM5L}. Any submodule of #{R/I} is of the form #{J/I} for some ideal #{J \trianglelefteq R} with #{I \subseteq J}. Since #{R} is a PID, #{J} is principal, so #{J/I} is cyclic.}
+}

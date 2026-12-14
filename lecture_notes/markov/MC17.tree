@@ -1,0 +1,11 @@
+\title{Simple random walk}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A \em{simple random walk} (SRW) on #{\mathbb{Z}^d} is a Markov chain with transition matrix}
+
+##{P(x, x + e_i) = P(x, x - e_i) = \frac{1}{2d} \quad \forall i = 1, \dots, d,}
+
+\p{where #{e_i = (0, \dots, 0, 1, 0, \dots, 0)} (with the #{1} in the #{i}th place) is the standard basis of #{\mathbb{R}^d}.}

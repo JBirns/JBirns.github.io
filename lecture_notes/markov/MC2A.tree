@@ -1,0 +1,35 @@
+\title{Ergodic theorem}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{P} be irreducible with invariant distribution #{\pi}, and suppose #{X_0 \sim \lambda}. Then with probability #{1}, for all #{x \in I},}
+
+##{\lim_{n \to \infty} \frac{1}{n} \sum_{i=0}^{n-1} \mathbf{1}(X_i = x) = \pi(x).}
+
+\proof{
+\p{Since #{P} has an invariant distribution, it is (positive) recurrent, and so #{T_x < \infty} with probability #{1}. By the strong Markov property, #{(X_{T_x + n})_{n \ge 0} \sim \text{Markov}(\delta_x, P)}, independent of #{X_0, \dots, X_{T_x}}. Since #{\lim_{n \to \infty} \frac1n \sum_{i=0}^{n-1} \mathbf{1}(X_i = x)} is not affected by changing the initial distribution, it suffices to consider #{\lambda = \delta_x}.}
+
+\p{Write #{V_n(x) = \sum_{i=0}^{n-1} \mathbf{1}(X_i = x)}, the number of visits to #{x} by time #{n - 1}. Let the successive return times to #{x} be #{T_x^{(0)} = 0} and #{T_x^{(k+1)} = \inf\lbrace t \ge T_x^{(k)} + 1 : X_t = x\rbrace }. These are stopping times. Let}
+
+##{S_x^{(k)} = \begin{cases} T_x^{(k)} - T_x^{(k-1)} & \text{if } T_x^{(k-1)} < \infty, \\ 0 & \text{otherwise}. \end{cases}}
+
+\p{By the strong Markov property, the #{(S_x^{(k)})} are IID with expectation #{\mathbb{E}[S_x^{(1)}] = \mathbb{E}_x[T_x] = \frac{1}{\pi(x)}}, where #{T_x = T_x^{(1)}} (\ref{MC1O}).}
+
+\p{By the definition of #{V_n(x)},}
+
+##{T_x^{(V_n(x) - 1)} \le n - 1 \quad (1), \qquad T_x^{(V_n(x))} \ge n \quad (2).}
+
+\p{Now (1) #{\iff S_x^{(1)} + \dots + S_x^{(V_n(x) - 1)} \le n - 1} and (2) #{\iff S_x^{(1)} + \dots + S_x^{(V_n(x))} \ge n}, so}
+
+##{S_x^{(1)} + \dots + S_x^{(V_n(x) - 1)} \le n \le S_x^{(1)} + \dots + S_x^{(V_n(x))}. \qquad (*)}
+
+\p{Since the #{(S_x^{(k)})} are IID with #{\mathbb{E}[S_x^{(1)}] < \infty}, by the strong law of large numbers,}
+
+##{\frac{S_x^{(1)} + \dots + S_x^{(k)}}{k} \to \mathbb{E}[S_x^{(1)}] \quad \text{as } k \to \infty, \text{ with probability } 1.}
+
+\p{By recurrence, #{V_n(x) \to \infty} as #{n \to \infty}. So dividing (#{*}) through by #{V_n(x)}, both the left and right hand sides converge to #{\mathbb{E}[S_x^{(1)}] = \frac{1}{\pi(x)}}, and hence}
+
+##{\lim_{n \to \infty} \frac{n}{V_n(x)} = \frac{1}{\pi(x)}, \qquad \text{i.e.} \qquad \lim_{n \to \infty} \frac{V_n(x)}{n} = \pi(x).}
+}

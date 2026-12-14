@@ -1,0 +1,40 @@
+\title{Birth and death chains}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw (-0.5,0) -- (7.5,0);
+\fill (0,0) circle (0.05) node[below] {$0$};
+\fill (1.5,0) circle (0.05) node[below] {$1$};
+\fill (4,0) circle (0.05) node[below] {$i-1$};
+\fill (5.5,0) circle (0.05) node[below] {$i$};
+\fill (7,0) circle (0.05) node[below] {$i+1$};
+\draw[->] (0,0.1) to[loop above] node[above] {$1$} (0,0.1);
+\draw[->] (5.5,0.1) to[bend right=50] node[above] {$q_i$} (4,0.1);
+\draw[->] (5.5,0.1) to[bend left=50] node[above] {$p_i$} (7,0.1);
+\end{tikzpicture}}
+
+\p{Let #{P(0, 0) = 1}, #{P(i, i+1) = p_i}, #{P(i, i-1) = q_i}, with #{p_i + q_i = 1} and #{p_i, q_i \in (0, 1)}. Let #{h_i = \mathbb{P}_i(T_0 < \infty)}, so #{h_0 = 1}, and}
+
+##{(p_i + q_i) h_i = 1 \cdot h_i = p_i h_{i+1} + q_i h_{i-1} \implies p_i (h_{i+1} - h_i) = q_i (h_i - h_{i-1}).}
+
+\p{Set #{u_i = h_i - h_{i-1}}. We have}
+
+##{u_{i+1} = \frac{q_i}{p_i} u_i = \dots = u_1 \prod_{k=1}^i \frac{q_k}{p_k}, \qquad u_1 = h_1 - 1.}
+
+\p{Then}
+
+##{h_i = 1 + \sum_{j=1}^i (h_j - h_{j-1}) = 1 + \sum_{j=1}^i u_j = 1 + u_1 + \sum_{j=2}^i u_1 \prod_{k=1}^{j-1} \frac{q_k}{p_k} = 1 + (h_1 - 1) + (h_1 - 1) \sum_{j=2}^i \prod_{k=1}^{j-1} \frac{q_k}{p_k}.}
+
+\p{Set #{\gamma_j = \prod_{k=1}^j \frac{q_k}{p_k}}, #{\gamma_0 = 1}. Then}
+
+##{h_i = 1 - (1 - h_1) \sum_{j=0}^{i-1} \gamma_j.}
+
+\p{We want #{(h_i)} to be the minimal non-negative solution. Non-negativity requires #{1 - h_1 \le \frac{1}{\sum_{j=0}^\infty \gamma_j}}, and minimality gives #{h_1 = 1 - \frac{1}{\sum_{j=0}^\infty \gamma_j}}.}
+
+\ul{
+\li{If #{\sum_{j=0}^\infty \gamma_j < \infty}, then #{h_i = \dfrac{\sum_{j=i}^\infty \gamma_j}{\sum_{j=0}^\infty \gamma_j}}.}
+\li{If #{\sum_{j=0}^\infty \gamma_j = \infty}, then #{h_i = 1} for all #{i \ge 1}.}
+}

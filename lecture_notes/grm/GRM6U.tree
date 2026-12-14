@@ -1,0 +1,13 @@
+\title{Consequences of Jordan normal form}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{If #{\alpha} is represented by a matrix #{A}, then the theorem says #{A} is similar to a matrix in Jordan normal form.}
+\li{The Jordan blocks are uniquely determined up to reordering. This can be proved by considering the dimensions of the generalised eigenspaces #{\ker((\alpha - \lambda \,\mathrm{id})^m)}, #{m = 1, 2, 3, \dots} (omitted).}
+\li{The minimal polynomial of #{\alpha} is #{\prod_\lambda (X - \lambda)^{c_\lambda}}, where #{c_\lambda} is the size of the largest #{\lambda}-block.}
+\li{The characteristic polynomial of #{\alpha} is #{\prod_\lambda (X - \lambda)^{a_\lambda}}, where #{a_\lambda} is the sum of the sizes of the #{\lambda}-blocks.}
+\li{The number of #{\lambda}-blocks is the dimension of the #{\lambda}-eigenspace.}
+}

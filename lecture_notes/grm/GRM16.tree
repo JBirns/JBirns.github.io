@@ -1,0 +1,7 @@
+\title{Automorphism group}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\operatorname{Aut}(G) = \lbrace \text{group isomorphisms } f : G \to G\rbrace }. Then #{\operatorname{Aut}(G) \le \operatorname{Sym}(G)}, and #{\phi : G \to \operatorname{Sym}(G)} (from conjugation) has image in #{\operatorname{Aut}(G)}.}

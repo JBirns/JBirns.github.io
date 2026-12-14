@@ -1,0 +1,7 @@
+\title{Groups of order #{1000} are not simple}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{|G| = 1000 = 2^3 \times 5^3}. Then #{n_5 \equiv 1 \pmod 5} and #{n_5 \mid 8}, so #{n_5 = 1}. Thus the unique Sylow #{5}-subgroup is normal and hence #{G} is not simple.}

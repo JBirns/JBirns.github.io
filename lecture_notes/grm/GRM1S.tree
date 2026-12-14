@@ -1,0 +1,12 @@
+\title{Order of #{GL_n(\mathbb{Z}/p\mathbb{Z})}}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{G = GL_n(\mathbb{Z}/p\mathbb{Z})}. A list of #{n} vectors in #{(\mathbb{Z}/p\mathbb{Z})^n} are the columns of some matrix #{A \in G} if and only if these #{n} vectors are linearly independent. Thus}
+
+##{|G| = \underbrace{(p^n - 1)}_{\text{choices for 1st column}} \cdot \underbrace{(p^n - p)}_{\text{2nd column}} \cdot (p^n - p^2) \cdots \underbrace{(p^n - p^{n-1})}_{\text{last column}}
+= p^{1 + 2 + \dots + (n-1)} (p^n - 1)(p^{n-1} - 1) \cdots (p - 1) = p^{\binom n2} \prod_{i=1}^n (p^i - 1).}
+
+\p{So the Sylow #{p}-subgroups have size #{p^{\binom n2}}. Let #{U \le G} be the set of upper triangular matrices with #{1}s on the diagonal. Then #{U \in \operatorname{Syl}_p(G)}, since there are #{\binom n2} entries above the diagonal to fill and each can take #{p} values.}

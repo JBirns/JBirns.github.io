@@ -1,0 +1,11 @@
+\title{Quotients of Noetherian rings}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{R} be a Noetherian ring and #{I \trianglelefteq R}. Then #{R/I} is Noetherian.}
+
+\proof{
+\p{Let #{J_1' \subseteq J_2' \subseteq \cdots} be a chain of ideals in #{R/I}. By the correspondence theorem, we have #{J_i' = J_i/I} for some chain #{J_1 \subseteq J_2 \subseteq \cdots} of ideals in #{R} (containing #{I}). Since #{R} is Noetherian, there exists #{N \in \mathbb{N}} such that #{J_n = J_{n+1}} for all #{n \ge N}, and so #{J_n' = J_{n+1}'} for all #{n \ge N}. Thus #{R/I} is Noetherian.}
+}

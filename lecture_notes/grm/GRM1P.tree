@@ -1,0 +1,11 @@
+\title{Every #{p}-subgroup lies in a Sylow subgroup}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{P \in \operatorname{Syl}_p(G)} and #{Q \le G} is a #{p}-subgroup, then #{Q \le gPg^{-1}} for some #{g \in G}.}
+
+\proof{
+\p{Let #{Q} act on the left cosets #{G/P} by left multiplication, i.e. #{q \cdot gP = qgP}. By the orbit–stabiliser theorem, each orbit has size that divides #{|Q|}, so either #{1} or a multiple of #{p}. Since #{[G : P] = m} is coprime to #{p}, there exists an orbit of size #{1}. So there exists #{g \in G} such that #{qgP = gP} for all #{q \in Q}, i.e. #{g^{-1} q g \in P} for all #{q \in Q}, i.e. #{q \in gPg^{-1}} for all #{q \in Q}. Hence #{Q \le gPg^{-1}}.}
+}

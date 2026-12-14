@@ -1,0 +1,11 @@
+\title{Euclidean domains are PIDs}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{R} is a ED then it is a PID (i.e. ED #{\implies} PID).}
+
+\proof{
+\p{Let #{R} have Euclidean function #{\phi : R \setminus \lbrace 0\rbrace  \to \mathbb{Z}_{\ge 0}}. Let #{I \trianglelefteq R} be non-zero. Choose #{b \in I \setminus \lbrace 0\rbrace } with #{\phi(b)} minimal; then #{(b) \subseteq I}. For #{a \in I}, write #{a = bq + r} with #{q, r \in R} and either #{r = 0} or #{\phi(r) < \phi(b)}. Since #{r = a - bq \in I}, we cannot have #{\phi(r) < \phi(b)} by the choice of #{b}. Thus #{a = bq \in (b)}, and hence #{(b) = I}.}
+}

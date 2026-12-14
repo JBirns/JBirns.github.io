@@ -1,0 +1,20 @@
+\title{Gauss’ lemma on contents}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{If #{f, g \in R[X]} are primitive, then #{fg} is primitive.}
+\li{If #{f, g \in R[X]}, then #{c(fg) = c(f) c(g)} (up to units).}
+}
+
+\proof{
+\p{(1) Let #{f = a_n X^n + \dots + a_0} and #{g = b_m X^m + \dots + b_0}. If #{fg} is not primitive, #{c(fg)} is not a unit, so there is some prime #{p} such that #{p \mid c(fg)}. Since #{f, g} are primitive, #{p \nmid c(f)} and #{p \nmid c(g)}. Suppose #{p \mid a_0, p \mid a_1, \dots, p \nmid a_k} and #{p \mid b_0, \dots, p \nmid b_\ell}. Then the coefficient of #{X^{k + \ell}} in #{fg} is}
+
+##{\sum_{i + j = k + \ell} a_i b_j = \underbrace{\dots + a_{k-1} b_{\ell+1}}_{\text{divisible by } p} + a_k b_\ell + \underbrace{a_{k+1} b_{\ell -1} + \dots}_{\text{divisible by } p}.}
+
+\p{Thus #{p \mid a_k b_\ell}, so #{p \mid a_k} or #{p \mid b_\ell}, a contradiction.}
+
+\p{(2) Write #{f = c(f) f_0} and #{g = c(g) g_0} where #{f_0, g_0 \in R[X]} are primitive. Then #{fg = c(f) c(g) f_0 g_0}, where #{f_0 g_0} is primitive by (1). Thus #{c(fg) = c(f) c(g)} (up to units).}
+}

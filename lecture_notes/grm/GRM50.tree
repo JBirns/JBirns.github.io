@@ -1,0 +1,7 @@
+\title{Noetherian ring}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Rings satisfying ACC are called \em{Noetherian}.}

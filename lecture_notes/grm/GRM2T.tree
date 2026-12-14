@@ -1,0 +1,19 @@
+\title{Quotient rings}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{I \trianglelefteq R} then the set #{R/I} of cosets of #{I} in #{(R, +)} forms a ring (called the \em{quotient ring}) with operations}
+
+##{(r_1 + I) + (r_2 + I) = r_1 + r_2 + I, \qquad (r_1 + I) \cdot (r_2 + I) = r_1 r_2 + I,}
+
+\p{and #{0_{R/I} = 0_R + I}, #{1_{R/I} = 1_R + I}. Moreover, the map #{R \to R/I}, #{r \mapsto r + I} is a ring homomorphism with kernel #{I}.}
+
+\proof{
+\p{We already know that #{(R/I, +)} is a group. If #{r_1 + I = r_1' + I} and #{r_2 + I = r_2' + I}, then #{r_1' = r_1 + a_1} and #{r_2' = r_2 + a_2} for some #{a_1, a_2 \in I}. Then}
+
+##{r_1' r_2' = (r_1 + a_1)(r_2 + a_2) = r_1 r_2 + \underbrace{r_1 a_2}_{\in I} + \underbrace{r_2 a_1}_{\in I} + \underbrace{a_1 a_2}_{\in I},}
+
+\p{so #{r_1' r_2' + I = r_1 r_2 + I}. The remaining properties of #{R/I} follow from those for #{R}.}
+}

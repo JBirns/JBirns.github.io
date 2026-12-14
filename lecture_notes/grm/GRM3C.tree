@@ -1,0 +1,10 @@
+\title{Examples of fields of fractions}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{\mathbb{Z}} is an integral domain with field of fractions #{\mathbb{Q}}.}
+\li{#{\mathbb{C}[X]} has field of fractions #{\mathbb{C}(X)}, the field of rational functions in #{X}.}
+}

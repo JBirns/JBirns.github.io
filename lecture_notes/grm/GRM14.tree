@@ -1,0 +1,19 @@
+\title{Simple groups as subgroups of #{A_n}}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{G} be a non-abelian simple group and #{H \le G} a subgroup of index #{n > 1}. Then #{n \ge 5} and #{G} is isomorphic to a subgroup of #{A_n}.}
+
+\proof{
+\p{Let #{G} act on #{X = G/H} by left multiplication, and let #{\phi : G \to \operatorname{Sym}(X) = S_n} be the associated permutation representation. As #{G} is simple, #{\ker(\phi) = 1} or #{G}. If #{\ker(\phi) = G}, then #{\operatorname{Im}(\phi) = 1}, which is a contradiction since #{G} acts transitively on #{X} and #{|X| > 1}. Thus #{\ker(\phi) = 1} and #{G \cong \operatorname{Im}(\phi) \le S_n} by the first isomorphism theorem.}
+
+\p{Since #{G \le S_n} and #{A_n \trianglelefteq S_n}, the second isomorphism theorem gives #{G \cap A_n \trianglelefteq G} and}
+
+##{\frac{G}{G \cap A_n} \cong \frac{GA_n}{A_n} \le \frac{S_n}{A_n} \cong C_2.}
+
+\p{Since #{G} is simple, #{G \cap A_n = 1} or #{G}. If #{G \cap A_n = 1} then #{G} injects into #{C_2}, contradicting #{G} being non-abelian. So #{G \cap A_n = G}, i.e. #{G \le A_n}.}
+
+\p{Finally, if #{n \le 4}, then #{A_n} has no non-abelian simple subgroups (just list them!).}
+}

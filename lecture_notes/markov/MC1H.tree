@@ -1,0 +1,7 @@
+\title{Existence of invariant distributions on finite state spaces}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{P} is a stochastic matrix, so #{1} is always an eigenvalue. If #{P} is irreducible on a finite state space, then the Perron–Frobenius theorem from linear algebra ensures the existence of the invariant distribution.}

@@ -1,0 +1,26 @@
+\title{Second isomorphism theorem}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{H \le G} and #{K \trianglelefteq G}. Then #{HK = \lbrace hk : h \in H, k \in K\rbrace  \le G} and #{H \cap K \trianglelefteq H}. Moreover,}
+
+##{HK/K \cong H / (H \cap K).}
+
+\proof{
+\p{Let #{h_1 k_1, h_2 k_2 \in HK} (so #{h_1, h_2 \in H} and #{k_1, k_2 \in K}). Then}
+
+##{h_1 k_1 (h_2 k_2)^{-1} = \underbrace{h_1 h_2^{-1}}_{\in H} \underbrace{h_2 k_1 k_2^{-1} h_2^{-1}}_{\in K} \in HK.}
+
+\p{Thus #{HK \le G} (by \ref{GRM07}).}
+
+\p{Let #{\phi : H \to G/K}, #{h \mapsto hK}. This is the composite of the inclusion #{H \to G} and the quotient map #{G \to G/K}, hence #{\phi} is a group homomorphism. We have}
+
+##{\begin{aligned}
+\ker(\phi) &= \lbrace h \in H : hK = K\rbrace  = H \cap K \trianglelefteq H, \\
+\operatorname{Im}(\phi) &= \lbrace hK : h \in H\rbrace  = HK/K.
+\end{aligned}}
+
+\p{The first isomorphism theorem gives #{H / (H \cap K) \cong HK/K}.}
+}

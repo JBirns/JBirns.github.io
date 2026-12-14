@@ -1,0 +1,11 @@
+\title{Correspondence theorem for rings}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{I \trianglelefteq R}. There is a bijection}
+
+##{\lbrace \text{ideals in } R/I\rbrace  \longleftrightarrow \lbrace \text{ideals in } R \text{ containing } I\rbrace , \qquad K \longmapsto \lbrace r \in R : r + I \in K\rbrace ,}
+
+\p{with inverse #{J \mapsto J/I}.}

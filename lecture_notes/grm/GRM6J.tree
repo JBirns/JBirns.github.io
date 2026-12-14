@@ -1,0 +1,15 @@
+\title{Primary decomposition theorem}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{R} be a ED and #{M} a finitely generated #{R}-module. Then}
+
+##{M \cong \frac{R}{(p_1^{n_1})} \oplus \dots \oplus \frac{R}{(p_k^{n_k})} \oplus R^m}
+
+\p{(as #{R}-modules), where #{p_1, \dots, p_k} are primes (not necessarily distinct) and #{m \ge 0}.}
+
+\proof{
+\p{By the structure theorem, #{M \cong R/(d_1) \oplus \dots \oplus R/(d_t) \oplus R^m}. So it suffices to consider #{M \cong R/(d_i)}. Write #{d_i = u p_1^{\alpha_1} \cdots p_r^{\alpha_r}} where #{u} is a unit and #{p_1, \dots, p_r} are distinct (non-associate) primes. \ref{GRM6I} gives #{R/(d_i) \cong R/(p_1^{\alpha_1}) \oplus \dots \oplus R/(p_r^{\alpha_r})}.}
+}

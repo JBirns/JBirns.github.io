@@ -1,0 +1,11 @@
+\title{The canonical map from #{\mathbb{Z}}}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{R} be a ring. There is a unique ring homomorphism #{\iota : \mathbb{Z} \to R} given by}
+
+##{0 \mapsto 0_R, \quad 1 \mapsto 1_R, \quad n \mapsto \underbrace{1_R + \dots + 1_R}_{n \text{ times}}, \quad -n \mapsto -(\underbrace{1_R + \dots + 1_R}_{n \text{ times}}).}
+
+\p{Since #{\ker(\iota) \trianglelefteq \mathbb{Z}}, we have #{\ker(\iota) = n\mathbb{Z}} for some #{n \in \lbrace 0, 1, 2, \dots\rbrace }, by \ref{GRM2Q}. By the first isomorphism theorem, #{\mathbb{Z}/n\mathbb{Z} \cong \operatorname{Im}(\iota) \le R}.}

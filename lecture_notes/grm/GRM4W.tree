@@ -1,0 +1,7 @@
+\title{Examples of #{\mathbb{Z}[\alpha]}}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{i}, #{\sqrt2}, #{\frac{-1 + \sqrt{-3}}{2}} and #{\sqrt[n]{p}} have minimal polynomials #{X^2 + 1}, #{X^2 - 2}, #{X^2 + X + 1} and #{X^n - p} respectively. Thus #{\mathbb{Z}[X]/(X^2 + 1) \cong \mathbb{Z}[i]}, #{\mathbb{Z}[X]/(X^2 - 2) \cong \mathbb{Z}[\sqrt2]}, etc.}

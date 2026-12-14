@@ -1,0 +1,17 @@
+\title{Finitely generated modules}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{M} is finitely generated if and only if there exists a surjective #{R}-module homomorphism #{f : R^n \to M} for some #{n}.}
+
+\proof{
+\p{(#{\Rightarrow}) If #{M = Rm_1 + \dots + Rm_n}, define #{f : R^n \to M}, #{(r_1, \dots, r_n) \mapsto \sum_{i=1}^n r_i m_i}. This is a surjective #{R}-module homomorphism.}
+
+\p{(#{\Leftarrow}) Let #{e_i := (0, \dots, 0, 1, 0, \dots, 0) \in R^n}, with the #{1} in the #{i}th place. Given #{f}, let #{m_i := f(e_i) \in M}. Then any #{m \in M} is of the form}
+
+##{f(r_1, \dots, r_n) = f\Bigl(\sum_{i=1}^n r_i e_i\Bigr) = \sum_{i=1}^n r_i f(e_i) = \sum_{i=1}^n r_i m_i.}
+
+\p{Thus #{M = Rm_1 + \dots + Rm_n}.}
+}

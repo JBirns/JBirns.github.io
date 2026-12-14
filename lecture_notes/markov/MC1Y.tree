@@ -1,0 +1,22 @@
+\title{A biased walk on a cycle is not reversible}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{On #{\mathbb{Z}_n}, let #{P(i, (i+1) \bmod n) = \frac23} and #{P(i, (i-1) \bmod n) = \frac13} for all #{i \in \mathbb{Z}_n}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw (0,0) circle (1.2);
+\node at (0,0) {$\mathbb{Z}_n$};
+\fill (90:1.2) circle (0.05) node[shift={(90:0.35)}] {$0$};
+\fill (60:1.2) circle (0.05) node[shift={(60:0.35)}] {$1$};
+\fill (120:1.2) circle (0.05) node[shift={(120:0.35)}] {$n-1$};
+\fill (240:1.2) circle (0.05);
+\draw[->] (240:1.35) arc (240:270:1.35) node[below right] {$\frac23$};
+\draw[->] (240:1.35) arc (240:210:1.35) node[below left] {$\frac13$};
+\end{tikzpicture}}
+
+\p{Is #{P} time reversible? The invariant distribution is #{\pi_i = \frac1n} for all #{i}. #{P} is not reversible, because the detailed balance equations are not satisfied:}
+
+##{\pi(i) P(i, i+1) = \frac1n \cdot \frac23 \ne \frac1n \cdot \frac13 = \pi(i+1) P(i+1, i).}

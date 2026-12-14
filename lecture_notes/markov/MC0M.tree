@@ -1,0 +1,11 @@
+\title{Hitting probabilities and mean hitting times}
+\taxon{Notation}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{h_i^A = \mathbb{P}_i(T_A < \infty)} for #{i \in I}, and #{h^A : I \to [0, 1]}, #{(h_i^A : i \in I)}, is the \em{vector of hitting probabilities}. Also}
+
+##{k_i^A = \mathbb{E}_i[T_A] = \sum_{n=1}^\infty n \, \mathbb{P}_i(T_A = n) + \infty \cdot \mathbb{P}_i(T_A = \infty),}
+
+\p{with the convention #{0 \cdot \infty = 0}.}

@@ -1,0 +1,72 @@
+\title{Pólya}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A simple random walk is recurrent when #{d \le 2} and transient when #{d \ge 3}.}
+
+\proof{
+\p{\em{Proof for #{d = 1}.}}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw (-0.5,0) -- (4.5,0);
+\fill (1,0) circle (0.05) node[below] {$x-1$};
+\fill (2,0) circle (0.05) node[below] {$x$};
+\fill (3,0) circle (0.05) node[below] {$x+1$};
+\draw[->] (2,0.1) to[bend right=50] node[above] {$\frac12$} (1,0.1);
+\draw[->] (2,0.1) to[bend left=50] node[above] {$\frac12$} (3,0.1);
+\end{tikzpicture}}
+
+\p{The walk is clearly irreducible, so it suffices to show that #{0} is recurrent, i.e. #{\sum_n P_{00}(n) = \infty}, where #{P_{00}(n) = \mathbb{P}_0(X_n = 0)}. We have}
+
+##{\mathbb{P}_0(X_{2n} = 0) = \binom{2n}{n} \left(\frac12\right)^{2n} = \frac{(2n)!}{(n!)^2} \cdot \frac{1}{2^{2n}}.}
+
+\p{By Stirling’s formula #{n! \sim n^n e^{-n} \sqrt{2\pi n}}, we get #{\mathbb{P}_0(X_{2n} = 0) \sim \frac{1}{\sqrt{\pi n}}}. So #{\sum_n P_{00}(2n) = \infty}, and the SRW on #{\mathbb{Z}} is recurrent.}
+}
+
+\proof{
+\p{\em{Outline of proof for #{d = 2}.} Each step moves in one of the four directions with probability #{\frac14}. We project onto the diagonal lines #{y = x} and #{y = -x}:}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[scale=0.9, every node/.style={font=\small}]
+\draw[->] (-2.5,0) -- (2.5,0);
+\draw[->] (0,-2.5) -- (0,2.5);
+\draw[red] (-2.2,-2.2) -- (2.2,2.2) node[right] {$y = x$};
+\draw[red] (-2.2,2.2) -- (2.2,-2.2) node[right] {$y = -x$};
+\fill (1.6,0.4) circle (0.05) node[right] {$z$};
+\draw[dashed] (1.6,0.4) -- (1,1);
+\draw[dashed] (1.6,0.4) -- (0.6,-0.6);
+\fill (1,1) circle (0.04);
+\fill (0.6,-0.6) circle (0.04);
+\end{tikzpicture}}
+
+\p{The projections #{X_n^+} and #{X_n^-} onto the two diagonals are independent simple random walks on #{\frac{1}{\sqrt2}\mathbb{Z}}. Hence}
+
+##{\mathbb{P}_0(X_{2n} = 0) = \mathbb{P}(X_{2n}^+ = 0, X_{2n}^- = 0) = \mathbb{P}(X_{2n}^+ = 0) \, \mathbb{P}(X_{2n}^- = 0) \sim \left(\frac{1}{\sqrt{\pi n}}\right)^2 = \frac{1}{\pi n}.}
+
+\p{So #{\sum_n P_{00}(2n) = \infty}, and the walk is recurrent.}
+}
+
+\proof{
+\p{\em{for #{d = 3}.} We will prove that #{\sum_n P_{00}(n) < \infty}, so the walk is transient. In order to be back at #{0} after #{2n} steps, the walk must take #{i} steps to the right and #{i} to the left, #{j} north and #{j} south, and #{k} up and #{k} down, for some #{i, j, k \ge 0} with #{i + j + k = n}. So}
+
+##{P_{00}(2n) = \sum_{\substack{i, j, k \ge 0 \\ i + j + k = n}} \binom{2n}{i, i, j, j, k, k} \left(\frac16\right)^{2n} = \binom{2n}{n} \left(\frac12\right)^{2n} \sum_{\substack{i, j, k \ge 0 \\ i + j + k = n}} \binom{n}{i, j, k}^2 \left(\frac13\right)^{2n}}
+
+\p{by a combinatorial identity. We know that}
+
+##{\sum_{\substack{i, j, k \ge 0 \\ i + j + k = n}} \binom{n}{i, j, k} \left(\frac13\right)^n = 1,}
+
+\p{since this is the total probability of placing #{n} balls uniformly at random in #{3} boxes.}
+
+\p{Let #{n = 3m}. \em{Claim:} #{\binom{n}{i, j, k} \le \binom{n}{m, m, m}} for all #{i, j, k \ge 0} with #{i + j + k = n}. Indeed, suppose the maximum over #{i, j, k} of #{\binom{n}{i, j, k}} is attained at some #{i, j, k} with #{i > j + 1}. Then #{\binom{n}{i, j, k} < \binom{n}{i - 1, j + 1, k}}, because #{i! \, j! > (i - 1)! \, (j + 1)!}, a contradiction.}
+
+\p{Therefore, with #{n = 3m},}
+
+##{P_{00}(2n) \le \binom{2n}{n} \left(\frac12\right)^{2n} \left(\frac13\right)^n \binom{n}{m, m, m} \cdot 1.}
+
+\p{Stirling’s formula gives #{P_{00}(2n) \le \frac{A}{n^{3/2}}} for some #{A > 0}. So #{\sum_m P_{00}(6m) < \infty}. Moreover,}
+
+##{P_{00}(6m) \ge P_{00}(6m - 2) \left(\frac16\right)^2, \qquad P_{00}(6m) \ge P_{00}(6m - 4) \left(\frac16\right)^4,}
+
+\p{so #{\sum_n P_{00}(2n) < \infty}, which implies transience.}
+}

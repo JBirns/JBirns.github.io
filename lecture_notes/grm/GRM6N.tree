@@ -1,0 +1,13 @@
+\title{Consequences of rational canonical form}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{If #{\alpha} is represented by an #{n \times n} matrix #{A}, then the theorem says that #{A} is similar to (#{**}).}
+\li{The minimal polynomial of #{\alpha} is #{f_t}.}
+\li{The characteristic polynomial of #{\alpha} is #{\prod_{i=1}^t f_i}.}
+}
+
+\p{(2) and (3) show that the minimal polynomial divides the characteristic polynomial, which is the Cayley–Hamilton theorem.}

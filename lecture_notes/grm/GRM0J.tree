@@ -1,0 +1,23 @@
+\title{First isomorphism theorem}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\phi : G \to H} be a group homomorphism. Then #{\ker(\phi) \trianglelefteq G} and #{G / \ker(\phi) \cong \operatorname{Im}(\phi)}.}
+
+\proof{
+\p{Let #{K = \ker(\phi)}. We have already checked that #{K \trianglelefteq G}. Define}
+
+##{\Phi : G/K \to \operatorname{Im}(\phi), \quad gK \mapsto \phi(g).}
+
+\p{#{\Phi} is well defined and injective:}
+
+##{g_1 K = g_2 K \iff g_2^{-1} g_1 \in K \iff \phi(g_2^{-1} g_1) = 1 \iff \phi(g_2) = \phi(g_1).}
+
+\p{#{\Phi} is a group homomorphism:}
+
+##{\Phi(g_1 K \cdot g_2 K) = \Phi(g_1 g_2 K) = \phi(g_1 g_2) = \phi(g_1) \phi(g_2) = \Phi(g_1 K) \Phi(g_2 K).}
+
+\p{#{\Phi} is surjective: let #{x \in \operatorname{Im}(\phi)}, say #{\phi(g) = x} for some #{g \in G}. Then #{x = \Phi(gK) \in \operatorname{Im}(\Phi)}.}
+}

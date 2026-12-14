@@ -1,0 +1,44 @@
+\title{Transience and recurrence}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\transclude{MC0Y}
+
+\p{We have #{\mathbb{P}_i(V_i > 0) = 1}, #{\mathbb{P}_i(V_i > 1) = \mathbb{P}_i(T_i^{(1)} < \infty)}, where #{T_i^{(1)}} is the first return time, and #{\mathbb{P}_i(V_i > 2) = \mathbb{P}_i(T_i^{(1)} < \infty)^2} by the strong Markov property.}
+
+\transclude{MC0Z}
+
+\transclude{MC10}
+
+\transclude{MC11}
+
+\transclude{MC12}
+
+\transclude{MC13}
+
+\transclude{MC14}
+
+\transclude{MC15}
+
+\transclude{MC16}
+
+\p{\strong{Simple random walks on #{\mathbb{Z}^d}}}
+
+\transclude{MC17}
+
+\transclude{MC18}
+
+\transclude{MC19}
+
+\p{Now we show this rigorously. Define #{f : \mathbb{Z}^2 \to \mathbb{R}^2} by #{f(x, y) = \bigl(\frac{x + y}{\sqrt2}, \frac{x - y}{\sqrt2}\bigr)}. If #{(X_n)} is a SRW on #{\mathbb{Z}^2}, write #{f(X_n) = (X_n^+, X_n^-)}.}
+
+\transclude{MC1A}
+
+\p{Hence}
+
+##{\mathbb{P}_0(X_{2n} = 0) = \mathbb{P}_0(X_{2n}^+ = 0, X_{2n}^- = 0) = \mathbb{P}_0(X_{2n}^+ = 0) \, \mathbb{P}_0(X_{2n}^- = 0) \sim \frac{1}{\sqrt{\pi n}} \cdot \frac{1}{\sqrt{\pi n}} = \frac{1}{\pi n},}
+
+\p{so #{\sum_n P_{00}(2n) = \infty}, and #{\mathbb{Z}^2} is recurrent.}
+
+\p{The general idea: for #{d = 1}, #{P_{00}(2n) \sim \frac{A_1}{n^{1/2}}}; for #{d = 2}, #{P_{00}(2n) \sim \frac{A_2}{n^{2/2}}}; and in dimension #{d}, #{P_{00}(2n) \sim \frac{A_d}{n^{d/2}}}.}

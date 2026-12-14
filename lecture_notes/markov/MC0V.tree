@@ -1,0 +1,34 @@
+\title{Strong Markov property}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be Markov#{(\lambda, P)} and let #{T} be a stopping time. Conditional on #{T < \infty} and #{X_T = i} (#{i \in I}), #{(X_{T+n})_{n \ge 0}} is Markov#{(\delta_i, P)} and it is independent of #{X_0, \dots, X_T}.}
+
+\proof{
+\p{Let #{x_0, \dots, x_n \in I} and #{\underline{w} \in \bigcup_k I^k}. We need to show}
+
+##{\begin{aligned}
+&\mathbb{P}(X_T = x_0, \dots, X_{T+n} = x_n, (X_0, \dots, X_T) = \underline{w} \mid T < \infty, X_T = i) \\
+&\quad = \delta_{i x_0} P(x_0, x_1) \cdots P(x_{n-1}, x_n) \, \mathbb{P}((X_0, \dots, X_T) = \underline{w} \mid T < \infty, X_T = i).
+\end{aligned}}
+
+\p{Let #{\underline{w}} have length #{k + 1}, so that #{(X_0, \dots, X_T) = \underline{w}} forces #{T = k}. Then}
+
+##{\begin{aligned}
+&\mathbb{P}(X_k = x_0, \dots, X_{k+n} = x_n, (X_0, \dots, X_k) = \underline{w}, T = k \mid T < \infty, X_T = i) \\
+&\quad = \frac{\mathbb{P}(X_k = x_0, \dots, X_{k+n} = x_n, (X_0, \dots, X_k) = \underline{w}, T = k, X_k = i)}{\mathbb{P}(T < \infty, X_T = i)} \\
+&\quad = \underbrace{\mathbb{P}(X_k = x_0, \dots, X_{k+n} = x_n \mid (X_0, \dots, X_k) = \underline{w}, T = k, X_k = i)}_{(1)} \times \underbrace{\frac{\mathbb{P}((X_0, \dots, X_k) = \underline{w}, T = k, X_k = i)}{\mathbb{P}(T < \infty, X_T = i)}}_{(2)}.
+\end{aligned}}
+
+\p{The event #{\lbrace T = k\rbrace } only depends on #{X_0, \dots, X_k} since #{T} is a stopping time. So by the simple Markov property,}
+
+##{(1) = \mathbb{P}(X_k = x_0, \dots, X_{k+n} = x_n \mid X_k = i) = \delta_{i x_0} P(x_0, x_1) P(x_1, x_2) \cdots P(x_{n-1}, x_n),}
+
+\p{and}
+
+##{(2) = \mathbb{P}((X_0, \dots, X_k) = \underline{w}, T = k \mid T < \infty, X_T = i) = \mathbb{P}((X_0, \dots, X_T) = \underline{w} \mid T < \infty, X_T = i),}
+
+\p{since #{\underline{w}} has length #{k + 1}.}
+}

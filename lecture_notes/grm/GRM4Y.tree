@@ -1,0 +1,22 @@
+\title{Noetherian rings}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We showed that any PID #{R} satisfies the \em{ascending chain condition} (ACC): if #{I_1 \subseteq I_2 \subseteq \cdots} are ideals in #{R}, then there exists #{N \in \mathbb{N}} such that #{I_n = I_{n+1}} for all #{n \ge N}. More generally:}
+
+\transclude{GRM4Z}
+
+\transclude{GRM50}
+
+\transclude{GRM51}
+
+\transclude{GRM52}
+
+\transclude{GRM53}
+
+\transclude{GRM54}
+
+\transclude{GRM55}
+
+\transclude{GRM56}

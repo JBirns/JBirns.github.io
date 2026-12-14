@@ -1,0 +1,11 @@
+\title{The only simple #{p}-group is #{C_p}}
+\taxon{Corollary}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The only simple #{p}-group is #{C_p}.}
+
+\proof{
+\p{Let #{G} be a simple #{p}-group. Since #{Z(G) \trianglelefteq G} we have #{Z(G) = 1} or #{G}. The first is impossible by \ref{GRM1G}, so #{Z(G) = G}, i.e. #{G} is abelian. Conclude by \ref{GRM0P}.}
+}

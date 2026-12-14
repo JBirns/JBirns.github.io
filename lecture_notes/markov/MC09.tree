@@ -1,0 +1,9 @@
+\title{Dirac mass}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{i \in I}. The \em{#{\delta}-mass at #{i}}, #{\delta_i}, is defined by}
+
+##{\delta_{ij} = \mathbf{1}(i = j) = \begin{cases} 1 & \text{if } i = j, \\ 0 & \text{otherwise.} \end{cases}}

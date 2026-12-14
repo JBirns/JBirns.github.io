@@ -1,0 +1,19 @@
+\title{Dipole moment of a current loop}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The magnetic dipole moment of a thin wire carrying current #{I} around a closed curve #{C} is}
+
+##{\mathbf{m} = \frac I2 \oint_C \mathbf{x} \times \mathrm{d}\mathbf{x} = I\mathbf{S},}
+
+\p{where #{\mathbf{S} = \int_S \mathrm{d}\mathbf{S}} is the vector area of any open surface #{S} with boundary #{C} (which depends only on #{C}, not on the choice of #{S}).}
+
+\proof{
+\p{Let #{\mathbf{a}} be any constant vector. Then, by Stokes’ theorem,}
+
+##{\mathbf{a} \cdot \mathbf{m} = \frac I2 \oint_C \mathbf{a} \cdot (\mathbf{x} \times \mathrm{d}\mathbf{x}) = \frac I2 \oint_C (\mathbf{a} \times \mathbf{x}) \cdot \mathrm{d}\mathbf{x} = \frac I2 \int_S \nabla \times (\mathbf{a} \times \mathbf{x}) \cdot \mathrm{d}\mathbf{S} = I \int_S \mathbf{a} \cdot \mathrm{d}\mathbf{S},}
+
+\p{where we use #{\nabla \times (\mathbf{a} \times \mathbf{x}) = \mathbf{a}(\nabla \cdot \mathbf{x}) - (\mathbf{a} \cdot \nabla)\mathbf{x} = 3\mathbf{a} - \mathbf{a} = 2\mathbf{a}}. Since #{\mathbf{a}} is arbitrary, #{\mathbf{m} = I\mathbf{S}}.}
+}

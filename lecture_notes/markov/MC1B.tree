@@ -1,0 +1,66 @@
+\title{Invariant distributions}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Recall: for a discrete (countable or finite) set #{I}, #{\lambda = (\lambda_i : i \in I)} is a \em{probability distribution} if #{\lambda_i \ge 0} for all #{i} and #{\sum_{i \in I} \lambda_i = 1}.}
+
+\transclude{MC1C}
+
+\p{We want to find a distribution #{\pi} such that if #{X_0 \sim \pi}, then #{X_n \sim \pi} for all #{n}. Now}
+
+##{\mathbb{P}(X_1 = j) = \sum_i \mathbb{P}(X_0 = i, X_1 = j) = \sum_i \mathbb{P}(X_1 = j \mid X_0 = i) \, \mathbb{P}(X_0 = i) = \sum_i P(i, j) \pi(i).}
+
+\p{So we need #{\pi(j) = \sum_i \pi(i) P(i, j)} for all #{j}, i.e. #{\pi = \pi P}, with #{\pi} a row vector. So #{\pi} is a \em{left} eigenvector of #{P} with eigenvalue #{1}.}
+
+\transclude{MC1D}
+
+\transclude{MC1E}
+
+\transclude{MC1F}
+
+\transclude{MC1G}
+
+\transclude{MC1H}
+
+\transclude{MC1I}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\fill (0,2) circle (0.06) node[above left] {$k$};
+\fill (4,2) circle (0.06) node[above] {$i$};
+\draw[blue, thick, ->] plot[smooth, tension=0.8] coordinates {(0,2) (2,1.8) (4,2) (5,1) (3.5,0.2) (4,2) (5.5,2.5) (6,0.8) (2.5,-0.5) (1.5,0.8) (4,2) (3,0.5) (0.5,-0.3) (-0.3,1) (0,2)};
+\end{tikzpicture}}
+
+\transclude{MC1J}
+
+\p{We will show that #{\nu_k} is invariant, i.e. #{\nu_k P = \nu_k}, when #{P} is irreducible and recurrent.}
+
+\transclude{MC1K}
+
+\transclude{MC1L}
+
+\transclude{MC1M}
+
+\p{Question: when can we get an invariant distribution, #{\pi = \pi P} with #{\sum_i \pi_i = 1}? Let #{P} be irreducible and recurrent. By uniqueness (up to multiplication), we can get a (unique) invariant distribution if #{\sum_{i \in I} \nu_k(i) < \infty}. Then #{\pi_i = \frac{\nu_k(i)}{\sum_j \nu_k(j)}}. Now}
+
+##{\sum_{i \in I} \nu_k(i) = \sum_i \mathbb{E}_k\Bigl[\sum_{\ell=0}^{T_k - 1} \mathbf{1}(X_\ell = i)\Bigr] = \mathbb{E}_k\Bigl[\sum_{\ell=0}^{T_k - 1} \underbrace{\sum_{i \in I} \mathbf{1}(X_\ell = i)}_{= 1}\Bigr] = \mathbb{E}_k[T_k].}
+
+\p{So if #{\mathbb{E}_k[T_k] < \infty}, then we can normalise.}
+
+\transclude{MC1N}
+
+\p{To recap: with #{T_k = \inf\lbrace n \ge 1 : X_n = k\rbrace }, #{k} is recurrent if #{\mathbb{P}_k(T_k < \infty) = 1}; it is positive recurrent if moreover #{\mathbb{E}_k[T_k] < \infty}, and otherwise it is null recurrent. Next we show that if #{k} is positive recurrent, then}
+
+##{\pi_k = \frac{\nu_k(k)}{\mathbb{E}_k[T_k]} = \frac{1}{\mathbb{E}_k[T_k]}.}
+
+\transclude{MC1O}
+
+\transclude{MC1P}
+
+\transclude{MC1Q}
+
+\transclude{MC1R}
+
+\transclude{MC1S}
+
+\transclude{MC1T}

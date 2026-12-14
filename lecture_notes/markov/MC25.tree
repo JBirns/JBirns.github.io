@@ -1,0 +1,21 @@
+\title{Aperiodicity and return probabilities}
+\taxon{Lemma}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{P} be a transition matrix and #{i \in I}. Then #{d_i = 1} if and only if #{P^n(i, i) > 0} for all #{n} sufficiently large.}
+
+\proof{
+\p{(#{\Leftarrow}) is obvious.}
+
+\p{(#{\Rightarrow}) Suppose #{d_i = 1}, and let #{D(i) = \lbrace n \ge 1 : P^n(i, i) > 0\rbrace }. Observation: if #{n, m \in D(i)} then #{n + m \in D(i)}.}
+
+\p{It suffices to prove that #{D(i)} contains two consecutive integers. Say it contains #{m, m+1}. Then by the observation it will also contain #{am + b(m+1)} for all #{a, b \in \mathbb{N}}, and one can check that #{D(i) \supseteq \lbrace n : n \ge m^2\rbrace }.}
+
+\p{Suppose that #{\min\lbrace x - y : x > y, \; x, y \in D(i)\rbrace  = r \ge 2}. Let #{n, m \in D(i)} with #{n = m + r}. There exists #{k = \ell r + s} with #{0 < s < r}, #{\ell \in \mathbb{N}}, such that #{k \in D(i)}: if there were no such #{k}, then all elements of #{D(i)} would be multiples of #{r}, and hence #{\operatorname{hcf} D(i) = r}, a contradiction. Let #{a = (\ell + 1)n} and #{b = (\ell + 1)m + k}. By the observation, #{a, b \in D(i)}. But}
+
+##{0 < a - b = (\ell + 1) r - k = r - s < r,}
+
+\p{a contradiction. So #{r = 1}, and #{D(i)} contains two consecutive integers.}
+}

@@ -1,0 +1,11 @@
+\title{Primitive primes in #{F[X]} are prime in #{R[X]}}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{g \in R[X]} be primitive. Then #{g} prime in #{F[X]} #{\implies} #{g} prime in #{R[X]}.}
+
+\proof{
+\p{Suppose #{f_1, f_2 \in R[X]} and #{g \mid f_1 f_2} in #{R[X]}. Since #{g} is prime in #{F[X]}, #{g \mid f_1} or #{g \mid f_2} in #{F[X]}, so #{g \mid f_1} or #{g \mid f_2} in #{R[X]} by \ref{GRM4D}. Therefore #{g} is prime in #{R[X]}.}
+}

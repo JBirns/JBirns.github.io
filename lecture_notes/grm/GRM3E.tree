@@ -1,0 +1,13 @@
+\title{Fields have only trivial ideals}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A (non-zero) ring #{R} is a field if and only if its only ideals are #{\lbrace 0\rbrace } and #{R}.}
+
+\proof{
+\p{(#{\Rightarrow}) If #{0 \ne I \trianglelefteq R} then #{I} contains a unit and hence #{I = R}.}
+
+\p{(#{\Leftarrow}) If #{0 \ne x \in R}, then the ideal #{(x)} is non-zero, so by assumption #{(x) = R}, and there exists #{y \in R} such that #{xy = 1}, i.e. #{x} is a unit.}
+}

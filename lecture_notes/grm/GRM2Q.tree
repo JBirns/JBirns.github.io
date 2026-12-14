@@ -1,0 +1,11 @@
+\title{Ideals of #{\mathbb{Z}}}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The ideals in #{\mathbb{Z}} are #{n\mathbb{Z} = \lbrace \dots, -2n, -n, 0, n, 2n, \dots\rbrace } for #{n = 0, 1, 2, \dots}.}
+
+\proof{
+\p{Certainly #{n\mathbb{Z} \trianglelefteq \mathbb{Z}}. Let #{I \trianglelefteq \mathbb{Z}} be a non-zero ideal, and let #{n} be the smallest positive integer lying in #{I}. Then #{n\mathbb{Z} \subseteq I}. If #{m \in I}, then write #{m = qn + r} with #{q, r \in \mathbb{Z}} and #{0 \le r < n}. Then #{r = m - qn \in I}. This contradicts the minimality of #{n} unless #{r = 0}. But then #{m \in n\mathbb{Z}}, i.e. #{I = n\mathbb{Z}}.}
+}

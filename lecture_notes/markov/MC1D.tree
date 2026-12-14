@@ -1,0 +1,7 @@
+\title{Invariant distribution}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A probability distribution #{\pi} is called \em{invariant} (or \em{stationary}, or \em{equilibrium}) if #{\pi = \pi P}.}

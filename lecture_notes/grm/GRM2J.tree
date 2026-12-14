@@ -1,0 +1,13 @@
+\title{Further examples}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{\p{If #{R} is a ring and #{S} is a set, then the set of all functions #{S \to R} is a ring under pointwise operations}
+##{(f + g)(x) = f(x) + g(x), \qquad (f \cdot g)(x) = f(x) \cdot g(x).}
+\p{Further examples appear as subrings, e.g. #{\lbrace \text{continuous functions } \mathbb{R} \to \mathbb{R}\rbrace } and #{\lbrace \text{polynomial functions } \mathbb{R} \to \mathbb{R}\rbrace  = \mathbb{R}[X]}.}}
+\li{The power series ring #{R[ [X] ] = \lbrace a_0 + a_1 X + a_2 X^2 + \dots : a_i \in R\rbrace }.}
+\li{The Laurent polynomials #{R[X, X^{-1}] = \bigl\lbrace \sum_{i \in \mathbb{Z}} a_i X^i : a_i \in R, \text{ finitely many } a_i \ne 0\bigr\rbrace }.}
+}

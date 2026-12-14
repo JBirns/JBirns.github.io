@@ -1,0 +1,23 @@
+\title{Alternating groups}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Recall from Part IA that elements of #{S_n} are conjugate if and only if they have the same cycle type.}
+
+\transclude{GRM19}
+
+\p{Let #{g \in A_n}. Then #{C_{A_n}(g) = C_{S_n}(g) \cap A_n}.}
+
+\ul{
+\li{If there exists an odd permutation commuting with #{g}, then #{|C_{A_n}(g)| = \frac12 |C_{S_n}(g)|} by the second isomorphism theorem, and #{|\operatorname{ccl}_{A_n}(g)| = |\operatorname{ccl}_{S_n}(g)|} by the orbit–stabiliser theorem.}
+\li{Otherwise #{|C_{A_n}(g)| = |C_{S_n}(g)|} and #{|\operatorname{ccl}_{A_n}(g)| = \frac12 |\operatorname{ccl}_{S_n}(g)|} by the orbit–stabiliser theorem.}
+}
+
+\transclude{GRM1A}
+
+\transclude{GRM1B}
+
+\transclude{GRM1C}
+
+\transclude{GRM1D}

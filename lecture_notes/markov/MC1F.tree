@@ -1,0 +1,19 @@
+\title{Limits of transition probabilities are invariant}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{I} be a finite set and suppose there exists #{i \in I} such that #{P_{ij}(n) \to \pi(j)} as #{n \to \infty} for all #{j}. Then #{\pi = (\pi_j : j \in I)} is an invariant distribution.}
+
+\proof{
+\p{We have}
+
+##{\sum_{j \in I} \pi_j = \sum_{j \in I} \lim_{n \to \infty} P_{ij}(n) = \lim_{n \to \infty} \sum_{j \in I} P_{ij}(n) = \lim_{n \to \infty} 1 = 1,}
+
+\p{since #{I} is finite. So #{\pi} is a distribution. Also}
+
+##{\pi_j = \lim_{n \to \infty} P_{ij}(n) = \lim_{n \to \infty} \sum_{k \in I} P_{ik}(n - 1) P(k, j) = \sum_{k \in I} \lim_{n \to \infty} P_{ik}(n - 1) P(k, j) = \sum_{k \in I} \pi_k P(k, j),}
+
+\p{since #{I} is finite, i.e. #{\pi = \pi P}.}
+}

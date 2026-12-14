@@ -1,0 +1,32 @@
+\title{Factorisation in polynomial rings}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The goal of this section is the following.}
+
+\transclude{GRM49}
+
+\p{In this section, #{R} is a UFD with field of fractions #{F}. We have #{R[X] \le F[X]}. Moreover #{F[X]} is a ED, hence a PID and a UFD.}
+
+\transclude{GRM4A}
+
+\transclude{GRM4B}
+
+\transclude{GRM4C}
+
+\transclude{GRM4D}
+
+\transclude{GRM4E}
+
+\transclude{GRM4F}
+
+\transclude{GRM4G}
+
+\transclude{GRM4H}
+
+\transclude{GRM4I}
+
+\transclude{GRM4J}
+
+\transclude{GRM4K}

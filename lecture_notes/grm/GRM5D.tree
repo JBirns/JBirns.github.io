@@ -1,0 +1,7 @@
+\title{Submodule}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{M} be an #{R}-module. #{N \subseteq M} is an \em{#{R}-submodule}, written #{N \le M}, if it is a subgroup of #{(M, +)} and #{r \cdot n \in N} for all #{r \in R}, #{n \in N}.}

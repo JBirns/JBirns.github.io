@@ -1,0 +1,28 @@
+\title{Transition diagrams}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{\p{#{P = \begin{pmatrix} \alpha & 1 - \alpha \\ 1 - \beta & \beta \end{pmatrix}} with #{\alpha, \beta \in (0, 1)}:}
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\node[circle, draw, inner sep=2pt] (a) at (0,0) {$1$};
+\node[circle, draw, inner sep=2pt] (b) at (3,0) {$2$};
+\draw[->] (a) to[bend left=30] node[above] {$1-\alpha$} (b);
+\draw[->] (b) to[bend left=30] node[below] {$1-\beta$} (a);
+\draw[->] (a) to[loop left] node[left] {$\alpha$} (a);
+\draw[->] (b) to[loop right] node[right] {$\beta$} (b);
+\end{tikzpicture}}}
+\li{\p{#{P = \begin{pmatrix} \frac12 & \frac12 & 0 \\ 0 & \frac13 & \frac23 \\ 1 & 0 & 0 \end{pmatrix}}:}
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\node[circle, draw, inner sep=2pt] (a) at (0,0) {$1$};
+\node[circle, draw, inner sep=2pt] (b) at (2.5,2) {$2$};
+\node[circle, draw, inner sep=2pt] (c) at (5,0) {$3$};
+\draw[->] (a) -- node[above left] {$\frac12$} (b);
+\draw[->] (b) -- node[above right] {$\frac23$} (c);
+\draw[->] (c) -- node[below] {$1$} (a);
+\draw[->] (a) to[loop left] node[left] {$\frac12$} (a);
+\draw[->] (b) to[loop above] node[above] {$\frac13$} (b);
+\end{tikzpicture}}}
+}

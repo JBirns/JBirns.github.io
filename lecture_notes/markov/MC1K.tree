@@ -1,0 +1,31 @@
+\title{Excursion measures are invariant}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{P} is irreducible and recurrent, then #{\nu_k} is an invariant measure (#{\nu_k = \nu_k P}) satisfying #{0 < \nu_k(i) < \infty} for all #{i}, and #{\nu_k(k) = 1}.}
+
+\proof{
+\p{Obviously #{\nu_k(k) = 1}. Let #{i \in I}. We will prove #{\nu_k(i) = \sum_j P(j, i) \nu_k(j)}. By recurrence, #{T_k < \infty} with probability #{1} and #{X_{T_k} = k}. So}
+
+##{\begin{aligned}
+\nu_k(i) &= \mathbb{E}_k\Bigl[\sum_{\ell=1}^{T_k} \mathbf{1}(X_\ell = i)\Bigr] = \mathbb{E}_k\Bigl[\sum_{\ell=1}^\infty \mathbf{1}(X_\ell = i) \mathbf{1}(T_k \ge \ell)\Bigr] = \sum_{\ell=1}^\infty \mathbb{P}_k(X_\ell = i, T_k \ge \ell) \\
+&= \sum_{\ell=1}^\infty \sum_j \mathbb{P}_k(X_\ell = i, X_{\ell -1} = j, T_k \ge \ell) \\
+&= \sum_{\ell=1}^\infty \sum_j \mathbb{P}_k(X_\ell = i \mid X_{\ell -1} = j, T_k \ge \ell) \, \mathbb{P}_k(X_{\ell -1} = j, T_k \ge \ell),
+\end{aligned}}
+
+\p{by the law of total probability. Now #{\lbrace T_k \ge \ell\rbrace  = \lbrace T_k \le \ell - 1\rbrace ^c} only depends on #{X_0, \dots, X_{\ell -1}}. By the Markov property,}
+
+##{\mathbb{P}_k(X_\ell = i \mid X_{\ell -1} = j, T_k \ge \ell) = \mathbb{P}_k(X_\ell = i \mid X_{\ell -1} = j) = P(j, i).}
+
+\p{So}
+
+##{\nu_k(i) = \sum_{\ell=1}^\infty \sum_j P(j, i) \, \mathbb{P}_k(X_{\ell -1} = j, T_k \ge \ell) = \sum_j P(j, i) \underbrace{\mathbb{E}_k\Bigl[\sum_{\ell=1}^\infty \mathbf{1}(X_{\ell -1} = j, T_k \ge \ell)\Bigr]}_{\nu_k(j)},}
+
+\p{hence #{\nu_k(i) = \sum_j \nu_k(j) P(j, i)} for all #{i}.}
+
+\p{Now we show #{\nu_k(i) > 0}. We have #{\nu_k = \nu_k P^m} for all #{m}, so #{\nu_k(i) \ge \nu_k(k) P_{ki}(m) = P_{ki}(m)}. By irreducibility, there exists #{m} such that #{P_{ki}(m) > 0}, so #{\nu_k(i) > 0}.}
+
+\p{Now we show #{\nu_k(i) < \infty}. We have #{\nu_k(k) = \sum_j \nu_k(j) P_{jk}(m)}, so #{1 = \nu_k(k) \ge \nu_k(i) P_{ik}(m)}. Taking #{n} such that #{P_{ik}(n) > 0}, by irreducibility of #{P}, we get #{\nu_k(i) \le \frac{1}{P_{ik}(n)} < \infty}.}
+}

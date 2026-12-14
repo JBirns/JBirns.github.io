@@ -1,0 +1,7 @@
+\title{Lagrange’s theorem}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{G} be a finite group and #{H \le G}. Then #{|G| = |H| \cdot [G : H]}.}

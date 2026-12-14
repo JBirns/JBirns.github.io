@@ -1,0 +1,7 @@
+\title{The ring #{R[\alpha]}}
+\taxon{Notation}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{R} be a subring of #{S} and #{\alpha \in S}. We write #{R[\alpha]} for the smallest subring of #{S} containing #{R} and #{\alpha}, i.e. #{R[\alpha] = \operatorname{Im}\bigl(R[X] \to S, \; g(X) \mapsto g(\alpha)\bigr)}.}

@@ -1,0 +1,23 @@
+\title{Characterisation of Markov chains by finite-dimensional distributions}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{#{X} is Markov#{(\lambda, P)} if and only if for all #{n \ge 0} and #{x_0, \dots, x_n \in I},}
+
+##{\mathbb{P}(X_0 = x_0, \dots, X_n = x_n) = \lambda(x_0) P(x_0, x_1) \cdots P(x_{n-1}, x_n).}
+
+\proof{
+\p{(#{\Rightarrow})}
+
+##{\begin{aligned}
+\mathbb{P}(X_n = x_n, \dots, X_0 = x_0) &= \mathbb{P}(X_n = x_n \mid X_{n-1} = x_{n-1}, \dots, X_0 = x_0) \, \mathbb{P}(X_{n-1} = x_{n-1}, \dots, X_0 = x_0) \\
+&= P(x_{n-1}, x_n) \, \mathbb{P}(X_{n-1} = x_{n-1}, \dots, X_0 = x_0) \\
+&= \dots = \lambda(x_0) P(x_0, x_1) \cdots P(x_{n-1}, x_n).
+\end{aligned}}
+
+\p{(#{\Leftarrow}) For #{n = 0}, #{\mathbb{P}(X_0 = x_0) = \lambda(x_0)}. Moreover,}
+
+##{\mathbb{P}(X_n = x_n \mid X_{n-1} = x_{n-1}, \dots, X_0 = x_0) = \frac{\mathbb{P}(X_n = x_n, \dots, X_0 = x_0)}{\mathbb{P}(X_{n-1} = x_{n-1}, \dots, X_0 = x_0)} = P(x_{n-1}, x_n).}
+}

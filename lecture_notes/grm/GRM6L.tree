@@ -1,0 +1,32 @@
+\title{Matrices of cyclic #{F[X]}-modules}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{\p{Suppose #{V_\alpha \cong F[X]/(X^n)} as an #{F[X]}-module. Then #{1, X, X^2, \dots, X^{n-1}} is a basis for #{F[X]/(X^n)} as an #{F}-vector space, and with respect to this basis #{\alpha} has matrix}
+##{\begin{pmatrix}
+0 & 0 & \cdots & 0 & 0 \\
+1 & 0 & \cdots & 0 & 0 \\
+0 & 1 & \ddots & \vdots & \vdots \\
+\vdots & \ddots & \ddots & 0 & 0 \\
+0 & \cdots & 0 & 1 & 0
+\end{pmatrix}. \qquad (*)}}
+\li{\p{Suppose #{V_\alpha \cong F[X]/((X - \lambda)^n)} as an #{F[X]}-module. Then with respect to the basis #{1, (X - \lambda), (X - \lambda)^2, \dots, (X - \lambda)^{n-1}}, the map #{\alpha - \lambda \,\mathrm{id}} has matrix (#{*}), and thus #{\alpha} has matrix}
+##{\begin{pmatrix}
+\lambda & & & \\
+1 & \lambda & & \\
+& \ddots & \ddots & \\
+& & 1 & \lambda
+\end{pmatrix}.}}
+\li{\p{Suppose #{V_\alpha \cong F[X]/(f(X))} where #{f(X) = X^n + a_{n-1} X^{n-1} + \dots + a_0}. Then with respect to the basis #{1, X, X^2, \dots, X^{n-1}}, #{\alpha} has matrix}
+##{C(f) = \begin{pmatrix}
+0 & 0 & \cdots & 0 & -a_0 \\
+1 & 0 & \cdots & 0 & -a_1 \\
+0 & 1 & \ddots & \vdots & \vdots \\
+\vdots & \ddots & \ddots & 0 & -a_{n-2} \\
+0 & \cdots & 0 & 1 & -a_{n-1}
+\end{pmatrix}.}
+\p{This is known as the \em{companion matrix} #{C(f)} of the monic polynomial #{f}.}}
+}

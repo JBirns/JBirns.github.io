@@ -1,0 +1,7 @@
+\title{Inductance of a solenoid}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider an ideal solenoid with cross-sectional area #{A} and #{N} turns per unit length. The uniform field #{B = \mu_0 NI} (found earlier) inside the solenoid produces a flux #{BA} per turn, so the inductance per unit length of the solenoid is #{\mu_0 N^2 A}.}

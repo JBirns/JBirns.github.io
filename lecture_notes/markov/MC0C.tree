@@ -1,0 +1,7 @@
+\title{#{n}-step transition probabilities}
+\taxon{Notation}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{We write #{P_{xy}(n) = (P^n)_{xy}}. For an event #{A}, we write #{\mathbb{P}_i(A) = \mathbb{P}(A \mid X_0 = i)}.}

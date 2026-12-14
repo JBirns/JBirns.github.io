@@ -1,0 +1,23 @@
+\title{First isomorphism theorem for rings}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\phi : R \to S} be a ring homomorphism. Then}
+
+\ol{
+\li{#{\ker(\phi) \trianglelefteq R};}
+\li{#{\operatorname{Im}(\phi) \le S};}
+\li{there is an isomorphism #{R/\ker(\phi) \cong \operatorname{Im}(\phi)}.}
+}
+
+\proof{
+\p{We have already shown that #{\ker(\phi) \trianglelefteq R} (\ref{GRM2O}), and #{\operatorname{Im}(\phi)} is a subgroup of #{(S, +)} from the first isomorphism theorem for groups. Now #{\phi(r_1) \phi(r_2) = \phi(r_1 r_2) \in \operatorname{Im}(\phi)} and #{1_S = \phi(1_R) \in \operatorname{Im}(\phi)}. Thus #{\operatorname{Im}(\phi)} is a subring of #{S}.}
+
+\p{Let #{K = \ker(\phi)}. Define #{\Phi : R/K \to \operatorname{Im}(\phi)}, #{r + K \mapsto \phi(r)}. By the first isomorphism theorem for groups, this map is well defined, is a bijection, and is a group homomorphism under #{+}. Also #{\Phi(1_R + K) = \phi(1_R) = 1_S} and}
+
+##{\Phi\bigl((r_1 + K)(r_2 + K)\bigr) = \Phi(r_1 r_2 + K) = \phi(r_1 r_2) = \phi(r_1) \phi(r_2) = \Phi(r_1 + K) \Phi(r_2 + K).}
+
+\p{Thus #{\Phi} is a ring isomorphism.}
+}

@@ -1,0 +1,14 @@
+\title{Ideal}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A subset #{I \subseteq R} is an \em{ideal}, written #{I \trianglelefteq R}, if}
+
+\ol{
+\li{#{I} is a subgroup of #{(R, +)};}
+\li{if #{r \in R} and #{x \in I}, then #{rx \in I}.}
+}
+
+\p{We say #{I} is \em{proper} if #{I \ne R}.}

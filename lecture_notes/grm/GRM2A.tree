@@ -1,0 +1,12 @@
+\title{Basic consequences of the ring axioms}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{As in the case of groups, check closure!}
+\li{For #{x \in R}, write #{-x} for the inverse of #{x} under #{+}, and abbreviate #{x + (-y)} as #{x - y}.}
+\li{#{0 \cdot x = (0 + 0) \cdot x = 0 \cdot x + 0 \cdot x}, so #{0 \cdot x = 0} for all #{x \in R}.}
+\li{#{0 = 0 \cdot x = (1 - 1) \cdot x = 1 \cdot x + (-1) \cdot x = x + (-1) \cdot x}, so #{(-1) \cdot x = -x}.}
+}

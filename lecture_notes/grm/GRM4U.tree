@@ -1,0 +1,7 @@
+\title{Minimal polynomial}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{f} is the \em{minimal polynomial} of #{\alpha}.}

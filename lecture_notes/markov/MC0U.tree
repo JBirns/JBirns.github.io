@@ -1,0 +1,10 @@
+\title{Hitting and last exit times}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{For #{A \subseteq I}, #{T_A = \inf\lbrace n \ge 0 : X_n \in A\rbrace } satisfies #{\lbrace T_A = n\rbrace  = \lbrace X_0 \notin A, \dots, X_{n-1} \notin A, X_n \in A\rbrace }. So first hitting times of sets are always stopping times.}
+\li{#{L_A = \sup\lbrace n \le 10 : X_n \in A\rbrace } is \em{not} a stopping time: #{\lbrace L_A = 5\rbrace } does not depend on #{X_0, \dots, X_5} only.}
+}

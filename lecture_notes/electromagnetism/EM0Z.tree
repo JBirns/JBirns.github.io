@@ -1,0 +1,23 @@
+\title{Energy density and flux for an electromagnetic wave}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For #{\mathbf{E} = \operatorname{Re}(\mathbf{E}_0 e^{i(\mathbf{k} \cdot \mathbf{x} - \omega t)})} and #{\mathbf{B} = \operatorname{Re}(\mathbf{B}_0 e^{i(\mathbf{k} \cdot \mathbf{x} - \omega t)})} we have, using the identity #{\operatorname{Re}(A)\operatorname{Re}(B) = \operatorname{Re}\bigl(\frac{AB + A\bar B}{2}\bigr)},}
+
+##{w = \frac12 \varepsilon_0 |\mathbf{E}|^2 + \frac{1}{2\mu_0} |\mathbf{B}|^2 = \frac14 \varepsilon_0 \operatorname{Re}\bigl( (\mathbf{E}_0 \cdot \mathbf{E}_0) e^{2i(\mathbf{k} \cdot \mathbf{x} - \omega t)} + |\mathbf{E}_0|^2 \bigr) + \frac{1}{4\mu_0} \operatorname{Re}\bigl( (\mathbf{B}_0 \cdot \mathbf{B}_0) e^{2i(\mathbf{k} \cdot \mathbf{x} - \omega t)} + |\mathbf{B}_0|^2 \bigr).}
+
+\p{The #{e^{2i(\mathbf{k} \cdot \mathbf{x} - \omega t)}} terms average to zero, leaving the average energy density}
+
+##{\langle w \rangle = \frac14 \varepsilon_0 |\mathbf{E}_0|^2 + \frac{1}{4\mu_0} |\mathbf{B}_0|^2.}
+
+\p{Since #{\mathbf{B}_0 = \frac1c \hat{\mathbf{k}} \times \mathbf{E}_0} and #{\hat{\mathbf{k}} \cdot \mathbf{E}_0 = 0}, these two contributions are equal, and we have #{\langle w \rangle = \frac12 \varepsilon_0 |\mathbf{E}_0|^2}. Similarly, the Poynting vector is}
+
+##{\mathbf{S} = \frac{\mathbf{E} \times \mathbf{B}}{\mu_0} = \frac{1}{2\mu_0} \operatorname{Re}\bigl( \underbrace{(\mathbf{E}_0 \times \mathbf{B}_0) e^{2i(\mathbf{k} \cdot \mathbf{x} - \omega t)}}_{\text{averages to } 0} + \mathbf{E}_0 \times \bar{\mathbf{B}}_0 \bigr).}
+
+\p{The average flux density}
+
+##{\langle \mathbf{S} \rangle = \frac{|\mathbf{E}_0|^2}{2\mu_0 c} \hat{\mathbf{k}} = \frac12 \varepsilon_0 |\mathbf{E}_0|^2 c\hat{\mathbf{k}} = \langle w \rangle c \hat{\mathbf{k}}}
+
+\p{implies that the electromagnetic wave transports energy at speed #{c} in the direction #{\hat{\mathbf{k}}}.}

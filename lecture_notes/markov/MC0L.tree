@@ -1,0 +1,11 @@
+\title{Hitting time}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For #{A \subseteq I}, define #{T_A : \Omega \to \mathbb{N} \cup \lbrace \infty\rbrace } by}
+
+##{T_A(\omega) = \inf\lbrace n \ge 0 : X_n(\omega) \in A\rbrace ,}
+
+\p{with the convention #{\inf(\emptyset) = \infty}. #{T_A} is the \em{first hitting time} of #{A}.}

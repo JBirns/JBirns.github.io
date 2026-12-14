@@ -1,0 +1,15 @@
+\title{#{C_m \times C_n \cong C_{mn}} for coprime #{m, n}}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{m, n \in \mathbb{Z}} are coprime then #{C_m \times C_n \cong C_{mn}}.}
+
+\proof{
+\p{Let #{g} and #{h} be generators of #{C_m} and #{C_n}. Then #{(g, h) \in C_m \times C_n} and #{(g, h)^r = (g^r, h^r)}. Then}
+
+##{(g, h)^r = 1 \iff m \mid r \text{ and } n \mid r \iff mn \mid r,}
+
+\p{since #{m, n} are coprime. Thus #{(g, h)} has order #{mn = |C_m \times C_n|}, so #{C_m \times C_n \cong C_{mn}}.}
+}

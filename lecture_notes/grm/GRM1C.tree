@@ -1,0 +1,11 @@
+\title{#{3}-cycles are conjugate in #{A_n}}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{n \ge 5}, all #{3}-cycles are conjugate in #{A_n}.}
+
+\proof{
+\p{We claim that any #{3}-cycle is conjugate to #{(1\,2\,3)}. Indeed, if #{(a\,b\,c)} is a #{3}-cycle then #{(a\,b\,c) = \sigma (1\,2\,3) \sigma^{-1}} for some #{\sigma \in S_n}. If #{\sigma \notin A_n} then replace #{\sigma} by #{\sigma (4\,5)}.}
+}

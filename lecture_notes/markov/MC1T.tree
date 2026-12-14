@@ -1,0 +1,11 @@
+\title{A positive recurrent walk on #{\mathbb{Z}_+}}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{On #{\mathbb{Z}_+} let #{P(x, x+1) = p}, #{P(x, x-1) = q} for #{x \ge 1}, #{P(0, 1) = p}, #{P(0, 0) = q}, with #{p + q = 1} and #{p < q}. Look for #{\pi = \pi P}:}
+
+##{\pi_i = p \pi_{i-1} + q \pi_{i+1} \quad (i \ge 1), \qquad \pi_0 = q \pi_1 + q \pi_0.}
+
+\p{This gives #{\pi_1 = \pi_0 \frac pq}, and #{\pi_i = \left(\frac pq\right)^i \pi_0} for all #{i \ge 1}. Since #{p < q}, we can set #{\pi_0 = 1 - \frac pq} to get #{\pi_i = \left(\frac pq\right)^i \left(1 - \frac pq\right)} for #{i \ge 0}. So there exists an invariant distribution, and the chain is positive recurrent.}

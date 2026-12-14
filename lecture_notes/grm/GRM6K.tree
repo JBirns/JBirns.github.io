@@ -1,0 +1,11 @@
+\title{#{V_\alpha} is finitely generated}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{V} is finite dimensional, then #{V_\alpha} is a finitely generated #{F[X]}-module.}
+
+\proof{
+\p{If #{v_1, \dots, v_n} generate #{V} as an #{F}-vector space, then they generate #{V_\alpha} as an #{F[X]}-module since #{F \le F[X]}.}
+}

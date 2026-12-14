@@ -1,0 +1,10 @@
+\title{Primes in #{\mathbb{Z}[i]}}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{2 = (1 - i)(1 + i)} and #{5 = (2 + i)(2 - i)} are not irreducible and not prime in #{\mathbb{Z}[i]}.}
+\li{#{N(3) = 9}, so if #{3 = ab} in #{\mathbb{Z}[i]} then #{N(a) N(b) = 9}. But #{\mathbb{Z}[i]} has no elements of norm #{3}. Thus #{a} or #{b} is a unit, so #{3} is irreducible, hence #{3} is prime in #{\mathbb{Z}[i]}. Similarly #{7} is prime.}
+}

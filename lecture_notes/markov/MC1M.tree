@@ -1,0 +1,7 @@
+\title{Uniqueness of invariant measures}
+\taxon{Remark}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{P} is irreducible and recurrent, then all invariant measures are unique up to multiplicative factors.}

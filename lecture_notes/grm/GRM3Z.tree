@@ -1,0 +1,11 @@
+\title{A field of order #{8}}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\mathbb{F}_2 = \mathbb{Z}/2\mathbb{Z}} and #{f(X) = X^3 + X + 1 \in \mathbb{F}_2[X]}. If #{f(X) = g(X) h(X)} with #{g(X), h(X) \in \mathbb{F}_2[X]} and #{\deg(g), \deg(h) > 0}, then either #{\deg(g) = 1} or #{\deg(h) = 1}, and so #{f} has a root. But #{f(0) \ne 0} and #{f(1) \ne 0} (in #{\mathbb{F}_2}). Thus #{f} is irreducible. Since #{\mathbb{F}_2[X]} is a PID, \ref{GRM3S} implies #{(f) \trianglelefteq \mathbb{F}_2[X]} is maximal, hence}
+
+##{\mathbb{F}_2[X]/(f) = \lbrace aX^2 + bX + c + (f) : a, b, c \in \mathbb{F}_2\rbrace}
+
+\p{is a field of order #{8}.}

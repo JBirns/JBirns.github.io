@@ -1,0 +1,13 @@
+\title{Abelian simple groups are cyclic of prime order}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{G} be abelian. Then #{G} is simple if and only if #{G \cong C_p} for some prime #{p}.}
+
+\proof{
+\p{(#{\Leftarrow}) Let #{H \le C_p}. Then #{|H| \cdot [C_p : H] = p} by Lagrange’s theorem, so #{|H| = 1} or #{p}, i.e. #{H = 1} or #{C_p}. Thus #{C_p} is simple.}
+
+\p{(#{\Rightarrow}) Let #{1 \ne g \in G}. Then #{G} contains the subgroup #{\langle g \rangle = \lbrace \dots, g^{-2}, g^{-1}, 1, g, g^2, \dots\rbrace }, which is normal in #{G} since #{G} is abelian. Since #{G} is simple, #{\langle g \rangle = G}. If #{G} is infinite, then #{G \cong (\mathbb{Z}, +)}, which is not simple since #{2\mathbb{Z} \trianglelefteq \mathbb{Z}}, a contradiction. Therefore #{G \cong C_n} for some #{n}, so #{g^n = 1}. If #{m \mid n} then #{g^{n/m}} generates a subgroup of order #{m} inside #{G}. Since #{G} is simple, the only factors of #{n} are #{1} and #{n}, so #{n} is prime.}
+}

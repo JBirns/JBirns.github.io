@@ -1,0 +1,12 @@
+\title{Primes and maximal ideals in a PID}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{(#{\Leftarrow}) holds without assuming #{R} is a PID.}
+\li{\p{Let #{R} be a PID and #{0 \ne r \in R}. Then}
+##{(r) \text{ maximal} \iff r \text{ irreducible} \iff r \text{ prime} \iff (r) \text{ prime},}
+\p{by \ref{GRM3S}, \ref{GRM3O} with \ref{GRM3R}, and \ref{GRM3N} respectively. Thus the non-zero prime ideals and the non-zero maximal ideals of #{R} coincide.}}
+}

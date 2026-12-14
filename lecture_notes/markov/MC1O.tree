@@ -1,0 +1,39 @@
+\title{Positive recurrence and invariant distributions}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{P} be an irreducible matrix. Then the following are equivalent:}
+
+\ol{
+\li{all states are positive recurrent;}
+\li{some state is positive recurrent;}
+\li{there exists an invariant distribution #{\pi}.}
+}
+
+\p{If any of the above holds, then #{\pi_k = \frac{1}{\mathbb{E}_k[T_k]}} for all #{k}.}
+
+\proof{
+\p{(1) #{\Rightarrow} (2) is clear.}
+
+\p{(2) #{\Rightarrow} (3): Let #{k} be the positive recurrent state. For all #{i}, let #{\nu_k(i) = \mathbb{E}_k\bigl[\sum_{\ell=0}^{T_k - 1} \mathbf{1}(X_\ell = i)\bigr]}. Since #{k} is recurrent (and #{P} is irreducible), \ref{MC1K} gives #{\nu_k P = \nu_k}, so #{\nu_k} is an invariant measure, and}
+
+##{\sum_{i \in I} \nu_k(i) = \mathbb{E}_k\Bigl[\sum_{\ell=0}^{T_k - 1} \sum_{i \in I} \mathbf{1}(X_\ell = i)\Bigr] = \mathbb{E}_k[T_k]. \qquad (*)}
+
+\p{Since #{k} is positive recurrent, #{\mathbb{E}_k[T_k] < \infty}, so we can define the invariant distribution #{\pi_i = \frac{\nu_k(i)}{\mathbb{E}_k[T_k]}}.}
+
+\p{(3) #{\Rightarrow} (1): Let #{\pi} be the invariant distribution, and let #{k} be a state. We need to show that #{k} is positive recurrent. First we show #{\pi_k > 0}. There exists #{i \in I} such that #{\pi_i > 0}. We have #{\pi = \pi P = \pi P^n} for all #{n}, so #{\pi_k = \sum_j \pi_j P^n(j, k)}. Taking #{n} such that #{P^n(i, k) > 0} (by irreducibility of #{P}), #{\pi_k \ge \pi_i P^n(i, k) > 0}.}
+
+\p{Now define #{\lambda_i = \frac{\pi_i}{\pi_k}}, an invariant measure with #{\lambda_k = 1}. Since #{P} is irreducible, #{\lambda \ge \nu_k} by \ref{MC1L}, i.e. #{\nu_k(i) \le \lambda_i} for all #{i}. So, using (#{*}),}
+
+##{\mathbb{E}_k[T_k] = \sum_{i \in I} \nu_k(i) \le \sum_{i \in I} \lambda_i = \frac{1}{\pi_k} < \infty,}
+
+\p{and #{k} is positive recurrent.}
+
+\p{Finally, suppose (1), (2), (3) hold, and let #{k} be a state. Then #{k} is positive recurrent. Define the invariant measure #{\lambda_i = \frac{\pi_i}{\pi_k}}, so #{\lambda_k = 1}. Since #{P} is recurrent, #{\lambda = \nu_k} by \ref{MC1L}, i.e. #{\lambda_i = \nu_k(i)} for all #{i}. So}
+
+##{\frac{1}{\pi_k} = \sum_{i \in I} \lambda_i = \sum_{i \in I} \nu_k(i) = \mathbb{E}_k[T_k]}
+
+\p{by (#{*}).}
+}

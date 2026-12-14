@@ -1,0 +1,11 @@
+\title{#{\mathbb{R}[X]/(X^2+1) \cong \mathbb{C}} via evaluation at #{i}}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{There is a surjective ring homomorphism}
+
+##{\phi : \mathbb{R}[X] \to \mathbb{C}, \quad f(X) = \sum_{n=0}^m a_n X^n \mapsto f(i) = \sum_{n=0}^m a_n i^n.}
+
+\p{We claim #{\ker(\phi) = (X^2 + 1)}. Since #{\phi(X^2 + 1) = 0}, we have #{(X^2 + 1) \subseteq \ker(\phi)}. If #{g(X) \in \ker(\phi)}, we use \ref{GRM2H} to write #{g(X) = (X^2 + 1) q(X) + r(X)} with #{r(X)} linear, and #{g(i) = 0 \iff r(i) = 0 \iff r(X) = 0}. The first isomorphism theorem gives #{\mathbb{R}[X]/(X^2 + 1) \cong \mathbb{C}} (the same as in \ref{GRM2U}).}

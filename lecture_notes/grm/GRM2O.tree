@@ -1,0 +1,11 @@
+\title{Kernels are ideals}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{\phi : R \to S} is a ring homomorphism, then #{\ker(\phi)} is an ideal of #{R}.}
+
+\proof{
+\p{Since #{\phi : (R, +) \to (S, +)} is a group homomorphism, #{\ker(\phi)} is a subgroup of #{(R, +)}. If #{r \in R} and #{x \in \ker(\phi)}, then #{\phi(rx) = \phi(r) \phi(x) = \phi(r) \cdot 0_S = 0_S}, so #{rx \in \ker(\phi)}.}
+}

@@ -1,0 +1,19 @@
+\title{Comparison with gravity}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{There is a close analogy between the Coulomb force and the gravitational force between massive particles,}
+
+##{\mathbf{F} = -\frac{GMm}{r^2} \mathbf{e}_r.}
+
+\p{Both involve an inverse-square law and the product of the charges or masses. However:}
+
+\ul{
+\li{while gravity is always attractive, electric forces can be repulsive or attractive;}
+\li{\p{gravity is very much weaker. For example, for two protons, the ratio of the electric to gravitational forces is}
+##{\frac{e^2}{4\pi\varepsilon_0 G m_p^2} \approx 10^{36}.}}
+}
+
+\p{On the atomic scale, gravity is irrelevant. But positive and negative charges balance so accurately that on the planetary scale, gravity is dominant.}

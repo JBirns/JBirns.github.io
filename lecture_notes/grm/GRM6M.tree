@@ -1,0 +1,26 @@
+\title{Rational canonical form}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\alpha : V \to V} be an endomorphism of a finite dimensional #{F}-vector space, where #{F} is a field. Then the #{F[X]}-module #{V_\alpha} decomposes as}
+
+##{V_\alpha \cong \frac{F[X]}{(f_1)} \oplus \dots \oplus \frac{F[X]}{(f_t)},}
+
+\p{where #{f_i \in F[X]} are monic and #{f_1 \mid f_2 \mid \dots \mid f_t}. Moreover, with respect to a suitable basis for #{V} (as an #{F}-vector space), #{\alpha} has matrix}
+
+##{\begin{pmatrix}
+C(f_1) & & & \\
+& C(f_2) & & \\
+& & \ddots & \\
+& & & C(f_t)
+\end{pmatrix}. \qquad (**)}
+
+\proof{
+\p{By \ref{GRM6K}, #{V_\alpha} is a finitely generated #{F[X]}-module. Since #{F[X]} is a ED, the structure theorem implies}
+
+##{V_\alpha \cong \frac{F[X]}{(f_1)} \oplus \dots \oplus \frac{F[X]}{(f_t)} \oplus F[X]^m}
+
+\p{with #{f_1 \mid f_2 \mid \dots \mid f_t}. Since #{V} is finite dimensional as an #{F}-vector space, #{m = 0}. Upon multiplying each #{f_i} by a unit, we may assume #{f_i} is monic. The matrix form then follows from \ref{GRM6L}.}
+}

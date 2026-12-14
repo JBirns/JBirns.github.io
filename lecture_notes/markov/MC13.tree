@@ -1,0 +1,7 @@
+\title{Communicating classes are recurrent or transient}
+\taxon{Corollary}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{All states in a communicating class are either all recurrent or all transient.}

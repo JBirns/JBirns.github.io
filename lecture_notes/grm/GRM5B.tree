@@ -1,0 +1,14 @@
+\title{Examples of modules}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{Let #{R = F} be a field. Then an #{F}-module is precisely the same as a vector space over #{F}.}
+\li{\p{For #{R = \mathbb{Z}}, a #{\mathbb{Z}}-module is precisely the same as an abelian group #{A}, where #{\cdot : \mathbb{Z} \times A \to A} is}
+##{(n, a) \mapsto \begin{cases} a + a + \dots + a \; (n \text{ times}) & n > 0, \\ 0 & n = 0, \\ -(a + a + \dots + a) \; (-n \text{ times}) & n < 0. \end{cases}}}
+\li{\p{Let #{F} be a field, #{V} a vector space over #{F} and #{\alpha : V \to V} a linear map. We can make #{V} an #{F[X]}-module via}
+##{F[X] \times V \to V, \quad (f, v) \mapsto f(\alpha)(v),}
+\p{e.g. #{(X^2 + 1) \cdot v = (\alpha^2 + 1_V)(v)}. Note that different choices of #{\alpha} make #{V} into different #{F[X]}-modules. We sometimes write #{V = V_\alpha} to make this clear.}}
+}

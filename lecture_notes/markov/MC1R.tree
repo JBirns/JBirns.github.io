@@ -1,0 +1,7 @@
+\title{Invariant measures of the asymmetric walk on #{\mathbb{Z}}}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Consider the walk on #{\mathbb{Z}} with #{P(x, x+1) = p}, #{P(x, x-1) = q}, #{p + q = 1}, #{p > q}. Solving #{\pi = \pi P}, i.e. #{\pi_i = p \pi_{i-1} + q \pi_{i+1}}, we get that #{\pi_i = a + b (p/q)^i} is an invariant measure for any choice of #{a, b \ge 0}. So there is no uniqueness up to multiplicative factors. Indeed, #{P} is transient.}

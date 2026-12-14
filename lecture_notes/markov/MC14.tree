@@ -1,0 +1,11 @@
+\title{Recurrent classes are closed}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{C} is a recurrent communicating class, then #{C} is closed.}
+
+\proof{
+\p{Let #{x \in C} and suppose #{x \to y} but #{y \notin C}. Since #{x \to y}, there exists #{m \ge 0} such that #{P_{xy}(m) > 0}. Then #{\mathbb{P}_x(V_x < \infty) \ge P_{xy}(m) > 0}, since once at #{y \notin C} the chain will not go back to #{x}. This shows that #{x} is not recurrent, a contradiction.}
+}

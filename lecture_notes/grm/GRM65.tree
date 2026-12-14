@@ -1,0 +1,40 @@
+\title{Smith normal form}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An #{m \times n} matrix #{A = (a_{ij})} over a ED #{R} is equivalent to a diagonal matrix}
+
+##{\begin{pmatrix}
+d_1 & & & & & \\
+& \ddots & & & & \\
+& & d_t & & & \\
+& & & 0 & & \\
+& & & & \ddots & \\
+& & & & & 0
+\end{pmatrix}}
+
+\p{where #{d_i \ne 0} and #{d_1 \mid d_2 \mid \dots \mid d_t}. The #{d_i} are called \em{invariant factors}; they are unique up to associates.}
+
+\proof{
+\p{If #{A = 0}, we are done. Otherwise, upon swapping rows and columns, we may assume #{a_{11} \ne 0}. We will reduce #{\phi(a_{11})} as much as possible via the following algorithm.}
+
+\p{\em{Step 1.} If #{a_{11} \nmid a_{1j}} for some #{j \ge 2}, then write #{a_{1j} = q a_{11} + r} with #{q, r \in R} and #{\phi(r) < \phi(a_{11})}. Subtracting #{q} times column #{1} from column #{j}, and swapping these columns, makes the top left entry #{r}.}
+
+\p{\em{Step 2.} If #{a_{11} \nmid a_{i1}} for some #{i \ge 2}, then repeat the above process with row operations.}
+
+\p{Steps 1 and 2 decrease #{\phi(a_{11})}, so we can only repeat them finitely many times, until #{a_{11} \mid a_{1j}} for all #{j \ge 2} and #{a_{11} \mid a_{i1}} for all #{i \ge 2}. Subtracting multiples of the first row and column from the others gives}
+
+##{A = \begin{pmatrix} a_{11} & 0 \; \cdots \; 0 \\ \begin{matrix} 0 \\ \vdots \\ 0 \end{matrix} & A' \end{pmatrix},}
+
+\p{where #{A'} is an #{(m - 1) \times (n - 1)} matrix.}
+
+\p{\em{Step 3.} If #{a_{11} \nmid a_{ij}} for some #{i, j \ge 2}, then add the #{i}th row to the first row and perform column operations as in Step 1 to decrease #{\phi(a_{11})}. Then restart the algorithm.}
+
+\p{After finitely many steps we obtain}
+
+##{A = \begin{pmatrix} d_1 & 0 \; \cdots \; 0 \\ \begin{matrix} 0 \\ \vdots \\ 0 \end{matrix} & A' \end{pmatrix}}
+
+\p{with #{a_{11} = d_1}, say, such that #{d_1 \mid a_{ij}} for all #{i, j}. Applying the same method to #{A'} gives the result.}
+}

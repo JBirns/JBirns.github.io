@@ -1,0 +1,22 @@
+\title{Classification of Gaussian primes}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The primes in #{\mathbb{Z}[i]} (up to associates) are}
+
+\ol{
+\li{#{a + ib}, #{a - ib}, where #{a, b \in \mathbb{Z}} and #{a^2 + b^2 = p} is a prime number with #{p = 2} or #{p \equiv 1 \pmod 4};}
+\li{prime numbers #{p \in \mathbb{Z}} with #{p \equiv 3 \pmod 4}.}
+}
+
+\proof{
+\p{First we check that these are prime.
+(1) #{N(a + ib) = p}. If #{a + ib = uv}, then either #{N(u) = 1} or #{N(v) = 1}. Thus #{a + ib} is irreducible, hence prime.
+(2) This follows from \ref{GRM4N}.}
+
+\p{Now let #{z \in \mathbb{Z}[i]} be prime (#{=} irreducible). Then #{\bar z \in \mathbb{Z}[i]} is also irreducible, and #{N(z) = z \bar z} is a factorisation into irreducibles. Let #{p \in \mathbb{Z}} be a prime number dividing #{N(z)}. If #{p \equiv 3 \pmod 4}, then #{p} is prime in #{\mathbb{Z}[i]}. Thus #{p \mid z} or #{p \mid \bar z}, so #{p} is an associate of #{z} or #{\bar z}, and so #{p} is an associate of #{z}.}
+
+\p{Otherwise #{p = 2} or #{p \equiv 1 \pmod 4}, and #{p = a^2 + b^2 = (a + ib)(a - ib)} for some #{a, b \in \mathbb{Z}} (with #{a \pm ib} irreducible). Then #{(a + ib)(a - ib) \mid z \bar z}. Thus #{z} is an associate of #{a + ib} or #{a - ib}, by uniqueness of factorisation.}
+}

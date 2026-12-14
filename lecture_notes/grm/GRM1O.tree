@@ -1,0 +1,13 @@
+\title{There is no simple group of order #{132}}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{|G| = 132 = 2^2 \times 3 \times 11}. Then #{n_{11} \equiv 1 \pmod{11}} and #{n_{11} \mid 12}, so #{n_{11} = 1} or #{12}.}
+
+\p{Suppose #{G} is simple. Then #{n_{11} \ne 1} (otherwise the Sylow #{11}-subgroup is normal), and hence #{n_{11} = 12}. Now #{n_3 \equiv 1 \pmod 3} and #{n_3 \mid 44}, so #{n_3 = 1, 4} or #{22}, and #{n_3 \ne 1} since #{G} is simple.}
+
+\p{Suppose #{n_3 = 4}. Then letting #{G} act on #{\operatorname{Syl}_3(G)} by conjugation gives a group homomorphism #{\phi : G \to S_4}. Since #{\ker(\phi) \trianglelefteq G} and #{G} is simple, #{\ker(\phi) = 1} or #{G}. If #{\ker(\phi) = G}, the action is trivial, contradicting Sylow (2). If #{\ker(\phi) = 1}, then #{G} maps injectively into #{S_4}, so #{132 \le 24}, a contradiction.}
+
+\p{Thus #{n_3 = 22} and #{n_{11} = 12}. So #{G} has #{22 \times (3 - 1) = 44} elements of order #{3} and #{12 \times (11 - 1) = 120} elements of order #{11}. But #{44 + 120 > 132 = |G|}, a contradiction. Therefore there is no simple group of order #{132}.}

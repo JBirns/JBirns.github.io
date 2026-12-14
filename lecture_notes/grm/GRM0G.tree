@@ -1,0 +1,15 @@
+\title{Quotient groups}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{H \trianglelefteq G} then the set #{G/H} of left cosets of #{H} in #{G} is a group (called the \em{quotient group}) with operation #{g_1 H \cdot g_2 H = g_1 g_2 H}.}
+
+\proof{
+\p{We check that #{\cdot} is well defined. Suppose #{g_1 H = g_1' H} and #{g_2 H = g_2' H}. Then #{g_1' = g_1 h_1} and #{g_2' = g_2 h_2} for some #{h_1, h_2 \in H}, so}
+
+##{g_1' g_2' = g_1 h_1 g_2 h_2 = g_1 g_2 \underbrace{(g_2^{-1} h_1 g_2)}_{\in H} \underbrace{h_2}_{\in H},}
+
+\p{and so #{g_1' g_2' H = g_1 g_2 H}. Associativity is inherited from #{G}, the identity is #{H = eH} and the inverse of #{gH} is #{g^{-1}H}.}
+}

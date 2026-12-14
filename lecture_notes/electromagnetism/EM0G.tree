@@ -1,0 +1,15 @@
+\title{Ampère’s law}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider a closed curve #{C} that is the boundary of an open surface #{S}. Then}
+
+##{\oint_C \mathbf{B} \cdot \mathrm{d}\mathbf{x} = \mu_0 I,}
+
+\p{where #{I = \int_S \mathbf{J} \cdot \mathrm{d}\mathbf{S}} is the total current through #{S}.}
+
+\proof{
+\p{Integrate (M4#{'}) over #{S} and apply Stokes’ theorem.}
+}

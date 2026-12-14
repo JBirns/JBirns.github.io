@@ -1,0 +1,7 @@
+\title{The trivial ring}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{R} is a ring with #{0 = 1}, then #{x = x \cdot 1 = x \cdot 0 = 0} for all #{x \in R}, so #{R = \lbrace 0\rbrace } is the \em{trivial ring}.}

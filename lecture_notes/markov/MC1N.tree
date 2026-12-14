@@ -1,0 +1,7 @@
+\title{Positive and null recurrence}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{P} be irreducible and recurrent, and #{T_k = \inf\lbrace n \ge 1 : X_n = k\rbrace }, so that #{\mathbb{P}_k(T_k < \infty) = 1} for all #{k}. We say that #{k} is \em{positive recurrent} if #{\mathbb{E}_k[T_k] < \infty}, and that #{k} is \em{null recurrent} if #{\mathbb{E}_k[T_k] = \infty}.}

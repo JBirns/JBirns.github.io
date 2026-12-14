@@ -1,0 +1,10 @@
+\title{Examples of UFDs}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{\ref{GRM49} implies that #{\mathbb{Z}[X]} is a UFD.}
+\li{Let #{R[X_1, \dots, X_n]} be the polynomial ring in #{X_1, \dots, X_n} with coefficients in #{R} (defined inductively by #{R[X_1, \dots, X_n] = R[X_1, \dots, X_{n-1}][X_n]}). Applying \ref{GRM49} inductively shows that #{R[X_1, \dots, X_n]} is a UFD if #{R} is a UFD.}
+}

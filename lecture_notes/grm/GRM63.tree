@@ -1,0 +1,15 @@
+\title{Elementary row and column operations}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{elementary row operations} are}
+
+\ol{
+\li{[(ER1)] add #{\lambda} times the #{i}th row to the #{j}th row (#{\lambda \in R}, #{i \ne j});}
+\li{[(ER2)] swap rows #{i} and #{j};}
+\li{[(ER3)] multiply the #{i}th row by #{u \in R^\times}.}
+}
+
+\p{Each of these can be realised by left multiplication by an #{m \times m} invertible matrix: respectively, the identity matrix with an extra entry #{\lambda} in position #{(j, i)}; the identity matrix with rows #{i} and #{j} swapped; and the identity matrix with the #{(i, i)} entry replaced by #{u}. In particular, these operations are reversible. Similarly we can define \em{elementary column operations} (EC1)–(EC3), realised by right multiplication by an invertible #{n \times n} matrix.}

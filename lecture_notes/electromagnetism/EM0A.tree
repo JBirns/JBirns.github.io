@@ -1,0 +1,41 @@
+\title{Electric dipole}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An electric dipole consists of two equal and opposite charges at different positions. Without loss of generality, consider charges #{-q} at #{\mathbf{x} = \mathbf{0}} and #{+q} at #{\mathbf{x} = \mathbf{d}}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw (0,0) circle (0.25) node {$-q$};
+\draw (0,1.5) circle (0.25) node {$+q$};
+\draw[->] (0.5,0) -- node[right] {$\mathbf{d}$} (0.5,1.5);
+\end{tikzpicture}}
+
+\p{The potential due to the dipole is}
+
+##{\Phi(\mathbf{x}) = \frac{q}{4\pi\varepsilon_0} \left( -\frac{1}{|\mathbf{x}|} + \frac{1}{|\mathbf{x} - \mathbf{d}|} \right).}
+
+\p{Apply Taylor’s theorem for a scalar field,}
+
+##{f(\mathbf{x} + \mathbf{h}) = f(\mathbf{x}) + (\mathbf{h} \cdot \nabla) f(\mathbf{x}) + \tfrac12 (\mathbf{h} \cdot \nabla)^2 f(\mathbf{x}) + O(|\mathbf{h}|^3),}
+
+\p{to #{f(\mathbf{x}) = \frac{1}{|\mathbf{x}|} = \frac1r} with #{\mathbf{h} = -\mathbf{d}}:}
+
+##{\Phi(\mathbf{x}) = \frac{q}{4\pi\varepsilon_0} \left( -\frac1r + \frac1r - (\mathbf{d} \cdot \nabla) \frac1r + O(|\mathbf{d}|^2) \right) = \frac{q}{4\pi\varepsilon_0} \frac{\mathbf{d} \cdot \mathbf{x}}{|\mathbf{x}|^3} + O(|\mathbf{d}|^2).}
+
+\p{In the limit #{|\mathbf{d}| \to 0} with #{q\mathbf{d}} fixed, we obtain a \em{point dipole} with \em{electric dipole moment} #{\mathbf{p} = q\mathbf{d}}, potential}
+
+##{\Phi(\mathbf{x}) = \frac{\mathbf{p} \cdot \mathbf{x}}{4\pi\varepsilon_0 |\mathbf{x}|^3}}
+
+\p{and electric field}
+
+##{\mathbf{E} = -\nabla\Phi = \frac{3(\mathbf{p} \cdot \mathbf{x})\mathbf{x} - |\mathbf{x}|^2 \mathbf{p}}{4\pi\varepsilon_0 |\mathbf{x}|^5}.}
+
+\p{In spherical polars with axis aligned with #{\mathbf{p} = p\mathbf{e}_z},}
+
+##{\Phi = \frac{p\cos\theta}{4\pi\varepsilon_0 r^2}, \qquad E_r = -\frac{\partial\Phi}{\partial r} = \frac{2p\cos\theta}{4\pi\varepsilon_0 r^3}, \qquad E_\theta = -\frac1r \frac{\partial\Phi}{\partial\theta} = \frac{p\sin\theta}{4\pi\varepsilon_0 r^3}, \qquad E_\phi = 0.}
+
+\p{Note that #{\Phi} and #{\mathbf{E}} are not spherically symmetric, and they decrease more rapidly with #{r} than for a point charge. A point dipole #{\mathbf{p}} at the origin corresponds to}
+
+##{\rho(\mathbf{x}) = -\mathbf{p} \cdot \nabla\delta(\mathbf{x}), \qquad \Phi(\mathbf{x}) = -\mathbf{p} \cdot \nabla\left( \frac{1}{4\pi\varepsilon_0|\mathbf{x}|} \right).}

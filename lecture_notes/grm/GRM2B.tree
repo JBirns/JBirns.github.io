@@ -1,0 +1,7 @@
+\title{Subring}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A subset #{S \subseteq R} is a \em{subring}, written #{S \le R}, if it is a ring under #{+} and #{\cdot} with the same identity elements #{0} and #{1}.}

@@ -1,0 +1,12 @@
+\title{Order of an element divides the group order}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{g} has order #{d}, then}
+
+\ol{
+\li{#{g^n = 1 \implies d \mid n};}
+\li{#{\lbrace 1, g, g^2, \dots, g^{d-1}\rbrace  \le G}, and so if #{G} is finite, #{d \mid |G|} by Lagrange.}
+}

@@ -1,0 +1,11 @@
+\title{Maximal ideals and fields}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{I \trianglelefteq R} be any ideal. Then #{I} is maximal if and only if #{R/I} is a field.}
+
+\proof{
+\p{#{R/I} is a field #{\iff} #{I/I} and #{R/I} are the only ideals in #{R/I} (by \ref{GRM3E}) #{\iff} #{I} and #{R} are the only ideals in #{R} containing #{I}, by the correspondence theorem #{\iff} #{I \trianglelefteq R} is maximal.}
+}

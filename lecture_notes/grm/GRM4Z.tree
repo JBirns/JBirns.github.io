@@ -1,0 +1,13 @@
+\title{ACC and finitely generated ideals}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{R} be a ring. Then #{R} satisfies ACC if and only if all ideals of #{R} are finitely generated.}
+
+\proof{
+\p{(#{\Leftarrow}) Let #{I_1 \subseteq I_2 \subseteq \cdots} be a chain of ideals and #{I = \bigcup_{n \ge 1} I_n}, which is again an ideal. By assumption #{I = (a_1, \dots, a_m)} for some #{a_1, \dots, a_m \in R}. These elements belong to a nested union, so there exists #{N \in \mathbb{N}} such that #{a_1, \dots, a_m \in I_N}. Then for #{n \ge N}, #{(a_1, \dots, a_m) \subseteq I_N \subseteq I_n \subseteq I = (a_1, \dots, a_m)}, so #{I_n = I_N}.}
+
+\p{(#{\Rightarrow}) Assume #{J \trianglelefteq R} is not finitely generated. Choose #{a_1 \in J}. Then #{J \ne (a_1)}, so we can choose #{a_2 \in J \setminus (a_1)}. Then #{J \ne (a_1, a_2)}, so choose #{a_3 \in J \setminus (a_1, a_2)}. Continuing this process we obtain a chain of ideals #{(a_1) \subsetneq (a_1, a_2) \subsetneq (a_1, a_2, a_3) \subsetneq \cdots} with strict inclusions, contradicting ACC.}
+}

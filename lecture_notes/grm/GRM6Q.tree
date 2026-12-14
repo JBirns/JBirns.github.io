@@ -1,0 +1,7 @@
+\title{Annihilator}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{annihilator} of an #{R}-module #{M} is #{\operatorname{Ann}_R(M) = \lbrace r \in R : rm = 0 \; \forall m \in M\rbrace  \trianglelefteq R}.}

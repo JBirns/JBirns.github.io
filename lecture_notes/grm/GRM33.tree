@@ -1,0 +1,7 @@
+\title{Integral domain}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An \em{integral domain} is a ring with #{0 \ne 1} such that for all #{a, b \in R}, #{ab = 0 \implies a = 0} or #{b = 0}. A \em{zero-divisor} in a ring #{R} is a non-zero element #{a} such that #{ab = 0} for some #{0 \ne b \in R}. So an integral domain is a ring with no zero-divisors.}

@@ -1,0 +1,11 @@
+\title{Asymmetric walk on #{\mathbb{Z}}}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{d = 1}, with #{P(x, x+1) = p}, #{P(x, x-1) = q}, #{p, q \in (0, 1)}, #{p + q = 1}. Then}
+
+##{\mathbb{P}_0(X_{2n} = 0) = \binom{2n}{n} p^n q^n \sim \frac{(4pq)^n}{\sqrt{\pi n}}}
+
+\p{by Stirling. If #{p \ne q} then #{4pq < 1}, so #{\sum_n \frac{(4pq)^n}{\sqrt{\pi n}} < \infty}. Hence for #{p \ne q} the walk is transient.}

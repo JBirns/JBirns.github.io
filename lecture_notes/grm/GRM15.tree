@@ -1,0 +1,19 @@
+\title{Conjugation}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{G} be a group acting on itself by conjugation, i.e. #{g * x = gxg^{-1}}. Then:}
+
+\ul{
+\li{#{\operatorname{orb}_G(x) = \lbrace gxg^{-1} : g \in G\rbrace  = \operatorname{ccl}_G(x)}, the \em{conjugacy class} of #{x} in #{G};}
+\li{#{G_x = \lbrace g \in G : gx = xg\rbrace  = C_G(x)}, the \em{centraliser} of #{x} in #{G};}
+\li{#{\ker(\phi) = \lbrace g \in G : gx = xg \; \forall x \in G\rbrace  = Z(G)}, the \em{centre} of #{G}.}
+}
+
+\p{Note: the map #{\phi(g) : G \to G}, #{h \mapsto ghg^{-1}} satisfies}
+
+##{\phi(g)(h_1 h_2) = g h_1 h_2 g^{-1} = g h_1 g^{-1} g h_2 g^{-1} = \phi(g)(h_1) \phi(g)(h_2).}
+
+\p{Thus #{\phi(g)} is a group homomorphism and also a bijection (because we have a group action) and so is an isomorphism.}

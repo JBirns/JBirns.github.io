@@ -1,0 +1,326 @@
+\title{Electrodynamics}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{\strong{Faraday’s law of induction}}
+
+\p{(M3), #{\nabla \times \mathbf{E} = -\frac{\partial \mathbf{B}}{\partial t}}, implies that a time-dependent magnetic field must be accompanied by an electric field. This can induce a current to flow in a conductor — a process known as \em{electromagnetic induction}.}
+
+\transclude{EM0T}
+
+\p{Since #{\nabla \cdot \mathbf{B} = 0}, the flux #{\mathcal{F}} is the same for any #{S} such that #{\partial S = C}, so it can be regarded as the magnetic flux through #{C}. Using #{\mathbf{B} = \nabla \times \mathbf{A}} and Stokes’ theorem, we can write}
+
+##{\mathcal{F} = \oint_C \mathbf{A} \cdot \mathrm{d}\mathbf{x},}
+
+\p{which is invariant under a gauge transformation #{\mathbf{A}' = \mathbf{A} + \nabla\chi}.}
+
+\p{The emf is not actually a force. It is the line integral of the Lorentz force on a particle of unit charge that is confined to #{C}:}
+
+##{\mathcal{E} = \frac1q \oint_C \mathbf{F} \cdot \mathrm{d}\mathbf{x} = \oint_C (\mathbf{E} + \dot{\mathbf{x}} \times \mathbf{B}) \cdot \mathrm{d}\mathbf{x} = \oint_C \mathbf{E} \cdot \mathrm{d}\mathbf{x},}
+
+\p{since #{\dot{\mathbf{x}}} is parallel to #{C} for a particle confined to a time-independent curve #{C}, so #{\dot{\mathbf{x}} \times \mathbf{B} \perp \mathrm{d}\mathbf{x}}.}
+
+\p{We will see that if #{C} coincides with a thin wire of resistance #{R}, then the current induced in the wire is #{I = \mathcal{E}/R}. There are several ways in which the magnetic flux through #{C} could change in time:}
+
+\ul{
+\li{a magnet is moved near #{C};}
+\li{a current-carrying circuit is moved near #{C};}
+\li{the current in a nearby circuit is changed.}
+}
+
+\p{All these will induce an emf around #{C} and cause a current to flow.}
+
+\p{\strong{Faraday’s law for a moving circuit}}
+
+\p{Now let #{C(t)} be a time-dependent closed curve that is the boundary of an open surface #{S(t)}. How does the magnetic flux through #{S}, #{\mathcal{F} = \int_S \mathbf{B} \cdot \mathrm{d}\mathbf{S}}, change in time? We have}
+
+##{\begin{aligned}
+\mathcal{F}(t + \delta t) - \mathcal{F}(t) &= \int_{S(t + \delta t)} \mathbf{B}(\mathbf{x}, t + \delta t) \cdot \mathrm{d}\mathbf{S} - \int_{S(t)} \mathbf{B}(\mathbf{x}, t) \cdot \mathrm{d}\mathbf{S} \\
+&= \int_{S(t + \delta t)} \left( \mathbf{B}(\mathbf{x}, t) + \frac{\partial \mathbf{B}}{\partial t} \delta t + O(\delta t^2) \right) \cdot \mathrm{d}\mathbf{S} - \int_{S(t)} \mathbf{B}(\mathbf{x}, t) \cdot \mathrm{d}\mathbf{S} \\
+&= \int_{S(t + \delta t) - S(t)} \mathbf{B}(\mathbf{x}, t) \cdot \mathrm{d}\mathbf{S} + \int_{S(t)} \frac{\partial \mathbf{B}}{\partial t} \cdot \mathrm{d}\mathbf{S} \, \delta t + O(\delta t^2).
+\end{aligned}}
+
+\p{(Technically the second integral is over #{S(t + \delta t)}, but writing it like this incurs an error of order #{\delta t}, which multiplied by the external factor #{\delta t} gives #{O(\delta t^2)}.)}
+
+\p{Let #{\delta V} be the volume swept out by #{S(t)} in the time interval #{\delta t}. Its boundary is the closed surface #{S(t + \delta t) - S(t) + \Sigma}, where #{\Sigma} is the surface swept out by #{C(t)} in #{\delta t}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw[blue, thick] (0,0) ellipse (2.5 and 0.6);
+\draw[blue, thick] (0.3,1.6) ellipse (2.5 and 0.6);
+\node[blue] at (-1.2,0) {$S(t)$};
+\node[blue] at (-0.9,1.6) {$S(t + \delta t)$};
+\node[blue] at (0,-0.85) {$C(t)$};
+\draw[blue, ->] (0.2,1.0) -- (0.6,1.0);
+\node[blue] at (1.1,1.15) {$C(t + \delta t)$};
+\draw[red] (1.4,-0.5) -- (1.8,-0.42) -- (2.1,1.12) -- (1.7,1.04) -- cycle;
+\node[red] at (2.4,0.4) {$\Sigma$};
+\draw[red,->] (1.4,-0.5) -- node[below] {$\mathrm{d}\mathbf{x}$} (1.8,-0.42);
+\draw[red,->] (1.4,-0.5) -- node[left] {$\dot{\mathbf{x}}\,\delta t$} (1.7,1.04);
+\end{tikzpicture}}
+
+\p{By (M2) and the divergence theorem,}
+
+##{0 = \int_{\delta V} (\nabla \cdot \mathbf{B}) \, \mathrm{d}V = \int_{S(t + \delta t) - S(t)} \mathbf{B} \cdot \mathrm{d}\mathbf{S} + \int_\Sigma \mathbf{B} \cdot \mathrm{d}\mathbf{S}.}
+
+\p{To evaluate the last term we parametrise #{C} as #{\mathbf{x} = \mathbf{x}(\lambda, t)}, where #{\lambda} is a parameter around #{C}. An element of #{C} is #{\mathrm{d}\mathbf{x} = \frac{\partial \mathbf{x}}{\partial \lambda} \mathrm{d}\lambda}, and has velocity #{\mathbf{v} = \frac{\partial \mathbf{x}}{\partial t}}. In time #{\delta t} it sweeps out the vector area element #{\mathrm{d}\mathbf{S} = \mathrm{d}\mathbf{x} \times (\mathbf{v}\,\delta t)} (pointing out of #{\delta V}, as required; see the diagram). Thus}
+
+##{\int_\Sigma \mathbf{B} \cdot \mathrm{d}\mathbf{S} = \oint_C \mathbf{B} \cdot (\mathrm{d}\mathbf{x} \times \mathbf{v}) \, \delta t + O(\delta t^2) = \oint_C (\mathbf{v} \times \mathbf{B}) \cdot \mathrm{d}\mathbf{x} \, \delta t + O(\delta t^2).}
+
+\p{We then have}
+
+##{\mathcal{F}(t + \delta t) - \mathcal{F}(t) = -\oint_C (\mathbf{v} \times \mathbf{B}) \cdot \mathrm{d}\mathbf{x} \, \delta t + \int_S \frac{\partial \mathbf{B}}{\partial t} \cdot \mathrm{d}\mathbf{S} \, \delta t + O(\delta t^2),}
+
+\p{from which}
+
+##{\frac{\mathrm{d}\mathcal{F}}{\mathrm{d}t} = -\oint_C (\mathbf{v} \times \mathbf{B}) \cdot \mathrm{d}\mathbf{x} + \int_S \frac{\partial \mathbf{B}}{\partial t} \cdot \mathrm{d}\mathbf{S} = -\oint_C (\mathbf{v} \times \mathbf{B}) \cdot \mathrm{d}\mathbf{x} - \int_S (\nabla \times \mathbf{E}) \cdot \mathrm{d}\mathbf{S} = -\oint_C (\mathbf{E} + \mathbf{v} \times \mathbf{B}) \cdot \mathrm{d}\mathbf{x},}
+
+\p{using (M3) and then Stokes’ theorem. We recover Faraday’s law}
+
+##{\mathcal{E} = -\frac{\mathrm{d}\mathcal{F}}{\mathrm{d}t}}
+
+\p{with the redefined emf}
+
+##{\mathcal{E} = \oint_C (\mathbf{E} + \mathbf{v} \times \mathbf{B}) \cdot \mathrm{d}\mathbf{x}.}
+
+\p{This is again the line integral around #{C} of the Lorentz force on a particle of unit charge confined to #{C} (for which the perpendicular components of #{\dot{\mathbf{x}}} must agree with those of the curve velocity #{\mathbf{v}}).}
+
+\p{\strong{Lenz’s law}}
+
+\p{The direction of the induced current is always such as to produce a magnetic field that opposes the change in flux that caused the emf.}
+
+\transclude{EM0U}
+
+\p{\strong{Inductance and magnetic energy}}
+
+\transclude{EM0V}
+
+\transclude{EM0W}
+
+\p{\em{Exercise:} show that the magnetic flux through a thin wire #{C_i} due to a current #{I_j} around another thin wire #{C_j} is #{\mathcal{F}_{ij} = L_{ij} I_j} (no sum), where the \em{mutual inductance} is}
+
+##{L_{ij} = \frac{\mu_0}{4\pi} \oint_{C_i} \oint_{C_j} \frac{\mathrm{d}\mathbf{x}_i \cdot \mathrm{d}\mathbf{x}_j}{|\mathbf{x}_i - \mathbf{x}_j|} = L_{ji}.}
+
+\p{(Hint: use #{\mathbf{A}}.)}
+
+\p{When the current #{I} around a circuit #{C} is varied, an emf}
+
+##{\mathcal{E} = -\frac{\mathrm{d}\mathcal{F}}{\mathrm{d}t} = -L\frac{\mathrm{d}I}{\mathrm{d}t}}
+
+\p{is induced. In a small time interval #{\delta t}, a charge #{\delta Q = I\delta t} flows around #{C} and the work done on it by the Lorentz force is}
+
+##{\delta W = \mathcal{E} \, \delta Q = -LI\frac{\mathrm{d}I}{\mathrm{d}t} \delta t.}
+
+\p{So the rate at which work is done by the current on the magnetic field is}
+
+##{-\frac{\mathrm{d}W}{\mathrm{d}t} = LI\frac{\mathrm{d}I}{\mathrm{d}t} = \frac{\mathrm{d}}{\mathrm{d}t}\left(\tfrac12 LI^2\right).}
+
+\p{Consider reaching a magnetostatic state by building up the current from #{0} to #{I}. The energy stored is}
+
+##{U = \frac12 LI^2 = \frac12 I\mathcal{F} = \frac12 I \oint_C \mathbf{A} \cdot \mathrm{d}\mathbf{x} = \frac12 \int \mathbf{J} \cdot \mathbf{A} \, \mathrm{d}V,}
+
+\p{analogous to #{U = \frac12 \int \rho\Phi \, \mathrm{d}V} in electrostatics. Now, using (M4#{'}), we have}
+
+##{U = \frac{1}{2\mu_0} \int (\nabla \times \mathbf{B}) \cdot \mathbf{A} \, \mathrm{d}V, \qquad (\nabla \times \mathbf{B}) \cdot \mathbf{A} = \nabla \cdot (\mathbf{B} \times \mathbf{A}) + \mathbf{B} \cdot (\nabla \times \mathbf{A}).}
+
+\p{If we take the integral over all space, then the first term gives #{0} by the divergence theorem, since #{|\mathbf{B}| = O(|\mathbf{x}|^{-3})} and #{|\mathbf{A}| = O(|\mathbf{x}|^{-2})} as #{|\mathbf{x}| \to \infty} for a finite current distribution, leaving}
+
+##{U = \int \frac{|\mathbf{B}|^2}{2\mu_0} \, \mathrm{d}V}
+
+\p{(over all space) as the energy stored in the magnetic field.}
+
+\p{\strong{Ohm’s law}}
+
+\p{In a stationary conductor,}
+
+##{\mathbf{J} = \sigma\mathbf{E},}
+
+\p{where #{\sigma} is the \em{electrical conductivity}. This is not a fundamental physical law but a constitutive relation, a macroscopic property of a material. The inverse relation is #{\mathbf{E} = \frac1\sigma \mathbf{J}}, where #{\sigma^{-1}} is the \em{resistivity} (usually denoted #{\rho} — both #{\rho} and #{\sigma} conflict with the notation for charge densities). A \em{perfect conductor} corresponds to the limit #{\sigma \to \infty} (so #{\mathbf{E} = 0}) and a \em{perfect insulator} to #{\sigma \to 0} (so #{\mathbf{J} = 0}).}
+
+\transclude{EM0X}
+
+\p{Accompanying the resistance of a wire is \em{Joule heating} (or \em{Ohmic heating}): the conversion of electromagnetic energy into heat at the rate #{I^2R}. If the voltage #{V} is maintained by a battery, then #{VI = I^2R} is the rate at which the emf of the battery (#{\mathcal{E} = V}) does work to maintain the current #{I}.}
+
+\p{\strong{Time-dependent electric fields}}
+
+\p{\strong{Scalar and vector potentials}}
+
+\p{In electrodynamics we can no longer write #{\mathbf{E} = -\nabla\Phi}. But (M2) still allows us to write #{\mathbf{B} = \nabla \times \mathbf{A}}, and in (M3) this gives}
+
+##{\nabla \times \left( \mathbf{E} + \frac{\partial \mathbf{A}}{\partial t} \right) = 0,}
+
+\p{allowing us to write}
+
+##{\mathbf{E} = -\nabla\Phi - \frac{\partial \mathbf{A}}{\partial t},}
+
+\p{generalising the electrostatic expression. Under a time-dependent gauge transformation}
+
+##{\mathbf{A}' = \mathbf{A} + \nabla\chi, \qquad \Phi' = \Phi - \frac{\partial \chi}{\partial t},}
+
+\p{where #{\chi(\mathbf{x}, t)} is any scalar field, both #{\mathbf{E}} and #{\mathbf{B}} are unchanged.}
+
+\p{\strong{The displacement current}}
+
+\p{In magnetostatics we used Ampère’s law #{\oint_C \mathbf{B} \cdot \mathrm{d}\mathbf{x} = \mu_0 \int_S \mathbf{J} \cdot \mathrm{d}\mathbf{S} = \mu_0 I}, or its differential form (M4#{'}), #{\nabla \times \mathbf{B} = \mu_0 \mathbf{J}}. For time-dependent situations, (M4),}
+
+##{\nabla \times \mathbf{B} = \mu_0 \left( \mathbf{J} + \varepsilon_0 \frac{\partial \mathbf{E}}{\partial t} \right),}
+
+\p{contains an extra term, the \em{displacement current}.}
+
+\p{Why is it needed? Without it, we would have #{\nabla \cdot \mathbf{J} = 0}, which describes charge conservation in a situation where #{\rho} is constrained to remain constant. But suppose we place free particles of positive charge in some localised region. Repulsive Coulomb forces cause the particles to separate, implying #{\nabla \cdot \mathbf{J} > 0}. We have seen that charge conservation in the correct form #{\frac{\partial \rho}{\partial t} + \nabla \cdot \mathbf{J} = 0} follows from Maxwell’s equations including the displacement current.}
+
+\p{\strong{Electromagnetic waves}}
+
+\p{\strong{The wave equation}}
+
+\p{Consider freely evolving electric and magnetic fields in a vacuum, in the absence of charges and currents (#{\rho = 0}, #{\mathbf{J} = \mathbf{0}}):}
+
+##{\nabla \cdot \mathbf{E} = 0, \qquad \nabla \cdot \mathbf{B} = 0, \qquad \nabla \times \mathbf{E} = -\frac{\partial \mathbf{B}}{\partial t}, \qquad \nabla \times \mathbf{B} = \mu_0 \varepsilon_0 \frac{\partial \mathbf{E}}{\partial t}.}
+
+\p{Eliminating #{\mathbf{B}} by taking #{\frac{\partial}{\partial t}}(M4) and substituting (M3):}
+
+##{\mu_0 \varepsilon_0 \frac{\partial^2 \mathbf{E}}{\partial t^2} = \frac{\partial}{\partial t} (\nabla \times \mathbf{B}) = \nabla \times \frac{\partial \mathbf{B}}{\partial t} = -\nabla \times (\nabla \times \mathbf{E}) = \nabla^2 \mathbf{E},}
+
+\p{where we use the identity #{\nabla \times (\nabla \times \mathbf{E}) = \nabla(\nabla \cdot \mathbf{E}) - \nabla^2\mathbf{E}} and (M1).
+Alternatively, eliminate #{\mathbf{E}} by taking #{\frac{\partial}{\partial t}}(M3) and substituting (M4):}
+
+##{\frac{\partial^2 \mathbf{B}}{\partial t^2} = -\frac{\partial}{\partial t}(\nabla \times \mathbf{E}) = -\nabla \times \frac{\partial \mathbf{E}}{\partial t} = -\frac{1}{\mu_0\varepsilon_0} \nabla \times (\nabla \times \mathbf{B}) = \frac{1}{\mu_0\varepsilon_0} \nabla^2\mathbf{B},}
+
+\p{using the same identity and (M2). So each (Cartesian) component of #{\mathbf{E}} and #{\mathbf{B}} satisfies the \em{wave equation}}
+
+##{\frac{\partial^2 u}{\partial t^2} = c^2 \nabla^2 u.}
+
+\p{We can identify the wave speed}
+
+##{c = \frac{1}{\sqrt{\mu_0\varepsilon_0}},}
+
+\p{which is the speed of light (in a vacuum), #{c = 2.99792458 \times 10^8\,\mathrm{m\,s^{-1}}}. This is of course because light is an electromagnetic wave involving oscillations of #{\mathbf{E}} and #{\mathbf{B}}. Depending on the wavelength, electromagnetic waves can be radio waves, microwaves, infrared, ultraviolet, X-rays, gamma rays, etc.}
+
+\p{\strong{Plane electromagnetic waves}}
+
+\p{Consider a \em{plane wave}, in which #{\mathbf{E}} and #{\mathbf{B}} depend only on #{(x, t)} and not on #{(y, z)}. A simple example is #{\mathbf{E} = E(x, t)\mathbf{e}_y}, where #{E(x, t)} satisfies the 1D wave equation}
+
+##{\frac{\partial^2 E}{\partial t^2} = c^2 \frac{\partial^2 E}{\partial x^2}.}
+
+\p{The general solution #{E(x, t) = f(x - ct) + g(x + ct)} is the sum of a wave travelling without change of form in the #{+x} direction and another travelling in the #{-x} direction. What is the corresponding #{\mathbf{B}}? We have}
+
+##{\frac{\partial \mathbf{B}}{\partial t} = -\nabla \times \mathbf{E} = -\frac{\partial E}{\partial x} \mathbf{e}_z = \bigl( -f'(x - ct) - g'(x + ct) \bigr) \mathbf{e}_z,}
+
+\p{and so #{\mathbf{B} = B(x, t)\mathbf{e}_z} with}
+
+##{B(x, t) = \frac1c \bigl( f(x - ct) - g(x + ct) \bigr).}
+
+\p{This also satisfies #{\nabla \times \mathbf{B} = \mu_0\varepsilon_0 \frac{\partial \mathbf{E}}{\partial t}} (exercise).}
+
+\p{Of particular importance is a \em{monochromatic wave} of a single \em{angular frequency} #{\omega}, e.g.}
+
+##{E = E_0 \cos(kx - \omega t), \qquad B = \frac{E_0}{c} \cos(kx - \omega t),}
+
+\p{where #{E_0} is a constant amplitude and #{k = \frac\omega c} is the \em{wavenumber}, related to the wavelength #{\lambda} by #{k = \frac{2\pi}{\lambda}}. (The frequency is #{\nu = \frac{\omega}{2\pi}} and the period is #{\frac1\nu = \frac{2\pi}{\omega}}.) Notes:}
+
+\ul{
+\li{The (angular) frequency and the wavenumber are related by the \em{dispersion relation} #{\omega^2 = c^2k^2}, i.e. #{\omega = \pm ck}.}
+\li{The oscillations of #{\mathbf{E}} and #{\mathbf{B}} are in phase but in orthogonal directions.}
+\li{The waves are \em{transverse}: the oscillating fields are orthogonal to the direction in which the wave varies (and propagates).}
+}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}, x=0.8cm, y=0.8cm]
+\draw[->] (0,0) -- (8.5,0) node[right] {$\mathbf{k}$};
+\draw[blue, thick, domain=0:8, samples=80] plot (\x, {0.8*sin(\x*90)});
+\draw[red, thick, domain=0:8, samples=80] plot (\x, {0.5*sin(\x*90)} ) ;
+\foreach \xx in {0.5,1,1.5,2.5,3,3.5,4.5,5,5.5,6.5,7,7.5} \draw[blue, ->] (\xx,0) -- (\xx,{0.8*sin(\xx*90)});
+\node[blue] at (0.6,1) {$\mathbf{E}$};
+\node[red] at (2.6,-0.8) {$\mathbf{B}$};
+\end{tikzpicture}}
+
+\p{(Here #{\mathbf{E}} oscillates in the #{y} direction and #{\mathbf{B}} in the #{z} direction, perpendicular to the page.)}
+
+\p{Because Maxwell’s equations are linear, electromagnetic waves of different amplitudes, frequencies and directions can be superposed. (Light rays can pass through each other!)}
+
+\p{\strong{Polarisation}}
+
+\p{A more general approach to plane electromagnetic waves is to seek solutions of the form}
+
+##{\mathbf{E} = \operatorname{Re}\bigl( \mathbf{E}_0 e^{i(\mathbf{k} \cdot \mathbf{x} - \omega t)} \bigr), \qquad \mathbf{B} = \operatorname{Re}\bigl( \mathbf{B}_0 e^{i(\mathbf{k} \cdot \mathbf{x} - \omega t)} \bigr),}
+
+\p{where #{\mathbf{E}_0, \mathbf{B}_0} are constant (complex) vector amplitudes, #{\mathbf{k}} is the (real, constant) \em{wavevector} and #{\omega} is the (real, constant) angular frequency. The wavenumber is #{k = |\mathbf{k}|}. The wave equation is satisfied by #{\mathbf{E}} and #{\mathbf{B}} if #{\omega} and #{k} satisfy the dispersion relation}
+
+##{\omega^2 = c^2k^2.}
+
+\p{The individual Maxwell equations reduce to algebraic conditions:}
+
+##{\begin{aligned}
+\nabla \cdot \mathbf{E} = 0 &\implies \mathbf{k} \cdot \mathbf{E}_0 = 0, \\
+\nabla \cdot \mathbf{B} = 0 &\implies \mathbf{k} \cdot \mathbf{B}_0 = 0, \\
+\nabla \times \mathbf{E} = -\frac{\partial \mathbf{B}}{\partial t} &\implies \mathbf{k} \times \mathbf{E}_0 = \omega\mathbf{B}_0, \\
+\nabla \times \mathbf{B} = \mu_0\varepsilon_0 \frac{\partial \mathbf{E}}{\partial t} &\implies \mathbf{k} \times \mathbf{B}_0 = -\frac{\omega}{c^2} \mathbf{E}_0.
+\end{aligned}}
+
+\p{The fourth equation is redundant because the first and third, together with the dispersion relation, imply}
+
+##{\mathbf{k} \times \mathbf{B}_0 = \frac1\omega \mathbf{k} \times (\mathbf{k} \times \mathbf{E}_0) = -\frac{k^2}{\omega} \mathbf{E}_0 = -\frac{\omega}{c^2} \mathbf{E}_0.}
+
+\p{Suppose #{\mathbf{E}_0} is real. Then #{\mathbf{B}_0} is also real and the vectors #{\mathbf{k}, \mathbf{E}_0, \mathbf{B}_0} form an orthogonal triad. So #{\mathbf{E}} and #{\mathbf{B}} oscillate in fixed directions, which are perpendicular to each other and to the direction of propagation. This is similar to the 1D wave considered previously and corresponds to a \em{linearly polarised} wave.}
+
+\p{Now suppose #{\mathbf{E}_0} is complex and of the form #{\mathbf{E}_0 = \mathbf{a} + i\mathbf{b}}, where #{\mathbf{a}} and #{\mathbf{b}} are linearly independent real vectors in the plane perpendicular to #{\mathbf{k}}. Then the direction of}
+
+##{\mathbf{E} = \mathbf{a}\cos(\mathbf{k} \cdot \mathbf{x} - \omega t) + \mathbf{b}\sin(\mathbf{k} \cdot \mathbf{x} - \omega t)}
+
+\p{is not fixed but rotates in the plane perpendicular to #{\mathbf{k}}. In general it traces out an ellipse and the wave is said to be \em{elliptically polarised}. The special case of \em{circular polarisation} occurs when #{|\mathbf{b}| = |\mathbf{a}|} and #{\mathbf{a} \cdot \mathbf{b} = 0}. Then #{\mathbf{E}} traces out a circle. The polarisation is \em{right-handed} if #{\mathbf{b} = \hat{\mathbf{k}} \times \mathbf{a}} and \em{left-handed} if #{\mathbf{b} = -\hat{\mathbf{k}} \times \mathbf{a}}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw[->] (-2.5,0) -- (2.5,0);
+\draw[->] (0,-2) -- (0,2);
+\draw[gray] (-2,-1) -- (2,1);
+\draw[blue, thick, rotate=27] (0,0) ellipse (1.8 and 0.8);
+\draw[red, thick] (0,0) circle (1.4);
+\node at (3.3,1.5) {plane $\perp \mathbf{k}$};
+\end{tikzpicture}}
+
+\p{(Linear polarisation in grey, elliptical in blue, circular in red.)}
+
+\p{\em{Exercise:} work out how #{\mathbf{B}} evolves.}
+
+\transclude{EM0Y}
+
+\p{\strong{Electromagnetic energy}}
+
+\p{In electrostatics, we saw that the energy per unit volume in #{\mathbf{E}} is #{\frac12 \varepsilon_0 |\mathbf{E}|^2}, and in magnetostatics that the energy per unit volume in #{\mathbf{B}} is #{\frac{1}{2\mu_0} |\mathbf{B}|^2}. Now we derive a general conservation law from Maxwell’s equations. Consider the rate of change of the electric and magnetic energy per unit volume:}
+
+##{\frac{\partial}{\partial t}\left( \frac12 \varepsilon_0 |\mathbf{E}|^2 + \frac{1}{2\mu_0} |\mathbf{B}|^2 \right) = \mathbf{E} \cdot \left( \varepsilon_0 \frac{\partial \mathbf{E}}{\partial t} \right) + \mathbf{B} \cdot \left( \frac{1}{\mu_0} \frac{\partial \mathbf{B}}{\partial t} \right) = \mathbf{E} \cdot \left( \frac{1}{\mu_0} \nabla \times \mathbf{B} - \mathbf{J} \right) + \mathbf{B} \cdot \left( -\frac{1}{\mu_0} \nabla \times \mathbf{E} \right).}
+
+\p{Using the identity from Vector Calculus #{\nabla \cdot (\mathbf{E} \times \mathbf{B}) = \mathbf{B} \cdot (\nabla \times \mathbf{E}) - \mathbf{E} \cdot (\nabla \times \mathbf{B})}, divided by #{\mu_0}, and adding to the previous equation:}
+
+##{\frac{\partial}{\partial t}\left( \frac12 \varepsilon_0 |\mathbf{E}|^2 + \frac{1}{2\mu_0} |\mathbf{B}|^2 \right) + \nabla \cdot \left( \frac{\mathbf{E} \times \mathbf{B}}{\mu_0} \right) = -\mathbf{E} \cdot \mathbf{J}.}
+
+\p{This is the energy equation for the electromagnetic field. Write it as}
+
+##{\frac{\partial w}{\partial t} + \nabla \cdot \mathbf{S} = -\mathbf{E} \cdot \mathbf{J}, \qquad (1)}
+
+\p{where}
+
+##{w = \frac12 \varepsilon_0 |\mathbf{E}|^2 + \frac{1}{2\mu_0} |\mathbf{B}|^2}
+
+\p{is the \em{energy density} (energy per unit volume) and}
+
+##{\mathbf{S} = \frac{\mathbf{E} \times \mathbf{B}}{\mu_0}}
+
+\p{is the \em{energy flux density} (energy flux per unit area). #{\mathbf{S}} is known as the \em{Poynting vector}.}
+
+\p{In the absence of currents, equation (1) becomes}
+
+##{\frac{\partial w}{\partial t} + \nabla \cdot \mathbf{S} = 0,}
+
+\p{and expresses the conservation of electromagnetic energy. Integrating over a time-independent volume #{V} with #{\partial V = S} and using the divergence theorem,}
+
+##{\frac{\mathrm{d}}{\mathrm{d}t} \int_V w \, \mathrm{d}V + \int_S \mathbf{S} \cdot \mathrm{d}\mathbf{S} = 0,}
+
+\p{i.e. the rate of change of energy in #{V} equals minus the flux of energy through #{S}.}
+
+\p{On the right-hand side of equation (1), #{\mathbf{E} \cdot \mathbf{J}} is the rate at which the electromagnetic field loses energy (per unit volume) by doing work on charged particles via the Lorentz force. Recall #{\rho = \sum_{i=1}^N q_i \delta(\mathbf{x} - \mathbf{x}_i)}, #{\mathbf{J} = \sum_{i=1}^N q_i \dot{\mathbf{x}}_i \delta(\mathbf{x} - \mathbf{x}_i)} and #{\mathbf{F}_i = q_i\bigl( \mathbf{E}(\mathbf{x}_i, t) + \dot{\mathbf{x}}_i \times \mathbf{B}(\mathbf{x}_i, t) \bigr)}, so the rate of working is}
+
+##{\sum_{i=1}^N \mathbf{F}_i \cdot \dot{\mathbf{x}}_i = \sum_{i=1}^N \mathbf{E}(\mathbf{x}_i, t) \cdot (q_i \dot{\mathbf{x}}_i) = \int \mathbf{E} \cdot \mathbf{J} \, \mathrm{d}V.}
+
+\p{In a conductor, Ohm’s law #{\mathbf{J} = \sigma\mathbf{E}} gives #{\mathbf{E} \cdot \mathbf{J} = \frac{|\mathbf{J}|^2}{\sigma}}, which is positive definite, and is the rate of heating per unit volume (electromagnetic energy is converted to heat).}
+
+\transclude{EM0Z}

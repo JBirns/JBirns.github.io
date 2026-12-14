@@ -1,0 +1,11 @@
+\title{Examples of integral domains}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{All fields are integral domains (if #{ab = 0} with #{b \ne 0}, multiply by #{b^{-1}} to get #{a = 0}).}
+\li{Any subring of an integral domain is also an integral domain, e.g. #{\mathbb{Z} \le \mathbb{Q}}, #{\mathbb{Z}[i] \le \mathbb{C}}.}
+\li{#{\mathbb{Z} \times \mathbb{Z}} is not an integral domain since #{(1, 0)(0, 1) = (0, 0)}.}
+}

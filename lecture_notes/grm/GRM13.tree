@@ -1,0 +1,11 @@
+\title{Action on left cosets}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{H \le G}. Then #{G} acts on #{G/H} (the set of left cosets, not the quotient) by left multiplication, i.e. #{g * xH = gxH}. This action is transitive, since #{(x_2 x_1^{-1}) x_1 H = x_2 H}, with}
+
+##{G_{xH} = \lbrace g \in G : gxH = xH\rbrace  = \lbrace g \in G : x^{-1} g x \in H\rbrace  = xHx^{-1}.}
+
+\p{Thus #{\ker(\phi) = \bigcap_{x \in G} xHx^{-1}}. This is the largest normal subgroup of #{G} contained in #{H}.}

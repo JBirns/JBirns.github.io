@@ -1,0 +1,11 @@
+\title{Four-current of a uniform charge distribution}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider a Lorentz boost in standard configuration. Suppose that in frame #{S} we have a uniform distribution of charged particles at rest, with charge #{q} and (proper) number density (number per unit volume) #{n}. Then #{\rho = nq} and #{\mathbf{J} = \mathbf{0}}, giving #{J^\mu = (nqc, \mathbf{0})} in #{S}. In frame #{S'}, the particles have three-velocity #{(-v, 0, 0)}. Their number density increases to #{\gamma n} because of length contraction in the #{x}-direction. So #{\rho' = \gamma nq} and #{\mathbf{J}' = \gamma nq(-v, 0, 0)}, giving}
+
+##{J'^\mu = (\gamma nqc, -\gamma nqv, 0, 0) \quad \text{in } S'.}
+
+\p{These are consistent with the Lorentz transformation of a four-vector.}

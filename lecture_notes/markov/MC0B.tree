@@ -1,0 +1,38 @@
+\title{Simple Markov property}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{X \sim \text{Markov}(\lambda, P)} with values in #{I}. Let #{m \in \mathbb{N}} and #{i \in I}. Then conditional on #{X_m = i}, the process #{(X_{m+n})_{n \ge 0}} is Markov#{(\delta_i, P)} (it starts at #{i} and moves via #{P}), and it is independent of #{X_0, \dots, X_m}.}
+
+\proof{
+\p{Let #{x_0, x_1, \dots, x_n \in I}. Then}
+
+##{\mathbb{P}(X_m = x_0, X_{m+1} = x_1, \dots, X_{m+n} = x_n \mid X_m = i) = \frac{\mathbf{1}(i = x_0) \, \mathbb{P}(X_m = x_0, \dots, X_{m+n} = x_n)}{\mathbb{P}(X_m = i)}. \qquad (*)}
+
+\p{Now}
+
+##{\begin{aligned}
+\mathbb{P}(X_m = x_0, \dots, X_{m+n} = x_n) &= \sum_{y_0, \dots, y_{m-1}} \mathbb{P}(X_0 = y_0, \dots, X_{m-1} = y_{m-1}, X_m = x_0, \dots, X_{m+n} = x_n) \\
+&= \sum_{y_0, \dots, y_{m-1}} \lambda(y_0) P(y_0, y_1) \cdots P(y_{m-2}, y_{m-1}) P(y_{m-1}, x_0) \cdots P(x_{n-1}, x_n) \\
+&= P(x_0, x_1) \cdots P(x_{n-1}, x_n) \sum_{y_0, \dots, y_{m-1}} \lambda(y_0) P(y_0, y_1) \cdots P(y_{m-1}, x_0),
+\end{aligned}}
+
+\p{and}
+
+##{\mathbb{P}(X_m = i) = \sum_{y_0, \dots, y_{m-1}} \lambda(y_0) P(y_0, y_1) \cdots P(y_{m-1}, i).}
+
+\p{Putting these back into (#{*}), we get #{\delta_{i x_0} P(x_0, x_1) \cdots P(x_{n-1}, x_n)}, so the process is Markov#{(\delta_i, P)} by \ref{MC08}.}
+
+\p{For independence, let #{m \le i_1 < i_2 < \dots < i_k} and #{y_m = i}. Then}
+
+##{\begin{aligned}
+&\mathbb{P}(X_{i_1} = x_1, \dots, X_{i_k} = x_k, X_0 = y_0, \dots, X_m = y_m \mid X_m = i) \\
+&\quad = \frac{\mathbb{P}(X_{i_1} = x_1, \dots, X_{i_k} = x_k, X_0 = y_0, \dots, X_m = y_m)}{\mathbb{P}(X_m = i)} \\
+&\quad = \frac{\lambda(y_0) P(y_0, y_1) \cdots P(y_{m-1}, y_m) \, \mathbb{P}(X_{i_1} = x_1, \dots, X_{i_k} = x_k \mid X_m = i)}{\mathbb{P}(X_m = i)} \\
+&\quad = \mathbb{P}(X_{i_1} = x_1, \dots, X_{i_k} = x_k \mid X_m = i) \, \mathbb{P}(X_0 = y_0, \dots, X_m = y_m \mid X_m = i).
+\end{aligned}}
+
+\p{Therefore the process is independent of #{X_0, \dots, X_m}.}
+}

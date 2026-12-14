@@ -1,0 +1,11 @@
+\title{Period}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{P} be a transition matrix and #{i \in I}. The \em{period} of #{i} is defined as}
+
+##{d_i = \operatorname{hcf}\lbrace n \ge 1 : P^n(i, i) > 0\rbrace .}
+
+\p{#{i} is called \em{aperiodic} if #{d_i = 1}.}

@@ -1,0 +1,7 @@
+\title{Cayley’s theorem}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Any finite group #{G} is isomorphic to a subgroup of #{S_n} for some #{n} (take #{n = |G|}).}

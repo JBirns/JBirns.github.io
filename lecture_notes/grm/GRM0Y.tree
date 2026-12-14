@@ -1,0 +1,12 @@
+\title{Orbit and stabiliser}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{G} act on a set #{X}.}
+
+\ol{
+\li{The \em{orbit} of #{x \in X} is #{\operatorname{orb}_G(x) = \lbrace g * x : g \in G\rbrace  \subseteq X}.}
+\li{The \em{stabiliser} of #{x \in X} is #{G_x = \lbrace g \in G : g * x = x\rbrace  \le G}.}
+}

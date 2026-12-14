@@ -1,0 +1,11 @@
+\title{Sums of two squares}
+\taxon{Corollary}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An integer #{n \ge 1} is the sum of two squares if and only if every prime factor #{p} of #{n} with #{p \equiv 3 \pmod 4} divides #{n} to an even power.}
+
+\proof{
+\p{#{n = a^2 + b^2 \iff n = N(x)} for some #{x \in \mathbb{Z}[i] \iff n} is a product of norms of primes in #{\mathbb{Z}[i]}. \ref{GRM4O} shows that the norms of primes in #{\mathbb{Z}[i]} are the primes #{p \in \mathbb{Z}} with #{p \not\equiv 3 \pmod 4}, and the squares of primes #{p \in \mathbb{Z}} with #{p \equiv 3 \pmod 4}.}
+}

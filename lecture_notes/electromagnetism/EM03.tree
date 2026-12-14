@@ -1,0 +1,15 @@
+\title{Gauss’s law}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider a closed surface #{S} enclosing a volume #{V}. Then}
+
+##{\int_S \mathbf{E} \cdot \mathrm{d}\mathbf{S} = \frac{Q}{\varepsilon_0}, \qquad \text{where } Q = \int_V \rho \, \mathrm{d}V}
+
+\p{is the total charge in #{V}.}
+
+\proof{
+\p{Integrate (M1) over #{V} and use the divergence theorem.}
+}

@@ -1,0 +1,7 @@
+\title{Equivalent matrices}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Two #{m \times n} matrices #{A, B} are \em{equivalent} if there exists a sequence of row and column operations taking #{A} to #{B}. If they are equivalent, then there exist invertible #{P, Q} such that #{B = QAP}.}

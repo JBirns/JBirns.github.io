@@ -1,0 +1,11 @@
+\title{Number of roots of a polynomial}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{R} be an integral domain and #{0 \ne f \in R[X]}. Let #{\operatorname{Roots}(f) = \lbrace a \in R : f(a) = 0\rbrace }. Then #{|\operatorname{Roots}(f)| \le \deg(f)}.}
+
+\proof{
+\p{Example Sheet 2, using the Euclidean algorithm.}
+}

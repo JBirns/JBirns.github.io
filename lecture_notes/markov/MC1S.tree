@@ -1,0 +1,7 @@
+\title{SRW on #{\mathbb{Z}^3}}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{SRW on #{\mathbb{Z}^3} is transient, but #{\pi_i = 1} for all #{i \in \mathbb{Z}^3} is an invariant measure. This shows that the existence of an invariant measure does not imply recurrence.}

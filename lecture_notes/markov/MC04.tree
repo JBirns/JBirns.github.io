@@ -1,0 +1,11 @@
+\title{Markov chain}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A stochastic process #{(X_n)_{n \ge 0}} with values in #{I} is called a \em{Markov chain} if for all #{n \ge 0} and all #{x_0, \dots, x_{n+1} \in I},}
+
+##{\mathbb{P}(\underbrace{X_{n+1} = x_{n+1}}_{\text{future}} \mid \underbrace{X_n = x_n}_{\text{present}}, \underbrace{\dots, X_0 = x_0}_{\text{past}}) = \mathbb{P}(X_{n+1} = x_{n+1} \mid X_n = x_n).}
+
+\p{If #{\mathbb{P}(X_{n+1} = y \mid X_n = x)} is independent of #{n} for all #{x, y}, then #{X} is called \em{time-homogeneous}; otherwise it is \em{time-inhomogeneous}. In this course, Markov chains are time-homogeneous.}

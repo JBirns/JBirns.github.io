@@ -1,0 +1,11 @@
+\title{Conjugation on subgroups}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X} be the set of all subgroups of #{G}. Then #{G} acts on #{X} by conjugation, i.e. #{g * H = gHg^{-1}}. The stabiliser of #{H} is}
+
+##{\lbrace g \in G : gHg^{-1} = H\rbrace  = N_G(H),}
+
+\p{the \em{normaliser} of #{H} in #{G}, i.e. the largest subgroup of #{G} containing #{H} as a normal subgroup.}

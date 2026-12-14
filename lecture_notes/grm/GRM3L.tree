@@ -1,0 +1,58 @@
+\title{Factorisation in integral domains}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{In this section we assume #{R} is an integral domain.}
+
+\transclude{GRM3M}
+
+\p{Note that these properties depend on the ambient ring #{R}. For example, #{2} is prime and irreducible in #{\mathbb{Z}}, but not prime in #{\mathbb{Q}}; and #{2X} is irreducible in #{\mathbb{Q}[X]}, but not in #{\mathbb{Z}[X]}.}
+
+\transclude{GRM3N}
+
+\transclude{GRM3O}
+
+\transclude{GRM3P}
+
+\transclude{GRM3Q}
+
+\p{For example, #{\mathbb{Z}} is a PID by \ref{GRM2Q}.}
+
+\transclude{GRM3R}
+
+\transclude{GRM3S}
+
+\transclude{GRM3T}
+
+\transclude{GRM3U}
+
+\p{For example, #{\mathbb{Z}} is a ED with Euclidean function #{\phi(n) = |n|}.}
+
+\transclude{GRM3V}
+
+\transclude{GRM3W}
+
+\transclude{GRM3X}
+
+\transclude{GRM3Y}
+
+\transclude{GRM3Z}
+
+\transclude{GRM40}
+
+\transclude{GRM41}
+
+\p{Goal: PID #{\implies} UFD.}
+
+\transclude{GRM42}
+
+\transclude{GRM43}
+
+\transclude{GRM44}
+
+\transclude{GRM45}
+
+\transclude{GRM46}
+
+\transclude{GRM47}

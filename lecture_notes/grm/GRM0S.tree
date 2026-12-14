@@ -1,0 +1,7 @@
+\title{Symmetric group of a set}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{For #{X} any set, let #{\operatorname{Sym}(X)} be the group of all bijections #{X \to X} under composition (with identity #{\mathrm{id} = \mathrm{id}_X}).}

@@ -1,0 +1,7 @@
+\title{Polynomial rings over #{\mathbb{Z}} and fields are Noetherian}
+\taxon{Corollary}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{\mathbb{Z}[X_1, \dots, X_n]} is Noetherian, and #{F[X_1, \dots, X_n]} is Noetherian for #{F} a field.}

@@ -1,0 +1,16 @@
+\title{The correspondence theorem}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Suppose #{K \trianglelefteq G}. There is a bijection}
+
+##{\begin{aligned}
+\lbrace \text{subgroups of } G/K\rbrace  &\longleftrightarrow \lbrace \text{subgroups of } G \text{ containing } K\rbrace  \\
+X &\longmapsto \lbrace g \in G : gK \in X\rbrace ,
+\end{aligned}}
+
+\p{with inverse #{H \mapsto H/K}. This restricts to a bijection}
+
+##{\lbrace \text{normal subgroups of } G/K\rbrace  \longleftrightarrow \lbrace \text{normal subgroups of } G \text{ containing } K\rbrace .}

@@ -1,0 +1,15 @@
+\title{Polynomials over an integral domain}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{R} is an integral domain then #{R[X]} is an integral domain.}
+
+\proof{
+\p{Write #{f(X) = a_m X^m + \dots + a_1 X + a_0} with #{a_m \ne 0} and #{g(X) = b_n X^n + \dots + b_1 X + b_0} with #{b_n \ne 0}. Then}
+
+##{f(X) g(X) = a_m b_n X^{m+n} + \dots,}
+
+\p{where #{a_m b_n \ne 0} since #{R} is an integral domain. Thus #{\deg(fg) = m + n = \deg(f) + \deg(g)} and #{fg \ne 0}.}
+}

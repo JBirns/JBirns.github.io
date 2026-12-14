@@ -1,0 +1,24 @@
+\title{A biased walk on a path is reversible}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{On #{\lbrace 0, 1, \dots, n\rbrace }, let the chain move right with probability #{\frac23} and left with probability #{\frac13}, staying put with probability #{\frac13} at #{0} and #{\frac23} at #{n}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw (0,0) -- (7,0);
+\fill (0,0) circle (0.05) node[below] {$0$};
+\fill (3,0) circle (0.05) node[below] {$i-1$};
+\fill (4,0) circle (0.05) node[below] {$i$};
+\fill (5,0) circle (0.05) node[below] {$i+1$};
+\fill (7,0) circle (0.05) node[below] {$n$};
+\draw[->] (4,0.1) to[bend right=50] node[above] {$\frac13$} (3,0.1);
+\draw[->] (4,0.1) to[bend left=50] node[above] {$\frac23$} (5,0.1);
+\draw[->] (0,0.1) to[bend left=50] node[above] {$\frac23$} (1,0.1);
+\draw[->] (0,0.1) to[loop above] node[above] {$\frac13$} (0,0.1);
+\draw[->] (7,0.1) to[bend right=50] node[above] {$\frac13$} (6,0.1);
+\draw[->] (7,0.1) to[loop above] node[above] {$\frac23$} (7,0.1);
+\end{tikzpicture}}
+
+\p{Is this time reversible? #{\lambda_i = 2^i} is an invariant measure, so #{\pi_i \propto 2^i}. With #{X_0 \sim \pi}, we check whether #{\pi} satisfies the detailed balance equations: indeed #{2^i \cdot \frac23 = 2^{i+1} \cdot \frac13}, so the chain is reversible.}

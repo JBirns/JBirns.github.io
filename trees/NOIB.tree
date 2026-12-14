@@ -9,12 +9,15 @@
 \scope{\put\transclude/expanded{false}
     \transclude{LA00}
     \transclude{ME00}
+    \transclude{MC00}
     }
 
 }\subtree{\title{Lent Term}
 \scope{\put\transclude/expanded{false}
     \transclude{CA00}
+    \transclude{GRM00}
     \transclude{NA00}
+    \transclude{EM00}
     }
 }
 
@@ -27,4 +30,5 @@
 \ul{
     \li{Complex Methods; [Professor Ulrich Sperhake's Notes](https://www.damtp.cam.ac.uk/user/us248/Lectures/lectures.html)}
     \li{Optimisation; [Professor Richard Weber's Notes](https://www.statslab.cam.ac.uk/~rrw1/opt/O.pdf)}
+    \li{Quantum Mechanics; [Professor David Tong's Notes](https://www.davidtong.org/teaching/quantum-mechanics/)}
 }

@@ -1,0 +1,21 @@
+\title{Invariance of dimension}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{R} be a non-zero ring. If #{R^m \cong R^n} as #{R}-modules, then #{m = n}.}
+
+\proof{
+\p{First we introduce a general construction. Let #{I \trianglelefteq R} and #{M} an #{R}-module. Define}
+
+##{IM = \Bigl\lbrace \sum a_i m_i : a_i \in I, m_i \in M\Bigr\rbrace  \le M.}
+
+\p{The quotient #{M/IM} is an #{R/I}-module via #{(r + I)(m + IM) = rm + IM}. This is well defined: if #{b \in I}, then #{b \cdot (m + IM) = bm + IM = 0 + IM}.}
+
+\p{Suppose #{R^m \cong R^n}. Choose #{I \trianglelefteq R} a maximal ideal (using Zorn’s lemma and Example Sheet 2, Question 4). By the above, we get an isomorphism of #{R/I}-modules}
+
+##{(R/I)^m \cong \frac{R^m}{IR^m} \cong \frac{R^n}{IR^n} \cong (R/I)^n,}
+
+\p{using \ref{GRM5W} for the first and last isomorphisms and the assumption for the middle one. But #{I \trianglelefteq R} is maximal, so #{R/I} is a field, and so #{m = n} by invariance of dimension for vector spaces.}
+}

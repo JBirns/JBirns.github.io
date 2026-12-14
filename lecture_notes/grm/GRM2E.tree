@@ -1,0 +1,7 @@
+\title{Unit}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An element #{r \in R} is a \em{unit} if it has an inverse under multiplication, i.e. there exists #{s \in R} such that #{r \cdot s = 1}.}

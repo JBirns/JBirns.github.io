@@ -1,0 +1,11 @@
+\title{Primes in #{\mathbb{C}[X]}}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The primes in #{\mathbb{C}[X]} (up to associates) are the polynomials #{X - \lambda} for #{\lambda \in \mathbb{C}}.}
+
+\proof{
+\p{By the fundamental theorem of algebra, any non-constant polynomial in #{\mathbb{C}[X]} has a root in #{\mathbb{C}}, and so a factor #{X - \lambda}. Hence the irreducibles have degree #{1}. Irreducibles are the same as primes since #{\mathbb{C}[X]} is a UFD.}
+}

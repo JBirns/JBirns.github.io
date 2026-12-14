@@ -1,0 +1,10 @@
+\title{Checking the group axioms}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{In checking that #{\cdot} is well defined, we need to check closure, i.e. #{a, b \in G \implies a \cdot b \in G}.}
+\li{If using additive (or multiplicative) notation, we often write #{0} (or #{1}) for the identity element.}
+}

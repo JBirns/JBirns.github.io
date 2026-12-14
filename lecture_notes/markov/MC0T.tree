@@ -1,0 +1,7 @@
+\title{Stopping time}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A random variable #{T : \Omega \to \lbrace 0, 1, \dots\rbrace  \cup \lbrace \infty\rbrace } is called a \em{stopping time} if the event #{\lbrace T = n\rbrace } only depends on #{X_0, \dots, X_n}, for all #{n \in \mathbb{N}}.}

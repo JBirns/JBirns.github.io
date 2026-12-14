@@ -1,0 +1,13 @@
+\title{Irreducibility of the reversed chain}
+\taxon{Proposition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{P} is irreducible, then #{\hat P} is irreducible.}
+
+\proof{
+\p{Let #{x, y \in I}. We need to show #{\hat P^n(y, x) > 0} for some #{n}. Since #{P} is irreducible, there exist #{n} and #{x_0 = x, \dots, x_n = y} such that #{P(x_0, x_1) \cdots P(x_{n-1}, x_n) > 0}. Then}
+
+##{\hat P(x_n, x_{n-1}) \cdots \hat P(x_1, x_0) = \dots = \underbrace{P(x_0, x_1) P(x_1, x_2) \cdots P(x_{n-1}, x_n)}_{> 0} \cdot \underbrace{\frac{\pi(x_0)}{\pi(x_n)}}_{> 0} > 0.}
+}

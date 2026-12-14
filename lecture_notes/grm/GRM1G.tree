@@ -1,0 +1,15 @@
+\title{#{p}-groups have non-trivial centre}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{G} is a #{p}-group, then #{Z(G) \ne 1}.}
+
+\proof{
+\p{For #{g \in G}, we have #{|\operatorname{ccl}_G(g)| \, |C_G(g)| = |G| = p^n}, so each conjugacy class has size a power of #{p}. Since #{G} is a union of conjugacy classes,}
+
+##{|G| \equiv \#(\text{classes of size } 1) \pmod p,}
+
+\p{so #{0 \equiv |Z(G)| \pmod p}, and #{|Z(G)| > 1}. (Check: #{g \in Z(G) \iff gxg^{-1} = x \; \forall x \in G \iff x^{-1} g x = g \; \forall x \in G \iff \operatorname{ccl}_G(g) = \lbrace g\rbrace }.)}
+}

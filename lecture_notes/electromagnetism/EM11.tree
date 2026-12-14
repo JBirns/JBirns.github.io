@@ -1,0 +1,31 @@
+\title{Lorentz boost}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An important example of a Lorentz transformation is a \em{Lorentz boost} in standard configuration: #{S'} moves relative to #{S} with velocity #{v} (#{|v| < c}) in the #{x}-direction.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw[->] (0,0) -- (1.6,0) node[right] {$x$};
+\draw[->] (0,0) -- (0,1.4) node[above] {$z$};
+\draw[->] (0,0) -- (0.9,0.6) node[right] {$y$};
+\node at (-0.4,0.9) {$S$};
+\begin{scope}[blue, shift={(3.5,0)}]
+\draw[->] (0,0) -- (1.6,0) node[right] {$x'$};
+\draw[->] (0,0) -- (0,1.4) node[above] {$z'$};
+\draw[->] (0,0) -- (0.9,0.6) node[right] {$y'$};
+\node at (-0.4,0.9) {$S'$};
+\draw[->] (0.2,1.2) -- (0.8,1.2) node[right] {$v$};
+\end{scope}
+\end{tikzpicture}}
+
+\p{Then}
+
+##{t' = \gamma\left( t - \frac{vx}{c^2} \right), \qquad x' = \gamma(x - vt), \qquad y' = y, \qquad z' = z,}
+
+\p{where #{\gamma = \frac{1}{\sqrt{1 - v^2/c^2}}} is the \em{Lorentz factor}. The corresponding matrix is}
+
+##{\Lambda^\mu{}_\nu = \begin{pmatrix} \gamma & -\gamma\beta & 0 & 0 \\ -\gamma\beta & \gamma & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \end{pmatrix},}
+
+\p{with #{\beta = \frac vc \in (-1, 1)} and #{\gamma = \frac{1}{\sqrt{1 - \beta^2}} \ge 1}.}

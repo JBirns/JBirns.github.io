@@ -1,0 +1,7 @@
+\title{#{p}-group}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p} be a prime. A finite group #{G} is a \em{#{p}-group} if #{|G| = p^n} for some #{n \ge 1}.}

@@ -1,0 +1,18 @@
+\title{Continuous time Markov chains (non-examinable)}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Again the past is independent of the future given the present. Let #{(X_t)_{t \ge 0}}, #{t \in \mathbb{R}^+}, be a continuous time Markov chain, and let #{S_x} be the holding time at the state #{x}. Then}
+
+##{\begin{aligned}
+\mathbb{P}(S_x > t + s \mid S_x > s) &= \mathbb{P}(X_u = x \; \forall u \in [0, t + s] \mid X_u = x \; \forall u \in [0, s]) \\
+&= \mathbb{P}(X_u = x \; \forall u \in [s, t + s] \mid X_u = x \; \forall u \in [0, s]) \\
+&= \mathbb{P}(X_u = x \; \forall u \in [s, t + s] \mid X_s = x) \quad \text{by the Markov property} \\
+&= \mathbb{P}_x(X_u = x \; \forall u \in [0, t]) \quad \text{since the chain is time homogeneous} \\
+&= \mathbb{P}(S_x > t).
+\end{aligned}}
+
+\p{So #{S_x} has the property #{\mathbb{P}(S_x > t + s \mid S_x > s) = \mathbb{P}(S_x > t)} for all #{s, t}: the memoryless property for a positive random variable. This is equivalent to #{S_x} having the exponential distribution, with some parameter.}
+
+\transclude{MC2C}

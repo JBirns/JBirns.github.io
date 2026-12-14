@@ -1,0 +1,20 @@
+\title{Computing #{P^n} for a two-state chain}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{P = \begin{pmatrix} 1 - \alpha & \alpha \\ \beta & 1 - \beta \end{pmatrix}}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\node[circle, draw, inner sep=2pt] (a) at (0,0) {$1$};
+\node[circle, draw, inner sep=2pt] (b) at (3,0) {$2$};
+\draw[->] (a) to[bend left=30] node[above] {$\alpha$} (b);
+\draw[->] (b) to[bend left=30] node[below] {$\beta$} (a);
+\draw[->] (a) to[loop left] node[left] {$1-\alpha$} (a);
+\draw[->] (b) to[loop right] node[right] {$1-\beta$} (b);
+\end{tikzpicture}}
+
+\p{Since #{P^{n+1} = P^n \cdot P = P \cdot P^n}, we get #{P_{11}(n+1) = (1 - \alpha) P_{11}(n) + \beta P_{12}(n)}. Also #{P_{11}(n) + P_{12}(n) = 1}, and we are given #{P_{11}(0) = 1}. Solving,}
+
+##{P_{11}(n) = \begin{cases} \dfrac{\beta}{\alpha + \beta} + \dfrac{\alpha}{\alpha + \beta} (1 - \alpha - \beta)^n & \text{if } \alpha + \beta > 0, \\ 1 & \text{if } \alpha + \beta = 0. \end{cases}}

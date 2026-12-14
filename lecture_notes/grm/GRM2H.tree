@@ -1,0 +1,24 @@
+\title{Polynomial division}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{f, g \in R[X]}. Suppose the leading coefficient of #{g} is a unit. Then there exist #{q, r \in R[X]} such that #{f(X) = q(X) g(X) + r(X)}, where #{\deg(r) < \deg(g)}.}
+
+\proof{
+\p{By induction on #{n = \deg f}. Write}
+
+##{\begin{aligned}
+f(X) &= a_n X^n + a_{n-1} X^{n-1} + \dots + a_1 X + a_0, \quad a_n \ne 0, \\
+g(X) &= b_m X^m + \dots + b_1 X + b_0, \quad b_m \ne 0.
+\end{aligned}}
+
+\p{If #{n < m} then put #{q = 0}, #{r = f}. Otherwise #{n \ge m}, and we set}
+
+##{f_1(X) = f(X) - a_n b_m^{-1} X^{n-m} g(X),}
+
+\p{where #{b_m^{-1}} is the inverse of #{b_m} under multiplication. The coefficient of #{X^n} is #{a_n - a_n b_m^{-1} b_m = 0}, so #{\deg(f_1) < n}. By the induction hypothesis, there exist #{q_1, r \in R[X]} such that #{f_1(X) = q_1(X) g(X) + r(X)} with #{\deg(r) < \deg(g)}. Then}
+
+##{f(X) = \underbrace{\bigl(q_1(X) + a_n b_m^{-1} X^{n-m}\bigr)}_{q(X)} g(X) + r(X).}
+}

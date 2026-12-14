@@ -1,0 +1,25 @@
+\title{The Chinese remainder theorem for modules}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{R} be a PID and #{a, b \in R} with #{\gcd(a, b) = 1}. Then}
+
+##{\frac{R}{(ab)} \cong \frac{R}{(a)} \oplus \frac{R}{(b)}}
+
+\p{as #{R}-modules. (The case #{R = \mathbb{Z}} was \ref{GRM1Z}.)}
+
+\proof{
+\p{Since #{R} is a PID, #{(a, b) = (d)} for some #{d \in R}. But #{\gcd(a, b) = 1}, so #{d} is a unit. So there exist #{r, s \in R} such that #{ra + sb = 1}. Define an #{R}-module homomorphism}
+
+##{\psi : R \to \frac{R}{(a)} \oplus \frac{R}{(b)}, \quad x \mapsto (x + (a), x + (b)).}
+
+\p{Then #{\psi(sb) = (1 + (a), 0 + (b))} and #{\psi(ra) = (0 + (a), 1 + (b))}. Thus #{\psi(sbx + ray) = (x + (a), y + (b))} for any #{x, y \in R}, so #{\psi} is surjective.}
+
+\p{Clearly #{(ab) \subseteq \ker(\psi)}. Conversely, if #{x \in \ker(\psi)}, then #{x \in (a) \cap (b)}, and}
+
+##{x = x(ra + sb) = r(\underbrace{ax}_{\in (ab)}) + s(\underbrace{bx}_{\in (ab)}) \in (ab).}
+
+\p{Thus #{\ker(\psi) = (ab)}, and the first isomorphism theorem gives #{R/(ab) \cong R/(a) \oplus R/(b)}.}
+}

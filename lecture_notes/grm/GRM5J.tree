@@ -1,0 +1,13 @@
+\title{Third isomorphism theorem for modules}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{N \le L \le M} are #{R}-submodules of #{M}, then}
+
+##{\frac{M/N}{L/N} \cong \frac ML.}
+
+\proof{
+\p{Analogous to rings.}
+}

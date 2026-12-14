@@ -1,0 +1,10 @@
+\title{Examples of non-free modules}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{If #{A} is a non-trivial finite abelian group, then #{A} is not a free #{\mathbb{Z}}-module, since if we take #{0 \ne m \in A} and #{|A| = k}, then #{km = 0}.}
+\li{The set #{\lbrace 2, 3\rbrace } generates #{\mathbb{Z}} as a #{\mathbb{Z}}-module, but its elements are not independent since #{3 \cdot 2 + (-2) \cdot 3 = 0}. Furthermore, no subset of #{\lbrace 2, 3\rbrace } is a free basis: #{\lbrace 2\rbrace } and #{\lbrace 3\rbrace } do not generate.}
+}

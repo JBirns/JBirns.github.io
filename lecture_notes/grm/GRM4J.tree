@@ -1,0 +1,27 @@
+\title{Eisenstein’s criterion}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{R} be a UFD and #{f(X) = a_n X^n + \dots + a_1 X + a_0 \in R[X]} primitive. Suppose there exists #{p \in R} irreducible (#{=} prime) such that}
+
+\ul{
+\li{#{p \nmid a_n};}
+\li{#{p \mid a_i} for all #{0 \le i \le n - 1};}
+\li{#{p^2 \nmid a_0}.}
+}
+
+\p{Then #{f} is irreducible in #{R[X]}.}
+
+\proof{
+\p{Suppose #{f = gh} with #{g, h \in R[X]} not units. Since #{f} is primitive, #{\deg(g), \deg(h) > 0} (since if #{g} is constant and divides a primitive polynomial, it is a unit). Let}
+
+##{g = r_k X^k + \dots + r_1 X + r_0, \qquad h = s_\ell X^\ell + \dots + s_1 X + s_0, \qquad k + \ell = n.}
+
+\p{Then #{p \nmid a_n = r_k s_\ell}, so #{p \nmid r_k} and #{p \nmid s_\ell}. Also #{p \mid a_0 = r_0 s_0}, so #{p \mid r_0} or #{p \mid s_0}; without loss of generality #{p \mid r_0}. Then there exists #{j \le k} such that #{p \mid r_0, \dots, p \mid r_{j-1}}, #{p \nmid r_j}. Now}
+
+##{a_j = \underbrace{r_0 s_j + r_1 s_{j-1} + \dots + r_{j-1} s_1}_{\text{divisible by } p} + r_j s_0,}
+
+\p{and #{a_j} is divisible by #{p} since #{j \le k < n}. Thus #{p \mid r_j s_0}, so #{p \mid s_0}, so #{p^2 \mid r_0 s_0 = a_0}, a contradiction.}
+}

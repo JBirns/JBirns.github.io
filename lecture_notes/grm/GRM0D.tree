@@ -1,0 +1,7 @@
+\title{Order of an element}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{g \in G}. If there exists #{n \ge 1} such that #{g^n = 1}, then the least such #{n} is the \em{order} of #{g}. Otherwise #{g} has \em{infinite order}.}

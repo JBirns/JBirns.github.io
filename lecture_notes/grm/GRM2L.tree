@@ -1,0 +1,15 @@
+\title{Ring homomorphism}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{R} and #{S} be rings. A function #{\phi : R \to S} is a \em{ring homomorphism} if}
+
+\ol{
+\li{#{\phi(r_1 + r_2) = \phi(r_1) + \phi(r_2)} for all #{r_1, r_2 \in R};}
+\li{#{\phi(r_1 \cdot r_2) = \phi(r_1) \cdot \phi(r_2)} for all #{r_1, r_2 \in R};}
+\li{#{\phi(1_R) = 1_S}.}
+}
+
+\p{A ring homomorphism that is also a bijection is called an \em{isomorphism}. The \em{kernel} of #{\phi} is #{\ker(\phi) = \lbrace r \in R : \phi(r) = 0_S\rbrace }.}

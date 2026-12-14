@@ -1,0 +1,28 @@
+\title{Matrix groups}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{F} be a field (e.g. #{\mathbb{C}} or #{\mathbb{Z}/p\mathbb{Z}}). Let #{GL_n(F)} be the group of #{n \times n} invertible matrices with entries in #{F}, and}
+
+##{SL_n(F) := \ker\bigl(GL_n(F) \xrightarrow{\det} F^\times\bigr),}
+
+\p{so #{SL_n(F) \trianglelefteq GL_n(F)}. Let #{Z = \lbrace \lambda I : \lambda \in F^\times\rbrace  \trianglelefteq GL_n(F)} be the subgroup of scalar matrices; this turns out to be the centre.}
+
+\transclude{GRM1R}
+
+\transclude{GRM1S}
+
+\p{Just as #{PGL_2(\mathbb{C})} acts on #{\mathbb{C} \cup \lbrace \infty\rbrace } via Möbius maps, #{PGL_2(\mathbb{Z}/p\mathbb{Z})} acts on #{\mathbb{Z}/p\mathbb{Z} \cup \lbrace \infty\rbrace }. Indeed, #{GL_2(\mathbb{Z}/p\mathbb{Z})} acts as}
+
+##{\begin{pmatrix} a & b \\ c & d \end{pmatrix} : z \mapsto \frac{az + b}{cz + d},}
+
+\p{and since scalars act trivially, we obtain an action of #{PGL_2(\mathbb{Z}/p\mathbb{Z})}.}
+
+\transclude{GRM1T}
+
+\transclude{GRM1U}
+
+\transclude{GRM1V}
+
+\transclude{GRM1W}

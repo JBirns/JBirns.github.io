@@ -1,0 +1,11 @@
+\title{A unique Sylow subgroup is normal}
+\taxon{Corollary}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{n_p = 1}, then the unique Sylow #{p}-subgroup is normal.}
+
+\proof{
+\p{Let #{g \in G} and #{P \in \operatorname{Syl}_p(G)}. Then #{gPg^{-1} \in \operatorname{Syl}_p(G)}, and so #{gPg^{-1} = P} for all #{g \in G}, i.e. #{P \trianglelefteq G}.}
+}

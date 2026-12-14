@@ -1,0 +1,17 @@
+\title{The number of visits is geometric}
+\taxon{Lemma}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{For all #{r \in \mathbb{N}}, #{\mathbb{P}_i(V_i > r) = f_i^r}. So #{V_i} has a geometric distribution.}
+
+\proof{
+\p{By induction on #{r}. The case #{r = 0} is clear. Suppose it is true for #{r \le k}; we prove it for #{k + 1}:}
+
+##{\mathbb{P}_i(V_i > k + 1) = \mathbb{P}_i(T_i^{(k+1)} < \infty) = \mathbb{P}_i(T_i^{(k+1)} < \infty, T_i^{(k)} < \infty) = \mathbb{P}_i(T_i^{(k+1)} < \infty \mid T_i^{(k)} < \infty) \, \mathbb{P}_i(T_i^{(k)} < \infty),}
+
+\p{and #{\mathbb{P}_i(T_i^{(k)} < \infty) = \mathbb{P}_i(V_i > k) = f_i^k} by the induction hypothesis. The successive return times to #{i} are stopping times, so conditional on #{T_i^{(k)} < \infty} (and here #{X_{T_i^{(k)}} = i}), #{(X_{T_i^{(k)} + n})_{n \ge 0}} is Markov#{(\delta_i, P)}, independent of #{X_0, \dots, X_{T_i^{(k)}}}. So}
+
+##{\mathbb{P}_i(T_i^{(k+1)} < \infty \mid T_i^{(k)} < \infty) = \mathbb{P}_i(T_i^{(1)} < \infty) = f_i.}
+}

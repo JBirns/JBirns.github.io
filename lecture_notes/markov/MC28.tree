@@ -1,0 +1,29 @@
+\title{Convergence to zero in the null recurrent case}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{P} be irreducible and aperiodic, and suppose #{P} is null recurrent. Then for all #{x, y}, #{P^n(x, y) \to 0} as #{n \to \infty}.}
+
+\proof{
+\p{Consider #{\tilde P((x, y), (x', y')) = P(x, x') P(y, y')}, which is irreducible (as in the proof of \ref{MC27}). Either #{\tilde P} is transient or #{\tilde P} is recurrent.}
+
+\ul{
+\li{\p{If #{\tilde P} is transient, then}
+##{\sum_n \tilde P^n((x, x), (y, y)) = \sum_n P^n(x, y)^2 < \infty}
+\p{by transience, so #{P^n(x, y) \to 0} as #{n \to \infty}.}}
+\li{\p{Suppose #{\tilde P} is recurrent. Let #{\nu_y(z) = \mathbb{E}_y\bigl[\sum_{i=0}^{T_y - 1} \mathbf{1}(X_i = z)\bigr]}; then #{\nu_y} is invariant, i.e. #{\nu_y P = \nu_y}. Since #{P} is null recurrent, #{\mathbb{E}_y[T_y] = \infty}, so #{\nu_y(I) = \infty}.}
+\p{Fix #{M \in \mathbb{N}}. Since #{\nu_y(I) = \infty}, we can find a finite set #{A} such that #{\nu_y(A) > M}. Define #{\mu(x) = \frac{\nu_y(x)}{\nu_y(A)} \mathbf{1}(x \in A)}. This is a probability measure, and}
+##{\mu P^n(z) = \sum_x \mu(x) P^n(x, z) \le \sum_x \frac{\nu_y(x)}{\nu_y(A)} P^n(x, z) = \frac{\nu_y(z)}{\nu_y(A)},}
+\p{since #{\nu_y P = \nu_y}. So}
+##{\mu P^n(z) \le \frac{\nu_y(z)}{\nu_y(A)}.}
+\p{Consider #{(X, Y)} with initial distribution #{\mu \times \delta_x} and transition matrix #{\tilde P}, let #{T = \inf\lbrace n \ge 0 : X_n = Y_n\rbrace }, which is finite with probability #{1} by recurrence of #{\tilde P}, and let}
+##{Z_n = \begin{cases} X_n & \text{if } n < T, \\ Y_n & \text{if } n \ge T. \end{cases}}
+\p{Then #{Z \sim \text{Markov}(\mu, P)}, and}
+##{\mathbb{P}(Z_n = y) = \mu P^n(y) \le \frac{\nu_y(y)}{\nu_y(A)} = \frac{1}{\nu_y(A)} < \frac1M.}
+\p{We need to show #{P^n(x, y) \to 0} as #{n \to \infty}. Now}
+##{P^n(x, y) = \mathbb{P}(Y_n = y) = \mathbb{P}(Y_n = y, n < T) + \mathbb{P}(Y_n = y, n \ge T) \le \mathbb{P}(T > n) + \mathbb{P}(Z_n = y).}
+\p{Letting #{n \to \infty}, #{\mathbb{P}(T > n) \to 0} (since #{\mathbb{P}(T < \infty) = 1}), so #{\limsup_{n \to \infty} P^n(x, y) \le \frac1M}. Taking #{M \to \infty} finishes the proof.}}
+}
+}

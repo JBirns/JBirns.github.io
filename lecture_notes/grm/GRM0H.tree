@@ -1,0 +1,7 @@
+\title{Homomorphism, kernel and image}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{G, H} are groups, a function #{\phi : G \to H} is a \em{group homomorphism} if #{\phi(g_1 g_2) = \phi(g_1) \phi(g_2)} for all #{g_1, g_2 \in G}. It has a \em{kernel} #{\ker(\phi) := \lbrace g \in G : \phi(g) = 1\rbrace  \le G} and an \em{image} #{\operatorname{Im}(\phi) := \lbrace \phi(g) : g \in G\rbrace  \le H}.}

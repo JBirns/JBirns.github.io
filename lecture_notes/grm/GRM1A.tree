@@ -1,0 +1,13 @@
+\title{#{A_5} is simple}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Take #{n = 5}. Then #{(1\,2)(3\,4)} commutes with #{(1\,2)}, and #{(1\,2\,3)} commutes with #{(4\,5)}, both of which are odd. But if #{h \in C_{S_5}(g)} where #{g = (1\,2\,3\,4\,5)}, then}
+
+##{(1\,2\,3\,4\,5) = h (1\,2\,3\,4\,5) h^{-1} = (h(1)\; h(2)\; h(3)\; h(4)\; h(5)),}
+
+\p{so #{h \in \langle g \rangle \le A_5}. Hence #{|\operatorname{ccl}_{A_5}(g)| = \frac12 |\operatorname{ccl}_{S_5}(g)| = 12}. Thus #{A_5} has conjugacy classes of sizes #{1, 15, 20, 12, 12}.}
+
+\p{If #{H \trianglelefteq A_5}, then #{H} is a union of conjugacy classes, so #{|H| = 1 + 15a + 20b + 12c} for some #{a, b \in \lbrace 0, 1\rbrace }, #{c \in \lbrace 0, 1, 2\rbrace }, and #{|H|} divides #{60} by Lagrange’s theorem. There are no such combinations unless #{|H| = 1} or #{60}. Hence #{A_5} is simple.}

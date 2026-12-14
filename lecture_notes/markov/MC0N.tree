@@ -1,0 +1,26 @@
+\title{Hitting probabilities and times on four states}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\node[circle, draw, inner sep=2pt] (a) at (0,0) {$1$};
+\node[circle, draw, inner sep=2pt] (b) at (2,0) {$2$};
+\node[circle, draw, inner sep=2pt] (c) at (4,0) {$3$};
+\node[circle, draw, inner sep=2pt] (d) at (6,0) {$4$};
+\draw[->] (b) -- node[above] {$\frac12$} (a);
+\draw[->] (b) to[bend left=30] node[above] {$\frac12$} (c);
+\draw[->] (c) to[bend left=30] node[below] {$\frac12$} (b);
+\draw[->] (c) -- node[above] {$\frac12$} (d);
+\end{tikzpicture}}
+
+\p{Here #{1} and #{4} are absorbing. We have #{\mathbb{P}_2(T_4 < \infty) = h_2^{\lbrace 4\rbrace }}, where #{T_4 = T_{\lbrace 4\rbrace }}. Writing #{h_i = h_i^{\lbrace 4\rbrace }}, we have #{h_1 = 0}, #{h_4 = 1} and}
+
+##{h_2 = \tfrac12 h_3, \qquad h_3 = \tfrac12 + \tfrac12 h_2 \implies h_2 = \tfrac13.}
+
+\p{Similarly, writing #{k_i = k_i^{\lbrace 1, 4\rbrace }}, we have #{k_1 = k_4 = 0} and}
+
+##{k_2 = \mathbb{E}_2[T_{\lbrace 1,4\rbrace }] = 1 + \tfrac12 k_1 + \tfrac12 k_3 = 1 + \tfrac12 \cdot 0 + \tfrac12 k_3, \qquad k_3 = 1 + \tfrac12 \cdot 0 + \tfrac12 k_2,}
+
+\p{so #{k_2 = 2 = k_3}.}

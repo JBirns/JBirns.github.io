@@ -1,0 +1,7 @@
+\title{Ideals containing units}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{I} contains a unit, then #{1_R \in I} and hence #{I = R}. Thus if #{I} is a proper ideal, #{1_R \notin I}, so #{I} is not a subring.}

@@ -1,0 +1,11 @@
+\title{Existence of gcds and lcms in a UFD}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{In a UFD, both lcms and gcds exist.}
+
+\proof{
+\p{Write #{a_i = u_i \prod_j p_j^{n_{ij}}} for all #{1 \le i \le n}, where #{u_i} is a unit, the #{p_j} are irreducibles which are not associates of each other, and #{n_{ij} \in \mathbb{Z}_{\ge 0}}. We claim that #{d = \prod_j p_j^{m_j}}, where #{m_j = \min_{1 \le i \le n} n_{ij}}, is the gcd of #{a_1, \dots, a_n}. Certainly #{d \mid a_i} for all #{i}. If #{d' \mid a_i} for all #{i}, then writing #{d' = u \prod_j p_j^{t_j}}, we find #{t_j \le n_{ij}} for all #{i}. So #{t_j \le m_j}, and therefore #{d' \mid d}. The argument for lcms is similar.}
+}

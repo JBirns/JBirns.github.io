@@ -1,0 +1,7 @@
+\title{Conjugate Gaussian primes}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{In \ref{GRM4O}, if #{p = a^2 + b^2} then #{a + bi} and #{a - bi} are not associates unless #{p = 2} (since #{1 + i = (1 - i) i}).}

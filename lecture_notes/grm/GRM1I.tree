@@ -1,0 +1,11 @@
+\title{#{p}-groups have subgroups of every order}
+\taxon{Corollary}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{G} be a #{p}-group of order #{p^n}. Then #{G} has a subgroup of order #{p^r} for all #{0 \le r \le n}.}
+
+\proof{
+\p{By the existence of composition series, #{G} has a composition series #{1 = G_0 \trianglelefteq G_1 \trianglelefteq \dots \trianglelefteq G_{m-1} \trianglelefteq G_m = G}, with each #{G_i/G_{i-1}} simple. Since #{G} is a #{p}-group, #{G_i/G_{i-1}} is a #{p}-group, so #{G_i/G_{i-1} \cong C_p} by \ref{GRM1H}. Thus #{|G_i| = p^i} for all #{0 \le i \le m}, and #{m = n}.}
+}

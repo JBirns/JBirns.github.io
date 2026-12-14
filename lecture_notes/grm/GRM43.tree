@@ -1,0 +1,11 @@
+\title{PIDs satisfy the ascending chain condition}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{R} be a PID and #{I_1 \subseteq I_2 \subseteq \dots} a nested sequence of ideals. Then there exists #{N \in \mathbb{N}} such that #{I_n = I_{n+1}} for all #{n \ge N}. (Rings satisfying this \em{ascending chain condition} are called \em{Noetherian}; more later.)}
+
+\proof{
+\p{Let #{I = \bigcup_{i=1}^\infty I_i}. This is an ideal in #{R} (see Example Sheet 2, Question 3). Since #{R} is a PID, we have #{I = (a)} for some #{a \in R}. Then #{a \in \bigcup_{i=1}^\infty I_i}, so #{a \in I_N} for some #{N}. Then for any #{n \ge N} we have #{(a) \subseteq I_N \subseteq I_n \subseteq I = (a)}, and so #{I_n = I}.}
+}

@@ -1,0 +1,13 @@
+\title{The PageRank algorithm}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Model the web as a directed graph #{G = (V, E)}, where #{V} is the set of vertices, corresponding to websites, and for #{i, j \in V} we have #{i \to j} if page #{i} contains a link to page #{j}. Let #{L(i)} be the number of outgoing edges from #{i}, and #{n = |V|}. Set}
+
+##{\hat p_{ij} = \begin{cases} \frac{1}{L(i)} & \text{if } L(i) > 0 \text{ and } i \to j, \\ \frac1n & \text{if } L(i) = 0, \end{cases}}
+
+\p{and for #{\alpha \in (0, 1)} let #{p_{ij} = \alpha \hat p_{ij} + (1 - \alpha) \frac1n}. A random surfer tosses a coin: with probability #{\alpha} they choose where to go according to #{\hat p}, and otherwise they move uniformly at random.}
+
+\p{The invariant distribution #{\pi = \pi P} is such that #{\pi_i} is the proportion of time spent at state #{i} by the surfer. If #{\pi_i > \pi_j} then #{i} is more important than #{j}, and Google ranks it higher.}

@@ -1,0 +1,7 @@
+\title{Module homomorphism}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{M, N} be #{R}-modules. A function #{f : M \to N} is an \em{#{R}-module homomorphism} if it is a homomorphism of abelian groups and #{f(r \cdot m) = r \cdot f(m)} for all #{r \in R}, #{m \in M}.}

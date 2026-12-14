@@ -1,0 +1,11 @@
+\title{Primes of #{R} remain prime in #{R[X]}}
+\taxon{Corollary}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{p \in R} be prime. Then #{p} is prime in #{R[X]}.}
+
+\proof{
+\p{#{R[X]^\times = R^\times}, so #{p} is not a unit in #{R[X]}. Let #{f \in R[X]}. Then #{p \mid f} in #{R[X]} #{\iff} #{p \mid c(f)} in #{R}. Thus if #{p \mid gh} in #{R[X]}, we have #{p \mid c(gh) = c(g) c(h)}, so #{p \mid c(g)} or #{p \mid c(h)} in #{R}, so #{p \mid g} or #{p \mid h} in #{R[X]}, i.e. #{p} is prime in #{R[X]}.}
+}

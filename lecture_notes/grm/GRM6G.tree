@@ -1,0 +1,15 @@
+\title{Structure theorem for finitely generated abelian groups}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Any finitely generated abelian group #{G} is isomorphic to}
+
+##{\frac{\mathbb{Z}}{d_1 \mathbb{Z}} \oplus \dots \oplus \frac{\mathbb{Z}}{d_t \mathbb{Z}} \oplus \underbrace{\mathbb{Z} \oplus \dots \oplus \mathbb{Z}}_{r \text{ copies}},}
+
+\p{where #{d_1 \mid d_2 \mid \dots \mid d_t} and #{r \ge 0}.}
+
+\proof{
+\p{Take #{R = \mathbb{Z}} in the structure theorem.}
+}

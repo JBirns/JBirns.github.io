@@ -1,0 +1,11 @@
+\title{Rational canonical form in dimension #{2}}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{\dim V = 2} then #{\sum \deg f_i = 2}, so}
+
+##{V_\alpha \cong \frac{F[X]}{(X - \lambda)} \oplus \frac{F[X]}{(X - \lambda)} \quad \text{or} \quad \frac{F[X]}{(f)},}
+
+\p{where #{f} is the characteristic polynomial of #{\alpha}.}

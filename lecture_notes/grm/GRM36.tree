@@ -1,0 +1,7 @@
+\title{Monic polynomial}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{f(X) = a_n X^n + a_{n-1} X^{n-1} + \dots + a_0 \in R[X]} is \em{monic} if #{a_n = 1_R}.}

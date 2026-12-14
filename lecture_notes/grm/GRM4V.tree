@@ -1,0 +1,13 @@
+\title{Minimal polynomials of algebraic integers}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\alpha} be an algebraic integer, and #{f \in \mathbb{Q}[X]} its minimal polynomial. Then #{f \in \mathbb{Z}[X]} and #{(f) = \ker(\theta)}, where #{\theta : \mathbb{Z}[X] \to \mathbb{C}} is the map #{g(X) \mapsto g(\alpha)}.}
+
+\proof{
+\p{Let #{\lambda \in \mathbb{Q}^\times} be such that #{\lambda f \in \mathbb{Z}[X]} is primitive. Then #{\lambda f(\alpha) = 0}, so #{\lambda f \in \ker(\theta)}. Let #{g \in \ker(\theta) \trianglelefteq \mathbb{Z}[X]}. Then #{g \in \ker(\phi)} and hence #{\lambda f \mid g} in #{\mathbb{Q}[X]}, so #{\lambda f \mid g} in #{\mathbb{Z}[X]} by \ref{GRM4D}. Thus #{\ker(\theta) = (\lambda f)}.}
+
+\p{Now #{\alpha} is an algebraic integer, hence there exists a monic #{g \in \ker(\theta)}. Then #{\lambda f \mid g} in #{\mathbb{Z}[X]}, so #{\lambda = \pm 1}. Hence #{f \in \mathbb{Z}[X]} and #{(f) = \ker(\theta)}.}
+}

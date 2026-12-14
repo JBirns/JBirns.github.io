@@ -1,0 +1,15 @@
+\title{Reversible chain}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{A chain with transition matrix #{P} and invariant distribution #{\pi} is called \em{(time) reversible} if #{\hat P = P}, i.e. for all #{x, y},}
+
+##{\hat P(x, y) = P(x, y) \iff \frac{\pi(y)}{\pi(x)} P(y, x) = P(x, y).}
+
+\p{So #{X} is reversible if for all #{x, y},}
+
+##{\pi(x) P(x, y) = \pi(y) P(y, x),}
+
+\p{the \em{detailed balance equations}. Equivalently, #{X} is reversible if for all #{N \in \mathbb{N}}, when #{X_0 \sim \pi}, #{(X_0, \dots, X_N)} has the same distribution as #{(X_N, \dots, X_0)}. Note #{\mathbb{P}(X_0 = x, X_1 = y) = \pi(x) P(x, y)}.}

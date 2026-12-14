@@ -1,0 +1,7 @@
+\title{Finite abelian groups are products of cyclic groups}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Every finite abelian group is isomorphic to a product of cyclic groups.}

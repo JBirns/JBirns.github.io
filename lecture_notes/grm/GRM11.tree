@@ -1,0 +1,7 @@
+\title{Left multiplication}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{G} act on itself by left multiplication, i.e. #{g * x = gx}. The kernel of this action is #{\lbrace g \in G : gx = x \; \forall x \in G\rbrace  = \lbrace e\rbrace }. Thus #{G \le \operatorname{Sym}(G)} (up to isomorphism). This proves Cayley’s theorem.}

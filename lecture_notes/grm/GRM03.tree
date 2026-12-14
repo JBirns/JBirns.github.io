@@ -1,0 +1,62 @@
+\title{Revision and basic theory}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\transclude{GRM04}
+
+\transclude{GRM05}
+
+\transclude{GRM06}
+
+\transclude{GRM07}
+
+\transclude{GRM08}
+
+\transclude{GRM09}
+
+\transclude{GRM0A}
+
+\transclude{GRM0B}
+
+\transclude{GRM0C}
+
+\transclude{GRM0D}
+
+\transclude{GRM0E}
+
+\transclude{GRM0F}
+
+\transclude{GRM0G}
+
+\transclude{GRM0H}
+
+\p{If #{a \in \ker(\phi)} and #{g \in G}, then}
+
+##{\phi(g^{-1} a g) = \phi(g^{-1}) \phi(a) \phi(g) = \phi(g)^{-1} \cdot 1 \cdot \phi(g) = 1,}
+
+\p{so #{g^{-1} a g \in \ker(\phi)}. Thus #{\ker(\phi) \trianglelefteq G}.}
+
+\transclude{GRM0I}
+
+\p{\em{Exercise:} check that #{\phi^{-1} : H \to G} is a group homomorphism.}
+
+\transclude{GRM0J}
+
+\transclude{GRM0K}
+
+\transclude{GRM0L}
+
+\transclude{GRM0M}
+
+\transclude{GRM0N}
+
+\p{If #{K \trianglelefteq G} then studying the groups #{K} and #{G/K} gives some information about #{G}. This is not always available.}
+
+\transclude{GRM0O}
+
+\p{Convention: the trivial group is not simple.}
+
+\transclude{GRM0P}
+
+\transclude{GRM0Q}

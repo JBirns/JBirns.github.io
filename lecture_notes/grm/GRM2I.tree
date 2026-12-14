@@ -1,0 +1,7 @@
+\title{Division by non-zero polynomials over a field}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{R} is a field then we only need #{g \ne 0}.}

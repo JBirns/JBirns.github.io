@@ -1,0 +1,15 @@
+\title{Aperiodicity is a class property}
+\taxon{Lemma}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{If #{P} is irreducible and #{i \in I} is aperiodic, then all states are aperiodic.}
+
+\proof{
+\p{Let #{j \in I}. There exist #{r, s \ge 0} such that #{P^r(i, j) > 0} and #{P^s(j, i) > 0} (by irreducibility). Then}
+
+##{P^{n + r + s}(j, j) \ge P^s(j, i) P^n(i, i) P^r(i, j) > 0}
+
+\p{for all #{n} sufficiently large, by \ref{MC25}.}
+}

@@ -1,0 +1,17 @@
+\title{Independence}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{X_1, \dots, X_n} be random variables with values in #{I}. They are \em{independent} if for all #{x_1, \dots, x_n \in I},}
+
+##{\mathbb{P}(X_1 = x_1, \dots, X_n = x_n) = \prod_{i=1}^n \mathbb{P}(X_i = x_i).}
+
+\p{Let #{(X_n)_{n \ge 0}} be a sequence of random variables in #{I}. They are \em{independent} if for all #{i_1 < i_2 < \dots < i_k}, all #{k}, and all #{x_1, \dots, x_k},}
+
+##{\mathbb{P}(X_{i_1} = x_1, \dots, X_{i_k} = x_k) = \prod_{j=1}^k \mathbb{P}(X_{i_j} = x_j).}
+
+\p{Let #{(X_n)_{n \ge 0}} and #{(Y_n)_{n \ge 0}} be two sequences. Then #{X} is \em{independent} of #{Y}, written #{X \perp Y}, if for all #{k, m \in \mathbb{N}}, all #{i_1 < \dots < i_k}, #{j_1 < \dots < j_m} and all #{x_1, \dots, x_k, y_1, \dots, y_m},}
+
+##{\mathbb{P}(X_{i_1} = x_1, \dots, X_{i_k} = x_k, Y_{j_1} = y_1, \dots, Y_{j_m} = y_m) = \mathbb{P}(X_{i_1} = x_1, \dots, X_{i_k} = x_k) \, \mathbb{P}(Y_{j_1} = y_1, \dots, Y_{j_m} = y_m).}

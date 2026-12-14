@@ -1,0 +1,19 @@
+\title{Random walk on a graph}
+\taxon{Example}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{G = (V, E)} be a graph, with #{V} the set of vertices and #{E} the set of edges, and suppose #{G} is finite and connected. Let}
+
+##{P(x, y) = \begin{cases} \frac{1}{d(x)} & \text{if } (x, y) \in E, \\ 0 & \text{otherwise}, \end{cases}}
+
+\p{where #{d(x)} is the degree of #{x}, the number of edges from vertex #{x}. #{G} connected implies #{P} is irreducible. To find #{\pi}, look at the detailed balance equations: for #{(x, y) \in E},}
+
+##{\pi(x) P(x, y) = \pi(y) P(y, x), \qquad P(x, y) = \frac{1}{d(x)}, \quad P(y, x) = \frac{1}{d(y)}.}
+
+\p{So #{\pi} must satisfy #{\pi(x) \frac{1}{d(x)} = \pi(y) \frac{1}{d(y)}} for all #{(x, y) \in E}. Taking #{\nu(x) = d(x)} gives an invariant measure, so}
+
+##{\pi(x) = \frac{d(x)}{\sum_{y \in V} d(y)} = \frac{d(x)}{2|E|}.}
+
+\p{So the simple random walk on #{G} is reversible.}

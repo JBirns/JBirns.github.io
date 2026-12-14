@@ -1,0 +1,26 @@
+\title{Actions are homomorphisms to #{\operatorname{Sym}(X)}}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An action of a group #{G} on a set #{X} is equivalent to specifying a group homomorphism #{\phi : G \to \operatorname{Sym}(X)}.}
+
+\proof{
+\p{For each #{g \in G}, let #{\phi_g : X \to X}, #{x \mapsto g * x}. We have}
+
+##{\phi_{g_1 g_2}(x) = (g_1 g_2) * x = g_1 * (g_2 * x) = \phi_{g_1}(\phi_{g_2}(x))}
+
+\p{by (2). Then}
+
+##{\phi_{g_1 g_2} = \phi_{g_1} \circ \phi_{g_2}. \qquad (\dagger)}
+
+\p{In particular, #{\phi_g \circ \phi_{g^{-1}} = \phi_{g^{-1}} \circ \phi_g = \phi_e = \mathrm{id}} by (1). Thus each #{\phi_g} is a bijection, so #{\phi_g \in \operatorname{Sym}(X)}. Define #{\phi : G \to \operatorname{Sym}(X)}, #{g \mapsto \phi_g}; this is a group homomorphism by (#{\dagger}).}
+
+\p{Conversely, let #{\phi : G \to \operatorname{Sym}(X)} be a group homomorphism. Define #{* : G \times X \to X} by #{(g, x) \mapsto \phi(g)(x)}. Then}
+
+\ol{
+\li{#{e * x = \phi(e)(x) = \mathrm{id}(x) = x};}
+\li{#{(g_1 g_2) * x = \phi(g_1 g_2)(x) = (\phi(g_1) \circ \phi(g_2))(x) = g_1 * (g_2 * x)}.}
+}
+}

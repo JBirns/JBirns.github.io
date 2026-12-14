@@ -1,0 +1,11 @@
+\title{Writing #{65} as a sum of two squares}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{65 = 5 \times 13}. Factoring into primes in #{\mathbb{Z}[i]} gives #{5 = (2 + i)(2 - i)} and #{13 = (2 + 3i)(2 - 3i)}. Thus}
+
+##{65 = (2 + i)(2 + 3i)\overline{(2 + i)(2 + 3i)} = N\bigl((2 + i)(2 + 3i)\bigr) = N(1 + 8i) = 1^2 + 8^2.}
+
+\p{But we also have #{65 = N\bigl((2 + i)(2 - 3i)\bigr) = N(7 - 4i) = 7^2 + 4^2}.}

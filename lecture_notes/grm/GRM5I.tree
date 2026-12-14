@@ -1,0 +1,15 @@
+\title{Second isomorphism theorem for modules}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{A, B \le M} be submodules. Then}
+
+##{A + B = \lbrace a + b : a \in A, b \in B\rbrace  \le M, \qquad A \cap B \le M,}
+
+\p{and #{A/(A \cap B) \cong (A + B)/B}.}
+
+\proof{
+\p{Apply the first isomorphism theorem to the composite #{A \to M \to M/B}.}
+}

@@ -1,0 +1,9 @@
+\title{Point charge}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The potential due to a point charge #{q} at the origin is}
+
+##{\Phi(\mathbf{x}) = \frac{q}{4\pi\varepsilon_0|\mathbf{x}|} = \frac{q}{4\pi\varepsilon_0 r}.}

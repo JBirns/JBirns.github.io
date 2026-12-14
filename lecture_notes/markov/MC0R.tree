@@ -1,0 +1,37 @@
+\title{Mean hitting times solve a linear system}
+\taxon{Theorem}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{The vector #{(k_i^A : i \in I)} is the minimal non-negative solution to the system}
+
+##{k_i^A = \begin{cases} 0 & \text{if } i \in A, \\ 1 + \sum_{j \notin A} P(i, j) k_j^A & \text{if } i \notin A. \end{cases}}
+
+\proof{
+\p{If #{i \in A}, then #{k_i^A = 0}. Assume #{i \notin A}. Using the useful way to write the expectation of a non-negative integer valued random variable,}
+
+##{\begin{aligned}
+k_i^A = \mathbb{E}_i[T_A] &= \sum_{n=0}^\infty \mathbb{P}_i(T_A > n) = \sum_{n=0}^\infty \mathbb{P}_i(X_0 \notin A, \dots, X_n \notin A) \\
+&= 1 + \sum_{n=1}^\infty \mathbb{P}_i(X_1 \notin A, \dots, X_n \notin A) \\
+&= 1 + \sum_{n=1}^\infty \sum_j \mathbb{P}_i(X_1 = j, X_1 \notin A, \dots, X_n \notin A) \\
+&= 1 + \sum_{n=1}^\infty \sum_j P(i, j) \, \mathbb{P}(X_1 \notin A, \dots, X_n \notin A \mid X_0 = i, X_1 = j) \\
+&= 1 + \sum_{n=0}^\infty \sum_j P(i, j) \, \mathbb{P}_j(X_0 \notin A, \dots, X_n \notin A) \\
+&= 1 + \sum_j P(i, j) \sum_{n=0}^\infty \mathbb{P}_j(T_A > n) = 1 + \sum_j P(i, j) k_j^A = 1 + \sum_{j \notin A} P(i, j) k_j^A,
+\end{aligned}}
+
+\p{using the Markov property and shifting time by #{1}.}
+
+\p{Minimality: let #{(x_i)} be another non-negative solution. Then #{x_i = 0} for #{i \in A}. If #{i \notin A},}
+
+##{\begin{aligned}
+x_i &= 1 + \sum_{j \notin A} P(i, j) x_j \\
+&= 1 + \sum_{j_1 \notin A} P(i, j_1) + \dots + \sum_{j_1, \dots, j_{n-1} \notin A} P(i, j_1) \cdots P(j_{n-2}, j_{n-1}) + \underbrace{\sum_{j_1, \dots, j_n \notin A} P(i, j_1) \cdots P(j_{n-1}, j_n) x_{j_n}}_{\ge 0},
+\end{aligned}}
+
+\p{so}
+
+##{x_i \ge \mathbb{P}_i(T_A > 0) + \mathbb{P}_i(T_A > 1) + \dots + \mathbb{P}_i(T_A > n - 1) = \sum_{k=0}^{n-1} \mathbb{P}_i(T_A > k)}
+
+\p{for all #{n}. So #{x_i \ge \sum_{k=0}^\infty \mathbb{P}_i(T_A > k) = \mathbb{E}_i[T_A] = k_i^A}.}
+}

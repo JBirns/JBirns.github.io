@@ -1,0 +1,11 @@
+\title{Injectivity of ring homomorphisms}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A ring homomorphism #{\phi : R \to S} is injective if and only if #{\ker(\phi) = \lbrace 0_R\rbrace }.}
+
+\proof{
+\p{#{\phi : (R, +) \to (S, +)} is also a group homomorphism.}
+}

@@ -1,0 +1,14 @@
+\title{Greatest common divisor and least common multiple}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{R} be an integral domain.}
+
+\ol{
+\li{#{d \in R} is a \em{greatest common divisor} of #{a_1, \dots, a_n \in R}, written #{d = \gcd(a_1, \dots, a_n)}, if #{d \mid a_i} for all #{i}, and if #{d' \mid a_i} for all #{i} then #{d' \mid d}.}
+\li{#{m \in R} is a \em{least common multiple} of #{a_1, \dots, a_n \in R}, written #{m = \operatorname{lcm}(a_1, \dots, a_n)}, if #{a_i \mid m} for all #{i}, and if #{a_i \mid m'} for all #{i} then #{m \mid m'}.}
+}
+
+\p{Both gcds and lcms (when they exist) are unique up to associates.}

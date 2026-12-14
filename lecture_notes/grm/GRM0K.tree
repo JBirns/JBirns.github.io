@@ -1,0 +1,7 @@
+\title{The exponential map}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{\phi : \mathbb{C} \to \mathbb{C}^\times = \lbrace z \in \mathbb{C} : z \ne 0\rbrace }, #{z \mapsto e^z}. Since #{e^{z + w} = e^z \cdot e^w}, this is a group homomorphism from #{(\mathbb{C}, +)} to #{(\mathbb{C}^\times, \times)}. We have #{\ker(\phi) = \lbrace z \in \mathbb{C} : e^z = 1\rbrace  = 2\pi i \mathbb{Z}} and #{\operatorname{Im}(\phi) = \mathbb{C}^\times} (by the existence of #{\log}). Therefore #{\mathbb{C} / 2\pi i \mathbb{Z} \cong \mathbb{C}^\times}.}

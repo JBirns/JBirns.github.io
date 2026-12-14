@@ -1,0 +1,7 @@
+\title{Facts, non-examinable, not proved in this course}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{PSL_n(\mathbb{Z}/p\mathbb{Z})} is simple for all #{n \ge 2} and #{p} prime, except when #{(n, p) = (2, 2)} or #{(2, 3)}. (These are examples of finite groups of Lie type.) The smallest non-abelian finite simple groups are #{A_5 \cong PSL_2(\mathbb{Z}/5\mathbb{Z})}, of order #{60}, and #{PSL_2(\mathbb{Z}/7\mathbb{Z}) \cong GL_3(\mathbb{Z}/2\mathbb{Z})}, of order #{168}.}

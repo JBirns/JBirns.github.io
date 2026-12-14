@@ -1,0 +1,11 @@
+\title{Finite subgroups of #{F^\times} are cyclic}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{F} be a field. Then any finite subgroup #{G \le (F^\times, \cdot)} is cyclic.}
+
+\proof{
+\p{#{G} is a finite abelian group. If #{G} is not cyclic, then by \ref{GRM21} (the structure theorem for finite abelian groups) there exists #{H \le G} such that #{H \cong C_{d_1} \times C_{d_1}} for some #{d_1 \ge 2}. But then the polynomial #{f(X) = X^{d_1} - 1 \in F[X]} has degree #{d_1} and at least #{d_1^2} roots, contradicting \ref{GRM37}.}
+}

@@ -1,0 +1,28 @@
+\title{Method of images}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider a point charge #{q} at position #{(0, 0, h)} in a half-space #{z > 0} bounded by an earthed conducting wall (#{\Phi = 0} on #{z = 0}). By the \em{method of images}, the solution in #{z > 0} is identical to that of a dipole, with image charge #{-q} at #{(0, 0, -h)}: the wall coincides with an equipotential of the dipole.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw (-3,0) -- (3,0) node[right] {$z = 0$};
+\fill (0,1.2) circle (0.05) node[right] {$+q$};
+\fill (0,-1.2) circle (0.05) node[right] {$-q$};
+\draw[<->] (-0.2,0) -- node[left] {$h$} (-0.2,1.2);
+\draw[<->] (-0.2,0) -- node[left] {$h$} (-0.2,-1.2);
+\draw (0,1.2) -- (1.2,0);
+\draw (0,0.03) -- node[below] {$r$} (1.2,0.03);
+\draw[->] (2.2,0.2) -- (2.2,0.9) node[above] {$z$};
+\end{tikzpicture}}
+
+\p{The induced surface charge density on the wall can be worked out from}
+
+##{\frac{\sigma}{\varepsilon_0} = \mathbf{n} \cdot \mathbf{E} = E_z = -\frac{qh}{4\pi\varepsilon_0 (r^2 + h^2)^{3/2}} \times 2,}
+
+\p{where #{r = \sqrt{x^2 + y^2}} and the factor #{2} comes from the image charge. The total induced surface charge is}
+
+##{\int_0^\infty \sigma \, 2\pi r \, \mathrm{d}r = -qh \int_0^\infty \frac{r \, \mathrm{d}r}{(r^2 + h^2)^{3/2}} = -q,}
+
+\p{equal to the image charge.}

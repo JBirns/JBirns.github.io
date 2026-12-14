@@ -1,0 +1,11 @@
+\title{Minimal polynomial of a matrix}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{A} be an #{n \times n} matrix over a field #{F}. Let #{I = \lbrace f \in F[X] : f(A) = 0\rbrace }. If #{f, g \in I} then #{(f - g)(A) = f(A) - g(A) = 0}, so #{f - g \in I}. If #{f \in F[X]} and #{g \in I} then #{(f \cdot g)(A) = f(A) \cdot g(A) = 0}, so #{fg \in I}. Thus #{I \trianglelefteq F[X]} is an ideal, and hence #{I = (f)} for some #{f \in F[X]} since #{F[X]} is a PID. We may assume #{f} is monic upon multiplying by a unit in #{F}. Then for #{g \in F[X]},}
+
+##{g(A) = 0 \iff g \in I \iff g \in (f) \iff f \mid g.}
+
+\p{Thus #{f} is the minimal polynomial of #{A}.}

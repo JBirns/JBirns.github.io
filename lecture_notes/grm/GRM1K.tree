@@ -1,0 +1,11 @@
+\title{Groups of order #{p^2} are abelian}
+\taxon{Corollary}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{|G| = p^2} then #{G} is abelian.}
+
+\proof{
+\p{By \ref{GRM1G}, #{|Z(G)| \ne 1}. If #{|Z(G)| = p}, then #{|G/Z(G)| = p}, so #{G/Z(G)} is cyclic and \ref{GRM1J} gives that #{G} is abelian, so #{Z(G) = G}, a contradiction. Hence #{|Z(G)| = p^2}, so #{Z(G) = G}, and we are done.}
+}

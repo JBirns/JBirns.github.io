@@ -1,0 +1,10 @@
+\title{Cyclic and finitely generated modules}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ul{
+\li{#{M} is \em{cyclic} if there exists #{m \in M} such that #{M = Rm}.}
+\li{#{M} is \em{finitely generated} if there exist #{m_1, \dots, m_n \in M} such that #{M = Rm_1 + \dots + Rm_n}.}
+}

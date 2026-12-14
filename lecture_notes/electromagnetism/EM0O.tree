@@ -1,0 +1,7 @@
+\title{Permanent magnets}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A bar magnet has north and south poles and a dipole moment. This comes from the superposition of aligned dipoles on the atomic scale. Atoms contain electrons, which are spinning charged particles with a magnetic dipole moment. A classical model of a particle is a spinning charged sphere, which is a current loop with a magnetic dipole moment proportional to its charge and spin. As far as we know, there are no magnetic charges (monopoles).}

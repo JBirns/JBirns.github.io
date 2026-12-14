@@ -1,0 +1,34 @@
+\title{Jump conditions at a surface charge}
+\taxon{Proposition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The discontinuity in #{\mathbf{E}} is given by}
+
+##{[\mathbf{n} \cdot \mathbf{E}] = \frac{\sigma}{\varepsilon_0}, \qquad (1)}
+
+\p{where #{\sigma} is the surface charge density and #{[X] = X_2 - X_1} denotes a discontinuity. The tangential components are continuous:}
+
+##{[\mathbf{n} \times \mathbf{E}] = 0. \qquad (2)}
+
+\p{(1) and (2) apply to any surface charge (even if curved and non-uniform).}
+
+\proof{
+\p{For (1), apply #{\int_S \mathbf{E} \cdot \mathrm{d}\mathbf{S} = \frac{Q}{\varepsilon_0}} to an infinitesimal pillbox of area #{A} and height #{h} straddling the surface, and let #{A \to 0}, #{h \to 0}.}
+
+\p{For (2), apply #{\oint_C \mathbf{E} \cdot \mathrm{d}\mathbf{r} = 0} (from (M3#{'}) and Stokes’ theorem) to a small rectangular loop #{C} of length #{L} and height #{h} straddling the surface, and let #{L, h \to 0}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[>=stealth, every node/.style={font=\small}]
+\draw (-3,0) .. controls (-1,0.6) and (1,0.6) .. (3,0.2);
+\draw[red] (-1.2,0.75) rectangle (-0.2,0.15);
+\node[red] at (-0.7,1) {$A$};
+\draw[red,->] (0.6,0.8) -- node[above] {$L$} (1.6,0.75);
+\draw[red,->] (1.6,0.75) -- (1.6,0.25);
+\draw[red,->] (1.6,0.25) -- (0.6,0.3);
+\draw[red,->] (0.6,0.3) -- (0.6,0.8);
+\node[red] at (2,0.5) {$h$};
+\draw[->] (2.4,0.3) -- (2.4,0.9) node[above] {$\mathbf{n}$};
+\node at (-2.5,-0.2) {$\sigma$};
+\end{tikzpicture}}
+}

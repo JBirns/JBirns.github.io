@@ -1,0 +1,7 @@
+\title{Uniqueness of invariant factors}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{After deleting those #{d_i} which are units, the module #{M} uniquely determines the #{d_i} (up to associates). Proof omitted.}

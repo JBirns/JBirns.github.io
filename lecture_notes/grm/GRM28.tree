@@ -1,0 +1,28 @@
+\title{Definitions and examples of rings}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\transclude{GRM29}
+
+\transclude{GRM2A}
+
+\transclude{GRM2B}
+
+\transclude{GRM2C}
+
+\transclude{GRM2D}
+
+\transclude{GRM2E}
+
+\p{The units in a ring #{R} form a group #{(R^\times, \cdot)} under multiplication, e.g. #{\mathbb{Z}^\times = \lbrace \pm 1\rbrace } and #{\mathbb{Q}^\times = \mathbb{Q} \setminus \lbrace 0\rbrace }.}
+
+\transclude{GRM2F}
+
+\transclude{GRM2G}
+
+\transclude{GRM2H}
+
+\transclude{GRM2I}
+
+\transclude{GRM2J}

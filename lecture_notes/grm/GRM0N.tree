@@ -1,0 +1,13 @@
+\title{Third isomorphism theorem}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{K \le H \le G} be normal subgroups of #{G}. Then}
+
+##{\frac{G/K}{H/K} \cong G/H.}
+
+\proof{
+\p{Let #{\phi : G/K \to G/H}, #{gK \mapsto gH}. If #{g_1 K = g_2 K} then #{g_2^{-1} g_1 \in K \le H}, so #{g_1 H = g_2 H}. Thus #{\phi} is well defined. Then #{\phi} is a surjective group homomorphism with kernel #{H/K}.}
+}

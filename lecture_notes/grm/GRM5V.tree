@@ -1,0 +1,7 @@
+\title{#{R^n} as a direct sum}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{R^n = R \oplus \dots \oplus R} (#{n} times).}

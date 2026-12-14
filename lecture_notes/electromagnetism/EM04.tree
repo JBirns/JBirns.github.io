@@ -1,0 +1,26 @@
+\title{Spherical symmetry}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Consider a spherically symmetric charge distribution #{\rho(r)} in spherical polar coordinates, with total charge #{Q} contained within an outer radius #{R}. To have spherical symmetry, the electric field should have the form #{\mathbf{E} = E(r) \mathbf{e}_r}; this will satisfy (M3#{'}) as required. To find #{E(r)} we apply Gauss’s law to a sphere of radius #{r}.}
+
+\tex{\usepackage{amsmath,amssymb}\usepackage{tikz}\usetikzlibrary{patterns,calc}}{\begin{tikzpicture}[every node/.style={font=\small}]
+\draw[red, thick] (0,0) circle (1.8) node[above left, shift={(-1.1,1.3)}] {$S$};
+\draw[blue, thick] (0,0) circle (0.9);
+\fill[red] (0,0) circle (0.04);
+\node[blue] at (-0.35,0.3) {$Q$};
+\draw[blue] (0,0) -- node[below] {$R$} (0.9,0);
+\draw[red] (0,0) -- node[above left] {$r$} (1.27,1.27);
+\end{tikzpicture}}
+
+\p{If #{r > R}, then}
+
+##{\int_S \mathbf{E} \cdot \mathrm{d}\mathbf{S} = E(r) \int_S \mathbf{e}_r \cdot \mathrm{d}\mathbf{S} = E(r) \int_S \mathrm{d}S = E(r) \, 4\pi r^2 = \frac{Q}{\varepsilon_0}.}
+
+\p{Thus}
+
+##{\mathbf{E} = \frac{Q}{4\pi\varepsilon_0 r^2} \mathbf{e}_r.}
+
+\p{So the external electric field of a spherically symmetric body depends only on the total charge.}

@@ -1,0 +1,11 @@
+\title{Lecture Notes}
+\date{2026-11-24}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{These notes are based on lectures I have attended and are not endorsed by the lecturers. Any changes, and in particular, all errors, are almost surely mine. Generative AI was \em{not} used to write any of the content, but was used to translate pieces of #{\TeX} which my naïve conversion script could not handle into Forester markup.}
+
+\p{The notes are complete to the extent that they contain everything I copied off a blackboard. They are incomplete inasmuch as I intend to go through them and add what [[EGR0]] calls "storytelling"; in this case that amounts to expository discussion and motivation interspersing the onslaught of results.}
+
+\p{[My notes are here](NOTE).}

@@ -1,0 +1,11 @@
+\title{Magnetic dipole moment}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{The \em{magnetic dipole moment}}
+
+##{\mathbf{m} = \frac12 \int_V \mathbf{x} \times \mathbf{J} \, \mathrm{d}^3\mathbf{x}, \qquad \text{i.e.} \quad m_i = \frac12 \varepsilon_{ijk} \int_V x_j J_k \, \mathrm{d}^3\mathbf{x},}
+
+\p{is a vector related to the antisymmetric matrix by #{\int_V x_i J_j \, \mathrm{d}^3\mathbf{x} = \varepsilon_{ijk} m_k}.}

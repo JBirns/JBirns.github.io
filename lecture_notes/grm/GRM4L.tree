@@ -1,0 +1,36 @@
+\title{Algebraic integers}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Recall #{\mathbb{Z}[i] = \lbrace a + bi : a, b \in \mathbb{Z}\rbrace  \le \mathbb{C}}, the ring of Gaussian integers, with norm #{N : \mathbb{Z}[i] \to \mathbb{Z}_{\ge 0}}, #{a + bi \mapsto a^2 + b^2}. Since #{N(z_1 z_2) = N(z_1) N(z_2)}, #{N} is a Euclidean function. Thus #{\mathbb{Z}[i]} is a ED, hence a PID and a UFD, and so primes #{=} irreducibles in #{\mathbb{Z}[i]}. The units in #{\mathbb{Z}[i]} are #{\pm 1, \pm i}.}
+
+\transclude{GRM4M}
+
+\transclude{GRM4N}
+
+\transclude{GRM4O}
+
+\transclude{GRM4P}
+
+\transclude{GRM4Q}
+
+\transclude{GRM4R}
+
+\transclude{GRM4S}
+
+\transclude{GRM4T}
+
+\p{Let #{\alpha} be an algebraic number and let #{\phi : \mathbb{Q}[X] \to \mathbb{C}}, #{g(X) \mapsto g(\alpha)}, so #{\operatorname{Im}(\phi) = \mathbb{Q}[\alpha]}. Since #{\mathbb{Q}[X]} is a PID, #{\ker(\phi) = (f)} for some #{f \in \mathbb{Q}[X]}. Then #{f \ne 0} since #{\alpha} is an algebraic number. Upon multiplying #{f} by a unit, we may assume #{f} is monic.}
+
+\transclude{GRM4U}
+
+\p{By the first isomorphism theorem, #{\mathbb{Q}[X]/(f) \cong \mathbb{Q}[\alpha] \le \mathbb{C}}. Thus #{\mathbb{Q}[\alpha]} is an integral domain, so #{(f)} is prime and #{f} is irreducible in #{\mathbb{Q}[X]} (and so #{\mathbb{Q}[\alpha]} is a field).}
+
+\transclude{GRM4V}
+
+\p{Let #{\alpha \in \mathbb{C}} be an algebraic integer. Applying the first isomorphism theorem to #{\theta} gives #{\mathbb{Z}[X]/(f) \cong \mathbb{Z}[\alpha]}.}
+
+\transclude{GRM4W}
+
+\transclude{GRM4X}

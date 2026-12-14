@@ -1,0 +1,7 @@
+\title{Principal ideal domain}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{An integral domain #{R} is a \em{principal ideal domain} (PID) if every ideal #{I \trianglelefteq R} is principal, i.e. #{I = (r)} for some #{r \in R}.}

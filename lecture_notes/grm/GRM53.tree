@@ -1,0 +1,15 @@
+\title{Varieties are cut out by finitely many polynomials}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{R = \mathbb{C}[X_1, \dots, X_n]}. Let #{V \subseteq \mathbb{C}^n} be a subset of the form}
+
+##{V = \lbrace (a_1, \dots, a_n) : f(a_1, \dots, a_n) = 0 \; \forall f \in \mathcal{F}\rbrace ,}
+
+\p{where #{\mathcal{F} \subseteq R} is a possibly infinite set of polynomials. Let #{I = \bigl\lbrace \sum_{i=1}^m \lambda_i f_i : m \in \mathbb{N}, \lambda_i \in R, f_i \in \mathcal{F}\bigr\rbrace }. Then #{I \trianglelefteq R}, so #{I = (g_1, \dots, g_r)} with #{g_i \in I}, since #{R} is Noetherian. Thus}
+
+##{V = \lbrace (a_1, \dots, a_n) : g_i(a_1, \dots, a_n) = 0, \; i = 1, \dots, r\rbrace ,}
+
+\p{i.e. #{V} is defined by finitely many polynomials.}

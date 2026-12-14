@@ -1,0 +1,7 @@
+\title{Counterexample}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A submodule of a finitely generated module need not be finitely generated. Let #{R} be a non-Noetherian ring and #{I \trianglelefteq R} a non-finitely generated ideal. Then #{R} is a finitely generated #{R}-module and #{I} is a submodule which is not finitely generated.}

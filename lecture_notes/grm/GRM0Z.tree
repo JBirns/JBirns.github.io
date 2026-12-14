@@ -1,0 +1,7 @@
+\title{Order of the symmetry group of a cube}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{G} be the group of all symmetries of a cube, and #{X} the set of vertices. For #{x \in X}, #{|\operatorname{orb}_G(x)| = 8} and #{|G_x| = 6}, so #{|G| = 48}.}

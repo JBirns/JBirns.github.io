@@ -1,0 +1,13 @@
+\title{Cyclic modules}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{#{M} is cyclic if and only if #{M \cong R/I} for some #{I \trianglelefteq R}.}
+
+\proof{
+\p{(#{\Rightarrow}) Suppose #{M = Rm}. Then there is a surjective #{R}-module homomorphism #{R \to M}, #{r \mapsto rm}. Its kernel is an #{R}-submodule of #{R}, i.e. an ideal #{I}. The first isomorphism theorem gives #{R/I \cong M}.}
+
+\p{(#{\Leftarrow}) #{R/I} is generated as an #{R}-module by #{1_R + I}.}
+}

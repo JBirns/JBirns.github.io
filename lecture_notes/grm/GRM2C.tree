@@ -1,0 +1,15 @@
+\title{Examples of rings}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{\mathbb{Z} \le \mathbb{Q} \le \mathbb{R} \le \mathbb{C}}.}
+\li{#{\mathbb{Z}[i] := \lbrace a + bi : a, b \in \mathbb{Z}\rbrace  \le \mathbb{C}}, the \em{ring of Gaussian integers}.}
+\li{#{\mathbb{Q}(\sqrt2) = \lbrace a + b\sqrt2 : a, b \in \mathbb{Q}\rbrace  \le \mathbb{R}}.}
+\li{#{\mathbb{Z}/n\mathbb{Z}}, the integers mod #{n}.}
+\li{\p{If #{R, S} are rings, the product #{R \times S} is a ring via}
+##{(r_1, s_1) + (r_2, s_2) = (r_1 + r_2, s_1 + s_2), \qquad (r_1, s_1) \cdot (r_2, s_2) = (r_1 r_2, s_1 s_2),}
+\p{with #{0_{R \times S} = (0_R, 0_S)} and #{1_{R \times S} = (1_R, 1_S)}. (N.B. #{R \times \lbrace 0\rbrace } is not a subring of #{R \times S}.)}}
+}

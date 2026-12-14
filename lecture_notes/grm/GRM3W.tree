@@ -1,0 +1,7 @@
+\title{Units in a Euclidean domain}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{We only used property (2) here. Property (1) allows us to describe the units in #{R} as #{R^\times = \lbrace u \in R \setminus \lbrace 0\rbrace  : \phi(u) = \phi(1)\rbrace }.}

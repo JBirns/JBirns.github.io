@@ -1,0 +1,13 @@
+\title{General constructions}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{For any ring #{R}, #{R^n} is an #{R}-module via #{r \cdot (r_1, \dots, r_n) = (rr_1, \dots, rr_n)}. In particular, taking #{n = 1}, #{R} is an #{R}-module.}
+\li{If #{I \trianglelefteq R}, then #{I} is an #{R}-module (restrict the usual multiplication on #{R}), and #{R/I} is an #{R}-module via #{r \cdot (s + I) = rs + I}.}
+\li{\p{If #{\phi : R \to S} is a ring homomorphism, then any #{S}-module #{M} may be regarded as an #{R}-module via}
+##{R \times M \to M, \quad (r, m) \mapsto \phi(r) \cdot m.}
+\p{In particular, if #{R \le S} then any #{S}-module may be viewed as an #{R}-module.}}
+}

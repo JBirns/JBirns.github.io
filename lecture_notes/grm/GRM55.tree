@@ -1,0 +1,10 @@
+\title{Examples of Noetherian rings}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\ol{
+\li{#{\mathbb{Z}[i] \cong \mathbb{Z}[X]/(X^2 + 1)} is Noetherian.}
+\li{#{R[X]} Noetherian #{\implies} #{R[X]/(X) \cong R} is Noetherian.}
+}

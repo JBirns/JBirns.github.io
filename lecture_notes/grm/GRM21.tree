@@ -1,0 +1,7 @@
+\title{Invariant factor decomposition of finite abelian groups}
+\taxon{Theorem}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{G} be a finite abelian group. Then #{G \cong C_{d_1} \times \dots \times C_{d_t}} for some #{d_1 \mid d_2 \mid d_3 \mid \dots \mid d_t}.}

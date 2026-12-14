@@ -1,0 +1,23 @@
+\title{#{PSL_2(\mathbb{Z}/5\mathbb{Z})} embeds in #{A_6}}
+\taxon{Example}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{Let #{G = PSL_2(\mathbb{Z}/5\mathbb{Z})}. Then #{|G| = \frac{4 \cdot 5 \cdot 6}{2} = 60 = 2^2 \cdot 3 \cdot 5}. Let #{G} act on #{\mathbb{Z}/5\mathbb{Z} \cup \lbrace \infty\rbrace } via #{\begin{pmatrix} a & b \\ c & d \end{pmatrix} : z \mapsto \frac{az+b}{cz+d}}. By \ref{GRM1T} the permutation representation #{\phi : G \to \operatorname{Sym}(\lbrace 0, 1, \dots, 4, \infty\rbrace ) \cong S_6} is injective.}
+
+\p{\em{Claim:} #{\operatorname{Im}(\phi) \le A_6}, i.e. #{\psi : G \xrightarrow{\phi} S_6 \xrightarrow{\operatorname{sgn}} \lbrace \pm 1\rbrace } is trivial.}
+
+\p{Let #{h \in G} have order #{d}. Write #{d = 2^n m} with #{m} odd. Then #{h^m} has order #{2^n}. If #{\psi(h^m) = 1} then #{\psi(h)^m = 1}, so #{\psi(h) = 1} (as #{m} is odd). So it suffices to show #{\psi(g) = 1} for all #{g \in G} with order a power of #{2}. By \ref{GRM1P}, every such #{g} belongs to a Sylow #{2}-subgroup. Therefore it suffices to check #{\psi(H) = 1} for #{H} a Sylow #{2}-subgroup (since #{\ker(\psi) \trianglelefteq G} and all Sylow #{2}-subgroups are conjugate).}
+
+\p{Take}
+
+##{H = \left\langle \begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix} \lbrace \pm I\rbrace , \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} \lbrace \pm I\rbrace  \right\rangle \le G = \frac{SL_2(\mathbb{Z}/5\mathbb{Z})}{\lbrace \pm I\rbrace }.}
+
+\p{We compute}
+
+##{\phi\begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix} = (1\,4)(2\,3) \quad (z \mapsto -z), \qquad \phi\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} = (0\,\infty)(1\,4) \quad (z \mapsto -1/z),}
+
+\p{both of which are even. Therefore #{\psi(H) = 1}. This proves the claim.}
+
+\p{See Example Sheet 1, Question 14: if #{G \le A_6} and #{|G| = 60} then #{G \cong A_5}.}

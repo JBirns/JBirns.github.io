@@ -1,0 +1,7 @@
+\title{Return times}
+\taxon{Definition}
+\date{2022-10-01}
+\author{JB00}
+\import{macros}
+
+\p{Let #{T_i^{(0)} = 0} and for #{k \ge 1}, #{T_i^{(k)} = \inf\lbrace n > T_i^{(k-1)} : X_n = i\rbrace }, the \em{#{k}th return time} to #{i}. In particular #{T_i^{(1)} = \inf\lbrace n \ge 1 : X_n = i\rbrace } is the first return time to #{i}. Let #{f_i = \mathbb{P}_i(T_i^{(1)} < \infty)}.}

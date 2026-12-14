@@ -1,0 +1,11 @@
+\title{Primes are irreducible}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{r \in R} is prime, then it is irreducible.}
+
+\proof{
+\p{Since #{r} is prime, #{r \ne 0} and #{r \notin R^\times}. Suppose #{r = ab}. Then #{r \mid ab} so #{r \mid a} or #{r \mid b}. Without loss of generality #{r \mid a}, so #{a = rc} for some #{c \in R}. Then #{r = ab = rcb}, so #{r(1 - bc) = 0}, so #{bc = 1} since #{R} is an integral domain and #{r \ne 0}, i.e. #{b} is a unit.}
+}

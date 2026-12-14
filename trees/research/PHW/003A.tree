@@ -1,0 +1,9 @@
+\title{All Finite Groups Admit Palindromic Hamiltonian Walks}
+\date{2026-12-13}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{
+  Write here. Inline maths: #{x^2}, display maths: ##{\int_0^1 x\,dx = \frac{1}{2}}
+}

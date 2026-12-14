@@ -1,0 +1,15 @@
+\title{Ring}
+\taxon{Definition}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A \em{ring} is a triple #{(R, +, \cdot)} consisting of a set #{R} and two binary operations #{+ : R \times R \to R} and #{\cdot : R \times R \to R} satisfying:}
+
+\ol{
+\li{#{(R, +)} is an abelian group with identity #{0} (#{= 0_R});}
+\li{multiplication is associative and has an identity, i.e. #{x \cdot (y \cdot z) = (x \cdot y) \cdot z} for all #{x, y, z \in R}, and there exists #{1 \in R} (#{= 1_R}) such that #{x \cdot 1 = 1 \cdot x = x} for all #{x \in R};}
+\li{the distributive laws: #{x \cdot (y + z) = x \cdot y + x \cdot z} and #{(x + y) \cdot z = x \cdot z + y \cdot z} for all #{x, y, z \in R}.}
+}
+
+\p{We say #{R} is a \em{commutative ring} if #{x \cdot y = y \cdot x} for all #{x, y \in R}. In this course, we only consider commutative rings.}

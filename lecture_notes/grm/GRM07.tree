@@ -1,0 +1,7 @@
+\title{Subgroup criterion}
+\taxon{Remark}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{A nonempty subset #{H} of #{G} is a subgroup if and only if #{a, b \in H \implies a \cdot b^{-1} \in H}.}

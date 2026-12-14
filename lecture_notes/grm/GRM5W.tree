@@ -1,0 +1,17 @@
+\title{Quotients of direct sums}
+\taxon{Lemma}
+\date{2023-01-15}
+\author{JB00}
+\import{macros}
+
+\p{If #{M = \bigoplus_{i=1}^n M_i} and #{N_i \le M_i} for all #{i}, then setting #{N = \bigoplus_{i=1}^n N_i \le M}, we have}
+
+##{\frac MN \cong \bigoplus_{i=1}^n \frac{M_i}{N_i}.}
+
+\proof{
+\p{\em{Proof (sketch).} Apply the first isomorphism theorem to the surjective #{R}-module homomorphism}
+
+##{M \to \bigoplus_{i=1}^n M_i/N_i, \quad (m_1, \dots, m_n) \mapsto (m_1 + N_1, \dots, m_n + N_n),}
+
+\p{which has kernel #{N = \bigoplus_{i=1}^n N_i}.}
+}
