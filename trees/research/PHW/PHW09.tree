@@ -1,0 +1,37 @@
+\title{Palindromic Transversal Criteria}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{We have already mentioned that we wish to find criteria that make the existence of palindromic colour sequences immediate. The idea to do this is as follows:}
+
+\p{In an associated orbit graph of an action #{G/H}, the edges correspond to the elements of the corresponding orbital. A Hamilton path in this graph provides an ordered set of #{[G:H]-1} directed edges and a directed edge #{(xH,yH)} can be given a colour #{\kappa(xH,yH)}. Note now that since all the edges belong to the same orbital, then the coset-pair colours must all be equal! Thus a Hamilton path in such a graph creates an ordering of the cosets of #{G/H} such that the coset-pair colour sequence is constant, and therefore (trivially) palindromic.}
+
+\p{Given a group #{G}, this motivates us to find actions that have an orbit whose associated orbit graph has a Hamilton path which can be easily deduced from sufficient conditions for Hamiltonicity.}
+
+\p{We now construct our first criterion, from which two others follow and a third is inspired. First we require a classical corollary of Dirac's Theorem in graph theory.}
+
+\transclude{PHW1L}
+
+\transclude{PHW1M}
+
+\transclude{PHW1N}
+
+\transclude{PHW1O}
+
+\transclude{PHW1P}
+
+\p{The permutation ranks of minimal actions of the finite simple groups are known. It turns out that for the smallest possible ranks (2 and 3) we can automatically reach the conditions required to apply the [Dense Orbital Criterion](PHW1M). This leads us to provide two new criteria.}
+
+\transclude{PHW1Q}
+
+\transclude{PHW1R}
+
+\p{As mentioned at the end of [[PHW07]], the Dirac-type criteria (which are the 3 above) eliminate all but 7 groups. To our knowledge, the remaining groups do not have an action with an orbit of length #{\ge\frac{n-1}{2}}, and thus we look for another way to find a Hamilton path in an orbit graph. The way we do this is by using [Jackson's Theorem](003E), which makes the degree bound weaker by strengthening graph requirements. In our case this translates to working with stricter action requirements, in particular we require our action to be primitive. For completeness we define a primitive action:}
+
+\transclude{PHW1S}
+
+\transclude{PHW1T}
+
+\transclude{PHW1U}

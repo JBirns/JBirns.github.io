@@ -1,0 +1,29 @@
+\title{Paired extension}
+\taxon{Lemma}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{Let #{xH,uH,vH,yH\in G/H}. Suppose that #{\kappa(xH,uH)=\kappa(vH,yH)}, then there exists some #{a\in G} such that
+##{ua^{-1}H=xH,\qquad vaH=yH}
+That is, colour preservation means we can move outwards from the centre with a symmetric choice of representatives in a palindromic transversal.}
+
+\proof{
+  \p{Let #{\kappa(xH,uH)=\kappa(vH,yH)=HjH}. Since #{\kappa(xH,uH)=Hx^{-1}uH=HjH} we have
+  ##{\begin{align*}
+    x^{-1}u&=h_1jh_2\text{ for some } h_1,h_2\in H\\
+    x&=uh_2^{-1}j^{-1}h_1^{-1}\\
+    \implies xH&=uh_2^{-1}j^{-1}H
+  \end{align*}}
+  Similarly, there is some #{h_3,h_4\in H} such that
+  ##{\begin{align*}
+    v^{-1}y&=h_3jh_4\\
+    \implies yH&=vh_3jH
+  \end{align*}}
+  Thus, choosing #{a=h_3jh_2} we have that
+  ##{ua^{-1}H=uh_2^{-1}j^{-1}h_3^{-1}H=uh_2^{-1}j^{-1}H=xH}
+  and
+  ##{vaH=vh_3jh_2H=vh_3jH=yH}
+  as required.}
+}

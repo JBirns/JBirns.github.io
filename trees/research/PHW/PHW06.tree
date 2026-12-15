@@ -1,0 +1,17 @@
+\title{Main Tools}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{There are many possible methods for finding palindromic Hamiltonian walks (or necessitating their existence), and the ones we document in this paper are by no means exhaustive. We have already mentioned above (when discussing soluble factorisation) that we will not show all of these in our main proof of [Theorem A](PHW12), and indeed we document some [independent methods](PHW0C) later. In the main body of this work, we choose an approach to attack the finite simple groups of Lie type and the sporadic groups under a single unifying framework and eliminate them as minimal counterexamples by applying the fact that a [minimal counterexample has no palindromic transversal](PHW18).}
+
+\p{To do this we create four criteria and use one computer-assisted proof. The four criteria deal with all but one group. The single remaining group — the Janko group #{J_3} — we eliminate with a computer search having identical motivation to the criteria we will use.}
+
+\transclude{PHW07}
+
+\transclude{PHW08}
+
+\transclude{PHW09}
+
+\p{Having constructed the necessary tools, we now [prove the main theorem](PHW0A).}

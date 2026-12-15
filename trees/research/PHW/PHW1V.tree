@@ -1,0 +1,22 @@
+\title{Stronger form of the main theorem}
+\taxon{Theorem A′}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{A non-trivial finite group #{G} is not a cyclic group of prime order #{\iff} #{G} has a non-trivial subgroup #{H<G} such that #{G/H} admits a palindromic transversal.}
+
+\p{Moreover, every finite group admits a palindromic Hamiltonian walk.}
+
+\proof{
+  \p{We will prove both parts of the result simultaneously by the well-ordering principle.}
+
+  \p{#{(\impliedby)} If #{G} is a cyclic group of prime order then it has no non-trivial subgroups, and by the result for [cyclic groups](PHW19) it has a palindromic Hamiltonian walk.}
+
+  \p{#{(\implies)} For the converse, suppose #{G} is not a cyclic group of prime order and that it does not admit a palindromic Hamiltonian walk. We may assume #{|G|} is minimal and thus [it has no proper subgroup admitting a palindromic transversal](PHW18).}
+
+  \p{Similar to the proof that [a minimal counterexample is simple](PHW17), #{G} must be simple. Indeed, if #{G} is not simple then it has a non-trivial normal subgroup #{N} and by minimality, #{G/N} has a palindromic Hamiltonian walk (just as in the proof that [a minimal counterexample is simple](PHW17) — and so #{G} also has a palindromic Hamiltonian walk). But a palindromic Hamiltonian walk on #{G/N} is also a palindromic transversal on #{G/N} ⨳.}
+
+  \p{Now we use CFSG. If #{G} is cyclic and not of prime order then it is not simple. If #{G\cong\mathfrak A_n} then the construction for [alternating groups](PHW1C) gives a palindromic transversal of #{\mathfrak A_n/\mathfrak A_{n-1}} (and thus a palindromic Hamiltonian walk). The table for [Lie type groups](PHW0J) and the table for [sporadic groups](PHW0K) record the exclusion of the finite groups of Lie type and the sporadic groups as minimal counterexamples. Thus no such group #{G} exists.}
+}

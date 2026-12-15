@@ -1,0 +1,14 @@
+\title{AI Disclosure}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{OpenAI's model ChatGPT Sol 5.6 was used in this work in the following specific ways:}
+\ul{
+  \li{To discuss the "start in the centre of the path and work outwards" idea discussed in the opening of [[PHW08]], which later developed into the four criteria schematic used in the main body of the work, as well as some of the independent methods discussed in [[PHW0C]].}
+  \li{To perform an initial literature search for actions to be used in the appendices [[PHW0H]] and [[PHW0I]], however this was full of errors and hallucinations. Consequently, most of the sourcing and referencing was redone manually.}
+  \li{To draft the GAP code to construct the desired orbit graph of the primitive action of #{J_3/L_2(16).2} and to find a Hamilton path on it in [[PHW0B]].}
+}
+\p{Anthropic's model Claude Opus 5.5 was used to check for errors and typos. This included finding literature for group actions in [[PHW20]] and [[PHW2E]].}
+\p{None of the writing of this paper was done by AI.}

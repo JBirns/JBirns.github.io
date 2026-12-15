@@ -1,0 +1,12 @@
+\title{Dense Orbital Criterion}
+\taxon{Theorem}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{Let #{G} act faithfully and transitively on #{G/H} by left multiplication and let #{n=[G:H]}. Suppose a self-paired orbit has an associated (regular) graph with degree #{d\ge \frac{n-1}{2}}. Then #{G/H} admits a palindromic transversal.}
+
+\proof{
+  \p{Let the orbit graph in question be #{\Gamma}. Since the orbit is self-paired, the graph is undirected. Then by the assumption on degree and the [Dirac path lemma](PHW1L), #{\Gamma} has a Hamilton path. Every vertex of the path is a distinct coset and each edge of that path corresponds to a transition with the same coset-pair colour, so [the colour sequence criterion](PHW1J) gives a palindromic transversal.}
+}

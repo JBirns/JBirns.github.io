@@ -1,0 +1,11 @@
+\title{Use of Previously Shown Methods}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{For completeness, we first note that the alternating groups have a natural 2-transitive action on #{[n]} and so the [Rank 2 Criterion](PHW1Q) could exclude them, but when easy to construct, an explicit construction is preferable and so we provided one.}
+
+\p{In addition, the majority of the actions that were used to apply the [Dense Orbital Criterion](PHW1M) were in fact primitive, and so the [Primitive Action Criterion](PHW1U) could be used instead. However, given that a weaker condition sufficed, we chose to use it.}
+
+\p{Now we provide new solution methods.}

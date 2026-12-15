@@ -1,0 +1,30 @@
+\title{Summary of sporadic group exclusions}
+\taxon{Table}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\<html:table>{
+  \<html:tr>{\<html:th>{Sporadic Group}\<html:th>{Exclusion Method}\<html:th>{Result Location}}
+  \<html:tr>{\<html:th>[colspan]{3}{Mathieu Groups}}
+  \<html:tr>{\<html:td>{#{M_{11},M_{12},M_{22},M_{23},M_{24}}}\<html:td>{[Rank 2 Criterion](PHW1Q)}\<html:td>{[[PHW30]]}}
+  \<html:tr>{\<html:th>[colspan]{3}{Leech Lattice Groups}}
+  \<html:tr>{\<html:td>{#{HS,Co_3}}\<html:td>{[Rank 2 Criterion](PHW1Q)}\<html:td>{[[PHW32]]}}
+  \<html:tr>{\<html:td>{#{J_2,McL,Suz,Co_2}}\<html:td>{[Rank 3 Criterion](PHW1R)}\<html:td>{[[PHW33]]}}
+  \<html:tr>{\<html:td>{#{Co_1}}\<html:td>{[Primitive Action Criterion](PHW1U)}\<html:td>{[[PHW34]]}}
+  \<html:tr>{\<html:th>[colspan]{3}{Monster Sections}}
+  \<html:tr>{\<html:td>{#{He}}\<html:td>{[Dense Orbital Criterion](PHW1M)}\<html:td>{[[PHW36]]}}
+  \<html:tr>{\<html:td>{#{HN}}\<html:td>{[Primitive Action Criterion](PHW1U)}\<html:td>{[[PHW37]]}}
+  \<html:tr>{\<html:td>{#{Th}}\<html:td>{[Dense Orbital Criterion](PHW1M)}\<html:td>{[[PHW38]]}}
+  \<html:tr>{\<html:td>{#{Fi_{22},Fi_{23},Fi_{24}'}}\<html:td>{[Rank 3 Criterion](PHW1R)}\<html:td>{[[PHW39]]}}
+  \<html:tr>{\<html:td>{#{B}}\<html:td>{[Dense Orbital Criterion](PHW1M)}\<html:td>{[[PHW3A]]}}
+  \<html:tr>{\<html:td>{#{M}}\<html:td>{[Dense Orbital Criterion](PHW1M)}\<html:td>{[[PHW3B]]}}
+  \<html:tr>{\<html:th>[colspan]{3}{Pariahs}}
+  \<html:tr>{\<html:td>{#{J_1}}\<html:td>{[Primitive Action Criterion](PHW1U)}\<html:td>{[[PHW3D]]}}
+  \<html:tr>{\<html:td>{#{O'N}}\<html:td>{[Primitive Action Criterion](PHW1U)}\<html:td>{[[PHW3E]]}}
+  \<html:tr>{\<html:td>{#{Ru}}\<html:td>{[Rank 3 Criterion](PHW1R)}\<html:td>{[[PHW3F]]}}
+  \<html:tr>{\<html:td>{#{J_4}}\<html:td>{[Primitive Action Criterion](PHW1U)}\<html:td>{[[PHW3G]]}}
+  \<html:tr>{\<html:td>{#{Ly}}\<html:td>{[Dense Orbital Criterion](PHW1M)}\<html:td>{[[PHW3H]]}}
+  \<html:tr>{\<html:td>{#{J_3}}\<html:td>{Explicit computation}\<html:td>{[[PHW0B]]}}
+}

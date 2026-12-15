@@ -1,0 +1,14 @@
+\title{Orbitals}
+\taxon{Definition}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{Let #{G} act on a set #{\Omega} and #{x} be a point of #{\Omega}.}
+\ol{
+  \li{The \em{point stabiliser} is the group #{G_x:= \lbrace y\in G\mid y(x)=x\rbrace}.}
+  \li{The orbits of #{G} on #{\Omega\times\Omega} are called \em{orbitals}.}
+  \li{The \em{transpose} of an orbital #{\omega}, written #{\omega^T:= \lbrace (y,x):(x,y)\in \omega\rbrace}.}
+  \li{If an orbital #{\omega} satisfies #{\omega=\omega^T} we say that it is \em{symmetric}.}
+}

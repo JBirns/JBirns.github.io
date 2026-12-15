@@ -1,0 +1,18 @@
+\title{Rank 3 Criterion}
+\taxon{Proposition}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{Let #{G} be a nonabelian finite simple group which acts faithfully and transitively on #{G/H} for some subgroup #{H}. Suppose that the permutation rank of the action is 3, then #{G/H} admits a palindromic transversal.}
+
+\proof{
+  \p{Let #{\Omega=G/H} and #{|\Omega|=n}. If the action has rank 3, then there are 2 non-trivial orbitals. If their sizes are different then they are both necessarily symmetric and so the corresponding orbits are self-paired. Let their orbit lengths be #{d_1,d_2}. Since #{d_1+d_2+1=n} and #{d_1\neq d_2}, one of them satisfies #{d>\frac{n-1}{2}} and we may apply the [strict Dense Orbital Criterion](PHW1O).}
+
+  \p{Otherwise the two non-trivial orbitals are #{O_1,O_2} and their associated orbits have the same size. We show that these orbitals are symmetric.}
+
+  \p{Suppose not, then #{O_1^T=O_2} and so #{G} is 2-homogeneous (transitive on the unordered 2-sets). Since #{G} is nonabelian simple, it must be even order by the [Feit–Thompson Theorem](003G). By Cauchy's Theorem it contains an involution #{t}. By faithfulness of the action this involution is a non-trivial permutation and so interchanges some pair of points. But then by transitivity, conjugates of #{t} interchange every pair of points. Hence the action is in fact 2-transitive since we can swap any pair for another by 2-homogeneity and then reorder the pair with a conjugate of #{t} if needed. Consequently the action has rank 2 ⨳.}
+
+  \p{Therefore these orbitals are symmetric. Choosing either one gives an orbit graph of degree #{|O_i|=\frac{n-1}{2}} and so we are done by the [Dense Orbital Criterion](PHW1M).}
+}

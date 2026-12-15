@@ -1,0 +1,11 @@
+\title{Coset-pair colour}
+\taxon{Definition}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{For left cosets #{xH, yH\in G/H} define
+##{\kappa(xH,yH):= Hx^{-1}yH}
+This forms a double coset, which we use as a colour for an ordered pair of cosets. The choice of representatives have no effect on the colouring.}
+\p{Note that #{\kappa(yH,xH)=\kappa(xH,yH)^{-1}}.}

@@ -1,0 +1,23 @@
+\title{Method Motivation}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{Let us begin our discussion on motivation by defining our terms and conventions for some standard algebra. We follow the conventions of [Godsil and Royle](003D).}
+
+\transclude{PHW1D}
+
+\p{Recall the classical result (see [Godsil–Royle, Lemma 2.4.1](003D)):}
+
+\transclude{PHW1E}
+
+\transclude{PHW1F}
+
+\p{In his [reduction of the Hall–Paige Theorem](003C) (the then Hall–Paige Conjecture), Wilcox turned to working with a very coarse structure: the double coset, #{H\backslash G/H}. It turns out that this structure is also useful to us in finding palindromic transversals due to the following:}
+
+\transclude{PHW1G}
+
+\p{The framework we design focuses on choosing graphs associated with a given group which imply the existence of a palindromic transversal when a Hamilton path is present. To that end, we will employ classical results from graph theory to give sufficient conditions for Hamiltonicity of a graph.}
+
+\p{Using criteria centred on [Dirac's Theorem](003F), this approach eliminates all but 7 groups in the set of Lie type groups and sporadic groups. 6 of the 7 remaining groups are eliminated via a criterion using [Jackson's Theorem](003E). The last group is eliminated by finding such a Hamilton path computationally.}

@@ -1,0 +1,39 @@
+\title{All Finite Groups Admit Palindromic Hamiltonian Walks}
+\date{2026-12-13}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{\strong{Abstract.} We introduce to the literature the notion of a palindromic Hamiltonian walk from an open problem of Peter Kagey. We find the uncommon occurrence of a non-trivial positive result for all finite groups: that all finite groups admit a palindromic Hamiltonian walk.}
+
+\p{We consider a problem from Peter Kagey's [open problem collection](0044).}
+
+\transclude{PHW10}
+
+\p{The problem posed is}
+
+\transclude{PHW11}
+
+\p{We provide the affirmative answer}
+
+\scope{\put\transclude/numbered{false}
+\transclude{PHW12}}
+
+\p{The main work is structured in these chapters:
+\ol{
+    \li{[[PHW01]]}
+    \li{[[PHW04]]}
+    \li{[[PHW05]]}
+    \li{[[PHW06]]}
+    \li{[[PHW0A]]}
+    \li{[[PHW0C]]}
+}
+}
+
+\p{In the proof of [Theorem A](PHW12), for completeness we include some small example proofs of application of our tools developed above for each case of the classification of finite simple groups. These are detailed in the appendices [[PHW0H]] and [[PHW0I]].}
+
+\transclude{PHW02}
+
+\scope{\put\transclude/expanded{false}
+\transclude{PHW03}
+\transclude{PHW0G}}

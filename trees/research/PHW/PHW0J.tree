@@ -1,0 +1,38 @@
+\title{Summary of simple non-sporadic group exclusions}
+\taxon{Table}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\<html:table>{
+  \<html:tr>{\<html:th>{Group}\<html:th>{Exclusion Method}\<html:th>{Result Location}}
+  \<html:tr>{\<html:th>[colspan]{3}{\strong{Cyclic Groups}}}
+  \<html:tr>{\<html:td>{#{C_p}, #{p} prime}\<html:td>{Explicit Construction}\<html:td>{[[PHW19]]}}
+  \<html:tr>{\<html:th>[colspan]{3}{\strong{Alternating Groups}}}
+  \<html:tr>{\<html:td>{#{\mathfrak{A}_n,n\ge 5}}\<html:td>{Explicit Construction}\<html:td>{[[PHW1C]]}}
+  \<html:tr>{\<html:th>[colspan]{3}{\strong{Finite Groups of Lie Type}: Classical Types}}
+  \<html:tr>{\<html:td>{#{A_n(q),n\ge 1}}\<html:td>{[Rank 2 Criterion](PHW1Q)}\<html:td>{[[PHW20]]}}
+  \<html:tr>{\<html:td>{#{{}^2A_2(q)}}\<html:td>{[Rank 2 Criterion](PHW1Q)}\<html:td>{[[PHW20]]}}
+  \<html:tr>{\<html:td>{#{{}^2A_n(q),n\ge 3}}\<html:td>{[Rank 3 Criterion](PHW1R)}\<html:td>{[[PHW20]]}}
+  \<html:tr>{\<html:td>{#{B_n(q),n\ge 2}}\<html:td>{[Rank 3 Criterion](PHW1R)}\<html:td>{[[PHW20]]}}
+  \<html:tr>{\<html:td>{#{C_n(q),n\ge 2}}\<html:td>{[Rank 3 Criterion](PHW1R)}\<html:td>{[[PHW20]]}}
+  \<html:tr>{\<html:td>{#{D_n(q),n\ge 4}}\<html:td>{[Rank 3 Criterion](PHW1R)}\<html:td>{[[PHW20]]}}
+  \<html:tr>{\<html:td>{#{{}^2D_n(q), n\ge 4}}\<html:td>{[Rank 3 Criterion](PHW1R)}\<html:td>{[[PHW20]]}}
+  \<html:tr>{\<html:th>[colspan]{3}{Exceptional Untwisted Types}}
+  \<html:tr>{\<html:td>{#{G_2(q)}}\<html:td>{[Dense Orbital Criterion](PHW1M)}\<html:td>{[[PHW22]]}}
+  \<html:tr>{\<html:td>{#{F_4(q),q>2}}\<html:td>{[Dense Orbital Criterion](PHW1M)}\<html:td>{[[PHW23]]}}
+  \<html:tr>{\<html:td>{#{F_4(2)}}\<html:td>{[Primitive Action Criterion](PHW1U)}\<html:td>{[[PHW23]]}}
+  \<html:tr>{\<html:td>{#{E_6(q)}}\<html:td>{[Rank 3 Criterion](PHW1R)}\<html:td>{[[PHW24]]}}
+  \<html:tr>{\<html:td>{#{E_7(q)}}\<html:td>{[Dense Orbital Criterion](PHW1M)}\<html:td>{[[PHW25]]}}
+  \<html:tr>{\<html:td>{#{E_8(q)}}\<html:td>{[Dense Orbital Criterion](PHW1M)}\<html:td>{[[PHW26]]}}
+  \<html:tr>{\<html:th>[colspan]{3}{Exceptional Twisted Types}}
+  \<html:tr>{\<html:td>{#{{}^2E_6(q)}}\<html:td>{[Dense Orbital Criterion](PHW1M)}\<html:td>{[[PHW28]]}}
+  \<html:tr>{\<html:td>{#{{}^3D_4(q)}}\<html:td>{[Dense Orbital Criterion](PHW1M)}\<html:td>{[[PHW29]]}}
+  \<html:tr>{\<html:th>[colspan]{3}{Suzuki and Ree Types}}
+  \<html:tr>{\<html:td>{#{{}^2B_2(2^{2m+1}), m\ge 1}}\<html:td>{[Rank 2 Criterion](PHW1Q)}\<html:td>{[[PHW2B]]}}
+  \<html:tr>{\<html:td>{#{{}^2G_2(3^{2m+1}), m\ge 1}}\<html:td>{[Rank 2 Criterion](PHW1Q)}\<html:td>{[[PHW2C]]}}
+  \<html:tr>{\<html:td>{#{{}^2F_4(2^{2m+1}), m\ge 1}}\<html:td>{[Dense Orbital Criterion](PHW1M)}\<html:td>{[[PHW2D]]}}
+  \<html:tr>{\<html:th>[colspan]{3}{Tits Group}}
+  \<html:tr>{\<html:td>{#{{}^2F_4(2)'}}\<html:td>{[Dense Orbital Criterion](PHW1M)}\<html:td>{[[PHW2E]]}}
+}

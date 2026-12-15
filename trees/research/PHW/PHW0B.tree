@@ -1,0 +1,10 @@
+\title{The Janko group #{J_3}}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{To our knowledge, the Janko group #{J_3} does not meet any of the criteria above for any known actions, nor can be excluded with any of the results in [[PHW0C]]. However, its primitive action on #{J_3/L_2(16).2} (degree 6156, maximum suborbit length 2040) misses the boundary for the [Primitive Action Criterion](PHW1U) by only a small margin:
+##{6156-3\times 2040=36}}
+
+\p{The condition to use Jackson's Theorem in the [Primitive Action Criterion](PHW1U) is only sufficient, not necessary. Thus being this close to the boundary indicates that a Hamilton path may exist on the orbit graph of maximal degree. Indeed, we have run an explicit computation using a GAP protocol and have found such a path to exist, thus demonstrating that #{J_3/L_2(16).2} admits a palindromic transversal using identical reasoning to the [Dense Orbital Criterion](PHW1M) and the [Primitive Action Criterion](PHW1U). The code is provided in this [GitHub repository](https://github.com/JBirns/PHW_Janko_3).}

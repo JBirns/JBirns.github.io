@@ -1,0 +1,8 @@
+\title{Palindromic transversal}
+\taxon{Definition}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{Let #{H\le G} and #{r=[G:H]}. Let #{(a_i)_{i=1}^{r-1}} be a sequence of elements of #{G} such that the partial products #{(k_i)_{i=1}^{r}} lie in distinct left cosets of #{H}, where #{k_1=e, k_i=a_1a_2\dots a_{i-1}}. Furthermore, let #{a_i=a_{r-i}} for all #{1\le i\le r-1}. Then the sequence #{(a_i)_{i=1}^{r-1}} is said to be a \em{palindromic transversal for #{G/H}}, or a \em{palindromic transversal for #{H}} with the ambient group implicit.}

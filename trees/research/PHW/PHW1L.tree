@@ -1,0 +1,12 @@
+\title{Hamilton paths from Dirac}
+\taxon{Lemma}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{Let #{\Gamma} be a graph with #{|\Gamma|\ge2} and #{\delta(\Gamma)\ge \frac{|\Gamma|-1}{2}}, then #{\Gamma} has a Hamilton path.}
+
+\proof{
+  \p{Form the cone graph #{C(\Gamma)}. Then #{\delta(C(\Gamma))=\delta(\Gamma)+1\ge \frac{|\Gamma|+1}{2}=\frac{|C(\Gamma)|}{2}} and so by [Dirac's Theorem](003F) the graph has a Hamilton cycle. Deleting the cone vertex gives a Hamilton path in #{\Gamma}.}
+}

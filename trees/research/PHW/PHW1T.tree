@@ -1,0 +1,8 @@
+\title{Primitive action}
+\taxon{Definition}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{Let #{G\curvearrowright X} be a transitive group action. If the only block partitions of #{X} are the whole set #{X}, or a partition into #{|X|} singletons, then the action is called \em{primitive}.}

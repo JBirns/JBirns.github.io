@@ -1,0 +1,8 @@
+\title{Permutation rank}
+\taxon{Definition}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{The \em{permutation rank} of an action is the number of orbits of a point stabiliser.}

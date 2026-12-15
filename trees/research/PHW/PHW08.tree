@@ -1,0 +1,19 @@
+\title{Preliminaries to the Palindromic Transversal Criteria}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{Hamiltonian cycles on Cayley graphs were first studied by [Rapaport-Strasser](003T) and a modern survey (in which a novel universal result for groups is also found) was completed by [Pak and Radoičić](003U). The methods used there initially seem promising for this problem, but have no obvious way to guarantee palindromicity, since they start at one end and find the rest of the cycle in an exploratory fashion without the capacity for any "foresight", so to speak. However, an idea to overcome this barrier would be to start in what would become the centre of the walk/cycle and work outwards in both directions simultaneously. This idea as a direct adaptation does not work immediately but, when intertwined with the notion of double cosets, inspires the following approach.}
+
+\transclude{PHW1H}
+
+\p{The following lemma shows where the connection between coset-pair colour and palindromic transversals begins to form:}
+
+\transclude{PHW1I}
+
+\p{With this in hand, we can now show an equivalence of palindromic colour sequence and the existence of a palindromic transversal. The criteria that we shall describe in the next subsection are designed to make the existence of palindromic colour sequences immediate and thus our desired palindromic transversals exist.}
+
+\transclude{PHW1J}
+
+\transclude{PHW1K}

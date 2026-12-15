@@ -1,0 +1,8 @@
+\title{Group block}
+\taxon{Definition}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{Let #{G\curvearrowright X} be a group action. We say that #{B} is a \em{block} of #{G} if #{\forall g\in G} either #{gB=B} or #{gB\cap B=\varnothing}. A partition of #{X} into blocks is called a \em{block partition}.}

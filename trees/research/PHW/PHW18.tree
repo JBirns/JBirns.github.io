@@ -1,0 +1,12 @@
+\title{A minimal counterexample has no palindromic transversal}
+\taxon{Corollary}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{A minimal counterexample to [Theorem A](PHW12) has no proper subgroup #{H} admitting a palindromic transversal.}
+
+\proof{
+  \p{Suppose a minimal counterexample #{G} admits a palindromic transversal on #{G/H} for a proper subgroup #{H}. But by minimality of #{G}, we have that #{H} also admits a palindromic Hamiltonian walk and thus so does #{G} by the [Reduction Lemma](PHW15) ⨳}
+}

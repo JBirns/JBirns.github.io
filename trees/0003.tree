@@ -3,9 +3,9 @@
 \author{JB00}
 \import{macros}
 
-\p{My papers will be listed here with relevant links. However, they will also sometimes be written up in Forester markup on this website, so feel free to explore here if you would prefer this to the traditional paper format.}
+\p{My papers will be listed here with relevant links. Additionally, they will also sometimes be written up in Forester markup on this website, so feel free to explore them here instead of the traditional paper format (as some benefit may be derived from a [relative information hierarchy](0002)). The Forester version may be lightly adapted from the traditional version, and is not endorsed by any co-authors.}
 
 \p{\strong{Preprints}}
 \ol{
-    \li{\em{All Finite Groups Admit Palindromic Hamiltonian Walks}\br [[JB00]]; [Forester version](003A),}% [arXiv]()}
+    \li{\em{All Finite Groups Admit Palindromic Hamiltonian Walks}\br [[JB00]]; [Forester version](PHW00), [arXiv version]()}
 }

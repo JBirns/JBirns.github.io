@@ -11,9 +11,10 @@ I am a PhD student in mathematics at the [[WH6R]] working with [[EGR0]]. Prior t
 \p{I am broadly interested in combinatorics and algebra and how one may be levered to solve problems of the other in strange ways.}
 
 \scope{\put\transclude/toc{false}
-\transclude{\aboutsite}}
+    \transclude{\aboutsite}
+}
 
-%\transclude{\research}
+\transclude{\research}
 
 \transclude{NOTS}
 

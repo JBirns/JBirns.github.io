@@ -1,0 +1,8 @@
+\title{Associated orbit graph}
+\taxon{Definition}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{Let #{G} act on #{\Omega}, let #{x\in \Omega}, and #{O} be a #{G_x}-orbit. Then the \em{associated orbit graph} of #{O} is the digraph with vertices #{\Omega} and edges #{\omega} where #{\omega} is the orbital associated with the orbit #{O}. If the orbital is symmetric then we say the orbit is \em{self-paired} and the digraph is a graph.}

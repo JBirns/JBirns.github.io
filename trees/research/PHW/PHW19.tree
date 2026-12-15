@@ -1,0 +1,12 @@
+\title{Cyclic groups}
+\taxon{Proposition}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{All cyclic groups admit a palindromic Hamiltonian walk.}
+
+\proof{
+  \p{Let #{G=C_n} with generator #{g}. Then #{(g)_{i=1}^{n-1}} is a palindromic Hamiltonian walk.}
+}

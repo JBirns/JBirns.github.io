@@ -1,0 +1,50 @@
+\title{Soluble factorisation}
+\taxon{Theorem}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{Let #{G} admit a factorisation #{G=SH} where #{S} is a soluble group. Then #{G/H} admits a palindromic transversal.}
+
+\p{In order to prove this theorem we will need the following lemma.}
+
+\transclude{PHW1X}
+
+\proof{
+  \p{The bulk of this proof is to prove the following claim:}
+
+  \subtree{
+    \taxon{Claim}
+    \p{All subgroups #{L} of soluble groups #{S} admit a palindromic transversal in #{S}.}
+
+    \proof{
+      \p{By induction on #{[S:L]}. The base case #{L=S} is trivial. Now consider a maximal subgroup #{M} (note that this group must also be soluble) with #{L\le M<S}. By the induction hypothesis, #{M/L} and #{S/M} admit palindromic transversals and thus so too does #{S/L} by [transitivity of transversals](PHW1X). Hence it suffices to show the existence of a palindromic transversal for #{L<S} with #{L} maximal.}
+
+      \p{Let #{C=\mathrm{core}_S(L)=\bigcap_{s\in S}s^{-1}Ls}. Define #{S'=S/C, L'=L/C}. We note the following properties:}
+      \ol{
+        \li{Since #{S} is soluble then so is #{S'}.}
+        \li{#{L'<S'} is maximal since #{L<S} is maximal.}
+        \li{The action of #{S'} on #{S'/L'} is primitive since #{L'} maximal.}
+        \li{The action of #{S'} on #{S'/L'} is faithful since #{C=\mathrm{core}_S(L)}.}
+      }
+
+      \p{Now, let #{V} be a non-trivial minimal normal subgroup of #{S'}. Since #{S'} is soluble, #{V} must be an elementary abelian #{p}-group by [Isaacs, Lemma 3.11](003Z). We now wish to show that the induced action #{V \curvearrowright S'/L'} is regular.}
+
+      \p{Since #{V\triangleleft S'}, its orbits on #{S'/L'} form a system of blocks for #{S'}. Furthermore, the action must be transitive because #{V} is non-trivial and the action is faithful (by property 4). Let #{x,y\in S'/L'}, then by transitivity, #{V_x=vV_yv^{-1}} for some #{v\in V}. But #{vV_yv^{-1}=V_y} since #{V} abelian, hence all point stabilisers are equal. By faithfulness (property 4) we have all point stabilisers are trivial. Consequently, the action is regular.}
+
+      \p{By regularity we have #{V\cap L'=1} and #{S'=VL'}. Hence #{|S'|=|V|\cdot |L'|} and so every coset of #{L'} contains exactly one element of #{V}, or simply, that #{V} acts as a set of distinct representatives for the cosets of #{L'}. Hence a palindromic Hamiltonian walk on #{V} gives a transversal on #{S'/L'}.}
+
+      \p{Since #{V} is abelian, it is also soluble and so has a palindromic Hamiltonian walk by the result for [soluble groups](PHW1A). Lift its elements (preserving choice, if an element is repeated) to #{S}. The lifted sequence is palindromic since it came from a palindromic Hamiltonian walk and is a transversal by the above. Thus #{S/L} admits a palindromic transversal and the claim is proved.}
+    }
+  }
+
+  \p{Finally, let #{G=SH} with #{S} soluble and set #{I=S\cap H}. Then we have a bijection
+  ##{\begin{align*}
+    \phi:S/I&\rightarrow G/H\\
+    sI&\mapsto sH
+  \end{align*}}
+  via the analogue of the Second Isomorphism Theorem for groups.}
+
+  \p{By the claim, #{S/I} admits a palindromic transversal and thus so does #{G/H} using #{\phi}.}
+}

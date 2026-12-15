@@ -1,0 +1,8 @@
+\title{Summary of the architecture}
+\taxon{Remark}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{In summary, the architecture we have created above is entirely in service of being able to take a palindromic colour sequence of cosets of #{H} (whose existence we will discuss in the next subsection) and lifting it to a palindromic transversal of #{G/H}.}

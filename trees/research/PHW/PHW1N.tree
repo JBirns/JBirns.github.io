@@ -1,0 +1,8 @@
+\title{Strict version}
+\taxon{Remark}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{By making the bound strict, the self-paired orbit requirement becomes automatic and so we will also refer to this version of the result, [[PHW1O]], as the Dense Orbital Criterion.}

@@ -23,6 +23,7 @@ can use them, inside or outside of math.
 \def\align[body]{\begin{align*}
   \body
   \end{align*}}
+\def\contra{⨳}
 
 % topic line for blog posts
 \def\topic[t]{\p{\em{Topic: \t}}}

@@ -1,0 +1,23 @@
+\title{Cyclic and Alternating Groups}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{The first case is elementary:}
+
+\transclude{PHW19}
+
+\p{Following this we can quickly derive the result for soluble groups, which (barring prime cycles) are not simple. However, they will provide base cases for induction arguments to follow shortly, as well as leading to a more general result that can be used to find palindromic transversals in simple groups admitting soluble factorisations, for example the Mathieu groups #{M_{11},M_{12},M_{23}}. This however, is not our main approach, so the [soluble factorisation result](PHW1W) and its consequences will be discussed in our [independent methods section](PHW0C).}
+
+\transclude{PHW1A}
+
+\p{We now motivate the construction of a palindromic Hamiltonian walk on the alternating group #{\mathfrak{A}_n} by a construction on the symmetric group #{\mathfrak{S}_n}.}
+
+\transclude{PHW1B}
+
+\p{We now extend this construction to find palindromic Hamiltonian walks for the alternating groups. However integer parity will come into play due to cycle parity being an inherent feature of the alternating groups.}
+
+\transclude{PHW1C}
+
+\p{With these constructions complete, we move on to building more technical tools that will allow us to attack the remaining simple groups in [[PHW06]].}

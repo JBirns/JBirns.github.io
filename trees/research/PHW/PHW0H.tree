@@ -1,0 +1,115 @@
+\title{Appendix: Example Proofs for Finite Groups of Lie Type}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\subtree[PHW20]{\title{Classical Types}
+\p{#{A_n(q)} are listed (with the notation #{PSL(n+1,q)}) in the table of 2-transitive (equivalently permutation rank 2) groups in [Cameron](003H). Hence they are excluded by the [Rank 2 Criterion](PHW1Q).}
+
+\p{For the remaining classical groups we have that the full isometry groups #{GU_{n+1}(q)}, #{GO_{2n+1}(q)}, #{Sp_{2n}(q)}, #{GO_{2n}^+(q)}, and #{GO_{2n}^-(q)} have rank 3 actions on the singular 1-spaces of the natural module as studied by [Sin–Tiep](003I) and listed in §2.1 there. In [Brouwer–Van Maldeghem, §§2.5.3, 2.6.5, 2.7.6](0043) their associated simple groups #{{}^2A_n(q)}, #{B_n(q)}, #{C_n(q)}, #{D_n(q)}, and #{{}^2D_n(q)} are shown to have rank 3 actions as well, with two exceptions which are not simple (they flag that #{B_2(2)\cong C_2(2)\cong S_6} which is not simple. The derived subgroup however is #{A_6} and so is dealt with by the construction for [alternating groups](PHW1C)).}
+
+\subtree{
+  \taxon{Table}
+  \title{Rank 3 cutoff table for classical Lie type groups}
+\<html:table>{
+  \<html:tr>{\<html:th>{Group in Sin–Tiep}\<html:th>{Rank 3 action exists from}}
+  \<html:tr>{\<html:td>{#{GU_{n+1}(q)}}\<html:td>{#{n\ge 3}}}
+  \<html:tr>{\<html:td>{#{GO_{2n+1}(q)}}\<html:td>{#{n\ge 2}}}
+  \<html:tr>{\<html:td>{#{Sp_{2n}(q)}}\<html:td>{#{n\ge 2}}}
+  \<html:tr>{\<html:td>{#{GO_{2n}^+(q)}}\<html:td>{#{n\ge 4}}}
+  \<html:tr>{\<html:td>{#{GO_{2n}^-(q)}}\<html:td>{#{n\ge 4}}}
+}
+}
+
+\p{We note that these actions are documented for sufficiently large #{n} as shown in the right column of the table above. We resolve the other low-dimensional cases now.}
+
+\p{The group #{{}^2A_2(q)} is listed (with the notation #{PSU(3,q)}) in the table of 2-transitive (equivalently permutation rank 2) groups in [Cameron](003H). Hence it is excluded by the [Rank 2 Criterion](PHW1Q).}
+
+\p{The remaining low-dimensional cases can be resolved using standard isomorphisms to families already covered:
+##{\begin{align*}
+  B_1(q)&\cong A_1(q)\\
+  C_1(q)&\cong A_1(q)\\
+  D_2(q)&\cong A_1(q)\times A_1(q)\text{, not simple}\\
+  D_3(q)&\cong A_3(q)\\
+  {}^2D_3(q)&\cong {}^2A_3(q)
+\end{align*}}}
+}
+
+\subtree{\title{Exceptional Untwisted Types}
+\subtree[PHW22]{\title{#{G_2(q)}}
+\p{For #{q=2}, #{G_2(2)} is not simple and #{G_2(2)'\cong U_3(3)={}^2A_2(3)} so is covered above.}
+
+\p{Otherwise consider the values provided by [Vasilyev, Theorem 1](003J).}
+
+\p{For #{q=3}, we have an action with #{n=351} with maximal suborbit length #{224>\frac{351-1}{2}} so we can apply the [Dense Orbital Criterion](PHW1O).}
+
+\p{For #{q=4}, we have an action with #{n=416} with maximal suborbit length #{315>\frac{416-1}{2}} so we can apply the [Dense Orbital Criterion](PHW1O).}
+
+\p{For #{q>4}, we have an action with #{n=\frac{q^6-1}{q-1}=q^5+q^4+q^3+q^2+q+1} and contains #{q^5} as a non-trivial suborbit length. For all #{q\ge 2} it holds that #{q^5>q^4+q^3+q^2+q+1} and so we can apply the [Dense Orbital Criterion](PHW1O).}
+}
+
+\subtree[PHW23]{\title{#{F_4(q)}}
+\p{In this case we will be using the action provided by [Vasilyev, Theorem 2](003J).}
+
+\p{For #{q>2} we have an action with #{n=\frac{(q^{12}-1)(q^4+1)}{q-1}} with one of the listed suborbit lengths #{q^{15}}. Solving the polynomial inequality
+##{\frac{(q^{12}-1)(q^4+1)}{q-1}-1<2q^{15}}
+gives integer solution #{q\ge 3} and so for #{q\ge 3} we may apply the [Dense Orbital Criterion](PHW1O).}
+
+\p{For #{q=2} the same action falls short for the Dense Orbital Criterion, but is in fact primitive, and when evaluated at #{q=2}, gives #{q^{15}} a unique suborbit length and thus its corresponding orbital is symmetric. Observing that
+##{\frac{(q^{12}-1)(q^4+1)}{q-1}=69615<98304=3q^{15}}
+we may apply the [Primitive Action Criterion](PHW1U).}
+}
+
+\subtree[PHW24]{\title{#{E_6(q)}}
+\p{These groups have a rank 3 action on the cosets of a #{D_5(q)}-parabolic as stated in [Liebeck–Saxl, Table 1](003L), and so we may apply the [Rank 3 Criterion](PHW1R).}
+}
+
+\subtree[PHW25]{\title{#{E_7(q)}}
+\p{In this case we will be using the action provided by [Vasilyev, Theorem 2](003K). The action provided has degree #{\frac{(q^{14}-1)(q^9+1)(q^5+1)}{q-1}}. One of the listed suborbit lengths is #{q^{27}} and the integer solution of
+##{\frac{(q^{14}-1)(q^9+1)(q^5+1)}{q-1}-1<2q^{27}}
+is #{q\ge 3} so we may apply the [Dense Orbital Criterion](PHW1O) for #{q\ge 3}. However for #{q=2} we may use a different listed suborbit length of #{q^{10}\frac{(q^9-1)(q^8+q^4+1)}{q-1}}, which satisfies the Dense Orbital Criterion inequality in this case.}
+}
+
+\subtree[PHW26]{\title{#{E_8(q)}}
+\p{In this case we will be using the action provided by [Vasilyev, Theorem 3](003K). The action provided has degree #{\frac{(q^{30}-1)(q^{12}+1)(q^{10}+1)(q^6+1)}{q-1}}. One of the listed suborbit lengths is #{q^{57}} and the integer solution of
+##{\frac{(q^{30}-1)(q^{12}+1)(q^{10}+1)(q^6+1)}{q-1}-1<2q^{57}}
+is #{q\ge 3} so we may apply the [Dense Orbital Criterion](PHW1O) for #{q\ge 3}. However for #{q=2} we may use a different listed suborbit length of #{q^{29}\cdot\frac{(q^{14}-1)(q^9+1)(q^5+1)}{q-1}}, which satisfies the Dense Orbital Criterion inequality in this case.}
+}
+}
+
+\subtree{\title{Exceptional Twisted Types}
+\subtree[PHW28]{\title{#{{}^2E_6(q)}}
+\p{In this case we will be using the action provided by [Vasilyev, Theorem 4](003M). He gives an action with degree #{\frac{(q^{12}-1)(q^6-q^3+1)(q^4+1)}{q-1}} with a listed suborbit length #{q^{21}}. The inequality
+##{\frac{(q^{12}-1)(q^6-q^3+1)(q^4+1)}{q-1}-1<2q^{21}}
+has integer solution #{q\ge 2}, so we may apply the [Dense Orbital Criterion](PHW1O).}
+}
+
+\subtree[PHW29]{\title{#{{}^3D_4(q)}}
+\p{In this case we will be using the action provided by [Vasilyev, Theorem 3](003M). He gives an action with degree #{(q^8+q^4+1)(q+1)} with a listed suborbit length #{q^{9}}. The inequality
+##{(q^8+q^4+1)(q+1)-1<2q^{9}}
+has integer solution #{q\ge 2}, so we may apply the [Dense Orbital Criterion](PHW1O).}
+}
+}
+
+\subtree{\title{Suzuki and Ree Types}
+\subtree[PHW2B]{\title{#{{}^2B_2(2^{2m+1})}}
+\p{This is listed as having a 2-transitive action in [Cameron](003H) and so we may apply the [Rank 2 Criterion](PHW1Q).}
+}
+
+\subtree[PHW2C]{\title{#{{}^2G_2(3^{2m+1})}}
+\p{This is listed as having a 2-transitive action in [Cameron](003H) and so we may apply the [Rank 2 Criterion](PHW1Q).}
+}
+
+\subtree[PHW2D]{\title{#{{}^2F_4(2^{2m+1})}}
+\p{In this case we will be using the action provided by [Vasilyev, Theorem 5](003M). The provided action has degree #{(q^6+1)(q^3+1)(q+1)} and a listed suborbit length of #{q^{10}}. The integer solution to
+##{(q^6+1)(q^3+1)(q+1)-1<2q^{10}}
+is #{q\neq 0,1} so we may apply the [Dense Orbital Criterion](PHW1O).}
+}
+}
+
+\subtree[PHW2E]{\title{The Tits Group}
+\p{#{{}^2F_4(2)'} has an action of rank 5 on #{{}^2F_4(2)'/2.[2^8]:5:4} (1755 points) and one of the listed suborbit lengths in the [MFER data](003P) is 1024.
+##{1755-1<2\times 1024}
+and so we may apply the [Dense Orbital Criterion](PHW1O).}
+}

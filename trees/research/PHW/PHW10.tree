@@ -1,0 +1,8 @@
+\title{Palindromic Hamiltonian walk}
+\taxon{Definition}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{Let #{G} be a finite group of order #{n} and we call a sequence #{(g_i)_{i=1}^{n-1}} \em{Hamiltonian} if the set of partial products #{\lbrace (p_i)_{i=1}^{n}\rbrace} equals #{G} as sets where #{p_1=e} and #{p_i=g_1g_2\dots g_{i-1}}. A sequence is a \em{palindromic Hamiltonian walk} if #{(g_i)_{i=1}^{n-1}} is Hamiltonian and #{g_i=g_{n-i}} for all #{1\leq i\leq n-1}.}

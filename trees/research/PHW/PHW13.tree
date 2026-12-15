@@ -1,0 +1,8 @@
+\title{Conventions}
+\taxon{Remark}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{For the rest of this paper, it is assumed that all groups are finite. Moreover, unless otherwise specified, actions are left actions and permutations are composed such that the rightmost factor acts first.}

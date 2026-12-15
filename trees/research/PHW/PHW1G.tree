@@ -1,0 +1,8 @@
+\title{Double cosets and orbits}
+\taxon{Observation}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{A double coset #{HgH} is the union of an #{H}-orbit on #{G/H} — the orbit containing #{gH} consists of the left cosets contained in #{HgH}. This gives a bijection between the double cosets and the #{H}-orbits (and consequently the orbitals of #{G}).}

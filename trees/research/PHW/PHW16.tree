@@ -1,0 +1,12 @@
+\title{Normal subgroup reduction}
+\taxon{Corollary}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{Let #{G} be a group and #{N\triangleleft G} a non-trivial normal subgroup. If #{N} and #{G/N} have a palindromic Hamiltonian walk then so does #{G}.}
+
+\proof{
+  \p{Observe that a palindromic Hamiltonian walk on #{G/N} as a group is a palindromic transversal on #{G/N} as the set of cosets. Then apply the [Reduction Lemma](PHW15).}
+}

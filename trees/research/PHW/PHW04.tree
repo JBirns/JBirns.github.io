@@ -1,0 +1,23 @@
+\title{Reduction of the Problem}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{We provide a complementary definition to the definition of a [palindromic Hamiltonian walk](PHW10),}
+
+\transclude{PHW14}
+
+\p{We now provide the lemma which functions as our main approach to reduce this problem, and is a key tool in the solution method.}
+
+\transclude{PHW15}
+
+\transclude{PHW16}
+
+\transclude{PHW17}
+
+\p{This motivates us to study the CFSG and eliminate the groups therein. We could of course find palindromic Hamiltonian walks explicitly when readily available, but it is easy to see the following:}
+
+\transclude{PHW18}
+
+\p{Hence we now construct tools to attack the CFSG and show that every finite simple group within either admits a palindromic Hamiltonian walk explicitly or admits a palindromic transversal for some proper subgroup #{H}. We begin with the two families for which we construct explicit palindromic Hamiltonian walks in [[PHW05]].}

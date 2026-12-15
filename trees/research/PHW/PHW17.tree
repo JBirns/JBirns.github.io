@@ -1,0 +1,12 @@
+\title{A minimal counterexample is simple}
+\taxon{Corollary}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{A minimal counterexample to [Theorem A](PHW12) must be simple.}
+
+\proof{
+  \p{Suppose a minimal counterexample #{G} is nonsimple. Then it has a non-trivial normal subgroup #{N\triangleleft G}. Consequently #{N,G/N} both have palindromic Hamiltonian walks by minimality of #{G}. Therefore #{G} has a palindromic Hamiltonian walk by the [normal subgroup reduction](PHW16) ⨳}
+}

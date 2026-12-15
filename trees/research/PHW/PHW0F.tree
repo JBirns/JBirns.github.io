@@ -1,0 +1,17 @@
+\title{Involutory Near-Derangement Criterion}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{The motivation for the dense orbital criteria was to find a Hamilton path in an orbit graph. Essentially, this was a way to construct a monochromatic colour sequence, but this is a much stronger requirement than a palindromic colour sequence. We find a way to construct non-constant palindromic colour sequence (and hence a palindromic transversal).}
+
+\transclude{PHW1Y}
+
+\p{#{F_4(q)} satisfies the [Dense Orbital Criterion](PHW1M) for all #{q\ge 3}, but for #{q=2} we needed the extra strength of the [Primitive Action Criterion](PHW1U). However, the Involutory Near-Derangement Criterion would also suffice. Indeed, we find in [Lawther, Proposition 5.2](003V) that the action of #{F_4(2)} on #{F_4(2)/{}^3D_4(2).3} has all orbits self-paired. Furthermore, in [Burness–Korhonen, Proposition 6.2](003W) it is proved that #{F_4(2)/{}^3D_4(2).3} is not a 2-elusive action, i.e. it contains a derangement of order 2. Thus the Involutory Near-Derangement Criterion suffices.}
+
+\p{With minimal work (since the socle of a simple group is itself), several other exceptional groups of Lie type can be found to have involutory derangements using the results found in [Burness–Korhonen](003W) and checking orbit lengths in the permitted actions for distinctness (as a sufficient condition for all orbits being self-paired).}
+
+\p{The same can be said for some sporadic groups. For example, we needed the [Primitive Action Criterion](PHW1U) to show the existence of a palindromic transversal in #{Co_1}, but we could also use the Involutory Near-Derangement Criterion here. Consider the data in the [ATLAS](003N) concerning the action on #{Co_1/Co_2}; it shows that an action by an element in the conjugacy class #{2B} is an involutory derangement. In addition it has 4 distinct suborbit lengths and so all orbits are self-paired. Hence the Involutory Near-Derangement Criterion applies.}
+
+\p{Exactly the same argument (and data source) can apply to other sporadic groups such as #{M_{12},M_{24},HS,J_2}, and #{Ru}.}

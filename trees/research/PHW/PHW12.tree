@@ -1,0 +1,8 @@
+\title{Main theorem}
+\taxon{Theorem A}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{All finite groups admit a palindromic Hamiltonian walk.}

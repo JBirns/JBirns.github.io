@@ -1,0 +1,18 @@
+\title{Symmetric groups}
+\taxon{Proposition}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{#{\mathfrak{S}_n} admits a palindromic Hamiltonian walk for all #{n}.}
+
+\proof{
+  \p{We prove by induction on #{n}. We have that for #{n\leq 4}, #{\mathfrak{S}_n} is soluble and so by the result for [soluble groups](PHW1A) has a palindromic Hamiltonian walk.}
+
+  \p{Consider the inclusion #{\mathfrak{S}_{n-1}\hookrightarrow\mathfrak{S}_n}, as the elements fixing #{n} in the canonical action on #{[n]}. Define #{F(i) := \lbrace g\in\mathfrak{S}_n: g(n) = i\rbrace}, again understanding #{\mathfrak{S}_n} as acting on #{[n]}. Then we observe that #{F(n)\cong \mathfrak{S}_{n-1}} and that #{\mathfrak{S}_n/F(n)=\lbrace F(1),\dots,F(n)\rbrace}.}
+
+  \p{By the induction hypothesis, #{\mathfrak{S}_{n-1}} has a palindromic Hamiltonian walk. Also #{\mathfrak{S}_{n}/F(n)} admits a palindromic transversal, namely by repeating an #{n}-cycle, e.g. #{((1\medspace n\medspace (n-1)\dots 3\medspace 2))_{i=1}^{n-1}}, observing in this example that
+  ##{(1\medspace n\medspace (n-1)\dots 3\medspace 2)^k\in F(n-k)\quad\forall\thinspace 0\leq k\leq n-1}
+  Therefore, by the [Reduction Lemma](PHW15), #{\mathfrak{S}_n} has a palindromic Hamiltonian walk.}
+}

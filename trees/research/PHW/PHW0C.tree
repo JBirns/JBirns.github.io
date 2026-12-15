@@ -1,0 +1,13 @@
+\title{Independent Methods}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{As noted above, the methods we used in the previous sections are by no means unique. The choice of the above methods was made for the sole aesthetic reason that it allowed for almost all groups to be dealt with using a single motivating framework. We document here some alternate methods that can be used.}
+
+\transclude{PHW0D}
+
+\transclude{PHW0E}
+
+\transclude{PHW0F}

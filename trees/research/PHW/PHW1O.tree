@@ -1,0 +1,12 @@
+\title{Dense Orbital Criterion (strict)}
+\taxon{Corollary}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{Let #{G} act faithfully and transitively on #{G/H} by left multiplication and let #{n=[G:H]}. Suppose an orbit has an associated (regular) graph with degree #{d> \frac{n-1}{2}}. Then #{G/H} admits a palindromic transversal.}
+
+\proof{
+  \p{Let #{O} be the orbital whose associated graph has degree #{d> \frac{n-1}{2}}. Then #{O^T} also has degree #{d> \frac{n-1}{2}}. Suppose for contradiction that #{O\neq O^T}. The members of the orbital partition the edges of the graph #{K_\Omega} and so #{d+d=2d\le n-1} ⨳. Hence #{O=O^T} and the orbital is symmetric. Thus we may now apply the [Dense Orbital Criterion](PHW1M).}
+}

@@ -1,0 +1,25 @@
+\title{Reduction Lemma}
+\taxon{Lemma}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{Let #{G} be a group and #{H\leq G} a subgroup, writing #{G/H} for the left cosets of #{H}. If #{H} has a palindromic Hamiltonian walk and #{G/H} has a palindromic transversal, then #{G} has a palindromic Hamiltonian walk.}
+
+\proof{
+  \p{Let #{(h_i)_{i=1}^{|H|-1}} be a palindromic Hamiltonian walk on #{H}, and write #{W = h_1h_2h_3\dots h_{|H|-2}h_{|H|-1} = h_1h_2h_3\dots h_2h_1}. Let #{(a_i)_{i=1}^{[G:H]-1}} be the palindromic transversal on #{G/H}.}
+
+  \p{Write #{(\gamma_i)_{i=1}^{[G:H]-1}} for the sequence where #{\gamma_i = W^{-1}a_i} and note that the sequence #{(\gamma_i)} is palindromic because #{(a_i)} is palindromic.}
+
+  \p{Given sequences #{S,T}, write #{S\cdot T} to represent their concatenation. We claim that ##{(h_i)_{i=1}^{|H|-1}\cdot(\gamma_1)\cdot(h_i)_{i=1}^{|H|-1}\cdot(\gamma_2)\cdot\dots \cdot(h_i)_{i=1}^{|H|-1}\cdot(\gamma_{[G:H]-1})\cdot(h_i)_{i=1}^{|H|-1}} is a palindromic Hamiltonian walk for #{G}.}
+
+  \p{This sequence is obviously palindromic, now we just need to show that it is Hamiltonian. Indeed, observe that
+  ##{\begin{align*}
+    \bigg(\prod_{i=1}^{|H|-1}h_i&\bigg) \gamma_1 \bigg(\prod_{i=1}^{|H|-1}h_i\bigg) \dots \bigg(\prod_{i=1}^{|H|-1}h_i\bigg) \gamma_{t} h_1h_2\dots h_s \\
+    &= W(W^{-1}a_1)W\dots W(W^{-1}a_t) h_1h_2\dots h_s\\
+    &=a_1\dots a_t h_1\dots h_s\\
+    &\in a_1\dots a_tH\quad\forall t,s
+  \end{align*}}
+  and so the walk transverses the cosets, never revisiting a coset it has left. Also notice that since the #{(h_i)} form a Hamiltonian walk on #{H}, they hit every member of each coset in their respective walks there (as basepoint for a walk has no effect on Hamiltonicity by the bijections formed via the regular action on #{G}). Therefore the walk in the claim is a palindromic Hamiltonian walk on #{G}.}
+}

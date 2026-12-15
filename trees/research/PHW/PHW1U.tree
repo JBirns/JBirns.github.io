@@ -1,0 +1,16 @@
+\title{Primitive Action Criterion}
+\taxon{Theorem}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{Let #{G} act primitively on #{\Omega := G/H} and let #{n=|\Omega|}. Suppose one non-trivial symmetric orbital has an associated orbit graph with degree #{k\ge \frac{n}{3}}, then #{G/H} admits a palindromic transversal.}
+
+\proof{
+  \p{Let the orbit graph in question be #{\Gamma}. #{\Gamma} is undirected since the orbital is symmetric. Suppose #{\Gamma} is not connected. Then its components form a non-trivial #{G}-invariant partition of #{\Omega}, contradicting primitivity; hence #{\Gamma} is connected. The graph is vertex-transitive since the action is transitive.}
+
+  \p{Now we show it is 2-connected: if not then #{\Gamma} has a cut vertex. But then every vertex is a cut vertex by vertex-transitivity, contradicting the fact that every finite connected graph (on at least two vertices) has a non-cut vertex.}
+
+  \p{We can now apply [Jackson's Theorem](003E): every 2-connected, #{k}-regular graph on at most #{3k} vertices has a Hamilton cycle. All of these conditions have either been assumed or proven above. Similar to the Dense Orbital Criterion, this gives us a Hamilton path within one orbit graph and so we have a sequence of cosets with constant coset-pair colour sequence and thus a palindromic transversal by [the colour sequence criterion](PHW1J).}
+}

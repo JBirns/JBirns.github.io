@@ -1,0 +1,85 @@
+\title{Appendix: Example Proofs for Sporadic Groups}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\subtree[PHW30]{\title{Mathieu Groups}
+\p{The simple sporadic Mathieu groups, #{M_{11},M_{12},M_{22},M_{23},M_{24}} all have 2-transitive actions as listed in [Cameron](003H), and so we are done by the [Rank 2 Criterion](PHW1Q).}
+}
+
+\subtree{\title{Leech Lattice Groups}
+\subtree[PHW32]{\title{The Higman–Sims group #{HS}, and the Conway group #{Co_3}}
+\p{These groups are listed as having a 2-transitive action in [Cameron](003H) and so we may apply the [Rank 2 Criterion](PHW1Q).}
+}
+
+\subtree[PHW33]{\title{The Janko group #{J_2}, the McLaughlin group #{McL}, the Suzuki group #{Suz}, and the Conway group #{Co_2}}
+\p{These groups are listed as having a rank 3 action in [Liebeck–Saxl, Table 2](003L), and so we may apply the [Rank 3 Criterion](PHW1R).}
+}
+
+\subtree[PHW34]{\title{The Conway group #{Co_1}}
+\p{For #{Co_1}, consider the primitive action on #{Co_1/Co_2} (98280 points) as documented in the [ATLAS](003N). It has 4 distinct suborbit lengths and so all orbits are self-paired. One of the listed suborbit lengths is 47104 and #{98280<141312=3\times 47104}, so we may apply the [Primitive Action Criterion](PHW1U).}
+}
+}
+
+\subtree{\title{Monster Sections}
+\subtree[PHW36]{\title{The Held group #{He}}
+\p{For #{He}, consider the primitive action on 2058 points as documented in the [ATLAS](003N). This has a suborbit of length 1360. #{2058-1<2720=2\times 1360}, so we may apply the [Dense Orbital Criterion](PHW1O).}
+}
+
+\subtree[PHW37]{\title{The Harada–Norton group #{HN}}
+\p{#{HN} has an action of rank 9 on #{HN/2.HS.2} (1539000 points) and one of the listed suborbit lengths in the [MFER data](003P) is 739200. All suborbit lengths are distinct and so all orbits are self-paired. The action is primitive since #{2.HS.2} is a maximal subgroup of #{HN}. Furthermore
+##{1539000<3\times 739200}
+and so we may apply the [Primitive Action Criterion](PHW1U).}
+}
+
+\subtree[PHW38]{\title{The Thompson group #{Th}}
+\p{#{Th} has an action of rank 11 on #{Th/{}^3D_4(2).3} (143127000 points) and one of the listed suborbit lengths in the [MFER data](003P) is 105670656.
+##{143127000-1<2\times 105670656}
+and so we may apply the [Dense Orbital Criterion](PHW1O).}
+}
+
+\subtree[PHW39]{\title{The Fischer groups #{Fi_{22},Fi_{23},Fi_{24}'}}
+\p{These groups have rank 3 actions as listed in [Liebeck–Saxl, Table 2](003L), and so we may apply the [Rank 3 Criterion](PHW1R).}
+}
+
+\subtree[PHW3A]{\title{The Baby Monster group #{B}}
+\p{For #{B}, consider the primitive action on #{B/2\cdot {}^2E_6(2):2} (13571955000 points) as discussed in [Praeger–Soicher](003O). This has a suborbit of length 11174042880.
+##{13571955000-1<22348085760=2\times 11174042880}
+so we may apply the [Dense Orbital Criterion](PHW1O).}
+}
+
+\subtree[PHW3B]{\title{The Monster group #{M}}
+\p{#{M} has an action of rank 9 on #{M/2.B} (97239461142009186000 points) and one of the listed suborbit lengths in the [MFER data](003P) is 64353605265653760000.
+##{97239461142009186000-1<2\times 64353605265653760000}
+and so we may apply the [Dense Orbital Criterion](PHW1O).}
+}
+}
+
+\subtree{\title{Pariahs}
+\subtree[PHW3D]{\title{The Janko group #{J_1}}
+\p{For #{J_1}, consider the primitive action on #{J_1/L_2(11)} (266 points) as documented in the [ATLAS](003N). This has 5 distinct suborbit lengths and so all orbits are self-paired. One of the listed suborbit lengths is 132 and #{266<396=3\times 132}, so we may apply the [Primitive Action Criterion](PHW1U).}
+}
+
+\subtree[PHW3E]{\title{The O'Nan group #{O'N}}
+\p{For #{O'N}, consider the primitive action on 122760 points as documented in the [ATLAS](003N). It has 5 distinct suborbit lengths and so all orbits are self-paired. One of the listed suborbit lengths is 58653 and #{122760<175959=3\times 58653}, so we may apply the [Primitive Action Criterion](PHW1U).}
+}
+
+\subtree[PHW3F]{\title{The Rudvalis group #{Ru}}
+\p{#{Ru} has a rank 3 action as listed in [Liebeck–Saxl, Table 2](003L), and so we may apply the [Rank 3 Criterion](PHW1R).}
+}
+
+\subtree[PHW3G]{\title{The Janko group #{J_4}}
+\p{#{J_4} has an action of rank 7 on #{J_4/2^{11}{:}M_{24}} (173067389 points) and one of the listed suborbit lengths in the [MFER data](003P) is 82575360. All suborbit lengths are distinct and so all orbits are self-paired. The action is primitive since #{2^{11}{:}M_{24}} is a maximal subgroup of #{J_4}. Furthermore
+##{173067389 <3\times 82575360}
+and so we may apply the [Primitive Action Criterion](PHW1U).}
+}
+
+\subtree[PHW3H]{\title{The Lyons group #{Ly}}
+\p{For #{Ly}, consider the action on #{Ly/G_2(5)} (8835156 points) as discussed in [Praeger–Soicher](003O). This has a suborbit of length 5812500.
+##{8835156-1< 2\times 5812500}
+so we may apply the [Dense Orbital Criterion](PHW1O).}
+}
+}
+
+\p{This concludes our investigation of the finite simple groups.}

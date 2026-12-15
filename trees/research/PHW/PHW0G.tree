@@ -1,0 +1,7 @@
+\title{Avenues for Further Research}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{Given that [Theorem A](PHW12) is both universal for groups and its proof uses CFSG, a natural question to follow is whether there is a CFSG-free proof of the result. This approach to problems was previously of greater import due to a mild degree of scepticism about the reliability of CFSG within the mathematical community prior to the recent [Lean verification](0040). However, CFSG-free proofs remain desirable, not least because use of CFSG restrains generalisation of constructions to finite groups, and is often seen as having an aesthetic drawback of relying on casework. Notable examples of work in this direction are [Pyber](0041) and [Larsen–Pink](0042). Conversely, many important results, such as the Schreier Conjecture, are not known to have CFSG-free proofs.}

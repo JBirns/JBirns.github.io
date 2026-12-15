@@ -1,0 +1,11 @@
+\title{Soluble Factorisation}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{We discuss an extension of the result for [soluble groups](PHW1A) which provides the existence of palindromic transversals on groups admitting a soluble factorisation, and thus can be used to exclude such groups as minimal counterexamples [as before](PHW18).}
+
+\transclude{PHW1W}
+
+\p{In [Burness–Li](003X) and [Li–Xia](003Y), exactly such factorisations are studied. In [Li–Xia, Table 4.3](003Y) we are provided with soluble factorisations of sporadic groups #{M_{11},M_{12},M_{23},HS}. Using [Li–Xia, Proposition 4.3(a)](003Y) we obtain that #{\mathfrak{A}_n, n\ge 6} has such a factorisation (e.g. consider the pair #{(S,H)} to be #{(C_n,\mathfrak A_{n-1})} for #{n} odd). Numerous groups of Lie type are addressed in both [Burness–Li](003X) and [Li–Xia](003Y). In all of these cases the [Soluble Factorisation Theorem](PHW1W) immediately applies.}

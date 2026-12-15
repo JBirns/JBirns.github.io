@@ -1,0 +1,28 @@
+\title{Involutory Near-Derangement Criterion}
+\taxon{Theorem}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{Let #{G} be a group of even order acting on #{\Omega=G/H} faithfully and transitively. Let every orbital be symmetric. Furthermore let there be some involution #{\tau\in G} which has at most one fixed point. Then #{G/H} admits a palindromic transversal.}
+
+\proof{
+  \p{Write #{n=|\Omega|, r=\lfloor \frac{n}{2}\rfloor}. Under the action, the involution #{\tau} partitions #{\Omega} into pairs and at most one fixed point. If #{n} is odd then there will be a fixed point #{F} and if even then there will be no fixed point. From each pair choose one coset #{C_i} so the pairs become #{\lbrace C_i,\tau C_i\rbrace_{i=1}^{r}}.}
+
+  \p{Now order the cosets as
+  ##{\begin{cases}
+    C_1,C_2,\dots,C_r,\tau C_r,\dots, \tau C_1 & ;\enspace n \text{ even}\\
+    C_1,C_2,\dots,C_r,F,\tau C_r,\dots, \tau C_1 & ;\enspace n \text{ odd}
+  \end{cases}}}
+
+  \p{We claim this sequence has palindromic colour sequence. Indeed, suppose two consecutive cosets in the first half are #{uH,vH}. Then
+  ##{\begin{align*}
+    \kappa(\tau vH,\tau uH)&=Hv^{-1}\tau^{-1}\tau uH\\
+    &=Hv^{-1}uH\\
+    &=(Hu^{-1}vH)^{-1}\\
+    &=\kappa(uH,vH)^{-1}\\
+    &=\kappa(uH,vH)\text{ since all orbitals are symmetric}
+  \end{align*}}
+  Therefore the colour sequence is palindromic and we have a palindromic transversal by [the colour sequence criterion](PHW1J).}
+}

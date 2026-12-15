@@ -1,0 +1,15 @@
+\title{Soluble groups}
+\taxon{Corollary}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{All soluble groups admit a palindromic Hamiltonian walk.}
+
+\proof{
+  \p{Recall that a group #{G} is soluble if and only if all of its composition factors are cyclic (equivalently abelian). Now we induct on #{|G|}.}
+  \p{If #{|G| = 1} then #{G} has the trivial palindromic Hamiltonian walk.}
+  \p{If #{G} is simple then we are done by the result for [cyclic groups](PHW19).}
+  \p{Now #{G} is not simple. Let #{\lbrace e\rbrace=G_0\triangleleft G_1\triangleleft\dots\triangleleft G_k = G}, #{k>1} be a composition series of #{G}. By Lagrange's Theorem, #{|G_{k-1}|,|G/G_{k-1}|<|G|} and so by the induction hypothesis both #{G_{k-1}} and #{G/G_{k-1}} have palindromic Hamiltonian walks, since subgroups and quotients of soluble groups are also soluble. Thus #{G} has a palindromic Hamiltonian walk by the [normal subgroup reduction](PHW16).}
+}

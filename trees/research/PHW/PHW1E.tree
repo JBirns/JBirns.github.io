@@ -1,0 +1,8 @@
+\title{Orbit–orbital bijection}
+\taxon{Lemma}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{Let #{G} be a group acting transitively on the set #{\Omega} and let #{x} be a point of #{\Omega}. Then there is a bijection between the orbitals of #{G} and the orbits of #{G_x} on #{\Omega}.}

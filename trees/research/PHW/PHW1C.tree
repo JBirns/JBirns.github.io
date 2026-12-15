@@ -1,0 +1,24 @@
+\title{Alternating groups}
+\taxon{Proposition}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{Any alternating group #{\mathfrak{A}_n} admits a palindromic Hamiltonian walk.}
+
+\proof{
+  \p{We proceed similarly to the [symmetric groups](PHW1B), by induction on #{n}. We have that for #{n\leq 4}, #{\mathfrak{A}_n} is soluble and so by the result for [soluble groups](PHW1A) has a palindromic Hamiltonian walk.}
+
+  \p{Consider the inclusion #{\mathfrak{A}_{n-1}\hookrightarrow\mathfrak{A}_n} as in the case of #{\mathfrak{S}_n}, defining #{F(n)} similarly.}
+
+  \p{Suppose #{n} is odd. Since #{n}-cycles are in #{\mathfrak{A}_n}, we may use an identical argument to the [symmetric groups](PHW1B) to deduce that #{\mathfrak{A}_n} has a palindromic Hamiltonian walk.}
+
+  \p{Now #{n} is even. We construct a palindromic transversal on #{\mathfrak{A}_n/F(n)}. Let
+  ##{a_i=\begin{cases}
+    (n \medspace (n-i) \medspace i) & i<\frac{n}{2}\\
+    (n \medspace \frac{n}{2} \medspace 1) & i=\frac{n}{2}\\
+    (n \medspace i \medspace (n-i)) & i>\frac{n}{2}
+  \end{cases}}
+  It is easy to check that #{a_1a_2\dots a_t\in F(n-t)} for all #{t} and that the sequence is palindromic. Thus by the induction hypothesis and the [Reduction Lemma](PHW15), we have a palindromic Hamiltonian walk on #{\mathfrak{A}_n}.}
+}

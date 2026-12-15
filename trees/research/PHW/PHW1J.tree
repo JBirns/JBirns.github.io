@@ -1,0 +1,21 @@
+\title{Palindromic colour sequences give palindromic transversals}
+\taxon{Proposition}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{Let #{H\le G}. Then #{G/H} admits a palindromic transversal #{\iff} the cosets can be ordered as #{(C_1,\dots,C_{[G:H]})} such that the consecutive coset-pair colours form a palindrome. That is,
+##{\kappa(C_i,C_{i+1})=\kappa(C_{[G:H]-i},C_{[G:H]-i+1})\qquad\forall\enspace 1\le i\le [G:H]-1}}
+
+\proof{
+  \p{#{(\implies)} Let #{(a_i)^{[G:H]-1}_{i=1}} be a palindromic transversal for #{G/H}, and
+  ##{\bigg(p_i=\prod_{j=1}^i a_j\bigg)_{i=0}^{[G:H]-1},\text{ defining } p_0=e}
+  be the set of coset representatives formed by partial products. Then
+  ##{\kappa(p_{i-1}H,p_iH)=Hp_{i-1}^{-1}p_iH=Ha_iH}
+  and so these double cosets form a palindrome since the #{(a_i)} do.}
+
+  \p{#{(\impliedby)} Now suppose the cosets are ordered such that their colour sequence is a palindrome. WLOG the first coset is #{H} as otherwise we may left-multiply all cosets by some element to obtain this (the left regular action has no effect on a coset-pair colour sequence).}
+
+  \p{We construct a palindromic transversal by working from the centre of the sequence outwards. If #{[G:H]} is odd then start with the central coset from the assumed sequence; if even start with the middle two and choose any element realising their transition to be the central element of the palindromic transversal. Now working outwards from the centre, we have that the coset-pair colours are the same by the palindromicity assumption, and so we apply [paired extension](PHW1I) to choose some element #{a} which extends the transversal sequence on both sides of the central block in a colour-preserving fashion. Continuing inductively we obtain a palindromic transversal – the transversal being automatic from the set of cosets and the palindromicity coming from the [paired extension](PHW1I).}
+}

@@ -1,0 +1,20 @@
+\title{Proof of Theorem A}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{In proving [Theorem A](PHW12) we will, as promised, prove a stronger result:}
+
+\scope{\put\transclude/numbered{false}
+\transclude{PHW1V}}
+
+\p{In the proof of this theorem we excluded each finite simple group as a counterexample. We provide a summary in [[PHW0J]] and [[PHW0K]] of how each finite simple group is excluded as a minimal counterexample for [Theorem A′](PHW1V). A short application/proof of each chosen exclusion method is given in the appendices [[PHW0H]] and [[PHW0I]] and their locations are linked in the tables. We recall that these choices of exclusion are not unique (some other methods are shown in [[PHW0C]]), nor are the particular proofs given in the appendices for a method choice.}
+
+\transclude{PHW0J}
+
+\transclude{PHW0K}
+
+\transclude{PHW0B}
+
+\p{The aforementioned independent methods are [here](PHW0C).}

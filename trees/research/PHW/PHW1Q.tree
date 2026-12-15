@@ -1,0 +1,12 @@
+\title{Rank 2 Criterion}
+\taxon{Corollary}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{If #{G} acts faithfully and transitively on #{G/H} and the permutation rank of the action is 2, then #{G/H} admits a palindromic transversal.}
+
+\proof{
+  \p{If the action has rank 2, then there is only one non-trivial suborbit and consequently, one non-trivial orbital. Necessarily it is symmetric. The associated orbit graph is #{K_n} and so we are done by the [Dense Orbital Criterion](PHW1M).}
+}

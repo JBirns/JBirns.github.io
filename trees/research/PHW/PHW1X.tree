@@ -1,0 +1,14 @@
+\title{Transitivity of transversals}
+\taxon{Lemma}
+\date{2026-12-14}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{Suppose #{M\le H\le G}. If #{M} has a palindromic transversal in #{H} and #{H} has a palindromic transversal in #{G}, then #{M} has a palindromic transversal in #{G}.}
+
+\proof{
+  \p{We apply an analogue of the argument in the [Reduction Lemma](PHW15). Let #{(a_i)_{i=1}^s} be the palindromic transversal of #{H/M} and #{(b_i)_{i=1}^t} be the palindromic transversal of #{G/H}. Set #{W=a_1a_2\dots a_s} and #{\gamma_i=W^{-1}b_i}. Then, writing #{S\cdot T} to represent the concatenation of sequences #{S} and #{T},
+  ##{(a_i)_{i=1}^s\cdot(\gamma_1)\cdot(a_i)_{i=1}^s\cdot(\gamma_2)\cdot(a_i)_{i=1}^s\cdot\dots \cdot(a_i)_{i=1}^s\cdot(\gamma_t)\cdot(a_i)_{i=1}^s}
+  is a palindromic transversal for #{G/M}.}
+}
