@@ -6,7 +6,7 @@
 
 \subtree{\title{How to Navigate These Notes}
 
-\p{These notes and examples/solutions are densely hyperlinked in the style of a wiki, to facilitate your exploration of the topic. Here are a few tips for navigating them:}
+\p{These notes and examples/solutions are densely hyperlinked in the style of a wiki, to facilitate your exploration of the material. Here are a few tips for navigating them:}
 
 \ol{
     \li{To jump to a page by title, press \code{ctrl + k} on your keyboard to bring up a search palette.}
