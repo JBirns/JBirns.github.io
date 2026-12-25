@@ -25,9 +25,42 @@
 \p{If you are interested in this kind of information presentation or just want to know a bit more (or find it strange), I briefly explain the idea [here](0002). Alternatively, you can try out [Forester](https://www.forester-notes.org/index/) yourself.}
 }
 
+\scope{\put\transclude/expanded{false}
+\subtree{\title{Syllabus}
+\ol{
+\li{Integrtaion review}
+\li{Introduction to differerential equations and IVPs}
+\li{Phase Portraits}
+\li{Separable equations}
+\li{1st order linear equations}
+\li{Integrating factor method}
+\li{Bernoulli eqatuations}
+\li{Exact equations}
+\li{Logistic equation}
+\li{Linear independence of funcitons}
+\li{Constant coefficient differential equations}
+\li{Variation of parameter}
+\li{Reduction of order}
+\li{Cuachy-Euler equations}
+\li{Power series solutions}
+\li{Singular points: Bessel equation}
+\li{Green's functions for BVPs}
+\li{Linear systems}
+\li{Fourier series}
+\li{Eigenvalue problems}
+\li{Separation of variables for PDEs:\ul{\li{1D Heat equationn}
+	       \li{1D Wave equation}
+	       \li{Laplace equation}}}
+\li{Laplace transform}
+\li{Fourier transform}
+}
+}}
 
 \subtree{\title{Course Notes -- \em{in progress}}
-\p{These notes are based on lectures I have given or have attended when I was a student, and are not endorsed by the lecturers. Any errors are almost surely mine. Generative AI was \em{not} used to write any of the content, but was used to translate pieces of #{\TeX} which my naïve conversion script could not handle into Forester markup.}
+\p{These notes are based on lectures I have given or have attended when I was a student, and are not endorsed by the lecturers. Any errors are almost surely mine. Generative AI was \em{not} used to write any of the content.}
+
+\p{The notes do not follow the course exactly but do contain all the syllabus content, sometimes with more detail. When I have notes elsewhere that discuss topics in greater detail than needed for the course, they will be linked. Due to the organisational structure of the courses at Stevens and the fact that this is a core requirement for non-math majors, some topics are learned out of the order (and context) in which they would be taught for a classical mathematics education. If you are a mathematics student who wishes to pursue a more holisitic education of this subject material, I will discuss the differences, and an alternative course plan [here](0047). }
+
 \ol{
     \li{[[0029]]}
     \li{[[002I]]}

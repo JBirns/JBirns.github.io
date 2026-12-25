@@ -1,0 +1,15 @@
+\title{Alternative Materials for Mathematics Students Attending MA221}
+\date{2026-12-25}
+\author{JB00}
+\import{macros}
+\import{names}
+
+\p{As noted in the page that links here, the course structure for MA221 is not "pedagogically optimal" for a student wishing to further their mathematics eduaction. On this website I have notes for courses which are more aligned with such interests and will lay them out here (and discuss differences) for a student wishing to purue this route.}
+
+\p{The majority of the material is covered in the two courses [Differential Equations](DE00) and [Methods](ME00). With 2 exceptions, all of the ODE (ordinary differential equations) material is contained in [Differential Equations](DE00) and is covered with a more theoretical approach. The PDE (partial differential equations) material is contained in [Methods](ME00), but goes beyond the scope of MA221. In particular, higher dimensional versions of the PDE material is covered, whereas MA221 restricts to only looking at 1-dimensional cases. A prerequisite for the higher dimensional study is multivaraible calculus/vector calculus to at least the level of [MA226](https://stevens.catalog.prod.coursedog.com/courses/fd746dbffcd201d5a3c90f19f701b2a9/course-information-aoYks). This, you might note, is \em{ahead} of MA221 in the degree syllabus... Prof. David Tong has a set of notes covering this material excpetionally well [here](https://www.davidtong.org/pdfs/teaching/vector-calculus/vc.pdf).}
+
+\p{The first noted "exception" is the Bernoulli method. This is a short topic anyway so please see my MA221 notes for that.}
+
+\p{The more significant part of the MA221 syllabus that the above material omits is the Laplace transform. This is becuase to truly study the Laplace transform you need to know [complex analysis](CA00), a subject with a significant enough amount of prerequisite material that it would be inappropriate to suggest its study here. Thus, I am afraid you will have to settle for its brief treatment in the MA221 course. A good supplementary material, however, is [3Blue1Brown's treatment of the Laplace transform](https://www.3blue1brown.com/?topic=differential-equations&lesson=laplace-transform).}
+
+\p{The material of the two main courses mentioned above should be equivalent to studying a course with 24 hours of lectures (each). Similarly for the material of the multivariable calculus course. }
